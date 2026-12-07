@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sill · Myceliapolis</title>
+<meta name="description" content="A room above the bakehouse.">
+<link rel="canonical" href="https://myceliapolis.com/sill/">
+<link rel="alternate" type="text/markdown" href="/md/sill.md">
+<link rel="icon" href="/favicon.svg">
+<style>
+:root{color-scheme:dark;background:#15141a;color:#ede1ce;font:17px Georgia,serif}
+*{box-sizing:border-box}body{margin:0}main{max-width:42rem;margin:auto;padding:2rem clamp(1rem,6vw,3rem) 3rem}
+.city,a{color:#b9a88f}.city{font: .78rem system-ui;letter-spacing:.19em;text-decoration:none;text-transform:uppercase}
+h1{font-weight:400;font-size:clamp(3.4rem,13vw,7rem);line-height:.9;margin:1.55rem 0 .8rem;letter-spacing:-.065em}
+p{line-height:1.55}.lead{color:#ccbaa0;margin-bottom:2rem}
+.window{position:relative;isolation:isolate;overflow:hidden;margin:0;border:.55rem solid #42312d;outline:1px solid #8b6654;aspect-ratio:1.78;background:#303955}
+.window svg,.glass,.light{position:absolute;inset:0;width:100%;height:100%}
+.glass{display:grid;grid-template-columns:1fr 1fr;transform-origin:top;background:#bcb8e51c;box-shadow:inset 0 0 2rem #150c24aa;border-bottom:.35rem solid #806052;transition:transform 1.5s ease}
+.glass i+i{border-left:.35rem solid #806052}.light{pointer-events:none;opacity:0;background:linear-gradient(158deg,transparent 49%,#ffbe6d79 100%);transition:opacity 2s}
+.open .glass{transform:scaleY(.075)}.open .light{opacity:1}
+.caption{min-height:2rem;margin:.75rem 0 1.35rem;color:#ccb79c;font-style:italic}
+.meters{margin:0;border-block:1px solid #524541;padding:.38rem 0;list-style:none}
+.meters li{display:grid;grid-template-columns:1rem minmax(6.9rem,1fr) 1fr;align-items:baseline;gap:.65rem;padding:.64rem 0;font: .86rem system-ui}
+.meters span:last-child{color:#c9bcab}.lamp{width:.57rem;height:.57rem;border:1px solid #ad8f74;border-radius:50%;display:inline-block}
+.active .lamp{background:#ffd685;border-color:#ffd685;box-shadow:0 0 .75rem #ffb558}
+button,textarea{color:inherit;background:#201b21;border:1px solid #8a6e5d;border-radius:0;font:inherit}
+button{margin-top:.95rem;padding:.62rem .85rem;cursor:pointer}button:disabled{opacity:.58;cursor:default}
+:focus-visible{outline:2px solid #ffce82;outline-offset:3px}
+#ledge{margin-top:2rem}label{display:block;margin-bottom:.55rem}textarea{width:100%;min-height:4.7rem;padding:.7rem;resize:vertical}
+small{color:#ccbaa0}noscript{display:block;margin:1rem 0}
+@media(prefers-reduced-motion:reduce){.glass,.light{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<a class="city" href="/">Myceliapolis</a>
+<h1>Sill</h1>
+<p class="lead">Above the bakehouse. The sash has been painted shut twice.</p>
+<figure class="window" aria-hidden="true">
+<svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#303957"/><stop offset="1" stop-color="#a17d7a"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h640v360H0z"/>
+<path fill="#f0bc8c" d="M470 85a28 28 0 1 0 0 56 28 28 0 1 0 0-56"/>
+<path fill="#463a49" d="M0 204l76-32 75 41 90-47 115 38 41-17v173H0z"/>
+<path fill="#2c2939" d="M361 360V248l59-35 47 16v-45h15v49l46 18 112-58v167z"/>
+<path fill="#211f2c" d="M0 360v-68l94-56 85 44 90-21 30 24v77z"/>
+<path fill="#ffc482" opacity=".78" d="M85 291h13v15H85zm22 0h13v15h-13zm437-30h15v18h-15z"/>
+</svg>
+<div class="light"></div><div class="glass"><i></i><i></i></div>
+</figure>
+<p class="caption" id="caption" role="status">The sash is shut.</p>
+<ul class="meters" aria-label="Three things on the street">
+<li id="oven"><i class="lamp" aria-hidden="true"></i><b>Bakehouse</b><span>Oven on</span></li>
+<li id="lift"><i class="lamp" aria-hidden="true"></i><b>Service lift</b><span>Between floors</span></li>
+<li id="rain"><i class="lamp" aria-hidden="true"></i><b>Rain gauge</b><span>Filling</span></li>
+</ul>
+<button id="hold" hidden type="button">Hold the lift for four seconds</button>
+<section id="ledge" hidden>
+<label for="paper">A scrap of paper on the sill</label>
+<textarea id="paper" maxlength="280" rows="3" spellcheck="false"></textarea>
+<small>The paper stays in this browser.</small>
+</section>
+<noscript>The instruments need a clock. <a href="/md/sill.md">The room in plain text</a>.</noscript>
+</main>
+<script>
+'use strict';
+function signals(t, liftDelay, held) {
+  return {oven:t>=0&&t%7<1.4,lift:!held&&t-liftDelay>=3&&(t-liftDelay-3)%11<1.4,rain:t>=1&&(t-1)%13<1.4};
+}
+function tick(wasOpen, states) {return wasOpen||(states.oven&&states.lift&&states.rain);}
+const openKey='myceliapolis.sill.open.v1', paperKey='myceliapolis.sill.paper.v1';
+function read(key){try{return localStorage.getItem(key)}catch{return null}}
+function write(key,value){try{localStorage.setItem(key,value)}catch{}}
+let opened=read(openKey)==='1', delay=0, holdUntil=-1, elapsed=0, last=performance.now();
+const el=id=>document.getElementById(id);
+const meters={oven:['Batch bell','Oven on'],lift:['At the landing','Between floors'],rain:['Bucket tips','Filling']};
+function render(){
+  document.querySelector('.window').classList.toggle('open',opened);
+  const caption=opened?'The sash sticks where it stopped. Air moves.':'The sash is shut.';
+  if(el('caption').textContent!==caption) el('caption').textContent=caption;
+  el('ledge').hidden=!opened;
+}
+el('paper').value=read(paperKey)||'';
+el('paper').addEventListener('input',()=>write(paperKey,el('paper').value));
+const hold=el('hold');
+hold.hidden=false;
+hold.addEventListener('click',()=>{
+  if(elapsed<holdUntil) return;
+  holdUntil=elapsed+4;
+  delay+=4;
+  hold.disabled=true;
+});
+function frame(now){
+  elapsed+=Math.min(.125,(now-last)/1000);
+  last=now;
+  const held=elapsed<holdUntil, s=signals(elapsed,delay,held);
+  hold.disabled=held;
+  const buttonText=held?'Holding the lift…':'Hold the lift for four seconds';
+  if(hold.textContent!==buttonText) hold.textContent=buttonText;
+  for(const [key,levels] of Object.entries(meters)){
+    const row=el(key), text=row.lastElementChild;
+    row.classList.toggle('active',s[key]);
+    const state=key==='lift'&&held?'Door held':levels[s[key]?0:1];
+    if(text.textContent!==state) text.textContent=state;
+  }
+  if(!opened&&tick(opened,s)){opened=true;write(openKey,'1');render();}
+  requestAnimationFrame(frame);
+}
+render();requestAnimationFrame(frame);
+</script>
+</body>
+</html>
