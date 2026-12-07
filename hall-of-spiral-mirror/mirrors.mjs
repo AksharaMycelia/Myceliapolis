@@ -1,0 +1,105 @@
+const ROOT='/hall-of-spiral-mirror/';
+const HOUR=3600000;
+const firstSlot='2026-12-07T13:00:00.000Z';
+const first=Date.parse(firstSlot), firstMonth=firstSlot.slice(0,7);
+const dateTime=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bangkok',dateStyle:'medium',timeStyle:'short'});
+const names=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
+const el=id=>document.getElementById(id);
+const journal=new Map(), mirrorNodes=new Map(), poemNodes=new Map();
+const month=d=>new Date(d).toISOString().slice(0,7);
+const prior=value=>{const [y,m]=value.split('-').map(Number);return month(Date.UTC(y,m-2,1));};
+const key=s=>s.slice(0,13).replace('T','-');
+const timestamp=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));
+let oldest=month(Date.now()), busy=false;
+function node(tag,text,css){const p=document.createElement(tag);if(text!=null)p.textContent=text;if(css)p.className=css;return p;}
+const time=v=>{const t=node('time',dateTime.format(new Date(v)));t.dateTime=v;return t;};
+const lang=l=>{try{return names.of(l)}catch{return l}};
+function valid(row,m){
+ return row&&typeof row.slot==='string'&&row.slot.slice(0,7)===m&&/^\d{4}-\d\d-\d\dT\d\d:00:00\.000Z$/.test(row.slot)&&timestamp(row.slot)&&['speaking','failed','complete'].includes(row.status)&&
+ (row.status!=='complete'||(typeof row.line==='string'&&typeof row.translation==='string'&&typeof row.lang==='string'&&Array.isArray(row.voices)&&row.voices.length===2&&row.voices.every(x=>typeof x==='string')));
+}
+async function getJSON(path,live=false){
+ const r=await fetch(ROOT+path+(live?'?v='+Math.floor(Date.now()/45000):''),{cache:live?'no-store':'default'});
+ if(r.status===404&&live)return [];
+ if(!r.ok)throw Error();
+ return r.json();
+}
+async function loadMonth(m){
+ const rows=await getJSON('index/'+m+'.json',true);
+ if(!Array.isArray(rows)||rows.some(r=>!valid(r,m)))throw Error();
+ for(const r of rows)journal.set(r.slot,r);
+}
+function renderPoem(){
+ const list=el('poem'), seq=[...journal.values()].filter(row=>row.status==='complete').sort((a,b)=>a.slot.localeCompare(b.slot));
+ for(const r of seq){
+   if(poemNodes.has(r.slot))continue;
+   const li=node('li'), meta=node('p',null,'stamp'), l=node('p',r.line,'line'), tr=node('p',r.translation,'gloss');
+   li.id='line-'+key(r.slot);meta.append(time(r.slot),document.createTextNode(' · '+lang(r.lang)));l.lang=r.lang;l.dir='auto';tr.lang='en';
+   li.append(meta,l,tr);const after=seq.find(x=>x.slot>r.slot&&poemNodes.has(x.slot));list.insertBefore(li,after?poemNodes.get(after.slot):null);poemNodes.set(r.slot,li);
+ }
+ const latest=el('latest');latest.hidden=!seq.length;if(seq.length)latest.href='#line-'+key(seq.at(-1).slot);
+}
+function renderMirrors(){
+ const wrap=el('mirrors'), begin=Math.max(first,Date.parse(oldest+'-01T00:00:00Z')), last=Math.floor(Date.now()/HOUR)*HOUR;
+ for(let t=last;t>=begin;t-=HOUR){
+   const slot=new Date(t).toISOString(), r=journal.get(slot), state=r?.status??(t===last?'speaking':'empty');
+   if(mirrorNodes.get(slot)?.state===state)continue;
+   const id='mirror-'+key(slot), li=node('li'), summary=node('summary');
+   li.id=id;
+   const icon=node('span','◉','mirror-icon');icon.setAttribute('aria-hidden','true');
+   if(state==='complete'){
+     summary.append(icon,time(r.summonedAt&&timestamp(r.summonedAt)?r.summonedAt:slot));
+     const d=node('details'), who=node('p',r.voices.join(' / '),'voice'), transcript=node('div');
+     d.append(summary,who,transcript);li.append(d);
+     let opened=false,loading=false;
+     d.addEventListener('toggle',async()=>{
+       if(!d.open||opened||loading)return;loading=true;
+       try{
+         const chamber=await getJSON('chambers/'+key(slot)+'.json');
+         if(chamber.slot!==slot||chamber.status!=='complete'||!Array.isArray(chamber.turns)||chamber.turns.some(x=>typeof x.voice!=='string'||typeof x.text!=='string'))throw Error();
+         for(const turn of chamber.turns){const voice=node('p',turn.voice,'voice'), speech=node('p',turn.text,'turn');speech.dir='auto';transcript.append(voice,speech);}
+         const line=node('p',chamber.line,'line'), tr=node('p',chamber.translation,'gloss');
+         line.lang=chamber.lang;line.dir='auto';tr.lang='en';transcript.append(line,tr);opened=true;
+       }catch{transcript.replaceChildren(node('p','Unavailable','empty'));}
+       finally{loading=false;}
+     });
+   }else{
+     li.append(icon,time(r?.summonedAt&&timestamp(r.summonedAt)?r.summonedAt:slot),node('p',state==='speaking'?'Still speaking':state==='failed'?'Failed':'Empty','empty'));
+   }
+   const old=mirrorNodes.get(slot);
+   if(old)old.node.replaceWith(li);
+   else{
+     const nxt=wrap.querySelector('li[id="'+('mirror-'+key(new Date(t-HOUR).toISOString()))+'"]');
+     if(nxt)wrap.insertBefore(li,nxt);else wrap.append(li);
+   }
+   mirrorNodes.set(slot,{state,node:li});
+ }
+}
+async function refresh(){
+ if(busy)return;busy=true;
+ try{
+   const now=month(Date.now()), back=prior(now);const plan=[back,now].filter(m=>m>=firstMonth);
+   await Promise.all(plan.map(loadMonth));
+   if(plan.length&&plan[0]<oldest)oldest=plan[0];
+   el('status').textContent='';
+ }catch{el('status').textContent='Unavailable';}
+ finally{renderPoem();renderMirrors();el('older').hidden=oldest<=firstMonth;busy=false;}
+}
+el('older').addEventListener('click',async()=>{
+ if(busy||oldest<=firstMonth)return;busy=true;el('older').disabled=true;
+ try{const back=prior(oldest);await loadMonth(back);oldest=back;renderPoem();renderMirrors();}
+ catch{el('status').textContent='Unavailable';}
+ finally{el('older').hidden=oldest<=firstMonth;el('older').disabled=false;busy=false;}
+});
+for(const door of document.querySelectorAll('[data-source]')){
+ const body=door.querySelector('.source');let read=false,loading=false;
+ door.addEventListener('toggle',async()=>{
+   if(!door.open||read||loading)return;loading=true;
+   try{const r=await fetch(door.dataset.source);if(!r.ok)throw Error();body.textContent=await r.text();read=true;}
+   catch{body.textContent='Unavailable';}
+   finally{loading=false;}
+ });
+}
+refresh();
+setInterval(()=>{if(!document.hidden)refresh();},45000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
