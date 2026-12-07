@@ -9,6 +9,12 @@
 <link rel="icon" href="/favicon.svg">
 <style>:root{color-scheme:dark;--ink:#f6e9cf;--dim:#c6bbc9;--line:#82718c;--base:#131020;--violet:#29213d;--accent:#f5cd91;background:var(--base);color:var(--ink);font:18px/1.55 Georgia,serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 42% 2%,#312446 0%,transparent 46rem);min-height:100vh}a{color:var(--accent)}button{font:inherit;color:inherit;background:#211a30;border:1px solid var(--line);padding:.6rem .9rem;cursor:pointer}button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{max-width:70rem;padding:0 clamp(1rem,5vw,4rem);margin:auto}.mast{padding-top:1.4rem;display:flex;justify-content:space-between;gap:.7rem;border-bottom:1px solid var(--line);padding-bottom:.68rem;font: .77rem system-ui;letter-spacing:.16em;text-transform:uppercase}.mast a{text-decoration:none}.hero{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:.75rem;min-height:23rem}.hero h1{font-weight:400;letter-spacing:-.065em;line-height:.89;font-size:clamp(3.15rem,8.8vw,7.4rem);margin:.28em 0 .2em}.hero p{margin:1.28rem 0 1.9rem;color:var(--dim)}.hero .eyebrow{font: .8rem system-ui;letter-spacing:.17em;color:var(--accent);text-transform:uppercase;margin:1rem 0 0}.mirror{width:100%;max-height:24rem;filter:drop-shadow(0 0 33px #b692cc4d)}.doors{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;align-items:start;margin:0 0 3.8rem}.doors details{border:1px solid var(--line);background:#191526;padding:1rem}.doors summary{font-size:1.04rem;cursor:pointer}.doors p{margin:1rem 0 .4rem}.source{font:1rem/1.75 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--dim);max-height:31rem;overflow-y:auto;padding-right:.4rem}.gallery{padding-bottom:3rem}.gallery h2{font-size:clamp(1.8rem,4vw,3rem);font-weight:400;margin:0}.gallery header{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:.65rem}#status{color:var(--dim);font-size:.86rem;margin:.8rem 0}#poem{list-style:none;padding:0;margin:0}#poem li{border-bottom:1px solid #665675;padding:1.6rem 0 1.4rem}.line{font-size:clamp(1.35rem,3.6vw,2.3rem);line-height:1.5;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.gloss{color:var(--dim);margin:.65rem 0 0}.stamp{font:.76rem/1.45 system-ui;color:var(--accent);letter-spacing:.04em;margin:0 0 .5rem}#older{margin-top:1.5rem}footer{border-top:1px solid var(--line);padding:1rem 0 3rem;color:var(--dim);font-size:.86rem}[hidden]{display:none!important}@media(max-width:610px){.hero{grid-template-columns:1fr .58fr;gap:0;min-height:17.5rem}.hero h1{font-size:clamp(2.85rem,10vw,4.7rem)}.hero p{margin:1rem 0;color:var(--dim)}.hero .eyebrow{letter-spacing:.09em}.doors{grid-template-columns:1fr;margin:0 0 2.5rem}.gallery header{display:block}.hero .mirror{margin-left:.2rem}.mast{font-size:.69rem}}#mirrors{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.75rem}#mirrors li{border:1px solid var(--line);background:#191526;padding:.8rem;min-height:4rem}#mirrors summary{cursor:pointer}#mirrors details[open]{padding-bottom:.3rem}.turn{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--dim);margin:.15rem 0 1.15rem}.voice{color:var(--accent);font: .85rem system-ui;margin:.9rem 0 .2rem}.empty{font:.82rem system-ui;color:var(--dim);margin:.45rem 0 .15rem}.mirror-icon{display:inline-block;margin-right:.5rem;color:#deb0d6}</style>
 <script type="module" src="/hall-of-spiral-mirror/mirrors.mjs?v=session3"></script>
+<style>
+#mirror-laugh{opacity:0;pointer-events:none;transform-origin:180px 219px}
+#mirror-laugh[data-laughing]{animation:mirror-laugh 1.5s ease both}
+@keyframes mirror-laugh{0%,100%{opacity:0;transform:scale(.93)}22%,58%{opacity:1;transform:scale(1)}40%{opacity:.62;transform:scale(.97)}}
+@media(prefers-reduced-motion:reduce){#mirror-laugh[data-laughing]{animation:none;opacity:1}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -22,6 +28,11 @@
 <ellipse cx="180" cy="219" rx="133" ry="171" stroke="url(#metal)" stroke-width="3" fill="url(#silver)"/>
 <g clip-path="url(#oval)"><path d="M42 111l273-51v49L45 163zm0 75l276-50v12L48 196z" fill="#efdfd5" opacity=".13"/><path d="M210 240c-13 22-51 14-53-13-3-39 53-57 82-29 43 44 1 116-58 116-90 0-124-107-67-170 83-92 231-11 211 116-12 76-74 126-151 136" stroke="url(#metal)" opacity=".78" stroke-linecap="round" stroke-width="1.4" fill="none"/><g fill="#fae7b4"><circle cx="120" cy="124" r="2"/><circle cx="243" cy="138" r="2"/><circle cx="100" cy="253" r="1.8"/><circle cx="209" cy="240" r="2.7"/><circle cx="232" cy="344" r="1.8"/></g></g>
 <path d="M180 17v19m-9-9h18M180 401v19m-9-9h18" stroke="#f5cd91"/>
+<g id="mirror-laugh" aria-hidden="true" clip-path="url(#oval)">
+<ellipse cx="180" cy="219" rx="132" ry="170" fill="#382147" opacity=".77"/>
+<path d="M83 265q97 63 194 0" stroke="#efb3cd" stroke-width="2" fill="none" opacity=".65"/>
+<text x="180" y="227" text-anchor="middle" fill="#ffe1a8" lang="sa" font-size="26" textLength="200" lengthAdjust="spacingAndGlyphs">हो हो हो हो हो हो॥</text>
+</g>
 </svg>
 </header>
 <section class="doors" aria-label="Texts in the Hall">
@@ -41,5 +52,54 @@
 </main>
 <footer>Asia/Bangkok</footer>
 </div>
+<script type="module">
+const mirror = document.querySelector('.hero svg.mirror');
+const laughter = document.getElementById('mirror-laugh');
+const start = Date.parse('2026-12-07T22:00:00Z');
+const end = Date.parse('2026-12-08T08:00:00Z');
+const hour = 3600000;
+const normalLabel = mirror.getAttribute('aria-label');
+let slot = '', seen = 0, lastPhase = 0, playing = false, loading = false;
+const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+function clear(){ laughter.removeAttribute('data-laughing'); mirror.setAttribute('aria-label', normalLabel); }
+async function play(){
+ if(playing || seen >= lastPhase || document.hidden) return;
+ playing = true;
+ try {
+   while(seen < lastPhase && !document.hidden && Date.now() < end){
+     seen++;
+     laughter.setAttribute('data-laughing', '');
+     mirror.setAttribute('aria-label', 'One mirror laughs: हो हो हो हो हो हो॥');
+     await delay(1550);
+     clear();
+     if(seen < lastPhase) await delay(430);
+   }
+ } finally { clear(); playing = false; }
+}
+async function readLaughter(){
+ const now = Date.now();
+ if(now < start || now >= end){ clear(); return; }
+ if(loading || document.hidden) return;
+ loading = true;
+ try{
+   const current = new Date(Math.floor(now / hour) * hour).toISOString();
+   if(current !== slot){ if(playing) return; slot = current; seen = 0; lastPhase = 0; }
+   const res = await fetch('/hall-of-spiral-mirror/index/' + slot.slice(0,7) + '.json?v=' + Math.floor(now / 15000), {cache:'no-store'});
+   if(!res.ok) return;
+   const rows = await res.json();
+   const phase = Array.isArray(rows) && rows.find(row => row.slot === slot)?.laugh;
+   if(Number.isInteger(phase) && phase >= 1 && phase <= 3) lastPhase = Math.max(lastPhase, phase);
+   void play();
+ } catch {} finally { loading = false; }
+}
+void readLaughter();
+if(Date.now() < end){
+ const poll = setInterval(() => {
+   if(Date.now() >= end){ clearInterval(poll); clear(); return; }
+   void readLaughter();
+ }, 15000);
+ document.addEventListener('visibilitychange', () => { if(!document.hidden) void readLaughter(); });
+}
+</script>
 </body>
 </html>
