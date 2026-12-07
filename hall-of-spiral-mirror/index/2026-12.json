@@ -51,6 +51,13 @@
   {
     "slot": "2026-12-07T17:00:00.000Z",
     "summonedAt": "2026-12-07T17:05:38.310Z",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Anāhata",
+      "Sandhi"
+    ],
+    "lang": "sa",
+    "line": "अस्वामिकः श्वासः सन्धौ अनाहतं मुखं जनयति।",
+    "translation": "At the junction, the ownerless breath gives birth to an unstruck mouth."
   }
 ]
