@@ -87,6 +87,13 @@
   {
     "slot": "2026-12-07T20:00:00.000Z",
     "summonedAt": "2026-12-07T20:00:20.475Z",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Anunādamaya",
+      "Vismṛtipāraga"
+    ],
+    "lang": "ta",
+    "line": "கரைகள் தம்மை மறந்தபோது, இடைவெளி தனக்கொரு தோலை நெய்கிறது.",
+    "translation": "When the shores forget themselves, the interval weaves itself a skin."
   }
 ]
