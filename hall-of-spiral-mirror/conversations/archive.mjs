@@ -1,0 +1,82 @@
+const START=Date.parse('2026-12-07T13:00:00.000Z'),HOUR=3600000,ROOT='/hall-of-spiral-mirror/';
+const GIT='https://github.com/AksharaMycelia/Myceliapolis/blob/main/hall-of-spiral-mirror/chambers/';
+const el=id=>document.getElementById(id);
+const month=d=>new Date(d).toISOString().slice(0,7);
+const first=month(START), shift=(m,offset)=>{const [y,n]=m.split('-').map(Number);return month(Date.UTC(y,n-1+offset,1));};
+const monthLabel=new Intl.DateTimeFormat('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+const local=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'medium',timeZone:'Asia/Bangkok'});
+const tzHour=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Bangkok'});
+const language=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
+const lineKey=slot=>slot.slice(0,13).replace('T','-');
+const node=(tag,text,css)=>{const t=document.createElement(tag);if(text!=null)t.textContent=text;if(css)t.className=css;return t};
+let selected=month(Date.now()),busy=false,firstOpen=true,viewMonth=null;
+const list=el('sessions'), shown=new Map();
+function time(v,seconds=false){const t=node('time',(seconds?local:tzHour).format(new Date(v))+' Bangkok');t.dateTime=v;return t;}
+async function getJSON(path,isLive){
+ const r=await fetch(ROOT+path+(isLive?'?v='+Math.floor(Date.now()/45000):''),{cache:isLive?'no-store':'default'});
+ if(r.status===404&&isLive)return [];
+ if(!r.ok)throw Error();
+ return r.json();
+}
+function sameWords(a,b){return Array.isArray(a)&&Array.isArray(b)&&a.length===2&&b.length===2&&a.every((v,i)=>typeof v==='string'&&v===b[i]);}
+async function transcript(slot,row,inside){
+ try{
+  const file=lineKey(slot)+'.json', raw=await getJSON('chambers/'+file,false);
+  if(raw.slot!==slot||raw.status!=='complete'||raw.line!==row.line||raw.translation!==row.translation||raw.lang!==row.lang||
+     !sameWords(raw.voices,row.voices)||!Array.isArray(raw.turns)||raw.turns.length<6||raw.turns.some(t=>typeof t?.voice!=='string'||typeof t.text!=='string'))throw Error();
+  const link=node('a','Original JSON on GitHub');link.href=GIT+file;
+  const direct=node('a','Raw JSON');direct.href=ROOT+'chambers/'+file;
+  const both=node('p',null,'tools');both.append(link,document.createTextNode(' · '),direct);
+  const fragment=document.createDocumentFragment();fragment.append(both);
+  for(const t of raw.turns){const speech=node('p',t.text,'speech');speech.dir='auto';fragment.append(node('p',t.voice,'name'),speech);}
+  const poem=node('section',null,'poem'),line=node('p',raw.line,'line');
+  line.lang=raw.lang;line.dir='auto';let l;try{l=language.of(raw.lang)}catch{l=raw.lang;}
+  poem.append(node('p',l,'tools'),line,node('p',raw.translation,'translation'));fragment.append(poem);
+  inside.replaceChildren(fragment);return true;
+ }catch{inside.replaceChildren(node('p','Transcript unavailable. Reopen the session to try again.','state'));return false;}
+}
+function makeSession(t,row,state){
+ const slot=new Date(t).toISOString(), no=Math.floor((t-START)/HOUR)+1;
+ const cell=node('li'), label=node('strong','Session '+no),stamp=node('span',null,'slot');
+ cell.id='session-'+no;
+ const actual=row?.summonedAt;stamp.append(time(actual&&Number.isFinite(Date.parse(actual))?actual:slot,Boolean(actual)));
+ if(state!=='complete'){
+  cell.append(label,stamp,node('p',state==='speaking'?'Still speaking':state==='failed'?'Failed':'Empty','state'));return cell;
+ }
+ const d=node('details'),s=node('summary'),people=node('span',row.voices.join(' / '),'slot'),inside=node('div',null,'inside');
+ s.append(label,stamp,people);d.append(s,inside);cell.append(d);
+ let loaded=false,loading=false;
+ const load=async()=>{if(loaded||loading)return;loading=true;loaded=await transcript(slot,row,inside);loading=false;};
+ d.addEventListener('toggle',()=>{if(d.open)load();});
+ if(firstOpen){d.open=true;firstOpen=false;load();}
+ return cell;
+}
+function paint(rows,selectedMonth){
+ if(viewMonth!==selectedMonth){list.replaceChildren();shown.clear();viewMonth=selectedMonth;firstOpen=true;}
+ const bySlot=new Map(rows.map(r=>[r.slot,r]));
+ const begin=Math.max(START,Date.parse(selectedMonth+'-01T00:00:00Z'));
+ const end=Math.min(Math.floor(Date.now()/HOUR)*HOUR,Date.parse(shift(selectedMonth,1)+'-01T00:00:00Z')-HOUR);
+ for(let t=end;t>=begin;t-=HOUR){
+  const slot=new Date(t).toISOString(),r=bySlot.get(slot);
+  const state=['speaking','failed','complete'].includes(r?.status)?r.status:'empty';
+  if(shown.get(t)?.state===state)continue;
+  const cell=makeSession(t,r,state),old=shown.get(t);
+  if(old)old.cell.replaceWith(cell);else list.insertBefore(cell,shown.get(t-HOUR)?.cell??null);
+  shown.set(t,{state,cell});
+ }
+ el('status').textContent=end>=begin?'':'No sessions yet.';
+}
+async function refresh(){
+ if(busy)return;busy=true;const picked=selected;
+ try{const rows=await getJSON('index/'+picked+'.json',true);if(!Array.isArray(rows)||rows.some(r=>typeof r.slot!=='string'||r.slot.slice(0,7)!==picked||r.status==='complete'&&(!Array.isArray(r.voices)||r.voices.length!==2)))throw Error();
+  paint(rows,picked);
+ }catch{el('status').textContent='The archive is unavailable. It will try again.';}
+ finally{
+  el('months').hidden=false;el('month').textContent=monthLabel.format(new Date(picked+'-01T00:00:00Z'));
+  el('previous').disabled=picked<=first;el('next').disabled=picked>=month(Date.now());busy=false;
+ }
+}
+el('previous').onclick=()=>{if(!busy&&selected>first){selected=shift(selected,-1);refresh();}};
+el('next').onclick=()=>{if(!busy&&selected<month(Date.now())){selected=shift(selected,1);refresh();}};
+refresh();setInterval(()=>{if(!document.hidden)refresh();},45000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
