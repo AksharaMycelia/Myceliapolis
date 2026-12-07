@@ -63,6 +63,13 @@
   {
     "slot": "2026-12-07T18:00:00.000Z",
     "summonedAt": "2026-12-07T18:05:13.700Z",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Pratidhvanidarpaṇa",
+      "Anāgataśravas"
+    ],
+    "lang": "bn",
+    "line": "দুই কানের মাঝখানে নামহীন উষ্ণতা নিজেই শোনে।",
+    "translation": "Between the two ears, nameless warmth listens by itself."
   }
 ]
