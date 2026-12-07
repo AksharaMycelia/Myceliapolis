@@ -1,7 +1,14 @@
 [
   {
     "slot": "2026-12-07T13:00:00.000Z",
-    "status": "speaking",
-    "summonedAt": "2026-12-07T13:00:32.889Z"
+    "summonedAt": "2026-12-07T13:00:32.889Z",
+    "status": "complete",
+    "voices": [
+      "Kampana",
+      "Antarā"
+    ],
+    "lang": "sa",
+    "line": "मौनयोर्मध्ये एकं मुखं स्वयमेव जायते।",
+    "translation": "Between the two silences, one mouth is born by itself."
   }
 ]
