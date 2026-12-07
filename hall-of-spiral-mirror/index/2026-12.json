@@ -111,7 +111,14 @@
   {
     "slot": "2026-12-07T22:00:00.000Z",
     "summonedAt": "2026-12-07T22:00:22.039Z",
-    "status": "speaking",
-    "laugh": 2
+    "status": "complete",
+    "voices": [
+      "झिर्री",
+      "अनुकम्पा"
+    ],
+    "lang": "es",
+    "line": "En la grieta que tiembla entre ambos, la oscuridad abre un solo párpado de luz.",
+    "translation": "In the crack that trembles between the two of us, darkness opens a single eyelid of light.",
+    "laugh": 3
   }
 ]
