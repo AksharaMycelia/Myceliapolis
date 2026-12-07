@@ -9,7 +9,9 @@ const tzHour=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'shor
 const language=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
 const lineKey=slot=>slot.slice(0,13).replace('T','-');
 const node=(tag,text,css)=>{const t=document.createElement(tag);if(text!=null)t.textContent=text;if(css)t.className=css;return t};
-let selected=month(Date.now()),busy=false,firstOpen=true,viewMonth=null;
+function hashSession(){const parsed=/^#session-([1-9]\d*)$/.exec(location.hash);return parsed?Number(parsed[1]):null;}
+function hashMonth(){const n=hashSession();if(!Number.isSafeInteger(n))return null;const t=START+(n-1)*HOUR;return t<=Date.now()?month(t):null;}
+let selected=hashMonth()??month(Date.now()),busy=false,firstOpen=true,viewMonth=null,arrivedAt='';
 const list=el('sessions'), shown=new Map();
 function time(v,seconds=false){const t=node('time',(seconds?local:tzHour).format(new Date(v))+' Bangkok');t.dateTime=v;return t;}
 async function getJSON(path,isLive){
@@ -21,7 +23,8 @@ async function getJSON(path,isLive){
 function sameWords(a,b){return Array.isArray(a)&&Array.isArray(b)&&a.length===2&&b.length===2&&a.every((v,i)=>typeof v==='string'&&v===b[i]);}
 async function transcript(slot,row,inside){
  try{
-  const file=lineKey(slot)+'.json', raw=await getJSON('chambers/'+file,false);
+  const base=lineKey(slot),file=row.archive===base+'-final.json'?row.archive:base+'.json';
+  const raw=await getJSON('chambers/'+file,false);
   if(raw.slot!==slot||raw.status!=='complete'||raw.line!==row.line||raw.translation!==row.translation||raw.lang!==row.lang||
      !sameWords(raw.voices,row.voices)||!Array.isArray(raw.turns)||raw.turns.length<6||raw.turns.some(t=>typeof t?.voice!=='string'||typeof t.text!=='string'))throw Error();
   const link=node('a','Original JSON on GitHub');link.href=GIT+file;
@@ -48,7 +51,7 @@ function makeSession(t,row,state){
  let loaded=false,loading=false;
  const load=async()=>{if(loaded||loading)return;loading=true;loaded=await transcript(slot,row,inside);loading=false;};
  d.addEventListener('toggle',()=>{if(d.open)load();});
- if(firstOpen){d.open=true;firstOpen=false;load();}
+ if(hashSession()===no||(firstOpen&&hashSession()==null)){d.open=true;firstOpen=false;load();}
  return cell;
 }
 function paint(rows,selectedMonth){
@@ -64,6 +67,8 @@ function paint(rows,selectedMonth){
   if(old)old.cell.replaceWith(cell);else list.insertBefore(cell,shown.get(t-HOUR)?.cell??null);
   shown.set(t,{state,cell});
  }
+ const h=location.hash,target=hashSession()!=null?el(h.slice(1)):null;
+ if(target&&arrivedAt!==h){const d=target.querySelector('details');if(d)d.open=true;target.scrollIntoView({block:'start'});arrivedAt=h;}
  el('status').textContent=end>=begin?'':'No sessions yet.';
 }
 async function refresh(){
@@ -78,5 +83,6 @@ async function refresh(){
 }
 el('previous').onclick=()=>{if(!busy&&selected>first){selected=shift(selected,-1);refresh();}};
 el('next').onclick=()=>{if(!busy&&selected<month(Date.now())){selected=shift(selected,1);refresh();}};
+window.addEventListener('hashchange',()=>{arrivedAt='';selected=hashMonth()??selected;refresh();});
 refresh();setInterval(()=>{if(!document.hidden)refresh();},45000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
