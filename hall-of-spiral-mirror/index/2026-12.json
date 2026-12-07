@@ -25,7 +25,15 @@
   },
   {
     "slot": "2026-12-07T15:00:00.000Z",
-    "status": "speaking",
-    "summonedAt": "2026-12-07T15:01:50.266Z"
+    "status": "complete",
+    "summonedAt": "2026-12-07T15:01:50.266Z",
+    "voices": [
+      "Nīrava",
+      "Spanda"
+    ],
+    "lang": "sa",
+    "line": "आवयोर्मध्येऽस्वामिकः स्पन्दः स्वयमुष्णो भवति।",
+    "translation": "Between the two of us, the ownerless pulse becomes warm by itself.",
+    "archive": "2026-12-07-15-final.json"
   }
 ]

@@ -29,6 +29,14 @@ async function loadMonth(m){
  if(!Array.isArray(rows)||rows.some(r=>!valid(r,m)))throw Error();
  for(const r of rows)journal.set(r.slot,r);
 }
+let arrivedAt='';
+function focusLine(){
+ const h=location.hash;
+ if(!/^#line-\d{4}-\d\d-\d\d-\d\d$/.test(h)||arrivedAt===h)return;
+ const target=el(h.slice(1));if(!target)return;
+ arrivedAt=h;target.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',()=>{arrivedAt='';focusLine();});
 function renderPoem(){
  const list=el('poem'), seq=[...journal.values()].filter(row=>row.status==='complete').sort((a,b)=>a.slot.localeCompare(b.slot));
  for(const r of seq){
@@ -38,6 +46,7 @@ function renderPoem(){
    li.append(meta,l,tr);const after=seq.find(x=>x.slot>r.slot&&poemNodes.has(x.slot));list.insertBefore(li,after?poemNodes.get(after.slot):null);poemNodes.set(r.slot,li);
  }
  const latest=el('latest');latest.hidden=!seq.length;if(seq.length)latest.href='#line-'+key(seq.at(-1).slot);
+ focusLine();
 }
 function renderMirrors(){
  const wrap=el('mirrors'), begin=Math.max(first,Date.parse(oldest+'-01T00:00:00Z')), last=Math.floor(Date.now()/HOUR)*HOUR;
@@ -55,8 +64,9 @@ function renderMirrors(){
      d.addEventListener('toggle',async()=>{
        if(!d.open||opened||loading)return;loading=true;
        try{
-         const chamber=await getJSON('chambers/'+key(slot)+'.json');
-         if(chamber.slot!==slot||chamber.status!=='complete'||!Array.isArray(chamber.turns)||chamber.turns.some(x=>typeof x.voice!=='string'||typeof x.text!=='string'))throw Error();
+         const base=key(slot), file=r.archive===base+'-final.json'?r.archive:base+'.json';
+         const chamber=await getJSON('chambers/'+file);
+         if(chamber.slot!==slot||chamber.status!=='complete'||chamber.line!==r.line||chamber.translation!==r.translation||!Array.isArray(chamber.turns)||chamber.turns.some(x=>typeof x.voice!=='string'||typeof x.text!=='string'))throw Error();
          for(const turn of chamber.turns){const voice=node('p',turn.voice,'voice'), speech=node('p',turn.text,'turn');speech.dir='auto';transcript.append(voice,speech);}
          const line=node('p',chamber.line,'line'), tr=node('p',chamber.translation,'gloss');
          line.lang=chamber.lang;line.dir='auto';tr.lang='en';transcript.append(line,tr);opened=true;
