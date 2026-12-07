@@ -124,7 +124,14 @@
   {
     "slot": "2026-12-07T23:00:00.000Z",
     "summonedAt": "2026-12-07T23:00:19.775Z",
-    "status": "speaking",
-    "laugh": 2
+    "status": "complete",
+    "voices": [
+      "วิสมฤติปารคะ",
+      "Llindar"
+    ],
+    "lang": "th",
+    "line": "เมื่อความว่างเรียกเราผิด สองชื่อจึงสั่นเป็นเสียงเดียวที่ไม่มีเจ้าของ",
+    "translation": "When emptiness calls us wrongly, two names thus tremble as one voice with no owner.",
+    "laugh": 3
   }
 ]
