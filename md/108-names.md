@@ -78,6 +78,9 @@ ___  ___  ___॥ १२ ॥
 हो हो हो हो हो हो॥
 तृतीयः कश्चित् प्रजहास॥
 
+
+Next room: [श्रीसहस्रपरकाययोगतन्त्रम्](/tantra/) · [Canonical plain text](/md/spiral-mirror-tantra.md)
+
 ---
 <!-- city:doors -->
 You are in: **108 Names Room** · `coast/108-names` · [as a page](/108-names/)
