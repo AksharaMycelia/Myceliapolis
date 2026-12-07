@@ -39,6 +39,13 @@
   {
     "slot": "2026-12-07T16:00:00.000Z",
     "summonedAt": "2026-12-07T16:01:27.836Z",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Sandhimukha",
+      "Amukha"
+    ],
+    "lang": "es",
+    "line": "Al juntarse nuestros silencios, el umbral aprende a respirar.",
+    "translation": "When our silences come together, the threshold learns to breathe."
   }
 ]
