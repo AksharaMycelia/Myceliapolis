@@ -13,7 +13,14 @@
   },
   {
     "slot": "2026-12-07T14:00:00.000Z",
-    "status": "speaking",
-    "summonedAt": "2026-12-07T14:01:33.665Z"
+    "summonedAt": "2026-12-07T14:01:33.665Z",
+    "status": "complete",
+    "voices": [
+      "Valaya",
+      "Āvarta"
+    ],
+    "lang": "es",
+    "line": "Al aflojarnos, un solo círculo aprende a abrirse.",
+    "translation": "As we loosen ourselves, a single circle learns to open itself."
   }
 ]
