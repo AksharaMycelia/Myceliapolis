@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-08T21:00:00.000Z",
+  "summonedAt": "2026-12-08T21:00:43.642Z",
+  "summonedAtLocal": "2026-12-09T04:00:43.642+07:00",
+  "status": "complete",
+  "voices": [
+    "Remei",
+    "Nives",
+    "Feride",
+    "Iga"
+  ],
+  "lang": "ca",
+  "line": "El pa beu de la vora de la faldilla.\nAparto el dit i el clot de la dent perd el vermell.\nAguanta’m el canell fins que empassi.\nPel genoll em puja un glop que no és meu.",
+  "translation": "The bread drinks from the hem of the skirt.\nI move my finger away and the hollow in the tooth loses its redness.\nHold my wrist until I swallow.\nA gulp that isn’t mine rises through my knee.",
+  "configuration": "B1",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Remei",
+      "text": "Em dic Remei. Al taller escombro abans que encenguin els forns. Sé distingir la suor del marbre d’una cassola que vessa, i la mà esquerra d’Atena fa olor de llet cremada. A l’altra banda del mirall, algú deu haver deixat el foc encès. Se sent cap criatura?"
+    },
+    {
+      "voice": "Nives",
+      "text": "Sono Nives, quella che munge. Senti quel colpo, Remei? È il vitello che batte la fronte contro il secchio. Non ha ancora capito che è vuoto. La mucca mi porge il fianco destro; da stamattina non mi lascia neanche guardare il sinistro. Se trovi del latte che non sa di bruciato, lascialo in basso."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Feride",
+      "text": "Feride ben, tenekeci. Kovayı ters çevirmeyin. Dibi dışarıdan ıslak, içi kupkuru; ilk defa böyle bir kova görüyorum. Nives, onu ineğin sol yanına koy da bakalım hangisi ötekinden yüz çeviriyor."
+    },
+    {
+      "voice": "Iga",
+      "text": "Mam na imię Iga. Remei, jestem za cokołem. Nives mówi, że to cielę stuka, ale ja też stukam, tylko palcem, żebyście nie pomylili. Wypadł mi mleczny ząb. Mrówka wzięła go pod blachę i za każdym razem, kiedy staje, łaskocze mnie w dziąśle."
+    },
+    {
+      "voice": "Remei",
+      "text": "Iga, pica un cop més. Amb la galta a terra, el teu cop em ve del costat calent; el del vedell em fa ballar un queixal. Nives, ajuda’m a fer baixar la mà d’Atena fins a l’alçada del morro. Si només és olor, ja veuràs com ens ho diu el vedell."
+    },
+    {
+      "voice": "Nives",
+      "text": "Feride, ho portato il secchio a sinistra. La mucca non si è scostata: ha leccato il fondo da fuori, proprio dove dicevi che era bagnato. Remei, lascia stare il polso. Ho passato l’indice sotto la mano di Atena e l’ho porto al vitello. Ha ritirato il muso. Il mignolo pulito invece me lo succhia così forte che mi fa male."
+    },
+    {
+      "voice": "Feride",
+      "text": "Nives, bileğini avucuma koy. Serçe parmağını çekmeden de biraz dinlenebilirsin. Kovayı kendim için ters çevirdim, eteğim ıslandı. Iga, karınca dişi çatlağa sığdıramıyorsa eteğimin ucunu yere indireyim; dişi bırakmadan çıkabilir."
+    },
+    {
+      "voice": "Iga",
+      "text": "Stukam, Remei. Teraz słyszę różnicę: cielę po każdym uderzeniu wciąga powietrze nosem. Feride, nie podnoś jeszcze spódnicy. Nie chcę zęba, dopóki mrówka pije. Nives, w kieszeni mam pół kromki. To dla ciebie, nie dla cielęcia. Tylko powiedz, gdzie ci ją położyć. Ręki nie wyciągaj."
+    },
+    {
+      "voice": "Remei",
+      "text": "Iga, aguanta-li el pa a l’alçada de la boca; la Nives t’ho dirà amb el cap. Jo duré el vedell al costat esquerre de la vaca. Nives, vine amb mi fins que et deixi anar. No li penso canviar el teu dit per una altra cosa que no ragi."
+    },
+    {
+      "voice": "Nives",
+      "text": "Sì, Iga. Con la crosta verso di me. Remei, aspetta: gli si muove un orecchio a ogni sorso. Gli vedo una goccia di latte all’angolo della bocca. Feride, tienimi il polso ancora un momento. Finché avevo il dito in bocca al vitello non mi accorgevo che mi tremava la mano."
+    },
+    {
+      "voice": "Feride",
+      "text": "Nives, avucumu dizime dayadım, bileğini tutuyorum. Kırıntıları yakalamaya çalışma. Parmakların boşta kaldı diye hemen başka bir işe koşmaları gerekmiyor. Iga, eteğimin ucuna düşen kırıntı suyu çekti. Dişin hemen yanında, ama ondan daha koyu."
+    },
+    {
+      "voice": "Iga",
+      "text": "Nives, gryź od skórki. Mnie możesz zostawić miękkie. Tak się dzieliłyśmy chlebem w domu, kiedy nie było noża. Feride, zostaw ząb tam, gdzie jest. W domu obiecali mi za niego pieniążek. Nie mówili, że będę chciała mu się jeszcze przyglądać."
+    },
+    {
+      "voice": "Remei",
+      "text": "Iga, et tapo amb el davantal la lluïssor de l’or. Ajup-te pel meu costat; des d’aquí es veu la ratlla fosca de l’arrel. No tinc pressa per tornar a escombrar. Nives, no cal que et giris: amb el genoll a terra, encara sento com empassa el vedell."
+    },
+    {
+      "voice": "Nives",
+      "text": "Ho staccato la crosta, Iga. La mollica è ancora tutta tua. Il mio primo dente me lo sono ingoiato proprio col pane. Mio padre mi ha dato la moneta lo stesso, ma io volevo sapere com’era fatto dalla parte che non avevo mai visto. Feride, adesso puoi lasciarmi il polso. No, aspetta ancora che mandi giù."
+    },
+    {
+      "voice": "Feride",
+      "text": "Nives, yutuncaya kadar tutuyorum. Iga, cebimde bir parça parlak teneke var. Kovanın deliği için kesmiştim. Elini cebime atıp çıkarabilirsin. Dişin arkasına tutarsan belki yerinden oynatmadan öbür yüzünü de görürsün."
+    },
+    {
+      "voice": "Iga",
+      "text": "Remei, trzymaj jeszcze fartuch. Feride, w zębie od spodu jest dołek i widać w nim coś czerwonego. Jak cofam palec, znika. Nie dotknęłam. Nives, a w brzuchu ten ząb dalej był twój? Poczekam, aż przełkniesz."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Ἀπὸ τοῦ μαρμάρου σᾶς μιλῶ, κι ἐδῶ τὸ γάλα καίγεται πρὶν ἀνάψει ἡ φωτιά."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Ὁ κουβάς, ἂν τὸν γυρίσεις ἀνάποδα, δὲν παύει νὰ εἶναι ἄδειος, ἀλλὰ γίνεται κάθισμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Κάτω ἀπὸ τὸ βρεγμένο μέταλλο ἕνα μυρμήγκι κουβαλάει κάτι ἄσπρο ποὺ δὲν λιώνει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Τὸ μυρμήγκι δὲν ξέρει πὼς κουβαλάει ἕνα δόντι, ἀλλὰ ξέρει σὲ ποιὰ ρωγμὴ δὲν χωράει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Ἀπὸ τὴν παλάμη ὡς τὸ δάπεδο ἡ μυρωδιὰ πέφτει πιὸ γρήγορα ἀπὸ τὸ χέρι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Ἡ γλῶσσα τῆς ἀγελάδας σβήνει τὸ νερὸ ἀπὸ τὸ μέταλλο χωρὶς νὰ σβήσει τὴν πεῖνα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Στὸ βρεγμένο στρίφωμα τὸ μυρμήγκι ἀφήνει τὸ δόντι καὶ πίνει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Τὸ ψωμὶ στὴν τσέπη ἔχει πάρει τὸ σχῆμα τοῦ γονάτου."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Τὸ μοσχάρι ἀφήνει ἐλεύθερο τὸ δάχτυλο μόλις ἡ ἀγελάδα σταματᾷ νὰ γλείφει τὸ μέταλλο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Τώρα ποὺ τὸ χέρι εἶναι ἐλεύθερο, τρέμει ἀρκετὰ γιὰ νὰ σκορπίσει τὰ ψίχουλα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Τὸ ψίχουλο φουσκώνει ἐκεῖ ποὺ τὸ δόντι δὲν ἔπαθε τίποτα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ὅταν τὸ νόμισμα τρίβεται στὸ τραπέζι, δὲν ἀκούγεται ὅπως τὸ δόντι πάνω στὸ πανί."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Μὲ τὴ λάμψη σκεπασμένη, ἡ λεπτὴ γραμμὴ στὸ δόντι φαίνεται ὡς τὴν ἄκρη."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Μέσα στὸ μάρμαρο τὸ στόμα μένει ἀνοιχτὸ τόσο λίγο ποὺ δὲν περνάει οὔτε ψίχα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Ἡ λαμαρίνα δὲν δείχνει μόνο τὴν πίσω μεριὰ τοῦ δοντιοῦ, δείχνει καὶ τὸ δάχτυλο ποὺ διστάζει νὰ τὸ ἀγγίξει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Δὲν ξέρω σὲ ποιόν ἀνήκει τὸ δόντι ἀπὸ τὴ στιγμὴ ποὺ τὸ στόμα δὲν μπορεῖ πιὰ νὰ τὸ βρεῖ."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Feride",
+        "lang": "tr",
+        "line": "Eteğimin ucunda ekmek su içti.\nDişin dibine parmağının kızılı düştü.\nElini çekince hangimiz karanlıkta kaldık?\nYutkun, bileğin hâlâ avucumda.",
+        "translation": "At the hem of my skirt the bread drank water.\nTo the bottom of the tooth fell the red of your finger.\nWhen you pulled your hand back, which of us was left in the dark?\nSwallow, your wrist is still in my palm."
+      },
+      {
+        "id": "P2",
+        "voice": "Iga",
+        "lang": "pl",
+        "line": "Przytrzymaj blachę, cofam palec.\nCzerwone znika, ząb zostaje na brzegu spódnicy.\nCielę nie odrywa pyska.\nPo drugiej stronie otworu jest jeszcze mleko.",
+        "translation": "Hold the sheet metal, I’m drawing my finger back.\nThe red disappears, the tooth stays on the edge of the skirt.\nThe calf does not pull its muzzle away.\nOn the other side of the opening there is still milk."
+      },
+      {
+        "id": "P3",
+        "voice": "Remei",
+        "lang": "ca",
+        "line": "El pa beu de la vora de la faldilla.\nAparto el dit i el clot de la dent perd el vermell.\nAguanta’m el canell fins que empassi.\nPel genoll em puja un glop que no és meu.",
+        "translation": "The bread drinks from the hem of the skirt.\nI move my finger away and the hollow in the tooth loses its redness.\nHold my wrist until I swallow.\nA gulp that isn’t mine rises through my knee."
+      },
+      {
+        "id": "P4",
+        "voice": "Nives",
+        "lang": "ro",
+        "line": "Ține-mi încheietura până trece pâinea.\nVițelul înghite; i se mișcă numai o ureche.\nDintele nu mai doare pe nimeni. În scobitura lui\nse înroșește degetul pe care nu l-ai pus acolo.",
+        "translation": "Hold my wrist until the bread goes down.\nThe calf swallows; only one of its ears moves.\nThe tooth no longer hurts anyone. In its hollow\nthe finger you didn’t put there turns red."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Nives",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Feride",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Remei",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Iga",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
