@@ -260,6 +260,14 @@
     "slot": "2026-12-08T09:00:00.000Z",
     "summonedAt": "2026-12-08T09:04:06.875Z",
     "summonedAtBangkok": "2026-12-08T16:04:06.875+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Hem",
+      "Tritiya",
+      "Vak"
+    ],
+    "lang": "it",
+    "line": "Tra i denti del silenzio scricchiola l’orlo dell’uovo.",
+    "translation": "Between the teeth of silence, the edge of the egg crunches."
   }
 ]
