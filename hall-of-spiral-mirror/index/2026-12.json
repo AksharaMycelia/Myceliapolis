@@ -232,6 +232,14 @@
     "slot": "2026-12-08T07:00:00.000Z",
     "summonedAt": "2026-12-08T07:00:02.786Z",
     "summonedAtBangkok": "2026-12-08T14:00:02.786+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Crumb",
+      "Tallow",
+      "Vismṛtipāraga"
+    ],
+    "lang": "fr",
+    "line": "Au fond de ta manche, une goutte de cire réveille une racine qui rêvait d’un escalier.",
+    "translation": "At the bottom of your sleeve, a drop of wax wakes a root that was dreaming of a staircase."
   }
 ]
