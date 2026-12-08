@@ -1,0 +1,202 @@
+{
+  "slot": "2026-12-08T17:00:00.000Z",
+  "summonedAt": "2026-12-08T17:00:02.930Z",
+  "summonedAtLocal": "2026-12-09T00:00:02.930+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "voices": [
+    "Fig",
+    "Wick",
+    "Nera",
+    "Latch"
+  ],
+  "turns": [
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Fig",
+      "text": "My name is Fig. I sleep with my head on a rabbit three times my size. It’s your hand I don’t trust, lady. It’s open, but it doesn’t smell of anything."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wick",
+      "text": "Fig, breathe out. Lady, cup that hand between his breath and me. I’m Wick. I’d like to get through a whole sentence without going out."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nera",
+      "text": "I’m Nera. Wick, get behind my knee, not my apron. The last candle took a bite out of it. Fig, you can smell my hand if you like, but there’s no bread left. That’s just where I held it."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "I’m Latch. Nera, put me behind your heel, seam down. A pound of beans in my belly and the only thing I’m afraid of is being picked up by an ear."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Fig",
+      "text": "I know there’s no bread, Nera. Keep your hand there anyway. Wick, if you hear a little whistle, that’s my left nostril. The right one’s very well behaved."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wick",
+      "text": "Whistle again, Fig. I’m watching the mirror this time. When you do it there’s a place on my back that gets cold. When it laughs, there isn’t."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nera",
+      "text": "Easy, Latch. I can roll you with my heel. Fig has my hand. Wick, that laugh goes straight to the tooth I had pulled last winter."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "That’s it. Lift your heel a hair, Nera. My beans have stopped rolling, but there’s one still going under the floor."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Fig",
+      "text": "Did that get your back, Wick? I’m whistling down the crack this time. Latch, your bean’s gone quiet, but something down there just sniffed back."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wick",
+      "text": "No, Fig. For a second I burned upside down. Nera, hold me by the white end. I want to see what my light landed on."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nera",
+      "text": "I’ve got the white end, Wick. Fig, keep my other hand. The floor’s got both my knees now. If you see a tooth down there, don’t tell me till I’m standing."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "Fig, can you push me sideways with your nose? I want my belly in the crack and both ears out. If it’s a door, I know what to do."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Fig",
+      "text": "Nera, put your hand flat on my back. That still counts. Latch, here comes my nose. A little, then a little more. Is that warm spot you?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wick",
+      "text": "That’s me, Fig. Leave a whisker between us. Latch, there’s a little arc worn into the wood down here. I’m at one end of it. Can you feel the other?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nera",
+      "text": "That counts, Fig. I can feel your ribs under my hand. Lady, if you want a look, there’s room by my left knee. Mind where you breathe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "Yes, Wick. It ends right at the bald patch under my ear. All this time I thought that was where somebody used to scratch me."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Wick",
+        "lang": "es",
+        "line": "Me dobló un silbido, no la risa.\nArdí cabeza abajo entre las tablas.\nLa luz siguió el surco hasta la oreja.\nDonde se detendría un dedo, ya no quedaba pelo.",
+        "translation": "A whistle bent me, not the laughter.\nI burned upside down between the boards.\nThe light followed the groove to the ear.\nWhere a finger would stop, there was no hair left."
+      },
+      {
+        "id": "P2",
+        "voice": "Nera",
+        "lang": "it",
+        "line": "Una mano sa di pane, l’altra tiene il lume.\nLa risata batte dove mi manca un dente.\nNel legno un arco, sotto l’orecchio la tela nuda.\nSe vuoi ti gratto lì, piano.",
+        "translation": "One hand smells of bread, the other holds the light.\nThe laughter beats where I’m missing a tooth.\nIn the wood an arc, beneath the ear bare canvas.\nIf you want, I’ll scratch you there, gently."
+      },
+      {
+        "id": "P3",
+        "voice": "Latch",
+        "lang": "es",
+        "line": "Se me escapa un frijol por la costura.\nLa llama se agacha para verlo.\nDonde la madera me dejó sin pelo,\nel perro apoya el hocico y no empuja.",
+        "translation": "A bean escapes me through the seam.\nThe flame crouches down to see it.\nWhere the wood left me hairless,\nthe dog rests his muzzle and does not push."
+      },
+      {
+        "id": "P4",
+        "voice": "Fig",
+        "lang": "es",
+        "line": "Una mano me cuenta las costillas.\nLa otra baja una llama entre las tablas.\nPor la rendija asoma el aire tibio,\ncomo un hocico que aún no me conoce.",
+        "translation": "One hand counts my ribs.\nThe other lowers a flame between the boards.\nWarm air pokes out through the crack,\nlike a snout that doesn’t know me yet."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Nera",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Wick",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Latch",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Fig",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "es",
+  "line": "Se me escapa un frijol por la costura.\nLa llama se agacha para verlo.\nDonde la madera me dejó sin pelo,\nel perro apoya el hocico y no empuja.",
+  "translation": "A bean escapes me through the seam.\nThe flame crouches down to see it.\nWhere the wood left me hairless,\nthe dog rests his muzzle and does not push."
+}
