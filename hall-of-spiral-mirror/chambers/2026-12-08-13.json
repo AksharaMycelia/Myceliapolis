@@ -1,0 +1,118 @@
+{
+  "slot": "2026-12-08T13:00:00.000Z",
+  "summonedAt": "2026-12-08T13:00:28.553Z",
+  "summonedAtLocal": "2026-12-08T20:00:28.553+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "voices": [
+    "Clove",
+    "Latch",
+    "Wick"
+  ],
+  "turns": [
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clove",
+      "text": "I’m Clove. Whoever stitched me put one ear higher than the other, so I hear a laugh before I hear what it’s laughing at. Mind the brown one in the middle. He’s the only one of us who can get up and leave."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "Call me Latch. I used to have a door. Now I have six reflections and not a decent thumb between them. Clove, if the brown one does leave, I hope he’ll do it slowly. I’d like to hear the hinge."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wick",
+      "text": "I’m Wick. Clove, the brown one’s been breathing on me this whole time. I thought the warm patch was mine. Latch, if he gets up, put whatever you’ve got instead of a thumb between me and the door. I go out in a draft."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clove",
+      "text": "Wick, tuck in under my low ear. The high one can mind the laugh. Latch, put your ear to the quilt. He’s running in his sleep, and one claw keeps catching. It sounds like a very small door somebody’s trying to open without waking the house."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "I know that catch, Clove. When my door swelled in summer, a girl used to lift it with her knee so nobody would hear her come in. Wick, stay under the ear a little longer. I’ve got the stitch on my tongue. He can pull his own foot free now."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wick",
+      "text": "Clove, your low ear smells like rain in a coat pocket. I can stay this small. Latch, lay the stitch down when you’re done. If he wakes, let him find it with his nose."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clove",
+      "text": "I was a coat pocket before I was an ear. There was a bus ticket in me till somebody took it out because I rustled when they held me. Wick, stretch if you want to. I liked having a little noise in there."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "I laid it where the quilt turns back. Funny, I expected it to click. I used to make that little noise every time somebody got home. Clove, if I put my ear against yours, could I hear the bus?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wick",
+      "text": "I stretched, Clove. The stitch throws a shadow longer than the brown one. Latch, if you hear the bus doors, tell me. I want to see if his ears move."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clove",
+      "text": "Put your ear here, Latch. Wick, tell me if either of his ears moves. I’d keep this in French: Sous l’oreille, le fil tire son ombre jusqu’au dernier arrêt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "That little pssht was the doors, Wick. They don’t click at all. Yes, Clove, keep the French exactly: Sous l’oreille, le fil tire son ombre jusqu’au dernier arrêt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wick",
+      "text": "The left one, Clove. Just the tip. Keep the French exactly: Sous l’oreille, le fil tire son ombre jusqu’au dernier arrêt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "lang": "fr",
+  "line": "Sous l’oreille, le fil tire son ombre jusqu’au dernier arrêt.",
+  "translation": "Under the ear, the thread pulls its shadow as far as the last stop."
+}
