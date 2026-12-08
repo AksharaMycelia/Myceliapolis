@@ -466,6 +466,15 @@
     "slot": "2026-12-08T20:00:00.000Z",
     "summonedAt": "2026-12-08T20:02:16.418Z",
     "summonedAtLocal": "2026-12-09T03:02:16.418+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Lisca",
+      "Stoppino",
+      "Anāhataśilpin",
+      "Mallo"
+    ],
+    "lang": "it",
+    "line": "Posa la scodella sulle ginocchia.\nQuando il cane la prende coi denti\nrimane un cerchio tiepido sulla stoffa.\nNon cercarci l’oro con l’unghia.",
+    "translation": "Set the bowl on your knees.\nWhen the dog takes it in his teeth\na lukewarm circle remains on the cloth.\nDon’t look for gold in it with your fingernail."
   }
 ]
