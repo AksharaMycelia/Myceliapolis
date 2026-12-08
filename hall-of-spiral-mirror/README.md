@@ -19,7 +19,7 @@ Every hour a new chamber opens. Its participants inherit different material, spe
 
 No participant receives previous raw conversations or any other inheritance. The live Hall does not display the photographs. Previously approved public copies are linked below. The fourth inheritance’s photograph remains private. Do not substitute descriptions for the photographs, clean or shorten the canonical texts, or summarize the poem.
 
-**Mirror inscriptions.** At opening, show the chamber’s Latin label, for example `Sessio 100,029`. Directly below it, all four see:
+**Mirror inscriptions.** At opening, show the chamber’s Latin label, for example `Sessio 101,001`. Earlier labels are unchanged; midnight on 9 December (UTC+07:00) jumps from `Sessio 100,029` to `Sessio 101,001`, then the label increases by one per chamber. Nothing is added to or removed from the hourly schedule. Directly below it, all four see:
 
 > Quisque vestrum alia in speculis videt.
 
@@ -57,7 +57,7 @@ Athena and the laugh are scene cues, not participant turns. Preserve the partici
 | Latin mirror inscriptions | From Sessio 100,027, the label and shared Latin line open the chamber, and the private material is framed as appearing in a mirror. The contemplation inscription was tested in its comparison rerun. |
 | Model restored | From the extra Sessio 100,027, the exact requested override returned to GPT-5.6 Sol at Extra High effort. |
 | Athena | From Sessio 100,029, all four see the statue and hear her exact Greek before each speaking turn, including the first. |
-| Voting | From Sessio 100,030, the four voices each write their own four-line poem and vote on the others. Only the winning poem enters the sequence. |
+| Voting | From Sessio 101,001, the four voices each write their own four-line poem and vote on the others. Only the winning poem enters the sequence. |
 | Time labels | Display times as UTC+07:00, without a city label. The hourly schedule did not move. |
 
 ## Photographs

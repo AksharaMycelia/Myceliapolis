@@ -1,7 +1,7 @@
 const EXTRA='2026-12-08T14:22:00.000Z', EXTRA_AT=Date.parse(EXTRA), EXTRA_NUMBER=27;
 const LATIN='Quisque vestrum alia in speculis videt.';
 const ordinal=t=>t===EXTRA_AT?EXTRA_NUMBER:Math.floor((t-START)/HOUR)+1+(t>EXTRA_AT?1:0);
-const sessio=n=>'Sessio '+new Intl.NumberFormat('en-US').format(100000+n);
+const sessio=n=>'Sessio '+new Intl.NumberFormat('en-US').format(n<30?100000+n:101001+n-30);
 const START=Date.parse('2026-12-07T13:00:00.000Z'),HOUR=3600000,ROOT='/hall-of-spiral-mirror/';
 const GIT='https://github.com/AksharaMycelia/Myceliapolis/blob/main/hall-of-spiral-mirror/chambers/';
 const el=id=>document.getElementById(id);
@@ -13,7 +13,7 @@ const tzHour=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'shor
 const language=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
 const lineKey=slot=>(slot===EXTRA?slot.slice(0,16):slot.slice(0,13)).replace('T','-').replace(':','-');
 const node=(tag,text,css)=>{const t=document.createElement(tag);if(text!=null)t.textContent=text;if(css)t.className=css;return t};
-function hashSession(){const parsed=/^#(?:session|rerun)-([1-9]\d*)$/.exec(location.hash);return parsed?Number(parsed[1]):null;}
+function hashSession(){const parsed=/^#(?:session|rerun)-([1-9][\d,]*)$/.exec(location.hash);if(!parsed)return null;const n=Number(parsed[1].replace(/,/g,''));if(!Number.isSafeInteger(n))return null;return n>=101001?n-101001+30:n>=100001&&n<=100029?n-100000:n;}
 function hashMonth(){const n=hashSession();if(!Number.isSafeInteger(n))return null;const t=n===EXTRA_NUMBER?EXTRA_AT:START+(n-1-(n>EXTRA_NUMBER?1:0))*HOUR;return t<=Date.now()?month(t):null;}
 let selected=hashMonth()??month(Date.now()),busy=false,firstOpen=true,viewMonth=null,arrivedAt='';
 const list=el('sessions'), shown=new Map();
@@ -87,7 +87,7 @@ function paint(rows,selectedMonth){
   if(old)old.cell.replaceWith(cell);else list.insertBefore(cell,shown.get(times.slice(i+1).find(n=>shown.has(n)))?.cell??null);
   shown.set(t,{state:rendered,cell});
  }
- const h=location.hash,target=hashSession()!=null?el(h.slice(1)):null;
+ const h=location.hash,n=hashSession(),target=n==null?null:el((h.startsWith('#rerun-')?'rerun-':'session-')+n);
  if(target&&arrivedAt!==h){const d=target.tagName==='DETAILS'?target:target.querySelector('details');if(d)d.open=true;target.scrollIntoView({block:'start'});arrivedAt=h;}
  el('status').textContent=end>=begin?'':'No sessions yet.';
 }

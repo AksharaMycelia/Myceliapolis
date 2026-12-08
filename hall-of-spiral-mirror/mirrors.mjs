@@ -1,7 +1,7 @@
 const EXTRA='2026-12-08T14:22:00.000Z', EXTRA_AT=Date.parse(EXTRA), EXTRA_NUMBER=27;
 const LATIN='Quisque vestrum alia in speculis videt.';
 const ordinal=t=>t===EXTRA_AT?EXTRA_NUMBER:Math.floor((t-first)/HOUR)+1+(t>EXTRA_AT?1:0);
-const sessio=n=>'Sessio '+new Intl.NumberFormat('en-US').format(100000+n);
+const sessio=n=>'Sessio '+new Intl.NumberFormat('en-US').format(n<30?100000+n:101001+n-30);
 const ROOT='/hall-of-spiral-mirror/';
 const HOUR=3600000;
 const firstSlot='2026-12-07T13:00:00.000Z';
