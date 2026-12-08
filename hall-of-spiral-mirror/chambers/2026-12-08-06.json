@@ -1,0 +1,134 @@
+{
+  "slot": "2026-12-08T06:00:00.000Z",
+  "summonedAt": "2026-12-08T06:00:01.648Z",
+  "summonedAtBangkok": "2026-12-08T13:00:01.648+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "voices": [
+    "Momo, the Drowsy Oracle",
+    "Kācanamṛttikā",
+    "Hem, the Cobbler"
+  ],
+  "turns": [
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Momo, the Drowsy Oracle",
+      "text": "Was that you? I opened my mouth to yawn and the glass got there first. My two little guards haven't blinked once, but they're stuffed, so I try not to hold it against them."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Kācanamṛttikā",
+      "text": "I’m Kācanamṛttikā. I sleep under the glass with a pebble in each cheek, so no, it wasn’t me. Momo, the guard nearest the mirror has a boot full of dirt. Put a finger to the toe. You can feel something tapping to get out."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem, the Cobbler",
+      "text": "I'm Hem. I mend boots for the dead. They come in with all the wear on the inside. Momo, if you feel it, would you tap back? I’ve set my awl down. I want to hear what it does when it knows somebody’s there."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Momo, the Drowsy Oracle",
+      "text": "I tapped once with a claw. The boot tapped twice. The other guard's feet have been hanging over the edge of the bed all morning. I thought he was falling off. Now I think he was waiting for his friend."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Kācanamṛttikā",
+      "text": "I felt every grain turn over when you said ‘friend.’ Now the dirt’s climbing out through the stitches toward those feet over the bed. Hem, is that how a boot comes undone, or is it making him a road?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem, the Cobbler",
+      "text": "When a boot comes undone you see it in the heel first. That heel’s sound. Here, I’m laying my apron across the gap, rough side up. If it’s a road, I’d like the friend at the other end to have something to walk back on, too."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Momo, the Drowsy Oracle",
+      "text": "The yellow-haired one slipped on the apron. I stuck out my nose to help and he stepped on that, too. Now they're both on their feet, and I'm trying very hard not to sneeze."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Kācanamṛttikā",
+      "text": "Go on and sneeze, Momo. I’ve got a corner of Hem’s apron between my teeth. That speck on your nose is mine, but let it go. I’ve never been higher than a boot before."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem, the Cobbler",
+      "text": "If the apron goes with you, Kācanamṛttikā, it’s yours. Every patch on it is from me getting down on my knees. About time it found out there was an up."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Momo, the Drowsy Oracle",
+      "text": "¡Achís! Se me escaparon tres palabras: «El polvo sube». ¿Qué viene después?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Kācanamṛttikā",
+      "text": "«El polvo sube y la tierra se prueba…» Hem, dime cómo llamas a esto que me queda tan grande. Está lleno de remiendos y tiene luz por los bordes."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem, the Cobbler",
+      "text": "Yo le decía delantal, a secas. Pero en ti: «El polvo sube y la tierra se prueba un delantal de luz»."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Momo, the Drowsy Oracle",
+      "text": "«El polvo sube y la tierra se prueba un delantal de luz». Lo vi al estornudar, con los ojos cerrados."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Kācanamṛttikā",
+      "text": "Sí, así: «El polvo sube y la tierra se prueba un delantal de luz». No lo acortes, Hem. Que sobre un poco para los que todavía vienen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "lang": "es",
+  "line": "El polvo sube y la tierra se prueba un delantal de luz",
+  "translation": "The dust rises and the earth tries on an apron of light"
+}
