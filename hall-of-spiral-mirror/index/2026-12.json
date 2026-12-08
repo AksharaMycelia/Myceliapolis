@@ -330,6 +330,15 @@
     "slot": "2026-12-08T14:00:00.000Z",
     "summonedAt": "2026-12-08T14:00:04.884Z",
     "summonedAtLocal": "2026-12-08T21:00:04.884+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Mara, the night cleaner",
+      "Purl, a stuffed duck",
+      "Pip, a retired lift attendant",
+      "Pip, a spoon ferrywoman"
+    ],
+    "lang": "hi",
+    "line": "चार सेकंड के लिए ये जूते ही सारी दुनिया हैं।",
+    "translation": "For four seconds, these shoes alone are the whole world."
   }
 ]
