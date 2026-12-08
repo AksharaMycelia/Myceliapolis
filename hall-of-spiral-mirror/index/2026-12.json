@@ -163,7 +163,14 @@
   {
     "slot": "2026-12-08T02:00:00.000Z",
     "summonedAt": "2026-12-08T02:00:25.420Z",
-    "status": "speaking",
-    "laugh": 2
+    "status": "complete",
+    "voices": [
+      "Eirian",
+      "Soglia"
+    ],
+    "lang": "tr",
+    "line": "Aynı göz kırpınca, karanlık kendini iki kez görür.",
+    "translation": "When the same eye blinks, darkness sees itself twice.",
+    "laugh": 3
   }
 ]
