@@ -15,8 +15,8 @@ function node(tag,text,css){const p=document.createElement(tag);if(text!=null)p.
 const time=v=>{const t=node('time',dateTime.format(new Date(v)));t.dateTime=v;return t;};
 const lang=l=>{try{return names.of(l)}catch{return l}};
 function valid(row,m){
- return row&&typeof row.slot==='string'&&row.slot.slice(0,7)===m&&/^\d{4}-\d\d-\d\dT\d\d:00:00\.000Z$/.test(row.slot)&&timestamp(row.slot)&&['speaking','failed','complete'].includes(row.status)&&
- (row.status!=='complete'||(typeof row.line==='string'&&typeof row.translation==='string'&&typeof row.lang==='string'&&Array.isArray(row.voices)&&row.voices.length===2&&row.voices.every(x=>typeof x==='string')));
+ return row&&typeof row.slot==='string'&&row.slot.slice(0,7)===m&&/^\d{4}-\d\d-\d\dT\d\d:00:00\.000Z$/.test(row.slot)&&timestamp(row.slot)&&['speaking','failed','complete','unresolved'].includes(row.status)&&
+ (row.status!=='complete'||(typeof row.line==='string'&&typeof row.translation==='string'&&typeof row.lang==='string'&&Array.isArray(row.voices)&&[2,3].includes(row.voices.length)&&row.voices.every(x=>typeof x==='string')));
 }
 async function getJSON(path,live=false){
  const r=await fetch(ROOT+path+(live?'?v='+Math.floor(Date.now()/45000):''),{cache:live?'no-store':'default'});
@@ -45,6 +45,7 @@ function renderPoem(){
    li.id='line-'+key(r.slot);meta.append(time(r.slot),document.createTextNode(' · '+lang(r.lang)));l.lang=r.lang;l.dir='auto';tr.lang='en';
    li.append(meta,l,tr);const after=seq.find(x=>x.slot>r.slot&&poemNodes.has(x.slot));list.insertBefore(li,after?poemNodes.get(after.slot):null);poemNodes.set(r.slot,li);
  }
+ for(const [slot,li] of poemNodes){if(journal.get(slot)?.status!=='complete'){li.remove();poemNodes.delete(slot);}}
  const latest=el('latest');latest.hidden=!seq.length;if(seq.length)latest.href='#line-'+key(seq.at(-1).slot);
  focusLine();
 }
@@ -56,7 +57,7 @@ function renderMirrors(){
    const id='mirror-'+key(slot), li=node('li'), summary=node('summary');
    li.id=id;
    const icon=node('span','◉','mirror-icon');icon.setAttribute('aria-hidden','true');
-   if(state==='complete'){
+   if(['complete','unresolved'].includes(state)){
      summary.append(icon,time(r.summonedAt&&timestamp(r.summonedAt)?r.summonedAt:slot));
      const d=node('details'), who=node('p',r.voices.join(' / '),'voice'), transcript=node('div');
      d.append(summary,who,transcript);li.append(d);
@@ -64,12 +65,15 @@ function renderMirrors(){
      d.addEventListener('toggle',async()=>{
        if(!d.open||opened||loading)return;loading=true;
        try{
-         const base=key(slot), file=r.archive===base+'-final.json'?r.archive:base+'.json';
+         const base=key(slot), file=[base+'-final.json',base+'-unequal.json'].includes(r.archive)?r.archive:base+'.json';
          const chamber=await getJSON('chambers/'+file);
-         if(chamber.slot!==slot||chamber.status!=='complete'||chamber.line!==r.line||chamber.translation!==r.translation||!Array.isArray(chamber.turns)||chamber.turns.some(x=>typeof x.voice!=='string'||typeof x.text!=='string'))throw Error();
-         for(const turn of chamber.turns){const voice=node('p',turn.voice,'voice'), speech=node('p',turn.text,'turn');speech.dir='auto';transcript.append(voice,speech);}
+         if(chamber.slot!==slot||chamber.status!==r.status||chamber.line!==r.line||chamber.translation!==r.translation||!Array.isArray(chamber.turns)||chamber.turns.some(x=>typeof x.text!=='string'||(x.kind!=='laughter'&&typeof x.voice!=='string')))throw Error();
+         for(const turn of chamber.turns){const voice=node('p',turn.voice,'voice'), speech=node('p',turn.text,'turn');speech.dir='auto';if(turn.kind==='laughter'){speech.classList.add('laugh-event');speech.lang='sa';transcript.append(speech);}else transcript.append(voice,speech);}
+         if(chamber.status==='complete'){
          const line=node('p',chamber.line,'line'), tr=node('p',chamber.translation,'gloss');
-         line.lang=chamber.lang;line.dir='auto';tr.lang='en';transcript.append(line,tr);opened=true;
+         line.lang=chamber.lang;line.dir='auto';tr.lang='en';transcript.append(line,tr);
+         }else transcript.append(node('p','Unresolved','empty'));
+         opened=true;
        }catch{transcript.replaceChildren(node('p','Unavailable','empty'));}
        finally{loading=false;}
      });

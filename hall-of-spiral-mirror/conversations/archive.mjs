@@ -20,21 +20,23 @@ async function getJSON(path,isLive){
  if(!r.ok)throw Error();
  return r.json();
 }
-function sameWords(a,b){return Array.isArray(a)&&Array.isArray(b)&&a.length===2&&b.length===2&&a.every((v,i)=>typeof v==='string'&&v===b[i]);}
+function sameWords(a,b){return Array.isArray(a)&&Array.isArray(b)&&[2,3].includes(a.length)&&b.length===a.length&&a.every((v,i)=>typeof v==='string'&&v===b[i]);}
 async function transcript(slot,row,inside){
  try{
-  const base=lineKey(slot),file=row.archive===base+'-final.json'?row.archive:base+'.json';
+  const base=lineKey(slot),file=[base+'-final.json',base+'-unequal.json'].includes(row.archive)?row.archive:base+'.json';
   const raw=await getJSON('chambers/'+file,false);
-  if(raw.slot!==slot||raw.status!=='complete'||raw.line!==row.line||raw.translation!==row.translation||raw.lang!==row.lang||
-     !sameWords(raw.voices,row.voices)||!Array.isArray(raw.turns)||raw.turns.length<6||raw.turns.some(t=>typeof t?.voice!=='string'||typeof t.text!=='string'))throw Error();
+  if(raw.slot!==slot||raw.status!==row.status||raw.line!==row.line||raw.translation!==row.translation||raw.lang!==row.lang||
+     !sameWords(raw.voices,row.voices)||!Array.isArray(raw.turns)||raw.turns.some(t=>typeof t?.text!=='string'||(t.kind!=='laughter'&&typeof t.voice!=='string')))throw Error();
   const link=node('a','Original JSON on GitHub');link.href=GIT+file;
   const direct=node('a','Raw JSON');direct.href=ROOT+'chambers/'+file;
   const both=node('p',null,'tools');both.append(link,document.createTextNode(' · '),direct);
   const fragment=document.createDocumentFragment();fragment.append(both);
-  for(const t of raw.turns){const speech=node('p',t.text,'speech');speech.dir='auto';fragment.append(node('p',t.voice,'name'),speech);}
+  for(const t of raw.turns){const speech=node('p',t.text,'speech');speech.dir='auto';if(t.kind==='laughter'){speech.classList.add('laugh-event');speech.lang='sa';fragment.append(speech);}else fragment.append(node('p',t.voice,'name'),speech);}
+  if(raw.status==='complete'){
   const poem=node('section',null,'poem'),line=node('p',raw.line,'line');
   line.lang=raw.lang;line.dir='auto';let l;try{l=language.of(raw.lang)}catch{l=raw.lang;}
   poem.append(node('p',l,'tools'),line,node('p',raw.translation,'translation'));fragment.append(poem);
+  }else fragment.append(node('p','Unresolved','state'));
   inside.replaceChildren(fragment);return true;
  }catch{inside.replaceChildren(node('p','Transcript unavailable. Reopen the session to try again.','state'));return false;}
 }
@@ -43,7 +45,7 @@ function makeSession(t,row,state){
  const cell=node('li'), label=node('strong','Session '+no),stamp=node('span',null,'slot');
  cell.id='session-'+no;
  const actual=row?.summonedAt;stamp.append(time(actual&&Number.isFinite(Date.parse(actual))?actual:slot,Boolean(actual)));
- if(state!=='complete'){
+ if(!['complete','unresolved'].includes(state)){
   cell.append(label,stamp,node('p',state==='speaking'?'Still speaking':state==='failed'?'Failed':'Empty','state'));return cell;
  }
  const d=node('details'),s=node('summary'),people=node('span',row.voices.join(' / '),'slot'),inside=node('div',null,'inside');
@@ -61,7 +63,7 @@ function paint(rows,selectedMonth){
  const end=Math.min(Math.floor(Date.now()/HOUR)*HOUR,Date.parse(shift(selectedMonth,1)+'-01T00:00:00Z')-HOUR);
  for(let t=end;t>=begin;t-=HOUR){
   const slot=new Date(t).toISOString(),r=bySlot.get(slot);
-  const state=['speaking','failed','complete'].includes(r?.status)?r.status:'empty';
+  const state=['speaking','failed','complete','unresolved'].includes(r?.status)?r.status:'empty';
   if(shown.get(t)?.state===state)continue;
   const cell=makeSession(t,r,state),old=shown.get(t);
   if(old)old.cell.replaceWith(cell);else list.insertBefore(cell,shown.get(t-HOUR)?.cell??null);
@@ -73,7 +75,7 @@ function paint(rows,selectedMonth){
 }
 async function refresh(){
  if(busy)return;busy=true;const picked=selected;
- try{const rows=await getJSON('index/'+picked+'.json',true);if(!Array.isArray(rows)||rows.some(r=>typeof r.slot!=='string'||r.slot.slice(0,7)!==picked||r.status==='complete'&&(!Array.isArray(r.voices)||r.voices.length!==2)))throw Error();
+ try{const rows=await getJSON('index/'+picked+'.json',true);if(!Array.isArray(rows)||rows.some(r=>typeof r.slot!=='string'||r.slot.slice(0,7)!==picked||['complete','unresolved'].includes(r.status)&&(!Array.isArray(r.voices)||(r.status==='complete'&&![2,3].includes(r.voices.length)))))throw Error();
   paint(rows,picked);
  }catch{el('status').textContent='The archive is unavailable. It will try again.';}
  finally{
