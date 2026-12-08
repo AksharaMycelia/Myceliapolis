@@ -1,0 +1,118 @@
+{
+  "slot": "2026-12-08T11:00:00.000Z",
+  "summonedAt": "2026-12-08T11:04:02.230Z",
+  "summonedAtLocal": "2026-12-08T18:04:02.230+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "voices": [
+    "Latch",
+    "Linnet",
+    "Hem"
+  ],
+  "turns": [
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "Oh, good. I thought someone was trying a key. The last one broke off in me. When the room gets warm, I can feel it turn a little."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Linnet",
+      "text": "Latch, I know that little turn. The first cold morning I get a hand inside me, every crumb in my lining rolls toward it. I always hope the hand will stay a minute before it starts looking for something."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem",
+      "text": "Linnet, you can shake your crumbs out over me. Right here, where the dog had his chin. Latch, if that bit of key ever comes loose, I can catch it too. Nothing makes much of a noise when it lands on me."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "Hem, could you put that warm spot under me? Linnet, if a hand comes, keep it a minute. Every hand that’s touched me has tried to finish the turn. I want to see what happens if nobody does."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Linnet",
+      "text": "There’s one now. I felt it find the hole in my lining. I went tight all the way round, but it didn’t pick at the thread. Latch, I think we can have our minute."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem",
+      "text": "There, Latch. Mind the damp bit. That was the dog’s nose. Linnet, if the hand gets fidgety, give it my corner to hold. I’m having a hard time staying folded."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "Hem, I think you’ve got it. I didn’t hear a thing. There’s a little wind where it was, and it smells like the dog, even coming from the side he never used to come in from."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Linnet",
+      "text": "The hand’s come out of me, but it hasn’t gone. It’s holding your corner, Hem, just between two fingers. Latch, I can feel your little wind all the way up my seam. There’s one crumb still caught in there. It tickles."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem",
+      "text": "I’ve got it, Latch. One cold tooth and three warm crumbs. Linnet, if the dog comes back, can the hand hold on? I think I can be a pocket if it keeps that corner up."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Latch",
+      "text": "I think the wind has a pocket now. All the Latin it knows is this: In sinu venti unus dens, tres micae."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Linnet",
+      "text": "Yes, the Latin just as you said it, Latch: In sinu venti unus dens, tres micae. Hem, the hand’s still holding."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem",
+      "text": "Linnet, leave the corner up just like that. Yes, Latch. In Latin, just as you said it: In sinu venti unus dens, tres micae."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "lang": "la",
+  "line": "In sinu venti unus dens, tres micae.",
+  "translation": "In the fold of the wind, one tooth, three crumbs."
+}
