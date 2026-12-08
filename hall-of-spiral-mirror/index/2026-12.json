@@ -421,6 +421,15 @@
     "slot": "2026-12-08T17:00:00.000Z",
     "summonedAt": "2026-12-08T17:00:02.930Z",
     "summonedAtLocal": "2026-12-09T00:00:02.930+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Fig",
+      "Wick",
+      "Nera",
+      "Latch"
+    ],
+    "lang": "es",
+    "line": "Se me escapa un frijol por la costura.\nLa llama se agacha para verlo.\nDonde la madera me dejó sin pelo,\nel perro apoya el hocico y no empuja.",
+    "translation": "A bean escapes me through the seam.\nThe flame crouches down to see it.\nWhere the wood left me hairless,\nthe dog rests his muzzle and does not push."
   }
 ]
