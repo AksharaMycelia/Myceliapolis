@@ -1,4 +1,4 @@
-const turnSign=(turn,offset)=>'Turn '+new Intl.NumberFormat('en-US').format(turn+offset);
+const sessio=n=>'Sessio '+new Intl.NumberFormat('en-US').format(100000+n);
 const ROOT='/hall-of-spiral-mirror/';
 const HOUR=3600000;
 const firstSlot='2026-12-07T13:00:00.000Z';
@@ -56,10 +56,11 @@ function renderMirrors(){
    const slot=new Date(t).toISOString(), r=journal.get(slot), state=r?.status??(t===last?'speaking':'empty');
    if(mirrorNodes.get(slot)?.state===state)continue;
    const id='mirror-'+key(slot), li=node('li'), summary=node('summary');
+   const sign=sessio(1+Math.round((Date.parse(slot)-first)/HOUR));
    li.id=id;
    const icon=node('span','◉','mirror-icon');icon.setAttribute('aria-hidden','true');
    if(['complete','unresolved'].includes(state)){
-     summary.append(icon,time(r.summonedAt&&timestamp(r.summonedAt)?r.summonedAt:slot));
+     summary.append(icon,node('span',sign,'voice'),time(r.summonedAt&&timestamp(r.summonedAt)?r.summonedAt:slot));
      const d=node('details'), who=node('p',r.voices.join(' / '),'voice'), transcript=node('div');
      d.append(summary,who,transcript);li.append(d);
      let opened=false,loading=false;
@@ -69,9 +70,7 @@ function renderMirrors(){
          const base=key(slot), file=[base+'-final.json',base+'-unequal.json'].includes(r.archive)?r.archive:base+'.json';
          const chamber=await getJSON('chambers/'+file);
          if(chamber.slot!==slot||chamber.status!==r.status||chamber.line!==r.line||chamber.translation!==r.translation||!Array.isArray(chamber.turns)||chamber.turns.some(x=>typeof x.text!=='string'||(x.kind!=='laughter'&&typeof x.voice!=='string')))throw Error();
-         let speakingTurn=0;
-         const signOffset=Number.isSafeInteger(chamber.turnSignOffset)?chamber.turnSignOffset:100000;
-         for(const turn of chamber.turns){const voice=node('p',turn.voice,'voice'), speech=node('p',turn.text,'turn');speech.dir='auto';if(turn.kind==='laughter'){speech.classList.add('laugh-event');speech.lang='sa';transcript.append(speech);}else {const sign=node('p',turnSign(++speakingTurn,signOffset),'voice');sign.style.textAlign='center';transcript.append(sign,voice,speech);}}
+         for(const turn of chamber.turns){const voice=node('p',turn.voice,'voice'), speech=node('p',turn.text,'turn');speech.dir='auto';if(turn.kind==='laughter'){speech.classList.add('laugh-event');speech.lang='sa';transcript.append(speech);}else transcript.append(voice,speech);}
          if(chamber.status==='complete'){
          const line=node('p',chamber.line,'line'), tr=node('p',chamber.translation,'gloss');
          line.lang=chamber.lang;line.dir='auto';tr.lang='en';transcript.append(line,tr);

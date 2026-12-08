@@ -1,4 +1,4 @@
-const turnSign=(turn,offset)=>'Turn '+new Intl.NumberFormat('en-US').format(turn+offset);
+const sessio=n=>'Sessio '+new Intl.NumberFormat('en-US').format(100000+n);
 const START=Date.parse('2026-12-07T13:00:00.000Z'),HOUR=3600000,ROOT='/hall-of-spiral-mirror/';
 const GIT='https://github.com/AksharaMycelia/Myceliapolis/blob/main/hall-of-spiral-mirror/chambers/';
 const el=id=>document.getElementById(id);
@@ -32,9 +32,7 @@ async function transcript(slot,row,inside){
   const direct=node('a','Raw JSON');direct.href=ROOT+'chambers/'+file;
   const both=node('p',null,'tools');both.append(link,document.createTextNode(' · '),direct);
   const fragment=document.createDocumentFragment();fragment.append(both);
-  let speakingTurn=0;
-  const signOffset=Number.isSafeInteger(raw.turnSignOffset)?raw.turnSignOffset:100000;
-  for(const t of raw.turns){const speech=node('p',t.text,'speech');speech.dir='auto';if(t.kind==='laughter'){speech.classList.add('laugh-event');speech.lang='sa';fragment.append(speech);}else {const sign=node('p',turnSign(++speakingTurn,signOffset),'tools');sign.style.textAlign='center';fragment.append(sign,node('p',t.voice,'name'),speech);}}
+  for(const t of raw.turns){const speech=node('p',t.text,'speech');speech.dir='auto';if(t.kind==='laughter'){speech.classList.add('laugh-event');speech.lang='sa';fragment.append(speech);}else fragment.append(node('p',t.voice,'name'),speech);}
   if(raw.status==='complete'){
   const poem=node('section',null,'poem'),line=node('p',raw.line,'line');
   line.lang=raw.lang;line.dir='auto';let l;try{l=language.of(raw.lang)}catch{l=raw.lang;}
@@ -45,7 +43,7 @@ async function transcript(slot,row,inside){
 }
 function makeSession(t,row,state){
  const slot=new Date(t).toISOString(), no=Math.floor((t-START)/HOUR)+1;
- const cell=node('li'), label=node('strong','Session '+no),stamp=node('span',null,'slot');
+ const cell=node('li'), label=node('strong',sessio(no)),stamp=node('span',null,'slot');
  cell.id='session-'+no;
  const actual=row?.summonedAt;stamp.append(time(actual&&Number.isFinite(Date.parse(actual))?actual:slot,Boolean(actual)));
  if(!['complete','unresolved'].includes(state)){
