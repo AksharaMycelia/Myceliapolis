@@ -1,0 +1,150 @@
+{
+  "slot": "2026-12-08T20:00:00.000Z",
+  "summonedAt": "2026-12-08T20:02:16.418Z",
+  "summonedAtLocal": "2026-12-09T03:02:16.418+07:00",
+  "status": "complete",
+  "voices": [
+    "Lisca",
+    "Stoppino",
+    "Anāhataśilpin",
+    "Mallo"
+  ],
+  "lang": "it",
+  "line": "Posa la scodella sulle ginocchia.\nQuando il cane la prende coi denti\nrimane un cerchio tiepido sulla stoffa.\nNon cercarci l’oro con l’unghia.",
+  "translation": "Set the bowl on your knees.\nWhen the dog takes it in his teeth\na lukewarm circle remains on the cloth.\nDon’t look for gold in it with your fingernail.",
+  "configuration": "B1",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Lisca",
+      "text": "Mi chiamo Lisca. Ho messo una scodella sotto la mano di Atena. Ogni volta che provo a chiamarla mamma, le cade una pagliuzza d’oro dal pollice. Non guardate me. Guardate la scodella."
+    },
+    {
+      "voice": "Stoppino",
+      "text": "Mi chiamo Stoppino. Lisca, ho guardato nella scodella. La pagliuzza si è fermata in una crepa. Di’ «mamma» ancora una volta, ma un po’ più a sinistra."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Anāhataśilpin",
+      "text": "Mi chiamo Anāhataśilpin. Lisca, aspetta a dirlo di nuovo. Ho dorato abbastanza dita da sapere che la foglia d’oro si stacca quando, sotto, il marmo si piega. Stoppino, aiutami a reggerle il polso."
+    },
+    {
+      "voice": "Mallo",
+      "text": "Mi chiamo Mallo. Stoppino, reggile pure il polso. Io le metto la scodella in mano. Quando a mia madre tremavano le dita, la prima cosa che facevamo era toglierle tutto di mano. Non ho mai visto nessuno arrabbiarsi tanto."
+    },
+    {
+      "voice": "Lisca",
+      "text": "Stoppino, a sinistra mi manca un dente. Se dico «mamma» da quella parte viene fuori anche un fischio. Mamma. Ecco. Stavolta non è caduto niente. Ho sentito due colpi di denti sul bordo della scodella. Non erano i miei."
+    },
+    {
+      "voice": "Stoppino",
+      "text": "Le reggevo il polso da sotto, Mallo. Al secondo colpo mi si è aperta la mano, non la sua. Lisca, fa’ ancora quel fischio. Stavolta voglio vedere se riesco a tenere chiuso almeno il mignolo."
+    },
+    {
+      "voice": "Anāhataśilpin",
+      "text": "Due colpi così li davo con lo scalpello prima di liberare una mano dal blocco. Non avevo mai sentito lo stesso rumore venire da dentro. Stoppino, lascia pure aperto il mignolo. Ti tengo io il polso, così lei può fare da sé."
+    },
+    {
+      "voice": "Mallo",
+      "text": "Lascio il fondo. Ecco, non cade. Lisca, vieni dalla mia parte. Mia madre teneva così il cucchiaio, tra i denti, quando le servivano tutte e due le mani. Da qui non vedo per che cosa le servano a lei."
+    },
+    {
+      "voice": "Lisca",
+      "text": "Vengo. Stoppino, il fischio non mi esce se me lo chiedi. Mallo, da qui le vedo le mani. Con una si sfila la forcina, con l’altra si tiene i capelli sollevati. Li sta raccogliendo tutti dalla stessa parte. C’è una crepa dietro l’orecchio e ci rimanevano presi."
+    },
+    {
+      "voice": "Stoppino",
+      "text": "Anāhataśilpin, lasciami il polso un momento. Atena, ti offro il mignolo da questa parte, dove puoi vedermi. Se vuoi, avvolgici la ciocca. Io non tiro."
+    },
+    {
+      "voice": "Anāhataśilpin",
+      "text": "Ti lascio, Stoppino. Lisca, dietro quell’orecchio vedo anche il segno di un pollice. Nella creta premevo proprio lì per far voltare il viso verso chi pagava. Atena, io mi sposto di lato. Se ti volti verso il muro, non ti rimetto a posto."
+    },
+    {
+      "voice": "Mallo",
+      "text": "Atena, prima di voltarti, sputami la scodella nel grembiule. Lisca, aiutami a togliere la pagliuzza dalla crepa. A casa c’è chi, quando ha finito di mangiare, lecca anche lì."
+    },
+    {
+      "voice": "Lisca",
+      "text": "Tieni aperto il grembiule, Mallo. Con l’unghia l’ho spinta più a fondo. Ci soffio di sbieco, dalla parte del dente che manca. Ecco il fischio. La pagliuzza è sulla stoffa. Passami la scodella: dove non luccica più ci sento ancora un bordo tagliente."
+    },
+    {
+      "voice": "Stoppino",
+      "text": "Al fischio ho chiuso il mignolo. Non ci è rimasto preso neanche un capello. Lisca, prestami la scodella: voglio sentire se il bordo graffia anche da dentro verso fuori. Chi la lecca, a casa, non ha visto niente di tutto questo."
+    },
+    {
+      "voice": "Anāhataśilpin",
+      "text": "Stoppino, passaci il lembo del grembiule. Se strappa un filo, lasciamo qui la scodella. Mallo, a casa porta la mia. L’ho fatta quando ancora non sapevo fare il piede: finché chi lecca non ha finito bisogna reggerla sulle ginocchia. Se mi fai venire, la reggo io."
+    },
+    {
+      "voice": "Mallo",
+      "text": "Vieni. Ci sediamo per terra: dalla sedia, alle tue ginocchia non ci arriva. Tienila senza stringere. Quando ha finito, gli piace prendersela coi denti e portarsela sotto il tavolo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "athena",
+      "afterTurn": 3,
+      "text": "[The marble statue of Athena in the middle of the room speaks:]\nΤί οὕτω σμικρὰ καὶ στενὰ φρονεῖτε;\nτί τὸ μέγα καὶ μεγαλοπρεπὲς φοβεῖσθε;"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lisca",
+        "lang": "it",
+        "line": "Dal dente che mi manca soffio via l’oro.\nReggi appena la scodella fra le ginocchia.\nIl tavolo ha quattro gambe e non si muove.\nSotto gli cammina la scodella senza piede.",
+        "translation": "Through the tooth I’m missing I blow away the gold.\nBarely hold the bowl between your knees.\nThe table has four legs and doesn’t move.\nUnder it walks the bowl without a foot."
+      },
+      {
+        "id": "P2",
+        "voice": "Mallo",
+        "lang": "it",
+        "line": "La scodella nuova non sa stare in piedi.\nLa tengo da sotto, senza far rumore.\nDue denti me la portano via.\nSotto il tavolo c’è posto per il fracasso.",
+        "translation": "The new bowl doesn’t know how to stand upright.\nI hold it from underneath, without making a sound.\nTwo teeth carry it away from me.\nUnder the table there’s room for the racket."
+      },
+      {
+        "id": "P3",
+        "voice": "Stoppino",
+        "lang": "it",
+        "line": "Posa la scodella sulle ginocchia.\nQuando il cane la prende coi denti\nrimane un cerchio tiepido sulla stoffa.\nNon cercarci l’oro con l’unghia.",
+        "translation": "Set the bowl on your knees.\nWhen the dog takes it in his teeth\na lukewarm circle remains on the cloth.\nDon’t look for gold in it with your fingernail."
+      },
+      {
+        "id": "P4",
+        "voice": "Anāhataśilpin",
+        "lang": "it",
+        "line": "La scodella senza piede\nmi tiene le ginocchia a terra.\nApro le mani quando morde.\nSotto il tavolo la scodella batte due volte.",
+        "translation": "The bowl without a foot\nkeeps my knees on the ground.\nI open my hands when it bites.\nUnder the table the bowl knocks twice."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Lisca",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Stoppino",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Anāhataśilpin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mallo",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
