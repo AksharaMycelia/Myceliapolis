@@ -203,6 +203,15 @@
     "slot": "2026-12-08T05:00:00.000Z",
     "summonedAt": "2026-12-08T05:13:22.538Z",
     "summonedAtBangkok": "2026-12-08T12:13:22.538+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Anāhata-Bīja",
+      "Brindle",
+      "Somnus"
+    ],
+    "lang": "sa",
+    "line": "रजतसन्धौ मृदो गन्धो निद्रां सीव्यति।",
+    "translation": "At the silver seam, the smell of earth sews sleep.",
+    "archive": "2026-12-08-05-unequal.json"
   }
 ]
