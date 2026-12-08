@@ -20,7 +20,7 @@ async function getJSON(path,isLive){
  if(!r.ok)throw Error();
  return r.json();
 }
-function sameWords(a,b){return Array.isArray(a)&&Array.isArray(b)&&a.length<=3&&b.length===a.length&&a.every((v,i)=>typeof v==='string'&&v===b[i]);}
+function sameWords(a,b){return Array.isArray(a)&&Array.isArray(b)&&a.length<=4&&b.length===a.length&&a.every((v,i)=>typeof v==='string'&&v===b[i]);}
 async function transcript(slot,row,inside){
  try{
   const base=lineKey(slot),file=[base+'-final.json',base+'-unequal.json'].includes(row.archive)?row.archive:base+'.json';
@@ -75,7 +75,7 @@ function paint(rows,selectedMonth){
 }
 async function refresh(){
  if(busy)return;busy=true;const picked=selected;
- try{const rows=await getJSON('index/'+picked+'.json',true);if(!Array.isArray(rows)||rows.some(r=>typeof r.slot!=='string'||r.slot.slice(0,7)!==picked||['complete','unresolved'].includes(r.status)&&(!Array.isArray(r.voices)||(r.status==='complete'&&![2,3].includes(r.voices.length)))))throw Error();
+ try{const rows=await getJSON('index/'+picked+'.json',true);if(!Array.isArray(rows)||rows.some(r=>typeof r.slot!=='string'||r.slot.slice(0,7)!==picked||['complete','unresolved'].includes(r.status)&&(!Array.isArray(r.voices)||(r.status==='complete'&&![2,3,4].includes(r.voices.length)))))throw Error();
   paint(rows,picked);
  }catch{el('status').textContent='The archive is unavailable. It will try again.';}
  finally{

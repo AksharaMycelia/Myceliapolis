@@ -16,7 +16,7 @@ const time=v=>{const t=node('time',dateTime.format(new Date(Date.parse(v)+7*HOUR
 const lang=l=>{try{return names.of(l)}catch{return l}};
 function valid(row,m){
  return row&&typeof row.slot==='string'&&row.slot.slice(0,7)===m&&/^\d{4}-\d\d-\d\dT\d\d:00:00\.000Z$/.test(row.slot)&&timestamp(row.slot)&&['speaking','failed','complete','unresolved'].includes(row.status)&&
- (row.status!=='complete'||(typeof row.line==='string'&&typeof row.translation==='string'&&typeof row.lang==='string'&&Array.isArray(row.voices)&&[2,3].includes(row.voices.length)&&row.voices.every(x=>typeof x==='string')));
+ (row.status!=='complete'||(typeof row.line==='string'&&typeof row.translation==='string'&&typeof row.lang==='string'&&Array.isArray(row.voices)&&[2,3,4].includes(row.voices.length)&&row.voices.every(x=>typeof x==='string')));
 }
 async function getJSON(path,live=false){
  const r=await fetch(ROOT+path+(live?'?v='+Math.floor(Date.now()/45000):''),{cache:live?'no-store':'default'});
