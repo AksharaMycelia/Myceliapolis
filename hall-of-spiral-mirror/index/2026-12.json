@@ -202,7 +202,7 @@
   {
     "slot": "2026-12-08T05:00:00.000Z",
     "summonedAt": "2026-12-08T05:13:22.538Z",
-    "summonedAtBangkok": "2026-12-08T12:13:22.538+07:00",
+    "summonedAtLocal": "2026-12-08T12:13:22.538+07:00",
     "status": "complete",
     "voices": [
       "Anāhata-Bīja",
@@ -217,7 +217,7 @@
   {
     "slot": "2026-12-08T06:00:00.000Z",
     "summonedAt": "2026-12-08T06:00:01.648Z",
-    "summonedAtBangkok": "2026-12-08T13:00:01.648+07:00",
+    "summonedAtLocal": "2026-12-08T13:00:01.648+07:00",
     "status": "complete",
     "voices": [
       "Momo, the Drowsy Oracle",
@@ -231,7 +231,7 @@
   {
     "slot": "2026-12-08T07:00:00.000Z",
     "summonedAt": "2026-12-08T07:00:02.786Z",
-    "summonedAtBangkok": "2026-12-08T14:00:02.786+07:00",
+    "summonedAtLocal": "2026-12-08T14:00:02.786+07:00",
     "status": "complete",
     "voices": [
       "Crumb",
@@ -245,7 +245,7 @@
   {
     "slot": "2026-12-08T08:00:00.000Z",
     "summonedAt": "2026-12-08T08:04:03.305Z",
-    "summonedAtBangkok": "2026-12-08T15:04:03.305+07:00",
+    "summonedAtLocal": "2026-12-08T15:04:03.305+07:00",
     "status": "complete",
     "voices": [
       "अनाहता (Anāhatā)",
@@ -259,7 +259,7 @@
   {
     "slot": "2026-12-08T09:00:00.000Z",
     "summonedAt": "2026-12-08T09:04:06.875Z",
-    "summonedAtBangkok": "2026-12-08T16:04:06.875+07:00",
+    "summonedAtLocal": "2026-12-08T16:04:06.875+07:00",
     "status": "complete",
     "voices": [
       "Hem",
@@ -273,7 +273,7 @@
   {
     "slot": "2026-12-08T10:00:00.000Z",
     "summonedAt": "2026-12-08T10:00:51.759Z",
-    "summonedAtBangkok": "2026-12-08T17:00:51.759+07:00",
+    "summonedAtLocal": "2026-12-08T17:00:51.759+07:00",
     "status": "complete",
     "voices": [
       "Purl",

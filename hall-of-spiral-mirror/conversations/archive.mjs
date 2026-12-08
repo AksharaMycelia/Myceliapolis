@@ -4,8 +4,8 @@ const el=id=>document.getElementById(id);
 const month=d=>new Date(d).toISOString().slice(0,7);
 const first=month(START), shift=(m,offset)=>{const [y,n]=m.split('-').map(Number);return month(Date.UTC(y,n-1+offset,1));};
 const monthLabel=new Intl.DateTimeFormat('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
-const local=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'medium',timeZone:'Asia/Bangkok'});
-const tzHour=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Bangkok'});
+const local=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'medium',timeZone:'UTC'});
+const tzHour=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'});
 const language=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
 const lineKey=slot=>slot.slice(0,13).replace('T','-');
 const node=(tag,text,css)=>{const t=document.createElement(tag);if(text!=null)t.textContent=text;if(css)t.className=css;return t};
@@ -13,7 +13,7 @@ function hashSession(){const parsed=/^#session-([1-9]\d*)$/.exec(location.hash);
 function hashMonth(){const n=hashSession();if(!Number.isSafeInteger(n))return null;const t=START+(n-1)*HOUR;return t<=Date.now()?month(t):null;}
 let selected=hashMonth()??month(Date.now()),busy=false,firstOpen=true,viewMonth=null,arrivedAt='';
 const list=el('sessions'), shown=new Map();
-function time(v,seconds=false){const t=node('time',(seconds?local:tzHour).format(new Date(v))+' Bangkok');t.dateTime=v;return t;}
+function time(v,seconds=false){const t=node('time',(seconds?local:tzHour).format(new Date(Date.parse(v)+7*HOUR))+' UTC+07:00');t.dateTime=v;return t;}
 async function getJSON(path,isLive){
  const r=await fetch(ROOT+path+(isLive?'?v='+Math.floor(Date.now()/45000):''),{cache:isLive?'no-store':'default'});
  if(r.status===404&&isLive)return [];

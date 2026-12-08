@@ -2,7 +2,7 @@ const ROOT='/hall-of-spiral-mirror/';
 const HOUR=3600000;
 const firstSlot='2026-12-07T13:00:00.000Z';
 const first=Date.parse(firstSlot), firstMonth=firstSlot.slice(0,7);
-const dateTime=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bangkok',dateStyle:'medium',timeStyle:'short'});
+const dateTime=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',dateStyle:'medium',timeStyle:'short'});
 const names=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
 const el=id=>document.getElementById(id);
 const journal=new Map(), mirrorNodes=new Map(), poemNodes=new Map();
@@ -12,7 +12,7 @@ const key=s=>s.slice(0,13).replace('T','-');
 const timestamp=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));
 let oldest=month(Date.now()), busy=false;
 function node(tag,text,css){const p=document.createElement(tag);if(text!=null)p.textContent=text;if(css)p.className=css;return p;}
-const time=v=>{const t=node('time',dateTime.format(new Date(v)));t.dateTime=v;return t;};
+const time=v=>{const t=node('time',dateTime.format(new Date(Date.parse(v)+7*HOUR))+' UTC+07:00');t.dateTime=v;return t;};
 const lang=l=>{try{return names.of(l)}catch{return l}};
 function valid(row,m){
  return row&&typeof row.slot==='string'&&row.slot.slice(0,7)===m&&/^\d{4}-\d\d-\d\dT\d\d:00:00\.000Z$/.test(row.slot)&&timestamp(row.slot)&&['speaking','failed','complete','unresolved'].includes(row.status)&&
