@@ -431,5 +431,11 @@
     "lang": "es",
     "line": "Se me escapa un frijol por la costura.\nLa llama se agacha para verlo.\nDonde la madera me dejó sin pelo,\nel perro apoya el hocico y no empuja.",
     "translation": "A bean escapes me through the seam.\nThe flame crouches down to see it.\nWhere the wood left me hairless,\nthe dog rests his muzzle and does not push."
+  },
+  {
+    "slot": "2026-12-08T18:00:00.000Z",
+    "summonedAt": "2026-12-08T18:02:55.501Z",
+    "summonedAtLocal": "2026-12-09T01:02:55.501+07:00",
+    "status": "speaking"
   }
 ]
