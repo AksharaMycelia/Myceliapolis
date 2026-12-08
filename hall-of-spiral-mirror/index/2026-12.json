@@ -401,5 +401,11 @@
       "translation": "In the butter stain, the whole kitchen laughs.",
       "archive": "2026-12-08-15.json"
     }
+  },
+  {
+    "slot": "2026-12-08T16:00:00.000Z",
+    "summonedAt": "2026-12-08T16:00:59.874Z",
+    "summonedAtLocal": "2026-12-08T23:00:59.874+07:00",
+    "status": "speaking"
   }
 ]
