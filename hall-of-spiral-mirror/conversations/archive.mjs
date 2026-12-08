@@ -13,7 +13,7 @@ const tzHour=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'shor
 const language=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
 const lineKey=slot=>(slot===EXTRA?slot.slice(0,16):slot.slice(0,13)).replace('T','-').replace(':','-');
 const node=(tag,text,css)=>{const t=document.createElement(tag);if(text!=null)t.textContent=text;if(css)t.className=css;return t};
-function hashSession(){const parsed=/^#session-([1-9]\d*)$/.exec(location.hash);return parsed?Number(parsed[1]):null;}
+function hashSession(){const parsed=/^#(?:session|rerun)-([1-9]\d*)$/.exec(location.hash);return parsed?Number(parsed[1]):null;}
 function hashMonth(){const n=hashSession();if(!Number.isSafeInteger(n))return null;const t=n===EXTRA_NUMBER?EXTRA_AT:START+(n-1-(n>EXTRA_NUMBER?1:0))*HOUR;return t<=Date.now()?month(t):null;}
 let selected=hashMonth()??month(Date.now()),busy=false,firstOpen=true,viewMonth=null,arrivedAt='';
 const list=el('sessions'), shown=new Map();
@@ -27,7 +27,7 @@ async function getJSON(path,isLive){
 function sameWords(a,b){return Array.isArray(a)&&Array.isArray(b)&&a.length<=4&&b.length===a.length&&a.every((v,i)=>typeof v==='string'&&v===b[i]);}
 async function transcript(slot,row,inside){
  try{
-  const base=lineKey(slot),file=[base+'-final.json',base+'-unequal.json'].includes(row.archive)?row.archive:base+'.json';
+  const base=lineKey(slot),file=[base+'-final.json',base+'-unequal.json',base+'-contempla.json'].includes(row.archive)?row.archive:base+'.json';
   const raw=await getJSON('chambers/'+file,false);
   if(raw.slot!==slot||raw.status!==row.status||raw.line!==row.line||raw.translation!==row.translation||raw.lang!==row.lang||
      !sameWords(raw.voices,row.voices)||!Array.isArray(raw.turns)||raw.turns.some(t=>typeof t?.text!=='string'||(t.kind!=='laughter'&&typeof t.voice!=='string')))throw Error();
@@ -54,6 +54,12 @@ function makeSession(t,row,state){
  }
  const d=node('details'),s=node('summary'),people=node('span',row.voices.join(' / '),'slot'),inside=node('div',null,'inside');
  s.append(label,stamp,people);d.append(s);if(t>=EXTRA_AT){const cue=node('p',LATIN,'slot');cue.lang='la';d.append(cue);}d.append(inside);cell.append(d);
+ if(row.comparison?.archive===lineKey(slot)+'-contempla.json'){
+  const variant=node('details'),title=node('summary','Rerun'),body=node('div',null,'inside');
+  variant.id='rerun-'+no;variant.append(title,body);cell.append(variant);
+  let read=false,fetching=false;const open=async()=>{if(!variant.open||read||fetching)return;fetching=true;read=await transcript(slot,row.comparison,body);fetching=false;};
+  variant.addEventListener('toggle',open);if(location.hash==='#rerun-'+no){variant.open=true;open();}
+ }
  let loaded=false,loading=false;
  const load=async()=>{if(loaded||loading)return;loading=true;loaded=await transcript(slot,row,inside);loading=false;};
  d.addEventListener('toggle',()=>{if(d.open)load();});
@@ -71,13 +77,13 @@ function paint(rows,selectedMonth){
  for(const [i,t] of times.entries()){
   const slot=new Date(t).toISOString(),r=bySlot.get(slot);
   const state=['speaking','failed','complete','unresolved'].includes(r?.status)?r.status:'empty';
-  if(shown.get(t)?.state===state)continue;
+  const rendered=state+'|'+(r?.comparison?.archive??'');if(shown.get(t)?.state===rendered)continue;
   const cell=makeSession(t,r,state),old=shown.get(t);
   if(old)old.cell.replaceWith(cell);else list.insertBefore(cell,shown.get(times.slice(i+1).find(n=>shown.has(n)))?.cell??null);
-  shown.set(t,{state,cell});
+  shown.set(t,{state:rendered,cell});
  }
  const h=location.hash,target=hashSession()!=null?el(h.slice(1)):null;
- if(target&&arrivedAt!==h){const d=target.querySelector('details');if(d)d.open=true;target.scrollIntoView({block:'start'});arrivedAt=h;}
+ if(target&&arrivedAt!==h){const d=target.tagName==='DETAILS'?target:target.querySelector('details');if(d)d.open=true;target.scrollIntoView({block:'start'});arrivedAt=h;}
  el('status').textContent=end>=begin?'':'No sessions yet.';
 }
 async function refresh(){
