@@ -374,6 +374,15 @@
     "slot": "2026-12-08T15:00:00.000Z",
     "summonedAt": "2026-12-08T15:00:14.654Z",
     "summonedAtLocal": "2026-12-08T22:00:14.654+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Nacre",
+      "Pippin of the Red Bow",
+      "Tallow",
+      "Purl"
+    ],
+    "lang": "de",
+    "line": "Im Butterfleck lacht die ganze Küche.",
+    "translation": "In the butter stain, the whole kitchen laughs."
   }
 ]
