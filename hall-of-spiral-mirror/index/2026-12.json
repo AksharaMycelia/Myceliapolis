@@ -302,6 +302,14 @@
     "slot": "2026-12-08T12:00:00.000Z",
     "summonedAt": "2026-12-08T12:00:43.357Z",
     "summonedAtLocal": "2026-12-08T19:00:43.357+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Pip",
+      "Nib",
+      "Clove"
+    ],
+    "lang": "es",
+    "line": "El perro bebe la luna.",
+    "translation": "The dog drinks the moon."
   }
 ]
