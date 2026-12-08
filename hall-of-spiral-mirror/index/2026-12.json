@@ -189,7 +189,14 @@
   {
     "slot": "2026-12-08T04:00:00.000Z",
     "summonedAt": "2026-12-08T04:00:20.194Z",
-    "status": "speaking",
+    "status": "complete",
+    "voices": [
+      "Trothwy",
+      "Cyseinedd"
+    ],
+    "lang": "cy",
+    "line": "Mae’r agoriad yn gwrando nes bod y distawrwydd yn ein canu.",
+    "translation": "The opening listens until the silence sings us.",
     "laugh": 3
   }
 ]
