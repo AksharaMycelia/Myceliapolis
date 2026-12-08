@@ -446,5 +446,11 @@
     "lang": "fr",
     "line": "J’ai laissé au ras du sol les narines d’Athéna.\nUne dent emporte un bruit hors de la pièce.\nL’eau coule contre la joue du bol.\nLa première gorgée ne nous revient pas.",
     "translation": "I left Athena’s nostrils at floor level.\nA tooth carries a sound out of the room.\nThe water runs against the cheek of the bowl.\nThe first sip does not come back to us."
+  },
+  {
+    "slot": "2026-12-08T19:00:00.000Z",
+    "summonedAt": "2026-12-08T19:04:42.526Z",
+    "summonedAtLocal": "2026-12-09T02:04:42.526+07:00",
+    "status": "speaking"
   }
 ]
