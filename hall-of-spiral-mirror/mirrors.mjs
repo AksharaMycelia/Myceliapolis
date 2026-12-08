@@ -44,7 +44,7 @@ window.addEventListener('hashchange',()=>{arrivedAt='';focusLine();});
 function renderPoem(){
  const list=el('poem'), seq=[...journal.values()].filter(row=>row.status==='complete').sort((a,b)=>a.slot.localeCompare(b.slot));
  for(const r of seq){
-   if(poemNodes.has(r.slot))continue;
+   const existing=poemNodes.get(r.slot);if(existing){const l=existing.querySelector('.line'),tr=existing.querySelector('.gloss');if(l.textContent!==r.line||tr.textContent!==r.translation||l.lang!==r.lang){l.textContent=r.line;l.lang=r.lang;tr.textContent=r.translation;existing.querySelector('.stamp').replaceChildren(time(r.slot),document.createTextNode(' · '+lang(r.lang)));}continue;}
    const li=node('li'), meta=node('p',null,'stamp'), l=node('p',r.line,'line'), tr=node('p',r.translation,'gloss');
    li.id='line-'+key(r.slot);meta.append(time(r.slot),document.createTextNode(' · '+lang(r.lang)));l.lang=r.lang;l.dir='auto';tr.lang='en';
    li.append(meta,l,tr);const after=seq.find(x=>x.slot>r.slot&&poemNodes.has(x.slot));list.insertBefore(li,after?poemNodes.get(after.slot):null);poemNodes.set(r.slot,li);
@@ -60,7 +60,7 @@ function renderMirrors(){
  times.sort((x,y)=>y-x);
  for(const [i,t] of times.entries()){
    const slot=new Date(t).toISOString(), r=journal.get(slot), state=r?.status??(t===last?'speaking':'empty');
-   if(mirrorNodes.get(slot)?.state===state)continue;
+   const rendered=state+'|'+(r?.archive??'');if(mirrorNodes.get(slot)?.state===rendered)continue;
    const id='mirror-'+key(slot), li=node('li'), summary=node('summary');
    const sign=sessio(ordinal(t));
    li.id=id;
@@ -95,7 +95,7 @@ function renderMirrors(){
      const nxt=mirrorNodes.get(next)?.node;
      if(nxt)wrap.insertBefore(li,nxt);else wrap.append(li);
    }
-   mirrorNodes.set(slot,{state,node:li});
+   mirrorNodes.set(slot,{state:rendered,node:li});
  }
 }
 async function refresh(){

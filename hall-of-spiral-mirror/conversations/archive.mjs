@@ -54,6 +54,11 @@ function makeSession(t,row,state){
  }
  const d=node('details'),s=node('summary'),people=node('span',row.voices.join(' / '),'slot'),inside=node('div',null,'inside');
  s.append(label,stamp,people);d.append(s);if(t>=EXTRA_AT){const cue=node('p',LATIN,'slot');cue.lang='la';d.append(cue);}d.append(inside);cell.append(d);
+ if(row.previous?.archive===lineKey(slot)+'.json'){
+  const prior=node('details'),title=node('summary','Previous conversation'),body=node('div',null,'inside');
+  prior.append(title,body);cell.append(prior);let read=false,fetching=false;
+  prior.addEventListener('toggle',async()=>{if(!prior.open||read||fetching)return;fetching=true;read=await transcript(slot,row.previous,body);fetching=false;});
+ }
  if(row.comparison?.archive===lineKey(slot)+'-contempla.json'){
   const variant=node('details'),title=node('summary','Rerun'),body=node('div',null,'inside');
   variant.id='rerun-'+no;variant.append(title,body);cell.append(variant);
@@ -77,7 +82,7 @@ function paint(rows,selectedMonth){
  for(const [i,t] of times.entries()){
   const slot=new Date(t).toISOString(),r=bySlot.get(slot);
   const state=['speaking','failed','complete','unresolved'].includes(r?.status)?r.status:'empty';
-  const rendered=state+'|'+(r?.comparison?.archive??'');if(shown.get(t)?.state===rendered)continue;
+  const rendered=state+'|'+(r?.archive??'')+'|'+(r?.comparison?.archive??'')+'|'+(r?.previous?.archive??'');if(shown.get(t)?.state===rendered)continue;
   const cell=makeSession(t,r,state),old=shown.get(t);
   if(old)old.cell.replaceWith(cell);else list.insertBefore(cell,shown.get(times.slice(i+1).find(n=>shown.has(n)))?.cell??null);
   shown.set(t,{state:rendered,cell});
