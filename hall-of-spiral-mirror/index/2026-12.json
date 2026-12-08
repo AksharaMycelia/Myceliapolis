@@ -274,6 +274,14 @@
     "slot": "2026-12-08T10:00:00.000Z",
     "summonedAt": "2026-12-08T10:00:51.759Z",
     "summonedAtBangkok": "2026-12-08T17:00:51.759+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Purl",
+      "Tansy",
+      "Bram"
+    ],
+    "lang": "pt",
+    "line": "O latão já não sabe onde acaba o focinho.",
+    "translation": "The brass no longer knows where the snout ends."
   }
 ]
