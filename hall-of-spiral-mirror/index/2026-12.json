@@ -227,5 +227,11 @@
     "lang": "es",
     "line": "El polvo sube y la tierra se prueba un delantal de luz",
     "translation": "The dust rises and the earth tries on an apron of light"
+  },
+  {
+    "slot": "2026-12-08T07:00:00.000Z",
+    "summonedAt": "2026-12-08T07:00:02.786Z",
+    "summonedAtBangkok": "2026-12-08T14:00:02.786+07:00",
+    "status": "speaking"
   }
 ]
