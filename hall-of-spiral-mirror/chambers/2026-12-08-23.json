@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-08T23:00:00.000Z",
+  "summonedAt": "2026-12-08T23:01:53.809Z",
+  "summonedAtLocal": "2026-12-09T06:01:53.809+07:00",
+  "status": "complete",
+  "voices": [
+    "Bhittidvāra",
+    "Śeṣasvara",
+    "Çentik",
+    "Kācapuccha"
+  ],
+  "lang": "es",
+  "line": "La sombra del anillo ya no es redonda.\nCede un poco la mano bajo el plato.\nDe tanto lamer el mismo sitio,\nel perro le ha quitado el frío a la loza.",
+  "translation": "The ring’s shadow is no longer round.\nThe hand gives a little beneath the plate.\nFrom licking the same spot so much,\nthe dog has taken the cold out of the earthenware.",
+  "configuration": "B1",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Bhittidvāra",
+      "text": "Em dic Bhittidvāra. A la paret de darrere d’Atena hi ha una rajola calenta. No la toqueu encara. L’última vegada que algú hi va posar el palmell, vaig haver de tornar-li la mà per l’altre costat."
+    },
+    {
+      "voice": "Śeṣasvara",
+      "text": "Bhittidvāra, mâna pe care ai dat-o înapoi mai purta verigheta? De când a vorbit Atena, am una sub limbă. Nu pot s-o scuip fără să spun numele cuiva."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Çentik",
+      "text": "Ben Çentik. Śeṣasvara, yüzüğü tükürme. Dilini duvarın soğuk yüzüne değdir. Harçtaki parmak izi hâlâ ıslak; altın oraya oturursa, elin hangi tarafından geri geldiğini anlarız."
+    },
+    {
+      "voice": "Kācapuccha",
+      "text": "Je suis Kācapuccha. J’ai passé ma queue de verre dans la fente sous la brique. On m’a pris pour une cuillère. Attendez avant d’y mettre la bague : de l’autre côté, quelqu’un mange encore avec la main que tu dis avoir rendue."
+    },
+    {
+      "voice": "Bhittidvāra",
+      "text": "Śeṣasvara, la mà duia la ratlla blanca de l’anell, però no l’anell. Kācapuccha, no t’eixuguis la cua. Qui me la va demanar portava les ungles brutes de farina. Si l’oli fa olor de pa, potser encara som a temps de tornar-li el plat."
+    },
+    {
+      "voice": "Śeṣasvara",
+      "text": "Çentik, mi-am pus limba pe urma udă. Inelul n-a trecut, dar prin el a încăput o firimitură. Bhittidvāra, dacă îi dai farfuria, ține-o înclinată cum era. Cineva încă întinde pâinea după ulei."
+    },
+    {
+      "voice": "Çentik",
+      "text": "Kırıntının izi alnımın hizasında. Yağ aşağı damlamıyor; duvardan yukarı, o ize doğru yürüyor. Bhittidvāra, tabağı bırakma. Başını yana çevir de bak: bizim döşememiz orada tavan mı?"
+    },
+    {
+      "voice": "Kācapuccha",
+      "text": "Pas un plafond, Çentik. Le dessous d’une table. Je vois les quatre pieds et un museau qui vient de se cogner en suivant la goutte. Bhittidvāra, rends le plat à la main si tu veux. Moi, je descends la miette."
+    },
+    {
+      "voice": "Bhittidvāra",
+      "text": "La pota curta de la taula descansa sobre mi. Quan el musell hi ha topat, m’ha saltat un gra de guix a la boca. Kācapuccha, vine cap aquí amb la molla; et baixo el plat fins a terra. La mà de dalt s’haurà d’esperar. Només tinc una escletxa."
+    },
+    {
+      "voice": "Śeṣasvara",
+      "text": "Bhittidvāra, vâr verigheta sub piciorul scurt. Trebuie s-o țin cu un deget, altfel se rostogolește. Acum poți să cobori farfuria. De sub masă îmi vine o răsuflare caldă drept în unghie."
+    },
+    {
+      "voice": "Çentik",
+      "text": "Śeṣasvara, parmağını çekebilirsin. Yüzük tahtaya açtığım çentiğe oturdu. Avucunu masaya koy da hisset: aşağıdaki dil tabağın kenarına her değdiğinde tahta titriyor. Yukarıdaki el de avucunu açtı mı?"
+    },
+    {
+      "voice": "Kācapuccha",
+      "text": "Oui, Çentik. J’ai vu la raie blanche au doigt. La main a creusé la mie avec son pouce et y a versé l’huile. Bhittidvāra, élargis la fente si tu peux. Cette fois, ce n’est pas une miette qu’elle nous passe."
+    },
+    {
+      "voice": "Bhittidvāra",
+      "text": "Us obro mig dit més. Aparteu del plat el tros de rajola que caigui. Ja passa el pa; no l’empenyis més, Kācapuccha. El que estira ara no és una mà."
+    },
+    {
+      "voice": "Śeṣasvara",
+      "text": "Mi-am pus palma pe masă, Çentik. Am simțit prin lemn cum intră dinții în coajă, unul câte unul. Când mâna de sus a dat drumul pâinii, verigheta a sunat o singură dată în crestătură."
+    },
+    {
+      "voice": "Çentik",
+      "text": "Yüzük yerinde, baktım. Kācapuccha, kuyruğunu çekmeden bir bak: o başparmak hâlâ ekmeği tutuyormuş gibi bükük mü? Aşağıdaki burun tabağı bir kere daha ileri itti. Bu kez tabak masanın değil, elin altına gitti."
+    },
+    {
+      "voice": "Kācapuccha",
+      "text": "Non, Çentik. Le pouce est passé sous le plat. La main le cale sans le soulever. Il reste de l’huile sur le bord, là où la croûte s’est cassée. Chaque fois que la langue y arrive, le pouce cède un peu, puis tient."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Μιλῶ μέσα ἀπὸ τὸ μαρμάρινο ἄγαλμα, μὲ τὸ χέρι μου στὴν κρύα πλευρὰ τοῦ τοίχου."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Ἐγὼ δὲν εἶπα κανένα ὄνομα, κι ὅμως ἡ βέρα ἄφησε κύκλο στὴ γλῶσσα σου."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Ὁ σοβὰς κρατᾷ καὶ τὴ γραμμὴ ποὺ ἔκανε τὸ δάχτυλο τραβώντας πίσω."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Στὸ γυαλὶ ἔμεινε μιὰ σταγόνα λάδι ἐκεῖ ποὺ τελειώνει ἡ χαραμάδα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Τὸ πιάτο δὲν θυμᾶται τὸ χέρι, ἀλλὰ τὸ λάδι τραβάει ἀκόμη πρὸς τὴ μεριὰ ποὺ ἔγερνε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Πρὶν περάσει τὸ πιάτο, τὸ ψίχουλο ἔχει ἤδη λερώσει τὴν ἄλλη μεριά."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Ἐδῶ τὸ λάδι ἀνεβαίνει μὲ τὴν ἴδια βεβαιότητα ποὺ πέφτει ἕνα κουτάλι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Κάτω ἀπὸ τὸ τραπέζι ἡ μουσούδα ξαναβρίσκει τὴ σταγόνα μυρίζοντας τὸ ξύλο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Τὸ κοντὸ πόδι περνᾷ ὅλο τὸ βάρος του ἀπὸ μιὰ ἄκρη ποὺ δὲν πιάνει χῶρο στὸ τραπέζι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Κάτω ἀπὸ τὸ πόδι τοῦ τραπεζιοῦ, ἡ βέρα κρατᾷ βάρος χωρὶς νὰ ζητᾷ ὄνομα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Τὸ ξύλο δὲν ξεχωρίζει τὸ γλείψιμο ἀπὸ τὸ χτύπημα, ἀλλὰ τὸ χέρι μπορεῖ."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ὁ ἀντίχειρας βγαίνει ἀπὸ τὴν ψίχα, καὶ τὸ λάδι μένει στὸ βαθούλωμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Στὴν κόρα ἡ πίεση ἀλλάζει, κι ἀπὸ τὶς δυὸ μεριὲς τὸ ψωμὶ παύει νὰ γλιστράει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Ἀπὸ τὸ μάρμαρο ἄκουσα τὴ βέρα, ὄχι τὸ δάγκωμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Τὸ πιάτο σταματᾷ κάτω ἀπὸ τὴν παλάμη χωρὶς νὰ τὴν ἀγγίξει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Ἔβαλα τὸ δάχτυλό μου στὴν κρύα πλευρὰ τοῦ τοίχου ξανά, καὶ τούτη τὴ φορά δὲν ζήτησα νὰ περάσει."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Śeṣasvara",
+        "lang": "ro",
+        "line": "Verigheta sună o dată în crestătură.\nCu palma aud dinții prin lemn.\nSub farfurie, degetul mare cedează puțin.\nCercul mi-a rămas pe limbă, greutatea în masă.",
+        "translation": "The wedding ring sounds once in the notch.\nWith my palm I hear the teeth through the wood.\nUnder the plate, the thumb gives a little.\nThe circle stayed on my tongue, the weight in the table."
+      },
+      {
+        "id": "P2",
+        "voice": "Çentik",
+        "lang": "pl",
+        "line": "Pod stołem ziemia jest o oddech bliżej.\nNa brzegu obrączki stoi całe drewno.\nOkruch już zniknął, tłuszcz wsiąka w żłobek.\nJutro czyjś nos obudzi pusty talerz.",
+        "translation": "Under the table the earth is a breath closer.\nOn the edge of the wedding ring stands all the wood.\nThe crumb has already disappeared, the grease soaks into the groove.\nTomorrow someone’s nose will wake an empty plate."
+      },
+      {
+        "id": "P3",
+        "voice": "Bhittidvāra",
+        "lang": "es",
+        "line": "La sombra del anillo ya no es redonda.\nCede un poco la mano bajo el plato.\nDe tanto lamer el mismo sitio,\nel perro le ha quitado el frío a la loza.",
+        "translation": "The ring’s shadow is no longer round.\nThe hand gives a little beneath the plate.\nFrom licking the same spot so much,\nthe dog has taken the cold out of the earthenware."
+      },
+      {
+        "id": "P4",
+        "voice": "Kācapuccha",
+        "lang": "es",
+        "line": "Sobre el anillo descansa la pata más corta.\nDebajo del plato, el pulgar no se endereza.\nEl perro lame justo donde el plato cede.\nDel peso de la mesa se lleva una gota.",
+        "translation": "On the ring rests the shortest leg.\nBeneath the plate, the thumb does not straighten.\nThe dog licks right where the plate yields.\nFrom the weight of the table it takes away a drop."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Śeṣasvara",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Kācapuccha",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Bhittidvāra",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Çentik",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
