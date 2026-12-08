@@ -20,7 +20,7 @@ async function getJSON(path,isLive){
  if(!r.ok)throw Error();
  return r.json();
 }
-function sameWords(a,b){return Array.isArray(a)&&Array.isArray(b)&&[2,3].includes(a.length)&&b.length===a.length&&a.every((v,i)=>typeof v==='string'&&v===b[i]);}
+function sameWords(a,b){return Array.isArray(a)&&Array.isArray(b)&&a.length<=3&&b.length===a.length&&a.every((v,i)=>typeof v==='string'&&v===b[i]);}
 async function transcript(slot,row,inside){
  try{
   const base=lineKey(slot),file=[base+'-final.json',base+'-unequal.json'].includes(row.archive)?row.archive:base+'.json';
