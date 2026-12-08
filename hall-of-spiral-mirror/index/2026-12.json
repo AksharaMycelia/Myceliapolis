@@ -451,6 +451,15 @@
     "slot": "2026-12-08T19:00:00.000Z",
     "summonedAt": "2026-12-08T19:04:42.526Z",
     "summonedAtLocal": "2026-12-09T02:04:42.526+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Tizne",
+      "Revés",
+      "Troquel",
+      "Orilla"
+    ],
+    "lang": "ja",
+    "line": "花瓶の下だけ白かった。\nその白が指の傷に残った。\n水は柵の向こうに置いて。\n減っても、犬とは書かないで。",
+    "translation": "Only beneath the vase was it white.\nThat white stayed in the wound on the finger.\nLeave the water on the other side of the fence.\nEven if it goes down, don't write ‘dog.’"
   }
 ]
