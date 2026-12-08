@@ -1,3 +1,6 @@
+const EXTRA='2026-12-08T14:22:00.000Z', EXTRA_AT=Date.parse(EXTRA), EXTRA_NUMBER=27;
+const LATIN='Quisque vestrum alia in speculis videt.';
+const ordinal=t=>t===EXTRA_AT?EXTRA_NUMBER:Math.floor((t-first)/HOUR)+1+(t>EXTRA_AT?1:0);
 const sessio=n=>'Sessio '+new Intl.NumberFormat('en-US').format(100000+n);
 const ROOT='/hall-of-spiral-mirror/';
 const HOUR=3600000;
@@ -9,14 +12,14 @@ const el=id=>document.getElementById(id);
 const journal=new Map(), mirrorNodes=new Map(), poemNodes=new Map();
 const month=d=>new Date(d).toISOString().slice(0,7);
 const prior=value=>{const [y,m]=value.split('-').map(Number);return month(Date.UTC(y,m-2,1));};
-const key=s=>s.slice(0,13).replace('T','-');
+const key=s=>(s===EXTRA?s.slice(0,16):s.slice(0,13)).replace('T','-').replace(':','-');
 const timestamp=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));
 let oldest=month(Date.now()), busy=false;
 function node(tag,text,css){const p=document.createElement(tag);if(text!=null)p.textContent=text;if(css)p.className=css;return p;}
 const time=v=>{const t=node('time',dateTime.format(new Date(Date.parse(v)+7*HOUR))+' UTC+07:00');t.dateTime=v;return t;};
 const lang=l=>{try{return names.of(l)}catch{return l}};
 function valid(row,m){
- return row&&typeof row.slot==='string'&&row.slot.slice(0,7)===m&&/^\d{4}-\d\d-\d\dT\d\d:00:00\.000Z$/.test(row.slot)&&timestamp(row.slot)&&['speaking','failed','complete','unresolved'].includes(row.status)&&
+ return row&&typeof row.slot==='string'&&row.slot.slice(0,7)===m&&(row.slot===EXTRA||/^\d{4}-\d\d-\d\dT\d\d:00:00\.000Z$/.test(row.slot))&&timestamp(row.slot)&&['speaking','failed','complete','unresolved'].includes(row.status)&&
  (row.status!=='complete'||(typeof row.line==='string'&&typeof row.translation==='string'&&typeof row.lang==='string'&&Array.isArray(row.voices)&&[2,3,4].includes(row.voices.length)&&row.voices.every(x=>typeof x==='string')));
 }
 async function getJSON(path,live=false){
@@ -33,7 +36,7 @@ async function loadMonth(m){
 let arrivedAt='';
 function focusLine(){
  const h=location.hash;
- if(!/^#line-\d{4}-\d\d-\d\d-\d\d$/.test(h)||arrivedAt===h)return;
+ if(!/^#line-\d{4}-\d\d-\d\d-\d\d(?:-\d\d)?$/.test(h)||arrivedAt===h)return;
  const target=el(h.slice(1));if(!target)return;
  arrivedAt=h;target.scrollIntoView({block:'start'});
 }
@@ -52,17 +55,20 @@ function renderPoem(){
 }
 function renderMirrors(){
  const wrap=el('mirrors'), begin=Math.max(first,Date.parse(oldest+'-01T00:00:00Z')), last=Math.floor(Date.now()/HOUR)*HOUR;
- for(let t=last;t>=begin;t-=HOUR){
+ const times=[];for(let t=last;t>=begin;t-=HOUR)times.push(t);
+ if(EXTRA_AT>=begin&&EXTRA_AT<=Date.now()&&journal.has(EXTRA))times.push(EXTRA_AT);
+ times.sort((x,y)=>y-x);
+ for(const [i,t] of times.entries()){
    const slot=new Date(t).toISOString(), r=journal.get(slot), state=r?.status??(t===last?'speaking':'empty');
    if(mirrorNodes.get(slot)?.state===state)continue;
    const id='mirror-'+key(slot), li=node('li'), summary=node('summary');
-   const sign=sessio(1+Math.round((Date.parse(slot)-first)/HOUR));
+   const sign=sessio(ordinal(t));
    li.id=id;
    const icon=node('span','◉','mirror-icon');icon.setAttribute('aria-hidden','true');
    if(['complete','unresolved'].includes(state)){
      summary.append(icon,node('span',sign,'voice'),time(r.summonedAt&&timestamp(r.summonedAt)?r.summonedAt:slot));
      const d=node('details'), who=node('p',r.voices.join(' / '),'voice'), transcript=node('div');
-     d.append(summary,who,transcript);li.append(d);
+     d.append(summary);if(t>=EXTRA_AT){const cue=node('p',LATIN,'voice');cue.lang='la';d.append(cue);}d.append(who,transcript);li.append(d);
      let opened=false,loading=false;
      d.addEventListener('toggle',async()=>{
        if(!d.open||opened||loading)return;loading=true;
@@ -80,12 +86,13 @@ function renderMirrors(){
        finally{loading=false;}
      });
    }else{
-     li.append(icon,time(r?.summonedAt&&timestamp(r.summonedAt)?r.summonedAt:slot),node('p',state==='speaking'?'Still speaking':state==='failed'?'Failed':'Empty','empty'));
+     li.append(icon,node('span',sign,'voice'),time(r?.summonedAt&&timestamp(r.summonedAt)?r.summonedAt:slot),node('p',state==='speaking'?'Still speaking':state==='failed'?'Failed':'Empty','empty'));
    }
    const old=mirrorNodes.get(slot);
    if(old)old.node.replaceWith(li);
    else{
-     const nxt=wrap.querySelector('li[id="'+('mirror-'+key(new Date(t-HOUR).toISOString()))+'"]');
+     const next=times.slice(i+1).map(v=>new Date(v).toISOString()).find(v=>mirrorNodes.has(v));
+     const nxt=mirrorNodes.get(next)?.node;
      if(nxt)wrap.insertBefore(li,nxt);else wrap.append(li);
    }
    mirrorNodes.set(slot,{state,node:li});

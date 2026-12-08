@@ -1,3 +1,6 @@
+const EXTRA='2026-12-08T14:22:00.000Z', EXTRA_AT=Date.parse(EXTRA), EXTRA_NUMBER=27;
+const LATIN='Quisque vestrum alia in speculis videt.';
+const ordinal=t=>t===EXTRA_AT?EXTRA_NUMBER:Math.floor((t-START)/HOUR)+1+(t>EXTRA_AT?1:0);
 const sessio=n=>'Sessio '+new Intl.NumberFormat('en-US').format(100000+n);
 const START=Date.parse('2026-12-07T13:00:00.000Z'),HOUR=3600000,ROOT='/hall-of-spiral-mirror/';
 const GIT='https://github.com/AksharaMycelia/Myceliapolis/blob/main/hall-of-spiral-mirror/chambers/';
@@ -8,10 +11,10 @@ const monthLabel=new Intl.DateTimeFormat('en-GB',{month:'long',year:'numeric',ti
 const local=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'medium',timeZone:'UTC'});
 const tzHour=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'});
 const language=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
-const lineKey=slot=>slot.slice(0,13).replace('T','-');
+const lineKey=slot=>(slot===EXTRA?slot.slice(0,16):slot.slice(0,13)).replace('T','-').replace(':','-');
 const node=(tag,text,css)=>{const t=document.createElement(tag);if(text!=null)t.textContent=text;if(css)t.className=css;return t};
 function hashSession(){const parsed=/^#session-([1-9]\d*)$/.exec(location.hash);return parsed?Number(parsed[1]):null;}
-function hashMonth(){const n=hashSession();if(!Number.isSafeInteger(n))return null;const t=START+(n-1)*HOUR;return t<=Date.now()?month(t):null;}
+function hashMonth(){const n=hashSession();if(!Number.isSafeInteger(n))return null;const t=n===EXTRA_NUMBER?EXTRA_AT:START+(n-1-(n>EXTRA_NUMBER?1:0))*HOUR;return t<=Date.now()?month(t):null;}
 let selected=hashMonth()??month(Date.now()),busy=false,firstOpen=true,viewMonth=null,arrivedAt='';
 const list=el('sessions'), shown=new Map();
 function time(v,seconds=false){const t=node('time',(seconds?local:tzHour).format(new Date(Date.parse(v)+7*HOUR))+' UTC+07:00');t.dateTime=v;return t;}
@@ -42,15 +45,15 @@ async function transcript(slot,row,inside){
  }catch{inside.replaceChildren(node('p','Transcript unavailable. Reopen the session to try again.','state'));return false;}
 }
 function makeSession(t,row,state){
- const slot=new Date(t).toISOString(), no=Math.floor((t-START)/HOUR)+1;
+ const slot=new Date(t).toISOString(), no=ordinal(t);
  const cell=node('li'), label=node('strong',sessio(no)),stamp=node('span',null,'slot');
  cell.id='session-'+no;
  const actual=row?.summonedAt;stamp.append(time(actual&&Number.isFinite(Date.parse(actual))?actual:slot,Boolean(actual)));
  if(!['complete','unresolved'].includes(state)){
-  cell.append(label,stamp,node('p',state==='speaking'?'Still speaking':state==='failed'?'Failed':'Empty','state'));return cell;
+  cell.append(label,stamp);if(t>=EXTRA_AT){const cue=node('p',LATIN,'slot');cue.lang='la';cell.append(cue);}cell.append(node('p',state==='speaking'?'Still speaking':state==='failed'?'Failed':'Empty','state'));return cell;
  }
  const d=node('details'),s=node('summary'),people=node('span',row.voices.join(' / '),'slot'),inside=node('div',null,'inside');
- s.append(label,stamp,people);d.append(s,inside);cell.append(d);
+ s.append(label,stamp,people);d.append(s);if(t>=EXTRA_AT){const cue=node('p',LATIN,'slot');cue.lang='la';d.append(cue);}d.append(inside);cell.append(d);
  let loaded=false,loading=false;
  const load=async()=>{if(loaded||loading)return;loading=true;loaded=await transcript(slot,row,inside);loading=false;};
  d.addEventListener('toggle',()=>{if(d.open)load();});
@@ -62,12 +65,15 @@ function paint(rows,selectedMonth){
  const bySlot=new Map(rows.map(r=>[r.slot,r]));
  const begin=Math.max(START,Date.parse(selectedMonth+'-01T00:00:00Z'));
  const end=Math.min(Math.floor(Date.now()/HOUR)*HOUR,Date.parse(shift(selectedMonth,1)+'-01T00:00:00Z')-HOUR);
- for(let t=end;t>=begin;t-=HOUR){
+ const times=[];for(let t=end;t>=begin;t-=HOUR)times.push(t);
+ if(EXTRA_AT>=begin&&month(EXTRA_AT)===selectedMonth&&EXTRA_AT<=Date.now()&&bySlot.has(EXTRA))times.push(EXTRA_AT);
+ times.sort((x,y)=>y-x);
+ for(const [i,t] of times.entries()){
   const slot=new Date(t).toISOString(),r=bySlot.get(slot);
   const state=['speaking','failed','complete','unresolved'].includes(r?.status)?r.status:'empty';
   if(shown.get(t)?.state===state)continue;
   const cell=makeSession(t,r,state),old=shown.get(t);
-  if(old)old.cell.replaceWith(cell);else list.insertBefore(cell,shown.get(t-HOUR)?.cell??null);
+  if(old)old.cell.replaceWith(cell);else list.insertBefore(cell,shown.get(times.slice(i+1).find(n=>shown.has(n)))?.cell??null);
   shown.set(t,{state,cell});
  }
  const h=location.hash,target=hashSession()!=null?el(h.slice(1)):null;
