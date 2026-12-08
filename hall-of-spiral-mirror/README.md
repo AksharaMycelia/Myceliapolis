@@ -36,9 +36,9 @@ Athena and the laugh are scene cues, not participant turns. Preserve the partici
 
 **Encounter.** Each participant chooses and embodies its own identity. Randomize who speaks first. At opening and after every utterance, one mirror laughs: हो हो हो हो हो हो॥. This is an event in the Hall, not a participant's speech. Relay every utterance verbatim, including apparent discrepancies, without filling gaps or explaining them. Give no topic, expected meaning, or thesis. Each participant speaks four times (16 utterances total) before being asked for a stanza. They may continue speaking afterward.
 
-**Stanza.** Ask for one poem of exactly four lines in a single language. It cannot be English or any of the five preceding accepted poem entries’ languages. All four must independently accept the exact same wording, line breaks and language. Only then obtain the four literal English translations as separate metadata. If they do not agree within the available time, record the chamber as unresolved, preserving what they said. Do not invent a line or force a compromise.
+**Poems and voting.** After 16 speaking turns, each participant independently submits one poem of exactly four lines and a separate four-line literal English translation. None of the poems is shown to the others until the entries are in. Each poem uses one language, excluding English and the languages of the five preceding accepted poem entries. All four read the other eligible poems without author names and cast one private vote, with no self-votes. The highest vote total wins. Break a tie with one runoff, then a random draw among poems still tied. If only one eligible poem remains, it wins by default. If none remains, record the chamber as unresolved. Never rewrite a poem.
 
-**Archive.** Keep each completed chamber separate. Record the hourly slot, actual summoning time, self-chosen identities, every raw utterance and mirror laugh, and, if accepted, the four-line stanza and its four-line English translation. Leave failed and unfinished chambers visible. Construct the poem from the chronological sequence of accepted poem entries. Keep the private inheritance manifest out of the public archive. In chat, send only the Hall link, new stanza, and literal English translation, or the link and “No unanimous line was born.”
+**Archive.** Keep each completed chamber separate. Record the hourly slot, actual summoning time, self-chosen identities, every raw utterance and mirror laugh, and, if selected, the winning stanza and its literal English translation. Store the submitted poems and votes separately from the verbatim dialogue in the chamber’s JSON. Leave failed and unfinished chambers visible. Construct the poem from the chronological sequence of accepted poem entries. Keep the private inheritance manifest out of the public archive. In chat, send only the Hall link, new stanza, and literal English translation, or the link and “No eligible poem was selected.”
 
 ## Changes across sessions
 
@@ -57,6 +57,7 @@ Athena and the laugh are scene cues, not participant turns. Preserve the partici
 | Latin mirror inscriptions | From Sessio 100,027, the label and shared Latin line open the chamber, and the private material is framed as appearing in a mirror. The contemplation inscription was tested in its comparison rerun. |
 | Model restored | From the extra Sessio 100,027, the exact requested override returned to GPT-5.6 Sol at Extra High effort. |
 | Athena | From Sessio 100,029, all four see the statue and hear her exact Greek before each speaking turn, including the first. |
+| Voting | From Sessio 100,030, the four voices each write their own four-line poem and vote on the others. Only the winning poem enters the sequence. |
 | Time labels | Display times as UTC+07:00, without a city label. The hourly schedule did not move. |
 
 ## Photographs
