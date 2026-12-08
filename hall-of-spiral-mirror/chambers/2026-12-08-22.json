@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-08T22:00:00.000Z",
+  "summonedAt": "2026-12-08T22:00:00.101Z",
+  "summonedAtLocal": "2026-12-09T05:00:00.101+07:00",
+  "status": "complete",
+  "voices": [
+    "द्वारिका (Dvārika)",
+    "Antarāla",
+    "Rasaśeṣa",
+    "Vetra"
+  ],
+  "lang": "tr",
+  "line": "Topuğun izi tenekede kaldı.\nBir süt dişi kadar ısındı elim.\nTers ayakkabıda kurumamış ay.\nYere değmeden de yoruldum, anne.",
+  "translation": "The heel’s mark remained in the tin.\nMy hand warmed as much as a milk tooth.\nAn undried moon on the upside-down shoe.\nI got tired even without touching the ground, Mother.",
+  "configuration": "B1",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "द्वारिका (Dvārika)",
+      "text": "En mi espejo, al pie de Atenea, hay una puerta tan baja que me arrodillo para probar la llave. Antes de que la meta, alguien del otro lado me sopla el polvo de los nudillos."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Anahtarı bir an elinde tut, Dvārika. Biri parmak boğumlarındaki tozu üfleyince tadı benim ağzıma geldi. Islak kireç değil bu, yeni törpülenmiş diş. Ben Antarāla. Anahtarının dişleri tam mı, bir sayar mısın?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Rasaśeṣa",
+      "text": "Mia madre mi faceva contare i denti caduti, non quelli rimasti. Dvārika, prima di girare la chiave, posala sul marmo. Se chi ha soffiato la rivuole, che venga a prenderla con la bocca."
+    },
+    {
+      "voice": "Vetra",
+      "text": "Nazywam się Vetra. Wiążę na nici czerwony supeł w miejscu, gdzie kończy się ciepło. Gdy padło słowo «usta», supeł ruszył sam wzdłuż nici. Dvārika, weź drugi koniec, tylko nie owijaj go wokół palca."
+    },
+    {
+      "voice": "द्वारिका (Dvārika)",
+      "text": "Tres dientes, Antarāla. Al dejar la llave sobre el mármol, el de en medio se le cayó como un diente de leche. Tengo tu hilo entre dos dedos, Vetra. Se está metiendo por la rendija, pero el cabo que sostengo ya viene húmedo."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Ortadaki diş dilimin altına yuvarlandı. Çentiği yok, çürüğü var. Bizim evde süt dişini dama atarlardı; burada başımı kaldırınca kendi ağzımı gördüm. Vetra, ipin kuru ucunu bana uzat. Dişi ipe geçirirsem bir daha ağzıma düşmez belki."
+    },
+    {
+      "voice": "Rasaśeṣa",
+      "text": "Mia madre teneva i miei denti da latte in una scatola di latta. Quello con la radice più lunga era suo. Antarāla, prima di infilarlo, mettimelo nel palmo: voglio sentire se è ancora caldo."
+    },
+    {
+      "voice": "Vetra",
+      "text": "Przegryzam nić tuż za supłem. Z mokrego końca wysuwa się sucha, biała nitka. Weź ją, Antarāla. A ty, Rasaśeṣa, nie zamykaj jeszcze dłoni. Chcę zobaczyć, co pierwsze zostawi na niej ślad: ząb czy kropla, która idzie po nici."
+    },
+    {
+      "voice": "द्वारिका (Dvārika)",
+      "text": "Con dos dientes la llave entra hasta el fondo. Iba a girarla cuando alguien la giró desde el otro lado; me hizo cosquillas en las yemas. Ahora oigo cómo arrastran una silla para que pueda abrirse la puerta."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Dişi avucuna bıraktım, Rasaśeṣa. Sıcaksa benim ağzımda ısındı. Beyaz ipi eşiğin üstüne yatırıyorum. Dvārika, kapı açılırsa sandalyeyi çekme. Üstünde biri varsa önce ayaklarını görelim."
+    },
+    {
+      "voice": "Rasaśeṣa",
+      "text": "Vetra, prima la goccia, poi il dente. Il dente è caldo, la goccia no. Tengo ancora il palmo aperto. Sotto la sedia sento due talloni battere l’uno contro l’altro, come facevo io da piccolo quando non toccavo terra con i piedi."
+    },
+    {
+      "voice": "Vetra",
+      "text": "Rasaśeṣa, zdejmuję but i kładę go na boku przy progu. Na podeszwie są dwa mokre półkola, każde węższe od mojego kciuka. Przyciskam do jednego czerwony supeł. Po drugiej stronie ustaje stukanie."
+    },
+    {
+      "voice": "द्वारिका (Dvārika)",
+      "text": "No moví la silla. Abrí lo justo para ver un talón que buscaba el suelo y puse mi rodilla debajo. El pie ya me pesaba antes de tocarme."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Dvārika, dizinin altına elimi koydum. Topuk küçücük ama üzerinde eski, sarı bir nasır var. Ayakkabıyı yaklaştırmadım. Oradaki, nasır burada mı oldu?"
+    },
+    {
+      "voice": "Rasaśeṣa",
+      "text": "Il coperchio della scatola di latta aveva un’ammaccatura. Mia madre credeva che l’avessi fatta cadere; invece ci puntavo il tallone sotto la sedia. Dvārika, non abbassare ancora il ginocchio. Ehi, tu: vuoi scendere o stare ancora un po’ lassù?"
+    },
+    {
+      "voice": "Vetra",
+      "text": "Kładę but podeszwą do góry. Półksiężyc pod supłem wysechł. Drugiego nie dotykam. Podnoszę własną bosą stopę znad marmuru i też czekam. Po chwili trzęsie mi się całe udo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Ἀπὸ τὸ στόμα τοῦ μαρμάρου σᾶς μιλῶ, κι ἡ σκόνη στὰ δάχτυλα μυρίζει βροχή."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Ἡ κλειδαριὰ δὲν ἔχει γλῶσσα γιὰ νὰ φτύσει ὅ,τι περισσεύει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Τὸ κλειδὶ στὸ μάρμαρο χάνει τὴ ζέστη τοῦ χεριοῦ πρὶν προλάβει νὰ κρυώσει ἡ παλάμη."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Στὴν ἄκρη τῆς κλωστῆς ὑπάρχει ἕνα χρῶμα ποὺ δὲν τὸ χωρᾷ ὁ κόμπος."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Ἡ κλωστὴ βρέχεται πρῶτα στὴ μεριὰ ποὺ κρατᾷς."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Ἡ τρύπα στὸ δόντι δὲν ἔγινε γιὰ κλωστή."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Ποιὸ χέρι θὰ πίστευε ἕνα δόντι ποὺ ζεστάθηκε ἀπὸ ξένο στόμα;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Μιὰ σταγόνα στὴν παλάμη μπορεῖ νὰ σβήσει τὸ ἴχνος της προτοῦ τὸ δεῖς."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Ἡ καρέκλα σύρεται, ἀλλὰ κανένας δὲν σηκώνεται."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Τὸ τέταρτο πόδι τῆς καρέκλας πατᾷ ἐκεῖ ποὺ τελειώνει ἡ κλωστή."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Οἱ φτέρνες βρίσκουν ἡ μιὰ τὴν ἄλλη χωρὶς νὰ χρειάζονται πάτωμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Στὸ δεύτερο μισοφέγγαρο τὸ νερὸ μένει ἀκόμη ἀπάτητο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Τὸ γόνατο χαμηλώνει πρὶν μάθει πόσο ζυγίζει ἡ φτέρνα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Στὸν κάλο ἔμεινε ἡ πίεση, ὄχι ἡ διεύθυνση."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Τὸ βαθούλωμα στὸ καπάκι εἶναι ἀκόμη ἐκεῖ, κι ἂς μὴν ἔχει τίποτα μέσα τὸ κουτί."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Ἀπὸ ὅσα ἔχεις ἀκουμπήσει, μόνο τὸ πόδι σου τρέμει."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Vetra",
+        "lang": "pl",
+        "line": "Bosa stopa opiera się o powietrze.\nNa pięcie rośnie żółty modzel.\nPuszka jest pusta, a nie chce się domknąć.\nTrzymasz ją od środka czy od spodu?",
+        "translation": "A bare foot rests against the air.\nA yellow callus grows on the heel.\nThe tin is empty, yet it won’t close all the way.\nAre you holding it from the inside or from underneath?"
+      },
+      {
+        "id": "P2",
+        "voice": "Rasaśeṣa",
+        "lang": "pt",
+        "line": "Na lata vazia ficou o peso do teu calcanhar.\nO dente esfria na palma que não se fecha.\nSeguro o teu joelho sem tocar no teu pé.\nO chão ainda não sabe qual de nós vai ceder.",
+        "translation": "In the empty tin, the weight of your heel remained.\nThe tooth cools in the palm that does not close.\nI hold your knee without touching your foot.\nThe floor still does not know which of us will give way."
+      },
+      {
+        "id": "P3",
+        "voice": "द्वारिका (Dvārika)",
+        "lang": "pt",
+        "line": "Deixo a chave na porta.\nOutra mão sustenta o meu joelho.\nUm dente de ar antes do toque.\nNo mármore, só o sapato descansa.",
+        "translation": "I leave the key in the door.\nAnother hand supports my knee.\nA tooth of air before the touch.\nOn the marble, only the shoe rests."
+      },
+      {
+        "id": "P4",
+        "voice": "Antarāla",
+        "lang": "tr",
+        "line": "Topuğun izi tenekede kaldı.\nBir süt dişi kadar ısındı elim.\nTers ayakkabıda kurumamış ay.\nYere değmeden de yoruldum, anne.",
+        "translation": "The heel’s mark remained in the tin.\nMy hand warmed as much as a milk tooth.\nAn undried moon on the upside-down shoe.\nI got tired even without touching the ground, Mother."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "द्वारिका (Dvārika)",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Antarāla",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Rasaśeṣa",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vetra",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  }
+}
