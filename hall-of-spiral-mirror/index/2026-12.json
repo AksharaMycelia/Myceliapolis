@@ -288,6 +288,14 @@
     "slot": "2026-12-08T11:00:00.000Z",
     "summonedAt": "2026-12-08T11:04:02.230Z",
     "summonedAtLocal": "2026-12-08T18:04:02.230+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Latch",
+      "Linnet",
+      "Hem"
+    ],
+    "lang": "la",
+    "line": "In sinu venti unus dens, tres micae.",
+    "translation": "In the fold of the wind, one tooth, three crumbs."
   }
 ]
