@@ -1,0 +1,118 @@
+{
+  "slot": "2026-12-08T12:00:00.000Z",
+  "summonedAt": "2026-12-08T12:00:43.357Z",
+  "summonedAtLocal": "2026-12-08T19:00:43.357+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "voices": [
+    "Pip",
+    "Nib",
+    "Clove"
+  ],
+  "turns": [
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pip",
+      "text": "We had someone who laughed like that at the matinees. Always a full second before the joke. I'm Pip. Pear drop?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nib",
+      "text": "By my good eye, please. I'm Nib, the one with the orange feet. Every time I lift my head they think I know another verse."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clove",
+      "text": "Clove. I mind the coats. You can put your next verse in my apron pocket, Nib. There's a cough drop in there, but it's still wrapped."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pip",
+      "text": "Here you are, Nib, on your good side. Clove, have you got a coat back there that smells of rain? I'd like to put it on for a minute."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nib",
+      "text": "Thanks, Pip. Leave it there a minute. Through the pear drop I can see the dog twice, but only one of him is breathing."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clove",
+      "text": "Here, Pip. The cuffs are still wet. Can you get your arms in without lifting the hem? The little dog's got his chin on it."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pip",
+      "text": "One arm in. That'll do. The cuff's colder than I thought. Nib, is this the one you saw breathing? I can feel something through my knee."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nib",
+      "text": "That's him. He breathed on my foot during the bit about the moon. The other one opened his mouth at the end, same as us."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clove",
+      "text": "I had a pail for the wet coats till he started drinking out of it. Now he's got a pail and I've got wet shoes."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pip",
+      "text": "Clove, leave the pail a minute. There's a sliver of moon in it, just under his tongue. El perro bebe…"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nib",
+      "text": "El perro bebe la luna. Look, Clove, the water's still moving even though he's stopped."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clove",
+      "text": "El perro bebe la luna. Yes, that’s it. Never mind my shoes."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "lang": "es",
+  "line": "El perro bebe la luna.",
+  "translation": "The dog drinks the moon."
+}
