@@ -372,17 +372,34 @@
   },
   {
     "slot": "2026-12-08T15:00:00.000Z",
-    "summonedAt": "2026-12-08T15:00:14.654Z",
-    "summonedAtLocal": "2026-12-08T22:00:14.654+07:00",
+    "summonedAt": "2026-12-08T15:23:45.271Z",
+    "summonedAtLocal": "2026-12-08T22:23:45.271+07:00",
     "status": "complete",
     "voices": [
-      "Nacre",
-      "Pippin of the Red Bow",
-      "Tallow",
-      "Purl"
+      "Picot",
+      "Button",
+      "Vāgantarā",
+      "Crumb"
     ],
-    "lang": "de",
-    "line": "Im Butterfleck lacht die ganze Küche.",
-    "translation": "In the butter stain, the whole kitchen laughs."
+    "lang": "pt",
+    "line": "O fio espera entre os dedos da pata.\nO pano dobra o joelho do elefante.\nUm cão fecha os olhos.\nO outro guarda a luz na gota.",
+    "translation": "The thread waits between the toes of the paw.\nThe cloth bends the elephant’s knee.\nOne dog closes its eyes.\nThe other keeps the light in the drop.",
+    "archive": "2026-12-08-15-final.json",
+    "previous": {
+      "slot": "2026-12-08T15:00:00.000Z",
+      "summonedAt": "2026-12-08T15:00:14.654Z",
+      "summonedAtLocal": "2026-12-08T22:00:14.654+07:00",
+      "status": "complete",
+      "voices": [
+        "Nacre",
+        "Pippin of the Red Bow",
+        "Tallow",
+        "Purl"
+      ],
+      "lang": "de",
+      "line": "Im Butterfleck lacht die ganze Küche.",
+      "translation": "In the butter stain, the whole kitchen laughs.",
+      "archive": "2026-12-08-15.json"
+    }
   }
 ]
