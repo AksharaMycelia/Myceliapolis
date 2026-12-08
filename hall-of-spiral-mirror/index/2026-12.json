@@ -316,6 +316,14 @@
     "slot": "2026-12-08T13:00:00.000Z",
     "summonedAt": "2026-12-08T13:00:28.553Z",
     "summonedAtLocal": "2026-12-08T20:00:28.553+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Clove",
+      "Latch",
+      "Wick"
+    ],
+    "lang": "fr",
+    "line": "Sous l’oreille, le fil tire son ombre jusqu’au dernier arrêt.",
+    "translation": "Under the ear, the thread pulls its shadow as far as the last stop."
   }
 ]
