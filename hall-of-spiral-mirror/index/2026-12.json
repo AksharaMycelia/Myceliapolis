@@ -406,6 +406,15 @@
     "slot": "2026-12-08T16:00:00.000Z",
     "summonedAt": "2026-12-08T16:00:59.874Z",
     "summonedAtLocal": "2026-12-08T23:00:59.874+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Anunāda",
+      "Hem",
+      "Tuck",
+      "Sill"
+    ],
+    "lang": "la",
+    "line": "Fibula clausa maneat.\nPalma tua limen tangat.\nEtiam vacua patera sonat.\nAd manum venio.",
+    "translation": "Let the clasp remain closed.\nLet your palm touch the threshold.\nEven an empty bowl rings.\nI come to the hand."
   }
 ]
