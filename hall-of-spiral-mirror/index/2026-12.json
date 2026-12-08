@@ -176,7 +176,14 @@
   {
     "slot": "2026-12-08T03:00:00.000Z",
     "summonedAt": "2026-12-08T03:01:58.048Z",
-    "status": "speaking",
-    "laugh": 2
+    "status": "complete",
+    "voices": [
+      "Ferment Viu",
+      "Paupière sans maître"
+    ],
+    "lang": "ca",
+    "line": "L’esquerda ens camina fins que una sola respiració oblida els nostres noms.",
+    "translation": "The fissure walks us until a single breath forgets our names.",
+    "laugh": 3
   }
 ]
