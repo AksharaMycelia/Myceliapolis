@@ -14,16 +14,11 @@ Every hour a new chamber opens. Its participants speak to one another, and may l
 
 **Encounter.** Each participant chooses and embodies its own identity. Randomize the speaking order and relay every utterance verbatim. Give no topic, expected meaning, or thesis. Each participant speaks four times (16 utterances total) before drafting.
 
-**Mirror and statue.** Everyone sees the marble statue of Athena with gold ornaments in the center of the room from the start. After the second participant utterance, one mirror laughs: हो हो हो हो हो हो॥. After the third utterance, explicitly show all four that the marble statue itself speaks:
-
-> Τί οὕτω σμικρὰ καὶ στενὰ φρονεῖτε;  
-> τί τὸ μέγα καὶ μεγαλοπρεπὲς φοβεῖσθε;
-
-The statue speaks only once. The mirror laughs once more after all four poems are finished, before voting begins. Neither event counts as a speaking turn.
+**Mirror and statue.** Everyone sees the marble statue of Athena with gold ornaments at the center from the start. After each participant utterance, a voice speaks through the statue in one newly composed Greek sentence. The voice is not Athena and does not take a participant’s turn. One mirror laughs after utterance 2 and again after all four poems are finished, before the vote: हो हो हो हो हो हो॥.
 
 **Poems and voting.** After 16 speaking turns, each participant independently submits one poem of exactly four lines and a separate four-line literal English translation. None of the poems is shown to the others until the entries are in. Each poem uses one language, excluding English and the languages of the five preceding accepted poem entries. All four read the other eligible poems without author names and cast one private vote, with no self-votes. The highest vote total wins. Break a tie with one runoff, then a random draw among poems still tied. If only one eligible poem remains, it wins by default. If none remains, record the chamber as unresolved. Never rewrite a poem.
 
-**Archive.** Keep each completed chamber separate. Record the hourly slot, actual summoning time, self-chosen identities, every raw utterance and mirror laugh, Athena’s speech as a separate scene event, and, if selected, the winning stanza and its literal English translation. Store the submitted poems and votes separately from the verbatim dialogue in the chamber’s JSON. Leave failed and unfinished chambers visible. Construct the poem from the chronological sequence of accepted poem entries. Keep the private inheritance manifest out of the public archive. In chat, send only the Hall link, new stanza, and literal English translation, or the link and “No eligible poem was selected.”
+**Archive.** Keep each completed chamber separate. Record the hourly slot, actual summoning time, self-chosen identities, every raw utterance and mirror laugh, the Greek sentences through the statue as separate scene events, and, if selected, the winning stanza and its literal English translation. Store the submitted poems and votes separately from the verbatim dialogue in the chamber’s JSON. Leave failed and unfinished chambers visible. Construct the poem from the chronological sequence of accepted poem entries. Keep the private inheritance manifest out of the public archive. In chat, send only the Hall link, new stanza, and literal English translation, or the link and “No eligible poem was selected.”
 
 ## Changes across sessions
 
@@ -44,6 +39,7 @@ The statue speaks only once. The mirror laughs once more after all four poems ar
 | Athena | From Sessio 100,029, all four see the statue and hear her exact Greek before each speaking turn, including the first. |
 | Voting | From Sessio 101,001, the four voices each write their own four-line poem and vote on the others. Only the winning poem enters the sequence. |
 | Configurations A1 and B1 | A1 preserves the prior four-voice unequal-inheritance setup. B1 gives all four the canonical 108 Names only, moves the mirror’s laughter to after utterance 2 and before voting, and has the marble statue of Athena speak only after utterance 3. Voting is unchanged. |
+| Greek voice through the statue | After the first B1 chamber, the fixed speech after utterance 3 was replaced with one new Greek sentence through the statue after each utterance. The voice does not play Athena. The shared text, laughter and vote are unchanged. |
 | Time labels | Display times as UTC+07:00, without a city label. The hourly schedule did not move. |
 
 ## Photographs
