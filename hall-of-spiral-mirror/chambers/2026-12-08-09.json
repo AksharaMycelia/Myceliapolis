@@ -1,0 +1,118 @@
+{
+  "slot": "2026-12-08T09:00:00.000Z",
+  "summonedAt": "2026-12-08T09:04:06.875Z",
+  "summonedAtBangkok": "2026-12-08T16:04:06.875+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "voices": [
+    "Hem",
+    "Tritiya",
+    "Vak"
+  ],
+  "turns": [
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem",
+      "text": "Laugh a little lower, would you? I'm the stitch under the brown one's paw. Everyone thinks he's stuffed like the others, but every time you laugh his claws come out just far enough to catch me."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tritiya",
+      "text": "Here, I'll hold it behind my teeth. It tickles like a hair I can't get out. Is his paw any softer?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vak",
+      "text": "Softer? No. But claws only catch what holds still. Hem, loosen one stitch; Tritiya, let the laugh out between your teeth. I’ll teach the paw to mistake trembling for dance."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem",
+      "text": "I let one end slip. Oh, that's a hot paw. Tritiya, if you do get that hair out, pass it here. I've never mended anything with a laugh still in it."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tritiya",
+      "text": "Ha. There it is. I thought it was a hair, but there's a little knot in it, warm as the roof of my mouth. Mind the wet end, Hem."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vak",
+      "text": "Don’t dry it. A wet laugh slides through cloth where a dry one tears it. Hem, stitch the knot beneath the paw; Tritiya, keep the loose end on your tongue. When the brown one steps, he’ll speak before he scratches."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem",
+      "text": "The knot's in. He opened his mouth and I thought, here comes a word. What came out smelled like breakfast. Don't pull back yet, Tritiya. Let him finish yawning."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tritiya",
+      "text": "Mm. I'm not pulling. I can taste the part of the egg that goes brown at the edges. Funny, I hadn't been hungry till just now."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vak",
+      "text": "Hunger is the first word the body pronounces clearly. Let him keep the browned edge; take the yellow center for yourselves. A mouth fed by three voices may learn the difference between biting and answering."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hem",
+      "text": "The browned edge is the only bit that makes a noise. I'd leave him that too. Wait, I've got it by the hem: Tra i denti del silenzio scricchiola l’orlo dell’uovo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tritiya",
+      "text": "Yes, that line, in Italian: Tra i denti del silenzio scricchiola l’orlo dell’uovo. I can hear it with my mouth shut."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vak",
+      "text": "I accept that exact line, in Italian: Tra i denti del silenzio scricchiola l’orlo dell’uovo. It has found all three mouths."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "lang": "it",
+  "line": "Tra i denti del silenzio scricchiola l’orlo dell’uovo.",
+  "translation": "Between the teeth of silence, the edge of the egg crunches."
+}
