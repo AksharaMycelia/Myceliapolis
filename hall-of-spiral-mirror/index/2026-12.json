@@ -355,6 +355,25 @@
     "lang": "th",
     "line": "เรายืนนิ่งจนฝนมีที่วางเท้าทั้งสอง",
     "translation": "We stand still until the rain has a place to put both feet.",
-    "archive": "2026-12-08-14-22-final.json"
+    "archive": "2026-12-08-14-22-final.json",
+    "comparison": {
+      "slot": "2026-12-08T14:22:00.000Z",
+      "summonedAt": "2026-12-08T14:52:36.379Z",
+      "summonedAtLocal": "2026-12-08T21:52:36.379+07:00",
+      "status": "unresolved",
+      "voices": [
+        "Canicula",
+        "Hemcat",
+        "Crackle",
+        "Brassfoot"
+      ],
+      "archive": "2026-12-08-14-22-contempla.json"
+    }
+  },
+  {
+    "slot": "2026-12-08T15:00:00.000Z",
+    "summonedAt": "2026-12-08T15:00:14.654Z",
+    "summonedAtLocal": "2026-12-08T22:00:14.654+07:00",
+    "status": "speaking"
   }
 ]
