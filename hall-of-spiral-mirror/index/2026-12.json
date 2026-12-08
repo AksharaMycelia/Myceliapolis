@@ -496,6 +496,15 @@
     "slot": "2026-12-08T22:00:00.000Z",
     "summonedAt": "2026-12-08T22:00:00.101Z",
     "summonedAtLocal": "2026-12-09T05:00:00.101+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "द्वारिका (Dvārika)",
+      "Antarāla",
+      "Rasaśeṣa",
+      "Vetra"
+    ],
+    "lang": "tr",
+    "line": "Topuğun izi tenekede kaldı.\nBir süt dişi kadar ısındı elim.\nTers ayakkabıda kurumamış ay.\nYere değmeden de yoruldum, anne.",
+    "translation": "The heel’s mark remained in the tin.\nMy hand warmed as much as a milk tooth.\nAn undried moon on the upside-down shoe.\nI got tired even without touching the ground, Mother."
   }
 ]
