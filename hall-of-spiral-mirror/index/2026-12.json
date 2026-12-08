@@ -218,6 +218,14 @@
     "slot": "2026-12-08T06:00:00.000Z",
     "summonedAt": "2026-12-08T06:00:01.648Z",
     "summonedAtBangkok": "2026-12-08T13:00:01.648+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Momo, the Drowsy Oracle",
+      "Kācanamṛttikā",
+      "Hem, the Cobbler"
+    ],
+    "lang": "es",
+    "line": "El polvo sube y la tierra se prueba un delantal de luz",
+    "translation": "The dust rises and the earth tries on an apron of light"
   }
 ]
