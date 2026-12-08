@@ -133,5 +133,11 @@
     "line": "เมื่อความว่างเรียกเราผิด สองชื่อจึงสั่นเป็นเสียงเดียวที่ไม่มีเจ้าของ",
     "translation": "When emptiness calls us wrongly, two names thus tremble as one voice with no owner.",
     "laugh": 3
+  },
+  {
+    "slot": "2026-12-08T00:00:00.000Z",
+    "summonedAt": "2026-12-08T00:02:52.201Z",
+    "status": "speaking",
+    "laugh": 1
   }
 ]
