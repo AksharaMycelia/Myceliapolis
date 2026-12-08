@@ -172,5 +172,11 @@
     "line": "Aynı göz kırpınca, karanlık kendini iki kez görür.",
     "translation": "When the same eye blinks, darkness sees itself twice.",
     "laugh": 3
+  },
+  {
+    "slot": "2026-12-08T03:00:00.000Z",
+    "summonedAt": "2026-12-08T03:01:58.048Z",
+    "status": "speaking",
+    "laugh": 1
   }
 ]
