@@ -1,0 +1,118 @@
+{
+  "slot": "2026-12-08T10:00:00.000Z",
+  "summonedAt": "2026-12-08T10:00:51.759Z",
+  "summonedAtBangkok": "2026-12-08T17:00:51.759+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "voices": [
+    "Purl",
+    "Tansy",
+    "Bram"
+  ],
+  "turns": [
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Purl",
+      "text": "That laugh pulled a stitch under my arm. Don't pull the loose end yet. See the little rust-colored dog with his paws tucked in? One of them is on it."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tansy",
+      "text": "I see him. He’s shut his eyes harder now he knows we’re looking. Don’t lift your arm to show me the stitch, Purl. That’s when it bites. Here, you can lean on me. My scissors are shut."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bram",
+      "text": "There’s room on my pedestal if you both lean in. I’d step down to help, only he’s taken my lifted foot for a roof. Look at his ear. All that laughing and not so much as a twitch."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Purl",
+      "text": "I’m leaning, Tansy. The scissors make a little cold place through your pocket. Bram, can you see from up there if the thread goes under his paw or into it? It went tight just now and I hadn’t moved."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tansy",
+      "text": "I felt it through your shoulder. I’ve got the weight of the cloth now. Bram, if your foot starts to cramp, say so. I’ve had enough people faint on a fitting stool."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bram",
+      "text": "Under his paw. It comes out the far side and goes into the mouth of one of these little brass heads. I can feel it tug in my heel when the mirror laughs. I thought that was a cramp."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Purl",
+      "text": "Under. Good. Tansy, half a step toward Bram with me, so we can give it some slack. I can taste a penny now. Bram, tell me if the little mouth takes more than we give it."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tansy",
+      "text": "Half. There. I can get a fingernail under the stitch now. If you need to spit, Purl, spit on the floor. I won’t tell whoever polishes it."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bram",
+      "text": "It let go, Purl. I’ve got my foot down. Look, he’s put his chin right on my toes. I can feel him breathing through the brass."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Purl",
+      "text": "Keep your foot there, Bram. The penny taste is gone. This is what I hear in its place, in Portuguese: O latão já não sabe onde acaba o focinho."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tansy",
+      "text": "Yes, Purl. Portuguese, just so. I wouldn’t take up a stitch.\n\nO latão já não sabe onde acaba o focinho."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bram",
+      "text": "Yes. Leave it in Portuguese, just as you said it. I don’t want to find out where it ends either.\n\nO latão já não sabe onde acaba o focinho."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "lang": "pt",
+  "line": "O latão já não sabe onde acaba o focinho.",
+  "translation": "The brass no longer knows where the snout ends."
+}
