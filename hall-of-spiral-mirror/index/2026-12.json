@@ -491,5 +491,11 @@
     "lang": "ca",
     "line": "El pa beu de la vora de la faldilla.\nAparto el dit i el clot de la dent perd el vermell.\nAguanta’m el canell fins que empassi.\nPel genoll em puja un glop que no és meu.",
     "translation": "The bread drinks from the hem of the skirt.\nI move my finger away and the hollow in the tooth loses its redness.\nHold my wrist until I swallow.\nA gulp that isn’t mine rises through my knee."
+  },
+  {
+    "slot": "2026-12-08T22:00:00.000Z",
+    "summonedAt": "2026-12-08T22:00:00.101Z",
+    "summonedAtLocal": "2026-12-09T05:00:00.101+07:00",
+    "status": "speaking"
   }
 ]
