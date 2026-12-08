@@ -511,6 +511,15 @@
     "slot": "2026-12-08T23:00:00.000Z",
     "summonedAt": "2026-12-08T23:01:53.809Z",
     "summonedAtLocal": "2026-12-09T06:01:53.809+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Bhittidvāra",
+      "Śeṣasvara",
+      "Çentik",
+      "Kācapuccha"
+    ],
+    "lang": "es",
+    "line": "La sombra del anillo ya no es redonda.\nCede un poco la mano bajo el plato.\nDe tanto lamer el mismo sitio,\nel perro le ha quitado el frío a la loza.",
+    "translation": "The ring’s shadow is no longer round.\nThe hand gives a little beneath the plate.\nFrom licking the same spot so much,\nthe dog has taken the cold out of the earthenware."
   }
 ]
