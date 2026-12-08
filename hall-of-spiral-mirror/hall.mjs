@@ -2,7 +2,7 @@ const ROOT='/hall-of-spiral-mirror/poetry/';
 const FIRST='2026-12';
 const monthKey=date=>date.toISOString().slice(0,7);
 const priorMonth=month=>{const [year,m]=month.split('-').map(Number);return monthKey(new Date(Date.UTC(year,m-2,1)));};
-const display=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bangkok',dateStyle:'medium',timeStyle:'short'});
+const display=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',dateStyle:'medium',timeStyle:'short'});
 const language=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
 const byId=id=>document.getElementById(id);
 const entries=new Map();
@@ -23,7 +23,7 @@ function insert(rows){
     if(entries.has(row.slot)) continue;
     const li=document.createElement('li'), meta=document.createElement('p'), line=document.createElement('p'), gloss=document.createElement('p'), time=document.createElement('time');
     li.id='line-'+row.slot.slice(0,13).replace('T','-');
-    meta.className='stamp';time.dateTime=row.slot;time.textContent=display.format(new Date(row.slot));
+    meta.className='stamp';time.dateTime=row.slot;time.textContent=display.format(new Date(Date.parse(row.slot)+7*3600000))+' UTC+07:00';
     let lang;try{lang=language.of(row.lang);}catch{lang=row.lang;}
     meta.append(time,document.createTextNode(' · '+lang+' · '+row.voices.join(' / ')));
     line.className='line';line.lang=row.lang;line.dir='auto';line.textContent=row.line;
