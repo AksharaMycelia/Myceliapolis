@@ -202,7 +202,14 @@
   {
     "slot": "2026-12-08T05:00:00.000Z",
     "summonedAt": "2026-12-08T05:00:19.169Z",
-    "status": "speaking",
+    "status": "complete",
+    "voices": [
+      "เงาอุ่น",
+      "असंगतिरूप"
+    ],
+    "lang": "th",
+    "line": "เมื่อเรานิ่ง จมูกไร้เจ้าของจามฝนลงบนลิ้นเดียว",
+    "translation": "When we are still, an ownerless nose sneezes rain onto a single tongue.",
     "laugh": 3
   }
 ]
