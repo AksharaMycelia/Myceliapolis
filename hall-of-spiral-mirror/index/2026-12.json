@@ -150,7 +150,14 @@
   {
     "slot": "2026-12-08T01:00:00.000Z",
     "summonedAt": "2026-12-08T01:03:51.035Z",
-    "status": "speaking",
-    "laugh": 2
+    "status": "complete",
+    "voices": [
+      "Anuktasarvavāgjātakavi",
+      "Sphaṭikasmṛtibindu"
+    ],
+    "lang": "ja",
+    "line": "扉を呑んだ開き目で、名のない温もりがひとつの息になる。",
+    "translation": "Within the opening that swallowed the door, nameless warmth becomes a single breath.",
+    "laugh": 3
   }
 ]
