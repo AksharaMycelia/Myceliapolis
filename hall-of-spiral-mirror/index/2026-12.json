@@ -311,5 +311,11 @@
     "lang": "es",
     "line": "El perro bebe la luna.",
     "translation": "The dog drinks the moon."
+  },
+  {
+    "slot": "2026-12-08T13:00:00.000Z",
+    "summonedAt": "2026-12-08T13:00:28.553Z",
+    "summonedAtLocal": "2026-12-08T20:00:28.553+07:00",
+    "status": "speaking"
   }
 ]
