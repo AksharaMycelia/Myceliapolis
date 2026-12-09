@@ -1,0 +1,216 @@
+{
+  "slot": "2026-12-09T07:00:00.000Z",
+  "summonedAt": "2026-12-09T07:00:03.596Z",
+  "summonedAtLocal": "2026-12-09T14:00:03.596+07:00",
+  "status": "complete",
+  "voices": [
+    "Nemi",
+    "Cinis",
+    "Lacuna",
+    "Rava"
+  ],
+  "lang": "fr",
+  "line": "Ne redressez pas la dalle sous laquelle une langue est passée.\nSi l’on vous demande où est le cristal, dites : à sa place.\nSous le bol, le reçu ne sait rien de la gorge.\nSi ça gratte de nouveau, ouvrez du côté qui a refroidi.",
+  "translation": "Do not straighten the slab beneath which a tongue passed.\nIf someone asks you where the crystal is, say: in its place.\nUnder the bowl, the receipt knows nothing of the throat.\nIf it scratches again, open on the side that cooled.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nemi",
+      "text": "Mi chiamo Nemi. A ogni battito di ciglia mi ritrovo con le mani pulite, anche se le ho appena affondate nella farina. La mia scodella, invece, ha ancora la crosta di lievito dell’inverno scorso. C’è un posto qui dove lasciar crescere un impasto senza che nessuno lo guardi?"
+    },
+    {
+      "voice": "Cinis",
+      "text": "Mi chiamo Cinis. Il grasso di pollo mi esce da sotto l’unghia ogni volta che piego il pollice. Nemi, posso mettere il mio scontrino sotto la tua scodella, a faccia in giù? Se viene qualcuno a contare le cene, vorrei che ne mancasse una."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Mi chiamo Lacuna. Dal buco di un molare mi arriva odore di cane bagnato, ma solo quando mi volto verso il muro. Il mio secchiello è qui, ancora tiepido. Nemi, metterei la scodella dietro il basamento: da lì la statua non la vede. Cinis, mi presti lo scontrino prima di nasconderlo? Voglio infilarlo nella fessura, a terra, e vedere se da fuori qualcuno lo tira."
+    },
+    {
+      "voice": "Rava",
+      "text": "Mi chiamo Rava. Quando alzo il piede destro, la mattonella sotto il tallone mi viene dietro. Lacuna, tieni il secchiello fermo dov’è: voglio fare un passo e trovare ancora, voltandomi, il punto da cui sono partito. Posso appoggiare il mio cristallo sul tuo orlo? L’ultima volta che l’ho messo a terra me lo sono ritrovato in bocca."
+    },
+    {
+      "voice": "Nemi",
+      "text": "Ho provato a battere le ciglia con le mani sopra la scodella: la farina non cade. Sparisce. Lacuna, se hai dell’acqua nel secchiello, versamene un dito qui dentro: provo a mescolare col manico della chiave. Cinis, se da fuori non lo tengono, il tuo scontrino può stare sotto la scodella, dietro il basamento."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Lacuna, non te lo presto. Se c’è un cane, non voglio che mangi la carta. Nemi, piego lo scontrino e lo metto sotto la scodella. Adesso mi stendo, con la guancia a terra, e spingo l’unghia nella fessura. Lacuna, dimmi se l’odore cambia."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Cinis, adesso dal molare mi arriva anche odore di terra smossa. Ritira il pollice, voglio guardare. Nemi, non ho acqua: nel secchiello c’è pollo. Stacco un boccone dall’osso. Rava, metti pure il cristallo sull’orlo, ora che ho tolto il coperchio. Il secchiello resta dov’è. Se alzi il piede accanto al muro e la mattonella ti segue, io guardo sotto."
+    },
+    {
+      "voice": "Rava",
+      "text": "Poso il cristallo sull’orlo. Alzo il piede: la mattonella sale, ma il grasso che Cinis ha lasciato nella fessura rimane lì. Lacuna, guarda se quella striscia fa angolo sotto il mio tallone. Se non fa angolo, non rimetto giù il piede: è così che l’altra volta ho chiuso il buco da cui ero entrato."
+    },
+    {
+      "voice": "Nemi",
+      "text": "Rava, tieni su il piede ancora un momento. Dalla mia parte vedo due gocce sotto la mattonella; una sta per cadere. Ci faccio scivolare la scodella. Lacuna, non metterci il pollo: mi basta che la crosta si bagni. Cinis, il tuo scontrino è rimasto dietro il basamento. Non volevo trascinarlo nel bagnato."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Nemi, lascia lo scontrino dov’è. Lacuna, ritiro il pollice: dalla fessura adesso mi viene aria fredda sotto l’unghia. Se mi passi il boccone, provo a posarlo dalla parte fredda. Non lo tengo fra le dita: non voglio che chi mangia debba toccarmi."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Rava, sotto il tuo tallone la striscia va dritta. Non abbassarlo ancora. Cinis, ti passo il boccone sul coperchio del secchiello. Fallo scivolare dalla parte fredda, ma non oltre il punto dove posso vederlo. Dal molare mi arriva ancora il pelo bagnato; adesso l’odore è così vicino che mi viene da starnutire. Mi metto con la guancia a terra. Se il coperchio torna vuoto, non basta."
+    },
+    {
+      "voice": "Rava",
+      "text": "Mi metto in ginocchio, col piede ancora sollevato. Riprendo il cristallo dall’orlo e lo incastro di taglio fra la mattonella e la parte asciutta della fessura. Nemi, sbriga la scodella appena hai la prima goccia. Voglio provare a sfilare il piede lasciando qui la mattonella. Se il cristallo si rompe, non raccoglietelo subito."
+    },
+    {
+      "voice": "Nemi",
+      "text": "Una goccia è bastata. Ho spinto la crosta nell’acqua col manico della chiave e ho tenuto gli occhi aperti finché non ho rimesso nella scodella anche il poco che mi era rimasto sul dito. Rava, puoi sfilare il piede: ho tolto la scodella. La rimetto sullo scontrino, dietro il basamento, e mi volto dalla parte del boccone."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Il coperchio non passa. Lo inclino e faccio scivolare il boccone sulla pietra fredda. Vedo il naso premere contro la fessura, poi la lingua tirare indietro la carne. Torna a leccare la striscia di grasso. Nemi, lo scontrino lascialo sotto la scodella. Non lo rivoglio."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Ho visto la mandibola muoversi due volte, poi la gola inghiottire. Quando il muso si ritira, il buco nel molare torna a sapermi di ferro. Cinis, riprendo il coperchio: dalla tua parte è ancora tiepido, dall’altra è freddo. Non lo chiudo. Rava, il secchiello è ancora al suo posto, se ti serve voltarti."
+    },
+    {
+      "voice": "Rava",
+      "text": "Sfilo il piede. Il cristallo si spezza e la mattonella ricade di traverso. Mi alzo, faccio un passo fino al secchiello e mi volto. Il punto da cui sono partito è ancora là. Lacuna, lascia la mattonella storta. Se domani ti chiedo dov’è il mio cristallo, dimmi che non l’ho perso: l’ho lasciato lì."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Αν ο σκύλος τραβήξει την απόδειξη, θα πείτε πως έφαγε ή θα σηκωθεί επιτέλους κάποιος να δει;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Αν το πάτωμα σας ακολουθεί, τι πρέπει να μείνει πίσω για να μπορείτε να πείτε ότι φύγατε;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Επικοινωνείτε στ’ αλήθεια ή απλώς δημιουργείτε την εντύπωση μυστηρίου;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Ο σκύλος κατάπιε χωρίς να περιμένει να συμφωνήσουν οι καθρέφτες για το τι είδαν."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rava",
+      "text": "Αν ο λαιμός κινηθεί, άφησέ τον να κινηθεί και δεύτερη φορά χωρίς να τον κάνεις ρολόι."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cinis",
+      "text": "Το όνομά σου χωράει ολόκληρο στην απόδειξη, αλλά προσπάθησε να το βάλεις στη ζυγαριά μαζί με το κρέας."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nemi",
+      "text": "Το ρολόι ξέρει πότε άνοιξε το ταμείο, αλλά δεν έχει καταπιεί ποτέ τίποτα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lacuna",
+      "text": "Αν η πλάκα γίνει ίσια, ποιος θα θυμηθεί ότι άνοιγε;"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lacuna",
+        "lang": "fr",
+        "line": "Ne redressez pas la dalle sous laquelle une langue est passée.\nSi l’on vous demande où est le cristal, dites : à sa place.\nSous le bol, le reçu ne sait rien de la gorge.\nSi ça gratte de nouveau, ouvrez du côté qui a refroidi.",
+        "translation": "Do not straighten the slab beneath which a tongue passed.\nIf someone asks you where the crystal is, say: in its place.\nUnder the bowl, the receipt knows nothing of the throat.\nIf it scratches again, open on the side that cooled."
+      },
+      {
+        "id": "P2",
+        "voice": "Rava",
+        "lang": "sv",
+        "line": "Leta inte i min mun efter kristallen.\nDen ligger i skärvor under den sneda plattan.\nSkjut köttet över den kalla stenen.\nSe efter om strupen rör sig.",
+        "translation": "Do not look in my mouth for the crystal.\nIt lies in shards beneath the crooked tile.\nPush the meat across the cold stone.\nSee whether the throat moves."
+      },
+      {
+        "id": "P3",
+        "voice": "Nemi",
+        "lang": "es",
+        "line": "El recibo dice a qué hora se compró el pollo.\nNadie anotó la hora en que tragó el perro.\nSi parpadeas y se te borra la harina de las manos,\nbusca mi llave detrás de la estatua.",
+        "translation": "The receipt says at what time the chicken was bought.\nNo one wrote down the time when the dog swallowed.\nIf you blink and the flour vanishes from your hands,\nlook for my key behind the statue."
+      },
+      {
+        "id": "P4",
+        "voice": "Cinis",
+        "lang": "la",
+        "line": "Chartam sub patera reliqui.\nSi massa creverit, chartam ne eruas.\nAd lapidem obliquum mitte carnem.\nCanis non nomen tuum esurit.",
+        "translation": "I left the paper under the bowl.\nIf the dough has risen, do not dig out the paper.\nSend meat to the crooked stone.\nThe dog does not hunger for your name."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Cinis",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nemi",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rava",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Cinis",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nemi",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rava",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1",
+    "tieBreak": {
+      "method": "uniform_random",
+      "pool": [
+        "P1",
+        "P4"
+      ],
+      "winner": "P1"
+    }
+  }
+}
