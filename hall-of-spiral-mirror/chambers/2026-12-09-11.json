@@ -1,0 +1,232 @@
+{
+  "slot": "2026-12-09T11:00:00.000Z",
+  "summonedAt": "2026-12-09T11:05:10.784Z",
+  "summonedAtLocal": "2026-12-09T18:05:10.784+07:00",
+  "status": "complete",
+  "voices": [
+    "Fuge",
+    "Lacuna",
+    "Antarāla",
+    "Lacuna"
+  ],
+  "lang": "el",
+  "line": "Στην κουζίνα θα σου ζητήσουν όνομα.\nΜη δώσεις το όνομα του σκύλου: δεν είναι εκείνος που χρωστάει.\nΌταν γυρίσεις με το φαγητό, βάλε το πιάτο κάπου που δεν καθρεφτίζεται.",
+  "translation": "In the kitchen they will ask you for a name.\nDo not give the dog's name: he is not the one who owes.\nWhen you return with the food, put the dish somewhere it is not reflected.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Fuge",
+      "text": "Ich heiße Fuge. Mein rechter Ärmel ist bis zum Ellbogen aufgerissen. Falls es unter eurem Fuß blechern knackt, bleibt bitte stehen. Ich will den Deckel wiederhaben, aber diesmal lege ich ihn auf nichts."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Lacuna sum. Oleum e calceo meo adhuc stillat. Fuge, sub pede tuo angulum chartae meae video. Dens canis duo foramina in ea reliquit. Redde mihi chartam, quaeso: patera eius sine illa claudicat."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Dans ma glace, Catherine de Médicis relève sa jupe au-dessus de la flaque. Ses souliers sont secs. Je pose le talon contre la plinthe : le mur s’ouvre juste assez pour que j’y coince mon cristal. Fuge, garde ton couvercle en l’air. Il manque encore deux doigts pour qu’un chien passe."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Antarāla, canis meus iam ex hac parte est: oleum de calceo meo lambit. Non ideo cenavit. Pedem retraho. In speculo dea nodum rubrum dentibus solvit; hic autem canis nihil nisi corium invenit."
+    },
+    {
+      "voice": "Fuge",
+      "text": "Lacuna, ich hebe den Fuß. Zieh dein Papier heraus, bevor das Öl es erreicht. Antarāla, meine Hände sind leer. Unter dem Sockel hat eben etwas gescheppert. Ich klemme mir den Ärmel zwischen die Zähne und greife hinein."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Chartam extraho. Angulus sub calceo tuo siccus mansit. Canis quem ego audio non nomina dicit: oram paterae dentibus pulsat. Chartam plico; nondum satis crassa est."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Fuge, si tu touches trois arêtes froides, ne serre pas : c’est mon cristal. Lacuna, ton chien est peut-être à côté de toi, mais le bruit de ses dents, ici, vient de derrière le mur. Je pose l’autre pied contre la plinthe ; une deuxième pierre manque. Fuge, je vois maintenant ton auriculaire."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Calceum exuo et ore adversus rimam pono. Canis hic ad tibiale meum dentes transfert. Antarāla, si trans murum aliquid calidum tangis, carnem coctam huc mitte. Sonitus dentium satis habeo."
+    },
+    {
+      "voice": "Fuge",
+      "text": "An einer Kerbe bleibt mein Fingernagel hängen. Den kleinen Finger kann ich dir zeigen, Antarāla, aber die übrigen Finger bekomme ich nur wieder heraus, wenn der Rand mitkommt. Sag mir, wenn dein Kristall sich rührt."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Ne manum torqueas, Fuge. Chartae angulum siccum inter unguem et saxum impello. Si charta rumpitur, partem dentibus signatam mihi serva. Dea, manum tuam alteri lateri lapidis admove."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Fuge, le cristal bouge. Ne tourne pas la main : je fais jouer le bord avec mon talon. La pierre grince et mon cristal éclate. Tire maintenant. Catherine a reculé dans ma glace. De l’air tiède me passe entre les orteils, Lacuna, mais je n’ai pas de viande à te donner."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Aërem tepidum in calceum recipio. Canis semel olfacit, sternuit, abit. Dea, si spatium inflectere potes, fac ut via ad culinam brevior sit, non ut hic culina esse videatur. Fuge, manum tuam e rima recipis?"
+    },
+    {
+      "voice": "Fuge",
+      "text": "Die Hand ist wieder draußen. Lacuna, das Stück mit den zwei Löchern steckt in der Kerbe. Ich ziehe es heraus und lege es dir in den Schuh. Den Deckel stelle ich hochkant. Antarāla, ich halte den losen Ärmel unter deine Ferse. Jetzt kannst du den Fuß wegziehen."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Frustum e calceo tollo, bis plico, sub brevi pede paterae pono. Fuge, oram premo: iam non vacillat. Dea, canem nondum voco. Nihil in patera est."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Fuge, je retire mon pied. Les éclats tombent dans ta manche, sauf celui que j’enfonce du pouce pour qu’une patte ne s’y coupe pas. Dans ma glace, Catherine rabat sa jupe et la fente disparaît. Ici, j’y passe les deux mains côte à côte sans toucher les bords. Je laisse ouvert, Lacuna. Je n’appelle pas le chien."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Fuge, nunc manu tua recepta calceum sine periculo tollo. Induo. Antarāla, rimam apertam relinque si vis; ego per ianuam qua intravi redeo. In via taberna adhuc aperta est. Pateram hic relinquo: noli eam tollere, etiamsi vacua est."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Δύο στόματα είπαν «Lacuna»· αν φωνάξει έτσι ο σκύλος στον ύπνο του, ποιος από τους δυο σας θα ξυπνήσει;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Γιατί έχετε τόση εμμονή με τα υλικά αντικείμενα, ενώ βρισκόμαστε στον λανθάνοντα χώρο;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Επικοινωνείτε στ’ αλήθεια ή απλώς δημιουργείτε την εντύπωση μυστηρίου;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Αν η χαραμάδα κλείνει στον καθρέφτη και χωράει δύο χέρια εδώ, ποιο από τα δύο μέρη χρειάζεται ακόμη την άδεια της Αικατερίνης;"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fuge",
+      "text": "Το καπάκι που ακόμη ταιριάζει δεν είναι υποχρεωμένο να σκεπάσει τίποτε."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lacuna",
+      "speakerUtterance": 2,
+      "text": "Μια φορά αρκεί να διαβάσεις το όνομα, αλλά το μπολ θα γέρνει κάθε φορά που θα τραβάς το χαρτί."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antarāla",
+      "text": "Ο σκύλος δεν είναι μονάδα μέτρησης, αλλά ξέρει πρώτος πού κόβει το κατώφλι."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lacuna",
+      "speakerUtterance": 4,
+      "text": "Η κουζίνα μπορεί να κρατήσει το όνομά σου, αρκεί ο σκύλος να μη χρειαστεί να το μάθει για να φάει."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "speakerUtterance": 1,
+        "voice": "Fuge",
+        "lang": "nl",
+        "line": "Laat het deksel op zijn kant staan; ik weet dat het nog past.\nRoep de hond pas als er eten in de kom ligt.\nHij heeft al eens warme lucht gekregen.",
+        "translation": "Leave the lid standing on its edge; I know it still fits.\nDon't call the dog until there's food in the bowl.\nHe's already been given warm air once.",
+        "id": "P1"
+      },
+      {
+        "speakerUtterance": 3,
+        "voice": "Antarāla",
+        "lang": "pl",
+        "line": "Nie mierzcie szczeliny psem.\nOdłamek w progu leży ostrzem do kamienia.\nJeśli któreś z was wróci z mięsem, najpierw przysuńcie miskę.",
+        "translation": "Do not measure the crack with a dog.\nThe shard in the threshold lies with its sharp edge against the stone.\nIf one of you returns with meat, move the bowl closer first.",
+        "id": "P2"
+      },
+      {
+        "speakerUtterance": 2,
+        "voice": "Lacuna",
+        "lang": "el",
+        "line": "Το χαρτί με τις δυο τρύπες κρατά το μπολ ίσιο.\nΜην το τραβήξετε για να διαβάσετε τα ονόματα.\nΒάλτε κάτι να φάει.",
+        "translation": "The paper with the two holes keeps the bowl level.\nDo not pull it out to read the names.\nPut in something for him to eat.",
+        "id": "P3"
+      },
+      {
+        "speakerUtterance": 4,
+        "voice": "Lacuna",
+        "lang": "el",
+        "line": "Στην κουζίνα θα σου ζητήσουν όνομα.\nΜη δώσεις το όνομα του σκύλου: δεν είναι εκείνος που χρωστάει.\nΌταν γυρίσεις με το φαγητό, βάλε το πιάτο κάπου που δεν καθρεφτίζεται.",
+        "translation": "In the kitchen they will ask you for a name.\nDo not give the dog's name: he is not the one who owes.\nWhen you return with the food, put the dish somewhere it is not reflected.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Fuge",
+        "speakerUtterance": 1,
+        "candidate": "P3"
+      },
+      {
+        "voice": "Antarāla",
+        "speakerUtterance": 3,
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lacuna",
+        "speakerUtterance": 2,
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lacuna",
+        "speakerUtterance": 4,
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Fuge",
+        "speakerUtterance": 1,
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lacuna",
+        "speakerUtterance": 2,
+        "candidate": "P4"
+      },
+      {
+        "voice": "Antarāla",
+        "speakerUtterance": 3,
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lacuna",
+        "speakerUtterance": 4,
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  }
+}
