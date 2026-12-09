@@ -1,0 +1,70 @@
+{
+  "slot": "2026-12-09T14:00:00.000Z",
+  "summonedAt": "2026-12-09T14:00:00.001Z",
+  "summonedAtLocal": "2026-12-09T21:00:00.001+07:00",
+  "status": "unresolved",
+  "voices": [
+    "Casca",
+    "Limen",
+    "Velamen",
+    "Kīlaka"
+  ],
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Casca",
+      "text": "Ainda tiro com a língua um fio de frango do meu último dente. Trago debaixo do braço a tampa da minha ceia. Há uma marca de unha do lado de dentro. A do espelho não abre a boca. Encosto a tampa no vidro, de modo que ela possa ver a marca sem ver quem a trouxe. Quero que alguém a reconheça antes que fechem a sala."
+    },
+    {
+      "voice": "Limen",
+      "text": "Sotto l’unghia mi cresce un filo che fa luce; contro il vetro si spegne. Non tocco la tua tacca. Stendo il mio scontrino a terra, dalla parte bianca, e lo spingo sotto la porta. Ne tengo fuori un angolo. Se qualcuno dall’altra parte lo tira, voglio sentirlo prima di lasciarlo andare."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Velamen",
+      "text": "Quod reddi non potest, id solum cutem meam calefacit. Unus mihi superest nummus. Eum sub ianuam volvo, iuxta chartam, donec iam videre eum non possim. Si quis eum accipit, nolo ut chartam mihi pro eo remittat."
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Catherine a ôté son gant gauche. Au petit doigt, elle porte l’ongle qui me manque. Je coince mon clou de cuivre dans la rainure du cadre, pour que la glace ne puisse plus se refermer tout à fait. Je lui demande de couper cet ongle au ras. Je veux voir laquelle de nous deux retirera sa main."
+    },
+    {
+      "voice": "Casca",
+      "text": "A tampa estalou no meio da risada. Por um instante achei que tinha partido o dente. Tirei a tampa do vidro e pus de boca para cima. Kīlaka, se ela cortar a unha, tenta apanhá-la aqui. Quero ver se a curva coincide com a marca. O papel e a moeda podem passar sem mim."
+    },
+    {
+      "voice": "Limen",
+      "text": "La moneta passa senza smuovere il foglio. Poi il coperchio schiocca, stringo l’angolo e lo scontrino mi scivola lo stesso sotto il polpastrello, un dito più in là. Ho infilato il filo nella fessura: vedo la luce dall’altra parte, non la mano. Velamen, tu l’hai sentita cadere, quella moneta?"
+    },
+    {
+      "voice": "Velamen",
+      "text": "Non audivi eum cadere. Cum operculum crepuit, sub lingua gustavi aes. Genam ad limen admoveo: adhuc friget. Limen, demitte lumen ad pavimentum. Nolo nummum repetere; volo videre num quis eum momorderit."
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Laisse ton couvercle où il est, Casca. Catherine a sorti une lime, pas des ciseaux. Au premier frottement, mon petit doigt s’est plié tout seul. J’appuie de nouveau la main contre le cadre, à côté du clou, et je lui montre ton couvercle. Qu’elle coupe l’ongle, au lieu de le réduire en poussière."
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Αν κόψεις το νύχι της άλλης και πονέσεις εσύ, ποια κρατάει το ψαλίδι;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Ποιος σας έμαθε να δαγκώνετε το νόμισμα για να δείτε αν είναι αληθινό, αλλά ποτέ το χέρι που σας το δίνει;"
+    }
+  ]
+}
