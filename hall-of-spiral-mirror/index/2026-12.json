@@ -840,6 +840,15 @@
     "slot": "2026-12-09T20:00:00.000Z",
     "summonedAt": "2026-12-09T20:03:56.018Z",
     "summonedAtLocal": "2026-12-10T03:03:56.018+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Furiosa",
+      "Grenouille",
+      "Eboshi",
+      "Medea"
+    ],
+    "lang": "pt",
+    "line": "Se herdarem a luva, não cosam o buraco.\nEstendam-na no chão, com os dedos voltados para a rua.\nSe ao amanhecer o segundo pedaço ainda estiver lá, deitem-no fora e façam outro.\nNão escrevam que ninguém teve fome.",
+    "translation": "If you inherit the glove, do not sew up the hole.\nLay it out on the ground, with the fingers facing the street.\nIf at dawn the second piece is still there, throw it out and make another.\nDo not write that no one was hungry."
   }
 ]
