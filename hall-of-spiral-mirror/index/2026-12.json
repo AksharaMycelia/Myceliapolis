@@ -691,6 +691,15 @@
     "slot": "2026-12-09T11:00:00.000Z",
     "summonedAt": "2026-12-09T11:05:10.784Z",
     "summonedAtLocal": "2026-12-09T18:05:10.784+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Fuge",
+      "Lacuna",
+      "Antarāla",
+      "Lacuna"
+    ],
+    "lang": "el",
+    "line": "Στην κουζίνα θα σου ζητήσουν όνομα.\nΜη δώσεις το όνομα του σκύλου: δεν είναι εκείνος που χρωστάει.\nΌταν γυρίσεις με το φαγητό, βάλε το πιάτο κάπου που δεν καθρεφτίζεται.",
+    "translation": "In the kitchen they will ask you for a name.\nDo not give the dog's name: he is not the one who owes.\nWhen you return with the food, put the dish somewhere it is not reflected."
   }
 ]
