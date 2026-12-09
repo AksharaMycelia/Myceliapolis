@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-09T03:00:00.000Z",
+  "summonedAt": "2026-12-09T03:00:00.001Z",
+  "summonedAtLocal": "2026-12-09T10:00:00.001+07:00",
+  "status": "complete",
+  "voices": [
+    "Anuktākṣara",
+    "Kīlaka",
+    "Śilākarṇa",
+    "Tuzcu"
+  ],
+  "lang": "el",
+  "line": "Το βρεγμένο ξύλο σήκωσε το μάρμαρο μια τρίχα.\nΣτο πανί έμεινε μισό φεγγάρι στεγνό.\nΈξω το σκυλί έβαλε τη γλώσσα του στη λακκούβα.\nΜε κάθε γουλιά πρόβαλλε λίγη ακόμη πέτρα.",
+  "translation": "The wet wood lifted the marble a hair.\nA dry half-moon remained on the cloth.\nOutside the dog put its tongue in the hollow.\nWith every sip a little more stone came into view.",
+  "configuration": "B1",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Anuktākṣara",
+      "text": "Adım Anuktākṣara. Ben mermer tozunu süpürürüm. Bu sabah Athena’nın eteğinin altında altından bir balık kılçığı buldum. Dilimin ucuna değdirdim: hâlâ ılıktı. Heykel gelmeden önce burada kim yemek yedi?"
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Ben Kīlaka, kaidenin altındaki takoz. Kimin yediğini görmedim; sofra bezinin bir ucu benimle mermerin arasında kaldı. Anuktākṣara, bezi çekme. Elini altına sok da bak. Bir kaşık var orada, sapı hâlâ birinin elinde."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Śilākarṇa",
+      "text": "Ben Śilākarṇa. Kaşığın çanağına tırnağımla bir kez vurdum. Mermerin içinden iki vuruş geldi; ikincisini dişimde duydum. Anuktākṣara, kılçığın sivri ucuyla o dişe dokunur musun? Sesin hangi tarafta kaldığını anlamam gerek."
+    },
+    {
+      "voice": "Tuzcu",
+      "text": "Ben Tuzcu. Anuktākṣara, kılçığı dişe değdirmeden avucuma koy. Üzerinde tuz kaldıysa hangi sofradan geldiğini bilirim. Kaşığıysa bana uzatmayın. Geçen kış sapından tuttum da el değil, dirseğine kadar bütün kol peşimden geldi."
+    },
+    {
+      "voice": "Anuktākṣara",
+      "text": "Tuzcu, avucunu aç. Kılçığı dişe değdirmedim. Ama ucundaki bir taneyi çoktan yuttum; dilimde limon kabuğunun acısı kaldı. Şu altın parçasını tanımazsan bir de bana bak. Belki sofradan kaldırılan şey tabak değil bendim."
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Anuktākṣara, yutkunduğunda mermerin ağırlığı üstümden kalktı. Bir an bezin altını gördüm: tabak izlerinin arasında bir süt dişi, dibinde de incecik mavi bir ip. Tuzcu, geçen kış o kolun yeninde böyle bir iplik var mıydı?"
+    },
+    {
+      "voice": "Śilākarṇa",
+      "text": "İpi çekmeyin. Süt dişini ağzımdaki boşluğa oturttum; ipin öteki ucu mermerin altında gerildi. Orada biri çiğniyor. Kīlaka, kaideyi bir soluk daha tut. Çenemi kapatırsam lokması yarıda kalacak."
+    },
+    {
+      "voice": "Tuzcu",
+      "text": "Kīlaka, o mavi ipi yenin ağzına ben diktim. Düğümü dışarıda bıraktım ki eli yetişmeyen dişiyle çözebilsin. Anuktākṣara, kılçıkta tuz kalmamış. Ben şu kıvrıma bir tutam bırakıyorum. Śilākarṇa, lokma hangi tarafa giderse tuzu da o tarafa it. Bu kez önce biz tatmayalım."
+    },
+    {
+      "voice": "Anuktākṣara",
+      "text": "Kīlaka, süpürgemin sapını yanına sıkıştırdım. Ağırlık geri gelirse önce sap kırılsın. Yerde bekleyen taneye dokunmadım. Yağmurda ben kardeşimin tasına avucumu çatı ederdim; son lokmasına kadar su benim kolumdan akardı."
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Bir soluk daha, Śilākarṇa. Sap çatladı ama kırılmadı. Çatlağa yağmur doldu; suyun gidecek yeri yok. Anuktākṣara, kardeşin son lokmasını bitirince avucunu hemen çeker miydin? Aşağıda biri kaşığı bıraktı, ama tası daha tutuyor."
+    },
+    {
+      "voice": "Śilākarṇa",
+      "text": "Tuzu dilimle bezin altına sürdüm. İp gevşedi, süt dişi dilimin üstüne düştü. Kīlaka, kaşığı çatlağın dibine uzattım; sapı aşağıdaki tasa değiyor. Yağmur bu kez kol aramasın."
+    },
+    {
+      "voice": "Tuzcu",
+      "text": "Geçen kıştan kalma yeni hep cebimde taşıdım. Kaşığın yanına bırakıyorum, ağzı tasa dönük. Tası tutan el üşüdüyse parmaklarını içine soksun. Kīlaka, sakın öteki ucundan tutma. Bu kez çekip kimin eli olduğuna bakmayacağım."
+    },
+    {
+      "voice": "Anuktākṣara",
+      "text": "Hayır, hemen çekmezdim. Kardeşim tası bileğime değdirene kadar beklerdim. Bir defasında çekmeyi unuttum da başını uzatıp avucumun kenarından akan suyu içti. Burada bileğimi tasa dayamayacağım. Çekiliyorum; aşağıdaki istediği kadar doldursun."
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Yenin ucunu tutmadım. Süpürgenin sapı suyu çekip şişiyor; mermer artık benim üstümde değil. İlk kez bir parmak yana kayabildim. Tası geri çekerken yeni yırtmasın diye kıymığı içeri büktüm. Şimdi tası alıp giderlerse bize ses gelmeyecek."
+    },
+    {
+      "voice": "Śilākarṇa",
+      "text": "Kaşığın sapı hafifledi. Tası çektiler; taşa vurmadı. Süt dişini kuru izin yanına koydum, üstüne değil. Kīlaka, kulağımı taştan kaldırdım. Yanımda bir parmak daha yer var."
+    },
+    {
+      "voice": "Tuzcu",
+      "text": "Anuktākṣara, kılçığın hangi sofradan geldiğini hâlâ bilmiyorum. Yerdeki taneyi cebime koydum. Eşiğin dışında bir köpek taşın çukurunda biriken suyu diliyle alıyor. Su ağzına yetişsin diye kaşığı aradım önce. Sonra ayağımı çektim; çukurun öteki yanı daha derinmiş."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Δεν είμαι η Αθηνά, αλλά μέσα από το μαρμάρινο άγαλμα μπορώ ακόμη να μυρίσω το λεμόνι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Όταν γέλασε ο καθρέφτης, το χέρι έσφιξε τη λαβή μια στάλα παραπάνω."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Το δεύτερο χτύπημα άργησε γιατί βρήκε ένα δόντι εκεί που περίμενε τοίχο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Το μανίκι στέγνωσε πριν από το χέρι και κράτησε το σχήμα ενός αγκώνα που δεν είχε πια μέσα του."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Από το τραπέζι λείπει μόνο ό,τι δεν άφησε κύκλο στο πανί."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Το μπλε νήμα είναι ξεθωριασμένο μόνο από τη μεριά που έβλεπε το παράθυρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Ανάμεσα στις δυο μπουκιές ακούγεται βροχή σε μια στέγη που δεν φαίνεται από δω."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Ένας κόκκος αλατιού έπεσε έξω από την πτυχή και, αντί να κατρακυλήσει, περίμενε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Η βροχή ήξερε τον δρόμο ως τον αγκώνα σου, μα όχι το όνομα του αδελφού σου."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Όταν σώπασε το κουτάλι, ακούστηκε για πρώτη φορά το βάρος του μπολ."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Η πρώτη σταγόνα κύλησε από τη λαβή στο μπολ χωρίς να λερώσει το τραπεζομάντιλο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Το μανίκι πήρε πάλι σχήμα χωρίς κανείς μας να δει τα δάχτυλα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Το μπολ δεν είπε πόσο ήθελε και το νερό δεν το ρώτησε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Μπορεί να μας μείνει μόνο το στεγνό ημικύκλιο όπου πατούσε το μπολ."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Στο πλάτος ενός δαχτύλου χωράει να περάσει το νήμα χωρίς να τεντωθεί."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Έξω από το κατώφλι η γλώσσα του σκύλου σηκώνει το νερό πιο γρήγορα απ’ όσο μπορώ να το μετρήσω."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Anuktākṣara",
+        "lang": "it",
+        "line": "Il legno beve sotto il peso del marmo.\nIl cane beve nella pietra, dal lato più profondo.\nNel fango il mio piede ha lasciato un’altra scodella.\nLa lascio alla pioggia.",
+        "translation": "The wood drinks beneath the weight of the marble.\nThe dog drinks in the stone, from the deeper side.\nIn the mud my foot has left another bowl.\nI leave it to the rain."
+      },
+      {
+        "id": "P2",
+        "voice": "Kīlaka",
+        "lang": "el",
+        "line": "Το βρεγμένο ξύλο σήκωσε το μάρμαρο μια τρίχα.\nΣτο πανί έμεινε μισό φεγγάρι στεγνό.\nΈξω το σκυλί έβαλε τη γλώσσα του στη λακκούβα.\nΜε κάθε γουλιά πρόβαλλε λίγη ακόμη πέτρα.",
+        "translation": "The wet wood lifted the marble a hair.\nA dry half-moon remained on the cloth.\nOutside the dog put its tongue in the hollow.\nWith every sip a little more stone came into view."
+      },
+      {
+        "id": "P3",
+        "voice": "Śilākarṇa",
+        "lang": "de",
+        "line": "Neben dem trockenen Halbkreis liegt ein Milchzahn.\nAm Löffelstiel hängt ein Tropfen.\nVor der Schwelle trinkt der Hund aus einer Mulde.\nErst als ich das Ohr vom Stein nehme, höre ich ihn.",
+        "translation": "Beside the dry semicircle lies a milk tooth.\nA drop hangs from the spoon handle.\nIn front of the threshold the dog drinks from a hollow.\nOnly when I lift my ear from the stone do I hear him."
+      },
+      {
+        "id": "P4",
+        "voice": "Tuzcu",
+        "lang": "fi",
+        "line": "Hiha säilytti kyynärpään mutkan.\nMaitohampaan vieressä kivi jäi kuivaksi.\nKoiran juodessa vedenraja siirtyi kynnen leveyden verran.\nVesi valui kenkääni, kun väistin.",
+        "translation": "The sleeve kept the bend of the elbow.\nBeside the milk tooth the stone stayed dry.\nAs the dog drank, the waterline moved by the width of a claw.\nWater ran into my shoe when I moved aside."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Anuktākṣara",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Śilākarṇa",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Kīlaka",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tuzcu",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  }
+}
