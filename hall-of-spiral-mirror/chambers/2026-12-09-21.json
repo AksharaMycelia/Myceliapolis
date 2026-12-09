@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-09T21:00:00.000Z",
+  "summonedAt": "2026-12-09T21:00:00.001Z",
+  "summonedAtLocal": "2026-12-10T04:00:00.001+07:00",
+  "status": "complete",
+  "voices": [
+    "Kreia",
+    "Salieri",
+    "Ripley",
+    "Raskólnikov"
+  ],
+  "line": "Meine Vermutung müsst ihr nicht miterben.\nLegt euch die Pappe auf die Hand, mit dem Haar nach unten.\nWenn es euch sticht, wisst ihr, auf welcher Seite ihr seid.\nWo der Hund ist, wisst ihr darum noch nicht.",
+  "lang": "de",
+  "translation": "You don’t have to inherit my guess along with it.\nLay the cardboard on your hand, with the hair facing down.\nIf it pricks you, you know which side you’re on.\nThat still doesn’t tell you where the dog is.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Kreia",
+      "text": "J’ai posé ma soucoupe ébréchée au pied de la statue. Un filament sort de mon talon nu et s’enfonce dans le sol ; là-dessous, un chien renifle si près que son souffle me chauffe la plante du pied. Je cherche par où lui passer la soucoupe. Ne la poussez pas du bout du pied : il connaît le bruit qu’elle fait quand je la pose, et celui qu’elle fait quand on la chasse."
+    },
+    {
+      "voice": "Salieri",
+      "text": "Non tocco il piattino. Nel mio specchio Caterina de’ Medici fa passare un ago sotto una porta dipinta sul muro. Mi sdraio e metto il pollice di traverso alla crepa: ha due polpastrelli, ma solo quello senza impronta sente il caldo. Se il cane soffia anche qui, premo il mio sigillo di cera sul punto. Voglio trovare i cardini prima che richiudano la sala."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ripley",
+      "text": "A caixa de latão é minha. Toda vez que a abro, tenho na boca o gosto do que ela ainda pode comprar. Agora é gordura morna. Kreia, inclina o pires só um pouco para mim. Quero que o cão coma antes que alguém me peça um recibo. Salieri, não tapes a fenda com cera ainda."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Ripley, no te pido el recibo. Tengo un pedazo de pollo bajo mi tapa de cartón; la grasa me atraviesa la palma y cae por el dorso, pero la carne no pasa. En mi espejo, Hello Kitty Mahakali apoya la cara en el suelo y el lazo se le mancha por debajo. Kreia, deja el plato donde el perro lo oyó. Le arrimo la carne. Si la toma, quiero mi tapa de vuelta, aunque sólo vuelva una esquina."
+    },
+    {
+      "voice": "Kreia",
+      "text": "Ripley, je soulève un bord de la soucoupe ; l’autre reste là où le chien l’a entendue. Quand le miroir a ri, mon fil s’est tendu de côté. Il y a maintenant trois coups de griffe sous le pouce de Salieri, puis plus rien. Raskólnikov, glisse un coin de ton carton sous le bord que je tiens, avec du gras dessous. Garde le poulet entier pour quand il pourra passer. Le carton, tiens-le comme on tient quelque chose qu’on est prêt à lâcher."
+    },
+    {
+      "voice": "Salieri",
+      "text": "Non tappo la crepa, Ripley. I primi due colpi erano caldi; al terzo qualcosa mi ha sollevato l’unghia. Ho premuto la mia cera contro il pollice, non sul pavimento: c’è rimasto un ricciolo di ruggine. Kreia, quando il tuo filo tira di lato, va verso il piattino o se ne allontana? Se forzo il cardine dal lato sbagliato, la porta gli cade addosso."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Quando levantaste a borda do pires, a gordura esfriou na minha boca. Não quer dizer que esfriou na mão dele. Raskólnikov, arranca um fiapo e deixa-o pender do cartão. Não metas a mão nessa fenda depois do que aconteceu à unha do Salieri. A moeda ainda está na caixa. Se o fiapo sumir, não a gasto."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Ripley, saco una hebra larga sin desprenderla de mi tapa. La paso untada bajo el borde que sostiene Kreia, sin meter los dedos. No tira: se hincha desde la punta y el cartón se arquea hacia mí, como si alguien se apoyara del otro lado para levantarse. El pollo sigue aquí, entero. ¿Me sujetas la esquina con tu moneda? No para pagar. Quiero soltar la mano sin que la tapa le caiga encima."
+    },
+    {
+      "voice": "Kreia",
+      "text": "Vers la soucoupe, Salieri, sous le bord que je n’ai pas bougé. Chaque fois que le carton se bombe, quelque chose appuie un peu plus fort sur mon talon. Je ne sais pas si c’est le chien qui monte ou la pierre qui descend. J’enfonce ma soucoupe à plat dans la fente, le côté rugueux en haut. Ne soulève pas encore la pierre : attends que les griffes touchent la faïence. Je reconnaîtrai le bruit."
+    },
+    {
+      "voice": "Salieri",
+      "text": "Aspetto il rumore. Ho inciso due tacche nel sigillo con un dente e l’ho tenuto contro la pietra, dalla parte opposta al piattino. Una tacca si è spianata. Da me la pietra scende. Nel mio specchio Caterina ha levato l’ago dalla porta: è piegato a squadra. Punto la spalla contro lo stipite, non contro la lastra. Se sentiamo le unghie, provo a farla scorrere, non ad alzarla."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Prendo o teu canto do cartão com a moeda de lado, Raskólnikov. A ponta de lá fica solta. A caixa aberta não me dá gosto de nada agora, nem de gordura fria. Podes tirar a mão. Mas se o cão morder o cartão para levar a carne, não contes comigo para puxar de volta."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Pongo el pollo en la loza, donde acaba el cartón, y retiro la mano. Me sigue goteando el dorso. No tires, Ripley; si se lleva la tapa con la carne, que se la lleve. Quiero una esquina que vuelva de allá, no una que yo le haya arrancado. Kreia, oigo primero un rasguño seco y luego un golpe de loza, como si algo hubiera apoyado todo su peso de una vez. ¿Es ése el ruido que conoces?"
+    },
+    {
+      "voice": "Kreia",
+      "text": "Le grattement, non. Le coup sec, oui : il met toujours une patte entière dans la soucoupe. Elle me glisse des doigts et mon fil me tire jusqu’au genou. Puis j’entends la langue au bord de l’ébréchure, entre deux bouchées. Salieri, tu peux faire coulisser la pierre. Pas jusqu’à moi : juste assez pour qu’il puisse se retourner avec sa soucoupe."
+    },
+    {
+      "voice": "Salieri",
+      "text": "Un palmo, Kreia. La pietra scorre e viene a nudo il perno: ha due denti, uno lucido e uno rugginoso. Ci premo il sigillo col polpastrello che non lascia impronte. Nel mio specchio Caterina ha ancora l’ago sotto la sua porta; da lei non si è aperto niente. Tengo la spalla dov’è finché il piattino non smette di strisciare."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Do meu lado, ouvi a pedra, não ouvi mastigar. Kreia, não o faças voltar só para eu ouvir também. Deixo a moeda no cartão e fecho a caixa vazia. Agora só sinto o gosto do sangue no lugar onde mordi a língua enquanto esperava."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "La tapa se va por debajo de la moneda sin llevársela. Cuando deja de raspar la loza, asoma una esquina blanda. Abro la mano y la dejo caer. La grasa me cruza la palma como antes; un pelo blanco, prendido en las fibras, se queda de este lado. Ripley, tu moneda sigue donde la pusiste. Yo me guardo la esquina sin limpiarla."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Για μια φορά το νόμισμα ας κρατήσει κάτι ανοιχτό χωρίς να το αγοράσει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Μην τραβήξετε το χαρτόνι για να μάθετε αν στην άλλη άκρη έχει δόντια."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Το νόμισμα έμεινε εκεί που το βάλατε· η τρίχα όχι."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kreia",
+      "text": "Έμαθες τη διαφορά ανάμεσα στο να σε θυμούνται και στο να βρίσκουν το πιάτο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ripley",
+      "text": "Το άδειο κουτί έμαθε επιτέλους να δέχεται κάτι που δεν αγόρασες."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Salieri",
+      "text": "Η σκουριά ξέρει ποια μεριά υποχωρεί, όχι ποιος έσπρωξε."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raskólnikov",
+      "text": "Η τρίχα δείχνει τη μεριά του χεριού, όχι τη διεύθυνση του σκύλου."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ripley",
+        "lang": "ja",
+        "line": "空の箱はおまえにやる。\n犬が何を食べたか知りたくなっても、呼び戻すな。\n箱のふたを開けて雨に当てろ。\n水がたまったら、犬の口が届くところへ置け。",
+        "translation": "I give you the empty box.\nEven if you want to know what the dog ate, don’t call it back.\nOpen the lid of the box and leave it in the rain.\nWhen water collects, put it where the dog’s mouth can reach it."
+      },
+      {
+        "id": "P2",
+        "voice": "Raskólnikov",
+        "lang": "de",
+        "line": "Meine Vermutung müsst ihr nicht miterben.\nLegt euch die Pappe auf die Hand, mit dem Haar nach unten.\nWenn es euch sticht, wisst ihr, auf welcher Seite ihr seid.\nWo der Hund ist, wisst ihr darum noch nicht.",
+        "translation": "You don’t have to inherit my guess along with it.\nLay the cardboard on your hand, with the hair facing down.\nIf it pricks you, you know which side you’re on.\nThat still doesn’t tell you where the dog is."
+      },
+      {
+        "id": "P3",
+        "voice": "Salieri",
+        "lang": "pl",
+        "line": "Z wosku nie odczytasz, kto otworzył.\nRdza w zagłębieniu po zębie powie ci, z której strony kamień ustępuje.\nPo tamtej stronie pies jadł.\nPo twojej mogło być cicho.",
+        "translation": "From the wax you won’t read who opened it.\nThe rust in the hollow left by a tooth will tell you from which side the stone gives way.\nOn that side a dog was eating.\nOn yours it may have been quiet."
+      },
+      {
+        "id": "P4",
+        "voice": "Kreia",
+        "lang": "ja",
+        "line": "欠けた皿が戻ってきても、私のものとは呼ばないでくれ。犬が寝床から起き上がらずに舌を伸ばせるところに置いてくれ。床の下で皿を引きずる音がしても、それは私からの返事じゃない。",
+        "translation": "Even if the chipped dish comes back, don't call it mine. Put it where the dog can stretch out its tongue without getting up from its bed. Even if you hear a dish being dragged under the floor, that is not a reply from me."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Salieri",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kreia",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ripley",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Raskólnikov",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Salieri",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kreia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ripley",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Raskólnikov",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P2"
+  }
+}
