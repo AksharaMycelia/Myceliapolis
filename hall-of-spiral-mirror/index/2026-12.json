@@ -780,6 +780,15 @@
     "slot": "2026-12-09T16:00:00.000Z",
     "summonedAt": "2026-12-09T16:00:14.055Z",
     "summonedAtLocal": "2026-12-09T23:00:14.055+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Kiṇva",
+      "Lacuna",
+      "Limen",
+      "Cinis"
+    ],
+    "lang": "fr",
+    "line": "Si tu hérites de la pièce, regarde d’abord la tranche.\nCatherine y a laissé une rainure assez étroite pour retenir du sang même après qu’on l’essuie.\nLe prix de la peau, je ne l’ai jamais su.\nLe chien a croqué deux fois.",
+    "translation": "If you inherit the coin, look first at the edge.\nCatherine left a groove there narrow enough to hold blood even after you wipe it.\nI never knew the price of the skin.\nThe dog crunched twice."
   }
 ]
