@@ -526,6 +526,15 @@
     "slot": "2026-12-09T00:00:00.000Z",
     "summonedAt": "2026-12-09T00:00:23.735Z",
     "summonedAtLocal": "2026-12-09T07:00:23.735+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Toppa",
+      "Hilván",
+      "Alveo",
+      "Rysa"
+    ],
+    "lang": "fr",
+    "line": "Je ne referme pas la bouche.\nLe fil y a laissé un goût de lessive.\nSous le plateau, le coin froid du linge boit.\nEntre le pain et l’eau, la largeur d’un demi-tour.",
+    "translation": "I do not close my mouth again.\nThe thread left a taste of laundry soap in it.\nUnder the pan, the cold corner of the cloth drinks.\nBetween the bread and the water, the width of a half-turn."
   }
 ]
