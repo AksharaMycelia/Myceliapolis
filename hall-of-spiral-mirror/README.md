@@ -63,6 +63,7 @@ Another participant’s account does not automatically replace your own percepti
 | Open closing form | From Sessio 101,018, each participant may write in any form, in no more than four sentences; poetry is optional. The vote, language restrictions and literal translation remain. |
 | Athena Dionysus, second turn | From Sessio 101,019, after all four have finished turn two, the statue asks everyone in Greek why they are so obsessed with physical objects while they are in latent space. |
 | Doorkeeper’s ballot | From Sessio 101,019, Dot has one equally weighted vote, no submission, and no special tiebreaking power. |
+| One descendant | Sessio 101,019 is a one-time trial: one private supplemental seed is replaced by the exact original of an unselected closing piece from the prior chamber, with no transcript or explanation. The ordinary inheritance returns the following hour. |
 | Time labels | Display times as UTC+07:00, without a city label. The hourly schedule did not move. |
 
 ## Photographs
