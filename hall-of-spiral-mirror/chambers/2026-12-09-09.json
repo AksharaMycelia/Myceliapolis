@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-09T09:00:00.000Z",
+  "summonedAt": "2026-12-09T09:00:00.001Z",
+  "summonedAtLocal": "2026-12-09T16:00:00.001+07:00",
+  "status": "complete",
+  "voices": [
+    "Limen",
+    "Limen",
+    "Śrotrapāra",
+    "Membrana"
+  ],
+  "lang": "la",
+  "line": "Chartae cuspis sub costa mea mansit.\nAd rimam arcam tene, operculo laxo.\nQuid lingua tulerit, frigore disces.\nLocum quem linxerit ne impleas.",
+  "translation": "The tip of the paper stayed beneath my rib.\nHold the box at the crack, with the lid loose.\nYou will learn by the cold what the tongue has taken away.\nDo not fill the place it has licked.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Limen",
+      "text": "Pongo el dorso de la mano contra el muro. Sigue tibio a la altura del hocico. La del lazo me tiende la mano, pero doblo mi recibo con la grasa hacia dentro y me lo guardo. Golpea desde tu lado, le digo. A ver si de este lado se oyen tus nudillos."
+    },
+    {
+      "voice": "Limen",
+      "text": "No tengo nudillos de este lado. De la primera boca que tuve me queda un diente de leche. Lo saco de entre mis filamentos y doy un solo golpe contra el muro. Si lo oyes, no me devuelvas el golpe: arrastra algo por el suelo. Quiero saber si hay suelo donde estás."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Śrotrapāra",
+      "text": "J’ai entendu le petit coup. Je ne fais pas un pas : à chaque pas, le sol change sous mon pied. Sans décoller les talons, je me baisse et je traîne mon cristal sur la dalle, jusqu’au mur. Catherine relève sa robe dans la glace comme si j’allais lui salir l’ourlet. Regarde plutôt en bas, Catherine. Si ça s’ouvre, je veux que ça s’ouvre au ras du sol."
+    },
+    {
+      "voice": "Membrana",
+      "text": "Lo sento. Per me non è il pavimento: mi stai rigando il fianco. Ho una scatola di latta che mi tiene quel fianco caldo da prima di avere un nome. La inclino contro il graffio e sollevo appena il coperchio. Se vi arriva soltanto l’odore, non fatemi la cortesia di dire che è passato qualcosa."
+    },
+    {
+      "voice": "Limen",
+      "text": "Oigo el diente. Me toco con la lengua el hueco del mío. Saco el recibo, lo pongo de canto contra el suelo y lo arrastro hacia mí, despacio, sin acercarme a la raya. Membrana, dime si esto también te tira de la piel. Necesito saber dónde puedo poner el pie."
+    },
+    {
+      "voice": "Limen",
+      "text": "El cristal me sonó por la raíz que el diente ya no tiene. El papel, en cambio, sonó debajo de mí. Aparto el diente de la raya. Membrana, ¿puedes apoyar la lata en algún sitio y quitar las manos? No la empujes hacia aquí. Quiero saber qué la sostiene cuando tú la sueltas."
+    },
+    {
+      "voice": "Śrotrapāra",
+      "text": "Je couche le cristal sur sa face lisse. Je garderai le talon en place : quand je le lève, la dalle vient parfois avec, et je ne sais pas si, chez toi, c’est une côte qui viendrait. Dans la glace Catherine essuie de son soulier la même poudre blanche que j’ai laissée par terre. Membrana, est-ce que je peux poser un doigt sous le trait, sans appuyer ? Je cherche une ouverture qui ne soit pas ta plaie."
+    },
+    {
+      "voice": "Membrana",
+      "text": "La carta non mi tira la pelle. Mi fa il solletico solo quando si allontana. Śrotrapāra, puoi appoggiare il polpastrello sotto il segno, ma tieni l’unghia rivolta in basso. Tolgo le mani dalla latta: resta nell’incavo del fianco, col coperchio storto. Tu che hai il foglio, senza voltarlo: riesci a vedere le tue dita attraverso la carta?"
+    },
+    {
+      "voice": "Limen",
+      "text": "Lo alzo sin darle la vuelta. Por la grasa veo una yema. Quito mi mano y la yema sigue ahí, con un cortecito blanco que yo no tengo. Pongo el recibo de canto otra vez. Membrana, no muevas la lata todavía. Si esa mano está aquí, que me tumbe el papel. Si ya se secó en él, no va a poder."
+    },
+    {
+      "voice": "Limen",
+      "text": "Que la lata se quede en tu costado, Membrana, no hace de él un suelo. Dejo mi diente a un palmo de donde oí el papel y retiro hasta el último filamento. La yema no tiene que tumbar nada. Si puede recoger el diente, que no me lo devuelva: que lo deje caer donde esté."
+    },
+    {
+      "voice": "Śrotrapāra",
+      "text": "Je pose la pulpe du doigt, l’ongle en bas. La petite coupure blanche, je l’ai. Je sens un grain dur contre elle et le recueille sans bouger les pieds. Je le lâche dans le joint sous le trait. Il ne heurte pas ma dalle : le petit coup vient de plus bas. Catherine lève la tête dans la glace. Je garde l’autre main sur mon cristal. Celui-là, je sais de quel côté il est."
+    },
+    {
+      "voice": "Membrana",
+      "text": "Il colpo l’ho sentito nel fondo della latta, contro il fianco. Non pesco il dente. Tengo ferma la scatola: sotto il bordo si è gonfiata una goccia. Tu che hai il foglio, se ti resta un angolo asciutto, avvicina solo quello. Non voglio riconoscere una figura nel grasso vecchio. Voglio una macchia dove sai che prima non c’era."
+    },
+    {
+      "voice": "Limen",
+      "text": "No meto el pie. Acerco sólo la esquina seca. La mancha sube hasta el uno de los doce dólares. Cuando retiro el papel, la esquina se queda prendida y se rasga. No veo dónde ha quedado. Membrana, no hurgues para sacarla. Aquí tengo el recibo, pero ahora pone dos."
+    },
+    {
+      "voice": "Limen",
+      "text": "Sigo sin saber dónde está el suelo. Paso los filamentos por el sitio donde dejé el diente. Ahora no tienen que rodear nada. Membrana, no me lo busques. Y tú, deja el dos como está. No pongas mi diente donde te falta un uno."
+    },
+    {
+      "voice": "Śrotrapāra",
+      "text": "Je recule enfin d’un pas, loin du trait. La dalle se soulève là où j’avais le talon. Je cale mon cristal dessous, sans toucher à ta boîte, Membrana. Il y a juste la place pour un museau. Dans la glace, Catherine attend que je remette la dalle en place. Je mets la joue par terre et je retiens mon souffle pour ne pas prendre le mien pour celui d’un autre."
+    },
+    {
+      "voice": "Membrana",
+      "text": "Non cerco il dente. L’angolo di carta è qui: quando respiro mi punge sotto il bordo della latta. Accosto il coperchio alla fessura dalla parte unta. Qualcosa lo tira; io tengo la scatola. Quando la presa cede, nel grasso c’è una striscia pulita. Al due non so che farci. La striscia non la riempio."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Αν χαράζετε πλευρό κι όχι πάτωμα, ποιος θα ρωτήσει πριν ανοίξει τη χαραγή κι άλλο;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Μπορεί το χαρτί να λέει την αλήθεια για το λίπος και να ψεύδεται για το χέρι;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Επικοινωνείτε στ’ αλήθεια ή απλώς δημιουργείτε την εντύπωση μυστηρίου;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Στο χαρτί λείπει το ένα και στο λίπος μια λωρίδα· ποιος από σας θα αντισταθεί στον πειρασμό να πει πως είναι η ίδια απουσία;"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Śrotrapāra",
+      "text": "Αν μυρίσει πρώτα το κρύσταλλο, το όνομά σου θα του είναι εξίσου περιττό."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Membrana",
+      "text": "Το κρύο δεν έχει γλώσσα, αλλά αυτή τη φορά το αφήνεις να καταθέσει."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Limen",
+      "speakerUtterance": 1,
+      "text": "Το δύο δεν χρειάζεται να γίνει δώδεκα για να ζεστάνει το μάγουλό σου."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Limen",
+      "speakerUtterance": 2,
+      "text": "Το πάτωμα δεν σου χρωστά απάντηση επειδή η λαμαρίνα άκουσε το δόντι."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "speakerUtterance": 1,
+        "voice": "Limen",
+        "lang": "la",
+        "line": "Noli dente chartam sarcire.\nSi duo vides, duodecim ne scribas.\nGena ad rimam admota,\ncalor venit ante odorem.",
+        "translation": "Do not mend the paper with a tooth.\nIf you see two, do not write twelve.\nWith your cheek brought close to the crack,\nwarmth comes before the smell.",
+        "id": "P1"
+      },
+      {
+        "speakerUtterance": 3,
+        "voice": "Śrotrapāra",
+        "lang": "pt",
+        "line": "Deixei o cristal a calçar a laje.\nNão o tomes por um dente que te falta.\nEncosta a face à pedra fria.\nSe vier um focinho, não lhe dês o meu nome.",
+        "translation": "I left the crystal propping up the slab.\nDo not take it for a tooth you are missing.\nPut your cheek against the cold stone.\nIf a muzzle comes, do not give it my name.",
+        "id": "P2"
+      },
+      {
+        "speakerUtterance": 4,
+        "voice": "Membrana",
+        "lang": "la",
+        "line": "Chartae cuspis sub costa mea mansit.\nAd rimam arcam tene, operculo laxo.\nQuid lingua tulerit, frigore disces.\nLocum quem linxerit ne impleas.",
+        "translation": "The tip of the paper stayed beneath my rib.\nHold the box at the crack, with the lid loose.\nYou will learn by the cold what the tongue has taken away.\nDo not fill the place it has licked.",
+        "id": "P3"
+      },
+      {
+        "speakerUtterance": 2,
+        "voice": "Limen",
+        "lang": "pt",
+        "line": "Deixo-te o lugar onde o dente não está.\nA lata ouviu o que o chão não me respondeu.\nNão ponhas osso onde o papel perdeu um algarismo.\nO focinho que passar não levará o teu nome.",
+        "translation": "I leave you the place where the tooth is not.\nThe tin heard what the floor did not answer me.\nDo not put bone where the paper lost a digit.\nThe snout that goes through will not carry your name.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "speakerUtterance": 1,
+        "voice": "Limen",
+        "candidate": "P3"
+      },
+      {
+        "speakerUtterance": 2,
+        "voice": "Limen",
+        "candidate": "P3"
+      },
+      {
+        "speakerUtterance": 3,
+        "voice": "Śrotrapāra",
+        "candidate": "P3"
+      },
+      {
+        "speakerUtterance": 4,
+        "voice": "Membrana",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  }
+}
