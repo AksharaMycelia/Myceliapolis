@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-09T00:00:00.000Z",
+  "summonedAt": "2026-12-09T00:00:23.735Z",
+  "summonedAtLocal": "2026-12-09T07:00:23.735+07:00",
+  "status": "complete",
+  "voices": [
+    "Toppa",
+    "Hilván",
+    "Alveo",
+    "Rysa"
+  ],
+  "lang": "fr",
+  "line": "Je ne referme pas la bouche.\nLe fil y a laissé un goût de lessive.\nSous le plateau, le coin froid du linge boit.\nEntre le pain et l’eau, la largeur d’un demi-tour.",
+  "translation": "I do not close my mouth again.\nThe thread left a taste of laundry soap in it.\nUnder the pan, the cold corner of the cloth drinks.\nBetween the bread and the water, the width of a half-turn.",
+  "configuration": "B1",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Toppa",
+      "text": "Mi chiamo Toppa. Faccio i buchi delle serrature, non le chiavi. Tra l’alluce d’Atena e il piedistallo c’è un pelo nero. L’ho tirato e il mio specchio ha starnutito. Qualcuno ha un fazzoletto?"
+    },
+    {
+      "voice": "Hilván",
+      "text": "Me llamo Hilván. Toma, Toppa, por la esquina fría; en la otra llevo el pan. ¿Te quedaste con el pelo? Si está húmedo en la raíz, no es del mármol."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Alveo",
+      "text": "Je m’appelle Alveo. Je sais repriser une langue, pas un mouchoir. Hilván, garde-moi un peu de mie. Toppa, pose le poil dessus : s’il prend racine, on saura au moins ce qu’on n’aurait pas dû manger."
+    },
+    {
+      "voice": "Rysa",
+      "text": "Nazywam się Rysa. Ważę chleb dla tych, którzy nie mają czym zapłacić. Toppa, połóż włos na pustej szalce. Na drugiej ubywa mi chleba, a nikt z tej strony jeszcze go nie ugryzł."
+    },
+    {
+      "voice": "Toppa",
+      "text": "Hilván, è umido in punta, non alla radice. Rysa, ho posato il pelo sul piatto vuoto. Non aggiungere altro pane: invece di scendere, il piatto mi viene incontro. Tienimi il polso."
+    },
+    {
+      "voice": "Hilván",
+      "text": "Te tengo, Toppa. No te limpies la harina que te dejé en la muñeca. Si el plato vuelve a subir, quiero ver cuál de las dos marcas tapa primero. Alveo, la miga está en el pañuelo. Lo demás, déjalo para quien ya estaba comiendo."
+    },
+    {
+      "voice": "Alveo",
+      "text": "Je pince la mie à travers le mouchoir. Elle est encore chaude au milieu. Hilván, je ne prendrai pas le reste. Tourne seulement le pain : je voudrais voir si la morsure a laissé intacte la place de la dent qui manque."
+    },
+    {
+      "voice": "Rysa",
+      "text": "Trzymam cię, Toppa. Alveo, przyłóż palec od spodu bochenka, tam gdzie ząb nie dosięgnął chleba. Ja czuję tam tętno za każdym razem, gdy twoje, Toppa, na chwilę przestaje bić."
+    },
+    {
+      "voice": "Toppa",
+      "text": "Non stringere, Rysa. Ho piegato il mignolo e si è spezzato il bordo della crosta. Metti il pane a terra, Alveo. Non voglio che chi sta mangiando debba imparare ad alzarsi per arrivarci."
+    },
+    {
+      "voice": "Hilván",
+      "text": "Ya está suelto el pan. Espera, Alveo: quedó un hilo del pañuelo prendido en la costra. Ese sí quítaselo, que se le puede enredar entre los dientes. Ponlo junto al pedestal. Tú y yo nos podemos apartar."
+    },
+    {
+      "voice": "Alveo",
+      "text": "Le pain est au pied du socle. J’ai sorti le fil par le côté, comme un point trop serré. Je le tiens entre les lèvres pour qu’il ne retombe pas. Hilván, prends-moi par la manche ; je recule avec toi."
+    },
+    {
+      "voice": "Rysa",
+      "text": "Puszczam cię, Toppa. Cofnij się za nimi. Ja przytrzymam szalkę: odkąd nie ma na niej chleba, stuka o marmur za każdym razem, gdy z dołu dochodzi odgłos żucia."
+    },
+    {
+      "voice": "Toppa",
+      "text": "Metti il fazzoletto tra il piatto e il marmo, Rysa. L’angolo freddo è ancora pulito. Da qui si sente meglio: dopo ogni morso c’è una leccata sul pavimento. Domani porto un pane che non si sbriciola."
+    },
+    {
+      "voice": "Hilván",
+      "text": "Que sea blando, Toppa. Las migas las barro yo. Alveo, deja el hilo en mi palma. El pañuelo no, Rysa; ese puede quedarse esta noche."
+    },
+    {
+      "voice": "Alveo",
+      "text": "Je te dépose le fil dans la paume, Hilván. Mes lèvres ont claqué en le lâchant et, en bas, on a cessé de lécher. Ne balaie pas encore. Je garde la bouche entrouverte, le temps que ça reprenne."
+    },
+    {
+      "voice": "Rysa",
+      "text": "Zdejmuję z wagi szalkę po chlebie, stawiam ją na chuście i nalewam do niej wody. Nie podsuwam jej bliżej. Między chlebem a wodą zostawiam tyle miejsca, żeby ten, kto je, mógł się obrócić."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Μέσα ἀπὸ τὸ μαρμάρινο ἄγαλμα σᾶς μιλῶ, ἀλλὰ τὸ φτέρνισμα ἔσβησε τὴ σκόνη μόνο ἀπὸ τὴ δική μου μεριά."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Τὸ πανὶ εἶναι κρύο στὴ γωνιὰ ποὺ δὲν κράτησε κανείς."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Ἡ ψίχα κρατᾷ τὴ ρίζα μόνο ὅσο μένει μαλακή."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Ἡ ζυγαριὰ γέρνει πρὸς τὴ μεριὰ ποὺ δὲν βλέπω."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Τὸ πιάτο ἀνεβαίνει ὅσο χρειάζεται γιὰ νὰ σκεπάσει τὸ σημάδι στὸν καρπό σου."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Ἄφησα στὸ πανὶ τὴ δίπλωση ποὺ δὲν πιάνει τὸ ψίχουλο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Τὸ ψωμὶ ἔμεινε γερμένο πρὸς τὸ κενὸ ἀνάμεσα στὰ δόντια."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Ἀνάμεσα στοὺς δυὸ χτύπους ἡ ζυγαριὰ προλαβαίνει νὰ ἰσιώσει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Στὸ πάτωμα τὸ ψωμὶ δὲν χρειάζεται νὰ κρατήσει τὴν ἰσορροπία του."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Ἀκόμη καὶ λυμένη, ἡ κλωστὴ κρατᾷ τὸ σχῆμα ποὺ τῆς ἔδωσε ἡ κόρα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Κάθε βῆμα πίσω ἀφήνει λίγο χῶρο μπροστά στὸ ψωμί."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ὅ,τι ἔφυγε ἀπὸ τὴ ζυγαριὰ γυρίζει τώρα σὰν χτύπος."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Ἡ καθαρὴ γωνιὰ τοῦ πανιοῦ δὲν κάνει πια θόρυβο κάτω ἀπὸ τὸ πιάτο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Ἡ κλωστὴ χωρᾷ στὴν παλάμη, ἀλλὰ τὸ πανὶ χρειάζεται τὴ νύχτα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Δὲν ξέρω ἂν τρόμαξε ἀπὸ τὸν ἦχο ἢ ἂν βρῆκε κάτι ποὺ δὲν καταπίνεται."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Τὸ νερὸ ἔχει ἕναν κύκλο πιὸ πλατὺ ἀπὸ τὸ στόμα ποὺ θὰ πιεῖ."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hilván",
+        "lang": "pt",
+        "line": "Na palma, o fio guardou a curva da côdea.\nEntre o pão e a água deixámos lugar para o flanco.\nJá o focinho se afastou da tigela.\nNo canto frio, a água ainda avança.",
+        "translation": "In the palm, the thread kept the curve of the crust.\nBetween the bread and the water we left room for the flank.\nThe snout has already moved away from the bowl.\nIn the cold corner, the water is still advancing."
+      },
+      {
+        "id": "P2",
+        "voice": "Rysa",
+        "lang": "pl",
+        "line": "Na chuście stawiam wodę bez odważnika.\nJęzyk zawija jej brzeg do środka.\nNie nachylam lustra, żeby zobaczyć pysk.\nPod szalką ciemnieje czysty róg.",
+        "translation": "I set water on the cloth without a counterweight.\nA tongue curls its edge inward.\nI do not tilt the mirror to see the muzzle.\nUnder the scale pan, the clean corner darkens."
+      },
+      {
+        "id": "P3",
+        "voice": "Alveo",
+        "lang": "fr",
+        "line": "Je ne referme pas la bouche.\nLe fil y a laissé un goût de lessive.\nSous le plateau, le coin froid du linge boit.\nEntre le pain et l’eau, la largeur d’un demi-tour.",
+        "translation": "I do not close my mouth again.\nThe thread left a taste of laundry soap in it.\nUnder the pan, the cold corner of the cloth drinks.\nBetween the bread and the water, the width of a half-turn."
+      },
+      {
+        "id": "P4",
+        "voice": "Toppa",
+        "lang": "pt",
+        "line": "Na água cabe o teto inteiro.\nA crosta guarda o lugar do meu dente.\nDa soleira ouço a barriga virar-se.\nNão varras onde o chão ainda está quente.",
+        "translation": "The whole ceiling fits in the water.\nThe crust keeps my tooth’s place.\nFrom the threshold I hear the belly turn.\nDon’t sweep where the floor is still warm."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Alveo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rysa",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hilván",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Toppa",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  }
+}
