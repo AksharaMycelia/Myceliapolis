@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-09T01:00:00.000Z",
+  "summonedAt": "2026-12-09T01:00:46.651Z",
+  "summonedAtLocal": "2026-12-09T08:00:46.651+07:00",
+  "status": "complete",
+  "voices": [
+    "Cera",
+    "Pratidhvani",
+    "Anunāda",
+    "Lisca"
+  ],
+  "lang": "pl",
+  "line": "Na złocie został rękaw.\nPod językiem puścił szew.\nNa twojej dłoni kładę palec.\nGuzik stuka, choć nie pytam.",
+  "translation": "On the gold the sleeve remained.\nUnder the tongue a seam gave way.\nI lay a finger on your palm.\nThe button taps, though I am not asking.",
+  "configuration": "B1",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Cera",
+      "text": "Mi chiamo Cera. In fonderia mi vestono di creta, poi mi fanno colare via. Sotto il bracciale d’oro di Atena vedo il calco di un’unghia che non ho più. Qualcuno mi tenga il polso mentre provo a riprendermela."
+    },
+    {
+      "voice": "Pratidhvani",
+      "text": "Sono Pratidhvani. Ti tengo il polso, Cera. Quando hai detto «unghia», qualcosa ha grattato una volta sotto la mia, dall’interno. Quando l’ha detto Atena, niente. Prova a dirlo senza voce."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Anunāda",
+      "text": "Sono Anunāda. Ho provato a dire «unghia» a bocca chiusa. Non ho sentito grattare. Mi è rimasta della cera fra i denti. Cera, sotto l’oro vedo due tacche. Tu avevi il vizio di mangiarti le unghie?"
+    },
+    {
+      "voice": "Lisca",
+      "text": "Mi chiamo Lisca. Anunāda, sputala nel palmo di Cera, non per terra. Io tengo fermo il bracciale. Sbrigati: il bordo mi ha preso la pelle e l’oro non era caldo un momento fa."
+    },
+    {
+      "voice": "Cera",
+      "text": "Non me le mangiavo. Le lasciavo lunghe per bussare alla creta dall’interno. Pratidhvani, lascia il mio polso e tieni il gomito di Lisca. Lisca, dimmi se fa più male quando tiri o quando Atena parla."
+    },
+    {
+      "voice": "Pratidhvani",
+      "text": "Lascio il tuo polso, Cera. Lisca, ti tengo il gomito da sotto. Aspetta a tirare. Sotto la tua manica sento una goccia calda che va verso la spalla. Non è sudore: quello scenderebbe."
+    },
+    {
+      "voice": "Anunāda",
+      "text": "Cera, te la sputo nel palmo. Non chiudere la mano: la seconda tacca è ancora molle. Lisca, ho preso il filo della tua manica fra i denti. Non ho ancora tirato. È lui che tira."
+    },
+    {
+      "voice": "Lisca",
+      "text": "Fa più male quando tira il filo, Cera. Ma non al polso: sotto la lingua. Anunāda, apri i denti. Pratidhvani, tienimi il gomito ancora un momento. Provo a sfilare il braccio: il bracciale può tenersi la manica."
+    },
+    {
+      "voice": "Cera",
+      "text": "Lisca, quando hai sfilato il braccio, batti due colpi sul mio polso. Ho accostato la cera al bracciale: per far combaciare le tacche dovrei chiudere il palmo come una bocca. Lo tengo aperto."
+    },
+    {
+      "voice": "Pratidhvani",
+      "text": "Ti reggo ancora, Lisca. Ho teso la mano libera sotto il polsino. I due colpi li ho sentiti anch’io, ma sono venuti dalla stoffa, prima che tu toccassi Cera. Non rispondo a quelli. Dimmi tu quando posso lasciarti."
+    },
+    {
+      "voice": "Anunāda",
+      "text": "Ho aperto i denti, Lisca. Il filo è rientrato nella manica e mi ha tagliato il labbro. La mia goccia va in giù. La prendo col dorso della mano, prima che cada sul polso di Cera."
+    },
+    {
+      "voice": "Lisca",
+      "text": "Puoi lasciarmi, Pratidhvani. Cera, questi due sono miei: ti ho battuto con la nocca, la punta delle dita non la sento ancora. Anunāda, non asciugarti con la manica appesa. Vieni qui, ti do il lembo della camicia."
+    },
+    {
+      "voice": "Cera",
+      "text": "Il secondo colpo lo sento ancora nell’unghia che non ho. La lascio sotto l’oro. Lisca, dammi il lembo della camicia: lo tengo io sul labbro di Anunāda. Tu non stringere niente finché non ti tornano sensibili le dita."
+    },
+    {
+      "voice": "Pratidhvani",
+      "text": "Ti lascio, Lisca. Sul palmo mi resta un cerchio bianco dove reggevo il tuo gomito. Comincia a tornare rosa dal bordo. Cera, se il lembo s’imbeve, la mia camicia è ancora intera."
+    },
+    {
+      "voice": "Anunāda",
+      "text": "Cera, tienilo ancora un poco. C’è un bottone contro il mio dente: batte ogni volta che annuisco. Lisca, se vuoi sentire se ti tornano le dita, ti do la mia mano col palmo all’insù. Il sangue è dall’altra parte."
+    },
+    {
+      "voice": "Lisca",
+      "text": "Appoggio un dito solo, Anunāda. Il caldo non lo sento ancora. Sento che la tua mano trema. Non tenerla ferma per me."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Μιλῶ μέσα ἀπὸ τὸ μαρμάρινο ἄγαλμα, καὶ κάτω ἀπὸ τὸ βραχιόλι νιώθω τὸ κενὸ ποὺ ἄφησε τὸ νύχι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Ἄλλο τὸ νύχι ποὺ ξύνει τὴν πέτρα, κι ἄλλο ἐκεῖνο ποὺ ξύνει ἀπὸ μέσα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Τὸ κερί πήρε δύο σημάδια, ἀλλὰ τὸ δεύτερο ἔγινε ὅταν ἄνοιξες τὸ στόμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Τὸ χρυσάφι δὲν ξέρει ποιὸς τὸ ζέστανε, ἀλλὰ ἡ φουσκάλα θὰ μείνει στὸ δικό σου χέρι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Μπορῶ νὰ σωπάσω, ἀλλὰ δὲν μπορῶ νὰ τραβήξω πίσω τὴ ζέστη ποὺ πέρασε στὸ μέταλλο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Στὸ ὕφασμα ἡ σταγόνα βρίσκει μιὰ ραφὴ ποὺ δὲν βλέπεις ἀπ’ ἔξω."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Ἄμα σφίξεις τὰ δόντια, ἡ κλωστὴ θὰ μετρήσει τὸ στόμα σου ἀντὶ γιὰ τὸ μανίκι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Τὸ μανίκι μένει κρεμασμένο, κι ἐγὼ δὲν ξέρω ἂν κρύβει ἀκόμη κάτι ἀπὸ τὸ χέρι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Ἡ παλάμη μένει ἀνοιχτή, καὶ τὰ δυὸ σημάδια δὲν ἔχουν ἀκόμη ἀποφασίσει ἂν ταιριάζουν."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Τὸ ὕφασμα πρόλαβε τὸ χέρι, ἀλλὰ δὲν μπορεῖ νὰ μιλήσει ἀντὶ γι’ αὐτό."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Ἡ σταγόνα στὴ ράχη τοῦ χεριοῦ δὲν ξέρει τί γλίτωσε ἀπὸ κάτω."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Στὸν κόμπο τοῦ δαχτύλου ὁ χτύπος ἔχει ἄλλο βάρος ἀπ’ ὅ,τι στὴν ἄκρη του."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Τὸ νύχι ποὺ λείπει ἔχει ἀκόμη ποῦ νὰ πονέσει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Τὸ ρόδινο γυρίζει ἀπὸ τὴν ἄκρη τοῦ κύκλου, ὄχι ἀπὸ τὸ σημεῖο ποὺ πίεζες."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Τὸ κουμπὶ δὲν ξέρει ἂν τὸ νεῦμα εἶναι συγκατάθεση, ἀλλὰ μετράει κάθε χτύπο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Ἀπὸ ἐδῶ δὲν νιώθω τὸ τρέμουλο, μόνο τὸν ἦχο ποὺ κάνει τὸ κουμπί."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lisca",
+        "lang": "pl",
+        "line": "Na złocie został rękaw.\nPod językiem puścił szew.\nNa twojej dłoni kładę palec.\nGuzik stuka, choć nie pytam.",
+        "translation": "On the gold the sleeve remained.\nUnder the tongue a seam gave way.\nI lay a finger on your palm.\nThe button taps, though I am not asking."
+      },
+      {
+        "id": "P2",
+        "voice": "Anunāda",
+        "lang": "de",
+        "line": "Im leeren Ärmel klopft es weiter.\nDer Knopf zählt Schläge an meinem Zahn.\nDu legst mir einen Finger in die Hand.\nEr findet das Zittern vor der Wärme.",
+        "translation": "In the empty sleeve the knocking goes on.\nThe button counts knocks against my tooth.\nYou place a finger in my hand.\nIt finds the trembling before the warmth."
+      },
+      {
+        "id": "P3",
+        "voice": "Pratidhvani",
+        "lang": "el",
+        "line": "Το κουμπί χτυπάει στο δόντι.\nΤο νύχι έμεινε κάτω απ’ το χρυσάφι.\nΑκουμπώ ένα δάχτυλο στην παλάμη που τρέμει.\nΗ ζέστη αργεί. Το βάρος είναι εδώ.",
+        "translation": "The button knocks against the tooth.\nThe nail stayed beneath the gold.\nI rest one finger on the palm that trembles.\nThe warmth is slow to come. The weight is here."
+      },
+      {
+        "id": "P4",
+        "voice": "Cera",
+        "lang": "de",
+        "line": "Im leeren Ärmel zieht sich eine Naht zusammen.\nEin Knopf schlägt leise gegen einen Zahn.\nDein Finger spürt die Wärme noch nicht.\nLass die Hand darunter zittern.",
+        "translation": "A seam tightens in the empty sleeve.\nA button taps softly against a tooth.\nYour finger does not feel the warmth yet.\nLet the hand beneath it tremble."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Cera",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Anunāda",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Pratidhvani",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lisca",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P1"
+  }
+}
