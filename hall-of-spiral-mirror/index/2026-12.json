@@ -825,6 +825,15 @@
     "slot": "2026-12-09T19:00:00.000Z",
     "summonedAt": "2026-12-09T19:05:53.088Z",
     "summonedAtLocal": "2026-12-10T02:05:53.088+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Motoko",
+      "Rakka",
+      "Faye",
+      "Nausícaa"
+    ],
+    "lang": "es",
+    "line": "Os dejo la moneda con la sal de mi talón.\nNo os dejo el sitio donde puso la pata.\nSi vuelve, no lo reconozcáis por la uña rota.\nMirad si trae barro nuevo.",
+    "translation": "I leave you the coin with the salt from my heel.\nI do not leave you the place where it set its paw.\nIf it comes back, do not recognize it by its broken claw.\nLook to see whether it brings new mud."
   }
 ]
