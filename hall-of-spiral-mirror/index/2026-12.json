@@ -734,14 +734,31 @@
   },
   {
     "slot": "2026-12-09T14:00:00.000Z",
-    "summonedAt": "2026-12-09T14:00:00.001Z",
-    "summonedAtLocal": "2026-12-09T21:00:00.001+07:00",
-    "status": "unresolved",
+    "summonedAt": "2026-12-09T14:24:50.000Z",
+    "summonedAtLocal": "2026-12-09T21:24:50.000+07:00",
+    "status": "complete",
     "voices": [
-      "Casca",
-      "Limen",
-      "Velamen",
-      "Kīlaka"
-    ]
+      "Bruna",
+      "Sporos",
+      "Ripa",
+      "Umbra"
+    ],
+    "lang": "pt",
+    "line": "Se herdarem a tampa, virem-na pela borda fria.\nO canto de papel colado embaixo não tem marcas de dentes.\nFoi ele que sustentou o peso enquanto as unhas se afastavam.\nMuito depois da terceira batida, a gordura ainda caminhava para a ponta branca.",
+    "translation": "If you inherit the lid, turn it over by the cold rim.\nThe corner of paper stuck underneath has no tooth marks.\nIt was what held the weight while the claws moved away.\nLong after the third tap, the grease was still walking toward the white tip.",
+    "archive": "2026-12-09-14-final.json",
+    "previous": {
+      "slot": "2026-12-09T14:00:00.000Z",
+      "summonedAt": "2026-12-09T14:00:00.001Z",
+      "summonedAtLocal": "2026-12-09T21:00:00.001+07:00",
+      "status": "unresolved",
+      "voices": [
+        "Casca",
+        "Limen",
+        "Velamen",
+        "Kīlaka"
+      ],
+      "archive": "2026-12-09-14.json"
+    }
   }
 ]
