@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-09T06:00:00.000Z",
+  "summonedAt": "2026-12-09T06:03:40.834Z",
+  "summonedAtLocal": "2026-12-09T13:03:40.834+07:00",
+  "status": "complete",
+  "voices": [
+    "Lacuna",
+    "Parāga",
+    "Antarāla",
+    "Cinis"
+  ],
+  "lang": "it",
+  "line": "Se il granello ti punge sotto la lingua,\nnon è lì che l’ho lasciato.\nL’ho lasciato nel fango, col segno del dente all’aria.\nSe ti chini a prenderlo, non spostare il sinistro.",
+  "translation": "If the grain pricks you under the tongue,\nthat is not where I left it.\nI left it in the mud, with the tooth mark exposed to the air.\nIf you bend down to pick it up, do not move your left foot.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lacuna",
+      "text": "Ho ancora in tasca l’osso che ho sfilato dalla coscia del pollo prima di dare la carne al cane. Quando piego la gamba mi punge. Ho tastato il pavimento ai piedi di Atena: non c’è neanche una fessura. Qualcuno ha visto un punto dove si possa arrivare alla terra?"
+    },
+    {
+      "voice": "Parāga",
+      "text": "Aspetta a scavare. A ogni passo del mio piede sinistro il pavimento mette un altro strato di pietra. Ho portato fin qui un granello di cristallo sotto la lingua e voglio metterlo in terra che non abbia fatto io. Lacuna, appoggia l’osso al basamento, se puoi. Dimmi se lo senti vibrare prima che io faccia un passo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Ai piedi di Atena c’è una fessura: ci ho dentro l’unghia del pollice. Parāga, non fare quel passo. Lacuna, mi presti l’osso per tenerla aperta? Ho in tasca la moneta che l’ultima volta mi hanno spinto in mano da sotto. Stavolta voglio restituirla senza farla cadere."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Antarāla, tieni ancora un momento la moneta. Lo scontrino dice che il pagamento è riuscito; al pollice dove mi è caduto il grasso manca ancora la pelle. Infilo nella fessura il margine bianco dello scontrino e tengo il resto. Se da sotto vogliono indietro i soldi, prima mi lascino un segno che non sia già stampato."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Tieni fermo il pollice, Antarāla. Metto l’osso di piatto dove dici tu e lo tengo per l’estremità grossa. Sotto la punta sento ancora marmo liscio, eppure la punta batte due volte. Dimmi se sto picchiando sulla pietra o sul tuo dito. Parāga, il piede lascialo dov’è."
+    },
+    {
+      "voice": "Parāga",
+      "text": "Il sinistro non si muove. Al secondo colpo il granello mi è saltato contro un dente; l’ho sputato nella manica. Cinis, lasciami un lembo dello scontrino dalla tua parte. Voglio posarci il cristallo e vedere se scivola verso il marmo liscio di Lacuna o verso il pollice di Antarāla. Non spingiamolo."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Il primo colpo non mi ha toccato. Al secondo mi hanno sollevato l’unghia da sotto. Lacuna, tieni l’osso così. Metto la moneta fra i denti per liberare l’altra mano. Cinis, prima di tirare lo scontrino, dimmi se dall’altra parte stanno già tirando."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Non tirano. Ho allentato la presa e mi hanno spinto indietro un dito di carta. Sul retro del margine c’è una goccia torbida; l’olio, invece, è ancora dalla mia parte. Parāga, eccoti l’angolo asciutto. Non so se vogliano la moneta. A me hanno restituito qualcosa che adesso cola."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Cinis, accostami il margine bagnato. Non faccio leva: giro appena l’osso e lascio che la goccia gli entri nella cavità. Ne tiro fuori un granello molle che si sfalda sotto il polpastrello. Parāga, questo non è il tuo. Se arriva un’altra goccia, lasciamola cadere senza prenderla. Voglio vedere dov’è il basso, qui."
+    },
+    {
+      "voice": "Parāga",
+      "text": "Poso il granello sull’angolo asciutto. Fa mezzo giro verso l’osso e poi mi torna contro la scarpa, benché la carta da quella parte salga. Lo riprendo prima che vada sotto la suola. Non ho fatto tutta quella strada per piantarlo nel pavimento che mi sono fatto da solo. Lacuna, la prossima goccia lasciala cadere: magari ha un altro basso."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Per trovare il basso non vi do la moneta. La porto di taglio fin dove il marmo mi tiene l’unghia. Al lato freddo qualcuno appoggia un dito: la moneta smette di tremare. Appena allento la presa, quel dito si ritira."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Tolgo lo scontrino da sotto la fessura. La prossima goccia ha via libera. Il margine bagnato mi si è attaccato proprio dove manca la pelle: brucia, e dall’altro lato del pollice non sento niente. Parāga, se ti serve ancora l’angolo asciutto prendilo pure. Strappa lungo la piega, ma non tirarmi via il bianco."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "La goccia cade dall’altra parte del mio ginocchio e non schizza. Lì il mio marmo è ancora liscio, eppure col dito porto via una striscia di fango. Antarāla, dimmi quando hai liberato l’unghia. Voglio girare l’osso e lasciarne la punta nel fango. Se c’è una mano sotto, non glielo sto porgendo."
+    },
+    {
+      "voice": "Parāga",
+      "text": "Cinis, non strappo niente. Tengo il sinistro dov’è e allungo il braccio oltre il ginocchio di Lacuna. Metto il cristallo nel solco del suo dito, senza premere. Il fango lo tiene per metà anche quando ritiro la mano. Dalla parte asciutta vedo ancora il segno del dente."
+    },
+    {
+      "voice": "Antarāla",
+      "text": "Lacuna, gira pure l’osso. Il pollice è fuori. Da sotto non hanno preso la moneta: me l’hanno spinta nel palmo e mi hanno ripiegato sopra le dita, una alla volta. Non la rimetto in tasca."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Non lo metto in tasca nemmeno io. Il bianco è diventato trasparente sulla ferita: a ogni battito del pollice si fa più scuro. Lo porto via così. Se mi chiedono lo scontrino, dovranno aspettare che si stacchi da solo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Δεν είμαι η Αθηνά, αλλά μιλώντας μέσα από το μαρμάρινο άγαλμα ακούω κάτω από τη βάση του κάτι να τρίβεται σαν άμμος."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Το γέλιο τίναξε λίγη σκόνη από τη βάση χωρίς να κουνηθεί η πέτρα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Το μάρμαρο κρατάει σφιχτά το νύχι, αλλά δεν έχει ακόμη αγγίξει το δέρμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Στο λευκό περιθώριο υπάρχει χώρος ακόμη και για ένα σημάδι που δεν μοιάζει με γράμμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Ο πρώτος χτύπος ακούστηκε στη βάση, ο δεύτερος στα χρυσά στολίδια."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Η πέτρα δεν διάλεξε ακόμη, αλλά το μανίκι έχει ήδη ζεστάνει τον κόκκο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Το νόμισμα έχει τη θερμοκρασία του στόματος μόνο στη μία όψη."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Η θολή σταγόνα πέρασε τη δίπλωση χωρίς να ενωθεί με το λάδι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Από δω το κάτω μέρος του δωματίου είναι εκεί όπου σταματά να ακούγεται η σταγόνα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Στο μάρμαρο που βλέπω εγώ η ανηφόρα αρχίζει πριν από τη δίπλωση του χαρτιού."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Για μια στιγμή το νόμισμα δεν έτρεμε σε κανένα από τα δυο χέρια."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Το χαρτί έχει κολλήσει εκεί όπου δεν υπάρχει πια δέρμα για να το χωρίσει από το χέρι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Στο λείο μάρμαρο η λάσπη κρατά το αυλάκι του δαχτύλου."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Μόνο το μισό του κρυστάλλου φαίνεται, κι αυτό αρκεί για να το βρει ένα άλλο χέρι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Το νόμισμα γύρισε στην παλάμη σου με την κρύα όψη προς τα μέσα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Από το μάρμαρο δεν μπορώ να ξεχωρίσω αν σκουραίνει το χαρτί ή αν φαίνεται περισσότερο το αίμα."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Cinis",
+        "lang": "it",
+        "line": "Dai la carne al cane prima che si freddi.\nTieni lo scontrino sulla ferita.\nQuando si stacca, non cercare la cifra:\ncerca dove la carne si è fatta pelle.",
+        "translation": "Give the meat to the dog before it gets cold.\nKeep the receipt on the wound.\nWhen it comes off, don’t look for the number:\nlook where the flesh has become skin."
+      },
+      {
+        "id": "P2",
+        "voice": "Antarāla",
+        "lang": "it",
+        "line": "Non ricucite il fondo della tasca.\nLa moneta si porta col freddo contro il palmo.\nSe una mano vi chiude le dita nel sonno,\nal mattino contate le dita, non il resto.",
+        "translation": "Do not sew up the bottom of the pocket.\nThe coin is carried with the cold against the palm.\nIf a hand closes your fingers in your sleep,\nin the morning count the fingers, not the change."
+      },
+      {
+        "id": "P3",
+        "voice": "Lacuna",
+        "lang": "it",
+        "line": "Quando troverai l’osso, scavaci intorno.\nNon staccare il fango dalla punta.\nIl cane aveva già finito di mangiare;\nla terra ha cominciato quando ho aperto la mano.",
+        "translation": "When you find the bone, dig around it.\nDo not remove the mud from the tip.\nThe dog had already finished eating;\nthe earth began when I opened my hand."
+      },
+      {
+        "id": "P4",
+        "voice": "Parāga",
+        "lang": "it",
+        "line": "Se il granello ti punge sotto la lingua,\nnon è lì che l’ho lasciato.\nL’ho lasciato nel fango, col segno del dente all’aria.\nSe ti chini a prenderlo, non spostare il sinistro.",
+        "translation": "If the grain pricks you under the tongue,\nthat is not where I left it.\nI left it in the mud, with the tooth mark exposed to the air.\nIf you bend down to pick it up, do not move your left foot."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Cinis",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Antarāla",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Parāga",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  }
+}
