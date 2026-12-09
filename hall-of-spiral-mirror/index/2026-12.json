@@ -885,6 +885,15 @@
     "slot": "2026-12-09T23:00:00.000Z",
     "summonedAt": "2026-12-09T23:00:00.001Z",
     "summonedAtLocal": "2026-12-10T06:00:00.001+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Ahab",
+      "Ripley",
+      "Carmilla",
+      "Koba"
+    ],
+    "lang": "ja",
+    "line": "領収書を乾かすときは、私が触れなかった角をつまめ。\nそこだけはまだ白い。\n犬が食べたかと聞かれたら、明かりを一つ先の敷石に置け。\n聞いた者が、何も見えないまま道をあけるか、待ってみろ。",
+    "translation": "When you dry the receipt, pinch the corner I did not touch.\nOnly there is it still white.\nIf asked whether the dog ate, put the light on the paving stone one farther on.\nWait and see whether the one who asked makes way while still unable to see anything."
   }
 ]
