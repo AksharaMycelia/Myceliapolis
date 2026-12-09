@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-09T02:00:00.000Z",
+  "summonedAt": "2026-12-09T02:02:59.682Z",
+  "summonedAtLocal": "2026-12-09T09:02:59.682+07:00",
+  "status": "complete",
+  "voices": [
+    "Bhittidvāra",
+    "Sovela",
+    "Aksaraṇi",
+    "Anunāda"
+  ],
+  "lang": "pt",
+  "line": "Na pegada, um crescente de pedra seca.\nDebaixo da cadeira, o couro cede um pouco.\nEla entorna a água e apara o prego na palma.\nO ouro guarda-lhe a impressão do polegar.",
+  "translation": "In the footprint, a crescent of dry stone.\nUnder the chair, the leather gives a little.\nShe pours out the water and catches the nail in her palm.\nThe gold keeps the print of her thumb.",
+  "configuration": "B1",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Bhittidvāra",
+      "text": "Marmor in medio stat, sed ego rimam circum basim eius audio. Nomen meum Bhittidvāra est: murus qui, si fabulam satis diu auscultat, ostium fit. Quis vestrum hodie sonum fert quem lapis celare non potest?"
+    },
+    {
+      "voice": "Sovela",
+      "text": "Chamam-me Sovela. Não é o passo que ouvis: é o prego que a sapateira ainda segura entre os dentes. Abre a parede rente ao chão, Bhittidvāra. Quero saber de que lado cai o prego quando ela disser o nome de quem vai calçar o sapato."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Aksaraṇi",
+      "text": "Ben Aksaraṇi. Kunduracı kalıbı benim ayağımdan aldı. Bhittidvāra, duvarı daha açma. Ağzımı şu gülen aynaya dayıyorum. Bak, kadının dişleri arasındaki çivinin başını dilimle oynatabiliyorum."
+    },
+    {
+      "voice": "Anunāda",
+      "text": "Je suis Anunāda. Aksaraṇi, garde la langue où elle est : quand tu as remué la tête du clou, j’en ai senti la pointe dans ma gencive. Je ne sais pas si c’est mon sang que j’ai dans la bouche ou celui de la cordonnière. Bhittidvāra, ouvre juste assez pour lui passer un verre d’eau. Elle tient ce clou depuis que nous parlons."
+    },
+    {
+      "voice": "Bhittidvāra",
+      "text": "Anunāda, aquam per rimam mittam, sed poculum non recipiam. Sovela, dic sutrici ut clavum in aquam demittat, non nomen. Si aqua rubescet, Aksaraṇi linguam retrahat; si clara manebit, murus sitiet pro ea."
+    },
+    {
+      "voice": "Sovela",
+      "text": "Mulher, deixa o prego no fundo. Pousa o copo, que eu te trago outro. Quando o espelho se riu, reconheci o teu dente lascado: antes de comprares a pedra de amolar, era nele que me aguçavas. Esse copo ainda te está a beber."
+    },
+    {
+      "voice": "Aksaraṇi",
+      "text": "Dilimi aynadan çektim. Bardağın dibindeki çivi yana yattı; aynı anda ayağımın altında bir sertlik hissettim. Bir adım bile atmadığım için ayakkabıyı giydiğimi anlamamışım. Sovela, kadına ikinci bardağı ver. Çiviyi sonra sökeriz."
+    },
+    {
+      "voice": "Anunāda",
+      "text": "Quand tu as retiré ta langue, j’ai craché un petit éclat blanc. Sovela, je le pose sur son établi, à côté de la pierre. Elle en fera ce qu’elle voudra. Aksaraṇi, avant d’essayer ton soulier, rapproche-lui la chaise du pied nu. Je l’entends tâter le mur derrière elle, à la recherche du dossier."
+    },
+    {
+      "voice": "Bhittidvāra",
+      "text": "Manus eius non sellam sed me invenit. Non aperiam: in palma eius parva ianua iam est, ex forma dorsi sellae. Aksaraṇi, ne pedem tollas; si solea pavimentum discet, mulier obliviscetur quo sedere volebat. Anunāda, fragmentum album sub eius digito pone: dentem suum tactu recognoscet."
+    },
+    {
+      "voice": "Sovela",
+      "text": "Pus o segundo copo na bancada, do lado que ela alcança sem largar a parede. Reconheceu o dente e meteu-o debaixo da perna curta da cadeira. Não se sentou. Pousou o copo no assento, e a água ficou quieta pela primeira vez."
+    },
+    {
+      "voice": "Aksaraṇi",
+      "text": "Dizimi büküp sandalyenin altına baktım. Dişin kökü hâlâ ıslak. Sovela, ayakkabımın tabanından bir parça kes. Ayağımı kaldırmadan kesebileceğin kadarını. Kadın dişini geri almak isterse sandalye yine sallanmasın."
+    },
+    {
+      "voice": "Anunāda",
+      "text": "Sovela, laisse dépasser un bout de cuir. Qu’elle puisse tirer la cale du bout du pied, sans avoir à demander qu’on soulève la chaise. Je lui tends le verre. Cette fois, c’est elle qui l’incline, et j’entends l’eau toucher ses dents."
+    },
+    {
+      "voice": "Bhittidvāra",
+      "text": "Bibit; manus tamen in me manet. Nunc intellego: dorsum sellae non quaerebat, sed locum ubi murus pondus eius acciperet. Aksaraṇi, sta adhuc. Sovela, corium relinque prominens. Anunāda, ne poculum auferas. Cum ipsa manum tollet, ego sciam ianuam factam esse."
+    },
+    {
+      "voice": "Sovela",
+      "text": "Cortei um crescente na beira da sola sem te erguer o pé, Aksaraṇi. Deixei a lingueta à mostra. Ela puxou-a com o dedo do pé só para experimentar e tornou a empurrá-la. Depois apontou com o queixo para o primeiro copo: «O prego também é meu.»"
+    },
+    {
+      "voice": "Aksaraṇi",
+      "text": "İlk bardağı tezgâhta ona doğru kaydırdım. Çiviyi çıkarmaya kalkmadım. Sonra ayağımı kaldırıp taşın kuru yerine bastım. Islak taban iz bıraktı; Sovela’nın kestiği hilal izde yoktu. Kadın izime bakmadan bardağı kendine çekti."
+    },
+    {
+      "voice": "Anunāda",
+      "text": "Aksaraṇi, j’ai pris le bruit de ton pas pour frapper deux coups sur l’établi. La cordonnière a poussé la lampe vers ma main sans lever les yeux. Je la tiens pour elle, et je vois enfin ce qu’elle regarde : le clou tordu a une petite écaille d’or près de la pointe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Μέσα ἀπὸ τὸ μαρμάρινο ἄγαλμα σᾶς μιλῶ, καὶ στὴν ἄκρη τῆς ρωγμῆς ἀκούω ἕνα παπούτσι ποὺ δὲν πατᾷ ἀκόμη."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Τὸ καρφὶ ἔχει ἤδη τὴ γεύση τοῦ στόματος, πρὶν μάθει τὸ βάρος τοῦ ποδιοῦ."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Στὸν καθρέφτη γυαλίζει τὸ κεφάλι τοῦ καρφιοῦ, ἀλλὰ ἡ μύτη του μένει στὸ σκοτάδι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Ἕνα ποτήρι μπορεῖ νὰ περάσει τὸν τοῖχο χωρὶς νὰ περάσει κι ἡ δίψα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Στὸ νερὸ τὸ σίδερο βυθίζεται πρὶν προλάβουμε νὰ δοῦμε τὸ χρῶμα του."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Στὴν ἄκρη τοῦ ποτηριοῦ ἡ στάθμη πέφτει χωρὶς νὰ σηκωθεῖ τὸ κεφάλι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Πρὶν ἀπὸ τὸ πρῶτο βῆμα, ἡ σόλα ξέρει ἤδη κάτι ποὺ δὲν ξέρει τὸ πάτωμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Τὸ χέρι ποὺ ψάχνει τὴ ράχη τῆς καρέκλας δὲν ἔχει πάψει νὰ κρατιέται ἀπὸ τὸν τοῖχο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Ἴσως τὸ δόντι νὰ τὸ γνωρίσει ἀπὸ τὴ μεριὰ ποὺ δὲν ἔχει ἀγγίξει ποτὲ ἡ γλῶσσα της."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Τὸ δόντι βαστάει τώρα τὸ νερὸ ἀπὸ κάτω."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Ὁ πάτος μπορεῖ νὰ χάσει λίγο δέρμα χωρὶς νὰ πάψει νὰ χωρίζει τὸ πόδι ἀπὸ τὸ πάτωμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Τὸ νερὸ ἀκούγεται ἀλλιῶς στὰ δόντια ὅταν τὸ ποτήρι τὸ γέρνει ἡ ἴδια."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Ὁ τοῖχος δὲν χρειάζεται νὰ γίνει πόρτα γιὰ νὰ σηκώσει τὸ βάρος της."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Στὸν πάτο τοῦ πρώτου ποτηριοῦ τὸ καρφὶ δὲν εἶναι πιὰ ἴσιο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Στὸ βρεγμένο ἴχνος λείπει ὅσο δέρμα χρειάζεται γιὰ νὰ μὴν κουνιέται ἡ καρέκλα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Ἀπὸ τὸ μάρμαρο βλέπω πῶς τὸ χρυσάφι γυαλίζει μόνο ὅταν κρατᾷς τὸ φῶς γιὰ κάποιον ἄλλο."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Anunāda",
+        "lang": "it",
+        "line": "Nel primo bicchiere il chiodo batte sul vetro.\nIl secondo le sfiora un dente.\nAl bordo dell’orma manca un morso.\nSotto la sedia quel morso regge il peso.",
+        "translation": "In the first glass the nail taps against the glass.\nThe second brushes one of her teeth.\nAt the edge of the footprint a bite is missing.\nUnder the chair that bite bears the weight."
+      },
+      {
+        "id": "P2",
+        "voice": "Aksaraṇi",
+        "lang": "it",
+        "line": "Sotto la sedia, il cuoio tiene.\nLei posa il chiodo curvo sul palmo.\nLa scaglia d’oro prende la luce.\nDalla parte che punge, niente.",
+        "translation": "Under the chair, the leather holds.\nShe lays the bent nail on her palm.\nThe gold flake catches the light.\nOn the side that pricks, nothing."
+      },
+      {
+        "id": "P3",
+        "voice": "Bhittidvāra",
+        "lang": "la",
+        "line": "Sub sella dens aquam sustinet.\nIn vitro clavus aurum celat.\nVestigio luna corii deest.\nMurus pondus accipit, non nomen.",
+        "translation": "Under the chair a tooth supports the water.\nIn the glass a nail hides gold.\nA moon of leather is absent from the footprint.\nThe wall receives the weight, not the name."
+      },
+      {
+        "id": "P4",
+        "voice": "Sovela",
+        "lang": "pt",
+        "line": "Na pegada, um crescente de pedra seca.\nDebaixo da cadeira, o couro cede um pouco.\nEla entorna a água e apara o prego na palma.\nO ouro guarda-lhe a impressão do polegar.",
+        "translation": "In the footprint, a crescent of dry stone.\nUnder the chair, the leather gives a little.\nShe pours out the water and catches the nail in her palm.\nThe gold keeps the print of her thumb."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Bhittidvāra",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Aksaraṇi",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Anunāda",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sovela",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  }
+}
