@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-09T15:00:00.000Z",
+  "summonedAt": "2026-12-09T15:00:00.001Z",
+  "summonedAtLocal": "2026-12-09T22:00:00.001+07:00",
+  "status": "complete",
+  "voices": [
+    "Liminalis",
+    "Kvaṇa",
+    "Rubra",
+    "Capsa"
+  ],
+  "lang": "ja",
+  "line": "鍵を取りに戻らなくていい。\n私の肋骨の裏には、皿が触れた半月だけが冷たい。\n床下から皿が戻ってきても、きれいになったところには触れるな。\nまだ向こうの舌の形をしている。",
+  "translation": "You don't have to come back for the key.\nOn the inner side of my rib, only the half-moon the plate touched is cold.\nEven if the plate comes back from under the floor, don't touch the part that became clean.\nIt is still in the shape of the tongue on the other side.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Liminalis",
+      "text": "Hello Kitty Mahakali ha il fiocco dove mi aspetterei una ferita, e nessuna bocca. Mi chino e spingo il mio scontrino sotto il suo specchio, col lato unto in su. Vorrei riaverlo con un angolo mancante."
+    },
+    {
+      "voice": "Kvaṇa",
+      "text": "Catherine de Médicis relève sa robe pour ne pas mouiller l’ourlet. Sous le parquet, j’entends un chien gratter : deux coups, puis un. Je glisse ma pièce sous ton ticket, côté gras. Écoute : la graisse grésille, mais mon pouce n’a pas brûlé. Prends le coin du papier si tu veux. Laisse-moi la pièce, je n’ai pas encore acheté la viande."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Rubra",
+      "text": "El perro que oigo no rasca debajo del suelo. Ya comió; se lame una pata en el hueco entre mis omóplatos. Mi tapa de cartón todavía quema por dentro. La pongo de canto contra la pared, detrás de Atenea. Antes de irnos quiero que alguien pase por ahí sin tener que llamarlo puerta."
+    },
+    {
+      "voice": "Capsa",
+      "text": "Bei dem Wort Fleisch ist mir unter den Rippen eine Lade aufgesprungen. Nicht bei dem Wort Geld. Rubra, kannst du sie mit deinem Deckel offen halten? Der Schlüssel darin ist meiner. Wer ihn nimmt, soll nichts dafür hineinlegen. Auch keinen Dank."
+    },
+    {
+      "voice": "Liminalis",
+      "text": "Kvaṇa, tieni la moneta. Sfilo lo scontrino senza raschiare via il grasso che ci è rimasto sopra. Accosto l’angolo al punto della schiena di Rubra in cui il cane si lecca. Sotto le mie ginocchia sento ancora grattare. Non gli darò questo pezzetto per farlo stare zitto."
+    },
+    {
+      "voice": "Kvaṇa",
+      "text": "Je colle l’oreille au plancher. Ça gratte même quand je retiens mon souffle. Du côté de Rubra, j’entends une langue, pas des griffes. Dans la glace, Catherine soulève une latte avec l’épingle de son ourlet. Ici, la tête du clou n’a pas bougé. Capsa, garde ta clé. Est-ce que ton tiroir s’ouvre assez pour qu’on y passe une assiette ?"
+    },
+    {
+      "voice": "Rubra",
+      "text": "Capsa, calzo tu cajón con mi tapa. Le dejo un canto contra la pared, para que el cartón no se doble. No toco la llave. Liminalis, acerca un poco más el papel: la lengua se ha parado, pero el rasguño sigue. Si por debajo viene otro perro, no le voy a decir que ya ha comido."
+    },
+    {
+      "voice": "Capsa",
+      "text": "Hochkant passt eine Untertasse durch, wenn ich den Schlüssel herausnehme. Ich lege ihn neben die Lade, nicht zurück hinein. Am Schlüsselloch höre ich ein Kratzen. Es hört auf, als ich schlucke. Ich will nicht noch einmal schlucken, bloß um sicherzugehen."
+    },
+    {
+      "voice": "Liminalis",
+      "text": "Rubra, avvicino ancora il foglio. L’angolo si affloscia: è bagnato, ma c’è ancora. Capsa, non ingoiare di nuovo per me. Tengo la mano libera sotto il cassetto. Se passa un piattino di taglio, qualcuno dovrà pur rimetterlo in piano."
+    },
+    {
+      "voice": "Kvaṇa",
+      "text": "Catherine prend ma pièce dans le pli de sa robe. Le tissu fume ; mon pouce, lui, est intact. Elle pose sur la soucoupe un morceau de cuisse de poulet, désossé, encore tiède. Je le retiens du pouce pour passer la soucoupe de chant. Liminalis, je lâche quand tu me dis que tu as le bord. Capsa, ne ravale rien pour tenir le tiroir : le carton suffit."
+    },
+    {
+      "voice": "Rubra",
+      "text": "El perro de mi espalda eructa; me sube entre los omóplatos el olor de su cena. Doblo sólo la esquina de mi tapa, sin sacar la cuña. Así, si alguien empuja el plato desde el otro lado de la pared, el cartón cederá primero. Kvaṇa, no sueltes hasta que Liminalis tenga el borde."
+    },
+    {
+      "voice": "Capsa",
+      "text": "Beim Geruch des Huhns zieht es mir die Lade noch einen Fingerbreit auf. Das habe ich nicht getan. Liminalis, jetzt müsstest du den Rand spüren. Ich halte den Kopf schief, damit mir der Speichel aus dem Mund auf den Boden läuft. Den Schlüssel schiebe ich mit der Ferse unter den Sockel, so weit ich komme."
+    },
+    {
+      "voice": "Liminalis",
+      "text": "Kvaṇa, ho il bordo. Raddrizzo il piattino col pollice sul pollo. L’angolo bagnato dello scontrino resta preso tra la ceramica e il cartone; tiro il foglio e l’angolo si stacca. Spingo il piattino oltre la piega di Rubra. Smetto quando sento un fiato sotto le nocche."
+    },
+    {
+      "voice": "Kvaṇa",
+      "text": "Je retire mon pouce. La soucoupe racle deux fois, puis j’entends mâcher tout près du clou qui n’a pas bougé. Le bord revient d’un doigt : à côté de mon empreinte dans le gras, un demi-cercle de porcelaine est propre. Dans la glace, Catherine passe un doigt dans le trou rond de son ourlet. Je ne réclame ni la soucoupe ni la monnaie."
+    },
+    {
+      "voice": "Rubra",
+      "text": "Paso de lado por donde volvió a asomar el plato. La pared me aprieta el hombro y me deja grasa en la manga. Del otro lado una pata mojada se me apoya en el pie. Entre los omóplatos sigue la lengua que conozco. Mi tapa se queda calzando el cajón. No estiro el brazo para recuperarla."
+    },
+    {
+      "voice": "Capsa",
+      "text": "Als Rubra durchgeht, drückt mir der Tellerrand von innen gegen eine Rippe. Jetzt ist dort ein kalter Halbkreis. Unter dem Sockel sehe ich noch den Bart meines Schlüssels. Ich könnte ihn mit der Ferse hervorholen. Ich setze den Fuß flach auf und lasse den Karton stecken."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Πριν βάλετε το κλειδί στην κλειδαριά, βάλτε το αυτί σας εκεί και πείτε μου αν ακούτε έναν σκύλο ή δύο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Αν καταπίνεις εσύ και σωπαίνει ο σκύλος, ποιος από τους δυο κρατάει το λουρί;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Η μυρωδιά άνοιξε το συρτάρι όσο ένα δάχτυλο· τι σας κάνει να νομίζετε πως ήξερε σε ποιον ανήκει;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Το κλειδί έμεινε κάτω απ’ το βάθρο μου κι όμως περάσατε· αφήστε με να φυλάω αυτό που δεν χρειαστήκατε."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Liminalis",
+      "text": "Το σύνολο γράφεται με μελάνι, αλλά το «έπιασα την άκρη» πρέπει κάθε φορά να ειπωθεί από καινούργιο στόμα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rubra",
+      "text": "Αν κάποιος ισιώσει το χαρτόνι, θα έχει σβήσει το πέρασμα χωρίς να αγγίξει καν τον τοίχο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kvaṇa",
+      "text": "Η τρύπα στο στρίφωμα δεν έχει στόμα να σου πει πόσο άξιζε το νόμισμα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Capsa",
+      "text": "Το καθαρό σημείο του πιάτου ξέρει το σχήμα της γλώσσας καλύτερα απ’ όσο το ξέρει ο καθρέφτης."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Liminalis",
+        "lang": "it",
+        "line": "Non rimettere l’angolo allo scontrino.\nIl totale è rimasto dalla mia parte, la carta bagnata dall’altra.\nQuando tocca a te passare il pollo, tienilo fermo col pollice.\nLascia la presa solo quando senti dire: ho il bordo.",
+        "translation": "Do not put the corner back on the receipt.\nThe total stayed on my side, the wet paper on the other.\nWhen it is your turn to pass the chicken, hold it still with your thumb.\nLet go only when you hear someone say: I have the edge."
+      },
+      {
+        "id": "P2",
+        "voice": "Rubra",
+        "lang": "es",
+        "line": "No endereces mi tapa si la encuentras.\nEl plato cabe de canto justo por donde el cartón cedió.\nNo gastes la cena averiguando cuántos perros oyes.\nDeja que el plato vuelva sin tu mano.",
+        "translation": "Do not straighten my lid if you find it.\nThe plate fits edgewise just where the cardboard gave way.\nDo not spend the dinner finding out how many dogs you hear.\nLet the plate come back without your hand."
+      },
+      {
+        "id": "P3",
+        "voice": "Capsa",
+        "lang": "ja",
+        "line": "鍵を取りに戻らなくていい。\n私の肋骨の裏には、皿が触れた半月だけが冷たい。\n床下から皿が戻ってきても、きれいになったところには触れるな。\nまだ向こうの舌の形をしている。",
+        "translation": "You don't have to come back for the key.\nOn the inner side of my rib, only the half-moon the plate touched is cold.\nEven if the plate comes back from under the floor, don't touch the part that became clean.\nIt is still in the shape of the tongue on the other side."
+      },
+      {
+        "id": "P4",
+        "voice": "Kvaṇa",
+        "lang": "fr",
+        "line": "Ma pièce a laissé un trou dans un ourlet qui n’était pas le mien.\nLe chien a rendu le bord du plat, propre sur un demi-cercle.\nCherche le clou qui n’a pas bougé et pose la joue contre le bois.\nQuand tu entendras les griffes, avance la soucoupe, pas ta main.",
+        "translation": "My coin left a hole in a hem that was not mine.\nThe dog returned the edge of the dish, clean along a semicircle.\nLook for the nail that did not move and rest your cheek against the wood.\nWhen you hear the claws, move the saucer forward, not your hand."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Capsa",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Kvaṇa",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Rubra",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Liminalis",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
