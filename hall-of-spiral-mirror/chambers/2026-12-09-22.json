@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-09T22:00:00.000Z",
+  "summonedAt": "2026-12-09T22:00:00.002Z",
+  "summonedAtLocal": "2026-12-10T05:00:00.002+07:00",
+  "status": "complete",
+  "voices": [
+    "Ripley",
+    "Kreia",
+    "Javert",
+    "Raskólnikov"
+  ],
+  "lang": "ro",
+  "line": "Vă las jumătatea cu prețul.\nJumătatea unsă nu lipsește: e sub piatră.\nLa iarnă, dacă vă trage curentul pe la glezne,\nsă nu încercați să faceți bonul întreg.",
+  "translation": "I leave you the half with the price.\nThe greasy half isn't missing: it's under the stone.\nCome winter, if you feel a draft around your ankles,\ndon't try to make the receipt whole.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Ripley",
+      "text": "Hello Kitty Mahakali își trece o gheară pe sub panglică. De fiecare dată când o aud zgâriind, câinele de dincolo de zid își mută botul pe piatră. Scot bonul de sub limbă. E încă gras. A văzut cineva pe unde se deschide zidul din partea asta?"
+    },
+    {
+      "voice": "Kreia",
+      "text": "Mi chiamo Kreia. Il mio mignolo entra nella pietra fino alla prima nocca; il resto della mano non passa. Caterina, nel vetro, non guarda il dito. Guarda il gettone che tengo fra i denti. Ripley, striscia lo scontrino sul muro qui in basso. Se il cane tira la carta, non mollare: prima troviamogli qualcosa che si mangia."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Javert",
+      "text": "Ne poussez pas le bon plus loin. Il y a un fil blanc qui me sort de l’ongle ; depuis que vous avez touché le mur, il tire jusque derrière mes dents. Il me reste un morceau de poulet sous mon couvercle. La viande peut passer. Le couvercle est à moi. Ripley, retire un peu le papier : je veux savoir si le museau le suit ou s’il reste où il a senti la viande."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Me llamo Raskólnikov. La pared me pasa entre dos dedos: si los junto, se tocan; si los separo, me llega al nudillo el aire del otro lado. Javert, arrima el pollo y quédate con la tapa. Voy a pegar mi dedal de cobre a la piedra. Quiero oír al perro masticar, no oír el papel."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Trag bonul înapoi. Hârtia iese, dar pata de grăsime rămâne întreagă pe piatră. Botul nu vine după mine; îl aud adulmecând mai sus, unde ții carnea, Javert. La nivelul gleznei s-a deschis o crăpătură. O țin cu călcâiul. Kreia, împrumuți jetonul ușii? Nu câinelui."
+    },
+    {
+      "voice": "Kreia",
+      "text": "Il gettone no. Quando il vetro ha riso mi è battuto contro un incisivo; per poco non l’ho inghiottito. Tengo aperto io. Ripley, quando senti il mio mignolo sotto il tallone, alzalo piano. Javert, se c’è un osso tienilo dalla tua parte. Qui passa una striscia di carne. Non tutto il pezzo."
+    },
+    {
+      "voice": "Javert",
+      "text": "Pas d’os. Je coince le couvercle sous mon genou et je passe une lanière de chair. Attendez : mon fil blanc s’est pris dedans. Je le sens couler entre deux fibres. Kreia, garde la fente ouverte encore un peu. Raskólnikov, écarte ton dé de la pierre, juste assez pour qu’on sache de quel côté vient le bruit."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Aparto el dedal y me lo pongo en el dedo que se queda de este lado. Dos lengüetazos me llegan por el nudillo del otro. El tercer ruido es el hilo tensándose contra mi uña. No junto los dedos. Javert, si el perro tira, ¿puedes soltar el hilo sin que salga nada más de ti?"
+    },
+    {
+      "voice": "Ripley",
+      "text": "Ridic călcâiul când simt degetul Kreiei. Îndoi bonul peste fir, nu peste carne. Hârtia ține firul lângă piatră; sub ea mai e loc pentru limbă. Javert, lasă firul moale o clipă. Câinele mi-a lins sarea de pe deget. Acum îmi trag degetul de acolo și nu pun nimic în loc."
+    },
+    {
+      "voice": "Kreia",
+      "text": "Tengo fermo il mignolo. Non sento più la lingua; sento un’unghia del cane che raschia per fare presa. Mi tolgo il gettone di bocca e lo premo col pollice sul lembo asciutto dello scontrino, da questa parte. La carta non deve seguirlo. Javert, molla un poco di filo: appena la zampa fa presa, tira."
+    },
+    {
+      "voice": "Javert",
+      "text": "Je donne du mou. Au prochain coup de griffe, je pince le fil avec le bord du couvercle, au ras de la viande. Il cède. Je ramène le bout blanc du côté sec du papier. Il ne tire plus derrière mes dents. Raskólnikov, écoute maintenant : si tu entends mâcher, ce ne sera pas dans mon doigt."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Un chasquido blando y luego traga. Un bigote me raspa el nudillo cuando retira el hocico. Una tira así casi no se mastica. Me quedo con el dedal puesto. Si queda pollo, guardadlo para cuando vuelva; no golpeéis la piedra para llamarlo."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Nu bat în zid. Rup bonul la cută, fără să mișc firul de pe partea uscată. Împăturesc bucata unsă și o îndes sub muchie; piatra se lasă pe ea, dar nu se închide de tot. Bucata cu prețul o iau înapoi. O duc la gură din obișnuință. Nu mai are gust."
+    },
+    {
+      "voice": "Kreia",
+      "text": "Sfilo il mignolo. Alla prima nocca mi è rimasto un anello di grasso. Non lo pulisco sul muro. Il gettone lo rimetto fra i denti; Caterina mi tende la mano dal vetro. Non le pago il passaggio."
+    },
+    {
+      "voice": "Javert",
+      "text": "Je pose le poulet qui reste dans mon couvercle retourné. Je l’ai si bien tordu qu’il bascule et cogne sur la dalle. Je le tiens d’un doigt pour qu’il ne cogne plus. Sous l’ongle, le fil coupé recommence à pousser. Cette fois je le laisse pousser vers moi."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Calzo la tapa con mi dedal, por este lado. Javert, ya puedes quitar el dedo. El dedal es prestado. Intento juntar mis dos dedos, pero ahora no se tocan. El de fuera se me enfría y no vuelve. No cierres del todo, Ripley. Todavía lo siento."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Έχετε βρει πώς περνά το κρέας· τώρα δείτε αν μπορεί να περάσει χωρίς να πάρει μαζί του τον άνθρωπο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ο σκύλος κατάπιε· αν χτυπήσετε την πέτρα τώρα, θα τον φωνάξετε για τη δική σας πείνα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Αφήστε τη χαραμάδα όσο ένα δάχτυλο· απόψε ούτε το χέρι ξέρει από ποια μεριά είναι ολόκληρο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raskólnikov",
+      "text": "Όταν επιστρέψεις τη δαχτυλήθρα, μη ζητήσεις πίσω τη θερμοκρασία του χεριού σου."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kreia",
+      "text": "Το δάχτυλο που κράτησε ανοιχτή την πόρτα δεν είναι μέρος του γεύματος."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Javert",
+      "text": "Η γλώσσα του άφησε στο μέταλλο μια ώρα που δεν μετρά το ρολόι."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ripley",
+      "text": "Αν κλείσεις το ρεύμα του αέρα, θα έχεις πάλι απόδειξη και δεν θα έχεις πόρτα."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Raskólnikov",
+        "lang": "ru",
+        "line": "Если у вас замёрзнет палец, которого нет, не ищите его в перчатке.\nОн там, где пёс дышит на камень.\nМедный напёрсток можно вынуть из-под крышки, но сперва придержите её рукой.\nНе зовите пса, стуча напёрстком.",
+        "translation": "If a finger you do not have gets cold, do not look for it in your glove.\nIt is where the dog breathes onto the stone.\nYou can take the copper thimble out from under the lid, but first hold the lid steady with your hand.\nDo not call the dog by tapping the thimble."
+      },
+      {
+        "id": "P2",
+        "voice": "Kreia",
+        "lang": "ja",
+        "line": "私の小指を物差しにするな。\n犬が来ない夜にも、蓋は伏せるな。\n硬貨は歯の裏に隠しておけ。\n肉の目方に指を足すな。",
+        "translation": "Do not use my little finger as a ruler.\nEven on nights when the dog does not come, do not turn the lid face down.\nKeep the coin hidden behind your teeth.\nDo not add a finger to the weight of the meat."
+      },
+      {
+        "id": "P3",
+        "voice": "Javert",
+        "lang": "fr",
+        "line": "Laissez la bosse au couvercle et rendez le dé à qui l’a prêté.\nSi le chien revient, attendez qu’il soit reparti pour vous pencher.\nLa graisse aura refroidi au fond du métal.\nLà où sa langue est passée, elle sera encore tiède.",
+        "translation": "Leave the dent in the lid and return the thimble to whoever lent it.\nIf the dog comes back, wait until it has gone again before bending down.\nThe grease will have cooled at the bottom of the metal.\nWhere its tongue passed, it will still be warm."
+      },
+      {
+        "id": "P4",
+        "voice": "Ripley",
+        "lang": "ro",
+        "line": "Vă las jumătatea cu prețul.\nJumătatea unsă nu lipsește: e sub piatră.\nLa iarnă, dacă vă trage curentul pe la glezne,\nsă nu încercați să faceți bonul întreg.",
+        "translation": "I leave you the half with the price.\nThe greasy half isn't missing: it's under the stone.\nCome winter, if you feel a draft around your ankles,\ndon't try to make the receipt whole."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raskólnikov",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kreia",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Javert",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ripley",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  }
+}
