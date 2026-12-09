@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-09T17:00:00.000Z",
+  "summonedAt": "2026-12-09T17:06:24.045Z",
+  "summonedAtLocal": "2026-12-10T00:06:24.045+07:00",
+  "status": "complete",
+  "voices": [
+    "Vestigium",
+    "Suif",
+    "Anāmikā",
+    "Famelicus"
+  ],
+  "lang": "la",
+  "line": "Si chartulam inveneris, ne ex ea alteram cenam facias.\nQuaere ubi canis post cenam aquam invenerit.\nId ego non quaesivi.",
+  "translation": "If you find the slip of paper, do not make a second dinner out of it.\nFind out where the dog found water after dinner.\nI did not inquire into that.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Vestigium",
+      "text": "Il pavimento si scalda un passo davanti al mio piede. Davanti alla statua si ferma. Ho in tasca una moneta con la tacca di un dente; la mano d’oro è aperta, ma non la pago per restare qui. Qualcuno sente da che parte viene l’odore dell’olio?"
+    },
+    {
+      "voice": "Suif",
+      "text": "Du dessous de la dalle, je crois. Dès que je me penche, ça me réveille la brûlure au palais. J’ai gardé le couvercle. Tiens l’autre bord, sans le retourner. Je veux voir si de la buée se forme encore quand on retient notre souffle."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Anāmikā",
+      "text": "Je prends le bord sans retourner le couvercle. Mon annulaire y laisse un trait rouge, comme sur les murs. Dans ma glace, Catherine de Médicis regarde le trait, pas la buée. J’ai un grain de cristal à lui faire passer. Je cherche une fente où elle ne pourra pas me demander mon nom."
+    },
+    {
+      "voice": "Famelicus",
+      "text": "In gingiva mea hiatus est; oleum ibi mordet. Nummum serva. Chartulam meam sub labro operculi admoveo: unctam volo, non signatam. In speculo meo Hello Kitty Mahakali quattuor manibus rimam diducit. Os ei nullum video."
+    },
+    {
+      "voice": "Vestigium",
+      "text": "Mi sposto di lato, a piedi nudi. La pietra si scalda sotto il bordo del coperchio. La moneta resta in tasca, Famelicus. Metti il foglietto accanto alla fessura, non davanti: se è olio, il foglietto lo trova da sé. Suif, adesso trattengo il fiato anch’io."
+    },
+    {
+      "voice": "Suif",
+      "text": "J’ai retenu mon souffle jusqu’à sentir battre la brûlure au palais. La buée est revenue sous le couvercle, sauf au droit du trait rouge. Famelicus, tiens ton papier près de ce bout sec. Anāmikā, il y a une encoche de mon côté. Ton grain y passerait, mais tu ne le reverrais peut-être pas."
+    },
+    {
+      "voice": "Anāmikā",
+      "text": "Je cale le grain dans l’encoche. Il a gardé le craquement d’une marche que je ne saurais plus retrouver. Catherine pose son ongle au bout du trait rouge et c’est à mon doigt que ça fait mal. Suif, mets ta paume de l’autre côté. Si c’est ta main que je touche, je lâche le grain."
+    },
+    {
+      "voice": "Famelicus",
+      "text": "Ad locum siccum chartulam admoveo. Non madescit, sed ex ea surgit odor olei. Fortasse vetus est. Marginem bis plico, ut si quid calidum inde cadat, antequam lapidem tangat excipiam. Manum extra rimam teneo: nolo ut pro gutta digitum accipiat."
+    },
+    {
+      "voice": "Vestigium",
+      "text": "Mi accovaccio e la moneta mi cade sulla lastra tiepida. Sento due colpi: uno davanti al mio piede, uno da sotto il coperchio. Raccolgo la moneta; ha ancora una tacca sola. Famelicus, se nel foglietto ti cade qualcosa di buono, non alzarlo alla luce. Passamelo basso, a portata di bocca."
+    },
+    {
+      "voice": "Suif",
+      "text": "Je glisse la paume sous le couvercle, sans boucher l’encoche. Le second coup, je le sens dans le gras du pouce. À toi, je donne un seul coup, avec la jointure de l’index contre ton annulaire. Si tu sens encore un ongle, ce n’est pas le mien. Ne lâche pas le grain sur ce signe-là."
+    },
+    {
+      "voice": "Anāmikā",
+      "text": "Je reconnais ta jointure, Suif. L’ongle, lui, suit le trait sous ma peau. Je reprends le grain : la marche a déjà craqué du côté de Catherine, avant que je lui donne quoi que ce soit. Je descends la main tout en bas de la glace. Ce n’est pas sa paume que je vise, c’est son ourlet."
+    },
+    {
+      "voice": "Famelicus",
+      "text": "Nihil ad lucem tollo, Vestigium. Plicam ad os tuum demitto, sed aperi manum: ori nihil trado quod nondum tetigi. Aliquid intus labitur, parvum et grave. In speculo Hello Kitty Mahakali pollicem suum sub chartula ponit. Hic autem pondus meum est."
+    },
+    {
+      "voice": "Vestigium",
+      "text": "Apro la mano, Famelicus. Quel che cade pesa quanto la moneta, ma cede sotto il pollice. Sotto la crosta c’è un filo di carne. Ne stacco un pezzo coi denti. Faccio un passo: la lastra davanti a me resta fredda, il caldo l’ho ancora in bocca. Metto il resto sulla pietra e mi scosto, perché chi viene non debba passarmi tra le gambe."
+    },
+    {
+      "voice": "Suif",
+      "text": "Je ne touche pas à la viande. Je penche mon couvercle : la buée coule jusqu’au bord, mais il ne s’en forme plus. J’ouvre la bouche, et la brûlure est toujours là. Je pose le couvercle sur sa tranche, près de la dalle, pour que la prochaine chose qui monte n’ait rien à soulever."
+    },
+    {
+      "voice": "Anāmikā",
+      "text": "Le grain accroche un fil de l’ourlet. Mon doigt y laisse aussi un trait rouge, sur l’envers du tissu. Catherine se redresse sans me demander mon nom. J’entends craquer une marche, puis une deuxième. Je n’en avais mis qu’une dans le grain."
+    },
+    {
+      "voice": "Famelicus",
+      "text": "Quod reliquisti, Vestigium, in chartula ad limen fero. Canis primum manum meam olfacit. Carnem tollit; chartula in manu mea manet. In gingiva mea adhuc mordet oleum. Canem de eo non interrogo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Η παλάμη μου είναι ανοιχτή επειδή δεν κρατά τίποτα, όχι επειδή περιμένει να πληρώσετε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Το χαρτί μύρισε πριν βραχεί· κι αν ο λεκές είναι αυτός που περιμένει να συμβεί, αντί να αποδείξει κάτι που συνέβη;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Αν βαρύνει το χαρτί κι ελαφρύνει η παλάμη, δεν χρειάζεται να συμφωνήσετε για το τι πέρασε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Το χαρτί μένει στο χέρι σου, αλλά ο σκύλος φεύγει με το μόνο αντίγραφο που τρώγεται."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anāmikā",
+      "text": "Το δεύτερο σκαλί δεν χρειάζεται να μάθει το όνομά σου για να αντέξει κάποιον άλλο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vestigium",
+      "text": "Άσε τη βάρκα δίχως νόμισμα, να δούμε πού θα πάει όταν δεν την πληρώνει κανείς."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Famelicus",
+      "text": "Τώρα που έφαγε, ας μη μπερδέψουμε τη δίψα του με τη δική μας δίψα για απόδειξη."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Suif",
+      "text": "Το καπάκι που στέκει στο πλάι είναι η μόνη πόρτα εδώ που δεν ζητάει να χτυπήσεις."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Famelicus",
+        "lang": "la",
+        "line": "Si chartulam inveneris, ne ex ea alteram cenam facias.\nQuaere ubi canis post cenam aquam invenerit.\nId ego non quaesivi.",
+        "translation": "If you find the slip of paper, do not make a second dinner out of it.\nFind out where the dog found water after dinner.\nI did not inquire into that."
+      },
+      {
+        "id": "P2",
+        "voice": "Anāmikā",
+        "lang": "it",
+        "line": "Non cercate il mio nome sotto la statua.\nScucite l’orlo dalla parte della macchia.\nIl primo scricchiolio è mio.\nAl secondo, posate il piede con tutto il peso.",
+        "translation": "Do not look for my name under the statue.\nUnpick the hem on the side with the stain.\nThe first creak is mine.\nAt the second, set your foot down with all your weight."
+      },
+      {
+        "id": "P3",
+        "voice": "Vestigium",
+        "lang": "it",
+        "line": "Ti lascio la moneta con la tacca verso l’alto. Il marmo davanti al piede non si scalda più. Della carne il cane non ha lasciato un calco; della carta puoi fare una barchetta. Non metterci la moneta.",
+        "translation": "I leave you the coin with the notch facing up. The marble in front of the foot no longer warms up. The dog left no cast of the meat; you can make a little boat out of the paper. Don’t put the coin in it."
+      },
+      {
+        "id": "P4",
+        "voice": "Suif",
+        "lang": "de",
+        "line": "Lass den Deckel auf der Kante stehen. Die nächste Schnauze soll nicht erst klopfen müssen. Wenn du zwei Schläge hörst, schreib nicht beide dem Hund zu.",
+        "translation": "Leave the lid standing on its edge. The next muzzle shouldn’t have to knock first. If you hear two knocks, don’t attribute both to the dog."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Vestigium",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Anāmikā",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Suif",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Famelicus",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  }
+}
