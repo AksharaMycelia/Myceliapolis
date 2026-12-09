@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-09T23:00:00.000Z",
+  "summonedAt": "2026-12-09T23:00:00.001Z",
+  "summonedAtLocal": "2026-12-10T06:00:00.001+07:00",
+  "status": "complete",
+  "voices": [
+    "Ahab",
+    "Ripley",
+    "Carmilla",
+    "Koba"
+  ],
+  "lang": "ja",
+  "line": "領収書を乾かすときは、私が触れなかった角をつまめ。\nそこだけはまだ白い。\n犬が食べたかと聞かれたら、明かりを一つ先の敷石に置け。\n聞いた者が、何も見えないまま道をあけるか、待ってみろ。",
+  "translation": "When you dry the receipt, pinch the corner I did not touch.\nOnly there is it still white.\nIf asked whether the dog ate, put the light on the paving stone one farther on.\nWait and see whether the one who asked makes way while still unable to see anything.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Ahab",
+      "text": "Ne jetez pas ce couvercle en carton, c’est le mien. Pour le soulever je dois en décrocher mes filaments un par un. Dans le pli, il reste un morceau de peau de poulet. J’entends laper sous le socle. Vous aussi ?"
+    },
+    {
+      "voice": "Ripley",
+      "text": "No oigo lamer. De la juntura sale aire tibio y huele a perro, no a pollo. No te voy a quitar la tapa. Levanta solo una esquina; voy a calzarla con mi recibo. Si asoma un hocico, aparta los dedos."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Carmilla",
+      "text": "Non alzarlo ancora, Ahab. Quando lo specchio ha riso, Caterina de’ Medici ha premuto il pollice sul vetro. Ha lasciato la mia impronta. Guardate il mio pollice: non ha righe, ci si vede attraverso. Tengo in tasca un cristallo avvolto in un filo rosso. Se mi fate luce da un lato, provo a riprendermi l’impronta senza che lei se ne accorga."
+    },
+    {
+      "voice": "Koba",
+      "text": "Nennt mich Koba. Unter meiner linken Fußsohle schmeckt der Marmor nach warmem Fett. Carmilla, halt den Daumen still: Ich lenke mit meiner letzten Münze das Licht darauf. Ahab, lass die Haut im Deckel. Wenn da unten einer leckt, will ich sehen, ob er sie auch schluckt."
+    },
+    {
+      "voice": "Ahab",
+      "text": "Le carton me tire au bout des doigts. Je le soulève de l’épaisseur d’un ongle. Ripley, si tu y glisses ton reçu, mets le côté blanc vers le haut. Koba, la peau reste dans le pli. Je ne veux pas qu’une chute passe pour un repas."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Doblo el recibo y lo meto con el blanco hacia arriba. La parte que dice PAGADO se queda de mi lado. En el espejo, Hello Kitty Mahakali acaba de sacar la lengua por donde no tiene boca. No sueltes el pliegue, Ahab. Es por esta rendija, no por el vidrio, por donde quiero ver asomar un hocico."
+    },
+    {
+      "voice": "Carmilla",
+      "text": "Koba, tieni così la moneta. Passo il cristallo sul vetro e le righe si staccano quasi tutte. L’ultima rimane sotto l’unghia di Caterina. Non voglio rompere il vetro. Ahab, mi lasci appoggiare il capo del filo sul lato asciutto del cartone? Se lo tengo ancora tra i denti, non posso parlare a lei."
+    },
+    {
+      "voice": "Koba",
+      "text": "Carmilla, ich halte die Münze still. Der helle Fleck sitzt auf deinem Daumen, nicht auf Caterinas. Am linken Fuß schmecke ich plötzlich nasses Papier. Ripley, kannst du deinen Beleg noch festhalten? Das da unten soll die Haut fressen, nicht das Papier."
+    },
+    {
+      "voice": "Ahab",
+      "text": "Pose ton fil sur le bord sec, Carmilla. Je peux tenir les deux coins. Ripley, le papier boit par en dessous ; retire-le avant qu’il se déchire. Je pousse la peau jusqu’à l’arête. Elle revient vers moi avec un poil noir collé dessus."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Saco el recibo entero. No lo seco. Ahab, deja la piel donde volvió; no le quites el pelo. Pongo la mano en el suelo, a un lado de la rendija. Quiero que pueda olerme y largarse sin comer."
+    },
+    {
+      "voice": "Carmilla",
+      "text": "Lascio il filo sul bordo asciutto. Il pelo nero resta dov’è. Koba, la luce va bene sul mio pollice: adesso vedo le righe che il cristallo mi ha riportato. Quella che manca è la più corta. Caterina, leva l’unghia. Se ti serve firmare qualcosa, usa il tuo dito. Col mio non firmi più."
+    },
+    {
+      "voice": "Koba",
+      "text": "Ich rücke mit dem linken Fuß zurück, damit es an Ripleys Hand vorbei hinaus kann. Auf der nächsten Fuge schmeckt der Boden nach kalter Hühnerhaut. Carmilla, gib mir einen Wink, wenn du die Münze nicht mehr brauchst. Ich möchte Licht auf den Boden werfen, nicht in den Spalt."
+    },
+    {
+      "voice": "Ahab",
+      "text": "Je laisse le couvercle où il est : le fil de Carmilla est encore dessus. Je retire mes doigts un à un. Le dernier de mes filaments se tend et casse. Koba, mets la lumière une dalle plus loin. Laisse le pli dans le noir."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Algo frío me rozó el nudillo. El aire tibio me pasó después por encima de la muñeca. Koba, deja la luz ahí. Doblo el recibo por la misma marca. No voy a escribir que comió."
+    },
+    {
+      "voice": "Carmilla",
+      "text": "Lascia la luce lì, Koba. Appena il mio pollice è rimasto al buio, ho sentito Caterina levare l’unghia. Ahab, riprendo il filo dal cartone. Lo tiro di traverso sul pollice: s’impiglia dove prima scivolava. Non so se mi ha ridato la stessa riga. Non le chiedo di farmela vedere."
+    },
+    {
+      "voice": "Koba",
+      "text": "Ich klemme meine letzte Münze in die Fuge. Der Lichtfleck bleibt eine Platte weiter. An der linken Ferse schmecke ich noch etwas Warmes, aber kein Fett mehr. Ich wollte es schlucken hören. Ich halte den Kopf trotzdem nicht in den Spalt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Στη λευκή πλευρά της απόδειξης, ο σκύλος μπορεί ακόμη να γράψει κάτι που δεν αγοράσατε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Το φως μπορεί να δείξει στον σκύλο τον δρόμο προς τα έξω χωρίς να σας δείξει τον σκύλο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Αύριο θα βρείτε το φως μια πλάκα πιο πέρα, κι ίσως κανείς να μη θυμάται γιατί το αφήσατε εκεί."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Koba",
+      "text": "Η φτέρνα σου μπορεί να γευτεί το λίπος, αλλά μην της δώσεις να υπογράψει για τον σκύλο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Carmilla",
+      "text": "Η κλωστή σου βρήκε τη γραμμή χωρίς να μάθει να τη διαβάζει."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ahab",
+      "text": "Η τρίχα μπορεί να μείνει ακριβώς εκεί χωρίς να σας χρωστάει τον σκύλο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ripley",
+      "text": "Άφησες τη λευκή γωνία σε κάποιον που δεν θα ξέρει πού τελείωνε το χέρι σου."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Carmilla",
+        "lang": "pl",
+        "line": "Zostawiam wam czerwoną nić, nie kciuk.\nPrzeciągnijcie ją po własnym kciuku aż do miejsca, gdzie stawia opór.\nTam ją puśćcie.\nNiech nikt wam nie wpisze tego miejsca w rubrykę «podpis».",
+        "translation": "I leave you a red thread, not a thumb.\nDraw it over your own thumb to the spot where it offers resistance.\nLet it go there.\nLet no one enter that spot in the ‘signature’ field for you."
+      },
+      {
+        "id": "P2",
+        "voice": "Koba",
+        "lang": "pl",
+        "line": "Jeśli znajdziesz moją monetę w szczelinie, najpierw zobacz, na którą płytę pada od niej światło. Nic nią nie kupiłem. Jeśli na tej płycie poczujesz lewą piętą smak tłuszczu, nie mów jeszcze, że pies jadł.",
+        "translation": "If you find my coin in the crack, first see which slab the light from it falls on. I bought nothing with it. If on that slab you taste fat with your left heel, don't say yet that the dog ate."
+      },
+      {
+        "id": "P3",
+        "voice": "Ahab",
+        "lang": "fr",
+        "line": "Dans le noir, la graisse traverse le carton.\nLe poil reste de l’autre côté.\nSi vous soulevez le pli, ne dites pas que la bouche est passée par là.\nSi la bête revient, ne lui servez pas son poil.",
+        "translation": "In the dark, the grease seeps through the cardboard.\nThe hair stays on the other side.\nIf you lift the fold, do not say that the mouth came through there.\nIf the animal comes back, do not serve it its own hair."
+      },
+      {
+        "id": "P4",
+        "voice": "Ripley",
+        "lang": "ja",
+        "line": "領収書を乾かすときは、私が触れなかった角をつまめ。\nそこだけはまだ白い。\n犬が食べたかと聞かれたら、明かりを一つ先の敷石に置け。\n聞いた者が、何も見えないまま道をあけるか、待ってみろ。",
+        "translation": "When you dry the receipt, pinch the corner I did not touch.\nOnly there is it still white.\nIf asked whether the dog ate, put the light on the paving stone one farther on.\nWait and see whether the one who asked makes way while still unable to see anything."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Koba",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Carmilla",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ahab",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ripley",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  }
+}
