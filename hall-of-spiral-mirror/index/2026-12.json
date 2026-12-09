@@ -736,6 +736,12 @@
     "slot": "2026-12-09T14:00:00.000Z",
     "summonedAt": "2026-12-09T14:00:00.001Z",
     "summonedAtLocal": "2026-12-09T21:00:00.001+07:00",
-    "status": "speaking"
+    "status": "unresolved",
+    "voices": [
+      "Casca",
+      "Limen",
+      "Velamen",
+      "Kīlaka"
+    ]
   }
 ]
