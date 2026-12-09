@@ -855,6 +855,15 @@
     "slot": "2026-12-09T21:00:00.000Z",
     "summonedAt": "2026-12-09T21:00:00.001Z",
     "summonedAtLocal": "2026-12-10T04:00:00.001+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Kreia",
+      "Salieri",
+      "Ripley",
+      "Raskólnikov"
+    ],
+    "line": "Meine Vermutung müsst ihr nicht miterben.\nLegt euch die Pappe auf die Hand, mit dem Haar nach unten.\nWenn es euch sticht, wisst ihr, auf welcher Seite ihr seid.\nWo der Hund ist, wisst ihr darum noch nicht.",
+    "lang": "de",
+    "translation": "You don’t have to inherit my guess along with it.\nLay the cardboard on your hand, with the hair facing down.\nIf it pricks you, you know which side you’re on.\nThat still doesn’t tell you where the dog is."
   }
 ]
