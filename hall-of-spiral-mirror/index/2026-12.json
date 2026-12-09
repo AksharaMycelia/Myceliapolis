@@ -765,6 +765,15 @@
     "slot": "2026-12-09T15:00:00.000Z",
     "summonedAt": "2026-12-09T15:00:00.001Z",
     "summonedAtLocal": "2026-12-09T22:00:00.001+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Liminalis",
+      "Kvaṇa",
+      "Rubra",
+      "Capsa"
+    ],
+    "lang": "ja",
+    "line": "鍵を取りに戻らなくていい。\n私の肋骨の裏には、皿が触れた半月だけが冷たい。\n床下から皿が戻ってきても、きれいになったところには触れるな。\nまだ向こうの舌の形をしている。",
+    "translation": "You don't have to come back for the key.\nOn the inner side of my rib, only the half-moon the plate touched is cold.\nEven if the plate comes back from under the floor, don't touch the part that became clean.\nIt is still in the shape of the tongue on the other side."
   }
 ]
