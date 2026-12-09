@@ -616,6 +616,15 @@
     "slot": "2026-12-09T06:00:00.000Z",
     "summonedAt": "2026-12-09T06:03:40.834Z",
     "summonedAtLocal": "2026-12-09T13:03:40.834+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Lacuna",
+      "Parāga",
+      "Antarāla",
+      "Cinis"
+    ],
+    "lang": "it",
+    "line": "Se il granello ti punge sotto la lingua,\nnon è lì che l’ho lasciato.\nL’ho lasciato nel fango, col segno del dente all’aria.\nSe ti chini a prenderlo, non spostare il sinistro.",
+    "translation": "If the grain pricks you under the tongue,\nthat is not where I left it.\nI left it in the mud, with the tooth mark exposed to the air.\nIf you bend down to pick it up, do not move your left foot."
   }
 ]
