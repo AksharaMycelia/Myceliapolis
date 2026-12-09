@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-09T16:00:00.000Z",
+  "summonedAt": "2026-12-09T16:00:14.055Z",
+  "summonedAtLocal": "2026-12-09T23:00:14.055+07:00",
+  "status": "complete",
+  "voices": [
+    "Kiṇva",
+    "Lacuna",
+    "Limen",
+    "Cinis"
+  ],
+  "lang": "fr",
+  "line": "Si tu hérites de la pièce, regarde d’abord la tranche.\nCatherine y a laissé une rainure assez étroite pour retenir du sang même après qu’on l’essuie.\nLe prix de la peau, je ne l’ai jamais su.\nLe chien a croqué deux fois.",
+  "translation": "If you inherit the coin, look first at the edge.\nCatherine left a groove there narrow enough to hold blood even after you wipe it.\nI never knew the price of the skin.\nThe dog crunched twice.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Kiṇva",
+      "text": "Dans la glace, Catherine de Médicis gratte du bout de l’ongle la tranche d’une pièce. La mienne est pourtant dans ma joue, à la place de la dent qui manque. Je sens le cuivre râper. Qui me vendrait un bout de peau frite encore chaude sans me faire ouvrir la bouche devant elle ?"
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Garde ta pièce dans ta joue. J’ai mon couvercle et, dessous, un morceau de peau frite encore tiède. Je le pose derrière le talon de la statue, là où ni elle ni moi ne te verrons manger. Laisse-moi seulement le couvercle. Il y a une fente sous ce talon ; je veux y faire couler le gras et voir si la tache tient jusqu’à notre départ. J’en ai depuis hier entre les doigts, et même l’eau froide n’en vient pas à bout."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Limen",
+      "text": "Je fais un pas de côté pour laisser ta fente libre. Sous mon pied gauche il pousse une dalle de la longueur de ma semelle. Je glisse ma boîte ouverte contre son bord. Quelqu’un veut bien poser tout son poids dessus ? Pas maintenant : elle est encore molle."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Hello Kitty Mahakali a pris son nœud rouge entre ses dents. Je croyais qu’elle n’avait pas de bouche. Moi, je n’arrête pas de passer la langue là où mon palais a pelé. Limen, je peux monter sur ta dalle quand elle aura pris. Mais d’abord, Lacuna, laisse-moi glisser mon ticket sous ta fente : si du gras passe de l’autre côté, je veux pouvoir l’emporter."
+    },
+    {
+      "voice": "Kiṇva",
+      "text": "Je ramasse la peau derrière le talon sans toucher au couvercle. Sous la jupe de Catherine, ce que je prenais pour un pli vient de mordre l’ourlet. Voilà à qui j’essayais d’acheter à manger. J’approche le morceau du bas de la glace ; il y a assez de jour pour y glisser la peau, pas ma main."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Cinis, tiens ton ticket sous la fente, mais qu’il ne touche pas le bord : le papier boirait tout. Je verse. Le gras remonte vers le gros orteil alors que j’ai versé au talon. Je laisse faire. Kiṇva, si la glace te rend quelque chose après avoir pris la peau, pousse-le de mon côté. Pas besoin de me dire qui l’a mâchée."
+    },
+    {
+      "voice": "Limen",
+      "text": "La dalle a pris. Je retire mon pied et je vois qu’elle ne touche le sol que sous le talon. La pointe surplombe un trou assez grand pour ma boîte. Cinis, si tu veux encore essayer, commence par le talon. J’enlève la boîte : je ne veux pas que ce soit elle qui te porte."
+    },
+    {
+      "voice": "Cinis",
+      "text": "J’ai tout mon poids sur le talon, Limen. Sous la pointe, je sens le courant d’air jusque dans mon pantalon. Le ticket ne touche rien. C’est son dos qui chauffe, du côté où je n’attendais pas le gras. J’ai failli passer ma langue sur le papier pour voir si ça avait goût de viande, mais avec mon palais à vif tout a le même goût de fer. Lacuna, ne verse pas une deuxième fois pour moi. Je vais retourner le ticket."
+    },
+    {
+      "voice": "Kiṇva",
+      "text": "Le chien a tiré si fort sur la peau que mes jointures ont cogné le verre. Il a croqué deux fois. Je pousse vers toi, Lacuna, ce qui est revenu se coller à mon index : un bout d’ourlet, avec un poil encore debout dans le gras. Catherine soulève la robe pour me montrer la déchirure. Elle ne regarde pas le chien."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Je prends l’ourlet par le bord déchiré. Le poil tremble chaque fois que je le passe au-dessus de la fente. Je le pose dans mon couvercle sans essuyer le marbre : la robe a déjà pris assez de gras. Cinis, je ne verserai plus rien. Kiṇva, si Catherine tend la main, dis-le-moi. Je rapprocherai le couvercle ; je ne lui ferai pas passer les doigts sous le verre."
+    },
+    {
+      "voice": "Limen",
+      "text": "Cinis, ne bouge pas pour moi. Sous ton talon, un bourrelet vient de sortir de la dalle. Sous le mien, le bord était droit. J’approche ma boîte et je détache à l’ongle un éclat de ce qui dépasse. Le reste, je le laisse sous ton pied."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Je n’ai pas bougé. J’appelais le dos le côté où rien n’était imprimé. Maintenant le prix lui-même est illisible : le papier a noirci à la chaleur. À l’autre bout il y a une tache claire, si petite que je la perds dès que je regarde le marbre à travers. Je garde le ticket à plat. Limen, ton éclat, tu l’as senti tiède par le dessus ou par la cassure ? Je ne veux pas les mettre ensemble juste pour les faire sentir pareil."
+    },
+    {
+      "voice": "Kiṇva",
+      "text": "Elle ne tend pas la main, Lacuna. Elle tient l’ourlet haut, des deux mains, et le chien lèche le gras qui reste sur la doublure. J’ai sorti ma pièce pendant qu’elle regardait ailleurs. La rainure qu’elle creusait à l’ongle a mon sang dedans. Je l’essuie sur ma manche, pas sur le morceau que tu as gardé."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Je presse le bord sec de ma manche contre la pierre. Le tissu ne prend rien. Sur le pied, la trace sombre va toujours du talon jusqu’au gros orteil. Je reprends mon couvercle avec le bout de robe dedans. Il ne tient pas tout à fait droit sous mon bras, alors je le porte à deux mains pour garder le poil debout. Je ne touche plus au pied."
+    },
+    {
+      "voice": "Limen",
+      "text": "Par la cassure. Le dessus est froid. Je couche l’éclat dans ma boîte, sur sa face froide. Le couvercle bute sur un coin ; je prends la boîte des deux mains au lieu d’appuyer. Ton ticket peut rester à plat, Cinis. La dalle peut rester où elle est."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Je descends par le talon. Le ticket ne chauffe plus. Je le tiens devant ma manche et la petite tache reste visible. Le prix ne revient pas. Dans ma glace, Hello Kitty Mahakali lâche son nœud, qui pend tout mouillé. Je prends le ticket par le coin noir, sans le plier. Limen, Lacuna, vous avez les mains prises. Je peux tenir la porte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Ποιος σας είπε πως ένα στόμα πρέπει να φανεί πριν του επιτραπεί να φάει;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Αν το λίπος ανεβαίνει και το βάρος στέκει σε μια φτέρνα, πώς ξέρεις ποια είναι η πίσω όψη του χαρτιού;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Μη βιάζεστε να κολλήσετε τα κομμάτια· μπορεί η σχισμή ανάμεσά τους να είναι το μόνο πράγμα που δούλεψε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Η πόρτα δεν θα ρωτήσει τι κουβαλάτε· ποιος θα την κρατήσει όταν περάσει κι ο τελευταίος από εσάς;"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Limen",
+      "text": "Ένα καπάκι που δεν κλείνει σε αναγκάζει να κρατάς το κουτί αλλιώς, όχι να βρεις καλύτερο καπάκι."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kiṇva",
+      "text": "Δυο δαγκωνιές χωρίς τιμή, κι όμως το νόμισμα βγήκε από το στόμα σου βαρύτερο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lacuna",
+      "text": "Αν το μάρμαρο ξανασπρίσει, μη θεωρήσεις πως ξέχασε· ίσως το λίπος να πέρασε στην άλλη πλευρά."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cinis",
+      "text": "Το χαρτί μπορεί να κρατήσει τον λεκέ χωρίς να κρατήσει κανέναν απ’ έξω."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lacuna",
+        "lang": "fr",
+        "line": "Si, à ton retour, le pied a blanchi, ne le graisse pas en mon nom. Si le poil tombe pendant que tu tiens la porte à quelqu’un, ce n’est pas à lui de le ramasser.",
+        "translation": "If, when you return, the foot has turned white, do not grease it in my name. If the hair falls while you are holding the door for someone, it is not for them to pick it up."
+      },
+      {
+        "id": "P2",
+        "voice": "Kiṇva",
+        "lang": "fr",
+        "line": "Si tu hérites de la pièce, regarde d’abord la tranche.\nCatherine y a laissé une rainure assez étroite pour retenir du sang même après qu’on l’essuie.\nLe prix de la peau, je ne l’ai jamais su.\nLe chien a croqué deux fois.",
+        "translation": "If you inherit the coin, look first at the edge.\nCatherine left a groove there narrow enough to hold blood even after you wipe it.\nI never knew the price of the skin.\nThe dog crunched twice."
+      },
+      {
+        "id": "P3",
+        "voice": "Limen",
+        "lang": "fr",
+        "line": "La boîte t’arrivera mal fermée.\nNe rabote pas le couvercle.\nCe qui le soulève a poussé sous le talon d’un autre.\nSi tu veux entrer, n’attends pas d’avoir les mains libres.",
+        "translation": "The box will reach you not quite closed.\nDon’t plane down the lid.\nWhat lifts it grew under someone else’s heel.\nIf you want to enter, don’t wait until your hands are free."
+      },
+      {
+        "id": "P4",
+        "voice": "Cinis",
+        "lang": "fr",
+        "line": "Prends le ticket par le coin où le prix a brûlé.\nÀ l’autre bout, le gras n’a pas pris la forme de dents.\nSi ça gratte à la porte, pose le ticket à plat :\ntu peux ouvrir avant de savoir.",
+        "translation": "Take the receipt by the corner where the price burned.\nAt the other end, the grease did not take the shape of teeth.\nIf there is scratching at the door, lay the receipt flat:\nyou can open it before you know."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Limen",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Kiṇva",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Cinis",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  }
+}
