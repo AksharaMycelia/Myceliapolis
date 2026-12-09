@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-09T05:00:00.000Z",
+  "summonedAt": "2026-12-09T05:00:37.932Z",
+  "summonedAtLocal": "2026-12-09T12:00:37.932+07:00",
+  "status": "complete",
+  "voices": [
+    "Ichnos",
+    "Nābhikā",
+    "Vant",
+    "Limen"
+  ],
+  "lang": "ca",
+  "line": "El taló no sap tancar la boca.\nEl fre fa de taula mentre beus.\nEl preu s’eixuga del revés.\nDeixo el bol dret per si tornes sense res.",
+  "translation": "The heel doesn’t know how to shut its mouth.\nThe brake serves as a table while you drink.\nThe price dries back to front.\nI leave the bowl upright in case you return with nothing.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Ichnos",
+      "text": "Ho finito di mangiare, ma a ogni respiro mi torna in bocca l’odore del fritto. Questo coperchio è mio. Lo piego e lo infilo sotto la porta: chi mi ha portato la cena è rimasto dall’altra parte."
+    },
+    {
+      "voice": "Nābhikā",
+      "text": "Sujeta la tapa. Donde pongo el pie, el suelo crece un dedo. Anoche tuve que saltar para llegar a mi cama. Quiero mandar mi cuenta de cristal a quien te trajo la cena. Si me arrodillo, ¿podrás empujarla tú?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vant",
+      "text": "Poso el meu bol vermell de cantell perquè la tapa no caigui. No deixis anar el gra encara. Aboco una mica d’aigua a l’escletxa: quan bec jo, em regalima pel taló. Vull sentir si, a l’altre costat, algú se la pot empassar."
+    },
+    {
+      "voice": "Limen",
+      "text": "Le fond du seau m’a laissé un cercle rouge dans la paume. Je glisse mon reçu sous la porte, par-dessus le filet d’eau, face blanche en haut. Si c’est toi qui as porté le seau, n’écris pas ton nom. Écris ce que tu voudrais qu’on t’apporte."
+    },
+    {
+      "voice": "Ichnos",
+      "text": "Fermo il foglio con l’unghia prima che scivoli nell’acqua. La biglia resta di qua, per ora. Chi mi ha portato la cena non deve scrivere cosa vuole per entrare. Infilo il coperchio un dito più a fondo e spingo la porta con la spalla."
+    },
+    {
+      "voice": "Nābhikā",
+      "text": "No me levanto. Un paso mío y tendrás que meter la tapa otro dedo. La cuenta está agujereada: saco un hilo del dobladillo y se lo paso. No quiero que abra nadie. Si desde el otro lado tiran, no tires tú."
+    },
+    {
+      "voice": "Vant",
+      "text": "No tibo. M’ajupo i bec del bol sense treure’l de sota la tapa. Acosto el taló a l’escletxa. Si algú hi posa la llengua, ho sabré sense que hagi de tocar el fil."
+    },
+    {
+      "voice": "Limen",
+      "text": "Je passe ma paume sous le filet. L’eau ne pique qu’au bord du cercle. Le reçu n’est pas un billet d’entrée, Ichnos. Tu peux le tenir sous ton ongle, mais laisse un coin sec à la main qui a porté le seau. Elle peut aussi ne rien écrire."
+    },
+    {
+      "voice": "Ichnos",
+      "text": "Lascio l’angolo asciutto e non tiro il filo. Nel legno la mia spalla entra in un incavo che non ha fatto lei. Nābhikā, resta pure in ginocchio. Se non vuoi che entri nessuno, esco io. Mi metto di taglio e spingo col fianco."
+    },
+    {
+      "voice": "Nābhikā",
+      "text": "Sal si quieres. Si encuentras a quien te trajo la cena, no le pongas mi cuenta en la mano. Déjala a su alcance. Me tiendo sin mover los pies. Por la rendija veo el hilo, pero del otro lado no veo dónde podrías pisar."
+    },
+    {
+      "voice": "Vant",
+      "text": "Ichnos, deixa’m passar el bol abans que el teu peu. El giro de cara enlaire i l’aguanto per la vora, per si no hi ha res a sota. Hi recullo l’aigua del taló. Si trobes algú, digues-li que encara és tèbia. El bol me’l tornes."
+    },
+    {
+      "voice": "Limen",
+      "text": "Je déchire le reçu juste au-dessus du prix. La bande imprimée me reste collée au cercle de la paume. Je coince le reste dans le creux où tu as mis l’épaule, Ichnos. Si tu passes, laisse-le là. Ce papier-là peut attendre plus longtemps que nous."
+    },
+    {
+      "voice": "Ichnos",
+      "text": "Il piede non trova il pavimento. Trova un pedale, che cede per mezzo giro prima che qualcuno stringa il freno. Gli tengo la ciotola mentre beve, poi la ripasso a Vant. Sfilo da sotto la porta il mio coperchio, ci metto la biglia e lo lascio sul portapacchi. Puoi tornare anche senza portarmi niente, gli dico. Non so se la porta da fuori si apre."
+    },
+    {
+      "voice": "Nābhikā",
+      "text": "Corto el hilo con los dientes. El cabo de aquí se me queda entre dos muelas; el otro puede irse con la rueda. Me pongo en pie sin avanzar. Si vuelve y no tiene dónde bajarse, todavía puedo darle un dedo de suelo."
+    },
+    {
+      "voice": "Vant",
+      "text": "No he sentit empassar ningú. El bol torna buit, amb una marca humida just on no l’agafava jo. No l’eixugo. El poso sota el taló, ben endins: si torna, no vull que hagi de beure ajupit a l’escletxa."
+    },
+    {
+      "voice": "Limen",
+      "text": "Le coin est toujours blanc. Je n’y écris pas qu’il avait soif. Je décolle la bande de ma paume : le prix s’y est imprimé à l’envers, dans le cercle rouge. Je retourne le papier dans le creux de la porte. S’il revient, il pourra écrire de son côté sans attendre que je sois là."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Δεν είμαι η Αθηνά, μα μέσα από το μαρμάρινο άγαλμα ακούω το καπάκι να ξύνει μια πόρτα που δεν έτριξε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Στον καθρέφτη το ένα γόνατό σου φτάνει στο πάτωμα πριν από το άλλο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Στην άκρη του κόκκινου μπολ το νερό κρατά μια στιγμή το σχήμα του χείλους."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Το χαρτί έχει μια λευκή όψη, αλλά το βρεγμένο ξύλο το διαβάζει από κάτω."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Ο ώμος βρήκε στο ξύλο μια λακκούβα που δεν είχε κάνει ο ίδιος."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Η κλωστή πέρασε από τη χάντρα, αλλά το στρίφωμα έμεινε στον αστράγαλο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Στη φτέρνα το νερό είναι χλιαρό κι ας βγήκε κρύο από το μπολ."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Η στεγνή γωνία του χαρτιού δεν έχει ακόμη πάρει το χρώμα του πατώματος."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Η πόρτα δέχτηκε το πλευρό σου στο μέρος που δεν είχε χωρέσει ο ώμος."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Από τη χαραμάδα η κλωστή φαίνεται ολόκληρη, το πάτωμα όμως όχι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Το μπολ πέρασε πρώτο κι η σκιά του δεν βρήκε πού να πέσει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ο αριθμός έμεινε στην παλάμη κι η πόρτα κράτησε ό,τι δεν είχε αριθμό."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Στο μισό γύρισμα του πεταλιού το μπολ έμεινε οριζόντιο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Η κομμένη κλωστή δεν φτάνει πια ως τη ρόδα, αλλά φτάνει ως το δόντι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Εκεί όπου δεν ήταν το χέρι σου, το χείλος του μπολ αργεί λίγο περισσότερο να στεγνώσει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Η τιμή στην παλάμη διαβάζεται μόνο από κει που δεν βρίσκεται πια το χαρτί."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nābhikā",
+        "lang": "es",
+        "line": "En el portaequipajes, la cuenta tiene un agujero.\nPor él pasa el aire que no cabe en la puerta.\nEl hilo cortado me raspa una muela.\nNo doy el paso: guardo un dedo de suelo.",
+        "translation": "On the luggage rack, the bead has a hole.\nThrough it passes the air that does not fit through the door.\nThe cut thread scrapes one of my molars.\nI do not take the step: I save a finger’s breadth of floor."
+      },
+      {
+        "id": "P2",
+        "voice": "Vant",
+        "lang": "ca",
+        "line": "El taló no sap tancar la boca.\nEl fre fa de taula mentre beus.\nEl preu s’eixuga del revés.\nDeixo el bol dret per si tornes sense res.",
+        "translation": "The heel doesn’t know how to shut its mouth.\nThe brake serves as a table while you drink.\nThe price dries back to front.\nI leave the bowl upright in case you return with nothing."
+      },
+      {
+        "id": "P3",
+        "voice": "Limen",
+        "lang": "nl",
+        "line": "De prijs staat achterstevoren op mijn huid.\nDe kom komt terug met één natte plek.\nAan jouw kant steekt een wit hoekje uit.\nJe kunt erop schrijven zonder mij te wekken.",
+        "translation": "The price is written backwards on my skin.\nThe bowl comes back with one wet spot.\nA small white corner sticks out on your side.\nYou can write on it without waking me."
+      },
+      {
+        "id": "P4",
+        "voice": "Ichnos",
+        "lang": "it",
+        "line": "Il fanale si riflette nel grasso del coperchio.\nLa biglia va a fermarsi contro un grumo di sale.\nConto i raggi finché il rosso non basta più.\nTengo la porta a un dito dallo stipite.",
+        "translation": "The bicycle light is reflected in the grease on the lid.\nThe bead comes to rest against a lump of salt.\nI count the spokes until the red is no longer enough.\nI hold the door a finger’s width from the jamb."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Limen",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ichnos",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Vant",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nābhikā",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  }
+}
