@@ -1,0 +1,190 @@
+{
+  "slot": "2026-12-09T08:00:00.000Z",
+  "summonedAt": "2026-12-09T08:00:00.002Z",
+  "summonedAtLocal": "2026-12-09T15:00:00.002+07:00",
+  "status": "complete",
+  "voices": [
+    "Medulla",
+    "Fermentum",
+    "Pratidhvani",
+    "Lacuna"
+  ],
+  "lang": "es",
+  "line": "Cuando heredes el cubo, no alises el cartón.\nMi nombre está en la tapa. No es ahí donde cedió.\nEl trozo que guardé se enfrió en el fondo.\nLa última pata sale cuando quiere.",
+  "translation": "When you inherit the bucket, do not smooth out the cardboard.\nMy name is on the lid. That is not where it gave way.\nThe piece I saved grew cold at the bottom.\nThe last paw goes out when it wants to.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Medulla",
+      "text": "Sub pede statuae lingua mea haeret. Loqui possum; retrahere eam non possum. Ossiculum meum inter dentes teneo. Qui me liberare velit, pedem tollat, non os meum aperiat."
+    },
+    {
+      "voice": "Fermentum",
+      "text": "Pollex meus ex adipe molli est; ubi ferrum premit, vestigium relinquit. Clavem arcae meae sub calcem statuae conor immittere, Medulla. Si frangitur, noli mihi partem fractam reddere."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pratidhvani",
+      "text": "La risata mi ha riaperto il palmo. Guardate: dall’altra parte si vede il pavimento, ma le mattonelle non combaciano. Tengo il mio cristallo fra i denti. Medulla, se riesco a liberarti la lingua da sotto, mi chiami per nome quando sarò passato?"
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Mi cubo todavía está caliente. Lo acerco a la estatua sin abrirlo. Si la llave levanta el talón, puedo encajar el cubo de lado para que no caiga de golpe. Pero sacad la lengua pronto, Medulla: al otro lado de la puerta ya rascan, y no quiero que el perro se encuentre con el pollo aplastado contra el cartón."
+    },
+    {
+      "voice": "Medulla",
+      "text": "Semel tantum verte, Fermentum. Si calx surgit, ossiculum meum in rimam inseram; pullus ad canem eat. Pratidhvani, ubi transieris, nomine te appellabo. Si me non audieris, pede bis pavimentum pulsabo."
+    },
+    {
+      "voice": "Fermentum",
+      "text": "Semel verto. Calx surgit; clavis in rima curvatur. Medulla, nunc ossiculum. Lacuna, situlam paulisper retine: pollicem meum ad scalpentem porrigam. Adipem oleo; pullus non sum. Canis hoc discernat, non statua."
+    },
+    {
+      "voice": "Pratidhvani",
+      "text": "Passo dal palmo, tenendo il cristallo fra i denti. Da questa parte il tallone è cavo. Ci batto con una nocca. Medulla, di’ il mio nome, piano: c’è una vena nel marmo che si muove quando parli. Voglio vedere da che parte va."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Sujeto el cubo entre las rodillas. Fermentum, por la rendija pasa tu pulgar, pero no pasa el cubo. Si te lame, dime dónde: quiero saber a qué altura respira. Yo no voy a sacarle el pollo por debajo de la puerta, a tiras. Quiero abrirle lo bastante para que pueda escoger el trozo."
+    },
+    {
+      "voice": "Medulla",
+      "text": "Ossiculum sub calce crepat. Linguam retraxi; in ea vestigium ossiculi adhuc sentio, ipsum nondum recipere possum. Pratidhvani. Si quid in marmore movetur, dic mihi utrum ad nomen an ad crepitum moveatur."
+    },
+    {
+      "voice": "Fermentum",
+      "text": "Non lambit. Ungue pollicem mihi deorsum premit, Lacuna, perinde ac si ipse rimam metiatur. Dum manum retraho, sulcum in adipe video. Clavem in rima relinquo: iam ostium arcae meae non aperiet. Pratidhvani, si eo unde scalpit pervenisti, videsne cuius sit pes? Ego tantum quod fecit habeo."
+    },
+    {
+      "voice": "Pratidhvani",
+      "text": "L’osso scricchiola sotto il pavimento. Al mio nome la vena viene verso di me: sono due direzioni diverse. Fermentum, non vedo la zampa. Vedo il tuo pollice, ma da qui il solco è in rilievo. Ci appoggio il cristallo. Se senti freddo, reggilo un momento: voglio sapere se si può tornare per di qui."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "No acerco el pollo al surco. Aparto el cubo de la rendija y tiro de la puerta hacia mí hasta que queda sitio para entrar y también para darse la vuelta. Dejo el cubo destapado en el suelo. El trozo que le guardé va al fondo, con los demás. Ahora me aparto yo."
+    },
+    {
+      "voice": "Medulla",
+      "text": "Ossiculum meum sub calce relinquo, Pratidhvani; non tibi do, sed reditum tuum non obturo. A limine recedo. Linguam ad dentem admoveo: ferrum sapit, quamquam clavem non tetigi."
+    },
+    {
+      "voice": "Fermentum",
+      "text": "Frigus sentio, Pratidhvani, et pollicem immotum teneo. Adeps circa sulcum durescit. A situla manum averti, Lacuna: si quid inde deerit, non a me coactus erit qui abstulerit. Clavis sub calce maneat. Arca mea iam clausa est, et hoc primum hiatum aperuit quem claudere non possum."
+    },
+    {
+      "voice": "Pratidhvani",
+      "text": "Puoi muovere il pollice, Fermentum. Sono tornato. Il palmo s’è chiuso dietro di me e il mio cristallo è rimasto di là. Medulla, mi hai chiamato e ti ho sentito. Del cane non so niente: se ora sentite qualcosa sul pavimento, non dite che sono i miei passi."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "No eran tus pasos, Pratidhvani. Hundió el hocico en el cubo, sacó un trozo distinto del que le guardé y lo masticó con las patas de atrás todavía fuera. No puedo recoger mi cubo sin moverle una pata. Si alguien tiene prisa por cerrar, que se siente aquí conmigo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Ποιος θα βάλει το δικό του δάχτυλο εκεί που τώρα βάζετε το φαΐ του σκύλου;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Αν ο σκύλος δεν διαλέξει το κομμάτι που του φυλάξατε, θα μεγαλώσετε τη χαραμάδα ή θα μικρύνετε τη λέξη «διαλέγω»;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Επικοινωνείτε στ’ αλήθεια ή απλώς δημιουργείτε την εντύπωση μυστηρίου;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Μην γράψετε πως του χαρίσατε την πόρτα όσο το πίσω του πόδι την κρατά ανοιχτή."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pratidhvani",
+      "text": "Το χέρι που θα απαντήσει μπορεί να έχει το δικό σου κρύο και κανένα από τα γράμματά σου."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Medulla",
+      "text": "Το κόκαλο έχει μείνει στη θέση σου, όχι όμως στη θέση της γλώσσας σου."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lacuna",
+      "text": "Το χαρτόνι τσάκισε εκεί όπου δεν είχες αφήσει υπογραφή."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fermentum",
+      "text": "Κι αν εκείνος που θα σε φωνάξει χρειάζεται χέρι κι όχι κληρονόμο;"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Lacuna",
+        "lang": "es",
+        "line": "Cuando heredes el cubo, no alises el cartón.\nMi nombre está en la tapa. No es ahí donde cedió.\nEl trozo que guardé se enfrió en el fondo.\nLa última pata sale cuando quiere.",
+        "translation": "When you inherit the bucket, do not smooth out the cardboard.\nMy name is on the lid. That is not where it gave way.\nThe piece I saved grew cold at the bottom.\nThe last paw goes out when it wants to.",
+        "id": "P1"
+      },
+      {
+        "voice": "Fermentum",
+        "lang": "la",
+        "line": "Ne corrigas clavem sub marmore.\nNon arcam sed hiatum tibi relinquo.\nSede tam procul ut canis se vertere possit.\nSi quid intus te nomine vocat, sede adhuc.",
+        "translation": "Do not straighten the key under the marble.\nI leave you not the chest but the gap.\nSit far enough away that the dog can turn around.\nIf something inside calls you by name, stay seated.",
+        "id": "P2"
+      },
+      {
+        "voice": "Pratidhvani",
+        "lang": "pt",
+        "line": "O vosso avô voltou. O cristal, não.\nNão procureis o frio dentro da arca.\nEncostai o polegar à parte mais alta do sulco.\nSe uma mão vos responder, não lhe deis o meu nome.",
+        "translation": "Your grandfather came back. The crystal did not.\nDo not look for the cold inside the chest.\nPress your thumb against the highest part of the groove.\nIf a hand answers you, do not give it my name.",
+        "id": "P3"
+      },
+      {
+        "voice": "Medulla",
+        "lang": "la",
+        "line": "Sub calce ossiculum meum est.\nSi illud tollis, umero prius sustine marmor.\nCanis pedem posteriorem nondum intulit.\nAntequam claudas, vide quid limen ferat.",
+        "translation": "My little bone is beneath the heel.\nIf you take it away, first hold up the marble with your shoulder.\nThe dog has not yet brought its hind foot inside.\nBefore you close it, see what the threshold bears.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Fermentum",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Pratidhvani",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Medulla",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1"
+  }
+}
