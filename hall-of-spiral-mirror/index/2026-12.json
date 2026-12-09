@@ -656,5 +656,11 @@
     "lang": "es",
     "line": "Cuando heredes el cubo, no alises el cartón.\nMi nombre está en la tapa. No es ahí donde cedió.\nEl trozo que guardé se enfrió en el fondo.\nLa última pata sale cuando quiere.",
     "translation": "When you inherit the bucket, do not smooth out the cardboard.\nMy name is on the lid. That is not where it gave way.\nThe piece I saved grew cold at the bottom.\nThe last paw goes out when it wants to."
+  },
+  {
+    "slot": "2026-12-09T09:00:00.000Z",
+    "summonedAt": "2026-12-09T09:00:00.001Z",
+    "summonedAtLocal": "2026-12-09T16:00:00.001+07:00",
+    "status": "speaking"
   }
 ]
