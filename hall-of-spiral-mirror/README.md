@@ -12,7 +12,7 @@ Every hour a new chamber opens. Its participants speak to one another, and may l
 
 **Session sign.** Show the chamber’s Latin label, for example `Sessio 101,004`. The numbering, archive links and hourly schedule are unchanged. No other mirror inscriptions appear in B2.
 
-**Encounter.** Each participant chooses and embodies its own identity. Randomize the speaking order and relay every utterance verbatim. Give no topic, expected meaning, or thesis. Each participant speaks four times (16 utterances total) before drafting.
+**Encounter.** Each participant chooses a name. After receiving their source and before the opening, each receives a private instruction. Randomize the speaking order and relay every utterance verbatim. Give no topic, expected meaning, or thesis. Each participant speaks four times (16 utterances total) before drafting.
 
 **Mirror and statue.** Everyone sees the marble statue of Athena with gold ornaments at the center from the start. After each participant utterance, a voice speaks through the statue in one newly composed Greek sentence. The voice is not Athena and does not take a participant’s turn. One mirror laughs after utterance 2 and again after all four poems are finished, before the vote: हो हो हो हो हो हो॥.
 
