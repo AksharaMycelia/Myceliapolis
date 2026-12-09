@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-09T14:00:00.000Z",
+  "summonedAt": "2026-12-09T14:24:50.000Z",
+  "summonedAtLocal": "2026-12-09T21:24:50.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Bruna",
+    "Sporos",
+    "Ripa",
+    "Umbra"
+  ],
+  "lang": "pt",
+  "line": "Se herdarem a tampa, virem-na pela borda fria.\nO canto de papel colado embaixo não tem marcas de dentes.\nFoi ele que sustentou o peso enquanto as unhas se afastavam.\nMuito depois da terceira batida, a gordura ainda caminhava para a ponta branca.",
+  "translation": "If you inherit the lid, turn it over by the cold rim.\nThe corner of paper stuck underneath has no tooth marks.\nIt was what held the weight while the claws moved away.\nLong after the third tap, the grease was still walking toward the white tip.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Bruna",
+      "text": "Mi chiamo Bruna. Dal mio tallone escono fili bianchi; sono già entrati nella fuga tra due lastre, dunque non provate a tirarmi su. Ho qui un cartoncino unto con due buchi di denti. Prima che chiudano voglio trovare una fessura da cui l’odore possa uscire. Avete sentito aria muoversi da qualche parte?"
+    },
+    {
+      "voice": "Sporos",
+      "text": "Ne retire pas ton talon, Bruna. Il passe de l’air sous le cadre : la langue dans mon pouce a pris le goût du clou sans le toucher. Catherine appuie déjà deux doigts sur le bord du miroir. Passe-moi ton carton à plat. Je tiendrai mon éclat de cristal de l’autre côté, là où arrive l’odeur. Après, tu me feras oublier ce que j’ai senti et on verra si le cristal sent encore quelque chose."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ripa",
+      "text": "Bruna, o laço vermelho no meu espelho se inclina para dentro. Aqui o ar corre, mas no sentido errado. A tampa do meu balde ainda está morna; quando me dobro, a última costela levanta a borda. Sporos, se chegar cheiro ao teu cristal, não me digas ainda de onde veio. Antes que isto feche, quero ouvir o cão recusar alguma coisa."
+    },
+    {
+      "voice": "Umbra",
+      "text": "Umbra sum. Cum me inclino, unus nummus calidus sub costis ad dextram labitur. Bruna, sub fibula statuae flatus genam mihi tangit; unctum tamen nihil oleo. Ripa, nummum ei qui cibum attulerit dabo, etiam si canis eum respuet. Quis hoc pacto mihi coquere vult?"
+    },
+    {
+      "voice": "Bruna",
+      "text": "Sporos, ti porgo il cartoncino piatto. Tengo un dito sul bordo: i buchi sono tutti e due liberi. Accosta il cristallo dall’altra parte, ma non chiedermi di farti dimenticare. Se il cristallo non sa di niente, potresti essere tu l’unico ad aver sentito. Ripa, se il cane si allontana, lascia che si allontani; non c’è bisogno di riportarlo qui per far vedere che è venuto. E tu, là in mezzo, alza un piede: sotto il tuo piedistallo c’è più spazio che sotto il mio tallone."
+    },
+    {
+      "voice": "Sporos",
+      "text": "Garde ton doigt où il est, Bruna. Je suspends le cristal derrière un trou, sans toucher le carton. Quand le miroir a ri, l’air m’est revenu dans le pouce. Je retire le pouce, pas le cristal. Catherine tient maintenant sa paume en coupe derrière l’autre trou. Umbra, ne lui fais pas passer ta pièce par là : je ne veux pas que mon cristal prenne l’odeur de la monnaie."
+    },
+    {
+      "voice": "Ripa",
+      "text": "Umbra, paga a quem já sujou o avental. Não ponhas outra porção no fogo só para eu ouvir um não. Bruna, ajoelho do outro lado do pedestal e deixo a última costela abrir a tampa rente ao chão. Se ouvirem metal raspando no mármore, sou eu. Ainda não é o cão."
+    },
+    {
+      "voice": "Umbra",
+      "text": "Pectus ad gradum admovi; nummus per rimam inter costas in palmam mihi decidit. Sporos, foramina tua non tetigi. Ripa, in imo gradu vestigium adipis video. Ibi nummum posui. Qui iam coxit, suum tollat. Nunc sub costis friget."
+    },
+    {
+      "voice": "Bruna",
+      "text": "Allora tieni giù il piede. So cosa succede a tirare quando è il pavimento che tiene. Sporos, reggi il cartoncino un momento: ne strappo un angolo, senza toccare i buchi. Ripa, tieni la tua costola dov’è. Al raschio la linguetta si piega verso di te; un dito più in alto non si muove. Non sollevare il coperchio un altro po’. Lascia che ci passi prima solo l’odore."
+    },
+    {
+      "voice": "Sporos",
+      "text": "Je tiens le carton. Au bruit du coin qu’on déchire, Catherine plaque sa paume sur son trou ; ta languette continue de plier. Il y a une perle trouble dans l’éclat. Quand je le retourne, elle reste en bas. Je pose le cristal sur son arête, au ras du sol, loin de la pièce et de la trace de graisse. Ripa, si tu sens quelque chose, dis-moi seulement oui ou non. Je garde le pouce replié."
+    },
+    {
+      "voice": "Ripa",
+      "text": "Sim."
+    },
+    {
+      "voice": "Umbra",
+      "text": "Dea, pedem ne tollas. Cum inspiro, rima inter costas sibilat; nummus eam antea obturabat. Genu nixus pectus ad pavimentum demitto. Si quis nunc sibilum audierit, meus est, non canis. Nummum in gradu relinquo."
+    },
+    {
+      "voice": "Bruna",
+      "text": "Ripa, puoi togliere la costola. Piego in due l’angolo strappato e lo lascio sotto il coperchio: lo terrà aperto finché il grasso non avrà rammollito la carta. Non vado a cercare un cuneo migliore. Sporos, tieni pure il resto con i due buchi. Io chiamavo mio il cartoncino intero; adesso, dal lato freddo della lastra, sento aria contro il tallone."
+    },
+    {
+      "voice": "Sporos",
+      "text": "Je prends le carton, les deux trous à l’air. Je me souviens du clou ; ma langue, elle, ne retrouve plus son goût. Le oui de Ripa ne me le rend pas. C’est assez pour que je laisse mon cristal sur son arête, sans y remettre le pouce. Catherine retire sa main. Si ton coin de carton lâche, Bruna, je ne mettrai pas la mienne à la place."
+    },
+    {
+      "voice": "Ripa",
+      "text": "Tiro a costela e deixo a minha tampa apoiada no papel. Ouço uma fungada à altura do degrau. Depois as unhas batem três vezes, cada vez mais longe. Não assobio."
+    },
+    {
+      "voice": "Umbra",
+      "text": "Tertium ictum audivi; quartum non opperior. Super nummum palmam teneo, nec eum tango. Adhuc calet. Surgo; rimam inter costas non claudo. Qui coxit, etiam postquam discesserimus nummum in gradu inveniet."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Ποιος από σας θα πληρώσει τον μάγειρα αν ο σκύλος μυρίσει το φαγητό και φύγει πριν ανοίξετε το στόμα σας;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Μου ζητάς να σηκώσω το πόδι μου, Μπρούνα· κι αν το μάρμαρο από κάτω είναι αυτό που δεν θέλει να μ’ αφήσει;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Πόση ώρα θα κρατήσετε ανοιχτή την τρύπα για κάποιον που δεν σας χρωστάει απάντηση;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Όποιος βρει το νόμισμα αύριο δεν θα ξέρει αν πλήρωσε το φαγητό ή αν κράτησε ανοιχτή μια τρύπα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruna",
+      "text": "Κράτα το χέρι σου εκεί όσο χρειάζεται για να φυσήξει ανάμεσα στα δάχτυλα, όχι για να πιάσεις αυτό που περνά."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ripa",
+      "text": "Ξέρω ποιος βγήκε από τη χαραμάδα, αλλά η σταγόνα στο χαρτί ξέρει πού πήγε."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Umbra",
+      "text": "Όποιος προσπαθήσει να κλείσει την πληγή με το νόμισμα θα φράξει και τον δρόμο απ’ όπου θα σε γνωρίσει."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sporos",
+      "text": "Ο διάδοχός σου μπορεί να βάλει τη μύτη στη θέση του αντίχειρα και πάλι να μη σου μοιάσει."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Umbra",
+        "lang": "pl",
+        "line": "Nie wciskaj mi monety z powrotem między żebra.\nOddaj ją temu, komu tłuszcz przesiąkł przez fartuch.\nPo trzecim stuknięciu pazurów niczego nie dopisuj.\nPoznasz mnie po przeciągu pod koszulą.",
+        "translation": "Do not press the coin back between my ribs.\nGive it to the one whose apron the grease soaked through.\nAfter the third tap of the claws, do not write anything more.\nYou will recognize me by the draft under my shirt."
+      },
+      {
+        "id": "P2",
+        "voice": "Sporos",
+        "lang": "fr",
+        "line": "Si tu hérites de ma langue, ne lui rends pas le goût du clou.\nJe te laisse l’éclat debout sur l’arête qui coupe.\nTiens le carton à la hauteur d’un museau que tu ne vois pas.\nSi tu ne sens rien, laisse quand même l’autre trou à l’air.",
+        "translation": "If you inherit my tongue, do not give it back the taste of the nail.\nI leave you the shard standing on the edge that cuts.\nHold the cardboard at the height of a muzzle you do not see.\nIf you smell nothing, leave the other hole open to the air anyway."
+      },
+      {
+        "id": "P3",
+        "voice": "Bruna",
+        "lang": "it",
+        "line": "Se mai solleverai la lastra, metti una mano nella fuga prima di chiuderla. Dal lato freddo del mio tallone è passato abbastanza odore perché un cane potesse andarsene.",
+        "translation": "If you ever lift the slab, put a hand in the joint before closing it. Enough smell passed by the cold side of my heel for a dog to be able to leave."
+      },
+      {
+        "id": "P4",
+        "voice": "Ripa",
+        "lang": "pt",
+        "line": "Se herdarem a tampa, virem-na pela borda fria.\nO canto de papel colado embaixo não tem marcas de dentes.\nFoi ele que sustentou o peso enquanto as unhas se afastavam.\nMuito depois da terceira batida, a gordura ainda caminhava para a ponta branca.",
+        "translation": "If you inherit the lid, turn it over by the cold rim.\nThe corner of paper stuck underneath has no tooth marks.\nIt was what held the weight while the claws moved away.\nLong after the third tap, the grease was still walking toward the white tip."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Umbra",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sporos",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bruna",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ripa",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  }
+}
