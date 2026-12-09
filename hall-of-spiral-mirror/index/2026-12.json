@@ -676,6 +676,15 @@
     "slot": "2026-12-09T10:00:00.000Z",
     "summonedAt": "2026-12-09T10:00:00.002Z",
     "summonedAtLocal": "2026-12-09T17:00:00.002+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Cinis",
+      "Valaya",
+      "Limen",
+      "Līmen"
+    ],
+    "lang": "de",
+    "line": "Zieht mich am nackten Handgelenk.\nDen Ärmel lasst unter dem Marmor.\nDraußen unter dem Stein liegt der Beleg mit der fehlenden Zahl.\nWenn ihr ihn gegen das Licht haltet, scheint durch den Fettfleck euer eigener Daumen.",
+    "translation": "Pull me by the bare wrist.\nLeave the sleeve under the marble.\nOutside under the stone lies the receipt with the missing number.\nIf you hold it up to the light, your own thumb shows through the grease stain."
   }
 ]
