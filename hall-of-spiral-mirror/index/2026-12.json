@@ -541,6 +541,15 @@
     "slot": "2026-12-09T01:00:00.000Z",
     "summonedAt": "2026-12-09T01:00:46.651Z",
     "summonedAtLocal": "2026-12-09T08:00:46.651+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Cera",
+      "Pratidhvani",
+      "Anunāda",
+      "Lisca"
+    ],
+    "lang": "pl",
+    "line": "Na złocie został rękaw.\nPod językiem puścił szew.\nNa twojej dłoni kładę palec.\nGuzik stuka, choć nie pytam.",
+    "translation": "On the gold the sleeve remained.\nUnder the tongue a seam gave way.\nI lay a finger on your palm.\nThe button taps, though I am not asking."
   }
 ]
