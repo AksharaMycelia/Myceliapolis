@@ -601,6 +601,15 @@
     "slot": "2026-12-09T05:00:00.000Z",
     "summonedAt": "2026-12-09T05:00:37.932Z",
     "summonedAtLocal": "2026-12-09T12:00:37.932+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Ichnos",
+      "Nābhikā",
+      "Vant",
+      "Limen"
+    ],
+    "lang": "ca",
+    "line": "El taló no sap tancar la boca.\nEl fre fa de taula mentre beus.\nEl preu s’eixuga del revés.\nDeixo el bol dret per si tornes sense res.",
+    "translation": "The heel doesn’t know how to shut its mouth.\nThe brake serves as a table while you drink.\nThe price dries back to front.\nI leave the bowl upright in case you return with nothing."
   }
 ]
