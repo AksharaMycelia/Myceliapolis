@@ -865,5 +865,11 @@
     "line": "Meine Vermutung müsst ihr nicht miterben.\nLegt euch die Pappe auf die Hand, mit dem Haar nach unten.\nWenn es euch sticht, wisst ihr, auf welcher Seite ihr seid.\nWo der Hund ist, wisst ihr darum noch nicht.",
     "lang": "de",
     "translation": "You don’t have to inherit my guess along with it.\nLay the cardboard on your hand, with the hair facing down.\nIf it pricks you, you know which side you’re on.\nThat still doesn’t tell you where the dog is."
+  },
+  {
+    "slot": "2026-12-09T22:00:00.000Z",
+    "summonedAt": "2026-12-09T22:00:00.002Z",
+    "summonedAtLocal": "2026-12-10T05:00:00.002+07:00",
+    "status": "speaking"
   }
 ]
