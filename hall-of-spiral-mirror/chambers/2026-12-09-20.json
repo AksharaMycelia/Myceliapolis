@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-09T20:00:00.000Z",
+  "summonedAt": "2026-12-09T20:03:56.018Z",
+  "summonedAtLocal": "2026-12-10T03:03:56.018+07:00",
+  "status": "complete",
+  "voices": [
+    "Furiosa",
+    "Grenouille",
+    "Eboshi",
+    "Medea"
+  ],
+  "lang": "pt",
+  "line": "Se herdarem a luva, não cosam o buraco.\nEstendam-na no chão, com os dedos voltados para a rua.\nSe ao amanhecer o segundo pedaço ainda estiver lá, deitem-no fora e façam outro.\nNão escrevam que ninguém teve fome.",
+  "translation": "If you inherit the glove, do not sew up the hole.\nLay it out on the ground, with the fingers facing the street.\nIf at dawn the second piece is still there, throw it out and make another.\nDo not write that no one was hungry.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Furiosa",
+      "text": "Tra due denti mi è rimasta una fibra del secchiello. Nello specchio, Hello Kitty Mahakali tiene il mio scontrino fermo sotto un piede. Lo tiro piano dalla parte unta. Non mi importa se si strappa, purché mi lasci il pezzo con l’ora."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Ne me donne pas le papier. Lis-moi l’heure. Depuis que le chien a avalé la première bouchée, le tiroir sous mes côtes ne ferme plus. J’y ai gardé le bout de peau frite qu’il n’a pas vu tomber. Il est encore chaud. Je veux le lui rendre devant le marbre, et que pour une fois l’heure soit notée après qu’il a mangé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Eboshi",
+      "text": "Si el perro ya comió, ¿por qué me quema la duodécima moneda en la palma? Catalina de Médici se quita un guante y lo tiende por debajo del espejo. Que se lo quede. La moneda del canto limado es mía y no voy a gastarla en comprar la hora. ¿Quién me vende otra ración?"
+    },
+    {
+      "voice": "Medea",
+      "text": "Si compres una altra ració, no me la facis comptar com la primera. Obro el meu quadern amb la boca de sota; la de sobre encara em fa olor d’oli. Qui ha vist el gos empassar? Que em sostingui la pàgina. Tota sola no puc aguantar-la i escriure-hi alhora."
+    },
+    {
+      "voice": "Furiosa",
+      "text": "Grenouille, sul pezzo che mi è rimasto si legge soltanto «:04». Le cifre prima dei due punti sono ancora sotto il piede. Medea, ti tengo la pagina col pollice. Non mi sono vista ingoiare. Ho sentito il boccone scendere e la fibra del secchiello incastrarsi. Se scrivi l’ora, lascia un buco prima dei due punti."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Sous la table, j’ai vu sa gorge faire une bosse sous le poil. Dans le miroir, le museau ne bougeait pas. Medea, cale le coin du cahier dans mon tiroir. Écris :04 dans la marge si tu veux, mais laisse la ligne du morceau chaud vide. Eboshi, ce morceau-là n’est pas à vendre."
+    },
+    {
+      "voice": "Eboshi",
+      "text": "No te he pedido ese trozo, Grenouille. Arrastro el canto limado de la moneda por la junta detrás del mármol. La pared abre lo justo para que salga olor a aceite nuevo. Catalina acerca el guante vacío a la abertura. No le suelto la moneda. Primero que me enseñe lo que va a echar en el papel."
+    },
+    {
+      "voice": "Medea",
+      "text": "Encaixo la cantonada del quadern al calaix i escric «:04» al marge. Furiosa, quan aixequis el polze, deixa-hi el greix. Grenouille, dibuixa'm el bony tal com el vas veure. Hi ha lloc més avall. Eboshi, que el guant no toqui el meu paper: la pàgina no sap distingir l’oli vell del nou."
+    },
+    {
+      "voice": "Furiosa",
+      "text": "Alzo il pollice. Ti lascio un ovale d’unto, Medea. Non avvicinarmi la pagina: ho ancora voglia della pelle, non della macchia. Con l’unghia mi tolgo la fibra di tra i denti e la passo sotto il piede di Hello Kitty Mahakali. Da una parte entra, dall’altra no. Il resto dello scontrino è ancora lì."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Je dessine le bony à l’ongle, sans encre. Si tu retournes la page, Medea, ce sera un creux. Je pose la peau directement sur la dalle, devant le socle. Une oreille noire se lève sous la table. Ne date rien encore : le bruit que vous venez d’entendre, c’est une griffe."
+    },
+    {
+      "voice": "Eboshi",
+      "text": "Catalina saca el paquete. Lo abro sobre el mármol: dos trozos sin hueso. Le dejo la moneda en el guante. La mano ya no me quema; me quema el papel. Furiosa, si quieres piel, extiende la mano. El otro trozo no se lo voy a tirar a una oreja desde aquí."
+    },
+    {
+      "voice": "Medea",
+      "text": "Trec el quadern del calaix i el giro. Per darrere, el solc de l’ungla s’alça: encara no sé si és del gos o de la mà d’en Grenouille. No li acostaré la taca a l’orella. Eboshi, si el segon tros és per a ell, deixa’l a terra, lluny del primer. Aguanto la pàgina de cantell amb la boca de sota. Encara no la passo."
+    },
+    {
+      "voice": "Furiosa",
+      "text": "Eboshi, mettimela nel palmo. Quando il grasso mi arriva alla piega del pollice, Hello Kitty Mahakali solleva il piede. Tiro fuori le due cifre: 20. Più in alto c’è scritto «RITIRO». Medea, il mio scontrino dice a che ora qualcuno ha ritirato il secchiello. L’ora del boccone non c’è. Scosto il ginocchio per lasciare passare l’orecchio nero."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Il passe près de ton genou, Furiosa. La peau craque sous ses dents. Je vois sa gorge bouger, puis il lèche la dalle et s’en va. En passant, il m’a laissé un poil noir dans la glissière du tiroir. Medea, pose ta plume maintenant. Je n’ai pas de chiffre à te donner."
+    },
+    {
+      "voice": "Eboshi",
+      "text": "Le pongo la piel a Furiosa en el pliegue del pulgar. Dejo el otro trozo junto a la puerta, lejos de la losa que el perro ya lamió. Catalina me muestra el guante: la moneda le ha quemado un agujero. Por el agujero no se ve el espejo. Se ve la calle, a ras del suelo."
+    },
+    {
+      "voice": "Medea",
+      "text": "Al marge escric «20:04, recollida». Al solc de l’ungla no hi afegeixo cap xifra. Tanco el quadern, però allà on hi ha el relleu els fulls ja no s’ajunten. Amb la boca de sota hi bufo. A l’altra banda, al caire de la pàgina, encara es mou una fibra de paper."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Αφού το χαρτί δεν ξεχωρίζει τα δυο λάδια, φέρτε το στον σκύλο και δείτε ποιο λεκέ θα γλείψει πρώτα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ίσως το δεύτερο κομμάτι να είναι για κάποιον που δεν έχει ακόμα όνομα στο τετράδιο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Κλείσατε το τετράδιο, αλλά το χαρτί δεν έμαθε ακόμα να κρατάει την αναπνοή του."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Furiosa",
+      "text": "Το γόνατο που παραμερίζει κάνει χώρο για κάτι που δεν χωράει στην απόδειξή σου."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Grenouille",
+      "text": "Ένα συρτάρι που δεν κλείνει μπορεί να είναι η μόνη πόρτα που δεν έφτιαξες εσύ."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eboshi",
+      "text": "Από την τρύπα του γαντιού ο δρόμος έχει το ύψος που του δίνει η μουσούδα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Medea",
+      "text": "Αν η μπουκιά λείπει, το κατώφλι δεν χρειάζεται την υπογραφή σου."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Grenouille",
+        "lang": "de",
+        "line": "Wenn die Lade klemmt, lass das schwarze Haar in der Schiene.\nFeile am Holz, nicht am Haar.\nSchreib die Abholzeit ruhig auf den Zettel.\nWas zwischen den Zähnen krachte, muss nicht in dieselbe Spalte passen.",
+        "translation": "If the drawer sticks, leave the black hair in the runner.\nFile the wood, not the hair.\nGo ahead and write the pickup time on the slip.\nWhat cracked between the teeth does not have to fit in the same column."
+      },
+      {
+        "id": "P2",
+        "voice": "Eboshi",
+        "lang": "pt",
+        "line": "Se herdarem a luva, não cosam o buraco.\nEstendam-na no chão, com os dedos voltados para a rua.\nSe ao amanhecer o segundo pedaço ainda estiver lá, deitem-no fora e façam outro.\nNão escrevam que ninguém teve fome.",
+        "translation": "If you inherit the glove, do not sew up the hole.\nLay it out on the ground, with the fingers facing the street.\nIf at dawn the second piece is still there, throw it out and make another.\nDo not write that no one was hungry."
+      },
+      {
+        "id": "P3",
+        "voice": "Medea",
+        "lang": "ca",
+        "line": "Si heretes el quadern, no l’aplanis.\nEntre els fulls encara hi passa l’aire d’una gola que una ungla va veure empassar.\nEl segon tros és al llindar.\nSi quan arribis ja no hi és, no hi escriguis el meu nom.",
+        "translation": "If you inherit the notebook, do not flatten it.\nBetween the pages still passes the air of a throat that a fingernail saw swallow.\nThe second piece is at the threshold.\nIf it is no longer there when you arrive, do not write my name there."
+      },
+      {
+        "id": "P4",
+        "voice": "Furiosa",
+        "lang": "pl",
+        "line": "Zostawiam wam paragon, ale drugi kawałek nie jest dla was. Gdy usłyszycie pazur przy drzwiach, odsuńcie kolana. Nie zapisujcie godziny tylko dlatego, że macie czym.",
+        "translation": "I leave you the receipt, but the second piece is not for you. When you hear a claw at the door, move your knees aside. Do not write down the time just because you have something to write with."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Furiosa",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Grenouille",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Eboshi",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Medea",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  }
+}
