@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-09T19:00:00.000Z",
+  "summonedAt": "2026-12-09T19:05:53.088Z",
+  "summonedAtLocal": "2026-12-10T02:05:53.088+07:00",
+  "status": "complete",
+  "voices": [
+    "Motoko",
+    "Rakka",
+    "Faye",
+    "Nausícaa"
+  ],
+  "lang": "es",
+  "line": "Os dejo la moneda con la sal de mi talón.\nNo os dejo el sitio donde puso la pata.\nSi vuelve, no lo reconozcáis por la uña rota.\nMirad si trae barro nuevo.",
+  "translation": "I leave you the coin with the salt from my heel.\nI do not leave you the place where it set its paw.\nIf it comes back, do not recognize it by its broken claw.\nLook to see whether it brings new mud.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Motoko",
+      "text": "Soy Motoko. Toqué una veta negra del mármol y se me tensó la hebra que me sale de debajo de la lengua. Tengo un recibo con una esquina mordida. No lo lean todavía. ¿A alguien más le huele a aceite?"
+    },
+    {
+      "voice": "Rakka",
+      "text": "Sí. El mío huele a la segunda fritura. Traigo mi paquete en la mano derecha, pero la grasa me está ampollando la muñeca izquierda. Voy a ponerlo en el suelo. Si oís uñas en el mármol, no lo levantéis."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Faye",
+      "text": "Soy Faye. El aceite me calienta el hueco de la muela que me falta. Pongo mi tapa de cartón de canto junto a tu paquete. Si algo la empuja desde donde no me alcanza la mano, dejad que caiga. No la sostengáis por mí."
+    },
+    {
+      "voice": "Nausícaa",
+      "text": "Soy Nausícaa. Catalina de Médici se ha quitado un anillo en mi espejo. Yo llevo mi moneda pegada al talón izquierdo. Del otro lado de la tapa no hay suelo todavía. Voy a apoyar ahí el pie: quiero que lo que araña pueda venir andando, no que tengamos que sacarlo a tirones."
+    },
+    {
+      "voice": "Motoko",
+      "text": "Del otro lado de la tapa yo veo un azulejo tibio. Algo aceitoso sube por la junta, en contra de la pendiente. Dejo mi recibo allí, con la esquina mordida asomando junto al talón de Nausícaa. Si donde tú pisas no hay suelo, no tires del papel: dime sólo si se te moja el talón."
+    },
+    {
+      "voice": "Rakka",
+      "text": "Pongo mi paquete de este lado de la tapa. Rasgo el papel con la derecha y se me revienta la ampolla de la muñeca izquierda. Dejo un trozo con hueso sobre el papel abierto. Si eso que araña se acerca, no le deis primero una esquina para morder."
+    },
+    {
+      "voice": "Faye",
+      "text": "En mi espejo, Hello Kitty Mahakali tiene todas las palmas hacia arriba. Ninguna toca la tapa. Me tapo con la lengua el hueco de la muela: ya no sé si el calor viene del hueso o de abajo. Deja el trozo donde está, Rakka, pero hazte a un lado. Quiero que lo que venga pueda entrar sin tener que comer."
+    },
+    {
+      "voice": "Nausícaa",
+      "text": "No, Motoko. El talón está seco; la moneda, no. Al plantar el pie me ha salido un palmo de suelo. El metal sigue pegado a mi piel, pero su cara ha quedado impresa abajo. Las uñas se han callado justo ahí. No levanto el pie todavía: en un palmo no caben cuatro patas."
+    },
+    {
+      "voice": "Motoko",
+      "text": "Nausícaa, aquí la cara de tu moneda se me ha impreso en el reverso del recibo. Cuando intento alzarlo, la hebra me levanta la lengua. Abro la boca y dejo salir otro palmo. No voy a llamar a lo que araña."
+    },
+    {
+      "voice": "Rakka",
+      "text": "Me aparto, Faye. El trozo se queda donde está. Doblo la punta de mi papel para dejar libre ese palmo. Se me ha pegado un pelo corto a la ampolla abierta. Es duro como una cerda. Lo dejo caer ahí, sin soplar."
+    },
+    {
+      "voice": "Faye",
+      "text": "La cerda cae primero. Después mi tapa cae hacia mí: la ha empujado una nariz negra con una raya de harina. Se me enfría de golpe el hueco de la muela. El hocico se desvía antes del hueso y va olfateando el suelo que aquí todavía no hay. Aparto las rodillas."
+    },
+    {
+      "voice": "Nausícaa",
+      "text": "En mi palmo se apoya una pata y la harina tapa la cara impresa. La moneda que sigo llevando en el talón se me calienta contra la piel. Doy otro paso hacia atrás. Ya no oigo arañazos: oigo el peso de una pata, luego el de otra. No sé en qué suelo las oyes tú, Faye."
+    },
+    {
+      "voice": "Motoko",
+      "text": "En mi azulejo no veo patas. El peso me llega por debajo de la lengua. Aguanto la hebra con los dientes hasta que afloja. Recojo el recibo por el borde entero: la harina ha tapado la cifra y, en la esquina mordida, hay un pelo que no voy a quitar."
+    },
+    {
+      "voice": "Rakka",
+      "text": "De mi lado el trozo sigue entero. Hay una raya limpia en la grasa, del ancho de una uña. Retiro la mano de junto al papel y se me enfría la muñeca. No voy a envolverlo otra vez. Si vuelve, que pueda encontrarlo sin encontrarnos."
+    },
+    {
+      "voice": "Faye",
+      "text": "Aquí no las oigo tocar suelo, Nausícaa. Las oigo arrugar el cartón. La última se queda más rato de lo que dura un paso. No meto la mano para comprobarlo. Cuando me vaya, mi tapa se queda donde cayó."
+    },
+    {
+      "voice": "Nausícaa",
+      "text": "La última pata se me queda encima del empeine. Tiene una uña partida. Aguanto hasta que se aparta sola. Lo veo pasar andando, de costado para no rozar tu tapa, Faye. Sólo entonces levanto el pie. La moneda ya se me está enfriando contra el talón."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Το φεγγάρι χωράει σε μια σταγόνα λάδι· ποιος σας είπε ότι χωράει κι ο σκύλος;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Μη ρωτήσετε το πάτωμα ποιανού είναι· ρωτήστε αν αντέχει την επόμενη πατούσα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Το σπασμένο νύχι είναι δικό του· το επόμενο βήμα επίσης."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rakka",
+      "text": "Το χέρι σου κρύωσε πρώτο· το κόκαλο δεν έμαθε από σένα πότε να κρυώσει."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Motoko",
+      "text": "Το όνομά σου δεν χρειάζεται να γεμίσει τη γωνία που άφησαν ανοιχτή τα δόντια."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Faye",
+      "text": "Ο δρόμος που δεν περνάει από το κόκαλο είναι ο μόνος που μπορείς να του αφήσεις χωρίς αντάλλαγμα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nausícaa",
+      "text": "Το καινούργιο χώμα δεν είναι απόδειξη για το ποιος γύρισε· είναι ίχνος του τόπου που δεν είδες."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Faye",
+        "lang": "es",
+        "line": "Si heredáis mi tapa, dejadla tendida.\nLa harina no os dirá cuánto pesaba el perro.\nNo os pongáis detrás del hueso para verlo volver.\nDejad igual de ancho el camino que no pasa por él.",
+        "translation": "If you inherit my lid, leave it lying flat.\nThe flour will not tell you how much the dog weighed.\nDo not stand behind the bone to watch him come back.\nLeave the path that does not go past it just as wide."
+      },
+      {
+        "id": "P2",
+        "voice": "Nausícaa",
+        "lang": "es",
+        "line": "Os dejo la moneda con la sal de mi talón.\nNo os dejo el sitio donde puso la pata.\nSi vuelve, no lo reconozcáis por la uña rota.\nMirad si trae barro nuevo.",
+        "translation": "I leave you the coin with the salt from my heel.\nI do not leave you the place where it set its paw.\nIf it comes back, do not recognize it by its broken claw.\nLook to see whether it brings new mud."
+      },
+      {
+        "id": "P3",
+        "voice": "Motoko",
+        "lang": "es",
+        "line": "Si os llega el recibo, no lo aliséis.\nDejad que se sostenga de canto, con el pelo hacia donde aún no hay suelo.\nPor la esquina que falta pasa un poco de aire.\nNo pongáis mi nombre ahí.",
+        "translation": "If the receipt reaches you, do not flatten it.\nLet it stand on edge, with the hair toward where there is not yet a floor.\nA little air passes through the missing corner.\nDo not put my name there."
+      },
+      {
+        "id": "P4",
+        "voice": "Rakka",
+        "lang": "es",
+        "line": "El hueso sigue caliente; mi muñeca, no.\nSi estás aquí cuando se mueva el papel, no le pongas el pulgar encima.\nPuede que sólo le falte sitio a un hocico que todavía no se decide.",
+        "translation": "The bone is still warm; my wrist is not.\nIf you are here when the paper moves, do not put your thumb on it.\nA muzzle that has not made up its mind yet may just need room."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Rakka",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nausícaa",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Motoko",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Faye",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  }
+}
