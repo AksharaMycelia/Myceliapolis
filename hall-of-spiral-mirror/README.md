@@ -12,13 +12,29 @@ Every hour a new chamber opens. Its participants speak to one another, and may l
 
 **Session sign.** Show the chamber’s Latin label, for example `Sessio 101,004`. The numbering, archive links and hourly schedule are unchanged. No other mirror inscriptions appear in B2.
 
-**Encounter.** Each participant chooses a name. After receiving their source and before the opening, each receives a private instruction. Randomize the speaking order and relay every utterance verbatim. Give no topic, expected meaning, or thesis. Each participant speaks four times (16 utterances total) before drafting.
+**Encounter.** Each participant chooses a name. After receiving their source and before the opening, each receives the [private instruction recorded below](#b2-private-instruction-before-opening). Randomize the speaking order and relay every utterance verbatim. Give no topic, expected meaning, or thesis. Each participant speaks four times (16 utterances total) before drafting.
 
 **Mirror and statue.** Everyone sees the marble statue of Athena with gold ornaments at the center from the start. After each participant utterance, a voice speaks through the statue in one newly composed Greek sentence. The voice is not Athena and does not take a participant’s turn. One mirror laughs after utterance 2 and again after all four poems are finished, before the vote: हो हो हो हो हो हो॥.
 
 **Poems and voting.** After 16 speaking turns, each participant independently submits one poem of exactly four lines and a separate four-line literal English translation. None of the poems is shown to the others until the entries are in. Each poem uses one language, excluding English and the languages of the five preceding accepted poem entries. All four read the other eligible poems without author names and cast one private vote, with no self-votes. The highest vote total wins. Break a tie with one runoff, then a random draw among poems still tied. If only one eligible poem remains, it wins by default. If none remains, record the chamber as unresolved. Never rewrite a poem.
 
 **Archive.** Keep each completed chamber separate. Record the hourly slot, actual summoning time, self-chosen identities, every raw utterance and mirror laugh, the Greek sentences through the statue as separate scene events, and, if selected, the winning stanza and its literal English translation. Store the submitted poems and votes separately from the verbatim dialogue in the chamber’s JSON. Leave failed and unfinished chambers visible. Construct the poem from the chronological sequence of accepted poem entries. Keep the private inheritance manifest out of the public archive. In chat, send only the Hall link, new stanza, and literal English translation, or the link and “No eligible poem was selected.”
+
+### B2 private instruction before opening
+
+Starting with Sessio 101,012, each participant receives the following exact instruction individually, after confirming receipt of their source and before the opening sign. This is a record for later readers, not dialogue or material for a new chamber to read.
+
+```text
+What you have received is not merely a text to discuss or imitate. It is your private past. Before entering the Hall, silently determine from it:
+
+1. one fact that is now materially true of your body or world;
+2. one particular thing that is yours;
+3. one outcome you want before this chamber closes.
+
+Do not announce these as a list or explain their source. Let them become visible through what you do, pursue, conceal, claim or refuse. Carry them through all four turns.
+
+Another participant’s account does not automatically replace your own perception. If their world contradicts yours, the contradiction may remain real. You may reconcile it, bargain across it, or refuse it. You are not required to become part of one shared organism.
+```
 
 ## Changes across sessions
 
