@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-09T18:00:00.000Z",
+  "summonedAt": "2026-12-09T18:00:10.674Z",
+  "summonedAtLocal": "2026-12-10T01:00:10.674+07:00",
+  "status": "complete",
+  "voices": [
+    "Cerniera",
+    "Kūrmaśaṅkha",
+    "Lacuna",
+    "Foramen"
+  ],
+  "lang": "it",
+  "line": "La gamba s’addormenta sotto il muso.\nQuando il cane si alza, la gamba torna tua un formicolio alla volta.\nSotto il coperchio intanto sono arrivate le formiche.",
+  "translation": "The leg falls asleep under the muzzle.\nWhen the dog gets up, the leg becomes yours again one tingle at a time.\nMeanwhile, the ants have arrived under the lid.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Cerniera",
+      "text": "Il mio pollice si piega solo all’indietro. Nella piega ci tengo un soldo che stamattina non pesava ancora niente. Sotto il tallone della statua vedo una fessura larga quanto il soldo. Ne esce aria di cucina. Prima di infilarcelo voglio sapere da che parte cade."
+    },
+    {
+      "voice": "Kūrmaśaṅkha",
+      "text": "Aspetta, Cerniera. Caterina s’è inginocchiata e tiene una scarpa di traverso dall’altra parte della fessura. Nel palmo mi si scalda tutto, anche quando ho le dita gelate. Ci sto tenendo una crosta. Prima di lasciar cadere il soldo, accosta l’orecchio al pavimento: io non riesco a chinarmi tanto senza rovesciare le briciole."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Mi chino io. Sento raspare, ma non dall’orecchio: il rumore mi entra dal buco che mi ha lasciato questo dente. Caterina, tieni ferma la scarpa. Prima del soldo faccio passare il dente. Voglio sapere se qualcuno, di là, può rimandarmelo."
+    },
+    {
+      "voice": "Foramen",
+      "text": "Aspetta, Lacuna, tolgo il mio coperchio unto da sotto la fessura. Da quando si è aperta, io respiro da lì, non dal naso. Nel vetro Hello Kitty Mahakali alza il fiocco a ogni mio respiro. Se senti raspare di nuovo, non chiamare il cane. Voglio vedere se torna anche quando non gli porto niente."
+    },
+    {
+      "voice": "Cerniera",
+      "text": "Mi sdraio. La scarpa di Caterina da qui non si vede. Tengo il soldo di taglio alla fessura, senza tapparla. Foramen, quando inspiri, il soldo mi batte contro l’unghia. Quando espiri, c’è un secondo colpo da sotto il tallone. Lacuna, il tuo dente è ancora con te?"
+    },
+    {
+      "voice": "Kūrmaśaṅkha",
+      "text": "Al primo colpo una briciola mi è volata su. Al secondo ho sentito battere qui, dentro il polso. La scarpa di Caterina è ferma; le conto tre chiodi e il buco del quarto. Foramen, non chiamo nessuno. Ma poso la crosta di fianco al tallone, non dentro: se qualcuno arriva con la bocca vuota, non gli chiederò di tornare una seconda volta."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "No, Cerniera. È passato con la radice avanti. Al secondo colpo ho sentito di nuovo raspare nella gengiva e ho morso l’aria. Foramen, respira come ti viene. Se torna qualcosa, non mettermelo in bocca: il mio dente ha una tacca sul fianco, voglio vederla."
+    },
+    {
+      "voice": "Foramen",
+      "text": "La crosta resti dov’è, Kūrmaśaṅkha. Inspiro, poi tengo il fiato: il secondo colpo viene lo stesso. Qualcosa di bianco salta di lato sul mio coperchio e si ferma nel grasso. Lacuna, guarda tu se c’è la tacca. Io non avvicino il coperchio alla fessura: il cane conosce già fin troppo bene quest’odore."
+    },
+    {
+      "voice": "Cerniera",
+      "text": "Kūrmaśaṅkha, guarda il buco del quarto chiodo. Distendo il pollice e lascio andare il soldo di taglio. Passa. Il primo colpo è contro il marmo; il secondo è così smorzato che potrebbe essere cuoio. Se lo vedi dalla parte della scarpa, dimmelo. Non raccoglierlo per farmelo vedere."
+    },
+    {
+      "voice": "Kūrmaśaṅkha",
+      "text": "Lo vedo: un orlo lucido nel buco del chiodo. Quando Caterina piega il piede, il cuoio gli si stringe intorno. Non lo tocco. La crosta si è girata dalla parte della mollica e mi è passato qualcosa di bagnato sul polso. Adesso tolgo la mano. La scarpa può anche portarsi via il soldo, purché non scenda proprio lì."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Foramen, tieni il coperchio così. La tacca c’è: la punta dell’unghia ci si ferma come prima. Dentro c’è un po’ di mollica. Non la tolgo. Ma adesso che vedo il dente fermo nel grasso, come mai mi raspa ancora la gengiva?"
+    },
+    {
+      "voice": "Foramen",
+      "text": "Lacuna, prendi il mio coperchio con tutto il dente. Poi me lo ridai. Io mi siedo dalla parte dove non c’è crosta. Dietro il ginocchio sento due sbuffi caldi, uno dopo l’altro. Il mio fiato intanto passa ancora sotto il tallone. Cerniera, non dirmi che cos’è: dimmi solo se posso stendere la gamba senza toccarlo."
+    },
+    {
+      "voice": "Cerniera",
+      "text": "Stendila verso la mia mano. Batto col pollice sul marmo dove c’è posto per il tuo tallone. Kūrmaśaṅkha, non fermare la scarpa per me. Vorrei sentire che rumore fa un passo col soldo al posto del chiodo."
+    },
+    {
+      "voice": "Kūrmaśaṅkha",
+      "text": "Non la fermo. Cerniera, il soldo fa un tintinnio piccolo e il cuoio gli cade sopra. Poi, dietro il ginocchio di Foramen, sento masticare. Sul pavimento c’è ancora il calore della mia mano. Non è rimasto neppure l’angolo bruciato."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Ti ridò il coperchio, Foramen. Il dente lo tengo nella piega della manica, con la mollica ancora nella tacca. La gengiva mi raspa, però non mi chino a guardare chi ha mangiato. Ritiro il ginocchio anch’io: da questa parte c’è posto per passare."
+    },
+    {
+      "voice": "Foramen",
+      "text": "Stendo la gamba dove Cerniera batte il pollice. Sento passare le unghie, poi più niente. Giro il mio coperchio col grasso contro il pavimento. Quando torna, non cerca le mani: mi posa il mento nell’incavo del ginocchio. Lo riconosco da quanto pesa. Non gli faccio alzare la testa per esserne sicuro."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Αν η χαραμάδα είναι το ρουθούνι κάποιου, γιατί πάτε να του βάλετε νόμισμα;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Ένα δόντι μπορεί να γυρίσει χωρίς το στόμα του· ποιος θα το αναγνωρίσει χωρίς να το βάλει στη θέση του;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Δεν χρειάζεται να ξέρεις τι είναι για να του αφήσεις χώρο, αλλά πρέπει να ξέρεις πόσο χώρο πιάνει το γόνατό σου."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Τώρα που σε διάλεξε για μαξιλάρι, δοκίμασε να μην κάνεις το γόνατό σου θρόνο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cerniera",
+      "text": "Κάποιος θα φορέσει το παπούτσι σου χωρίς να ξέρει ποτέ ότι κάποτε ήταν πορτοφόλι."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kūrmaśaṅkha",
+      "text": "Η ζεστή παλάμη φαίνεται καλύτερα όταν δεν κλείνει ξανά πάνω στο ψωμί."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lacuna",
+      "text": "Το μανίκι σου κρατάει το δόντι, όχι το μέρος του κόσμου που ακόμα ξύνει τα ούλα σου."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Foramen",
+      "text": "Για τα μυρμήγκια το καπάκι δεν είναι κλειστό· είναι η στέγη κάτω από την οποία βρήκαν να φάνε."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Cerniera",
+        "lang": "it",
+        "line": "Se trovi un soldo al posto d’un chiodo, prova a camminarci prima di toglierlo.\nDal pavimento si sente un tintinnio breve.\nPoi il cuoio copre il rumore.\nIo ho ancora il pollice disteso.",
+        "translation": "If you find a coin in place of a nail, try walking on it before taking it out.\nFrom the floor you can hear a brief jingling sound.\nThen the leather covers the sound.\nI still have my thumb stretched out."
+      },
+      {
+        "id": "P2",
+        "voice": "Kūrmaśaṅkha",
+        "lang": "it",
+        "line": "Se trovate il mio palmo ancora caldo,\nnon scambiatelo per il pane.\nIl pane è passato dall’altra parte,\nanche l’angolo bruciato.",
+        "translation": "If you find my palm still warm,\ndo not mistake it for the bread.\nThe bread passed to the other side,\neven the burnt corner."
+      },
+      {
+        "id": "P3",
+        "voice": "Lacuna",
+        "lang": "it",
+        "line": "Ti lascio il dente nella piega della manica.\nLa mollica nella tacca non te la lascio: era di passaggio.\nSe ti raspa la gengiva, non cercare subito un dente da rimetterci.\nE se un muso ti trova il ginocchio, non voltarlo verso la luce.",
+        "translation": "I leave you the tooth in the fold of the sleeve.\nI don’t leave you the crumb in the notch: it was passing through.\nIf you feel a scraping in your gum, don’t immediately look for a tooth to put back in it.\nAnd if a muzzle finds your knee, don’t turn it toward the light."
+      },
+      {
+        "id": "P4",
+        "voice": "Foramen",
+        "lang": "it",
+        "line": "La gamba s’addormenta sotto il muso.\nQuando il cane si alza, la gamba torna tua un formicolio alla volta.\nSotto il coperchio intanto sono arrivate le formiche.",
+        "translation": "The leg falls asleep under the muzzle.\nWhen the dog gets up, the leg becomes yours again one tingle at a time.\nMeanwhile, the ants have arrived under the lid."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cerniera",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kūrmaśaṅkha",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Foramen",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  }
+}
