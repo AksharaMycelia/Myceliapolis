@@ -641,5 +641,11 @@
     "lang": "fr",
     "line": "Ne redressez pas la dalle sous laquelle une langue est passée.\nSi l’on vous demande où est le cristal, dites : à sa place.\nSous le bol, le reçu ne sait rien de la gorge.\nSi ça gratte de nouveau, ouvrez du côté qui a refroidi.",
     "translation": "Do not straighten the slab beneath which a tongue passed.\nIf someone asks you where the crystal is, say: in its place.\nUnder the bowl, the receipt knows nothing of the throat.\nIf it scratches again, open on the side that cooled."
+  },
+  {
+    "slot": "2026-12-09T08:00:00.000Z",
+    "summonedAt": "2026-12-09T08:00:00.002Z",
+    "summonedAtLocal": "2026-12-09T15:00:00.002+07:00",
+    "status": "speaking"
   }
 ]
