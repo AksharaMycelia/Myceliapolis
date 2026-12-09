@@ -1,0 +1,216 @@
+{
+  "slot": "2026-12-09T10:00:00.000Z",
+  "summonedAt": "2026-12-09T10:00:00.002Z",
+  "summonedAtLocal": "2026-12-09T17:00:00.002+07:00",
+  "status": "complete",
+  "voices": [
+    "Cinis",
+    "Valaya",
+    "Limen",
+    "Līmen"
+  ],
+  "lang": "de",
+  "line": "Zieht mich am nackten Handgelenk.\nDen Ärmel lasst unter dem Marmor.\nDraußen unter dem Stein liegt der Beleg mit der fehlenden Zahl.\nWenn ihr ihn gegen das Licht haltet, scheint durch den Fettfleck euer eigener Daumen.",
+  "translation": "Pull me by the bare wrist.\nLeave the sleeve under the marble.\nOutside under the stone lies the receipt with the missing number.\nIf you hold it up to the light, your own thumb shows through the grease stain.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Cinis",
+      "text": "Cinis sum. Planta sinistra mihi ardet, dextra in marmore friget. Operculum hoc meum est: ad marginem vestigium dentis etiam nunc digito invenio. Noli mihi ianuam ostendere. Rima satis est, modo canis, si redire volet, rostrum per eam intrudere possit."
+    },
+    {
+      "voice": "Valaya",
+      "text": "Valaya. Catherine a essayé de me prendre la douzième pièce. Elle est encore sous ma langue et elle y bat plus fort que mon cœur. Cinis, pose ton couvercle à côté de la fente, pas devant. Je ne dépenserai cette pièce que si on apporte la viande assez près pour que le chien puisse la refuser."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Limen",
+      "text": "Limen sum. Ad risum linguam dentibus pressi; seta rursus inter dentes haeret. Arcam meam a rima retraho. Valaya, nummum sub lingua serva. Si canis se avertit, arcam vacuam claudam; nolim quisquam pro eo in ea scribat quid debuerit."
+    },
+    {
+      "voice": "Līmen",
+      "text": "Līmen anch’io. Ho ancora il fiato che sa d’olio, e non sono io ad aver mangiato. Non svegliate il cane: ha già avuto la sua parte. Cinis, posso far scivolare il mio scontrino sotto il tuo coperchio? Dall’altra parte del muro c’è una bocca che aspetta proprio questa carta."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Ad latus rimae pono operculum, Valaya, vestigio dentis ad me verso. Līmen, chartam tuam porrigas licet, sed non sub operculo meo. Nolo ut ille dens pro nomine in charta legatur. Canem non vocabo. Planta sinistra etiam postquam ille abiit ardere non desiit."
+    },
+    {
+      "voice": "Valaya",
+      "text": "Quand le miroir a ri, j’ai mordu la pièce. Elle a plié sur le bord. Līmen, passe ton reçu par le haut de la fente, si quelqu’un l’attend. En bas, il y a juste la place d’une truffe. Je ne poserai pas la viande là tant que tu as les doigts dedans."
+    },
+    {
+      "voice": "Limen",
+      "text": "Cum te Limen appellavisti, arca mea sub pollice hiavit. Chartam per summam rimam mitte, si vis. Non manum tuam teneo, sed operculum meum. Etiam si nomen meum in charta tua scriptum est, non ad me redit."
+    },
+    {
+      "voice": "Līmen",
+      "text": "Tolgo le dita dal basso, Valaya. In alto ho provato appena con un angolo: il muro ha tirato così forte che si è preso la riga del totale. Il resto me lo metto sotto la lingua, dalla parte unta. Io cercavo un modo di portarlo fuori, non di darlo a chi aspetta."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Nummos a muro non reposco. Līmen, chartam tene. Operculum ad summam rimam admoveo: si murus iterum quid capit, e manu mea capiat. Imum foramen patet. Sinistrum pedem retraxi: frigus inde plantam tetigit. Frigus tamen non est halitus canis."
+    },
+    {
+      "voice": "Valaya",
+      "text": "Je sors la pièce. Mon pouls continue dedans, et ma langue est froide d’un seul coup. Catherine, je ne vous demande pas de monnaie. Si vous avez une cuisine derrière vous, envoyez quelqu’un qui puisse apporter un morceau de viande de ce côté-ci. Je ne donne pas la pièce au trou."
+    },
+    {
+      "voice": "Limen",
+      "text": "Arcam inversam excussi: nihil excidit, sed plus nunc pendit. Ad imum foramen non admoveo. Valaya, si quis carnem affert, in nudo lapide iaceat. Nolo arca mea etiam morsus numeret."
+    },
+    {
+      "voice": "Līmen",
+      "text": "Cinis, tieni il coperchio ancora un respiro. Ai piedi della statua sento la corrente prendermi di lato il fiato: l’odore d’olio mi passa dietro l’orecchio. Ripiego lo scontrino nel risvolto della manica. Provo sotto il marmo col polso avanti, non con la carta."
+    },
+    {
+      "voice": "Cinis",
+      "text": "Teneo, Līmen. Bis pollice operculum percutio; si quid bis sonat, ego sum. Valaya, imum foramen patet. Ardentem plantam in marmore frigido premo et faciem averto. Si canis venit, non opus est ut faciem meam videat."
+    },
+    {
+      "voice": "Valaya",
+      "text": "Cinis, j’ai entendu tes deux coups. Une femme en tablier est venue de chez Catherine. J’ai posé son morceau de poulet sur la pierre nue, à côté de la fente, pas en travers. Puis je lui ai donné la pièce. J’avais du gras sur les doigts ; elle a dû s’y reprendre pour la prendre."
+    },
+    {
+      "voice": "Limen",
+      "text": "Duos ictus audivi, Cinis. Rostrum in ima rima vidi: ad carnem inclinatum est, deinde se retraxit. Arcam vacuam clausi. Gravior est quam cum huc intravi. Carnem non removi."
+    },
+    {
+      "voice": "Līmen",
+      "text": "Li ho sentiti nel polso, Cinis, tutti e due. Fuori ho trovato un sasso e ci ho fermato sotto lo scontrino. La carta è fuori, ma la manica è presa sotto il marmo. Puoi lasciare il coperchio adesso? Mi serve la tua mano."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Αν ο ένας σκύλος έχει ήδη φάει κι ο άλλος μπορεί ακόμη να αρνηθεί, ποιος σας έμαθε να τους φωνάζετε με μία φωνή;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Ο τοίχος πήρε το σύνολο· ποιος από σας θα του ζητήσει ρέστα χωρίς να του ξαναδώσει το χαρτί;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Επικοινωνείτε στ’ αλήθεια ή απλώς δημιουργείτε την εντύπωση μυστηρίου;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Ο σκύλος τράβηξε τη μουσούδα του χωρίς να χρωστά εξήγηση· μπορεί τώρα κι ένα μανίκι να βγει χωρίς να πληρώσει λύτρα;"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Valaya",
+      "text": "Το νόμισμα μπορεί να χτυπά ακόμη, μα η μαγείρισσα δεν χρειάζεται να το περάσει για δικό της σφυγμό."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Limen",
+      "text": "Όποιος βαστάζει το άδειο κιβώτιο με ένα χέρι δεν θα παραπονεθεί πως δεν του έμεινε τίποτε να δώσει."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Līmen",
+      "text": "Από τη στιγμή που ο αντίχειρας φαίνεται, το χαρτί δεν είναι πια μόνο απόδειξη για κάποιον άλλον."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cinis",
+      "text": "Η εγκοπή είναι παλιότερη, αλλά μόνο τώρα ξέρουμε τι άφησες από τα χέρια σου."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Valaya",
+        "lang": "de",
+        "line": "Meine Münze schlägt in der Hand der Köchin weiter.\nDer Hund roch am Fleisch und zog die Schnauze zurück.\nLasst den Ärmel stecken.\nZieht nur den Arm heraus.",
+        "translation": "My coin keeps beating in the cook’s hand.\nThe dog sniffed the meat and drew back its muzzle.\nLeave the sleeve stuck.\nPull only the arm out.",
+        "id": "P1"
+      },
+      {
+        "voice": "Limen",
+        "lang": "de",
+        "line": "Die Kiste, die ich euch hinterlasse, ist leer; sie wird euch trotzdem die Finger weiß drücken.\nTragt sie zu zweit, damit jeder eine Hand frei hat.\nGreift unter den Stein, wenn dort jemand nach euch tastet.\nDen Ärmel könnt ihr dalassen.",
+        "translation": "The box I leave you is empty; it will still press your fingers white.\nCarry it between two of you so that each has a hand free.\nReach under the stone if someone there is feeling for you.\nYou can leave the sleeve there.",
+        "id": "P2"
+      },
+      {
+        "voice": "Cinis",
+        "lang": "de",
+        "line": "Ich ließ den Deckel los und zog den Ärmel mit beiden Händen frei.\nWenn ihr den Deckel findet, tastet ruhig nach der Kerbe.\nSie ist älter als dieses Nein.",
+        "translation": "I let go of the lid and pulled the sleeve free with both hands.\nIf you find the lid, go ahead and feel for the notch.\nIt is older than this no.",
+        "id": "P3"
+      },
+      {
+        "voice": "Līmen",
+        "lang": "de",
+        "line": "Zieht mich am nackten Handgelenk.\nDen Ärmel lasst unter dem Marmor.\nDraußen unter dem Stein liegt der Beleg mit der fehlenden Zahl.\nWenn ihr ihn gegen das Licht haltet, scheint durch den Fettfleck euer eigener Daumen.",
+        "translation": "Pull me by the bare wrist.\nLeave the sleeve under the marble.\nOutside under the stone lies the receipt with the missing number.\nIf you hold it up to the light, your own thumb shows through the grease stain.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Limen",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Valaya",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cinis",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Līmen",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Limen",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Valaya",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cinis",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Līmen",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4",
+    "tieBreak": {
+      "method": "uniform_draw",
+      "candidates": [
+        "P3",
+        "P4"
+      ],
+      "winner": "P4"
+    }
+  }
+}
