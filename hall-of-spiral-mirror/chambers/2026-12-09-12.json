@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-09T12:00:00.000Z",
+  "summonedAt": "2026-12-09T12:00:16.443Z",
+  "summonedAtLocal": "2026-12-09T19:00:16.443+07:00",
+  "status": "complete",
+  "voices": [
+    "Vīcika",
+    "Corvus",
+    "Lacuna",
+    "Nodus"
+  ],
+  "lang": "hu",
+  "line": "Ha szorít a gyűszűm, a fémet tágítsd, ne az ujjadat faragd.\nA holló a csőre száraz hegyével két barázdát talált a viaszban.\nA rövidebbet ne hosszabbítsd meg.",
+  "translation": "If my thimble pinches, widen the metal; do not whittle your finger.\nThe raven found two grooves in the wax with the dry tip of its beak.\nDo not lengthen the shorter one.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Vīcika",
+      "text": "Mon index ne laisse plus de trace, même dans la cire chaude. Catherine de Médicis vient de sortir de sa manche mon dé à coudre. Au fond, dans un peu de cire noire, il y a encore l’empreinte de ce doigt. Madame, ne l’essuyez pas. Je voudrais que quelqu’un d’autre la touche avant que vous ne refermiez la main."
+    },
+    {
+      "voice": "Corvus",
+      "text": "Puedo tocar tu huella con la punta del pico, Vīcika. Pero sácame primero la moneda de debajo de la lengua. Se me está yendo garganta abajo y todavía no he comprado nada que pueda comer con ella."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Corvus, chinati. Ti tengo il mio coperchio sotto il becco: se la moneta cade, la sentiremo. Sul bordo è rimasto un filo di pelle di pollo. Hello Kitty Mahakali, non pulirlo. Voglio vedere se Corvus mangia anche quando non ha più niente per pagare."
+    },
+    {
+      "voice": "Nodus",
+      "text": "Pelo furo do meu recibo passa um filamento que ainda cresce do meu pulso. No papel só está escrito que o pagamento foi aceito. Corvus, se comeres a pele, encosta depois o bico aqui, no verso. Se não comeres, deixa o papel como está."
+    },
+    {
+      "voice": "Vīcika",
+      "text": "Corvus, je glisse mon index sous ta langue. Je sens la tranche de la pièce, puis je l’entends contre le couvercle de Lacuna. Mange si tu veux. Quand tu toucheras la cire, si tu la touches, je ne veux pas que ton bec dise merci."
+    },
+    {
+      "voice": "Corvus",
+      "text": "Me trago la piel. Tenía un pelo de pluma que se me ha quedado atravesado en la lengua. Nodus, acerca el reverso: todavía tengo grasa en el pico. Lacuna, déjame la moneda donde cayó. Si pago ahora, cualquiera puede decir que me vendió lo que ya tengo en el vientre."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "La moneta resta dov’è. Tengo il coperchio in piano. Corvus, prima che tu lasci il segno sul foglio, posso toglierti quella punta di penna? La pelle è tua ormai. La penna non sei obbligato a mandarla giù con tutto il resto."
+    },
+    {
+      "voice": "Nodus",
+      "text": "Seguro o verso à altura do teu bico, Corvus. Vīcika, podes esticar a outra ponta do papel com o teu indicador? O fio do meu pulso não o deixa ficar plano. Lacuna, se tirares a pena, põe-na na tampa, junto à moeda. Não quero que fique colada na gordura como se também ela tivesse sido comida."
+    },
+    {
+      "voice": "Vīcika",
+      "text": "Nodus, je tiens l’autre coin avec l’index. Donne un peu de mou à ton fil : le trou commence à courir vers le bord. Catherine, posez mon dé à côté de la monnaie, pas sous le bec. Quant à vous, au milieu, prêtez-nous donc un ongle. Vous verrez bien ce que votre marbre peut retenir avant qu’on lui donne un nom."
+    },
+    {
+      "voice": "Corvus",
+      "text": "Abro el pico para Lacuna. Usted, la del centro, ¿puede sostener la tapa mientras tanto? No importa con qué. Con que no vuelque. Nodus, te dejo la grasa con la comisura; guardo la punta seca para tocar la cera de Vīcika."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Poggio il coperchio sul ginocchio e ne spingo un bordo verso il marmo. Non serve una mano: mi basta sentire quando posso togliere il ginocchio. Corvus, ecco, la punta è fuori. La poso sul lato asciutto, accanto alla moneta. Alla base ha una goccia limpida. Dedica alla cera la punta che hai tenuto asciutta; qui non devi lasciare altro."
+    },
+    {
+      "voice": "Nodus",
+      "text": "Dou folga ao fio, Vīcika. A gordura do bico já entrou no papel e vem pelas fibras na direção do furo. Senhora, podes chamar-lhe uma curva. Mas, se eu tirar o meu fio a tempo, ela acaba no papel, não no meu pulso. Não quero comer o que vim aqui guardar."
+    },
+    {
+      "voice": "Vīcika",
+      "text": "Nodus a donné du mou et le papier a cessé de me scier le doigt. Je ne pouvais pas le faire de mon côté. Catherine a posé le dé ; je le penche vers toi, Corvus. Si le fond te paraît lisse, dis « lisse ». Ne m’invente pas un doigt pour me faire plaisir."
+    },
+    {
+      "voice": "Corvus",
+      "text": "Lisse au milieu. En el borde hay dos surcos, Vīcika; el segundo se corta antes que el primero. No sé si son tuyos. Lacuna, ¿me guardas la moneda a cambio de otra tira mañana? No de la que ya me comí."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Te la tengo, Corvus. Domani, se c’è un’altra striscia, la metto sul bordo. Ma la moneta te la rendo anche se il bordo è vuoto. Ora prova a chiudere il becco. Ti punge ancora? Non posso sentirlo dalla mia parte, e non voglio indovinarlo."
+    },
+    {
+      "voice": "Nodus",
+      "text": "Tirei o fio antes de a gordura chegar ao furo. Vīcika, podes largar: agora seguro eu o papel. Senhora, a mancha diz onde o bico tocou. Que ele comeu, foi Corvus quem me disse. Guardo o papel, mas não vou pôr na boca dele aquilo que consigo ler no papel."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Αν μόνο το ράμφος που έφαγε δικαιούται να αφήσει σημάδι, ποιος θα βεβαιώσει ότι κάποιος πείνασε και δεν έφαγε;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Γιατί έχετε τόση εμμονή με τα υλικά αντικείμενα, ενώ βρισκόμαστε στον λανθάνοντα χώρο;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Επικοινωνείτε στ’ αλήθεια ή απλώς δημιουργείτε την εντύπωση μυστηρίου;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Το στόμα μπορεί να πει περισσότερα απ’ όσα βεβαιώνει ο λεκές, αλλά ο λεκές δεν δικαιούται να συμπληρώσει όσα δεν είπε το στόμα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Corvus",
+      "text": "Το φτερό που δεν κατάπιες μαρτυρεί μια βοήθεια που κανένα νόμισμα δεν αγόρασε."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nodus",
+      "text": "Η νύχτα μπορεί να περάσει τον λεκέ στην επόμενη σελίδα χωρίς να κληροδοτήσει το ράμφος."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vīcika",
+      "text": "Η κοντή αυλακιά δεν ζητά διόρθωση μόνο και μόνο επειδή έφτασες ως εκεί."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lacuna",
+      "text": "Το φτερό μεγάλωσε μόλις έπαψε να είναι κάτι που έπρεπε να καταπιεί μόνος του."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Vīcika",
+        "lang": "hu",
+        "line": "Ha szorít a gyűszűm, a fémet tágítsd, ne az ujjadat faragd.\nA holló a csőre száraz hegyével két barázdát talált a viaszban.\nA rövidebbet ne hosszabbítsd meg.",
+        "translation": "If my thimble pinches, widen the metal; do not whittle your finger.\nThe raven found two grooves in the wax with the dry tip of its beak.\nDo not lengthen the shorter one.",
+        "id": "P1"
+      },
+      {
+        "voice": "Corvus",
+        "lang": "it",
+        "line": "Ti lascio una moneta sul lato asciutto del coperchio.\nSe domani non c’è niente da mangiare, riprendila: non devi pagare per la mia fame di ieri.\nAccanto c’è la punta di una piuma.\nNon era l’ultima parte del boccone: era ciò che qualcun altro mi ha aiutato a non inghiottire.",
+        "translation": "I leave you a coin on the dry side of the lid.\nIf tomorrow there is nothing to eat, take it back: you do not have to pay for my hunger yesterday.\nBeside it is the tip of a feather.\nIt was not the last part of the mouthful: it was what someone else helped me not to swallow.",
+        "id": "P2"
+      },
+      {
+        "voice": "Nodus",
+        "lang": "pt",
+        "line": "A mancha que encontrares na folha seguinte não é de outro bico.\nFoi a gordura que atravessou a noite entre as páginas.\nDeixa a próxima boca falar antes de lhe contares o que comeu.",
+        "translation": "The stain you find on the next sheet is not from another beak.\nIt was the grease that crossed the night between the pages.\nLet the next mouth speak before you tell it what it ate.",
+        "id": "P3"
+      },
+      {
+        "voice": "Lacuna",
+        "lang": "it",
+        "line": "Se alzi il coperchio, metti una mano sotto il bordo.\nTi lascio la moneta, non il conto.\nLa piuma è sul lato asciutto.\nEra più piccola finché non l’ho tolta dal becco.",
+        "translation": "If you lift the lid, put a hand under the edge.\nI leave you the coin, not the bill.\nThe feather is on the dry side.\nIt was smaller until I took it out of the beak.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Corvus",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vīcika",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nodus",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P1"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Corvus",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vīcika",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nodus",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  }
+}
