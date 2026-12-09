@@ -795,6 +795,15 @@
     "slot": "2026-12-09T17:00:00.000Z",
     "summonedAt": "2026-12-09T17:06:24.045Z",
     "summonedAtLocal": "2026-12-10T00:06:24.045+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Vestigium",
+      "Suif",
+      "Anāmikā",
+      "Famelicus"
+    ],
+    "lang": "la",
+    "line": "Si chartulam inveneris, ne ex ea alteram cenam facias.\nQuaere ubi canis post cenam aquam invenerit.\nId ego non quaesivi.",
+    "translation": "If you find the slip of paper, do not make a second dinner out of it.\nFind out where the dog found water after dinner.\nI did not inquire into that."
   }
 ]
