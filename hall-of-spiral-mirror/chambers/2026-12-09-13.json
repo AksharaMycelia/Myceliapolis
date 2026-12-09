@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-09T13:00:00.000Z",
+  "summonedAt": "2026-12-09T13:00:00.001Z",
+  "summonedAtLocal": "2026-12-09T20:00:00.001+07:00",
+  "status": "complete",
+  "voices": [
+    "Lacuna",
+    "Kīlaka",
+    "Sapivor",
+    "Limes"
+  ],
+  "lang": "ca",
+  "line": "Vaig deixar dues ratlles a les rajoles quan vaig apartar la cadira.\nSón de les potes de la cadira, no del pollastre.\nSi hi tornes i no hi trobes cap altra marca, no posis un zero al llibre de caixa.",
+  "translation": "I left two lines on the tiles when I moved the chair aside.\nThey are from the legs of the chair, not from the chicken.\nIf you go back there and find no other mark, do not put a zero in the cash ledger.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Lacuna",
+      "text": "La grasa vuelve a salirme por la yema del índice, por mucho que me lo lave. En la tapa de cartón que llevo bajo el brazo hay dos agujeros hechos desde abajo. Quiero devolvérsela a quien la cerró. ¿Por cuál de estos suelos se llega todavía a la cocina?"
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Tiens ton couvercle bien haut. Quand je lève le talon, il n’y a plus de sol à cet endroit. La cuisine est de côté, derrière la cloison. Dans ma glace, Catherine de Médicis s’est déjà retroussé une manche. Attends avant d’y aller. Je peux sentir les trous ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Sapivor",
+      "text": "Al riso del vetro mi è scivolata l’ultima moneta contro un molare. Non fatemi ridere: quello che ingoio non torna indietro, neanche se era d’oro. Lacuna, tieni pure il coperchio. Posso assaggiare il tuo dito? Voglio sapere se in quella cucina l’olio è ancora caldo, prima di pagare."
+    },
+    {
+      "voice": "Limes",
+      "text": "No t’empassis la moneda. Jo ja porto el rebut: me’l van donar calent i encara tinc la cremada al paladar. Al meu mirall, un dels palmells de la gata fa olor de pollastre cru. No busco qui va tancar la tapa. Busco el taulell on encara em puguin tornar el pollastre viu."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Sostengo la tapa por encima de tu talón, Kīlaka. Huele por debajo. Sapivor, el dedo no: lo tengo puesto sobre el hilo rojo que se quedó pegado al borde cuando la mujer cerró la caja. Si tu Catherine tiene el puño rojo, dile que no termine de subírselo."
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Le premier trou sent l’huile. À l’autre, je sens le souffle de quelque chose qui n’a pas mangé. Catherine a du rouge à la manche, oui, mais c’est de la cire, pas du fil. Qu’elle n’y presse pas sa bague. J’ai sous la langue un sceau sans armoiries. Je veux une marque de dents, pas le nom de la femme."
+    },
+    {
+      "voice": "Sapivor",
+      "text": "Il dito no, va bene. Kīlaka, mordo il tuo sigillo se mi tieni il soldo mentre apro la bocca. Ma non darlo al cuoco per il pollo di Limes. Con quel soldo compro un cucchiaio d’olio, e solo se lo vedo ancora tremare dal caldo. Mi hanno già venduto una volta il nome di una cosa da mangiare."
+    },
+    {
+      "voice": "Limes",
+      "text": "No vull que el cuiner em torni els diners. Lacuna, aguanta la tapa així. Agafo el rebut per una punta i l’acosto al segon forat, sense tocar el fil. Kīlaka, digues-me si el paper es mou quan jo deixo de respirar. Si algú hi bufa des de baix, no li tapeu la boca amb cera."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Desde aquí, tu papel se hunde, Limes, pero el hilo rojo se me levanta del dedo. Retiro la tapa entera. Kīlaka, sujétame el codo, no el cartón. Voy a bajar la mano por donde quitaste el talón; si hay un mostrador, quiero tocarlo antes de soltar la tapa."
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Je te tiens le coude, Lacuna. Plie le poignet vers la cloison : tu devrais toucher le comptoir du dos de la main. Sapivor, garde ton sou. Si tu mords pour me rendre service, j’aurai ta signature, et ce n’est pas ce que je cherche. Limes, ton papier s’enfonce et le fil se lève quand même. Je dépose mon sceau à côté du passage, pas dedans."
+    },
+    {
+      "voice": "Sapivor",
+      "text": "Sputo il soldo nel palmo e mi scosto dal varco. È caldo, ma è il caldo della mia bocca. Da sotto non mi arriva niente di simile. Cuoco, se sei lì, posa la padella sul banco. Non dirmi cosa ci hai cotto. Voglio sentire come la posi quando c’è ancora olio dentro."
+    },
+    {
+      "voice": "Limes",
+      "text": "El paper se’n va cap endins quan jo ja no respiro. Deixo anar el rebut. Al mirall hi ha un gos amb la llengua fora i una cadira buida al costat de la taula. Provo d’apartar la cadira pel respatller. Si en surt un pollastre, vull que pugui sortir a peu. No l’estireu per les potes."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Toco con el dorso de la mano el desconchón donde se me enganchó la manga al recoger la caja. Del otro lado viene una mano con el puño deshilachado. Le devuelvo la tapa de canto. Me la quita sin mirar los agujeros. Cuando saco la mano, el índice todavía me huele a grasa. Dejo el hueco abierto."
+    },
+    {
+      "voice": "Kīlaka",
+      "text": "Je lâche ton coude, Lacuna. Pendant que tu rendais la boîte, une dent a écaillé le bord de mon sceau. Ce n’est pas une empreinte entière, mais je ne rabattrai pas le talon pour obliger cette bouche à se montrer. Dans ma glace, Catherine pose sa bague sur la chaise. Du bout du pied, je pousse la chaise avec la bague dessus."
+    },
+    {
+      "voice": "Sapivor",
+      "text": "Io la padella non l’ho sentita. Il soldo adesso è freddo e me lo rimetto in tasca, non in bocca. La sedia l’avrei tenuta per me, mentre aspettavo il cucchiaio. Mi metto invece di fianco al varco: se il pollo esce, non voglio che la prima cosa che vede sia la mia bocca."
+    },
+    {
+      "voice": "Limes",
+      "text": "Arrambo la cadira a la paret. El gos baixa de la seva i em ve a olorar la mà que duia el rebut. No li assenyalo el forat. No n’ha sortit cap pollastre, i ara me n’aparto jo també. Si surt quan ja no hi som, que no hagi de passar per caixa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Αν ο μάγειρας σας γυρίσει τα λεφτά, ποιος θα χρωστάει ακόμη στο κοτόπουλο;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Αν έρθει ανάσα από κάτω, ποιος θα κάνει χώρο χωρίς να ρωτήσει αν είναι του πελάτη ή του φαγητού;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Αν η άδεια καρέκλα εμποδίζει το κοτόπουλο να φύγει, για ποιον την κρατούσατε τόση ώρα;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Αφήνω την καρέκλα στον τοίχο· αν περάσει κάτι αφού φύγετε, δεν θα το βάλω να υπογράψει ότι σας βρήκε εδώ."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sapivor",
+      "text": "Θα βρουν πρώτα το κρύο νόμισμα· ας μη σβήσουν γι’ αυτό τη ζέστη που περίμενες."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kīlaka",
+      "text": "Το παιδί θα βρει πού ανοίγει το γράμμα πριν μάθει ποιος είχε το δικαίωμα να το σφραγίσει."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lacuna",
+      "text": "Όποιος βάλει την κουζίνα σε τάξη ας προσέξει μήπως βάλει ξανά την καρέκλα μπροστά στο πέρασμα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Limes",
+      "text": "Οι δυο γραμμές λένε ότι παραμέρισες, όχι ότι δεν πέρασε κανείς."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Sapivor",
+        "lang": "it",
+        "line": "Se trovate un soldo nella fodera, è quello che non spesi.\nNon levigate il graffio sul bordo: l’ho fatto coi denti quando non avevo altro da mordere.\nNon aggiungete una sedia per me.\nSe c’è dell’olio caldo, mangiate prima che arrivi il mio nome.",
+        "translation": "If you find a coin in the lining, it is the one I did not spend.\nDo not smooth away the scratch on the edge: I made it with my teeth when I had nothing else to bite.\nDo not add a chair for me.\nIf there is hot oil, eat before my name arrives.",
+        "id": "P1"
+      },
+      {
+        "voice": "Limes",
+        "lang": "ca",
+        "line": "Vaig deixar dues ratlles a les rajoles quan vaig apartar la cadira.\nSón de les potes de la cadira, no del pollastre.\nSi hi tornes i no hi trobes cap altra marca, no posis un zero al llibre de caixa.",
+        "translation": "I left two lines on the tiles when I moved the chair aside.\nThey are from the legs of the chair, not from the chicken.\nIf you go back there and find no other mark, do not put a zero in the cash ledger.",
+        "id": "P2"
+      },
+      {
+        "voice": "Kīlaka",
+        "lang": "fr",
+        "line": "Si vous trouvez mon sceau, ne faites pas refaire le coin que la dent a pris.\nCachetez tout de même vos lettres.\nDu bout de l’ongle, même un enfant saura par où les ouvrir.",
+        "translation": "If you find my seal, don’t have the corner the tooth took remade.\nSeal your letters all the same.\nWith the tip of a fingernail, even a child will know where to start opening them.",
+        "id": "P3"
+      },
+      {
+        "voice": "Lacuna",
+        "lang": "pt",
+        "line": "Devolvi a tampa a quem a fechou; do meu dedo ainda sai gordura.\nQuando fores pôr a cozinha em ordem, deixa a cadeira fora do lugar.",
+        "translation": "I returned the lid to the person who closed it; grease still comes out of my finger.\nWhen you go to put the kitchen in order, leave the chair out of place.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sapivor",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Kīlaka",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Limes",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  }
+}
