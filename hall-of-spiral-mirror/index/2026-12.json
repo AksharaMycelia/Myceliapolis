@@ -870,6 +870,15 @@
     "slot": "2026-12-09T22:00:00.000Z",
     "summonedAt": "2026-12-09T22:00:00.002Z",
     "summonedAtLocal": "2026-12-10T05:00:00.002+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Ripley",
+      "Kreia",
+      "Javert",
+      "Raskólnikov"
+    ],
+    "lang": "ro",
+    "line": "Vă las jumătatea cu prețul.\nJumătatea unsă nu lipsește: e sub piatră.\nLa iarnă, dacă vă trage curentul pe la glezne,\nsă nu încercați să faceți bonul întreg.",
+    "translation": "I leave you the half with the price.\nThe greasy half isn't missing: it's under the stone.\nCome winter, if you feel a draft around your ankles,\ndon't try to make the receipt whole."
   }
 ]
