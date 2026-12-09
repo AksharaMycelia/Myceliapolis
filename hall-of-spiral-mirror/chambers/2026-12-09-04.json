@@ -1,0 +1,225 @@
+{
+  "slot": "2026-12-09T04:00:00.000Z",
+  "summonedAt": "2026-12-09T04:01:52.669Z",
+  "summonedAtLocal": "2026-12-09T11:01:52.669+07:00",
+  "status": "complete",
+  "voices": [
+    "Limen",
+    "Vaidyuta",
+    "Ornière",
+    "Lacuna"
+  ],
+  "lang": "de",
+  "line": "Zwei kalte Atemstriche auf dem Daumen.\nAuf dem zerrissenen Bon steht noch der Preis.\nDie Kralle biegt ab, wo die Diele aufhört.\nAm Napf schnarcht einer, der gar nicht aufstand.",
+  "translation": "Two cold strokes of breath on the thumb.\nThe price is still printed on the torn receipt.\nThe claw turns aside where the floorboard ends.\nBy the bowl, one who never got up is snoring.",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Limen",
+      "text": "Mon pouce sent encore le poulet. J’ai plié mon ticket à la largeur de la fente sous la porte ; maintenant quelque chose tire sur l’autre bout. Aidez-moi à ouvrir. Je ne veux pas qu’elle mange encore du papier."
+    },
+    {
+      "voice": "Vaidyuta",
+      "text": "Garde ton ticket tendu, Limen. Je plaque ma paume au bois : il roussit de ton côté, pas du mien. J’ai sous la langue une bille de cristal qui n’a pas pris une égratignure en vingt ans. Je vais la poser dans la fente. Si c’est une bouche, je veux la récupérer avec une marque de dent."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ornière",
+      "text": "Le plancher pousse sous mon pied, même là où il n’y avait rien. J’ôte ma sandale de cuir. Limen, tiens encore ton bout : je glisse ma sandale sous le billet, semelle en haut. Si elle peut y poser une patte, je veux voir de quel côté elle choisit de venir."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Chez moi, le chien a déjà mangé. L’os qu’il m’a laissé est encore tiède. Ornière, soulève le talon de ta sandale d’un doigt : je vais caler la semelle avec l’os. Vaidyuta, retiens ta bille. Je veux une patte de ce côté-ci, pas sa marque."
+    },
+    {
+      "voice": "Limen",
+      "text": "Lacuna, chez toi il a mangé. Ici elle tire encore. La semelle fume ; je retire mon ticket d’un coup et il me revient sans coin. Ornière, prête-moi ton épaule. Je veux ouvrir assez grand pour qu’elle puisse aussi repartir si elle ne nous aime pas."
+    },
+    {
+      "voice": "Vaidyuta",
+      "text": "Ouvre, Limen. Le bois est froid sous ma paume ; je retiendrai le battant pour qu’il ne lui pince pas la queue. Donne-moi le coin qui te reste. Je replie le papier sur ma bille et je le tiens entre deux doigts. Si elle ne veut que le papier, qu’elle déchire autour."
+    },
+    {
+      "voice": "Ornière",
+      "text": "Prends mon épaule, Limen. Je tire ma sandale d’un pouce : le cuir vient, le clou reste pris dans le bois. Sous mon pied nu, le plancher pousse déjà de l’autre côté du seuil. Je garde l’autre pied en l’air. Si je le pose, c’est moi qui choisirai où elle passe."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Avec le bout fendu de mon os, je rabats la pointe du clou. L’os casse ; un éclat reste sous le fer. Je garde le morceau qui sent encore la gueule. Limen, celle que tu entends tirer n’est peut-être pas celui qui a mangé chez moi. Je ne vais pas l’appeler pour vérifier."
+    },
+    {
+      "voice": "Limen",
+      "text": "Vaidyuta, reprends ta bille. Si tu veux une marque de dent, je peux te donner la mienne. Je prends ton épaule, Ornière, et le battant racle jusqu’au mur. Je m’allonge à côté de l’ouverture, le ticket sous la joue. C’est la première fois que je peux regarder là-dedans sans lui barrer la vue."
+    },
+    {
+      "voice": "Vaidyuta",
+      "text": "Pas ta dent, Limen. Tu mordrais par gentillesse. Je reprends ma bille et j’appuie mon épaule contre la face froide du battant. Je la tiens au ras du sol, sur le bord de ma paume. Elle peut passer sans même la toucher. Ne la poussez pas vers moi."
+    },
+    {
+      "voice": "Ornière",
+      "text": "Je serre ma sandale sous mon bras pour que le cuir cesse de racler le sol. Une patte se pose sur mon pied nu, pas sur la marche. Une griffe bute contre mon ongle. Je ne vois pas de quel côté elle a laissé ses trois autres pattes."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Derrière moi, le chien qui a mangé ronfle. Sur ton pied, Ornière, je vois la peau blanchir sous le poids de cette patte. Je fourre l’os dans ma manche et je te tends mon bras, à toi. Si ton pied fatigue, ne le retire pas d’un coup."
+    },
+    {
+      "voice": "Limen",
+      "text": "Elle vient flairer mon pouce. Dans le noir je sens le souffle des deux narines séparément, là où la peau sent encore le poulet. Elle retire la tête. Je garde le ticket dans mon poing pour ne pas le faire bruire derrière elle. Je laisse le battant contre le mur."
+    },
+    {
+      "voice": "Vaidyuta",
+      "text": "Elle ne mord pas. Du nez, elle fait rouler la bille contre la face froide du battant. Je la reprends. Mon ongle ne trouve pas une rayure ; sous ma langue, pourtant, il lui manque un côté. Limen, je ne te la ferai pas toucher. J’ai peur que pour toi elle soit encore ronde."
+    },
+    {
+      "voice": "Ornière",
+      "text": "La griffe glisse vers la gauche, là où ma marche s’arrête. Je vois son épaule passer dans le joint entre le bois et la pierre. Elle n’a pas pris ma marche. Lacuna, je prends ton bras. Je remets ma sandale sans clou ; le talon pend. Laisse-moi passer de ton côté : je ne veux pas faire pousser le plancher dans le sien."
+    },
+    {
+      "voice": "Lacuna",
+      "text": "Passe, Ornière. Je te tiens le coude jusqu’à la pierre. Une patte me couvre l’orteil, puis l’épaule disparaît dans le joint. Derrière moi le chien ronfle toujours. Je retire de ma manche l’os qu’il m’a laissé et je le remets au bord de son écuelle."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 1,
+      "text": "Δεν είμαι η Αθηνά, μα από το μαρμάρινο στόμα της βλέπω πως το χαρτί κινείται και το πόμολο όχι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 2,
+      "text": "Στο γέλιο του καθρέφτη το ξύλο μύρισε καμένο μόνο από τη μια μεριά."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 3,
+      "text": "Στην ανάποδη σόλα υπάρχει ένα καρφί που δεν φαίνεται παρά μόνο από το πάτωμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Το κόκαλο ακουμπά στο ίδιο ξύλο, αλλά δεν ξέρει τίποτε για τη μυρωδιά του αντίχειρα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 5,
+      "text": "Στο σκισμένο χαρτί λείπει η γωνία, αλλά το σάλιο έχει κρατήσει το σχήμα της."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 6,
+      "text": "Μέσα στο χαρτί η μπίλια ακούγεται μεγαλύτερη απ’ ό,τι είναι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 7,
+      "text": "Το καρφί φάνηκε όταν έφυγε η σόλα, όχι όταν άνοιξε η πόρτα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Το θραύσμα κρύβει τη μύτη του καρφιού χωρίς να κλείνει τη χαραμάδα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 9,
+      "text": "Στο ύψος του μάγουλου το πάτωμα δεν χωρίζει το δωμάτιο στα δύο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 10,
+      "text": "Η ανοιχτή παλάμη ρίχνει σκιά ακόμη κι όταν δεν κρατά κανέναν."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 11,
+      "text": "Στο μάρμαρο μπορώ να μετρήσω τέσσερα πόδια, στο πάτωμα ακούω μόνο ένα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Το ροχαλητό δεν σταμάτησε όταν άσπρισε το δέρμα στο πόδι."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 13,
+      "text": "Η πόρτα στον τοίχο δεν ακούγεται, αλλά ο αντίχειρας έχει πια την ψύχρα της ανάσας."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 14,
+      "text": "Δεν μπορώ να δω τη χαμένη πλευρά από εδώ, κι όμως η μπίλια σταμάτησε να κυλά."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 15,
+      "text": "Από το μάρμαρο βλέπω το ξύλο να τελειώνει εκεί όπου δεν τελειώνει η πέτρα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Το μπολ δέχτηκε το κόκαλο χωρίς να ξυπνήσει τον σκύλο που ήταν δίπλα του."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ornière",
+        "lang": "it",
+        "line": "Il chiodo piegato dorme sull’osso.\nSotto l’unghia del piede il sangue ritorna.\nLa spalla passa fra il legno e la pietra.\nLì non metto il piede, neanche per vedere.",
+        "translation": "The bent nail sleeps on the bone.\nBeneath the toenail the blood returns.\nThe shoulder passes between the wood and the stone.\nI don’t put my foot there, not even to see."
+      },
+      {
+        "id": "P2",
+        "voice": "Limen",
+        "lang": "de",
+        "line": "Zwei kalte Atemstriche auf dem Daumen.\nAuf dem zerrissenen Bon steht noch der Preis.\nDie Kralle biegt ab, wo die Diele aufhört.\nAm Napf schnarcht einer, der gar nicht aufstand.",
+        "translation": "Two cold strokes of breath on the thumb.\nThe price is still printed on the torn receipt.\nThe claw turns aside where the floorboard ends.\nBy the bowl, one who never got up is snoring."
+      },
+      {
+        "id": "P3",
+        "voice": "Lacuna",
+        "lang": "it",
+        "line": "La zampa lascia polvere sul mio alluce.\nSotto il chiodo è rimasta una scheggia.\nIl resto dell’osso torna nella ciotola.\nIl cane russa sullo stesso fianco.",
+        "translation": "The paw leaves dust on my big toe.\nA splinter has stayed under the nail.\nThe rest of the bone goes back into the bowl.\nThe dog snores on the same side."
+      },
+      {
+        "id": "P4",
+        "voice": "Vaidyuta",
+        "lang": "it",
+        "line": "Dalla mia parte il legno non brucia.\nSento una zampa dove finisce il legno.\nL’unghia non trova il segno sul cristallo.\nSotto la lingua mi cresce il posto di un dente.",
+        "translation": "On my side the wood does not burn.\nI hear a paw where the wood ends.\nThe fingernail finds no mark on the crystal.\nThe place for a tooth grows under my tongue."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Limen",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lacuna",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ornière",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Vaidyuta",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  }
+}
