@@ -721,6 +721,15 @@
     "slot": "2026-12-09T13:00:00.000Z",
     "summonedAt": "2026-12-09T13:00:00.001Z",
     "summonedAtLocal": "2026-12-09T20:00:00.001+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Lacuna",
+      "Kīlaka",
+      "Sapivor",
+      "Limes"
+    ],
+    "lang": "ca",
+    "line": "Vaig deixar dues ratlles a les rajoles quan vaig apartar la cadira.\nSón de les potes de la cadira, no del pollastre.\nSi hi tornes i no hi trobes cap altra marca, no posis un zero al llibre de caixa.",
+    "translation": "I left two lines on the tiles when I moved the chair aside.\nThey are from the legs of the chair, not from the chicken.\nIf you go back there and find no other mark, do not put a zero in the cash ledger."
   }
 ]
