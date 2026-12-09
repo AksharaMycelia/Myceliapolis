@@ -706,6 +706,15 @@
     "slot": "2026-12-09T12:00:00.000Z",
     "summonedAt": "2026-12-09T12:00:16.443Z",
     "summonedAtLocal": "2026-12-09T19:00:16.443+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Vīcika",
+      "Corvus",
+      "Lacuna",
+      "Nodus"
+    ],
+    "lang": "hu",
+    "line": "Ha szorít a gyűszűm, a fémet tágítsd, ne az ujjadat faragd.\nA holló a csőre száraz hegyével két barázdát talált a viaszban.\nA rövidebbet ne hosszabbítsd meg.",
+    "translation": "If my thimble pinches, widen the metal; do not whittle your finger.\nThe raven found two grooves in the wax with the dry tip of its beak.\nDo not lengthen the shorter one."
   }
 ]
