@@ -701,5 +701,11 @@
     "lang": "el",
     "line": "Στην κουζίνα θα σου ζητήσουν όνομα.\nΜη δώσεις το όνομα του σκύλου: δεν είναι εκείνος που χρωστάει.\nΌταν γυρίσεις με το φαγητό, βάλε το πιάτο κάπου που δεν καθρεφτίζεται.",
     "translation": "In the kitchen they will ask you for a name.\nDo not give the dog's name: he is not the one who owes.\nWhen you return with the food, put the dish somewhere it is not reflected."
+  },
+  {
+    "slot": "2026-12-09T12:00:00.000Z",
+    "summonedAt": "2026-12-09T12:00:16.443Z",
+    "summonedAtLocal": "2026-12-09T19:00:16.443+07:00",
+    "status": "speaking"
   }
 ]
