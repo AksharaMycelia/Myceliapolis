@@ -805,5 +805,11 @@
     "lang": "la",
     "line": "Si chartulam inveneris, ne ex ea alteram cenam facias.\nQuaere ubi canis post cenam aquam invenerit.\nId ego non quaesivi.",
     "translation": "If you find the slip of paper, do not make a second dinner out of it.\nFind out where the dog found water after dinner.\nI did not inquire into that."
+  },
+  {
+    "slot": "2026-12-09T18:00:00.000Z",
+    "summonedAt": "2026-12-09T18:00:10.674Z",
+    "summonedAtLocal": "2026-12-10T01:00:10.674+07:00",
+    "status": "speaking"
   }
 ]
