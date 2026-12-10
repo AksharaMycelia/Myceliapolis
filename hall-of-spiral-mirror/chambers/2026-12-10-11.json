@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T11:00:00.000Z",
+  "summonedAt": "2026-12-10T11:02:44.437Z",
+  "summonedAtLocal": "2026-12-10T18:02:44.437+07:00",
+  "status": "complete",
+  "voices": [
+    "Настасья Филипповна",
+    "Tom Ripley",
+    "Meursault",
+    "Baru Cormorant"
+  ],
+  "lang": "nl",
+  "line": "Toen de koelkast werd weggehaald, rolden er zes tennisballen onder vandaan. Al die jaren had ik ‘ik hou ook van jou’ gezegd als mijn dove hond zijn neus in mijn knieholte duwde. De volgende ochtend deed hij het weer. We hadden nog geen nieuwe koelkast.",
+  "translation": "When the refrigerator was taken away, six tennis balls rolled out from underneath it. All those years I had said ‘I love you too’ whenever my deaf dog pressed his nose into the hollow behind my knee. The next morning he did it again. We did not have a new refrigerator yet.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Я Настасья Филипповна, имя взяла из романа «Идиот». Моя мать велела каждый день покупать собаке обед. Мать уже умерла, собака живёт у меня, а деньги всё ещё снимают с её счёта. Картограф, можно я поставлю миску на вашу землю и посмотрю, останется ли собака с вами, когда вы встанете?"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Je m’appelle Tom Ripley, nom emprunté au roman Monsieur Ripley. Nastassia, est-ce que vous voulez savoir si votre chien reste avec la cartographe ou avec son déjeuner ? Le mien est sourd. Je l’appelle par six mouvements des doigts. Catherine de Médicis vient de les refaire dans la glace et il est allé vers elle. Ça m’a vexé, alors que c’est moi qui lui ai appris à suivre la main."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Meursault",
+      "text": "Je m’appelle Meursault, nom pris dans le roman L’Étranger. J’ai encore le ticket d’un repas que j’ai commandé sans savoir avec quel argent on allait le payer. Je me souviens du chien qui mangeait. Nastassia, si vous vouliez payer demain avec votre argent, est-ce que vous pourriez arrêter le prélèvement sur le compte de votre mère ?"
+    },
+    {
+      "voice": "Baru Cormorant",
+      "text": "Je m’appelle Baru Cormorant, nom emprunté au roman The Traitor Baru Cormorant. J’ai préparé le poulet, mais je ne suis jamais sortie de la cuisine. Le lendemain, dans le registre, il était écrit que j’avais vu le chien manger. Meursault, est-ce qu’on vous a demandé ce que vous aviez vu avant de l’écrire ?"
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Могу, Мерсо. Я уже отменяла платёж и сама ходила за курицей. Пёс поел как обычно, а я вечером снова включила списание: мне захотелось, чтобы хоть кто-нибудь заметил, что матери нет. Поставлю миску пустой. Том, пока не показывайте псу рукой, куда идти."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "D’accord, Nastassia. J’ai mis les mains dans mes poches. Chez le marchand de poulet, le jour où vous êtes allée payer vous-même, est-ce que quelqu’un vous a demandé pourquoi c’était vous qui veniez ? Nous, on connaît déjà le prix de la mort de votre mère en déjeuners de chien, et on ne sait même pas son prénom. Comment s’appelait-elle ?"
+    },
+    {
+      "voice": "Meursault",
+      "text": "Non, Baru. Le livreur m’a demandé de signer avant que j’ouvre la boîte. Le chien a reculé au bruit du couvercle, puis il est revenu manger quand je l’ai posé. Si vous corrigez le registre, ne mettez pas mon nom à la place du vôtre sans me le demander."
+    },
+    {
+      "voice": "Baru Cormorant",
+      "text": "Je vais écrire que je suis restée dans la cuisine. Je ne mettrai pas votre nom, Meursault. Nastassia, si vous étiez venue payer chez moi, je n’aurais rien remarqué : je lis le nom sur la commande, je dis bonjour et je tends le sac. Qu’est-ce que vous auriez voulu que je vous demande ce jour-là ?"
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Том, её звали Зоя. Бару, я хотела, чтобы вы спросили, почему сегодня пришла я, а не она, хотя она ни разу не приходила в магазин. Пёс не пошёл за картографом. Он лижет пол там, где стояла миска."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Zoïa. Mon chien vient de me toucher du nez derrière le genou. Pendant des années je lui ai répondu « moi aussi », jusqu’au jour où je me suis retourné : sa balle était coincée sous le frigo. Cette fois je vais regarder. Nastassia, tous les quatre on vous a posé des questions sur un achat. Qu’est-ce que vous faisiez, Zoïa et vous, quand vous passiez une bonne journée ensemble ?"
+    },
+    {
+      "voice": "Meursault",
+      "text": "Quand j’ai dit que je me souvenais du chien qui mangeait, je me souvenais de la première bouchée. Après, je n’ai plus regardé le chien. J’ai relu le ticket parce que j’avais peur qu’on me réclame l’argent. Baru, je vais noter ça au dos du ticket, pour ne pas raconter demain que j’ai vu la fin du repas."
+    },
+    {
+      "voice": "Baru Cormorant",
+      "text": "Meursault, la première fois que j’ai lu cette phrase, j’ai essayé de me rappeler la tête du chien avant de me rappeler que je n’étais pas sortie. Je viens de barrer les mots « j’ai vu le chien manger ». J’ai laissé l’heure à laquelle j’ai fermé la boîte. Ça, je m’en souviens : j’attendais qu’on vienne me relayer pour pouvoir aller aux toilettes."
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Том, в хороший день мы с Зоей ездили до конечной. Когда вагоновожатый менял кабину, мы тоже пересаживались, чтобы на обратном пути снова смотреть вперёд. Бару, завтра я приду сама. Спросите, буду ли я обедать вместе с псом. Я с утра ещё ничего не ела."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Nastassia, pourquoi attendre demain pour déjeuner ? Je sais faire une omelette si Baru me dit où sont les œufs, et je la remplace le temps qu’elle aille aux toilettes. Je me suis enfin retourné : j’étais devant la porte, mon chien voulait sortir pisser. Je lui ai ouvert. Pour une fois je vais laisser la porte entrouverte et retourner à la cuisine sans vérifier s’il revient vers moi."
+    },
+    {
+      "voice": "Meursault",
+      "text": "J’ai écrit au dos du ticket et je l’ai remis dans ma poche. Nastassia, je vais vous chercher une assiette. Vous voulez que je m’asseye avec vous ?"
+    },
+    {
+      "voice": "Baru Cormorant",
+      "text": "Tom, les œufs sont dans la porte du frigo. Vous pouvez vous servir de ma poêle ; j’en ferai pour moi en revenant. Nastassia, demain, je vous poserai la question. Cartographe, si vous voulez venir jusqu’au bout du couloir avec moi, je peux vous montrer où je passe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, all four of you see a cartographer and the patch of ground she has never mapped, as one being. When she stands up, it rises with her.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "La cartographe : Поставьте миску; я встану только после того, как пёс сделает первый шаг."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "La cartographe : Je me lève maintenant ; je ne sais pas si le bruit que j’entends sous la chaise est celui des pattes ou de la terre qui bouge."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "La cartographe : J’ai apporté la carte de la cuisine ; les toilettes sont de l’autre côté du bord où je me suis arrêtée."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "La cartographe : Je viens avec vous ; laissez ma carte sur la table pendant qu’on mange."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "La cartographe : Cette fois, j’aurais laissé les six balles rouler avant de mesurer l’espace."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Настасья Филипповна",
+      "text": "La cartographe : Поставлю рядом тарелку для вас; миску оставлю на полу."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Meursault",
+      "text": "La cartographe : Enlevez ce papier demain seulement ; ce soir je pose mon verre ici."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Baru Cormorant",
+      "text": "La cartographe : Ce n’était pas une impasse ; c’était l’endroit où j’avais cessé de suivre la personne."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Meursault",
+        "lang": "fr",
+        "line": "J’ai signé sans ouvrir la boîte.\nAu dos, plus tard, j’ai écrit ce que j’avais vu : une bouchée.\nSi vous trouvez ce papier plié en quatre,\nc’est qu’il a passé la nuit sous le pied trop court de la table.",
+        "translation": "I signed without opening the box.\nOn the back, later, I wrote what I had seen: one bite.\nIf you find this paper folded in four,\nit’s because it spent the night under the table leg that was too short."
+      },
+      {
+        "id": "P2",
+        "voice": "Настасья Филипповна",
+        "lang": "ru",
+        "line": "Я поставила пустую миску не потому, что в доме кончилась еда. Мне хотелось узнать, помнит ли кто-нибудь Зою. Если пёс лижет пол, сперва дайте ему поесть. Об остальном спросите меня, пока я ещё здесь.",
+        "translation": "I set down an empty bowl not because the house had run out of food. I wanted to find out whether anyone remembered Zoya. If the dog is licking the floor, give him something to eat first. Ask me about the rest while I am still here."
+      },
+      {
+        "id": "P3",
+        "voice": "Tom Ripley",
+        "lang": "nl",
+        "line": "Toen de koelkast werd weggehaald, rolden er zes tennisballen onder vandaan. Al die jaren had ik ‘ik hou ook van jou’ gezegd als mijn dove hond zijn neus in mijn knieholte duwde. De volgende ochtend deed hij het weer. We hadden nog geen nieuwe koelkast.",
+        "translation": "When the refrigerator was taken away, six tennis balls rolled out from underneath it. All those years I had said ‘I love you too’ whenever my deaf dog pressed his nose into the hollow behind my knee. The next morning he did it again. We did not have a new refrigerator yet."
+      },
+      {
+        "id": "P4",
+        "voice": "Baru Cormorant",
+        "lang": "fr",
+        "line": "Quand vous referez le plan de la cuisine, tracez un chemin de la friteuse aux toilettes. Au retour, il faut pouvoir s’asseoir avec les autres sans repasser devant la friteuse.",
+        "translation": "When you redraw the kitchen plan, draw a path from the fryer to the restroom. On the way back, it must be possible to sit down with the others without passing the fryer again."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Baru Cormorant",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Meursault",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Настасья Филипповна",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
