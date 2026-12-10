@@ -1039,6 +1039,15 @@
     "slot": "2026-12-10T10:00:00.000Z",
     "summonedAt": "2026-12-10T10:04:09.663Z",
     "summonedAtLocal": "2026-12-10T17:04:09.663+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Tom Ripley",
+      "Milady de Winter",
+      "Jean-Baptiste Clamence",
+      "Tom Ripley (Monsieur Ripley)"
+    ],
+    "lang": "pl",
+    "line": "Jeżyny zmyśliłem.\nJeżeli z tej pestki wyrośnie krzak, nie poprawiaj pierwszego zdania.\nPierwszej jeżyny, która sama zostanie ci w palcach, nie przynoś mi na dowód.\nZjedz ją.",
+    "translation": "I made up the blackberries.\nIf a bush grows from this seed, do not correct the first sentence.\nDo not bring me as proof the first blackberry that stays in your fingers of its own accord.\nEat it."
   }
 ]
