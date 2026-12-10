@@ -1079,5 +1079,11 @@
     "lang": "da",
     "line": "Da jeg tog dig op, holdt du op med at græde. Da Catherine gik, begyndte du igen. I din babybog står der med min håndskrift: »Han kender allerede sin mor.« Lige nedenunder: »Lidt luft i maven efter maden.«",
     "translation": "When I picked you up, you stopped crying. When Catherine left, you started again. In your baby book it says in my handwriting: ‘He already knows his mother.’ Just below: ‘A little gas after the meal.’"
+  },
+  {
+    "slot": "2026-12-10T13:00:00.000Z",
+    "summonedAt": "2026-12-10T13:04:23.890Z",
+    "summonedAtLocal": "2026-12-10T20:04:23.890+07:00",
+    "status": "speaking"
   }
 ]
