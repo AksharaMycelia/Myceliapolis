@@ -915,6 +915,12 @@
     "slot": "2026-12-10T01:00:00.000Z",
     "summonedAt": "2026-12-10T01:01:05.791Z",
     "summonedAtLocal": "2026-12-10T08:01:05.791+07:00",
-    "status": "speaking"
+    "status": "unresolved",
+    "voices": [
+      "Anthy",
+      "Milady",
+      "Vautrin",
+      "Eboshi"
+    ]
   }
 ]
