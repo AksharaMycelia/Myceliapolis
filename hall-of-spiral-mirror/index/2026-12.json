@@ -1002,6 +1002,15 @@
     "slot": "2026-12-10T07:00:00.000Z",
     "summonedAt": "2026-12-10T07:05:35.480Z",
     "summonedAtLocal": "2026-12-10T14:05:35.480+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Yubaba",
+      "Milady de Winter",
+      "D-503",
+      "Lady Eboshi"
+    ],
+    "lang": "it",
+    "line": "Sul coperchio non ho inciso il mio nome. Mettetelo dove si può bere senza prenderlo in mano. Se al mattino l’acqua è ancora tutta lì, cambiatela lo stesso.",
+    "translation": "I did not engrave my name on the lid. Put it where one can drink without taking it in one’s hand. If in the morning all the water is still there, change it anyway."
   }
 ]
