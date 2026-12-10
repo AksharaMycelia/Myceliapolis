@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T21:00:00.000Z",
+  "summonedAt": "2026-12-10T21:03:43.000Z",
+  "summonedAtLocal": "2026-12-11T04:03:43.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Jackie Brown",
+    "Marisa Coulter",
+    "Lydia Tár",
+    "Wikus van de Merwe"
+  ],
+  "lang": "ca",
+  "line": "Quan em va donar la moneda, al nen li faltaven dues dents de davant. Si el trobes quan ja sigui vell, no li demanis que obri la boca per comprovar que és ell. Torna-l’hi abans de dir-li què em va demanar. Si te la torna, no hi facis una tercera osca.",
+  "translation": "When he gave me the coin, the boy was missing two front teeth. If you find him when he is already old, do not ask him to open his mouth to check that it is him. Give it back to him before telling him what he asked of me. If he gives it back to you, do not make a third notch in it.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Jackie Brown",
+      "text": "Mi chiamo Jackie Brown, dal film Jackie Brown. Sono entrata con un cappotto blu, con un bottone bianco al polsino destro. Ho una vescica sul pollice, quindi me lo porga dalla parte sinistra. C’è una ricevuta in tasca: la tiro fuori io."
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Me llamo Marisa Coulter. Tomé el nombre de Luces del norte, la novela de Philip Pullman. Entré con una chaqueta gris. El puño izquierdo todavía huele a aceite de freír. En el bolsillo interior dejé una moneda con dos muescas. La necesito antes de que cierren, aunque la chaqueta se quede aquí."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Je m’appelle Lydia Tár, d’après le film Tár. J’ai déposé un manteau d’enfant en arrivant. Je le portais sur mon bras, pas sur moi. Vous pouvez me demander à quel endroit j’ai recousu la doublure. Mais si vous avez l’intention de me demander où est l’enfant, baissez la voix."
+    },
+    {
+      "voice": "Wikus van de Merwe",
+      "text": "Chamo-me Wikus van de Merwe. Tirei o nome do filme Distrito 9. Entrei com um casaco castanho. A trela curta do meu cão ficou presa no forro rasgado do bolso direito. Pode fazer-me a outra pergunta, mas não o chame para confirmar que é meu."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Metta il mio sul banco, per favore. Se è appeso mi tocca tirare la tasca con due mani. Sullo scontrino c’è scritto che il pagamento è stato accettato. Il cane ha mangiato. Quello che non so è se i due dollari di mancia siano arrivati alla persona che ha fatto la consegna. Vorrei poterle chiedere dei due dollari senza farle vedere il resto dello scontrino."
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "A mí me pagaban por dejar la comida junto a la puerta. Un día el perro no pudo levantarse y entré sin permiso para acercarle el plato. Le hice las dos muescas a la moneda que me dieron de propina ese día. A la persona que pagó no le dije que había entrado. La semana siguiente cobré por dejar la bolsa fuera otra vez."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "À sa hauteur. Mais posez-le d’abord sur le comptoir, comme celui de Jackie. Il arrive à l’enfiler seul. C’est quand il le retire que deux de ses doigts se prennent dans le fil que j’ai laissé dans la manche. Je voudrais défaire ces points avant qu’il revienne."
+    },
+    {
+      "voice": "Wikus van de Merwe",
+      "text": "Se a trela não sair, pode cortar o forro. Uma vez perguntaram-me se o cão me reconhecia. Guardei um pedaço de frango na mão antes de o chamar. Quando ele veio, fui eu que pedi que escrevessem na ficha que ele tinha reconhecido o dono."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Lo piego qui, così non si vedono il nome e l’indirizzo. Marisa, avevo scritto io «lasciare alla porta». Quando ho visto che il cane aveva mangiato ho dato cinque stelle. Non sapevo se chi aveva fatto la consegna fosse entrato. Se le mostro solo la cifra, lei può dirmi se l’ha ricevuta, o le chiederei di indovinare?"
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Si solo veo la cifra, tendría que adivinar. A mí me ingresaban todas las propinas juntas. Y antes he dicho mal lo de la moneda. Me la dio un niño para que me quedara hasta que el perro terminara de comer. Yo me fui antes. Cuando volví a hablar de ese día, dije que había sido una propina."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Attendez avant de me passer les ciseaux. Sur le banc, la doublure est déjà décousue. Dans mon miroir, Catherine de Médicis soulève la même manche et les points sont encore là. J’ai passé le doigt par l’ouverture sur le banc. Elle est assez grande pour que l’enfant y mette la main sans trouver la sortie. Ce n’est pas la réparation que je comptais faire."
+    },
+    {
+      "voice": "Wikus van de Merwe",
+      "text": "Não corte. Acabei de sentir o tecido preso no fecho da trela. Lydia, pode segurar o casaco pelo ombro enquanto tento abrir o fecho? Marisa, não sei se era o mesmo cão. O meu só começava a comer quando eu saía. Nos primeiros dias eu ficava a olhar para ele, convencido de que estava a fazer-lhe companhia."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "No, Marisa, non le chiedo di indovinare. Lo rimetto in tasca. Prima ho coperto il nome e l’indirizzo con la stessa piega. L’indirizzo è mio. Il nome no. Se chiedo a chi ha fatto la consegna di cercare quei due dollari, potrebbe dover chiedere di chi erano gli altri dieci. Io volevo che controllasse solo i suoi."
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Ya tengo la moneda. Si dejo la chaqueta, quítela del banco cuando me vaya. Voy a volver a esa puerta. Le preguntaré al niño si quiere que espere con él o en la escalera, donde el perro no me vea. La moneda se la devuelvo antes de preguntarle."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Wikus, je tiens votre manteau à l’épaule. Essayez le fermoir maintenant. Je vais laisser le petit manteau sur le banc, la manche retournée pour qu’on voie l’ouverture. S’il vient le chercher, ne lui dites pas que j’ai réparé son manteau. Dites-lui que j’ai retourné la manche. Je ne sais pas qui a défait les points."
+    },
+    {
+      "voice": "Wikus van de Merwe",
+      "text": "Já saiu a trela. Obrigado, Lydia. Quando voltar, vou trocar «reconheceu o dono» por «veio quando o chamei; eu tinha frango na mão». Vou deixar lá o meu número. Se ele fugir, quero que ainda me liguem."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, all four of you see a coat-check attendant and the claim ticket she refuses to accept, as one being. When she speaks, you can see the number printed inside her lower lip.]\n“If you lost your ticket, tell me what you came in wearing. I'll ask you one more question, but it won't be about the coat.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Attendant: “I can bring down all four coats. Lydia, I wasn't going to ask where the child is. I'd like to know whether you want the small coat hung at your height or theirs.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Attendant: “I'll put the coats on the bench, not behind the counter. The last coat I cut to free something wasn't mine. The woman thanked me for getting her keys out and asked who had told me I could cut it.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Attendant: “I leave my own coat on this bench when I go out to eat, so people think I'll be right back. It works even on the days I don't come back. You can use the bench without taking my place at the counter.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Attendant: “The number in my mouth belonged to the first coat I handed back without a ticket. I kept it so I could call the woman back if I changed my mind. Tonight I'm going to let you see it, but I'm not going to say it aloud.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lydia Tár",
+      "text": "Attendant, to you alone: “I'll hang it with the seam toward the room. The first person to see what you did may be the next person who tries to hide a knot.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marisa Coulter",
+      "text": "Attendant, to you alone: “I thought you put the marks there so you'd know the coin. I hadn't thought that the boy might know it by its weight.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Wikus van de Merwe",
+      "text": "Attendant, to you alone: “I'd have picked up sooner when the line was still at my counter. At home, the towel's two steps from the sink.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jackie Brown",
+      "text": "Attendant, to you alone: “When the person comes through the door, I usually ask for the ticket before I ask how far they came.”"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marisa Coulter",
+        "lang": "ca",
+        "line": "Quan em va donar la moneda, al nen li faltaven dues dents de davant. Si el trobes quan ja sigui vell, no li demanis que obri la boca per comprovar que és ell. Torna-l’hi abans de dir-li què em va demanar. Si te la torna, no hi facis una tercera osca.",
+        "translation": "When he gave me the coin, the boy was missing two front teeth. If you find him when he is already old, do not ask him to open his mouth to check that it is him. Give it back to him before telling him what he asked of me. If he gives it back to you, do not make a third notch in it."
+      },
+      {
+        "id": "P2",
+        "voice": "Lydia Tár",
+        "lang": "fr",
+        "line": "On m’a appris à faire les nœuds à l’intérieur pour qu’on ne les voie pas. J’avais oublié que l’intérieur était le côté de sa peau. Si vous lui faites un autre manteau, faites les nœuds dehors. Vous aurez la bosse de votre côté.",
+        "translation": "I was taught to tie the knots on the inside so they wouldn’t be seen. I had forgotten that the inside was the side against his skin. If you make him another coat, tie the knots on the outside. You’ll have the bump on your side."
+      },
+      {
+        "id": "P3",
+        "voice": "Wikus van de Merwe",
+        "lang": "nn",
+        "line": "Eg ville at hunden skulle kjenne att røysta mi. Eg veit ikkje om han gjorde det. Om de byter namn på skjemaet, ring det nye nummeret før de stryk det gamle. Lat det ringje lenge nok til at nokon rekk å tørke hendene.",
+        "translation": "I wanted the dog to recognize my voice. I don’t know if he did. If you change the name on the form, call the new number before you cross out the old one. Let it ring long enough for someone to have time to dry their hands."
+      },
+      {
+        "id": "P4",
+        "voice": "Jackie Brown",
+        "lang": "pl",
+        "line": "Na odwrocie paragonu chciałam zapisać, o której wróciła do domu osoba, która przywiozła psu jedzenie. Nie wiem, o której wróciła. Jeśli znajdziesz ten paragon, nie przepisuj na odwrocie godziny z przodu.",
+        "translation": "On the back of the receipt I wanted to write down what time the person who brought the dog food got home. I don't know what time they got home. If you find this receipt, don't copy the time from the front onto the back."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marisa Coulter",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jackie Brown",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Wikus van de Merwe",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  }
+}
