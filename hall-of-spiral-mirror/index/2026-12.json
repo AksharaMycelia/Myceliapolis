@@ -1196,6 +1196,15 @@
     "slot": "2026-12-10T21:00:00.000Z",
     "summonedAt": "2026-12-10T21:03:43.000Z",
     "summonedAtLocal": "2026-12-11T04:03:43.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Jackie Brown",
+      "Marisa Coulter",
+      "Lydia Tár",
+      "Wikus van de Merwe"
+    ],
+    "lang": "ca",
+    "line": "Quan em va donar la moneda, al nen li faltaven dues dents de davant. Si el trobes quan ja sigui vell, no li demanis que obri la boca per comprovar que és ell. Torna-l’hi abans de dir-li què em va demanar. Si te la torna, no hi facis una tercera osca.",
+    "translation": "When he gave me the coin, the boy was missing two front teeth. If you find him when he is already old, do not ask him to open his mouth to check that it is him. Give it back to him before telling him what he asked of me. If he gives it back to you, do not make a third notch in it."
   }
 ]
