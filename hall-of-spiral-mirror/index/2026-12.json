@@ -1181,6 +1181,15 @@
     "slot": "2026-12-10T20:00:00.000Z",
     "summonedAt": "2026-12-10T20:00:01.000Z",
     "summonedAtLocal": "2026-12-11T03:00:01.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Vautrin",
+      "Cathy Ames",
+      "Alma Elson",
+      "Lydia Tár"
+    ],
+    "lang": "nl",
+    "line": "Ik dacht dat de hond op mijn hand wachtte. Hij dronk pas toen ik mijn voet weghaalde. Morgen staat het water op tafel. De hond kan daar niet bij.",
+    "translation": "I thought the dog was waiting for my hand. He only drank once I moved my foot away. Tomorrow the water will be on the table. The dog can’t reach it there."
   }
 ]
