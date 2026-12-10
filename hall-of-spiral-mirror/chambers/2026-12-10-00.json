@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-10T00:00:00.000Z",
+  "summonedAt": "2026-12-10T00:01:37.684Z",
+  "summonedAtLocal": "2026-12-10T07:01:37.684+07:00",
+  "status": "complete",
+  "voices": [
+    "Javert",
+    "Breq",
+    "Sethe",
+    "Ripley"
+  ],
+  "lang": "la",
+  "line": "In sinu meo mica est.\nPanem canis abstulit et marmor bis rasit.\nUbi rasit, unam tollite tabulam.\nTerram, si qua subest, ne verratis.",
+  "translation": "There is a crumb in the fold of my garment.\nThe dog took the bread away and scraped the marble twice.\nWhere he scraped, lift one slab.\nIf there is any earth underneath, do not sweep it.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Javert",
+      "text": "Depuis que le chien a commencé à gratter, ma dent du fond bat par à-coups. Dans la glace, Catherine de Médicis me tend son tablier, comme si j’allais y cracher. Je garde la bouche fermée et je cherche le trou de la serrure avec mon ongle."
+    },
+    {
+      "voice": "Breq",
+      "text": "Aspetta. Metto il pollice sotto il tuo, sulla toppa: senti l’odore d’olio? Ieri l’ho lavato finché la pelle ha fatto male. Nel mio specchio Hello Kitty Mahakali legge il mio scontrino dal lato bianco. Non voglio che tu apra ancora. Togli l’unghia e vediamo se gratta lo stesso."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Sethe",
+      "text": "Dejad los pulgares donde están. En mi espejo la puerta no tiene cerradura: abajo hay una rendija con un pelo blanco prendido. Saco de mi manga un mendrugo. Todavía está tibio. Me llevo una miga a la lengua y, como siempre, no me sabe a nada. Si el perro se acerca, no le pongáis el pan en la boca. Quiero ver si lo coge él."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Tira a unha, Javert. Desde que começou a raspar, sinto cada golpe entre dois dedos do pé, embora o meu pé nem toque na porta. Tiro de debaixo da língua a minha moeda lisa e seguro-a de canto na fenda, longe do pão. Quero vê-la voltar com uma marca que não fui eu que fiz."
+    },
+    {
+      "voice": "Javert",
+      "text": "Je retire l’ongle, Breq. Ça gratte encore, un seul coup. L’odeur d’huile me monte derrière la dent. Ripley, ne lâche pas ta pièce : la dernière fois qu’on a payé de l’autre côté, on nous a rendu la monnaie sans ouvrir. Je m’allonge près du pain de Sethe. Dans ma glace, la serrure descend avec moi."
+    },
+    {
+      "voice": "Breq",
+      "text": "La mia toppa resta dov’è. Mi stacco dal legno e lo scontrino mi si stacca dal palmo a strappi; nella mia lastra lei lo tiene ancora intero. Javert, non chiamarlo. Faccio passare l’angolo unto della carta sotto la porta, col bianco in su. Ripley, tieni stretta la moneta: se dall’altra parte vogliono riprendersi qualcosa, che comincino da una cosa che si può strappare."
+    },
+    {
+      "voice": "Sethe",
+      "text": "Por mi rendija no asoma el papel. Se mueve el pelo blanco: se inclina hacia mí y se endereza, como si alguien respirara a ras del suelo. Javert, échate un poco a un lado. Pongo el mendrugo a un palmo de la puerta y retiro las manos. Si viene, que le quede sitio para darse la vuelta con el pan o sin él."
+    },
+    {
+      "voice": "Ripley",
+      "text": "O canto do papel apareceu no meu lado, Breq. A moeda virou na minha mão, mas fui eu: mexi os dedos do pé e a madeira mexeu com eles. Tiro o sapato. Há um fio do meu calcanhar preso na soleira. Seguro-o frouxo. Sethe, o teu pelo ainda se mexe quando eu fico quieto?"
+    },
+    {
+      "voice": "Javert",
+      "text": "Je me décale, Sethe. Dans ma glace, la serrure me suit sur le côté, jusque dans la pierre. Catherine de Médicis s’accroupit et étend son tablier sous mon menton. Je déloge avec la langue la douzième pièce que je gardais derrière la dent. Elle lève les mains pour la prendre, mais j’introduis la pièce de biais dans la serrure. Le pêne se rétracte sans que le battant bouge."
+    },
+    {
+      "voice": "Breq",
+      "text": "Non spingere, Javert. Dalla mia parte non è scattato niente, ma da quando hai infilato la moneta il foglio non tira più. Lo strappo all’altezza del totale. Il pezzo bianco resta sotto la porta; quello col prezzo mi si attacca al pollice. Se il bianco torna, non voglio che nessuno lo chiami resto."
+    },
+    {
+      "voice": "Sethe",
+      "text": "No, Ripley. Cuando paras, el pelo se queda quieto. Pero en el espejo veo un hocico negro detrás de mi rodilla, con harina pegada a un solo lado de la nariz. El mendrugo sigue entero. No me voy a volver. Si viene por el pan, puede rodearme sin que yo lo toque."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Levanto o calcanhar até o fio se soltar da madeira. Fica preso ao meu pé, com uma lasca de verniz na ponta. Pouso a moeda no canto branco do papel, deste lado, longe do pão. Breq, se o papel deslizar, deixa-o ir. Desta vez consigo mexer os dedos sem que a porta mexa."
+    },
+    {
+      "voice": "Javert",
+      "text": "Je ne pousse pas, Breq. Le battant vient contre ma cheville, et un petit chien aux pattes mouillées se faufile entre le bois et moi. Je le vois boire l’eau au creux du socle. Il a une oreille retournée; je ne la lui remets pas. Quand il s’arrête pour avaler, ma dent continue de battre. Je laisse la pièce dans la pierre."
+    },
+    {
+      "voice": "Breq",
+      "text": "Io non lo vedo bere. Vedo una zampa bagnata sul bianco. La carta scivola, la moneta di Ripley cade di piatto e la zampa si ritira. Nell’angolo del foglio restano due forellini e un pelo nero. Non stacco il pelo. Mi pulisco il pollice sul pezzo col prezzo, perché l’odore d’olio non passi anche a questo."
+    },
+    {
+      "voice": "Sethe",
+      "text": "Pasa entre mis piernas y coge el mendrugo por la punta. No se lo come. Lo deja junto al pedestal y rasca el mármol dos veces, como si debajo hubiera tierra. Una miga me cae en la falda. No me la llevo a la boca. Me levanto despacio: si busca otro sitio para enterrarlo, no quiero que tenga que pasar otra vez por debajo de mí."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Pego na moeda pela borda. Na face que caiu contra o chão há um arco de água; a de cima está seca. Volto a calçar o sapato com o fio do lado de fora. A moeda não volta para debaixo da língua. Fico com a mão aberta até secar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Αφήστε το ψωμί εκεί· πρώτα βγάλτε το πόδι σας από την απάντηση."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Αν το ψωμί μείνει ανέγγιχτο, μη βιαστείτε να πείτε πως δεν ήρθε κανείς."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Πήρε το ψωμί αλλά έσκαψε στο μάρμαρο· ποιος του είπε ότι αυτό είναι το πάτωμα;"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sethe",
+      "text": "Κράτησε το ψίχουλο στη φούστα σου· δεν χρειάζεται να το θάψεις για λογαριασμό του."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Javert",
+      "text": "Ρίξε χώμα για τον σκύλο, όχι για να σκεπάσεις το νόμισμα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ripley",
+      "text": "Άνοιξες την παλάμη κι έμαθες πόσο λίγο διαρκεί ένα γράμμα που γράφτηκε με νερό."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Breq",
+      "text": "Μην ξηλώσεις όλη τη φόδρα· φτάνει να βρει η τρίχα λίγο αέρα."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ripley",
+        "lang": "la",
+        "line": "Nummum meum in palma aperta fer.\nIn una tantum facie aqua fuit.\nQuod aqua scripsit, ferro ne restituas.\nCanis, si redierit, bibat.",
+        "translation": "Carry my coin in an open palm.\nThere was water on only one face.\nDo not restore with iron what water wrote.\nIf the dog comes back, let it drink."
+      },
+      {
+        "id": "P2",
+        "voice": "Javert",
+        "lang": "fr",
+        "line": "Pour ceux qui viendront après moi : n’arrachez pas la douzième pièce à la pierre.\nVersez une poignée de terre à côté du socle, à l’endroit que le chien a gratté.\nNe l’aplanissez pas.\nIl n’a pas encore choisi où mettre son pain.",
+        "translation": "For those who will come after me: do not wrench the twelfth coin out of the stone.\nPour a handful of earth beside the pedestal, on the spot where the dog scratched.\nDo not flatten it.\nHe has not yet chosen where to put his bread."
+      },
+      {
+        "id": "P3",
+        "voice": "Breq",
+        "lang": "it",
+        "line": "Non cercare il conto nelle mie tasche.\nHo cucito il pezzo bianco nella fodera, col pelo verso la pelle.\nSe prude, non grattare.\nScuci.",
+        "translation": "Don't look for the bill in my pockets.\nI sewed the white piece into the lining, with the hair facing the skin.\nIf it itches, don't scratch.\nUnpick the stitches."
+      },
+      {
+        "id": "P4",
+        "voice": "Sethe",
+        "lang": "la",
+        "line": "In sinu meo mica est.\nPanem canis abstulit et marmor bis rasit.\nUbi rasit, unam tollite tabulam.\nTerram, si qua subest, ne verratis.",
+        "translation": "There is a crumb in the fold of my garment.\nThe dog took the bread away and scraped the marble twice.\nWhere he scraped, lift one slab.\nIf there is any earth underneath, do not sweep it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sethe",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Javert",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ripley",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Breq",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sethe",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Javert",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ripley",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Breq",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  }
+}
