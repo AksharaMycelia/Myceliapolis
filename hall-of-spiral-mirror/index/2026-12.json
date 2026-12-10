@@ -1146,5 +1146,11 @@
     "summonedAtLocal": null,
     "status": "unresolved",
     "voices": []
+  },
+  {
+    "slot": "2026-12-10T18:00:00.000Z",
+    "summonedAt": "2026-12-10T18:01:02.000Z",
+    "summonedAtLocal": "2026-12-11T01:01:02.000+07:00",
+    "status": "speaking"
   }
 ]
