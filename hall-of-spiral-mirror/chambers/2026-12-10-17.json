@@ -1,0 +1,13 @@
+{
+  "slot": "2026-12-10T17:00:00.000Z",
+  "summonedAt": null,
+  "summonedAtLocal": null,
+  "status": "unresolved",
+  "voices": [],
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [],
+  "sceneEvents": [],
+  "reason": "publishing_access_unavailable_before_summons"
+}
