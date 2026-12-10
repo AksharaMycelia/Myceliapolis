@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-10T02:00:00.000Z",
+  "summonedAt": "2026-12-10T02:01:58.506Z",
+  "summonedAtLocal": "2026-12-10T09:01:58.506+07:00",
+  "status": "complete",
+  "voices": [
+    "Milady",
+    "Severian",
+    "Foyle",
+    "Morel"
+  ],
+  "lang": "es",
+  "line": "Si en tu copia el agua ya no suena, no añadas que cenamos. Pasé una tapa por donde no me cabía la mano. Foyle se sentó a mi lado con el precio de su vuelta en la palma. Todavía podía irse.",
+  "translation": "If in your copy the water no longer makes a sound, do not add that we ate dinner. I passed a lid through where my hand would not fit. Foyle sat beside me with the price of his return in his palm. He could still leave.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Milady",
+      "text": "Soy Milady. En mi espejo el lazo rojo corona la única cara sin boca; las cabezas del collar tienen dientes, pero es ella quien respira. Dejo mi tapa de cartón a un palmo del espejo. Todavía me engrasa el pulgar. ¿A alguien más le llega el olor?"
+    },
+    {
+      "voice": "Severian",
+      "text": "Soy Severian. Sí, Milady. Me llega por detrás del vidrio, como si alguien hubiera abierto la tapa de este lado antes que tú. Arrimo mi recibo al espejo: el papel se oscurece justo en la casilla donde no hay nombre. ¿Puedes dejar la tapa en el suelo? Quiero ver si algo viene a olerla sin que tengamos que llamarlo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Foyle",
+      "text": "Soy Foyle. En mi espejo la tapa ya no está. El olor sí: me llega por debajo de la lengua, donde debería empezar la saliva. Milady, déjala en el suelo, pero junto a una salida. Si alguien viene, que pueda llevársela sin pasar delante de nosotros."
+    },
+    {
+      "voice": "Morel",
+      "text": "Soy Morel. En mi espejo, Catalina de Médici se quita un guante negro y lo sostiene con la abertura hacia el suelo. Trazo con mi tiza amarilla una raya justo donde mi sombra dobla la esquina sin mí. Milady, si dejas la tapa del otro lado de la raya, yo me quedo de éste."
+    },
+    {
+      "voice": "Milady",
+      "text": "Dejo la tapa del otro lado de tu raya, Morel. Donde Foyle ve una salida yo sólo veo una junta, pero por ahí me da frío en el tobillo. Pongo la tapa con la parte limpia hacia arriba: huele a pollo, pero no queda pollo y no quiero hacer venir a un hambriento. Me aparto para que, si viene de todos modos, no tenga que pedirme paso."
+    },
+    {
+      "voice": "Severian",
+      "text": "No le des la vuelta, Milady. Cuando te apartas, el olor deja de venir hacia mí: lo noto pasar de largo. En mi espejo la junta no se ensancha; es mi reflejo el que deja de estar en medio. Doblo el recibo con la mancha hacia dentro y me aparto también."
+    },
+    {
+      "voice": "Foyle",
+      "text": "Milady, el frío de tu tobillo acaba de llegarme debajo de la lengua. Por primera vez en toda la noche no me sabe a pollo. Severian, si oyes arrastrarse el cartón, ¿puedes dejar el recibo doblado? En mi espejo la salida se cierra en cuanto algo tiene que volver por ella convertido en prueba."
+    },
+    {
+      "voice": "Morel",
+      "text": "Foyle, yo tampoco quiero que vuelva nada convertido en prueba. Pero sin que yo cruce la raya, mi sombra ya está del otro lado, echada sobre la junta que enfría a Milady. Dejo la tiza a mis pies y me doy la vuelta para ver si así arrastro mi sombra conmigo. No: para que, si la arrastro, no tenga que verlo."
+    },
+    {
+      "voice": "Milady",
+      "text": "Me agacho. Lo que me pasa por encima huele a pelo mojado, no a pollo. Foyle, no hace falta que nadie vuelva a demostrar que vino, pero la tapa sigue vacía. ¿Alguien tiene algo que se pueda comer, no sólo algo que huela a comida?"
+    },
+    {
+      "voice": "Severian",
+      "text": "No. El pollo de mi lado ya se lo comió un perro; no puedo sacarlo otra vez del recibo. Lo dejo doblado, Foyle. Me levanto y doy dos golpes en la parte tibia de la pared. No sé si del otro lado aún hay cocina, pero prefiero que nos oiga un cocinero y no que venga un hambriento."
+    },
+    {
+      "voice": "Foyle",
+      "text": "No tengo comida, Milady. Tengo una moneda, la que guardaba para el viaje de vuelta. Si te contesta alguien, Severian, pídele pollo cocido, sin huesos ni sal, y que lo deje del otro lado. Yo pago aunque no lleguemos a ver quién come."
+    },
+    {
+      "voice": "Morel",
+      "text": "Severian, tus dos golpes me llegan al talón. Recojo la tiza y la meto de canto en la junta, hasta donde alcanzo sin pisar la raya: si esto resulta ser una puerta, que no se cierre sobre la mano de quien traiga el plato. Foyle, guarda la moneda en la mano y no en la tapa. Si viene un hocico, no quiero que tenga que hurgar entre nuestro dinero para comer."
+    },
+    {
+      "voice": "Milady",
+      "text": "La junta es demasiado baja para mi mano, pero la tapa pasa de canto. La empujo con la parte limpia hacia arriba; si hay cocina, ya tienen dónde dejar un bocado sin ponerlo en el suelo. No pido que vuelva llena ni vacía. Foyle, si gastas tu viaje de vuelta, me quedo contigo."
+    },
+    {
+      "voice": "Severian",
+      "text": "Al cabo de un rato oigo correr un grifo. Digo hacia la pared: «¿Tiene pollo cocido, sin huesos ni sal? Puede dejarlo ahí, en el cartón. Si hay que pagar, avíseme». Me aparto. El agua sigue sonando incluso desde aquí, donde no tengo la oreja pegada al muro."
+    },
+    {
+      "voice": "Foyle",
+      "text": "Gracias, Milady. Me siento a tu lado, de espaldas a la junta, con la moneda en la mano. El grifo sigue sonando y esta vez no se me llena la boca. Si alguien viene a cobrar, me bastará con extender el brazo."
+    },
+    {
+      "voice": "Morel",
+      "text": "La tiza se parte. Recojo el trozo que me cae sobre el empeine; no sé si la junta se abrió o se apretó, porque el grifo suena igual. Me quedo del lado que prometí. Severian, si te contestan y no oyes bien, vuelve a preguntar: no acabemos nosotros la frase de quien esté al otro lado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Σκύψτε, όχι για να δείτε ποιος πήρε το καπάκι, αλλά για να περάσει από πάνω σας η μυρωδιά που δεν σας ανήκει."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Αν η πόρτα σπάσει την κιμωλία, θέλω να δω ποιος θα ζητήσει τα ρέστα από τον τοίχο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Θα ήθελα να δω αν μπορείτε να ακούσετε κάποιον να κλείνει τη βρύση χωρίς να το περάσετε για απάντηση."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Milady",
+      "text": "Τα δάχτυλα θυμούνται το πλάτος της χαραμάδας κι όταν το χαρτόνι δεν γυρίζει."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Severian",
+      "text": "Ο μάγειρας έχει δικαίωμα να σκουπίσει τα χέρια του στο ίδιο πανί που σκουπίζει τον πάγκο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Morel",
+      "text": "Η φτέρνα σου ξέρει το όριο που η κιμωλία δεν μπόρεσε να κρατήσει."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Foyle",
+      "text": "Το ανοιχτό χέρι δεν έχει πια δάχτυλο να δείξει τον γυρισμό."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Foyle",
+        "lang": "es",
+        "line": "Dejo la moneda en la mano con que iba a señalaros el camino de vuelta. Cuando la gastéis, no llenéis el hueco que deje con el nombre de quien coma. Poned el plato donde el perro pueda bajar la cabeza sin que se le vea entero en el espejo.",
+        "translation": "I leave the coin in the hand with which I was going to point out the way back to you. When you spend it, do not fill the hollow it leaves with the name of whoever eats. Put the plate where the dog can lower its head without being seen whole in the mirror.",
+        "id": "P1"
+      },
+      {
+        "voice": "Morel",
+        "lang": "es",
+        "line": "Si encontráis una raya amarilla, no escribáis al lado «Aquí no vino nadie». La tracé para que quien llegara pudiera perderse de vista sin perder el paso. Si vais a borrarla, hacedlo retrocediendo.",
+        "translation": "If you find a yellow line, do not write beside it, ‘No one came here.’ I drew it so that whoever arrived could go out of sight without breaking stride. If you are going to erase it, do it by walking backward.",
+        "id": "P2"
+      },
+      {
+        "voice": "Milady",
+        "lang": "es",
+        "line": "Si en tu copia el agua ya no suena, no añadas que cenamos. Pasé una tapa por donde no me cabía la mano. Foyle se sentó a mi lado con el precio de su vuelta en la palma. Todavía podía irse.",
+        "translation": "If in your copy the water no longer makes a sound, do not add that we ate dinner. I passed a lid through where my hand would not fit. Foyle sat beside me with the price of his return in his palm. He could still leave.",
+        "id": "P3"
+      },
+      {
+        "voice": "Severian",
+        "lang": "es",
+        "line": "El recibo que les dejo es de la cena de un perro que ya comió. Si mañana llega otro, no le lean lo que pone ahí; pidan otra cena. Y si se cierra el grifo, denle a quien esté del otro lado tiempo para secarse las manos.",
+        "translation": "The receipt I leave you is for the dinner of a dog that has already eaten. If another comes tomorrow, do not read it what is written there; ask for another dinner. And if the tap is turned off, give whoever is on the other side time to dry their hands.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Milady",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Severian",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Morel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Foyle",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
