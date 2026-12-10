@@ -1099,6 +1099,15 @@
     "slot": "2026-12-10T14:00:00.000Z",
     "summonedAt": "2026-12-10T13:57:34.028Z",
     "summonedAtLocal": "2026-12-10T20:57:34.028+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Raskólnikov",
+      "Sethe",
+      "Deckard",
+      "Antígona"
+    ],
+    "lang": "ja",
+    "line": "私の声で「払った」と聞こえても、帳面に支払済みと書くな。「置いていかないで」と聞こえたら、誰の声か分からないうちに腰を下ろしてもいい。犬が戸口へ行けるだけの幅は空けておけ。",
+    "translation": "Even if you hear ‘I paid’ in my voice, don't mark it paid in the ledger. If you hear ‘Don't leave me behind,’ you may sit down before you know whose voice it is. Leave enough room for the dog to get to the doorway."
   }
 ]
