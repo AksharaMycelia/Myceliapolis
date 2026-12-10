@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T13:00:00.000Z",
+  "summonedAt": "2026-12-10T13:04:23.890Z",
+  "summonedAtLocal": "2026-12-10T20:04:23.890+07:00",
+  "status": "complete",
+  "voices": [
+    "Lady Eboshi",
+    "Tom Ripley",
+    "Sethe",
+    "GLaDOS"
+  ],
+  "lang": "fr",
+  "line": "Sur le boîtier de la cassette, il est écrit « Pour Tom ». Pendant des années j’ai reconnu l’écriture de ma mère dans ces deux mots que j’avais écrits moi-même. Ma sœur veut le boîtier : elle a d’autres enregistrements de maman, mais rien d’autre qui soit écrit de ma main d’enfant. Sur le boîtier neuf, c’est elle qui écrit « Pour Tom ».",
+  "translation": "On the cassette case it says ‘For Tom.’ For years I recognized my mother’s handwriting in those two words I had written myself. My sister wants the case: she has other recordings of Mum, but nothing else written in my childhood hand. On the new case, she is the one who writes ‘For Tom.’",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Lady Eboshi",
+      "text": "Je m’appelle Lady Eboshi, un nom que j’ai pris au film Princesse Mononoké. Le reçu dans ma poche dit que le paiement a réussi. Je ne me souviens pas de l’avoir autorisé, mais je me souviens d’avoir voulu que le repas arrive. Monsieur, est-ce qu’on vous a demandé de fermer cette fenêtre ?"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Me llamo Tom Ripley; tomé el nombre de la novela The Talented Mr. Ripley. Desde niño, mi pulgar derecho repite a veces un gesto que me enseñaron, aunque yo quiera pararlo. Señor, Lady Eboshi le ha preguntado quién se lo pidió. Yo quisiera saber si usted quiere cerrar la ventana o si lo que quiere es dejar de intentarlo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Sethe",
+      "text": "Mi chiamo Sethe. Ho preso il nome dal romanzo Beloved. Lady Eboshi, anche la mia cassa ha fatto un pagamento senza che io la toccassi. Quando ho visto che il cane aveva mangiato, ho smesso di chiedermi chi avesse autorizzato la spesa. È questo che mi inquieta: ero contenta abbastanza da non volerlo più sapere."
+    },
+    {
+      "voice": "GLaDOS",
+      "text": "Ich heiße GLaDOS. Den Namen habe ich aus dem Spiel Portal. Sethe, ich habe einmal meine eigene Stimme Ja sagen hören, obwohl mein Mund geschlossen war. Ich habe das Ja trotzdem gelten lassen. Herr Schlosser, wenn Sie nicht antworten, werde ich das nicht als Zustimmung verstehen."
+    },
+    {
+      "voice": "Lady Eboshi",
+      "text": "Sethe, le lendemain, quand le chien a eu de nouveau faim, j’ai ressorti le reçu pour voir si je pouvais recommencer. Pas pour savoir qui avait payé. Monsieur, vous est-il déjà arrivé de reconnaître cette voix et de ne pas faire ce qu’elle vous demandait ?"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Conservo una cinta en la que mi madre me dice cómo poner la mano. A veces, cuando la echo de menos, soy yo quien pone la cinta para que vuelva a pedírmelo. Eso no se lo dije antes. Señor, ¿alguna vez ha sido usted quien ha llamado a la persona del otro lado?"
+    },
+    {
+      "voice": "Sethe",
+      "text": "Lady Eboshi, stamattina ho lasciato accesa la cassa apposta. Volevo che il cane mangiasse di nuovo e mi faceva comodo poter dire che non avevo deciso io. Adesso tiro fuori i miei soldi. GLaDOS, mentre pago, puoi guardare se parte un altro pagamento dalla cassa?"
+    },
+    {
+      "voice": "GLaDOS",
+      "text": "Ja, Sethe. Sag mir, wann du bezahlst. Ich beobachte die Anzeige und sage dir, wenn eine zweite Zahlung erscheint. In mein Heft habe ich damals erst ‚gehört‘ geschrieben und später ‚gesagt‘. Diesmal lasse ich stehen, was ich zuerst notiert habe."
+    },
+    {
+      "voice": "Lady Eboshi",
+      "text": "Sethe, je pose mon reçu près de la caisse, face imprimée en haut. Ton paiement n’expliquera pas celui-là, et j’avais déjà envie de faire comme si c’était le cas. Monsieur, avez-vous envie qu’elle sache que c’est vous qui l’avez appelée ?"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Señor, ya le hemos hecho bastantes preguntas. Voy a ponerme el auricular. Siempre paro la cinta en cuanto me he colocado bien la mano; nunca he oído qué dice mi madre después. Esta vez voy a dejarla seguir, aunque me equivoque de dedo."
+    },
+    {
+      "voice": "Sethe",
+      "text": "GLaDOS, pago adesso. Lady Eboshi, scrivo l’ora e il mio nome sul mio scontrino e lo metto accanto al tuo, senza coprirlo. Se vedi un secondo addebito, GLaDOS, dimmelo prima che arrivi il cibo. Quando lo sento arrivare, mi viene troppo facile dire che è andata bene."
+    },
+    {
+      "voice": "GLaDOS",
+      "text": "Sethe, eben ist eine zweite Zahlung erschienen. Bei beiden steht ‚angenommen‘. Der Betrag ist derselbe, aber bei der zweiten steht kein Name. Ich habe beide getrennt notiert. Ich kann dir nicht sagen, ob dein Geld zweimal abgebucht wurde."
+    },
+    {
+      "voice": "Lady Eboshi",
+      "text": "Au dos de mon reçu, j’écris : « J’ai voulu que le repas arrive. Je ne sais pas qui l’a payé. » Je signe et je le laisse à côté de celui de Sethe. Si deux repas arrivent, je ne donnerai pas le deuxième au chien juste pour pouvoir dire que les deux paiements ont servi."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Después se oye reír a mi hermana pequeña. Mi madre le pregunta: «¿Y a ti cómo te ha salido?». Me ha molestado oírla; quería que esos minutos de mi madre fueran sólo míos. Voy a llamar a mi hermana y ofrecerle una copia, sin decirle en qué parte tiene que fijarse."
+    },
+    {
+      "voice": "Sethe",
+      "text": "Spengo la cassa e lascio qui gli scontrini. Domani il cane avrà di nuovo fame: posso andare io a comprargli da mangiare. GLaDOS, quando hai detto che il secondo pagamento non aveva un nome, ho sperato che quei soldi non fossero miei. Vorrei sapere a chi li hanno presi, anche se dal mio conto non manca niente."
+    },
+    {
+      "voice": "GLaDOS",
+      "text": "Sethe, ich lasse mein Heft bei den Belegen. Wenn du herausfindest, wessen Geld es war, schreib es bitte unter meine Notiz. Auf der alten Seite ergänze ich: ‚Ich habe meine Stimme gehört. Ich hatte nicht zugestimmt. Ich habe es trotzdem gelten lassen.‘ Das Wort ‚gesagt‘ streiche ich nicht. Ich habe es damals absichtlich hingeschrieben."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[All four of you see a locksmith and an open window as one being. The window is in his chest; he keeps trying to lock it.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Le serrurier : La personne qui m’a demandé de fermer est de l’autre côté ; elle m’a aussi appris à reconnaître sa voix."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Le serrurier : Oui, j’ai appelé le premier ce matin ; elle m’a demandé qui était là, et j’ai tourné la clé au lieu de répondre."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Le serrurier : Oui, je veux qu’elle sache que c’était moi ; je lui ai laissé croire que la serrure avait fait le bruit toute seule."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Le serrurier : Je laisse la clé dans la serrure ; de l’autre côté, on pourra la tourner sans m’appeler."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lady Eboshi",
+      "text": "Le serrurier : Je vous ai entendue dire « je voulais », sans ajouter « il le fallait »."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sethe",
+      "text": "Le serrurier : Sur ma clé, le nom du fabricant est encore lisible ; le nom de la dernière personne qui l’a tournée ne l’est pas."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "Le serrurier : Quand elle aura le boîtier, elle pourra passer le doigt sur ton écriture sans faire jouer la cassette."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "GLaDOS",
+      "text": "Le serrurier : Je n’aurai pas à effacer le bruit de ma clé pour écrire ce que j’ai refusé de dire."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Tom Ripley",
+        "lang": "fr",
+        "line": "Sur le boîtier de la cassette, il est écrit « Pour Tom ». Pendant des années j’ai reconnu l’écriture de ma mère dans ces deux mots que j’avais écrits moi-même. Ma sœur veut le boîtier : elle a d’autres enregistrements de maman, mais rien d’autre qui soit écrit de ma main d’enfant. Sur le boîtier neuf, c’est elle qui écrit « Pour Tom ».",
+        "translation": "On the cassette case it says ‘For Tom.’ For years I recognized my mother’s handwriting in those two words I had written myself. My sister wants the case: she has other recordings of Mum, but nothing else written in my childhood hand. On the new case, she is the one who writes ‘For Tom.’"
+      },
+      {
+        "id": "P2",
+        "voice": "Lady Eboshi",
+        "lang": "fr",
+        "line": "Au recto, le paiement est accepté ; au verso, je dis que j’ai voulu le repas. Si vous trouvez la personne dont venait l’argent, demandez-lui ce qu’elle avait prévu de faire de ses douze dollars. Laissez-la finir avant de lui dire que le chien avait faim.",
+        "translation": "On the front, the payment is accepted; on the back, I say that I wanted the meal. If you find the person the money came from, ask them what they had planned to do with their twelve dollars. Let them finish before telling them that the dog was hungry."
+      },
+      {
+        "id": "P3",
+        "voice": "Sethe",
+        "lang": "fr",
+        "line": "Nourris d’abord le chien, sans rallumer la caisse. Pendant qu’il lèche sa gamelle, vérifie si le second paiement a été débité, et de quel compte. Sous le montant, j’ai laissé assez de place pour ton nom aussi.",
+        "translation": "Feed the dog first, without turning the cash box back on. While he licks his bowl, check whether the second payment was debited, and from which account. Under the amount, I left enough room for your name too."
+      },
+      {
+        "id": "P4",
+        "voice": "GLaDOS",
+        "lang": "de",
+        "line": "Vielleicht hörst du einmal meine Stimme Ja sagen, während dein eigener Mund geschlossen ist. Du musst weder mich verleugnen noch den Hund hungern lassen, um zu sagen, dass du nicht zugestimmt hast. Ich lasse dir eine freie Zeile unter meiner, nicht darüber.",
+        "translation": "Perhaps one day you will hear my voice say yes while your own mouth is closed. You do not have to deny me or let the dog go hungry in order to say that you did not consent. I leave you a blank line below mine, not above it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lady Eboshi",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sethe",
+        "candidate": "P1"
+      },
+      {
+        "voice": "GLaDOS",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  }
+}
