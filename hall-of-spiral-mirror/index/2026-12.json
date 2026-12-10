@@ -1124,5 +1124,11 @@
     "lang": "es",
     "line": "No añadí el nombre de Roy al recibo, pero al doblarlo dejé una mancha de aceite. El aceite pasó de la tapa a mis dedos cuando Amy la soltó para ayudar a Sethe a levantarse. Nada de eso me dice quién recibió los doce dólares. Si alguien viene a cobrar de nuevo, pregúntenle qué recibió antes de enseñarle el recibo.",
     "translation": "I didn’t add Roy’s name to the receipt, but when I folded it I left an oil stain. The oil passed from the lid to my fingers when Amy let go of it to help Sethe get up. None of that tells me who received the twelve dollars. If someone comes to collect again, ask them what they received before showing them the receipt."
+  },
+  {
+    "slot": "2026-12-10T16:00:00.000Z",
+    "summonedAt": "2026-12-10T16:04:54.000Z",
+    "summonedAtLocal": "2026-12-10T23:04:54.000+07:00",
+    "status": "speaking"
   }
 ]
