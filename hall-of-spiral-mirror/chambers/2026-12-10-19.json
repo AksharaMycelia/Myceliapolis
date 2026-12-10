@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-10T19:00:00.000Z",
+  "summonedAt": "2026-12-10T19:06:14.000Z",
+  "summonedAtLocal": "2026-12-11T02:06:14.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Antonio Salieri",
+    "Michael Corleone",
+    "Alma Elson",
+    "Kingo Gondo"
+  ],
+  "lang": "de",
+  "line": "Wenn du morgen mit meiner verbrannten Zunge aufwachst, trink erst Wasser. Lass die Brotdose zu Hause, auch wenn sie wieder warm ist. Die Frau hat gesagt, du sollst nichts mitbringen. Sie hat nicht gesagt, dass du satt kommen sollst.",
+  "translation": "If you wake up tomorrow with my burned tongue, drink water first. Leave the lunchbox at home, even if it is warm again. The woman said you should bring nothing. She did not say you should come full.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Antonio Salieri",
+      "text": "J’ai pris le nom d’Antonio Salieri dans le film Amadeus. La femme dans mon miroir vient de fermer la main au même moment que moi. Son pouce a plié, le mien ne plie plus depuis l’hiver dernier. Elle tient une clef qui ressemble à celle que j’ai dans la poche. Si vous vous asseyez sur le banc, est-ce que vous voyez sa main ?"
+    },
+    {
+      "voice": "Michael Corleone",
+      "text": "J’ai pris le nom de Michael Corleone dans Le Parrain. Oui, d’ici je vois sa main. Elle ferme ses doigts sur quelque chose, mais je ne peux pas dire si c’est une clé. Tenez, vous pouvez mettre mon reçu à côté de votre clé, sur le banc ? Il est à moi. Je voudrais que quelqu’un d’autre lise le nom imprimé dessus avant que je dise le mien une deuxième fois."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Alma Elson",
+      "text": "Mi chiamo Alma Elson, come la donna del film Il filo nascosto. Antonio, dalla panca vedo il dorso della mano, non quello che tiene. Michael, sul tuo scontrino leggo «Rita». Lo fermo con il mio borsellino verde, altrimenti il mio volpino se lo porta via. Gli ho insegnato io a portarmi un biglietto da dieci e due da uno quando vuole il pollo. Stamattina me li ha messi in mano e quelli che gli avevo preparato erano ancora tutti e tre nel borsellino."
+    },
+    {
+      "voice": "Kingo Gondo",
+      "text": "Me llamo Kingo Gondo, por el personaje de la película El infierno del odio. Alma, ¿puedes sujetar a tu perro mientras abro mi fiambrera? Está caliente y huele a pollo. Ayer la guardé vacía."
+    },
+    {
+      "voice": "Antonio Salieri",
+      "text": "Michael, je pose ma clef à côté du reçu. Gardez-la dans votre main, s’il vous plaît, jusqu’à ce que la femme ouvre la sienne. Quand deux objets se ressemblent, il m’arrive de dire qu’ils sont pareils avant d’avoir regardé le deuxième. Et si on retourne le banc, attendons qu’Alma ait repris son porte-monnaie."
+    },
+    {
+      "voice": "Michael Corleone",
+      "text": "Je prends votre clé, Antonio. Rita, c’est le prénom qu’on a crié au comptoir. J’ai dit oui parce que j’avais faim. Il y avait deux morceaux dans le sac ; je n’en ai mangé qu’un parce que j’ai une dent fendue. Kingo, quand vous ouvrirez la boîte, dites-moi combien il y a de morceaux avant de me montrer ce qu’il y a dedans."
+    },
+    {
+      "voice": "Alma Elson",
+      "text": "Mi riprendo il borsellino e tengo il cane per la pettorina. Kingo, apri pure. Michael, quando hai detto di essere Rita, ti ricordi se qualcuno in fila si è mosso? Stamattina ho messo i soldi che mi ha portato il cane insieme ai miei. Adesso, se qualcuno venisse a reclamarli, non saprei quale dei due biglietti da dieci restituire."
+    },
+    {
+      "voice": "Kingo Gondo",
+      "text": "Hay un trozo. Michael, ya puedes mirar. Estuve a punto de decirte que no había nada. Voy a quitarle un poco de piel para mí antes de que me digas si lo reconoces."
+    },
+    {
+      "voice": "Antonio Salieri",
+      "text": "Michael, vous pouvez me rendre la clef. C’est le double que ma sœur m’a demandé de laisser sous le pot quand je me suis blessé. Je lui ai dit qu’il y était. Je l’ai gardé parce que je voulais qu’elle sonne. Madame, dans le miroir, est-ce vous qui êtes venue hier ? J’ai entendu sonner et je n’ai pas ouvert."
+    },
+    {
+      "voice": "Michael Corleone",
+      "text": "Je vous rends votre clé. Alma, la femme derrière moi a tendu la main. Je m’en souviens parce que j’ai dû lever le sac pour ne pas la toucher. Kingo, prenez la peau. J’y vois la même entaille que celle que j’ai faite avec mon ongle, mais je ne vous demande pas de me rendre le morceau. Je voudrais savoir si la femme est repartie avec un autre sac."
+    },
+    {
+      "voice": "Alma Elson",
+      "text": "Non so se Rita sia uscita con un altro sacchetto. Quando gli ho insegnato a prendere i soldi, glieli tenevo nel palmo aperto. Non gli ho mai insegnato la differenza tra una mano che dà e una che chiede. Kingo, aspetta ancora un momento. Metto sulla panca dodici dollari e tengo la mano aperta. Stavolta non lo chiamo."
+    },
+    {
+      "voice": "Kingo Gondo",
+      "text": "Espero, Alma. Ya me comí un poco de piel y me quemé la lengua. Michael, no vi salir a la mujer. Señora, ¿quiere comer conmigo? No quiero volver a casa con la fiambrera llena, aunque no sepa quién puso ahí el pollo."
+    },
+    {
+      "voice": "Antonio Salieri",
+      "text": "J’ai repris la clef de la main gauche. Je vais la laisser sous le pot en rentrant, comme j’avais dit à ma sœur. Madame, je ne sais toujours pas si c’était vous à la porte. Si vous revenez, vous pouvez entrer sans sonner. Je préférerais encore que vous sonniez. Je ne vous le demande pas."
+    },
+    {
+      "voice": "Michael Corleone",
+      "text": "Alma, je laisse les billets sur le banc. Je reprends le reçu. Je vais retourner au comptoir et demander si Rita a eu son repas. Quelqu’un veut venir avec moi ? Je ne sais pas si je reconnaîtrai la femme : quand elle a tendu la main, j’ai regardé le sac, pas son visage."
+    },
+    {
+      "voice": "Alma Elson",
+      "text": "Vengo con te. Il cane non ha preso i soldi. Mi ha appoggiato il mento sulla mano, come fa quando gli tolgo la pettorina. Gliela tolgo e gli do da bere prima di uscire. Nel borsellino ci sono ancora dodici dollari. Se al banco chiedono chi se li è messi in tasca, non indicherò il cane."
+    },
+    {
+      "voice": "Kingo Gondo",
+      "text": "Yo me quedo. Señora, le aparto la piel que queda y espero con usted a que se enfríe. Alma, si la tapa te sirve para darle agua, llévatela. Esta noche quiero dejar la fiambrera abierta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees a vintner who is also the vine she cut down. She pushes a bench closer to the middle of the room and says: “You can sit here. I don't know yet what I'm keeping the bench for.”]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The vintner puts one hand on the bench.] “I built this out of the part I didn't sell. I didn't leave it unmarked; I put the mark on the side that faces the floor.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The vintner sits at the end nearest the lunchbox.] “The mark underneath isn't a name. It's where he put his feet. I kept this end of the bench, not the end that was still sound.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The vintner plants her feet under the bench.] “Yes, I want to eat with you. Save me the piece you thought you had to eat yourself.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The vintner moves over until her knee touches Kingo's.] “I'm keeping this place for you tomorrow, too. Don't bring anything.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma Elson",
+      "text": "[The vintner speaks only to you.] “I saw you open your hand without looking to see who was watching.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michael Corleone",
+      "text": "[The vintner speaks only to you.] “You can ask about Rita without saying who ate her supper.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kingo Gondo",
+      "text": "[The vintner speaks only to you.] “I won't ask you how you came to be hungry.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antonio Salieri",
+      "text": "[The vintner speaks only to you.] “I can hear you wanting the bell without pretending there isn't a key.”"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Michael Corleone",
+        "lang": "sv",
+        "line": "Om ni en dag står bakom mig i kön och hör mig svara på namnet Rita, behöver ni inte rätta mig. Ställ er så att ni kan se vem som sträcker ut handen, även om det bara är jag. Jag kan berätta hur maten smakade, men jag kan inte berätta vem som gick hem hungrig.",
+        "translation": "If one day you stand behind me in line and hear me answer to the name Rita, you don’t have to correct me. Stand where you can see who reaches out a hand, even if it’s only me. I can tell you what the food tasted like, but I can’t tell you who went home hungry."
+      },
+      {
+        "id": "P2",
+        "voice": "Kingo Gondo",
+        "lang": "de",
+        "line": "Wenn du morgen mit meiner verbrannten Zunge aufwachst, trink erst Wasser. Lass die Brotdose zu Hause, auch wenn sie wieder warm ist. Die Frau hat gesagt, du sollst nichts mitbringen. Sie hat nicht gesagt, dass du satt kommen sollst.",
+        "translation": "If you wake up tomorrow with my burned tongue, drink water first. Leave the lunchbox at home, even if it is warm again. The woman said you should bring nothing. She did not say you should come full."
+      },
+      {
+        "id": "P3",
+        "voice": "Antonio Salieri",
+        "lang": "de",
+        "line": "Am zweiten Abend hatte ich den Schlüssel schon wieder in der Tasche. Am dritten sagte ich meiner Schwester noch einmal, unter welchem Topf er lag. Heb den Topf nicht für sie an. Gib ihr den Schlüssel dort, wo sie gerade steht.",
+        "translation": "By the second evening I already had the key back in my pocket. On the third I told my sister once again which pot it was under. Don’t lift the pot for her. Give her the key right where she’s standing."
+      },
+      {
+        "id": "P4",
+        "voice": "Alma Elson",
+        "lang": "de",
+        "line": "Wenn du nach mir den grünen Geldbeutel öffnest, lass den Hund erst aus dem Deckel trinken. Ich habe ihm beigebracht, mir zwölf Dollar in die Hand zu legen, aber heute hat er mir sein Kinn hineingelegt. Ich hatte die Finger schon gekrümmt, bevor ich merkte, dass ich nichts festhalten musste. Sag Rita bitte, dass ich an dem Tag zweimal zwölf Dollar hatte.",
+        "translation": "If you open the green purse after me, let the dog drink from the lid first. I taught him to put twelve dollars in my hand, but today he put his chin in it. I had already curled my fingers before I noticed that I did not have to hold on to anything. Please tell Rita that I had twelve dollars twice that day."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Alma Elson",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Michael Corleone",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kingo Gondo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Antonio Salieri",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Alma Elson",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Michael Corleone",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kingo Gondo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Antonio Salieri",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  }
+}
