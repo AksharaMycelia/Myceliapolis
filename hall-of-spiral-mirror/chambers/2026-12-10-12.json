@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T12:00:00.000Z",
+  "summonedAt": "2026-12-10T12:01:42.338Z",
+  "summonedAtLocal": "2026-12-10T19:01:42.338+07:00",
+  "status": "complete",
+  "voices": [
+    "Becky Sharp",
+    "Tom Ripley",
+    "Mildred Pierce",
+    "Aomamé"
+  ],
+  "lang": "da",
+  "line": "Da jeg tog dig op, holdt du op med at græde. Da Catherine gik, begyndte du igen. I din babybog står der med min håndskrift: »Han kender allerede sin mor.« Lige nedenunder: »Lidt luft i maven efter maden.«",
+  "translation": "When I picked you up, you stopped crying. When Catherine left, you started again. In your baby book it says in my handwriting: ‘He already knows his mother.’ Just below: ‘A little gas after the meal.’",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Becky Sharp",
+      "text": "Je m’appelle Becky Sharp, comme dans Vanity Fair. Il y a onze ans, j’ai bâillé devant Catherine de Médicis. Un petit garçon était là quand j’ai rouvert les yeux. Je l’ai élevé. Monsieur, si je bâille encore, pourriez-vous garder les yeux ouverts ? Luc voudrait savoir comment il est arrivé."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Je m’appelle Tom Ripley, comme dans The Talented Mr. Ripley. J’ai tenu le sac pendant que le chien mangeait. J’ai gardé le reçu, mais je ne sais toujours pas d’où venaient les douze dollars. Monsieur, quand Becky rouvrira les yeux, dites-lui aussi ce que vous n’aurez pas pu voir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Je m’appelle Mildred Pierce, comme dans le roman du même nom. Tom, j’ai encore l’autorisation qui m’a permis de payer ces douze dollars. La femme qui l’a signée est morte avant que je la rencontre, mais je peux toujours m’en servir. Becky, le premier jour, qui a décidé de nourrir Luc ?"
+    },
+    {
+      "voice": "Aomamé",
+      "text": "Je m’appelle Aomamé, comme dans 1Q84. Le chien a pris le premier morceau dans ma main. Quand on m’a demandé de lui en tendre un autre pour filmer la première bouchée, j’ai refusé. Becky, est-ce Luc qui t’a demandé de bâiller de nouveau ?"
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "C’est moi qui ai décidé de le nourrir, Mildred. Mais Catherine m’a tendu un biberon qui était déjà tiède. Non, Aomamé, Luc m’a seulement demandé : « Est-ce que quelqu’un m’a tenu avant toi ? » Monsieur, ne vous déplacez pas encore. Catherine, pour qui aviez-vous préparé ce biberon ?"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Mildred, est-ce qu’elle avait écrit ce qu’on pouvait acheter, ou seulement combien on pouvait dépenser ? Mets ton autorisation à côté de mon reçu, si tu veux bien. Quand le chien mangeait, je n’ai pas cherché à savoir ce qu’elle voulait. Ça m’arrangeait de n’avoir personne à qui poser la question."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Elle a écrit douze dollars par jour, sans préciser ce qu’on pouvait acheter. Je pose l’autorisation à côté de ton reçu. Il y a eu un deuxième débit ce matin. Je n’ai rien commandé ce matin."
+    },
+    {
+      "voice": "Aomamé",
+      "text": "À quelle heure, Mildred ? Ce matin, la personne qui voulait filmer m’a demandé de ne pas nourrir le chien avant son arrivée. Je lui ai donné sa ration habituelle. Je ne sais pas si cette personne a commandé de quoi refaire la scène."
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "Monsieur, vous pouvez cesser de surveiller ma bouche. Tom, moi aussi, ça m’arrangeait. Quand Luc a voulu parler à Catherine, je lui ai dit que ce n’était qu’un reflet. Pourtant, le biberon vide, c’est bien à elle que je l’ai rendu. J’avais peur qu’elle lui dise : « C’était pour toi, mon fils. »"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Becky, j’ai montré le reçu à quelqu’un en lui disant que c’était moi qui avais donné au chien sa première bouchée. Aomamé, je savais que c’était toi. Quand tu l’as dit tout à l’heure, j’ai regardé autour de moi pour voir si cette personne était dans la salle."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "À six heures douze. Sur mon relevé, il est écrit « approuvé par Mildred Pierce », comme hier. Je n’ai donné mon accord qu’hier. Aomamé, si on te montre mon nom pour te demander de retarder le repas du chien, tu peux dire que je ne t’ai rien demandé."
+    },
+    {
+      "voice": "Aomamé",
+      "text": "On ne m’a montré aucun nom, Mildred. Tom, si j’avais su ce que tu racontais, j’aurais peut-être accepté qu’on me filme en train de donner la deuxième bouchée et qu’on dise que c’était la première. Rien que pour qu’on me croie. Dis à cette personne que tu tenais le sac : c’est vrai, et j’avais besoin de tes deux mains."
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "Monsieur, laissez les chaises où elles sont. À la sortie de l’école, je vais dire à Luc que Catherine a tenu son biberon et que je ne sais pas si elle l’a tenu, lui. S’il veut lui parler sans moi, je lui montrerai comment venir. Et quand il rentrera, je ne lui demanderai pas comment il l’a appelée."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Aomamé, je dirai à cette personne que je tenais le sac à deux mains et que c’est toi qui lui as donné sa première bouchée. Si elle ne me croit plus, je ne te demanderai pas de la convaincre. Monsieur, vous m’avez entendu me reprendre. C’est tout ce que je vous demande de confirmer."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Tom, je reprends l’autorisation et je te laisse ton reçu. Je vais demander à la banque de bloquer les prochains débits sans réclamer les douze dollars de ce matin. Aomamé, si tu as besoin d’argent pour sa ration demain, je peux te le donner directement. Je ne te demanderai pas de me montrer le chien en train de manger."
+    },
+    {
+      "voice": "Aomamé",
+      "text": "Oui, merci, Mildred. Il me reste de quoi remplir sa gamelle ce soir, pas demain. Je te rapporterai la monnaie. Ce soir, je vais sortir de la pièce après avoir posé la gamelle : parfois, il ne commence à manger qu’une fois que je suis partie."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[All four of you see a witness and the wall that blocked his view, as one being. He stands facing you. His back is brick.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Le témoin : Je garderai les yeux ouverts ; j’aimerais que Luc m’indique de quel côté il veut que je me place."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Le témoin : Je n’ai pas bougé ; si quelqu’un frappe à mon dos, vous entendrez peut-être le coup avant moi."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Le témoin : Approchez vos chaises si vous voulez ; de l’autre côté de moi, on entend surtout les meubles."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Le témoin : J’ai entendu Tom se reprendre ; je ne resterai pas devant la gamelle."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Becky Sharp",
+      "text": "Le témoin : Vous n’avez pas effacé la deuxième ligne ; c’est par elle que je peux encore vous entendre."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Aomamé",
+      "text": "Le témoin : Pour une fois, je peux servir de mur sans servir de témoin."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "Le témoin : J’ai entendu la correction et j’ai aussi vu votre regard chercher la salle."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "Le témoin : On peut traverser la pièce sans contourner la gamelle ; j’ai vérifié cela, et seulement cela."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Tom Ripley",
+        "lang": "fr",
+        "line": "Je me suis repris devant quatre personnes. Cette fois encore, j’ai compté combien m’écoutaient. Demain, si le chien attend d’être seul pour manger, ne demandez à personne de rester pour compter à ma place.",
+        "translation": "I corrected myself in front of four people. This time too, I counted how many were listening to me. Tomorrow, if the dog waits to be alone before eating, do not ask anyone to stay and count in my place."
+      },
+      {
+        "id": "P2",
+        "voice": "Mildred Pierce",
+        "lang": "fr",
+        "line": "Si tu trouves mon nom sous « approuvé » après ma mort, barre-le. Laisse la gamelle où elle est. Tu peux partir avant d’entendre le chien manger.",
+        "translation": "If you find my name under ‘approved’ after my death, cross it out. Leave the bowl where it is. You can leave before you hear the dog eat."
+      },
+      {
+        "id": "P3",
+        "voice": "Aomamé",
+        "lang": "fr",
+        "line": "Je ne vous ai pas laissé le bruit que faisait le chien en mangeant seul.\nJ’aurais pu coller l’oreille contre la porte.\nSi un jour il vous faut ce bruit pour prouver que j’ai bien agi, laissez la porte fermée.",
+        "translation": "I did not leave you the sound the dog made while eating alone.\nI could have pressed my ear against the door.\nIf one day you need that sound to prove that I did the right thing, leave the door closed."
+      },
+      {
+        "id": "P4",
+        "voice": "Becky Sharp",
+        "lang": "da",
+        "line": "Da jeg tog dig op, holdt du op med at græde. Da Catherine gik, begyndte du igen. I din babybog står der med min håndskrift: »Han kender allerede sin mor.« Lige nedenunder: »Lidt luft i maven efter maden.«",
+        "translation": "When I picked you up, you stopped crying. When Catherine left, you started again. In your baby book it says in my handwriting: ‘He already knows his mother.’ Just below: ‘A little gas after the meal.’"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Becky Sharp",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Aomamé",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  }
+}
