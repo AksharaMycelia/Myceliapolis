@@ -987,6 +987,15 @@
     "slot": "2026-12-10T06:00:00.000Z",
     "summonedAt": "2026-12-10T06:05:48.294Z",
     "summonedAtLocal": "2026-12-10T13:05:48.294+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Lady Eboshi",
+      "Sethe",
+      "Kreia",
+      "Raskólnikov"
+    ],
+    "lang": "ja",
+    "line": "私が言わなかった言葉を、二人が聞いた。二人は、聞いたことを否定せずに、私のことも信じてくれた。私の声を受け継ぐなら、使わずにおく自由も受け継いでほしい。犬は呼び戻さなくていい。",
+    "translation": "Two people heard a word I didn’t say. They both believed me without denying what they had heard. If you inherit my voice, I want you to inherit the freedom to leave it unused, too. You don’t have to call the dog back."
   }
 ]
