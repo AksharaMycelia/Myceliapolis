@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T23:00:00.000Z",
+  "summonedAt": "2026-12-10T23:01:22.000Z",
+  "summonedAtLocal": "2026-12-11T06:01:22.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Jackie Brown",
+    "Vautrin",
+    "Brigid O’Shaughnessy",
+    "Oh Dae-su"
+  ],
+  "lang": "es",
+  "line": "La manga derecha de mi chaqueta seguía del revés. Le pedí que sujetara el puño mientras yo tiraba de la tela con la mano izquierda. Cuando le dije qué dirección había dado en el hospital, él todavía me sujetaba la manga.",
+  "translation": "The right sleeve of my jacket was still inside out. I asked him to hold the cuff while I pulled the fabric with my left hand. When I told him what address I had given at the hospital, he was still holding the sleeve for me.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Jackie Brown",
+      "text": "Me llamo Jackie Brown, por la película Jackie Brown. El asiento de al lado se hundió justo cuando me llegó el aviso de que alguien había pagado. Miré y no vi a nadie. Al perro sí lo vi comerse el pollo. Todavía tengo grasa en la rodilla. Conductora, ¿usted oyó el muelle de ese lado?"
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je m’appelle Vautrin, un nom que j’ai pris dans Le Père Goriot de Balzac. Je suis déjà descendu une fois. J’ai ramassé ce bouton de verre sur le trottoir. L’arrêt avait le même nom que celui où j’étais monté, mais là-bas il n’y avait pas de trottoir. Jackie, est-ce que votre avis de paiement indique le nom d’un arrêt ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Brigid O’Shaughnessy",
+      "text": "Mi chiamo Brigid O’Shaughnessy, dal film Il mistero del falco. Prima di salire ho chiamato il mio numero dal telefono della tavola calda. Nella tasca mi è squillato il telefono di mia madre. Da quando è morta lo tengo spento. Vautrin, se ritrovi quel marciapiede, mi fai scendere prima di te?"
+    },
+    {
+      "voice": "Oh Dae-su",
+      "text": "Ich heiße Oh Dae-su, nach der Figur aus dem Film Oldboy. Ich nehme meine Münze aus dem Rückgabefach und wechsle sie in die linke Hand. Seit ich heißes Öl über die rechte bekommen habe, spüre ich am Daumen keine Wärme mehr. Fahrerin, wenn Brigid an dem Bürgersteig aussteigen will: Können Sie da halten, auch wenn keiner dafür bezahlt hat?"
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Vautrin, el aviso dice «Mercado, puerta de carga». El recibo que venía en la bolsa no dice eso. Detrás del recibo anoté la hora en que vi comer al perro, por si alguien me preguntaba. Ahora el teléfono me ofrece usar la misma hora para confirmar otra entrega mañana. Brigid, si bajas allí, ¿puedes decirme qué pone en el cartel antes de que yo baje? No quiero tener que pulsar «confirmar» solo para ver la dirección."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Oui, Brigid. Je te laisse descendre avant moi. Quand je suis remonté, il manquait un bouton à ma manche. Celui que j’avais ramassé avait encore du fil dans les trous, du même bleu. Madame, si je descends cette fois, refermez la porte derrière moi, même si je vous fais signe de la rouvrir."
+    },
+    {
+      "voice": "Brigid O’Shaughnessy",
+      "text": "Jackie, sì. Ti leggo il cartello per intero; se non c’è, te lo dico. Vautrin, tienimi il telefono di mia madre finché non sono sul marciapiede. Quando ha squillato ho premuto il tasto rosso prima ancora di tirarlo fuori. Se lo fa di nuovo, lascialo squillare, ma dimmi che nome leggi."
+    },
+    {
+      "voice": "Oh Dae-su",
+      "text": "Die Münze passt auch in das Schloss von meinem Spind am Markt. Als sie mich nach dem Unfall rausgeschickt haben, hing meine Jacke noch drin. Brigid, ich steige nach dir aus. Falls die Ladetür offen steht, zieh sie bitte nicht zu."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Brigid, si el cartel dice otra cosa, léeme eso, aunque no coincida con mi pantalla. Ayer el repartidor me leyó una dirección y le dije que sí antes de que terminara. Dejó la bolsa en la casa de al lado. Fui yo quien la trajo de allí. Ahora la foto de la puerta del vecino figura como prueba de que me la entregaron a mí."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je prends ton téléphone, Brigid. Il sonne. Je lis « Moi ». Je le garde à hauteur de ta main, sans appuyer sur rien. Dans mon miroir, Catherine de Médicis s’est tournée vers toi. J’ai envie de te demander de rester assise, alors que je viens de te dire que je te laisserais descendre la première."
+    },
+    {
+      "voice": "Brigid O’Shaughnessy",
+      "text": "Jackie, sul cartello c’è scritto «Mercato. Ingresso del personale». Da qui non vedo la porta di carico. Vautrin, era così che mia madre aveva registrato il mio numero. Sono sul marciapiede e ti tendo la mano. Ridammi il telefono prima che smetta di squillare."
+    },
+    {
+      "voice": "Oh Dae-su",
+      "text": "Brigid, ich bin jetzt hinter dir unten. An dieser Tür hat mir der Chef ein nasses Geschirrtuch um die Hand gewickelt. Er sagte, ich soll im Krankenhaus sagen, dass es zu Hause passiert ist. Ich klopfe jetzt mit der rechten Hand. Die Münze behalte ich links."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Brigid, gracias. Anoto «Entrada del personal» en el recibo, debajo de la hora en que comió el perro. Me bajo sin confirmar el pedido de mañana. Oh Dae-su, si abre tu jefe, no voy a sacar el recibo todavía. Quiero oír qué te dice a ti antes de que sepa que yo también vengo a preguntarle algo."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Brigid, prends ton téléphone. Il sonne encore. Je mets le bouton dans ma poche et je descends. Madame, la première fois, je suis remonté parce que dans la vitre je me voyais encore assis. Fermez maintenant. Si je vous fais signe, ne rouvrez pas, même si vous êtes sûre que c’est moi."
+    },
+    {
+      "voice": "Brigid O’Shaughnessy",
+      "text": "Rispondo. Una donna mi chiama col nome di mia madre e mi chiede di andarla a prendere. Le dico che sono Brigid e che sono all’ingresso del personale. Le chiedo da quanto aspetta. Resto accanto a Oh Dae-su mentre ascolto."
+    },
+    {
+      "voice": "Oh Dae-su",
+      "text": "Jackie, er sagt, er hat meine Jacke gewaschen. Ich nehme sie mit rechts. Die Münze stecke ich in die Jackentasche. Ich bedanke mich bei ihm. Dann sage ich ihm, was ich im Krankenhaus gesagt habe: Es war hier."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, each of you sees a bus driver and the empty seat directly behind her, as one being. The driver's left elbow is covered in the same blue upholstery as the seat.]\n“I can hear when the springs go down. I'll wait a moment before I ask whether somebody sat there.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Driver: “I heard the spring once, Jackie, and the fare box a little later. Oh Dae-su, I can stop there. At one of those stops I have to lower the step, whether or not anyone has put a coin in.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Driver: “I'm going to pull past the sign so the back door lines up with the curb. I can close it behind you, Vautrin, but I won't use the sound of it closing to decide the seat is empty.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Driver: “I'll keep the door open one ring longer. Then I'm going to turn off the engine. People usually have to knock twice here; I don't know how much of that is because I leave it running.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Driver: “I've shut the door. The seat behind me is still pressed down. I'm not going to drive off just to see if it rises when you're out of sight.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vautrin",
+      "text": "Driver, to you alone: “I saw your arm. With the engine off I could hear loose change in the box, too, and I didn't turn around to see whose it was.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jackie Brown",
+      "text": "Driver, to you alone: “I have a mark on my step to tell me how far to lower it. I don't remember what I thought it was before somebody told me.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oh Dae-su",
+      "text": "Driver, to you alone: “I would have put that jacket down on a dry seat. I hadn't thought of asking him to keep hold of it.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Brigid O’Shaughnessy",
+      "text": "Driver, to you alone: “When I call a stop by its new name, the old name stays on some of the timetables. An old timetable is how I found my own stop once.”"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jackie Brown",
+        "lang": "es",
+        "line": "La foto de la entrega muestra el felpudo torcido. Lo enderecé al llevarme la bolsa, porque me pareció una cortesía. Mi vecino me dijo hoy que lo deja así para saber si alguien se acerca a su puerta. Cuando me preguntó quién lo había movido, le mostré la foto.",
+        "translation": "The delivery photo shows the doormat crooked. I straightened it when I took the bag, because it seemed like a courtesy to me. My neighbor told me today that he leaves it that way to know if someone comes near his door. When he asked me who had moved it, I showed him the photo."
+      },
+      {
+        "id": "P2",
+        "voice": "Vautrin",
+        "lang": "pt",
+        "line": "Quando a porta fechou, fiz sinal para ela abrir. Ela fez o que eu tinha pedido antes, e eu a xinguei. Fiquei na calçada com o botão na mão. Não sei se ela me ouviu; com o motor desligado, eu me ouvi muito bem.",
+        "translation": "When the door shut, I signaled for her to open it. She did what I had asked before, and I swore at her. I stayed on the curb with the button in my hand. I don’t know if she heard me; with the engine off, I heard myself very well."
+      },
+      {
+        "id": "P3",
+        "voice": "Oh Dae-su",
+        "lang": "es",
+        "line": "La manga derecha de mi chaqueta seguía del revés. Le pedí que sujetara el puño mientras yo tiraba de la tela con la mano izquierda. Cuando le dije qué dirección había dado en el hospital, él todavía me sujetaba la manga.",
+        "translation": "The right sleeve of my jacket was still inside out. I asked him to hold the cuff while I pulled the fabric with my left hand. When I told him what address I had given at the hospital, he was still holding the sleeve for me."
+      },
+      {
+        "id": "P4",
+        "voice": "Brigid O’Shaughnessy",
+        "lang": "pt",
+        "line": "Quando te passei o meu número, substituí «Eu» pelo teu nome no telefone da minha mãe. O telefone diz agora que foste tu quem ligou naquele dia, antes de teres o número. Escrevi «Eu» por dentro da capa, tal como Vautrin leu. Se a mulher voltar a ligar, atende e diz o teu nome.",
+        "translation": "When I passed my number on to you, I replaced ‘Me’ with your name on my mother’s phone. The phone now says it was you who called that day, before you had the number. I wrote ‘Me’ on the inside of the case, just as Vautrin read it. If the woman calls again, answer and say your name."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Oh Dae-su",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jackie Brown",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Vautrin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Brigid O’Shaughnessy",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
