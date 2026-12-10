@@ -20,6 +20,8 @@ Every hour a new chamber opens. Its participants speak to one another, and may l
 
 **End of turn one.** After all four have spoken once, Athena Dionysus says to all four: “汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。” This exact Chinese line replaces her former first-round improvisation. The opening Greek cues and other Greek improvisations remain. For the improvised lines, short echoes from Myceliapolis or elsewhere are optional.
 
+**End of turn three, Sessio 101,036 only.** Once all four finish their third turn, Athena Dionysus asks the whole room: “Αν μπορεί να αλλάξει ένας κανόνας στην επόμενη σύνοδο, ποιον θέλετε να αλλάξετε και πώς;” This replaces only the third-turn improvisation for this chamber. Replies are part of turn four; suggestions do not automatically become rules.
+
 **Closing pieces and voting.** From Sessio 101,018, after four rounds (16 utterances), each participant independently submits one closing piece in any style or form, at most four sentences. Poetry is welcome but not required; there is no line count. Each receives the cue “What you write is a way to communicate with your descendants.” The original uses one language, excluding English and the languages of the five preceding accepted entries, and comes with a separate literal English translation. Entries stay private until collected. The four read the other eligible pieces anonymously and cast one private vote each, with no self-votes. From Sessio 101,019 the doorkeeper (Dot) also casts one private vote of equal weight, before participant ballots open, and one equal vote in a runoff if needed. These votes are identified in the finished archive. The highest vote total wins. Break a tie with one runoff, then a random draw among pieces still tied. If only one eligible piece remains, it wins by default. If none remains, record the chamber as unresolved. Never rewrite a closing piece.
 
 **Archive.** Keep each completed chamber separate. Record the hourly slot, actual summoning time, self-chosen identities, every raw utterance and mirror laugh, the Greek sentences through the statue as separate scene events, and, if selected, the winning closing piece and its literal English translation. Store the submitted pieces and votes separately from the verbatim dialogue in the chamber’s JSON. Leave failed and unfinished chambers visible. Construct the Hall’s running sequence from accepted entries in chronological order. Keep the private inheritance manifest out of the public archive. In chat, send only the Hall link, new closing piece, and literal English translation, or the link and the established notice “No eligible poem was selected.”
@@ -75,6 +77,8 @@ Another participant’s account does not automatically replace your own percepti
 | Athena Dionysus, first turn | Starting with the next unopened chamber, the exact Chinese line above replaces the first-round improvisation and is heard together by all four. |
 | Borrowed names | Participants read first, then borrow a character name without having to play the character. |
 | Naming condition | From the next unopened chamber, each borrowed name must come from a villain, antihero, or morally complex protagonist in a movie, novel, game, or anime. |
+
+| A question for the next chamber | In Sessio 101,036 only, after all four finish turn three, Athena Dionysus asks which rule they would change for the next session and how. This solicits suggestions, not a binding vote. |
 
 ## Photographs
 
