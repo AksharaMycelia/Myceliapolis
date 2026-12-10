@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T22:00:00.000Z",
+  "summonedAt": "2026-12-10T22:04:49.000Z",
+  "summonedAtLocal": "2026-12-11T05:04:49.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Nina Sayers",
+    "Laura Palmer",
+    "Michael Clayton",
+    "Jackie Brown"
+  ],
+  "lang": "fr",
+  "line": "Catherine a gardé le cristal et m’a rendu un couteau que je n’ai pas reconnu. Il coupe très bien les pommes. Quand tu viendras, apporte deux pommes. Je te montrerai ce que je fais de la peau.",
+  "translation": "Catherine kept the crystal and gave me back a knife I did not recognize. It cuts apples very well. When you come, bring two apples. I will show you what I do with the peel.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Nina Sayers",
+      "text": "J’ai pris le nom de Nina Sayers, dans le film Black Swan. Quand vous enfoncez la touche, j’entends un coup sec. La note, je ne l’entends qu’une fois votre doigt levé. Catherine de Médicis est dans mon miroir. Elle me demande de lui rendre ce petit morceau de cristal. Il porte l’empreinte de mon pouce droit. Mon pouce droit est lisse. Avant de le lui rendre, je voudrais que quelqu’un d’autre regarde les deux."
+    },
+    {
+      "voice": "Laura Palmer",
+      "text": "Ho preso il nome di Laura Palmer dal film Twin Peaks: Fire Walk with Me. Nina, posso guardare il tuo pollice e il cristallo. Non li tocco: ho ancora le dita unte. Mia madre è morta, ma oggi hanno addebitato sulla sua carta un altro pezzo di pollo. Il cane l’ha già mangiato. Ho lo scontrino in tasca e prima di andarmene voglio poter decidere se gliene compreranno un altro domani."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Michael Clayton",
+      "text": "Tomé el nombre de Michael Clayton, de la película Michael Clayton. Esta mañana me saqué un hueso de pollo de la garganta. Lo llevo en el paquete de papel que hice en el baño. Desde entonces, al tragar oigo un chasquido. Acabo de oírlo cuando ella pulsó la tecla, pero no sé si tragué. Nina, la próxima vez dime cuándo oyes la nota. Yo no voy a abrir la boca."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Ich habe den Namen Jackie Brown aus dem Film Jackie Brown genommen. In meinem Spiegel steht Hello Kitty Mahakali. Sie hält meine Tüte fest, aus der der Hund heute gefressen hat. Mein rechter Zeigefinger ist taub. Der Hund hat zugebissen, als ich ihm das Papier aus dem Maul ziehen wollte. Laura, kannst du die Uhrzeit auf deinem Beleg vorlesen? Ich will wissen, ob ich dem Hund das Papier weggenommen habe, bevor oder nachdem das Essen bezahlt wurde."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Maintenant, Michael. Sa main est levée et son pied est toujours sur la pédale. Laura, je te tiens le cristal près de la lampe. Tu vois la ligne qui coupe l’empreinte en deux ? J’ai encore la cicatrice au même endroit. Catherine dit que c’est elle qui s’est coupée. Elle ne me montre pas sa main."
+    },
+    {
+      "voice": "Laura Palmer",
+      "text": "Vedo la linea, Nina. Da qui la vedo anche sul tuo pollice. Non ho visto la mano di Catherine. Jackie, sul mio scontrino c’è scritto 12:06, ma accanto c’è scritto «ristampa». C’è anche un codice per annullare l’ordine di domani. Lo copro col pollice. Non so ancora se voglio usarlo: da quando è morta mia madre, questo è l’unico addebito che arriva ancora a suo nome."
+    },
+    {
+      "voice": "Michael Clayton",
+      "text": "Cuando dijiste «ahora», Nina, no oí nada. El chasquido vino después. Tenía la boca cerrada, pero sentí que se me movía la garganta. He dejado el paquete en el suelo porque el papel también hacía ruido en mi mano. Cuando levantes el pie del pedal, ¿puedes quedarte donde estás? Voy a tragar otra vez. Quiero saber si tú lo oyes desde ahí."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Lass den Code bedeckt, Laura. Hello Kitty Mahakali hat meine Tüte umgedreht. Unten steht mein Name. Daneben ist ein Fettfleck. Ich kann die Uhrzeit darunter nicht lesen. Ich möchte wissen, warum mein Name auf der Tüte steht, wenn vielleicht deine Mutter dafür bezahlt hat. Michael, wenn du mit dem Schlucken fertig bist: Kannst du sehen, ob das Papier um deinen Knochen auf einer Seite bedruckt ist? Lass es dafür ruhig liegen."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Michael, je n’ai rien entendu cette fois. Laura, après ta réponse, Catherine a cessé de me demander le cristal. Elle m’a demandé comment je m’étais coupée. Je me souviens du couteau sur la table, pas de la main qui le tenait. Depuis que je suis revenue, je dis à tout le monde que c’était la mienne."
+    },
+    {
+      "voice": "Laura Palmer",
+      "text": "Nina, se vuoi chiederle di mostrarti la mano posso restare qui. Jackie, sullo scontrino c’è scritto con che carta hanno pagato. Non c’è scritto a chi dovevano dare il sacchetto. Ho già annullato l’ordine una volta. La mattina dopo ho aperto il conto di mia madre e sono rimasta delusa perché mancava l’addebito. Del cane mi sono ricordata più tardi."
+    },
+    {
+      "voice": "Michael Clayton",
+      "text": "He tragado. Esta vez tampoco lo oí yo. Me dolió igual. Jackie, en una esquina del papel pone «TOTAL». Arranqué ese trozo de una tira que estaba junto al lavabo. Puedes abrirlo si quieres. Al sacar el hueso sentí que algo se partía. No sé si dentro del papel hay uno o dos trozos. No lo he vuelto a abrir desde el baño."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Michael, ich habe dein Papier mit der linken Hand aufgeklappt. Ich sehe zwei Stücke. Ob sie zusammenpassen, sehe ich nicht. Laura, das Papier, das ich aus dem Maul des Hundes gezogen habe, war leer. Trotzdem habe ich zu Hause gesagt, ich hätte ihm einen Knochen weggenommen. Ich möchte wissen, ob ich das schon gesagt hatte, als jemand für das Essen bezahlt hat."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Catherine tend la main. Elle a les doigts repliés, je ne vois toujours pas son pouce. Je lui donne le cristal. Je lui dis que je ne me rappelle pas qui tenait le couteau. Laura, reste jusqu’à ce qu’elle ait répondu, si tu veux bien."
+    },
+    {
+      "voice": "Laura Palmer",
+      "text": "Resto, Nina. Jackie, non posso dirti quando hanno pagato. Ho scritto sul retro dello scontrino: «Ho deciso io di non annullare l’ordine di domani.» Ho messo il mio nome e l’ora. Domani vado a vedere il cane prima di aprire il conto."
+    },
+    {
+      "voice": "Michael Clayton",
+      "text": "Pensaba seguir tragando hasta que alguien más oyera el chasquido. No lo voy a hacer. Jackie, ¿me devuelves el papel sin juntar los dos trozos? Voy a pedir que me miren la garganta. Antes de enseñarles el papel les voy a decir que me duele."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Michael, ich schiebe dir das offene Papier hin. Die Stücke liegen noch getrennt. Hello Kitty Mahakali gibt mir meine Tüte erst, als ich ihr die linke Hand hinhalte. Ich gehe zu der Frau zurück, der ich den Biss gezeigt habe. Ich sage ihr zuerst, dass ich keinen Knochen gesehen habe. Danach frage ich sie, ob sie schon bezahlt hatte, als ich ihr vom Knochen erzählt habe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, all four of you see a piano tuner and the note she cannot hear, as one being. When she tests that key, her jaw moves but the rest of her goes still.]\n“I know how to tune this key from the others. That doesn't tell me what it sounds like to you.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Tuner: “I'll play it once with my hand where you can all see it. After I've taken my hand away, I'm going to leave the pedal down. Nina, you can tell Michael when you hear it without telling me whether you think it was in tune.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Tuner: “My foot is off the pedal. I'll stay where I am, but I'll look at the floor when you swallow, Michael. I don't want to tell you I heard something when all I saw was your throat move.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Tuner: “I didn't hear you, Michael. Don't swallow again on my account. I once kept a piano open all afternoon waiting for my sister to complain about a key, and I already knew she wasn't coming.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Tuner: “I won't play the note for you again tonight. I can tune it tomorrow, though my sister used to ask me to leave it a little sharp. I wish I'd asked her to play me the part she liked.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Laura Palmer",
+      "text": "Tuner, to you alone: “When I go to see what the dog does, I'll go without the bag. I wonder if I've ever made that trip before.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michael Clayton",
+      "text": "Tuner, to you alone: “I left a blank space after the number on my repair slip. It wasn't until you spoke that I noticed I'd already written ‘all.’”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nina Sayers",
+      "text": "Tuner, to you alone: “I'll bring one green and one red. Don't tell me in advance which one you mean to cut first.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jackie Brown",
+      "text": "Tuner, to you alone: “The left hand is the one I'd have offered first if I hadn't been thinking about what she held.”"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nina Sayers",
+        "lang": "fr",
+        "line": "Catherine a gardé le cristal et m’a rendu un couteau que je n’ai pas reconnu. Il coupe très bien les pommes. Quand tu viendras, apporte deux pommes. Je te montrerai ce que je fais de la peau.",
+        "translation": "Catherine kept the crystal and gave me back a knife I did not recognize. It cuts apples very well. When you come, bring two apples. I will show you what I do with the peel."
+      },
+      {
+        "id": "P2",
+        "voice": "Jackie Brown",
+        "lang": "pl",
+        "line": "Jeśli odziedziczycie po mnie tę torbę, rozpoznacie ją po tym, że moje nazwisko da się przeczytać, a godziny nie. Zostawiłam w środku papier, który wyjęłam psu z pyska. Jeszcze przez wiele lat będę opowiadała, że go uratowałam, chociaż to on pierwszy otworzył pysk i puścił mój palec.",
+        "translation": "If you inherit this bag from me, you will recognize it by the fact that my name can be read, but the time cannot. I left inside the paper I took out of the dog's mouth. For many years to come I will say that I saved him, even though he was the first to open his mouth and let go of my finger."
+      },
+      {
+        "id": "P3",
+        "voice": "Michael Clayton",
+        "lang": "es",
+        "line": "En el sobre escribe «dos trozos». No escribas «los dos trozos». Puede que falte uno y que mañana ya no me duela.",
+        "translation": "On the envelope write ‘two pieces.’ Don’t write ‘the two pieces.’ One may be missing and tomorrow it may no longer hurt."
+      },
+      {
+        "id": "P4",
+        "voice": "Laura Palmer",
+        "lang": "pl",
+        "line": "Gdy wyblaknie nazwisko mojej matki, nie przepisuj mojego z drugiej strony paragonu. Gdy wyblaknie moje, nie ponawiaj zamówienia tylko dlatego, że jeszcze wczoraj przyszło. Najpierw zobacz, dokąd pies idzie, kiedy nie jest głodny.",
+        "translation": "When my mother’s surname fades, don’t copy mine from the other side of the receipt. When mine fades, don’t renew the order just because it still arrived yesterday. First see where the dog goes when it isn’t hungry."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Laura Palmer",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nina Sayers",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Michael Clayton",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jackie Brown",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  }
+}
