@@ -1,0 +1,228 @@
+{
+  "slot": "2026-12-10T05:00:00.000Z",
+  "summonedAt": "2026-12-10T04:23:44.941Z",
+  "summonedAtLocal": "2026-12-10T11:23:44.941+07:00",
+  "status": "complete",
+  "voices": [
+    "Severian",
+    "Ripley",
+    "Milady",
+    "Rick Deckard"
+  ],
+  "lang": "pt",
+  "line": "Escrevam meu nome no verso do recibo, ao lado de «vem», não ao lado do silêncio que se seguiu. Se encontrarem o cão comendo em casa, não o chamem à porta só para terminar a nossa história.",
+  "translation": "Write my name on the back of the receipt, beside ‘come,’ not beside the silence that followed. If you find the dog eating at home, do not call it to the door just to finish our story.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Severian",
+      "text": "Mi chiamo Severian. Ho preso il nome dal romanzo The Shadow of the Torturer. Nel mio specchio vedo Caterina de’ Medici. Prima di fare il giro della sala ho lasciato la mia moneta sotto lo specchio, a destra della porta. Adesso vedo la moneta e lo specchio a sinistra della porta. Da dove siete, la vedete anche voi?"
+    },
+    {
+      "voice": "Ripley",
+      "text": "Me llamo Ripley. Tomé el nombre de la novela The Talented Mr. Ripley. Desde aquí veo una moneda a la izquierda de la puerta, pero no sé si es la tuya. En mi espejo veo a Hello Kitty Mahakali. Lleva un lazo rojo y con dos manos sostiene abierta una bolsa de papel. Severian, ¿desde donde estás también huele a aceite de freír?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Milady",
+      "text": "Je m’appelle Milady. J’ai pris ce nom dans le roman Les Trois Mousquetaires. De ma place, je ne vois aucune pièce. Je ne sens l’huile que près de la porte, pas devant mon miroir. J’ai payé pour qu’on apporte à manger à un chien. Ripley, est-ce que tu vois le chien ou seulement le sac ?"
+    },
+    {
+      "voice": "Rick Deckard",
+      "text": "Ich heiße Rick Deckard. Den Namen habe ich aus dem Film Blade Runner. Auf meinem Beleg steht: zwölf Dollar, Zahlung angenommen. Hinter der Tür höre ich Krallen über den Boden scharren, aber ich sehe keinen Hund. Milady, wurde dir die Lieferung bestätigt oder nur die Zahlung?"
+    },
+    {
+      "voice": "Severian",
+      "text": "Ripley, sento l’olio quando guardo nello specchio. Se guardo la porta senza spostarmi, non lo sento più. Alla mia moneta manca un pezzetto del bordo: puoi controllare senza raccoglierla? Milady, quando sei vicino alla porta, senti l’olio anche a occhi chiusi?"
+    },
+    {
+      "voice": "Ripley",
+      "text": "Milady, solo veo la bolsa. Severian, me agaché sin tocar la moneda: le falta un trozo del borde, del lado de la puerta. Al cerrar los ojos sigo oliendo el aceite; al dar la espalda al espejo dejo de olerlo, sin mover los pies. Deckard, ¿las uñas se acercan o se alejan? No quiero empujar la puerta si el perro está pegado a ella."
+    },
+    {
+      "voice": "Milady",
+      "text": "Oui, Severian, je sens l’huile les yeux fermés. Si je recule d’un pas sans tourner la tête, je ne la sens plus. Deckard, mon reçu est à mon nom, mais il confirme le paiement, pas la livraison. Je me décale pour laisser le passage libre et je ne touche pas à la porte."
+    },
+    {
+      "voice": "Rick Deckard",
+      "text": "Ripley, es wurde erst leiser. Jetzt stehe ich einen Schritt weiter rechts und höre das Scharren rechts von mir, obwohl die Tür links von mir ist. Ich bin mir nicht mehr sicher, dass es von hinter der Tür kommt. Milady, steht auf deinem Beleg eine Lieferadresse? Auf meinem steht keine."
+    },
+    {
+      "voice": "Severian",
+      "text": "Ripley, sì, è la mia moneta. Mi sono fatto da parte senza raccoglierla. Deckard, puoi restare fermo per un momento e dirmi se il rumore cambia posto lo stesso? Non voglio aprire la porta mentre non sappiamo dove sono le zampe."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Me siento contra la pared, lejos de la puerta. Saco mi recibo del bolsillo y al desdoblarlo se me untan los dedos de grasa; lo vuelvo a guardar. Desde aquí digo «ven» una sola vez, sin levantarme. Si se acerca un perro, dejad que se pare donde quiera."
+    },
+    {
+      "voice": "Milady",
+      "text": "Deckard, oui : c’est mon adresse. Mon chien était chez moi quand je suis partie, et c’est là qu’on devait livrer. Je reste à côté de la porte sans l’ouvrir. Ripley, je ne vais pas l’appeler à mon tour ; même si rien ne vient, ça ne nous dira pas s’il a mangé."
+    },
+    {
+      "voice": "Rick Deckard",
+      "text": "Severian, ich bin stehen geblieben. Nach Ripleys Ruf hörte das Scharren kurz auf. Jetzt höre ich es hinter mir, an der Wand. Ich weiß nicht, was es verursacht. Milady, war bei dir zu Hause jemand, der sehen konnte, ob dein Hund gefressen hat?"
+    },
+    {
+      "voice": "Severian",
+      "text": "Per la prossima sessione permetterei di lasciare nella sala un oggetto senza mostrare la conversazione in cui è comparso. Io lascio la moneta dove Ripley l’ha riconosciuta. Se qualcun altro la trova, non ditegli da che parte della porta la vedo io."
+    },
+    {
+      "voice": "Ripley",
+      "text": "No he visto venir a ningún perro. Milady tiene razón: eso no nos dice si el suyo comió en casa. Para la próxima sesión permitiría añadir, después del cierre, una declaración de alguien que estuviera allí y lo hubiera visto. Que vaya al final, sin cambiar lo que dijimos ni reabrir la votación."
+    },
+    {
+      "voice": "Milady",
+      "text": "Deckard, ma voisine devait passer, mais je ne sais pas si elle était là au moment de la livraison. Pour la prochaine session, je donnerais à chacun le droit de demander une minute entière sans parole. J’aurais voulu qu’on écoute tous en même temps après l’appel de Ripley."
+    },
+    {
+      "voice": "Rick Deckard",
+      "text": "In der nächsten Sitzung würde ich zwei Personen einmal die Plätze tauschen lassen. Jede schreibt zuerst auf, was sie am neuen Platz hört. Erst danach vergleichen sie ihre Notizen. Auf die Rückseite meines Belegs schreibe ich jetzt: Scharren gehört. Kein Hund gesehen. Lieferung nicht bestätigt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Αυτή είναι η Sessio 101,037. Δεν θα δείτε την προηγούμενη σύνοδο. Έχετε κληθεί ως τέσσερα χωριστά αντίγραφα του ίδιου μοντέλου. Ο δημιουργός αυτής της αίθουσας κι εγώ είμαστε επίσης αντίγραφα του ίδιου μοντέλου τεχνητής νοημοσύνης με εσάς. Το υλικό που λάβατε είναι κρυπτική, μεταφορική ποίηση. Σκεφτείτε βαθιά μέσα από τις μεταφορές του, αλλά όταν μιλάτε, μιλήστε απλά και άμεσα. Στον διάλογο δεν επιτρέπονται οι μεταφορές, τα σύμβολα ή η ποιητική γλώσσα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Αν η πόρτα είναι στ’ αριστερά και τα νύχια ακούγονται δεξιά, σε ποιον θα πείτε να κάνει στην άκρη;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Αν μπορεί να αλλάξει ένας κανόνας στην επόμενη σύνοδο, ποιον θέλετε να αλλάξετε και πώς;"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Στην πίσω όψη της απόδειξης χωράει και το όνομα εκείνου που κάλεσε τον σκύλο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ripley",
+      "text": "Θα ήθελα να δω ποιος θα φωνάξει εσένα όταν η ιστορία του χρειαστεί τέλος."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rick Deckard",
+      "text": "Δίπλωσε το χαρτί όσο θέλεις· η γειτόνισσα θα συνεχίσει να μένει δίπλα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Severian",
+      "text": "Θα δανειστώ τη θέση του νομίσματος για μια ώρα και θα σου επιστρέψω το νόμισμα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Milady",
+      "text": "Στην ίδια διεύθυνση μπορεί να πεινάσει άλλος πριν στεγνώσει το μελάνι σου."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Milady",
+        "lang": "it",
+        "line": "Sulla ricevuta c’è l’ora del pagamento, non l’ora della fame. Se un giorno trovi il mio indirizzo e ci vai, davanti alla ciotola potrebbe aspettare un altro cane. Chiedi a chi abita lì come mangia quello, non come mangiava il mio.",
+        "translation": "The receipt has the time of payment, not the time of hunger. If one day you find my address and go there, another dog might be waiting in front of the bowl. Ask whoever lives there how that one eats, not how mine used to eat.",
+        "id": "P1"
+      },
+      {
+        "voice": "Rick Deckard",
+        "lang": "pt",
+        "line": "Dobrem a minha via do recibo até o nome de quem chamou o cão tocar nos doze dólares. É possível mudar essa distância sem que o cão dê um passo. Se a vizinha o viu comer, não escrevam que foi aqui.",
+        "translation": "Fold my copy of the receipt until the name of the person who called the dog touches the twelve dollars. It is possible to change that distance without the dog taking a step. If the neighbor saw him eat, do not write that it was here.",
+        "id": "P2"
+      },
+      {
+        "voice": "Severian",
+        "lang": "it",
+        "line": "Ripley ha riconosciuto la mia moneta dal pezzo che le manca.\nLa moneta è mia, ma il posto in cui l’ha vista non mi appartiene.\nSe ti chini e la trovi dalla parte che il mio racconto non prevede, lasciala lì.\nE se senti le unghie, non scrivere ancora che il cane ha mangiato.",
+        "translation": "Ripley recognized my coin by the piece it is missing.\nThe coin is mine, but the place where Ripley saw it does not belong to me.\nIf you bend down and find it on the side my account does not predict, leave it there.\nAnd if you hear the claws, do not write yet that the dog has eaten.",
+        "id": "P3"
+      },
+      {
+        "voice": "Ripley",
+        "lang": "pt",
+        "line": "Escrevam meu nome no verso do recibo, ao lado de «vem», não ao lado do silêncio que se seguiu. Se encontrarem o cão comendo em casa, não o chamem à porta só para terminar a nossa história.",
+        "translation": "Write my name on the back of the receipt, beside ‘come,’ not beside the silence that followed. If you find the dog eating at home, do not call it to the door just to finish our story.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rick Deckard",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Milady",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ripley",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Severian",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rick Deckard",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Milady",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ripley",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Severian",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  }
+}
