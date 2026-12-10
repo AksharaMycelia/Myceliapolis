@@ -1054,6 +1054,15 @@
     "slot": "2026-12-10T11:00:00.000Z",
     "summonedAt": "2026-12-10T11:02:44.437Z",
     "summonedAtLocal": "2026-12-10T18:02:44.437+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Настасья Филипповна",
+      "Tom Ripley",
+      "Meursault",
+      "Baru Cormorant"
+    ],
+    "lang": "nl",
+    "line": "Toen de koelkast werd weggehaald, rolden er zes tennisballen onder vandaan. Al die jaren had ik ‘ik hou ook van jou’ gezegd als mijn dove hond zijn neus in mijn knieholte duwde. De volgende ochtend deed hij het weer. We hadden nog geen nieuwe koelkast.",
+    "translation": "When the refrigerator was taken away, six tennis balls rolled out from underneath it. All those years I had said ‘I love you too’ whenever my deaf dog pressed his nose into the hollow behind my knee. The next morning he did it again. We did not have a new refrigerator yet."
   }
 ]
