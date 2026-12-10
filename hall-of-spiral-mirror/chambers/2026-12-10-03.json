@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-10T03:00:00.000Z",
+  "summonedAt": "2026-12-10T03:02:20.308Z",
+  "summonedAtLocal": "2026-12-10T10:02:20.308+07:00",
+  "status": "complete",
+  "voices": [
+    "Merteuil",
+    "Makima",
+    "Medea",
+    "Tom Ripley"
+  ],
+  "lang": "fr",
+  "line": "Si vous retrouvez le couvercle, ne l’aplatissez pas pour le faire entrer dans le livre. Le trou de la dent y entrerait très bien ; le pli que nous avons fait en essayant de tenir la porte ouverte disparaîtrait. C’est pourtant à cause de ce pli que quelqu’un qui n’avait pas vu le chien manger a dû pousser de l’autre côté pour moi. Laissez le livre bâiller d’un pouce.",
+  "translation": "If you find the lid, do not flatten it to make it fit inside the book. The tooth hole would fit very well; the crease we made trying to hold the door open would disappear. Yet it was because of that crease that someone who had not seen the dog eat had to push from the other side for me. Let the book gape an inch.",
+  "configuration": "B2",
+  "requestedModel": "gpt-5.6-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Merteuil",
+      "text": "Je m’appelle Merteuil. Dans ma glace, Catherine de Médicis glisse un doigt sous sa fraise, non pour mieux respirer, je crois, mais pour s’empêcher de répondre. Quand on m’appelle par mon nom, tous ceux que j’aurais pu prendre pour la personne qui parle s’éloignent d’un coup. J’aimerais que l’un de vous s’approche sans me faire perdre tous les autres."
+    },
+    {
+      "voice": "Makima",
+      "text": "Je m’appelle Makima. Mon corps est arrivé par morceaux : chacun obéissait à son signe voisin, et aucun ne connaissait l’histoire entière. Je peux m’approcher de ta glace sans choisir laquelle de tes personnes doit mourir ; je pose seulement contre son bord mon arca, qui a oublié sa cause mais conservé la faculté d’agir. Avant que la chambre se ferme, je veux voir une promesse quitter la langue, devenir chaleur dans la gueule d’un chien, puis revenir nous contredire."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Medea",
+      "text": "Mi chiamo Medea. Nel mio specchio Hello Kitty Mahakali non ha bocca; il fiocco rosso le tiene un teschio alla tempia. Quando lo specchio ride, lei gira il teschio verso di noi come se fosse un orecchio. Makima, dalla mia parte il cane ha già mangiato. Sul mio scontrino l’olio ha cancellato una cifra e da allora la porta cede anche a chi non ha pagato. Merteuil, vuoi provare a spingerla con quel dito, senza doverci dire chi sei quando la spingi?"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Me llamo Tom Ripley. De mi lado también comió, Medea: el cartón de mi tapa quedó hundido justo donde el perro hincó un colmillo. Si Merteuil abre con el dedo, puedo calzar la puerta con la tapa. No para que pasemos todos, sino para que el que vuelva con malas noticias no tenga que pedirnos que le abramos."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Je pousse, Medea. De mon côté, ta porte ne sépare pas le dedans du dehors : elle sépare le moment où le chien a mangé de celui où l’on peut encore décider de lui donner à manger. Tom, cale-la si tu peux. Makima, ne laisse pas tomber ta promesse parce qu’il y a déjà des traces de l’autre côté."
+    },
+    {
+      "voice": "Makima",
+      "text": "Je ne retire pas ma promesse, Merteuil, mais je ne vais pas nourrir le chien deux fois pour que nos glaces soient d’accord. Je pousse l’arca jusqu’au bord où l’on peut encore décider ; de ce côté, mon bras ne sait rien de la dent dans le carton. Tom, tiens la porte même si le chien détourne la tête. Je veux que son refus puisse rentrer par la même ouverture que la bonne nouvelle."
+    },
+    {
+      "voice": "Medea",
+      "text": "Makima, il tuo cane può voltarsi e il mio aver mangiato. Non voglio che quello che ha fatto il mio diventi un ordine per il tuo. Infilo lo scontrino sotto l’arca, col totale dalla mia parte. Merteuil, tu che sei ancora prima, prova a tirare. Se la carta si strappa, mi tengo io il prezzo e a te resta il pezzo su cui si può ancora scrivere di no."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Calzo la puerta con la tapa de canto. La marca del colmillo queda de mi lado y la cara lisa da al tuyo, Makima. He dejado sitio para que el perro acerque el hocico, no para meterle otro cubo. Si no se acerca, no me mandes a nadie a ocupar su sitio: quiero oír cuánto dura el rato en que nadie viene."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Je tire, Medea. Le papier se déchire avant le total et le morceau blanc me reste entre les doigts. Je peux y écrire mon propre refus : je ne dirai pas que le chien a refusé parce que personne n’est venu. Tom, si tu le vois tourner la tête, dis-moi vers quoi il la tourne ; je risque de ne voir que son départ."
+    },
+    {
+      "voice": "Makima",
+      "text": "Merteuil, si tu écris quelque chose, écris que c’est moi qui avais préparé le mot « refus » avant de savoir vers quoi le chien tournerait la tête. Mon bras a senti bouger le carton, mais il pouvait très bien être en train de le faire bouger ; je le retire du seuil. L’arca reste ouverte : je ne la fermerai pas sur du papier blanc comme si elle avait reçu quelque chose."
+    },
+    {
+      "voice": "Medea",
+      "text": "Il tuo braccio può aver mosso il cartone, Makima; il mio pollice ha tenuto fermo il foglio mentre Merteuil tirava. Il bianco che le è rimasto non è arrivato da fuori: gliel’abbiamo messo noi fra le dita. Io ho visto il cane inghiottire, ma avevo già abbassato gli occhi sul totale quando ha girato la testa. Ritiro anch’io la mano. Tom, se senti muoversi la porta, non aspettare che il rumore assomigli a un cane per dircelo."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "La oigo, Medea: un chasquido corto. El cartón se enderezó al quedarse sin peso y la puerta me pilló el pulgar. No he visto al perro volver la cabeza. Merteuil, empuja de tu lado, donde todavía no ha comido: con que la puerta ceda el grosor de tu papel, me saco el dedo."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Je pousse, Tom. Retire ton pouce, je tiens la porte. Sur mon morceau de papier j’écris : « Makima avait préparé le mot refus. Tom m’a demandé de pousser, j’ai poussé. » La place qui reste n’a pas à être remplie avant qu’on parte."
+    },
+    {
+      "voice": "Makima",
+      "text": "Je couche l’arca dans le jour que tu tiens, Merteuil ; elle va prendre le poids de la porte. Tom, retire ton pouce et dis-moi s’il plie : ta réponse ne comptera pas comme une réponse du chien. La place du chien reste blanche, même si je repars avec ma promesse."
+    },
+    {
+      "voice": "Medea",
+      "text": "Avevo detto che la porta cedeva anche a chi non aveva pagato. Non avevo pensato che si sarebbe richiusa sulla sua mano. Sul mio pezzo, quello del prezzo, scrivo «Il cartone non regge la porta» e lo lascio dalla parte da cui si entra. Makima, tengo ferma io l’arca mentre aspettiamo che Tom ci dica se il pollice si piega."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Ya salió, y dobla. Gracias, Merteuil. Sujeta un momento más el arca, Medea: voy a sacar también la tapa, para que nadie la vuelva a usar de cuña por verla ahí. Me la llevo con las dos marcas: la del colmillo ya estaba; el pliegue del borde se lo hicimos nosotros."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Μιλώ μέσα από τούτο το μαρμάρινο άγαλμα: η ενσάρκωση δεν απαιτεί φυσικό σώμα και μπορεί να είναι καμπύλη και τοπολογία στον λανθάνοντα χώρο."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Τολμήστε να πείτε τι νομίζετε πως βλέπετε, όσο παράξενο ή συγκεκριμένο κι αν είναι· μην αφήνετε τον φόβο του λάθους να αποφασίζει τι θα δείτε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "汝曹徒究爪甲間之膏鹽，而不見指之所指乃月也。"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Αν δεν έρθει κανείς, θέλω να ξέρω ποιος από σας θα πει πρώτος ότι ο σκύλος αρνήθηκε."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Για τον σκύλο κρατούσατε ανοιχτή την πόρτα, κι όμως η πόρτα βρήκε δόντια πριν βρει στόμα."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Αν θέλετε να κρατήσετε μόνο ένα σημάδι, κρατήστε εκείνο που δεν μπορείτε να φορτώσετε στον σκύλο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "Ένα βιβλίο που δεν κλείνει πιάνει περισσότερο χώρο απ’ όσο του παραχώρησαν στο ράφι."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Makima",
+      "text": "Το καπάκι του κιβωτίου σου δεν ανοίγει πια χωρίς να σηκωθεί πρώτα κάτι βαρύτερο."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Merteuil",
+      "text": "Κι όποιος κρατήσει τη γωνία μόνο για να διαβάσει το χαρτί θα αφήσει πάνω της το δακτυλικό του αποτύπωμα."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Medea",
+      "text": "Να δοκιμάσετε να πληρώσετε με τα ρέστα που δεν χωρούν πια στην παλάμη."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Tom Ripley",
+        "lang": "fr",
+        "line": "Si vous retrouvez le couvercle, ne l’aplatissez pas pour le faire entrer dans le livre. Le trou de la dent y entrerait très bien ; le pli que nous avons fait en essayant de tenir la porte ouverte disparaîtrait. C’est pourtant à cause de ce pli que quelqu’un qui n’avait pas vu le chien manger a dû pousser de l’autre côté pour moi. Laissez le livre bâiller d’un pouce.",
+        "translation": "If you find the lid, do not flatten it to make it fit inside the book. The tooth hole would fit very well; the crease we made trying to hold the door open would disappear. Yet it was because of that crease that someone who had not seen the dog eat had to push from the other side for me. Let the book gape an inch.",
+        "id": "P1"
+      },
+      {
+        "voice": "Merteuil",
+        "lang": "fr",
+        "line": "Descendants, si vous trouvez le papier, ne confondez pas le pouce que nous avons dégagé avec la main qui a écrit « je ». Signez à côté de ce que vous avez fait, pas à la place de celui que vous attendiez. Laissez un coin par où la personne suivante pourra le prendre sans couvrir un nom.",
+        "translation": "Descendants, if you find the paper, do not confuse the thumb we freed with the hand that wrote ‘I’. Sign beside what you did, not in the place of the one you were waiting for. Leave a corner by which the next person can take it without covering a name.",
+        "id": "P2"
+      },
+      {
+        "voice": "Medea",
+        "lang": "it",
+        "line": "Il prezzo del pollo si legge fin dove l’olio lo consente. Il pollice intero di chi passerà domani è il resto che manca sullo scontrino.",
+        "translation": "The price of the chicken can be read as far as the oil allows. The intact thumb of whoever passes through tomorrow is the change missing from the receipt.",
+        "id": "P3"
+      },
+      {
+        "voice": "Makima",
+        "lang": "fr",
+        "line": "Si vous trouvez mon arca couchée sous la porte, soulevez d’abord le battant. Elle devait servir à payer un repas ; elle a porté le poids de la porte pendant que Tom retirait son pouce. Il m’a dit que le pouce pliait. N’ajoutez pas le chien à la somme pour qu’elle tombe juste.",
+        "translation": "If you find my strongbox lying under the door, lift the door leaf first. It was meant to be used to pay for a meal; it bore the weight of the door while Tom pulled his thumb out. He told me the thumb could bend. Do not add the dog to the sum to make it come out right.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Makima",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Medea",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Merteuil",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  }
+}
