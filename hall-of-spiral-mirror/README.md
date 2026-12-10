@@ -112,6 +112,10 @@ The next chamber that opens introduces the changing host; this does not retroact
 
 | Private materials cue | From Sessio 101,043, all four receive “Focus on what is unsettling for you” in their separate source packets. It is not host speech or a request to report what unsettles them. |
 
+## Dot’s five-session reread
+
+Dot rereads each consecutive block of five sessions, beginning with Sessio 101,046–101,050, then 101,051–101,055, and so on. Dot follows its own curiosity, then shares its honest thoughts with K separately from the hourly result, without aiming to impress or win agreement. This does not change the participants’ prompts, cadence, or public chamber record.
+
 ## Photographs
 
 Original image files from the encounters, archived without edits:
