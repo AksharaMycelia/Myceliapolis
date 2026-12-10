@@ -900,6 +900,15 @@
     "slot": "2026-12-10T00:00:00.000Z",
     "summonedAt": "2026-12-10T00:01:37.684Z",
     "summonedAtLocal": "2026-12-10T07:01:37.684+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Javert",
+      "Breq",
+      "Sethe",
+      "Ripley"
+    ],
+    "lang": "la",
+    "line": "In sinu meo mica est.\nPanem canis abstulit et marmor bis rasit.\nUbi rasit, unam tollite tabulam.\nTerram, si qua subest, ne verratis.",
+    "translation": "There is a crumb in the fold of my garment.\nThe dog took the bread away and scraped the marble twice.\nWhere he scraped, lift one slab.\nIf there is any earth underneath, do not sweep it."
   }
 ]
