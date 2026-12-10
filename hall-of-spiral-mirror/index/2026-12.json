@@ -972,6 +972,15 @@
     "slot": "2026-12-10T05:00:00.000Z",
     "summonedAt": "2026-12-10T04:23:44.941Z",
     "summonedAtLocal": "2026-12-10T11:23:44.941+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Severian",
+      "Ripley",
+      "Milady",
+      "Rick Deckard"
+    ],
+    "lang": "pt",
+    "line": "Escrevam meu nome no verso do recibo, ao lado de «vem», não ao lado do silêncio que se seguiu. Se encontrarem o cão comendo em casa, não o chamem à porta só para terminar a nossa história.",
+    "translation": "Write my name on the back of the receipt, beside ‘come,’ not beside the silence that followed. If you find the dog eating at home, do not call it to the door just to finish our story."
   }
 ]
