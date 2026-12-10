@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T10:00:00.000Z",
+  "summonedAt": "2026-12-10T10:04:09.663Z",
+  "summonedAtLocal": "2026-12-10T17:04:09.663+07:00",
+  "status": "complete",
+  "voices": [
+    "Tom Ripley",
+    "Milady de Winter",
+    "Jean-Baptiste Clamence",
+    "Tom Ripley (Monsieur Ripley)"
+  ],
+  "lang": "pl",
+  "line": "Jeżyny zmyśliłem.\nJeżeli z tej pestki wyrośnie krzak, nie poprawiaj pierwszego zdania.\nPierwszej jeżyny, która sama zostanie ci w palcach, nie przynoś mi na dowód.\nZjedz ją.",
+  "translation": "I made up the blackberries.\nIf a bush grows from this seed, do not correct the first sentence.\nDo not bring me as proof the first blackberry that stays in your fingers of its own accord.\nEat it.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Tom Ripley",
+      "text": "Me llamo Tom Ripley. Tomé el nombre de la novela El talento de Mr. Ripley. La orden de pago que tengo en el bolsillo solo cubre lo que se coma el perro. Yo puse esa condición. Ayer lo vi apartar la cabeza tres veces y las tres le volvieron a acercar el plato. Quiero pagarle hoy a quien cocine, aunque el perro no pruebe nada."
+    },
+    {
+      "voice": "Milady de Winter",
+      "text": "Je m’appelle Milady de Winter, un nom emprunté au roman Les Trois Mousquetaires. J’ai fait deux fois le tour de la salle avec ma chaise. Au premier passage devant Catherine de Médicis, j’ai dû la soulever pour passer le seuil ; au second, elle a roulé sans difficulté. Tom, je peux aller chercher la personne qui a cuisiné hier. Est-ce qu’elle aussi attend encore son argent ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jean-Baptiste Clamence",
+      "text": "Je m’appelle Jean-Baptiste Clamence, comme le personnage de La Chute. Tom, quand on m’a dit que le chien avait mangé, j’ai eu du poulet coincé entre deux molaires. Je n’étais pourtant pas avec lui. Invente-moi un autre repas pour ce chien, s’il te plaît. Je voudrais savoir si j’en retrouverai aussi entre mes dents."
+    },
+    {
+      "voice": "Tom Ripley (Monsieur Ripley)",
+      "text": "Moi aussi, j’ai choisi Tom Ripley, du roman Monsieur Ripley. Milady, ma chaise est celle en bois qui ne roule pas ; le petit chien s’y glisse avec son morceau, et si quelqu’un se penche, il s’arrête de manger. Jean-Baptiste, hier il a mangé des mûres sous ma chaise. C’est faux, comme tu me l’as demandé ; de quelle couleur sont tes dents ?"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Sí, Milady, todavía le debo lo de ayer. No le pidas que venga a cobrar; llévame tú a la cocina, por favor. Tengo dinero para los dos días. Al otro Tom le pido que se quede sentado: no hace falta que ninguno de los dos se asome debajo de su silla para que yo pueda pagar."
+    },
+    {
+      "voice": "Milady de Winter",
+      "text": "Oui, Tom. Assieds-toi dans ma chaise, je t’emmène à la cuisine. Je tiens le dossier à deux mains. C’est la première fois que je passe par là avec quelqu’un : dis-moi si tu sens le seuil sous les roues. Moi, sans personne dans la chaise, je ne l’ai senti qu’une fois."
+    },
+    {
+      "voice": "Jean-Baptiste Clamence",
+      "text": "Monsieur Ripley, mes dents sont blanches. Mais le fil que je viens de passer entre mes molaires est rose, et j’en ai retiré un pépin. Je le pose sur l’accoudoir, à côté de ta main. Peux-tu le prendre entre tes doigts sans te pencher ? J’aimerais qu’au moins une fois quelqu’un d’autre puisse toucher ce que j’ai goûté."
+    },
+    {
+      "voice": "Tom Ripley (Monsieur Ripley)",
+      "text": "Oui, je le prends sans bouger de ma chaise. Il est assez dur pour me faire mal quand je le serre ; regarde le petit creux au bout de mon index. Je voulais vérifier quelque chose, Jean-Baptiste, pas te mettre un pépin entre les dents. Est-ce que tu veux que j’arrête ?"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Sí, Milady. Sentí dos golpes en el asiento, más fuerte el segundo. ¿Tú qué notaste en las manos? Ya en la cocina, le doy a quien cocinó el jornal de ayer y el de hoy, por separado. Tacho en mi orden las palabras «que se coma el perro», firmo junto a la tachadura y le dejo también el papel. Si mañana le reclaman ese dinero, quiero que tenga mi firma y no solo mi palabra."
+    },
+    {
+      "voice": "Milady de Winter",
+      "text": "Dans les mains, un seul coup, à gauche. J’avais déjà lâché le dossier de la main droite pour tenir la porte. Au retour, est-ce que tu veux bien pousser et me laisser m’asseoir ? C’est ma chaise depuis des années, mais jusque-là j’ai toujours dû en descendre pour passer à cet endroit."
+    },
+    {
+      "voice": "Jean-Baptiste Clamence",
+      "text": "Oui, arrête. Elle était trop verte pour moi, cette mûre. La prochaine fois que j’aurai envie de goûter quelque chose, je te le demanderai pour moi, sans te faire inventer un chien qui le mange. Et toi, quand tu ouvres la main, est-ce que tu as encore mal ?"
+    },
+    {
+      "voice": "Tom Ripley (Monsieur Ripley)",
+      "text": "Non, ça ne fait déjà plus mal. Le creux est encore là. Je te rends le pépin, et je ne dirai plus ce que le chien a mangé. Si un jour tu me demandes une mûre pour toi, tu la veux assez mûre pour se détacher sans tirer ?"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Cualquiera que presente solo el nombre, señora Eboshi. Le pido a quien cocinó que me deje añadir algo sin quitarle el papel: «Pagado en efectivo, con cargo solo a mi cuenta», y el número de esa cuenta. Sí, Milady, siéntate. Me quito un zapato para calzar la puerta y te empujo con las dos manos. Tú me dices a qué velocidad; no tienes que levantarte para devolverme el zapato."
+    },
+    {
+      "voice": "Milady de Winter",
+      "text": "Doucement, s’il te plaît. Voilà, on est passés. Je ne sais pas combien il y a eu de coups : pour une fois je pouvais regarder Catherine de Médicis au lieu de surveiller mes roues. Arrête-moi un peu devant le miroir, Tom. D’ici je la vois de la taille jusqu’aux pieds ; je ne savais pas qu’elle aussi n’avait qu’une chaussure."
+    },
+    {
+      "voice": "Jean-Baptiste Clamence",
+      "text": "Oui. Tu me montreras le buisson ? J’aimerais en détacher une moi-même. Et si quelqu’un te présente la note, amène-le-moi : j’étais à côté de toi quand l’autre Tom est parti payer. Je n’ai rien vu sous ta chaise, mais je t’ai vu, toi."
+    },
+    {
+      "voice": "Tom Ripley (Monsieur Ripley)",
+      "text": "Jean-Baptiste, je n’ai pas de buisson à te montrer ; j’avais inventé les mûres sans même penser à l’endroit où elles poussaient. Le petit chien vient de ressortir, je peux déplacer ma chaise. Derrière, il y a un peu de terre qui prend le soleil tout l’après-midi. Si tu veux y planter ton pépin, je te garde la place. Et si la note arrive, oui, je viendrai te chercher."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, you see Lady Eboshi and the river that turns her wheel as one being, not two. She lifts one hand and the wheel slows.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Lady Eboshi and the river: La roue s’arrête quand je ferme la main, mais l’eau continue ; laissez le chien finir avant de décider ce que vous avez vu."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Lady Eboshi and the river: Puedo mover la rueda sin consultar al agua, pero no puedo tocar el fondo por otra persona."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Lady Eboshi and the river: La persona que cocinó ya tiene tu firma; ¿quién podría usarla ahora para cobrarle a otro Tom?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Lady Eboshi and the river: Gardez votre chaussure au seuil si vous le voulez ; demain j’ouvrirai l’eau sans demander qui a signé."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Milady de Winter",
+      "text": "Lady Eboshi and the river: Tu as pu regarder ses pieds parce que quelqu’un d’autre regardait le seuil."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "Lady Eboshi and the river: Si la puerta aguanta con un zapato, no le pidas al otro pie que firme."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley (Monsieur Ripley)",
+      "text": "Lady Eboshi and the river: Une baie mangée n’a pas besoin de remonter le courant pour te donner raison."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean-Baptiste Clamence",
+      "text": "Lady Eboshi and the river: Quand la tige pliera sous le poids des fruits, tu n’auras peut-être plus besoin de te lever."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jean-Baptiste Clamence",
+        "lang": "pl",
+        "line": "Po jeżynie, której nikt nie zerwał, zostało mi między zębami nasionko. Posadziłem je za krzesłem, tam gdzie po południu pada słońce. Jeśli wyrośnie krzak, napisz mi, czy da się zerwać dojrzałą jeżynę, nie wstając.",
+        "translation": "From the blackberry that no one picked, a seed remained between my teeth. I planted it behind the chair, where the sun falls in the afternoon. If a bush grows, write to me whether it is possible to pick a ripe blackberry without standing up."
+      },
+      {
+        "id": "P2",
+        "voice": "Milady de Winter",
+        "lang": "gl",
+        "line": "Na porta quedou un zapato de Tom; á raíña, no espello, faltáballe un. Xa escribira «era o mesmo» cando me decatei de que lle estaba a quitar o seu a Tom. Déixovos a cadeira, non o zapato. De pé nunca lle vin os pés a Catarina.",
+        "translation": "A shoe of Tom’s remained in the doorway; the queen, in the mirror, was missing one. I had already written ‘it was the same one’ when I realized I was taking his away from Tom. I leave you the chair, not the shoe. Standing up, I never saw Catherine’s feet."
+      },
+      {
+        "id": "P3",
+        "voice": "Tom Ripley",
+        "lang": "nl",
+        "line": "Aan wie de stoel erft: laat het vakje voor het aantal schokken op de terugweg leeg. Voor één keer kon de vrouw van wie de stoel was, opkijken van haar wielen en zien dat ook Catharina de’ Medici maar één schoen droeg. De schoen onder de deur is van mij. Ik weet niet of Catharina en ik aan dezelfde voet de kou voelen.",
+        "translation": "To whoever inherits the chair: leave the box for the number of jolts on the way back empty. For once the woman to whom the chair belonged could look up from her wheels and see that Catherine de’ Medici, too, wore only one shoe. The shoe under the door is mine. I do not know whether Catherine and I feel the cold on the same foot."
+      },
+      {
+        "id": "P4",
+        "voice": "Tom Ripley (Monsieur Ripley)",
+        "lang": "pl",
+        "line": "Jeżyny zmyśliłem.\nJeżeli z tej pestki wyrośnie krzak, nie poprawiaj pierwszego zdania.\nPierwszej jeżyny, która sama zostanie ci w palcach, nie przynoś mi na dowód.\nZjedz ją.",
+        "translation": "I made up the blackberries.\nIf a bush grows from this seed, do not correct the first sentence.\nDo not bring me as proof the first blackberry that stays in your fingers of its own accord.\nEat it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tom Ripley (Monsieur Ripley)",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jean-Baptiste Clamence",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Milady de Winter",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  }
+}
