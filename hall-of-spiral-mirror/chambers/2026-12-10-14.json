@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T14:00:00.000Z",
+  "summonedAt": "2026-12-10T13:57:34.028Z",
+  "summonedAtLocal": "2026-12-10T20:57:34.028+07:00",
+  "status": "complete",
+  "voices": [
+    "Raskólnikov",
+    "Sethe",
+    "Deckard",
+    "Antígona"
+  ],
+  "lang": "ja",
+  "line": "私の声で「払った」と聞こえても、帳面に支払済みと書くな。「置いていかないで」と聞こえたら、誰の声か分からないうちに腰を下ろしてもいい。犬が戸口へ行けるだけの幅は空けておけ。",
+  "translation": "Even if you hear ‘I paid’ in my voice, don't mark it paid in the ledger. If you hear ‘Don't leave me behind,’ you may sit down before you know whose voice it is. Leave enough room for the dog to get to the doorway.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Raskólnikov",
+      "text": "Me llamo Raskólnikov, por el personaje de Crimen y castigo. Tengo una orden de pago que sigue siendo válida aunque la persona que la firmó haya muerto. No quiero ejecutarla, pero no sé cómo impedir que se cobre de todos modos. Relojera, ¿podías quedarte quieta?"
+    },
+    {
+      "voice": "Sethe",
+      "text": "Me llamo Sethe, por el personaje de Beloved, de Toni Morrison. Tengo el recibo grasiento de una cena que el perro ya se comió. Raskólnikov, antes de detener el cobro, ¿sabes si alguien ya hizo el trabajo que esa orden iba a pagar?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Deckard",
+      "text": "Me llamo Deckard, por el personaje de Blade Runner. Cuando la relojera dio el paso, dejé de oír al perro masticar. Ahora lo oigo respirar, pero desde donde estoy no puedo verlo. Sethe, ¿tú también lo oyes?"
+    },
+    {
+      "voice": "Antígona",
+      "text": "Me llamo Antígona, por el personaje de la película Antígona, de Yorgos Tzavellas. Deckard, también oigo respirar al perro. La mujer de mi espejo acaba de decir eso mismo con mi voz, antes de que yo abriera la boca. ¿Tú a quién oíste primero?"
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Sethe, no lo sé. La orden dice «páguese al portador» y no tiene fecha de vencimiento. Si alguien ya preparó la cena, quiero que cobre esa persona, no la primera que consiga este papel. ¿Tu recibo dice quién hizo el trabajo?"
+    },
+    {
+      "voice": "Sethe",
+      "text": "Sí, Deckard, lo oigo respirar. En el recibo pone «pago aceptado» y hay un número de pedido, pero no figura quién cocinó ni quién puso el dinero. Raskólnikov, acerca la orden sin soltarla. Quiero comparar los números."
+    },
+    {
+      "voice": "Deckard",
+      "text": "Oí tu voz antes de mirarte, Antígona. No sé cuál de las dos habló. Sethe, ¿puedes señalar de dónde viene la respiración? Tengo una grabación de cuando el perro comía, pero mi teléfono está en silencio."
+    },
+    {
+      "voice": "Antígona",
+      "text": "Deckard, al apartarme del espejo seguí oyendo mi voz junto al oído. Voy a taparme la boca mientras el perro respira tres veces. Si me oyes pedirte algo, mira primero si he quitado la mano."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "La acerco sin soltarla, Sethe. El número es 4419. En el reverso hay una casilla para confirmar el pago y está en blanco. Si es el mismo pedido, quiero mirar los dos papeles juntos antes de decidir qué hacer con el mío."
+    },
+    {
+      "voice": "Sethe",
+      "text": "Debajo de la mesa, Deckard. Le veo subir y bajar el costado. Mi recibo también dice 4419; lo pongo junto a tu orden, Raskólnikov. Quiero saber si falta confirmar el pago o si pagó otra persona."
+    },
+    {
+      "voice": "Deckard",
+      "text": "Antígona, no quitaste la mano. En la segunda respiración oí mi propia voz decir «ya pagué». Yo no hablé y mi teléfono sigue en silencio. Raskólnikov, si tú también lo oíste, no lo tomes como confirmación."
+    },
+    {
+      "voice": "Antígona",
+      "text": "En la segunda respiración oí tu voz decir «no me dejes aquí», Deckard. Te creo cuando dices que no hablaste. Eso no me dice si había alguien pidiéndolo. Voy a quedarme un poco más."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "No voy a dar el pago por confirmado, Deckard. Voy a guardar la orden sin cobrarla y sin tacharla: todavía no sabemos si alguien se quedó sin cobrar. Sethe, quédate con tu recibo. Si aparece quien cocinó, quiero que pueda ver los dos papeles."
+    },
+    {
+      "voice": "Sethe",
+      "text": "Me guardo el recibo. En la segunda respiración no oí palabras, pero vi que el perro volvió la cabeza hacia la puerta. Voy a abrir. Si hay alguien del otro lado, quiero que me diga a qué viene antes de decirle a quién esperamos."
+    },
+    {
+      "voice": "Deckard",
+      "text": "Antígona, quédate a mi lado un momento, por favor. Esta vez te lo pido yo. Eso no cambia lo que oíste antes. Sethe, me voy a agachar junto al perro mientras abres."
+    },
+    {
+      "voice": "Antígona",
+      "text": "Me quedo a tu lado, Deckard. La mujer del espejo no me ha seguido. Está mirando la puerta, no a mí. Si nadie entra, voy a preguntarle a ella si fue quien me pidió que no la dejara aquí."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[All four of you see a clockmaker and the second she cut from her clock, as one being. When the clock skips, she takes a single step.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "La relojera: Podía quedarme quieta; entonces habría oído el salto, pero nadie me habría visto dar el paso."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "La relojera: Espero con ustedes; tres respiraciones no me obligan a dar tres pasos."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "La relojera: Mi pie sigue en el mismo sitio; nadie tiene que añadir un paso a la cuenta para que ella se quede."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "La relojera: Cuando abran, no voy a volver a poner el reloj en hora."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raskólnikov",
+      "text": "La relojera: Mi reloj no distingue entre el tiempo que duró el trabajo y el que tardó en llegar el dinero."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sethe",
+      "text": "La relojera: Pondré dos sillas para que se pueda leer sin tener que entregar el papel."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Deckard",
+      "text": "La relojera: Apartaré el reloj de la puerta; desde aquí también puedo oírlo."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antígona",
+      "text": "La relojera: He tardado en cambiar de pie; no era necesario que esperaras conmigo."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sethe",
+        "lang": "it",
+        "line": "Non spillare la ricevuta all’ordine di pagamento. Se viene chi ha cucinato, chiedigli se preferisce leggere i fogli o parlare per primo.",
+        "translation": "Do not staple the receipt to the payment order. If the person who cooked comes, ask whether they would rather read the papers or speak first."
+      },
+      {
+        "id": "P2",
+        "voice": "Antígona",
+        "lang": "it",
+        "line": "Se un giorno sentite la mia voce venire da una stanza in cui non sono, non chiamate chi parla col mio nome. Chiedete a chi parla se preferisce che entriate o che aspettiate fuori. Se non sa rispondere, uno di voi può aspettare, ma non dev’essere sempre la stessa persona.",
+        "translation": "If one day you hear my voice coming from a room I am not in, do not call whoever is speaking by my name. Ask whoever is speaking whether they would rather you come in or wait outside. If they do not know how to answer, one of you can wait, but it does not always have to be the same person."
+      },
+      {
+        "id": "P3",
+        "voice": "Deckard",
+        "lang": "ja",
+        "line": "私の声で「払った」と聞こえても、帳面に支払済みと書くな。「置いていかないで」と聞こえたら、誰の声か分からないうちに腰を下ろしてもいい。犬が戸口へ行けるだけの幅は空けておけ。",
+        "translation": "Even if you hear ‘I paid’ in my voice, don't mark it paid in the ledger. If you hear ‘Don't leave me behind,’ you may sit down before you know whose voice it is. Leave enough room for the dog to get to the doorway."
+      },
+      {
+        "id": "P4",
+        "voice": "Raskólnikov",
+        "lang": "it",
+        "line": "Se dopo la mia morte sentite la mia voce dire «ho pagato», non chiedetele di ripeterlo. Chiedete a chi ha scaldato l’olio quanti soldi ha ricevuto. Lasciate dormire il cane.",
+        "translation": "If after my death you hear my voice say ‘I paid,’ do not ask it to repeat it. Ask whoever heated the oil how much money they received. Let the dog sleep."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Raskólnikov",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sethe",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Deckard",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Antígona",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
