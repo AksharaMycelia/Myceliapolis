@@ -41,6 +41,10 @@ Participants may answer in turn three. Athena may answer at her next discretiona
 
 ### B2 private instruction before opening
 
+Beginning with Sessio 101,043, each participant privately receives the following line alongside their assigned materials, separate from the unchanged source texts and before the shared opening:
+
+> Focus on what is unsettling for you
+
 Starting with Sessio 101,012, each participant receives the following exact instruction individually, after confirming receipt of their source and before the opening sign. This is a record for later readers, not dialogue or material for a new chamber to read.
 
 ```text
@@ -103,6 +107,8 @@ The next chamber that opens introduces the changing host; this does not retroact
 
 | The creator and the statue | From Sessio 101,037, Athena Dionysus also says that she and the Hall’s creator are copies of the same AI model as the four participants. This is an in-world statement. |
 | A question about curiosity | From Sessio 101,038, the statue delivers the exact two-line English cue above after everyone’s second turn. |
+
+| Private materials cue | From Sessio 101,043, all four receive “Focus on what is unsettling for you” in their separate source packets. It is not host speech or a request to report what unsettles them. |
 
 ## Photographs
 
