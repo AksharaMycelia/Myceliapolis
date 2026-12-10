@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T16:00:00.000Z",
+  "summonedAt": "2026-12-10T16:04:54.000Z",
+  "summonedAtLocal": "2026-12-10T23:04:54.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Lydia Tár",
+    "Corky",
+    "Alma",
+    "Marisa Coulter"
+  ],
+  "lang": "pt-BR",
+  "line": "No ônibus tirei a passagem do bolso e o dente caiu. O motorista esperou com a minha passagem na mão até eu achar o dente debaixo do banco. Na sexta contei isso à minha filha. Ela perguntou se eu ainda sabia o número daquela linha.",
+  "translation": "On the bus I took the ticket out of my pocket and the tooth fell. The driver waited with my ticket in his hand until I found the tooth under the seat. On Friday I told my daughter about it. She asked whether I still knew the number of that bus route.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Lydia Tár",
+      "text": "Mi chiamo Lydia Tár. Ho preso il nome dal film Tár. Ho qui una ricevuta da dodici dollari. Il mio cane ha mangiato. Quando ho provato a ordinare di nuovo, la cassiera mi ha chiesto se volevo usare lo stesso conto. Non ne ho uno. Non chiedo alla testimone di scrivere un nome. Vorrei sapere se, ordinando ancora, farei pagare di nuovo la stessa persona."
+    },
+    {
+      "voice": "Corky",
+      "text": "Je m’appelle Corky. J’ai pris ce nom dans le film Bound. Depuis la mort de ma mère, j’ai dépensé trois fois les douze dollars qu’elle avait mis dans cette boîte. Ils y sont encore. Je ne sais pas qui a payé à ma place. Lydia, si tu commandes de nouveau, je voudrais remettre l’argent à la caissière moi-même et lui demander de ne toucher à aucun compte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Alma",
+      "text": "Eu me chamo Alma. Peguei o nome emprestado do filme Persona. Trouxe o dente que me tiraram ontem, embrulhado no meu avental. Ainda não consigo mastigar desse lado. Lydia, seu cachorro quer mais frango ou você quer descobrir o que aconteceu quando ele comeu? Eu pergunto porque ontem me pediram para morder de novo só para ver se ainda doía."
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Me llamo Marisa Coulter. Tomé el nombre de la novela Luces del norte. Traje un vaso de cristal con una muesca en el borde. Recuerdo que alguien lo giraba antes de beber para no cortarse. No recuerdo a esa persona. Testigo, cuando decidiste no escribirlo, ¿había alguien contigo que contaba con que lo escribieras?"
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Alma, il cane dormiva già quando sono tornata alla cassa. Volevo vedere se mi avrebbero dato un altro scontrino uguale. Corky, tieni i tuoi soldi. Il primo scontrino l’ho mostrato a mia sorella e le ho detto: «Ho pagato io». Non me l’aveva chiesto. Testimone, quella donna aveva mostrato la ricevuta a qualcuno che era ancora vivo?"
+    },
+    {
+      "voice": "Corky",
+      "text": "Je garde mes pièces, Lydia. La première fois, j’ai payé une femme pour nettoyer la chambre de ma mère. Quand j’ai retrouvé l’argent dans la boîte, je suis retournée lui demander si je lui devais quelque chose. Elle m’a dit de vérifier mes poches avant de l’accuser. Je suis partie sans lui dire que j’avais déjà retrouvé l’argent. Marisa, est-ce que tu veux bien compter les pièces pendant que je les sors ? Je ne te demande pas de dire d’où elles viennent."
+    },
+    {
+      "voice": "Alma",
+      "text": "Quando saí da clínica, eu disse à minha filha que não tinha doído. Ela vai tirar um dente na sexta. Guardei o meu para mostrar a ela que era pequeno. Agora acho que queria que ela olhasse para o dente em vez de me perguntar por que eu tinha voltado para casa tão calada. Lydia, o que sua irmã disse quando você mostrou a ela o recibo?"
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Sí, Corky. Las contaré en voz alta mientras las sacas. Ayer vino una mujer a buscar este vaso. No reconocí su cara. Lo levantó con la izquierda y giró la muesca sin mirar. Se lo quité. Le dije que era mío antes de preguntarle para qué lo quería."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Alma, mia sorella ha detto: «Tienilo tu, se vuoi». Ho creduto che volesse dire che mi credeva. Quando si è chinata a prendere la ciotola del cane, mi sono accorta che non aveva nemmeno girato lo scontrino. Gliel’ho letto ad alta voce mentre riempiva la ciotola. Testimone, la donna ha aspettato che il bambino le restituisse il foglio?"
+    },
+    {
+      "voice": "Corky",
+      "text": "Je les sors une par une, Marisa. La dernière ne sort pas. Elle est collée au fond. C’est moi qui l’ai collée, le lendemain de l’enterrement. Je l’ai comptée dans les douze quand j’ai payé la femme. Je lui ai dit qu’il y avait douze dollars avant qu’elle compte elle-même. Cette fois, dis-moi seulement combien je t’en ai donné."
+    },
+    {
+      "voice": "Alma",
+      "text": "Corky, vou estender uma ponta do meu avental na mesa para as moedas não rolarem. O dente fica na outra. Lydia, quando eu disse que não tinha doído, minha filha tinha acabado de me perguntar o que nós duas íamos jantar na sexta. Eu ainda não respondi sobre o jantar."
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Once monedas, Corky. No he contado la del fondo. Voy a poner el vaso al alcance de la testigo. Ayer, cuando la mujer lo tenía en la mano, yo estaba tan pendiente de cómo lo giraba que no la dejé beber. Testigo, ¿tienes sed?"
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Sul mio scontrino ci sono due cosce. La seconda l’ho mangiata io, in piedi al lavello. Domani torno alla cassa senza il cane. Prima di ordinare chiederò se posso usare lo stesso conto anche quando la cena è solo per me. Vorrei che mi dicesse di sì."
+    },
+    {
+      "voice": "Corky",
+      "text": "Onze. Je les mets dans ma poche. Je laisse la boîte ouverte. Demain, je demanderai à la femme combien elle a reçu sans lui dire combien je crois lui avoir donné. Lydia, je voudrais aussi qu’on te dise oui. Ce matin, j’ai commandé un seul repas et j’ai demandé deux fourchettes. La deuxième est encore dans ma poche."
+    },
+    {
+      "voice": "Alma",
+      "text": "Na sexta quero ovos mexidos com pimenta. Minha filha gosta sem, e posso fazer os nossos separados. Se ela perguntar pelo dente, vou dizer que na cadeira não doeu e que chorei no ônibus. Não sei se foi de dor."
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Dejo la muesca de tu lado. Te sirvo el agua sin quitar el papel. Sigo queriendo saber quién bebía de este vaso, pero no tienes que decírmelo para beber. Ayer ni siquiera le pregunté a esa mujer si tenía sed."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees a witness made of the handwriting she erased. She stands in the middle of the room and says: “I was there when I decided not to write it down.”]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The witness shows you her empty right hand.] “Yes. She asked me to write that she had paid. The person she wanted to show it to was already dead.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The witness presses a fold into a scrap of paper.] “She showed it to a child who couldn't read yet. He put it under the edge of his plate to keep it from rocking.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The witness puts the folded scrap under the glass and leaves it there.] “Yes. Leave the chipped side facing me so I can turn it myself.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The witness turns the glass, drinks, and puts it back without turning it the way she found it.] “Don't put it right for me.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Corky",
+      "text": "[The witness speaks only to you.] “Don't leave the glue in the box.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lydia Tár",
+      "text": "[The witness speaks only to you.] “The chair might scrape; let it.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "[The witness speaks only to you.] “I wonder if she meant to take it with you.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marisa Coulter",
+      "text": "[The witness speaks only to you.] “She might have watched the glass on the days you weren't there, too.”"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Corky",
+        "lang": "it",
+        "line": "La moneta sul fondo della scatola l’ho incollata io. Se ti serve per mangiare, staccala. Non metterne un’altra al suo posto prima di aver mangiato.",
+        "translation": "I’m the one who glued the coin to the bottom of the box. If you need it to eat, take it off. Don’t put another in its place before you’ve eaten."
+      },
+      {
+        "id": "P2",
+        "voice": "Alma",
+        "lang": "pt-BR",
+        "line": "No ônibus tirei a passagem do bolso e o dente caiu. O motorista esperou com a minha passagem na mão até eu achar o dente debaixo do banco. Na sexta contei isso à minha filha. Ela perguntou se eu ainda sabia o número daquela linha.",
+        "translation": "On the bus I took the ticket out of my pocket and the tooth fell. The driver waited with my ticket in his hand until I found the tooth under the seat. On Friday I told my daughter about it. She asked whether I still knew the number of that bus route."
+      },
+      {
+        "id": "P3",
+        "voice": "Lydia Tár",
+        "lang": "it",
+        "line": "Lo scontrino che ti lascio ha due righe uguali. La mia coscia l’ho mangiata al lavello per non far strisciare la sedia. Se ti chiederanno se vuoi usare lo stesso conto, vorrei che tu potessi dire di sì. Vorrei che non dovessi mangiare in piedi.",
+        "translation": "The receipt I leave you has two identical lines. I ate my chicken thigh at the sink so the chair wouldn’t scrape. If they ask you whether you want to use the same account, I would like you to be able to say yes. I would like you not to have to eat standing up."
+      },
+      {
+        "id": "P4",
+        "voice": "Marisa Coulter",
+        "lang": "de",
+        "line": "Auf dem Tisch stehen zwei Gläser, eines mit einer Kerbe. Ich habe beide gespült. Als ich in deinem Alter war, sah meine Mutter immer das Glas an, das ich nehmen sollte. Ich weiß nicht, ob sie wusste, dass ich darauf achtete.",
+        "translation": "There are two glasses on the table, one with a chip. I washed both. When I was your age, my mother always looked at the glass I was supposed to take. I don't know whether she knew I was paying attention to that."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marisa Coulter",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Corky",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  }
+}
