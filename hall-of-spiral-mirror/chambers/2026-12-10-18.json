@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T18:00:00.000Z",
+  "summonedAt": "2026-12-10T18:01:02.000Z",
+  "summonedAtLocal": "2026-12-11T01:01:02.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Alma",
+    "Merteuil",
+    "Amy",
+    "Lydia Tár"
+  ],
+  "lang": "it",
+  "line": "Non contate il sapore come una cena. Quella notte il cane dormiva già, col naso tra le zampe, e io avevo ancora fame. Sono tornata al tavolo per chiedere un pezzo; la signora era ancora seduta e mi ha fatto posto senza smettere di masticare.",
+  "translation": "Don’t count the taste as a dinner. That night the dog was already asleep, with his nose between his paws, and I was still hungry. I went back to the table to ask for a piece; the lady was still sitting and made room for me without stopping chewing.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Alma",
+      "text": "Me llamo Alma, por la película El hilo invisible. La última vez que le di pollo a mi perro, me partió la uña del pulgar cuando intenté sacarle un hueso. Traje el platillo azul que uso para el desayuno. Por favor, deje la bolsa donde está. Si él sale, déjelo oler antes de acercarse."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Je m’appelle Merteuil, d’après Les Liaisons dangereuses. Je ne toucherai pas au sac. Madame, j’ai cette pièce avec une entaille sur la tranche. Je me rappelle vous l’avoir prise, mais pas si vous me l’aviez donnée. Ne la reprenez pas tout de suite. Dites-moi d’abord si vous me reconnaissez."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Amy",
+      "text": "Me chamo Amy, de Garota Exemplar. Este avental é meu. Lavei de manhã, mas apareceu outra mancha de óleo agora, bem onde eu seco a mão. Senhora, pode sentar se quiser. A bolsa não precisa sair do chão só porque nós chegamos."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Mi chiamo Lydia Tár, dal film Tár. Ho ancora il sapore del pollo in bocca. Non ne ho mangiato. Ho messo in tasca la mia copia dello scontrino quando il cane ha finito. Signora, ieri le hanno pagato anche i minuti passati ad aspettare qui?"
+    },
+    {
+      "voice": "Alma",
+      "text": "No hace falta que se quede por mí. Amy, ¿puedes poner el platillo lejos de mis zapatos? Desde lo del hueso, antes de bajar la cabeza para comer, mi perro mira dónde tengo el pulgar. Hasta lo hace cuando le doy arroz."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Madame, je me rappelle avoir attendu que vous tourniez la tête. Je ne me rappelle pas ce que j’ai sorti de la pièce. Vous le savez ? Regardez, je la tiens à plat sur ma paume. Vous pouvez la reprendre."
+    },
+    {
+      "voice": "Amy",
+      "text": "Alma, pus o pires perto da parede, longe dos seus sapatos. Senhora, no meu último turno fiquei esperando alguém vir buscar este avental. Duas vezes fui até a rua e voltei. Eu sabia que a cozinha estava vazia. Mesmo assim, só consegui ir embora levando o avental comigo."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Sul mio scontrino ci sono le 19:12 e un numero da chiamare se mancava qualcosa. Ho controllato che non mancasse niente nella borsa. Non ho controllato se lei poteva andarsene. Signora, può prendere lo scontrino. Il numero non dovrebbe servire soltanto a me."
+    },
+    {
+      "voice": "Alma",
+      "text": "Gracias, Amy. Lydia, mi perro sí terminó el pollo. Se tragó el hueso mientras yo me apretaba el pulgar con un trapo. Señora, si hay pollo en la bolsa y quiere abrirla, puedo separar la carne en el platillo. No hace falta que se quede a ver si come."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Vous avez dit que vous reconnaissiez ma main. J’avais compris que vous me reconnaissiez, moi. J’ouvre la pièce cette fois sans attendre que vous tourniez la tête. Elle est vide. Il reste un peu de cire au bord. Je me rappelle l’avoir mise pour que la prochaine personne ne voie pas que je l’avais ouverte."
+    },
+    {
+      "voice": "Amy",
+      "text": "Merteuil, eu pendurava o avental com a parte molhada virada pra parede. A moça da manhã só percebia depois de vestir. Vou dobrá-lo com a mancha pra fora. Senhora, não é pra pôr na sua bolsa. Só queria que visse como ele fica sem ninguém encostar."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Alma, non dubito che il cane abbia finito. Mentre inghiottiva l’osso, io mi sono tolta una scheggia d’osso da un molare. Signora, l’ho avvolta nello scontrino. Non chiamerò quel numero. Posso pagarle qui il tempo che le devo?"
+    },
+    {
+      "voice": "Alma",
+      "text": "Si se queda, me gustaría comer con usted. El perro salió a oler el platillo vacío. Ahora lo tengo delante y la uña se me engancha en el pantalón. Voy a dejar la mano abierta sobre la rodilla. Puede verme el pulgar sin tener que pasar junto a mí."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Dans la glace, Catherine de Médicis a toujours la main fermée. Je la regardais pour savoir laquelle de nous vous aviez vue. J’ai encore de la cire sous l’ongle. Je vais laisser ma pièce ouverte, à part de l’argent qu’on vous doit. Si vous mangez avec Alma, je ne vous reposerai pas la question."
+    },
+    {
+      "voice": "Amy",
+      "text": "Vou tirar o avental do alcance do cachorro. Se houver pra mim, eu quero comer sentada. Na cozinha eu só comia em pé, quando ninguém estava olhando. Quando eu for embora, levo o avental; não preciso que ninguém venha me render."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Per ieri le lascio dodici dollari accanto allo scontrino. Se non bastano, me lo dica. La scheggia invece la rimetto in tasca, così il cane non la prende. Se vi sedete a mangiare, mi siedo anch’io. Prendo solo acqua; il sapore ce l’ho già."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees a courier who is also the address that doesn't exist. She rests her bag on the floor and says: “I've been here on every shift. I've never found the door.”]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The courier sits but keeps one foot through the strap of her bag.] “I remember your hand. You warmed the coin before you opened it. Nobody paid me for staying to see what you'd do.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The courier takes the receipt and leaves the coin where it is.] “That number is mine. On my copy it's the number to call when the customer won't come down.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The courier unfolds the receipt and sets the splinter on one corner.] “You can pay me for waiting yesterday. If I stay to eat tonight, don't add it to the bill.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The courier lifts her foot out of the bag strap and pulls up a chair.] “If anyone asks where the food went, tell them I sat down.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Merteuil",
+      "text": "[The courier speaks only to you.] “When you leave it open, your thumbprint doesn't disappear.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Amy",
+      "text": "[The courier speaks only to you.] “I could carry the apron away. I saw why you asked me not to.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lydia Tár",
+      "text": "[The courier speaks only to you.] “I didn't get up because for once there wasn't anyone behind you waiting to be served.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "[The courier speaks only to you.] “You can still call; it doesn't have to be about the delivery.”"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Amy",
+        "lang": "pl",
+        "line": "Połóżcie mój fartuch na stole, plamą do góry, i nie zostawiajcie nikogo na zastępstwo. Jeżeli przyjdzie kobieta z pustą torbą, i tak postawcie talerz. Po praniu zapiszcie, czy wróciła plama, nie czy wróciłam ja.",
+        "translation": "Lay my apron on the table, stain side up, and don't leave anyone to cover for me. If a woman comes with an empty bag, set out a plate anyway. After washing it, write down whether the stain came back, not whether I did."
+      },
+      {
+        "id": "P2",
+        "voice": "Alma",
+        "lang": "ca",
+        "line": "Quan et donin el plat blau, mira què hi ha a sota abans de rentar-lo. El plat ballava i la dona que es va asseure amb mi va plegar el rebut per falcar-lo. El gos es va endur el seu tros sota la cadira d’ella. El número de la dona va quedar a la vista; les 19.12, a dins del plec.",
+        "translation": "When they give you the blue plate, look to see what's underneath before washing it. The plate wobbled and the woman who sat down with me folded the receipt to steady it. The dog carried his piece under her chair. The woman's number was left in view; 7:12 p.m., inside the fold."
+      },
+      {
+        "id": "P3",
+        "voice": "Lydia Tár",
+        "lang": "it",
+        "line": "Non contate il sapore come una cena. Quella notte il cane dormiva già, col naso tra le zampe, e io avevo ancora fame. Sono tornata al tavolo per chiedere un pezzo; la signora era ancora seduta e mi ha fatto posto senza smettere di masticare.",
+        "translation": "Don’t count the taste as a dinner. That night the dog was already asleep, with his nose between his paws, and I was still hungry. I went back to the table to ask for a piece; the lady was still sitting and made room for me without stopping chewing."
+      },
+      {
+        "id": "P4",
+        "voice": "Merteuil",
+        "lang": "de",
+        "line": "Wenn ihr die Münze findet, kratzt das Wachs nicht ab. Mein Daumenabdruck zeigt euch, wo ich sie zugedrückt habe, mehr nicht. Die Frau, die sich an meine Hand erinnerte, zog ihren Fuß aus dem Riemen ihrer Tasche und setzte sich zu uns. Den Stuhl findet ihr nicht auf der Rechnung.",
+        "translation": "If you find the coin, do not scrape off the wax. My thumbprint shows you where I pressed it shut, nothing more. The woman who remembered my hand pulled her foot out of her bag strap and sat down with us. You will not find the chair on the bill."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Amy",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Merteuil",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  }
+}
