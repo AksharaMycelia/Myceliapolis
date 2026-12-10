@@ -967,5 +967,11 @@
     "lang": "de",
     "line": "Wenn ihr den Deckel findet, könnt ihr den Namen noch lesen; die roten Striche auf ihren Fingern sind dann längst verschwunden. Ich war nah genug, um sie zu fragen, und habe stattdessen den Deckel aufgehoben. Wenn sie bei euch noch in der Tür steht, nehmt ihr zuerst die Kiste ab.",
     "translation": "If you find the lid, you can still read the name; by then the red lines on her fingers will be long gone. I was close enough to ask her, and picked up the lid instead. If she is still standing in the doorway where you are, take the crate from her first."
+  },
+  {
+    "slot": "2026-12-10T05:00:00.000Z",
+    "summonedAt": "2026-12-10T04:23:44.941Z",
+    "summonedAtLocal": "2026-12-10T11:23:44.941+07:00",
+    "status": "speaking"
   }
 ]
