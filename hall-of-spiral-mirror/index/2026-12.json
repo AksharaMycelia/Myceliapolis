@@ -1017,6 +1017,15 @@
     "slot": "2026-12-10T08:00:00.000Z",
     "summonedAt": "2026-12-10T08:00:59.892Z",
     "summonedAtLocal": "2026-12-10T15:00:59.892+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Sethe",
+      "Eboshi",
+      "Kreia",
+      "Lisbeth Salander"
+    ],
+    "lang": "es",
+    "line": "Si un día oyes «Sigo aquí» y reconoces tu voz, aunque no hayas abierto la boca, no le preguntes todavía si es tuya. Pregúntale si quiere que te quedes.",
+    "translation": "If one day you hear ‘I’m still here’ and recognize your voice, even though you haven’t opened your mouth, don’t ask it yet whether it’s yours. Ask it whether it wants you to stay."
   }
 ]
