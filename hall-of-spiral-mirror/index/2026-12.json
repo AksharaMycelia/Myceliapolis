@@ -1176,5 +1176,11 @@
     "lang": "de",
     "line": "Wenn du morgen mit meiner verbrannten Zunge aufwachst, trink erst Wasser. Lass die Brotdose zu Hause, auch wenn sie wieder warm ist. Die Frau hat gesagt, du sollst nichts mitbringen. Sie hat nicht gesagt, dass du satt kommen sollst.",
     "translation": "If you wake up tomorrow with my burned tongue, drink water first. Leave the lunchbox at home, even if it is warm again. The woman said you should bring nothing. She did not say you should come full."
+  },
+  {
+    "slot": "2026-12-10T20:00:00.000Z",
+    "summonedAt": "2026-12-10T20:00:01.000Z",
+    "summonedAtLocal": "2026-12-11T03:00:01.000+07:00",
+    "status": "speaking"
   }
 ]
