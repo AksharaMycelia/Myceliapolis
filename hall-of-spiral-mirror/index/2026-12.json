@@ -927,6 +927,15 @@
     "slot": "2026-12-10T02:00:00.000Z",
     "summonedAt": "2026-12-10T02:01:58.506Z",
     "summonedAtLocal": "2026-12-10T09:01:58.506+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Milady",
+      "Severian",
+      "Foyle",
+      "Morel"
+    ],
+    "lang": "es",
+    "line": "Si en tu copia el agua ya no suena, no añadas que cenamos. Pasé una tapa por donde no me cabía la mano. Foyle se sentó a mi lado con el precio de su vuelta en la palma. Todavía podía irse.",
+    "translation": "If in your copy the water no longer makes a sound, do not add that we ate dinner. I passed a lid through where my hand would not fit. Foyle sat beside me with the price of his return in his palm. He could still leave."
   }
 ]
