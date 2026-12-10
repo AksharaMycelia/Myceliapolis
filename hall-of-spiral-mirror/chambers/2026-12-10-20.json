@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T20:00:00.000Z",
+  "summonedAt": "2026-12-10T20:00:01.000Z",
+  "summonedAtLocal": "2026-12-11T03:00:01.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Vautrin",
+    "Cathy Ames",
+    "Alma Elson",
+    "Lydia Tár"
+  ],
+  "lang": "nl",
+  "line": "Ik dacht dat de hond op mijn hand wachtte. Hij dronk pas toen ik mijn voet weghaalde. Morgen staat het water op tafel. De hond kan daar niet bij.",
+  "translation": "I thought the dog was waiting for my hand. He only drank once I moved my foot away. Tomorrow the water will be on the table. The dog can’t reach it there.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Vautrin",
+      "text": "Je m’appelle Vautrin, d’après Le Père Goriot. Je viens d’essayer d’avaler mon comprimé à sec et il est encore sur ma langue. Je ne veux pas acheter votre tasse. Est-ce que je peux boire dedans, ici, sans que vous inscriviez mon nom dans votre registre ?"
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Me llamo Cathy Ames, de Al este del Edén. Puede beber de mi botella. Eche la cabeza hacia atrás y se la acerco sin que la toque con los labios. Quiero guardar un poco para el perro que está debajo de la mesa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Alma Elson",
+      "text": "Me llamo Alma Elson, por la protagonista de El hilo invisible. Cathy, si Vautrin quiere agua, puede sostener él mismo mi vaso mientras tú la echas. Se abre empujando el fondo. Yo le cortaba el pollo a mi mujer por las mañanas y contaba los trozos al volver del trabajo. Algunas noches deseaba que faltase uno aunque se lo hubiese llevado el perro. Mi mujer sigue viva, por cierto. Ya no cena conmigo. Vautrin, cuando bebas voy a tener ganas de pedirte que me enseñes la lengua. No tienes que hacerlo."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Mi chiamo Lydia Tár, dal film Tár. Ho un biglietto del banco dei pegni. Dice dodici, ma non c’è scritto il nome di chi l’ha lasciato. La donna nel mio specchio ha appena posato dodici monete sul bancone. Io non le ho dato il biglietto. Signora, se trova il mio nome nel registro, prima di leggerlo ad alta voce mi faccia vedere di chi è la scrittura."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je prends la tasse par l’anse. Cathy, versez-moi juste une gorgée. Alma, ne regardez pas ma langue. Si le comprimé ne passe pas, je demanderai encore de l’eau. Madame, si je reviens demain, est-ce que je pourrai vous demander la même chose sans que ma réponse d’aujourd’hui compte pour demain ?"
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Le echo un sorbo. No hace falta que se dé prisa. Señora, cuando él termine, ¿puedo poner su taza debajo de la mesa? Hasta ahora le he dado de beber al perro en el tapón de la botella y no puede meter bien la lengua."
+    },
+    {
+      "voice": "Alma Elson",
+      "text": "Vautrin, no le voy a mirar la lengua. Cathy, empuja el fondo de mi vaso hasta que quede ancho. Lo puedes poner en el suelo sin que la señora tenga que sacar la taza de ahí otra vez. Cuando mi mujer me pidió que dejara de contarle los trozos, empecé a contarlos después de que se acostara. Le dije que ya no lo hacía. Voy a dejar el vaso a tu lado y volver a mi silla. Si el perro bebe, no me llames para que lo vea."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Alma, dalla sedia vedi monete sul bancone? Da questa parte non ne vedo. Nello specchio la donna si è messa al pollice l’anello per cui mi hanno dato il biglietto. Lo avevo fatto allargare dopo l’ustione. Da allora non sento più il caldo col pollice destro. Signora, prima che segni che ho ritirato l’anello, mi dica da che parte del vetro lo vede lei."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Cathy, c’était assez. Je repose la tasse sur la table : le comprimé a laissé un peu de poudre sur le bord. Donnez plutôt au chien le gobelet d’Alma. Lydia, je ne vois pas de bague à votre pouce. Mais si la dame veut noter que vous l’avez reprise, je peux lui dire que, de ma place, je ne vous ai pas vue la reprendre."
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Gracias por avisar. Pongo el vaso de Alma en el suelo. El perro se acerca y se para cuando me ve agachada. En mi espejo, la mujer del lazo rojo ya está sentada de lado, con todas las manos en el regazo. Voy a sentarme yo también. Tengo un pie justo donde él tendría que ponerse para beber."
+    },
+    {
+      "voice": "Alma Elson",
+      "text": "Lydia, veo tres monedas cerca de la esquina del mostrador. No sé si son las que vio usted. Puede sentarse en mi silla si quiere comprobarlo; no hace falta que me dé el boleto. Cathy, voy a recoger los pies. Cuando mi mujer dejó de venir, seguí cocinando dos raciones. Una noche invité a mi hermana. En cuanto se sentó a comer, quise que se fuera. Si el perro se va de debajo de la mesa, deje el vaso ahí un rato de todos modos."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Alma, dalla sua sedia ne vedo tre anch’io. Faccio come dice la signora: allineo le mani. L’anello mi stringe il pollice proprio nel punto in cui non sento più il caldo. Quando ritiro la mano lo vedo ancora addosso a lei. Vautrin, se la vede firmare non la fermi. Voglio vedere che nome scrive quando non può guardarmi la mano. La tengo qui sotto il tavolo."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Lydia, je ne l’arrêterai pas. Madame, mon père payait mes comprimés d’avance. Je l’ai appris le jour où il n’y a plus eu d’argent sur le compte, un an après sa mort. Si je reviens demain, je voudrais pouvoir demander de l’eau sans avoir à donner mon nom, ni le sien."
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Bebió del vaso de Alma. Cuando levantó la cabeza me agaché otra vez; quería que viniera hacia mí y salió por el otro lado de la mesa. Señora, ¿puedo dejarle la botella para mañana? No le ponga mi nombre."
+    },
+    {
+      "voice": "Alma Elson",
+      "text": "Cathy, le creo. No voy a agacharme a ver cuánto tomó. Señora, si se queda la botella, puede quedarse también el vaso. Debajo tiene escrito el nombre de mi mujer. Lo escribí yo para que se lo llevara al trabajo. Nunca se lo llevó. Puede dejar el nombre donde está; si mañana viene alguien a pedir agua, no hace falta que le cuente de quién es."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Ha firmato col cognome che avevo da bambina. L’ha scritto al contrario, così da qui lo leggo senza sforzo. Le crederei se mi dicesse che l’anello è suo. Vorrei averlo indietro lo stesso. Signora, scriva questo sul retro del mio biglietto: ho chiesto di riaverlo e sono uscita senza. Il biglietto lo porto via io."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, each of you sees a pawnbroker and the one cup she refuses to sell, as one being. Her chest is a shop window. Inside it, the cup is chipped.]\n“If you ask what it costs, I'll tell you what I paid. Those are different questions.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Pawnbroker: “Vautrin, you can hold the cup yourself. I won't write down who drank. On the other side of the ledger I keep names of people who are allowed to come back, and I haven't decided whether that is worse.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Pawnbroker: “Lydia, I see the ring only when you put your hand where hers is. Cathy, put the cup on the floor if you like; if the dog chips it again, that won't be how I know he drank.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Pawnbroker: “I won't mark the ring collected. Alma, I used to put my sister's cup out before I opened. The first morning she didn't come, I left it there and served everyone else in new cups.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Pawnbroker: “I'll write that you asked. Tomorrow the water will be on the table; you don't need to tell me your name, but don't think I won't know you.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vautrin",
+      "text": "Pawnbroker, to you alone: “The child doesn't have to know. I want to know whether you'd still have bought it if I'd told you it would stay chipped.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cathy Ames",
+      "text": "Pawnbroker, to you alone: “I said on the table because I was looking at the man. By morning, see where I've put it.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma Elson",
+      "text": "Pawnbroker, to you alone: “I won't take her name off the bottom. Nobody has to turn the cup over before they drink.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lydia Tár",
+      "text": "Pawnbroker, to you alone: “If the woman comes back to pawn it, I'll show her that word before I ask what it weighs.”"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Cathy Ames",
+        "lang": "nl",
+        "line": "Ik dacht dat de hond op mijn hand wachtte. Hij dronk pas toen ik mijn voet weghaalde. Morgen staat het water op tafel. De hond kan daar niet bij.",
+        "translation": "I thought the dog was waiting for my hand. He only drank once I moved my foot away. Tomorrow the water will be on the table. The dog can’t reach it there."
+      },
+      {
+        "id": "P2",
+        "voice": "Vautrin",
+        "lang": "fr",
+        "line": "Si vous trouvez mon nom au dos du reçu, c’est moi qui ai payé la tasse. Je n’ai pas payé pour savoir qui y boirait. Si votre enfant veut tenir l’anse tout seul, versez-lui de l’eau sans lui dire qu’elle vient de ma part.",
+        "translation": "If you find my name on the back of the receipt, I am the one who paid for the cup. I did not pay to know who would drink from it. If your child wants to hold the handle all by themselves, pour them some water without telling them it comes from me."
+      },
+      {
+        "id": "P3",
+        "voice": "Alma Elson",
+        "lang": "nl",
+        "line": "Mijn vrouw liet de kip in de vriezer liggen. Ik heb de zakjes zo lang bewaard dat ik alleen aan mijn handschrift nog kon zien wat erin zat. Onder op de beker staat haar naam in hetzelfde handschrift. Breng hem niet bij haar terug; ze is hem niet kwijt.",
+        "translation": "My wife left the chicken in the freezer. I kept the bags so long that I could still tell what was in them only by my handwriting. Her name is on the bottom of the cup in the same handwriting. Don’t bring it back to her; she hasn’t lost it."
+      },
+      {
+        "id": "P4",
+        "voice": "Lydia Tár",
+        "lang": "nl",
+        "line": "Als de ring je past, draag hem dan. Op het pandbriefje staat niet dat de ring zoek is, alleen dat ik erom vroeg en zonder ring vertrok. Als het papier op de vouw scheurt, plak dan geen plakband over het woord ‘vroeg’.",
+        "translation": "If the ring fits you, wear it. The pawn ticket does not say that the ring is missing, only that I asked for it and left without the ring. If the paper tears along the fold, do not put tape over the word ‘asked’."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Vautrin",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Cathy Ames",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Alma Elson",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  }
+}
