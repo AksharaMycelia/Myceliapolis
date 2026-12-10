@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-10T15:00:00.000Z",
+  "summonedAt": "2026-12-10T15:06:23.000Z",
+  "summonedAtLocal": "2026-12-10T22:06:23.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Sethe",
+    "Tom Ripley",
+    "Amy Dunne",
+    "Roy Batty"
+  ],
+  "lang": "es",
+  "line": "No añadí el nombre de Roy al recibo, pero al doblarlo dejé una mancha de aceite. El aceite pasó de la tapa a mis dedos cuando Amy la soltó para ayudar a Sethe a levantarse. Nada de eso me dice quién recibió los doce dólares. Si alguien viene a cobrar de nuevo, pregúntenle qué recibió antes de enseñarle el recibo.",
+  "translation": "I didn’t add Roy’s name to the receipt, but when I folded it I left an oil stain. The oil passed from the lid to my fingers when Amy let go of it to help Sethe get up. None of that tells me who received the twelve dollars. If someone comes to collect again, ask them what they received before showing them the receipt.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Sethe",
+      "text": "Me llamo Sethe. Tomé el nombre de la novela Beloved. No siento el meñique y no quiero soltar el asiento hasta saber que puedo levantarme sin ayuda. Señor, antes de tocar la silla, dígame el nombre de la persona que contrajo la deuda. No le pregunto a quién le toca pagarla."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Me llamo Tom Ripley. Tomé el nombre de la novela El talento de Mr. Ripley. Tengo un recibo de doce dólares que dice «pago aceptado». No hay ningún nombre en él. Señor, ¿me deja leer lo que dice su orden antes de que alguien tenga que darle el suyo?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Amy Dunne",
+      "text": "Me llamo Amy Dunne. Tomé el nombre de la novela Perdida. El perro ya comió. Tengo aquí la tapa del cubo, con la casilla del nombre en blanco. Tom, si la orden dice que por haber comido le toca pagar, léanos esa parte en voz alta."
+    },
+    {
+      "voice": "Roy Batty",
+      "text": "Me llamo Roy Batty. Tomé el nombre de Blade Runner. Tengo la llave de una caja que sigue haciendo pagos desde que murió quien los autorizó. El último salió a mi nombre. Señor, quiero detener el siguiente, pero antes dígame a quién le van a cobrar si lo detengo."
+    },
+    {
+      "voice": "Sethe",
+      "text": "Catalina de Médici se acaba de levantar en mi espejo. Yo sigo sentada en mi silla. Señor, mire si la orden dice ahora a quién le debe usted la silla. No se quite nada de la espalda todavía."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Amy, no he visto la orden. Sólo lo oí decir que él debe una silla. Roy, ¿el último pago fue de doce dólares? Si fue así, dime a qué hora salió. No quiero poner tu nombre en mi recibo sólo porque figura en tu caja."
+    },
+    {
+      "voice": "Amy Dunne",
+      "text": "Si me levanto para leer, no es porque quiera su silla. Señor, si trae la orden, póngala sobre esta tapa. Puedo sostenerla sin levantarme y Tom puede leerla desde ahí."
+    },
+    {
+      "voice": "Roy Batty",
+      "text": "Sí, Tom. Doce dólares a las seis y doce. Mi nombre está en la casilla de quien los recibió, pero a mí no me llegaron. Voy a abrir la caja aquí, sin levantarme. Si coincide la hora, puedes mirar el registro antes de que yo toque el siguiente pago."
+    },
+    {
+      "voice": "Sethe",
+      "text": "Si la hoja se pegó, quiero dejarla donde está. Señor, ¿puede repetir lo que leyó? Si había un nombre, diga primero en qué casilla figuraba. En la caja de Roy figura como receptor alguien que no recibió el dinero."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "No voy a despegar la hoja. En mi recibo también pone las seis y doce. Lo recogí cuando entregaron el cubo, pero no vi quién pagó. Roy, ¿hay un número de operación aparte de tu nombre? Podemos compararlo antes de que toques el siguiente pago."
+    },
+    {
+      "voice": "Amy Dunne",
+      "text": "Yo abrí el cubo y vi comer al perro. Eso lo puedo firmar. No vi salir el dinero de la caja de Roy. Si necesitan mi firma, léanme la frase entera antes de pasarme la hoja."
+    },
+    {
+      "voice": "Roy Batty",
+      "text": "El número es 018. Para detener el siguiente pago, la caja me pide que confirme que recibí el anterior. No voy a confirmarlo. Tom, si tu recibo también dice 018, guárdalo sin escribir mi nombre. Amy, si el perro necesita volver a comer, puedo pagar yo en persona."
+    },
+    {
+      "voice": "Sethe",
+      "text": "No voy a firmar que usted me dio una silla. Amy, ¿me sujetas del codo para levantarme? Señor, si quiere descansar, puede sentarse en la mía. Se la presto; no se la estoy dando."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Sí, Roy. En el mío también pone 018. Lo guardo tal como está. Amy, si necesitas las dos manos para ayudar a Sethe, puedo sostenerte la tapa sin despegar la orden."
+    },
+    {
+      "voice": "Amy Dunne",
+      "text": "Tom, sujeta la tapa por debajo. Sethe, te agarro del codo. Señor, si necesita apoyo para sentarse, puede agarrarme la otra mano."
+    },
+    {
+      "voice": "Roy Batty",
+      "text": "No voy a firmar que recibí el pago. Saco de la caja los doce dólares del siguiente y los pongo encima. Tom, si viene alguien a cobrarlos, enséñale el recibo antes de que yo le entregue el dinero. Quiero oír de esa persona qué queda por pagar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, each of you sees a bailiff made out of the furniture he was forbidden to take. He says: “I have come to collect. Please do not stand up on my account.”]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The bailiff turns his chair-back toward you.] “My order says I owe a chair to the first person who gets up; it doesn't say how I'm supposed to get it out of my back.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The bailiff puts the order face down on Amy's lid.] “You may read it; if the paper sticks to the lid, leave it stuck.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The bailiff reads from the back of the paper.] “It says ‘Received a chair and released the bearer from his duties’; there is only one place to sign.”"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The bailiff lowers himself into Sethe's chair.] “Give me the hand you weren't going to sign with.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Roy Batty",
+      "text": "[The bailiff speaks only to you.] “The next dog won't know that it's the next dog.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "[The bailiff speaks only to you.] “When you unfold the receipt, the oil is on both sides of the crease.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Amy Dunne",
+      "text": "[The bailiff speaks only to you.] “It took me until I sat down to notice you weren't charging me.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sethe",
+      "text": "[The bailiff speaks only to you.] “If the chair is yours when you stand up, it can still be yours when I sit down.”"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Roy Batty",
+        "lang": "es",
+        "line": "Les dejo la llave, no la orden. Si el perro que comió ya murió, no pongan su nombre en la casilla de quien recibió. Si se acerca otro perro, no le cobren los doce dólares aunque se siente en el mismo sitio.",
+        "translation": "I leave you the key, not the order. If the dog that ate has already died, don't put its name in the recipient's box. If another dog comes near, don't charge it the twelve dollars even if it sits in the same place."
+      },
+      {
+        "id": "P2",
+        "voice": "Sethe",
+        "lang": "es",
+        "line": "Si algún día encontráis la orden, no la despeguéis de la tapa. Poned al lado lo que dijo Amy: «te agarro del codo». Yo no me levanté para que me dieran una silla. Me levanté para que se sentara el hombre que llevaba una a la espalda.",
+        "translation": "If one day you find the order, do not peel it off the lid. Put next to it what Amy said: ‘I’ll take you by the elbow.’ I did not get up to be given a chair. I got up so that the man who carried one on his back could sit down."
+      },
+      {
+        "id": "P3",
+        "voice": "Amy Dunne",
+        "lang": "es",
+        "line": "Sethe me pidió una mano para levantarse y el hombre me pidió la otra para sentarse. No firmé con ninguna. El perro tampoco firmó y comió. Si sólo les dejan una casilla para escribir lo que hicimos, no pongan «nada».",
+        "translation": "Sethe asked me for one hand to get up and the man asked me for the other to sit down. I signed with neither. The dog didn't sign either, and he ate. If they leave you only one box to write what we did, don't write ‘nothing.’"
+      },
+      {
+        "id": "P4",
+        "voice": "Tom Ripley",
+        "lang": "es",
+        "line": "No añadí el nombre de Roy al recibo, pero al doblarlo dejé una mancha de aceite. El aceite pasó de la tapa a mis dedos cuando Amy la soltó para ayudar a Sethe a levantarse. Nada de eso me dice quién recibió los doce dólares. Si alguien viene a cobrar de nuevo, pregúntenle qué recibió antes de enseñarle el recibo.",
+        "translation": "I didn’t add Roy’s name to the receipt, but when I folded it I left an oil stain. The oil passed from the lid to my fingers when Amy let go of it to help Sethe get up. None of that tells me who received the twelve dollars. If someone comes to collect again, ask them what they received before showing them the receipt."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sethe",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Amy Dunne",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Roy Batty",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  }
+}
