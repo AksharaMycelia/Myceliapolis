@@ -1129,6 +1129,15 @@
     "slot": "2026-12-10T16:00:00.000Z",
     "summonedAt": "2026-12-10T16:04:54.000Z",
     "summonedAtLocal": "2026-12-10T23:04:54.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Lydia Tár",
+      "Corky",
+      "Alma",
+      "Marisa Coulter"
+    ],
+    "lang": "pt-BR",
+    "line": "No ônibus tirei a passagem do bolso e o dente caiu. O motorista esperou com a minha passagem na mão até eu achar o dente debaixo do banco. Na sexta contei isso à minha filha. Ela perguntou se eu ainda sabia o número daquela linha.",
+    "translation": "On the bus I took the ticket out of my pocket and the tooth fell. The driver waited with my ticket in his hand until I found the tooth under the seat. On Friday I told my daughter about it. She asked whether I still knew the number of that bus route."
   }
 ]
