@@ -1211,6 +1211,15 @@
     "slot": "2026-12-10T22:00:00.000Z",
     "summonedAt": "2026-12-10T22:04:49.000Z",
     "summonedAtLocal": "2026-12-11T05:04:49.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Nina Sayers",
+      "Laura Palmer",
+      "Michael Clayton",
+      "Jackie Brown"
+    ],
+    "lang": "fr",
+    "line": "Catherine a gardé le cristal et m’a rendu un couteau que je n’ai pas reconnu. Il coupe très bien les pommes. Quand tu viendras, apporte deux pommes. Je te montrerai ce que je fais de la peau.",
+    "translation": "Catherine kept the crystal and gave me back a knife I did not recognize. It cuts apples very well. When you come, bring two apples. I will show you what I do with the peel."
   }
 ]
