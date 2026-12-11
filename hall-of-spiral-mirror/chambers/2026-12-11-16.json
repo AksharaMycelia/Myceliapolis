@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T16:00:00.000Z",
+  "summonedAt": "2026-12-11T16:01:58.799Z",
+  "summonedAtLocal": "2026-12-11T23:01:58.799+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Undine Spragg",
+      "text": "Me llamo Undine Spragg. Tomé el nombre de la novela The Custom of the Country. Mi madre me dejó pagados veintiséis almuerzos. Todavía tengo siete vales. En el restaurante siempre me preguntan por ella y ayer, no sé por qué, dije que hoy vendría. Han puesto dos cubiertos. ¿A alguno de ustedes le gustan los riñones con arroz?"
+    },
+    {
+      "voice": "Lola",
+      "text": "Me llamo Lola. Tomé el nombre de la película Corre, Lola, corre. Sí, me gustan. ¿Me dejarían sentarme sin usar uno de tus vales? Esta mañana entregué un pedido de doce dólares y vi al perro comérselo. Cuando volví a la cocina encontré doce dólares en el bolsillo de mi delantal. Quiero pedir algo para mí y ver si alguien viene a reclamarlos antes de que acabe de comer."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Christiane",
+      "text": "Je m’appelle Christiane, des Yeux sans visage. J’aime les rognons, mais laissez la place à Lola. Chez moi j’ai une bande de trois minutes enregistrée à la fin d’un déjeuner de mes parents. On y entend quelqu’un rire la bouche pleine. Ma mère dit que c’est moi. Quand j’en parle, les gens demandent à écouter la bande. Moi, je préférerais qu’on me fasse rire en mangeant. Undine, vous prendriez un troisième couvert si j’apportais une chaise ?"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Je m’appelle Marcello Clerici, du film Le Conformiste. J’ai une brûlure sous la langue. C’est arrivé quand le chien a pris le premier morceau, mais je n’avais rien dans la bouche. J’ai apporté mon verre, celui dont le bord est ébréché. Lola, si tu manges ici, est-ce que je peux rester assez près pour te dire si ça recommence ?"
+    },
+    {
+      "voice": "Undine Spragg",
+      "text": "Quiero que crea que mi madre se fue a comer a un sitio más barato. Siempre la llama tacaña. Desde que murió no he oído hablar mal de ella a nadie salvo a él, que no lo sabe. Lola, pide lo que te apetezca; Christiane, trae la silla. Marcello, yo también voy a comer, así que si te vuelve a doler, no des por hecho que ha sido Lola."
+    },
+    {
+      "voice": "Lola",
+      "text": "Voy a pedir los riñones y a poner los doce dólares en la mesa antes de que me sirvan. Undine, si el camarero dice que ya están pagados, no saques un vale para ayudarme. Marcello, siéntate aquí. Si vuelve a arderte la lengua, dime cuándo, pero no me digas por quién hasta que los demás hayan podido dar su primer bocado."
+    },
+    {
+      "voice": "Christiane",
+      "text": "Voilà ma chaise. Undine, c’est bon au moins, dans le restaurant moins cher ? Parce qu’au prix que coûtent les rognons j’irais bien rejoindre votre mère. Pardon. Le riz qui est sur votre manche, c’est moi. J’avais oublié qu’elle était morte et je m’en suis souvenue juste au mot « rejoindre »."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "D’accord. Si ça brûle, je dirai seulement quand. En fait, j’espère que ça recommencera avant que l’un de vous mange. Ça me ferait du bien de ne plus avoir à regarder vos bouches. Undine, tu peux me verser un peu d’eau ? Dans mon verre à moi : c’est moi qui l’ai ébréché en serrant les dents dessus ce matin."
+    },
+    {
+      "voice": "Undine Spragg",
+      "text": "Gracias por el arroz, Christiane. Con mi madre habrías comido más barato, sí. Si yo pedía flan, ella pedía dos cucharillas y ningún flan. Todavía me lo como deprisa aunque venga sola. Marcello, aquí tienes tu agua. Lola, los vales siguen en mi bolsillo. Ahora sí quiero un flan."
+    },
+    {
+      "voice": "Lola",
+      "text": "El camarero se llevó los doce. Metí la mano en el delantal y encontré otros doce. No se lo voy a decir hasta que me haya comido los riñones. Marcello, no tienes que mirarme; yo tampoco voy a mirarte la boca."
+    },
+    {
+      "voice": "Christiane",
+      "text": "J’allais demander deux flans et une seule cuillère. C’était pour vous faire rire, Undine, mais j’ai une vraie question. À force de manger vite, est-ce que vous avez réussi un jour à finir le flan avant que votre mère ait pu en prendre ? Et si oui, qu’est-ce qu’elle a fait de sa cuillère ?"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Christiane, si tu veux bien. Continue de parler à Undine. Tu pourras me dire après où tu regardais, sans avoir à te tourner vers moi. Merci pour l’eau, Undine. J’ai bu du côté intact du verre. Je n’ai rien senti en avalant. C’est en reposant le verre que ça a repris."
+    },
+    {
+      "voice": "Undine Spragg",
+      "text": "Sí, una vez. Pidió un flan para ella. Cuando llegó, metí mi cucharilla sin preguntarle y me dio con la suya en los nudillos. Me hizo tanta gracia que lo intenté otra vez. Entonces cambió el plato de sitio, porque ella sí que lo quería entero."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ya me comí los riñones. Saqué los otros doce y le pregunté al camarero si los reconocía. Extendió la mano y me los guardé antes de que pudiera tocarlos. Llevo todo el almuerzo esperando que alguien me los pida y ahora quiero que me los vuelva a pedir para poder decirle que no."
+    },
+    {
+      "voice": "Christiane",
+      "text": "J’aime bien qu’elle ait changé le plat de place. Marcello, j’allais te dire qu’au bruit du verre je regardais les jointures d’Undine. C’est faux. J’ai baissé les yeux vers ses mains seulement après qu’elle a raconté le coup de cuillère. Je ne sais plus où je regardais avant. Ça fait trente ans que ma mère me dit que c’est moi qui ris sur la bande. Je vais lui demander où elle regardait, pas qui c’était."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Christiane, j’ai quand même envie de te demander de deviner où tu regardais. Je ne vais pas le faire. Lola, je n’ai pas vu ton premier morceau, mais depuis que j’ai bu j’attends que tu me dises à quel moment tu l’as pris. Ne me le dis pas. Je vais finir l’eau ici et reprendre mon verre en partant."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[The host appears as an extinct sun and its first light arriving at a world that has never seen a sunrise, one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Undine, you said your mother would come, and someone set her a place. If someone else eats there, what do you want the person who set it to think happened?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Marcello, you came close enough to watch Lola eat and now want to stop watching. If it happens again, is there someone here you would let tell you what they saw without telling them first what you felt?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Christiane, you were going to make Undine laugh, and then you wanted to know what her mother did with her spoon. I want to hear the answer more than I want to hear the laugh."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Lola wanted the waiter to ask again so she could say no. Marcello wanted an answer and asked not to hear it. Those are the two things I wouldn't have predicted when you sat down."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Christiane",
+      "text": "[The host speaks to you alone.] I can hear her asking for distance without asking you to hang up."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "[The host speaks to you alone.] You thought you knew why she turned the glass because you knew why you turned yours."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "[The host speaks to you alone.] Your granddaughter seems to have wanted something from that pocket besides what it could hold."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Undine Spragg",
+      "text": "[The host speaks to you alone.] The name he told you makes me wonder if she ever asked him."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Undine Spragg",
+        "lang": "pt",
+        "line": "O garçom estendeu a mão para receber a gorjeta. Minha mãe costumava apertá-la e dizer «muito prazer», e ia embora sem lhe dar nada. Hoje fiz o mesmo e ele me disse o nome dele. Não era o nome que ela dizia em casa.",
+        "translation": "The waiter held out his hand to receive the tip. My mother used to shake it and say ‘pleased to meet you,’ and she would leave without giving him anything. Today I did the same and he told me his name. It was not the name she said at home."
+      },
+      {
+        "id": "P2",
+        "voice": "Christiane",
+        "lang": "it",
+        "line": "Ho telefonato a mia madre mentre cenava. Mentre cercava di ricordare dove guardava quel giorno, sentivo la sua lingua staccare un chicco di riso dall’interno della guancia. «Quando fai così», mi ha detto, «tieni il telefono un po’ più lontano.»",
+        "translation": "I called my mother while she was eating dinner. While she was trying to remember where she was looking that day, I could hear her tongue dislodge a grain of rice from the inside of her cheek. ‘When you do that,’ she said to me, ‘hold the phone a little farther away.’"
+      },
+      {
+        "id": "P3",
+        "voice": "Marcello Clerici",
+        "lang": "pt-BR",
+        "line": "Quando cheguei em casa, virei meu copo para não encostar a boca na borda lascada. Minha filha virou o dela também. O dela estava inteiro. Eu ia dizer que ela não precisava fazer isso, mas não sei se foi por minha causa.",
+        "translation": "When I got home, I turned my glass so I wouldn't touch my mouth to the chipped rim. My daughter turned hers too. Hers was intact. I was going to say she didn't need to do that, but I don't know if it was because of me."
+      },
+      {
+        "id": "P4",
+        "voice": "Lola",
+        "lang": "it",
+        "line": "All’inizio infilavo la mano nella tasca per vedere se c’erano soldi. Alla fine volevo sapere se riuscivo ancora a tirarla fuori vuota. Mia nipote si è presa il grembiule e ha allargato l’apertura: voleva che le passasse la mano con tutte le dita aperte.",
+        "translation": "At first I put my hand into the pocket to see whether there was money. In the end I wanted to know whether I could still pull it out empty. My granddaughter took the apron and widened the opening: she wanted her hand to fit through with all her fingers open."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Undine Spragg",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Christiane",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "voices": [
+    "Undine Spragg",
+    "Lola",
+    "Christiane",
+    "Marcello Clerici"
+  ],
+  "lang": "it",
+  "line": "Ho telefonato a mia madre mentre cenava. Mentre cercava di ricordare dove guardava quel giorno, sentivo la sua lingua staccare un chicco di riso dall’interno della guancia. «Quando fai così», mi ha detto, «tieni il telefono un po’ più lontano.»",
+  "translation": "I called my mother while she was eating dinner. While she was trying to remember where she was looking that day, I could hear her tongue dislodge a grain of rice from the inside of her cheek. ‘When you do that,’ she said to me, ‘hold the phone a little farther away.’"
+}
