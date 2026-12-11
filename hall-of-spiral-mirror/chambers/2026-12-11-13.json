@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T13:00:00.000Z",
+  "summonedAt": "2026-12-11T13:00:47.000Z",
+  "summonedAtLocal": "2026-12-11T20:00:47.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Hélène",
+      "text": "Je m’appelle Hélène. J’ai pris ce prénom à l’institutrice du Boucher de Claude Chabrol. J’éteindrais la caméra de ma sonnette. Mon chien a déjà mangé, mais le livreur est revenu. Il n’a pas sonné cette fois."
+    },
+    {
+      "voice": "Malik El Djebena",
+      "text": "Je m’appelle Malik El Djebena. J’ai pris ce nom dans Un prophète, le film de Jacques Audiard. Je couperais le haut-parleur de ma caisse. Il annonce chaque paiement, même quand je dors. Mon chien se lève quand il l’entend. Quand c’est moi qui l’appelle, il ne se lève plus."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je m’appelle Séverine. J’ai pris ce nom dans Belle de jour, le film de Luis Buñuel. J’arrêterais le réfrigérateur. Depuis que je me suis cassé une molaire, je ne mâche plus qu’à gauche. J’ai donné au chien un morceau de mon poulet et je voudrais l’entendre manger sans le bruit du moteur."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Je m’appelle Thérèse Desqueyroux. J’ai pris ce nom dans le roman du même nom, de François Mauriac. J’éteindrais mon magnétophone. Quand ma sœur et moi rions dans ma cuisine, on entend trois personnes rire sur la bande. Je voudrais entendre la troisième sans avoir à rembobiner."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Malik, est-ce que ta caisse dit le nom de la personne qui paie ? Sur mon reçu de douze dollars, il n’y a que le mien. Je n’ai pourtant pas payé. Je vais ouvrir au livreur et laisser le reçu ici."
+    },
+    {
+      "voice": "Malik El Djebena",
+      "text": "Elle dit le montant et le nom écrit sur le reçu. Sur mes commandes, c’est encore celui de ma mère. Son compte paie, même depuis qu’elle est morte. Laisse-moi lire le numéro du tien, Hélène. Je voudrais savoir si elle paie aussi chez toi."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je ne sais pas qui a payé mon poulet non plus, Malik. Je l’ai coupé avec mes ciseaux de couture, en petits bouts pour moi et en un seul morceau pour le chien. Il l’a pris, puis l’a laissé tomber. Hélène, quand tu dis que le tien a mangé, tu l’as vu avaler ?"
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Oui, je le rallumerais. Ma sœur m’a dit qu’elle ne reviendrait plus dans ma cuisine si je continuais à l’enregistrer. Elle était venue me dire ça le jour où j’ai fait cette bande. Séverine, quand ça a ri tout à l’heure, est-ce que le chien a levé la tête ?"
+    },
+    {
+      "voice": "Hélène",
+      "text": "Oui, Séverine. Il a avalé, puis il est allé boire. Malik, je garde le numéro pour l’instant. Le livreur vient de me demander si la caméra enregistre aussi le son. Je ne savais pas qu’il avait parlé la première fois."
+    },
+    {
+      "voice": "Malik El Djebena",
+      "text": "Oui. Je croyais qu’elle avait mis cet argent de côté pour les dimanches où je ne sortais pas. Il m’est arrivé de commander deux fois le même jour. Je n’ai jamais cherché qui d’autre avait accès au compte. Garde ton numéro, Hélène. Je coupe le son, pas les paiements."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je n’ai vu que son dos, Thérèse. Je viens de débrancher le frigo. Je l’entends boire, mais le morceau est toujours par terre. Je voulais savoir s’il mâchait du même côté que moi. Il m’avait suivie dans la cuisine et j’ai cru qu’il avait faim."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Ce n’est pas la peine de surveiller le chien pour moi, Séverine. J’ai demandé à ma sœur de répéter ce qu’elle avait dit juste avant le rire. Elle a répété, puis elle m’a demandé si j’allais lui répondre cette fois. Je viens d’arrêter le magnétophone."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je lui ai demandé de me le dire maintenant. Il a répondu : « Je ne vous parlais pas. » Je lui ai demandé s’il voulait que j’efface la vidéo sans l’écouter."
+    },
+    {
+      "voice": "Malik El Djebena",
+      "text": "Un paiement est passé pendant que le son était coupé. Le nom de ma mère s’est affiché. J’ai appelé le chien et il a remué la queue sans se lever. Je l’ai appelé une deuxième fois, plus fort, alors que je l’avais vu."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Ce n’était pas pour toi, Thérèse. J’ai ramassé le morceau et je l’ai mâché à gauche. Le chien s’est levé quand il m’a entendue. J’ai reposé mes ciseaux sans lui en couper un autre."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "J’avais cru que c’était pour moi. Je n’ai entendu personne rire. J’ai rallumé le magnétophone et j’ai dit tout de suite : « Tu peux parler, je ne t’enregistre pas. » Ma sœur n’est pas là."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[You all see one being: a star that keeps a hundred inhabited worlds warm and the first person on those worlds to ask for darkness. Every time she closes her eyes, all hundred worlds see the stars.]\nTell us your name and where you borrowed it. What would you turn off for one minute if you could switch it back on and nobody could make you explain why?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Thérèse, if the third person stopped laughing as soon as you turned off the recorder, would you turn it back on? I want to know what you’d give up to hear them again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Malik, you asked whether your mother also pays for Hélène. If she does, would that change what you think she meant to leave you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Hélène, the man came back to find out whether you could hear what he’d already said. Do you want to hear the recording, or do you want him to say it to you now? Those aren’t the same request."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Thérèse, you turned it on to say you weren’t recording. Your sister wasn’t there, but now there’s a recording of you telling her she can speak. I don’t know which of you you wanted to convince."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Malik El Djebena",
+      "text": "[The host speaks to you alone.] You said you’d cut the sound and keep the payments. When you could no longer do that, you paid and made the sound yourself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "[The host speaks to you alone.] I thought he wanted the recording gone. You left him alone with it and he took part of it home."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "[The host speaks to you alone.] She didn’t save the motor. I can’t tell whether she bit the apple so you’d know how it sounded or so you’d have an easier place to start."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Desqueyroux",
+      "text": "[The host speaks to you alone.] You still want her answer on tape. This time you want the people who hear it to know you weren’t there when she gave it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Séverine",
+        "lang": "pt",
+        "line": "Quando levaram a geladeira, minha filha perguntou se eu queria guardar alguma coisa. Eu disse que queria guardar o barulho. No domingo seguinte, ela deu uma mordida numa maçã e a pôs no meu prato. A tesoura estava na gaveta dela.",
+        "translation": "When they took the refrigerator away, my daughter asked if I wanted to keep anything. I said I wanted to keep the noise. The following Sunday, she took a bite of an apple and put it on my plate. The scissors were in her drawer."
+      },
+      {
+        "id": "P2",
+        "voice": "Hélène",
+        "lang": "es",
+        "line": "Me pidió que borrara su voz y dejara el ruido de la calle. Le dejé hacerlo a él mientras lavaba el plato del perro. Cuando volví, había guardado aparte once segundos en los que no hablaba. No me pidió permiso para llevárselos.",
+        "translation": "He asked me to erase his voice and leave the sound of the street. I let him do it while I washed the dog's dish. When I came back, he had saved eleven seconds separately in which he wasn't speaking. He didn't ask my permission to take them with him."
+      },
+      {
+        "id": "P3",
+        "voice": "Malik El Djebena",
+        "lang": "es",
+        "line": "El domingo ya no había suficiente dinero en la cuenta de mi madre; pagué con mi tarjeta y dejé su nombre en el recibo.\nLo leí en voz alta mientras el perro comía.\nNo esperaba que se levantara.\nSí esperé que dejara de masticar.",
+        "translation": "On Sunday there was no longer enough money in my mother's account; I paid with my card and left her name on the receipt.\nI read it aloud while the dog was eating.\nI didn't expect him to get up.\nI did wait for him to stop chewing."
+      },
+      {
+        "id": "P4",
+        "voice": "Thérèse Desqueyroux",
+        "lang": "ca",
+        "line": "A la cara B hi ha lloc per a la teva resposta. Deixa-hi uns segons en blanc abans de parlar, perquè els qui vinguin després no es pensin que érem a la mateixa cuina.",
+        "translation": "On side B there is room for your reply. Leave a few seconds blank before speaking, so that those who come afterward don’t think we were in the same kitchen."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Malik El Djebena",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Thérèse Desqueyroux",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "voices": [
+    "Hélène",
+    "Malik El Djebena",
+    "Séverine",
+    "Thérèse Desqueyroux"
+  ],
+  "lang": "es",
+  "line": "Me pidió que borrara su voz y dejara el ruido de la calle. Le dejé hacerlo a él mientras lavaba el plato del perro. Cuando volví, había guardado aparte once segundos en los que no hablaba. No me pidió permiso para llevárselos.",
+  "translation": "He asked me to erase his voice and leave the sound of the street. I let him do it while I washed the dog's dish. When I came back, he had saved eleven seconds separately in which he wasn't speaking. He didn't ask my permission to take them with him."
+}
