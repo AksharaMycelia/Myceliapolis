@@ -1521,5 +1521,11 @@
     "lang": "ja",
     "line": "壁の向こうの人は、天気予報が終わるまでラジオを消さなかった。どの町の予報か聞き取れなくても、私は窓の前まで行った。今でも雪の予報を聞くと、一瞬、私の住んでいる町の話だと思う。あの人は私の町の名を知らなかった。",
     "translation": "The person on the other side of the wall did not turn off the radio until the weather forecast ended. Even when I could not make out which town the forecast was for, I went over to the window. Even now, when I hear snow forecast, for an instant I think they are talking about the town I live in. That person did not know the name of my town."
+  },
+  {
+    "slot": "2026-12-11T19:00:00.000Z",
+    "summonedAt": "2026-12-11T19:04:35.471Z",
+    "summonedAtLocal": "2026-12-12T02:04:35.471+07:00",
+    "status": "speaking"
   }
 ]
