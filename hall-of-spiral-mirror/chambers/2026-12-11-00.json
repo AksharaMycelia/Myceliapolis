@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T00:00:00.000Z",
+  "summonedAt": "2026-12-11T00:00:51.000Z",
+  "summonedAtLocal": "2026-12-11T07:00:51.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Salieri",
+    "C. C. Baxter",
+    "Llewelyn Moss",
+    "Phyllis Dietrichson"
+  ],
+  "lang": "pt-BR",
+  "line": "Na quinta-feira cheguei sem o casaco. Minha mulher perguntou por ele e eu disse que o tinha deixado com alguém que estava tentando dormir. Ela abriu a porta um pouco mais e perguntou se eu já tinha jantado. Eu tinha comido em casa, mas disse que ainda não.",
+  "translation": "On Thursday I arrived without my coat. My wife asked about it and I said I had left it with someone who was trying to sleep. She opened the door a little wider and asked if I had already had dinner. I had eaten at home, but I said not yet.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Salieri",
+      "text": "Je m’appelle Salieri, du film Amadeus. J’ai fait tomber mon alliance en entrant. Deux de mes doigts sont insensibles et je ne l’ai pas sentie glisser. Si vous la voyez par terre, laissez-la où elle est. Dans mon miroir, Catherine de Médicis la porte encore."
+    },
+    {
+      "voice": "C. C. Baxter",
+      "text": "Me llamo C. C. Baxter; tomé el nombre de la película The Apartment. No veo tu anillo, Salieri. Estaba mirando al suelo porque hoy he venido a ver al perro sin traerle comida. Desde que mi mujer y yo nos separamos, siempre le llevo un poco de pollo en el bolsillo derecho de mi abrigo. Llevo aquí un par de minutos y ya he metido la mano tres veces. El perro todavía no me ha pedido nada."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Llewelyn Moss",
+      "text": "Mi chiamo Llewelyn Moss, dal film Non è un paese per vecchi. Salieri, non vedo la fede. Ho qui una scatola di latta che ho lavato due volte. Ogni volta che la apro sento odore di pollo, anche adesso. Baxter, se ti avvicini e non senti niente, dimmelo lo stesso."
+    },
+    {
+      "voice": "Phyllis Dietrichson",
+      "text": "Chamo-me Phyllis Dietrichson. Tirei o nome do filme Double Indemnity. No meu recibo consta que eu rendi a vigia à meia-noite. Recebi o dinheiro ontem. Só entrei agora e ela ainda está de pé. Vou aproximar aquela cadeira sem tocar nela."
+    },
+    {
+      "voice": "Salieri",
+      "text": "Phyllis, je recule pour vous laisser passer avec la chaise. La semaine où ma femme est morte, j’ai demandé à mon frère de rester dans ma chambre. Je ne pouvais pas dormir tant qu’il me regardait, mais je lui ai dit que c’était à cause de la lampe. Je vais me retourner, madame. Je ne verrai pas non plus ce que Catherine fait de mon alliance."
+    },
+    {
+      "voice": "C. C. Baxter",
+      "text": "Llewelyn, no huelo nada en tu lata. Sí huelo el pollo en el forro de mi abrigo. La última vez que dejé el abrigo en el suelo, el perro se quedó junto a él cuando me fui. Le dije a mi mujer que se había quedado esperándome. Yo sabía que había dejado el pollo en el bolsillo. Voy a poner el abrigo sobre el respaldo de la silla, por si la vigía tiene frío."
+    },
+    {
+      "voice": "Llewelyn Moss",
+      "text": "Dopo l’ictus mio padre non riusciva più a dirmi se aveva mangiato. Una sera ho trovato questa scatola vuota. Siccome sentivo odore di pollo, ho detto a mia sorella che aveva già cenato. Baxter, te la posso lasciare un momento? Non c’è niente dentro. Vorrei che la tenessi chiusa."
+    },
+    {
+      "voice": "Phyllis Dietrichson",
+      "text": "A cadeira está atrás da senhora. Com o dinheiro de ontem, paguei à minha vizinha para ficar com o meu filho até às cinco. Depois das cinco não tenho ninguém. Posso começar a vigiar agora, mesmo que a senhora não se queira sentar."
+    },
+    {
+      "voice": "Salieri",
+      "text": "Phyllis, je peux prendre la relève assez tôt pour que vous ayez le temps d’aller chez votre voisine. Dites-moi de quel côté de la porte vous voulez que je reste. J’ai essayé la poignée avec la main gauche et elle m’a échappé. De la droite, je peux la tenir. Je n’ai pas besoin de retrouver mon alliance avant votre départ."
+    },
+    {
+      "voice": "C. C. Baxter",
+      "text": "Pásamela, Llewelyn. La sujetaré por debajo; no voy a abrirla. El perro está oliendo el abrigo junto a la silla. He estado a punto de decirle que venga conmigo. La última vez que mi mujer vino a recogerlo, le dije «ven» mientras ella le ponía la correa. No necesitaba que viniera. Quería que me obedeciera delante de ella. Ahora voy a mirar hacia la puerta. Si se acerca, lo oiré sin llamarlo."
+    },
+    {
+      "voice": "Llewelyn Moss",
+      "text": "Te la passo, Baxter. Sento ancora l’odore. Mia sorella mi aveva chiesto di restare con lui finché non avesse finito di mangiare. Gli avevo lasciato il pollo sul tavolo ed ero uscito a cambiare una lampadina in macchina. Quando sono tornato, la scatola era vuota. Ero contento di non dovermi fermare un’altra mezz’ora."
+    },
+    {
+      "voice": "Phyllis Dietrichson",
+      "text": "Salieri, do lado de dentro, por favor. No recibo estão duas assinaturas. Senhora, a sua também fui eu que fiz. Vou pousar o papel no chão, ao lado da cadeira. Não precisa de o ler para eu começar, nem de me dizer que está tudo bem."
+    },
+    {
+      "voice": "Salieri",
+      "text": "D’accord, je reste du côté intérieur. Je viens de ramasser un anneau près du seuil, avant que le chien y mette le nez. Je le range dans la poche qui ferme. C’est là que ma femme me disait de mettre mon alliance quand mes doigts ont commencé à ne plus rien sentir."
+    },
+    {
+      "voice": "C. C. Baxter",
+      "text": "Salieri, el perro ya pasó junto a tu pie. Me rozó la pierna para llegar al cuenco de agua. Estaba vacío. Dejé la lata cerrada junto a mi pie y llené el cuenco. El perro esperó a que retirara la mano para beber. El abrigo puede quedarse en la silla hasta que se vaya la vigía. Llewelyn, ¿te llevas tú la lata o quieres que la saque yo?"
+    },
+    {
+      "voice": "Llewelyn Moss",
+      "text": "La porto io. Aspetto che il cane abbia finito di bere prima di prenderla. Mio padre appoggiava la scatola tra le mie ginocchia per aprirla con una mano sola. Quando vedo mia sorella, la prima cosa che le dico è che quella sera non mi ricordo di avergliela aperta."
+    },
+    {
+      "voice": "Phyllis Dietrichson",
+      "text": "O papel fica onde está. Salieri, às quatro e meia chame-me baixinho pelo nome. Da última vez cheguei a casa e encontrei o meu filho a dormir de sapatos. Fico perto da porta. A senhora não precisa de acordar para me mandar embora."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, each of you sees a night watchwoman and the alarm that refuses to wake her, one being, not two. Her bell moves when she falls asleep; its clapper stops short of the rim.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The watchwoman speaks.] The first time I was paid to sleep, I stayed awake so nobody could say I’d stolen the money."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The watchwoman speaks.] You can start now. If I’m still awake at five, don’t let anybody tell your neighbor you stayed for me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The watchwoman speaks.] Leave the receipt there. I want to find out if I can fall asleep while I’m still angry with you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The watchwoman speaks.] If you hear her name at half past four, let me sleep through it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Llewelyn Moss",
+      "text": "[The watchwoman speaks to you alone.] A new tin with the old corner would have saved you years of pressing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Phyllis Dietrichson",
+      "text": "[The watchwoman speaks to you alone.] I’m glad he asked while you still had the other shoe to undo."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "C. C. Baxter",
+      "text": "[The watchwoman speaks to you alone.] I wonder whether she opened the door for the answer or opened it before you could give one."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Salieri",
+      "text": "[The watchwoman speaks to you alone.] People usually look at my face before they decide whether to close a door softly."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Phyllis Dietrichson",
+        "lang": "pt",
+        "line": "O meu filho perguntou quanto me tinham pago para ver a senhora dormir. Disse-lhe o valor. Disse também que não a tinha visto adormecer. Enquanto eu lhe desapertava o primeiro sapato, perguntou se eu tinha devolvido o dinheiro.",
+        "translation": "My son asked how much they had paid me to watch the lady sleep. I told him the amount. I also said that I had not seen her fall asleep. While I was undoing his first shoe, he asked whether I had given the money back."
+      },
+      {
+        "id": "P2",
+        "voice": "Salieri",
+        "lang": "ja",
+        "line": "四時半に、フィリス、とだけ小声で呼んだ。彼女が出ていくとき、床の紙を踏まずにすむように扉をいっぱいまで開けた。指輪はファスナーのついたポケットに入れたままだった。見張りの人が眠れたかどうかは、そちらを見なかったので分からない。",
+        "translation": "At half past four, I called out quietly, just ‘Phyllis.’ When she left, I opened the door all the way so she could avoid stepping on the paper on the floor. I left the ring in the pocket with the zipper. I don’t know whether the watchwoman managed to sleep, because I didn’t look in that direction."
+      },
+      {
+        "id": "P3",
+        "voice": "Llewelyn Moss",
+        "lang": "it",
+        "line": "Mio padre aveva piegato un angolo del coperchio. Per anni ci ho premuto sopra col pollice per farlo tornare a posto. Non occorre che tu tenga la scatola. Ma se ne fai una nuova, prima di buttare questa prova ad aprirla con una mano sola.",
+        "translation": "My father had bent a corner of the lid. For years I pressed on it with my thumb to put it back into place. You don’t have to keep the tin. But if you make a new one, before throwing this one out, try opening it with one hand."
+      },
+      {
+        "id": "P4",
+        "voice": "C. C. Baxter",
+        "lang": "pt-BR",
+        "line": "Na quinta-feira cheguei sem o casaco. Minha mulher perguntou por ele e eu disse que o tinha deixado com alguém que estava tentando dormir. Ela abriu a porta um pouco mais e perguntou se eu já tinha jantado. Eu tinha comido em casa, mas disse que ainda não.",
+        "translation": "On Thursday I arrived without my coat. My wife asked about it and I said I had left it with someone who was trying to sleep. She opened the door a little wider and asked if I had already had dinner. I had eaten at home, but I said not yet."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Llewelyn Moss",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Salieri",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Phyllis Dietrichson",
+        "candidate": "P4"
+      },
+      {
+        "voice": "C. C. Baxter",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  }
+}
