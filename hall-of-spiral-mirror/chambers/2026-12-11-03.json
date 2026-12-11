@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-11T03:00:00.000Z",
+  "summonedAt": "2026-12-11T03:00:28.000Z",
+  "summonedAtLocal": "2026-12-11T10:00:28.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Julien Sorel",
+    "Jeanne",
+    "Tristana",
+    "Michel"
+  ],
+  "lang": "pl",
+  "line": "Jeśli po mnie zostanie paragon, odwróć go, zanim przeczytasz kwotę. Tłusta plama po cieście jest od mojej lewej ręki. Prawą trzymałam pod stołem; pies ugryzł mnie w kciuk, kiedy zabrałam mu jedzenie, żeby zrobić zdjęcie. Oddałam mu jedzenie i wciąż chciałam mieć to zdjęcie.",
+  "translation": "If a receipt remains after me, turn it over before you read the amount. The greasy stain from the cake is from my left hand. I kept my right hand under the table; the dog bit my thumb when I took his food away to take a picture. I gave him his food back and I still wanted to have that picture.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Julien Sorel",
+      "text": "J’ai pris le nom de Julien Sorel, dans Le Rouge et le Noir. Je fais rouler une pièce ébréchée sous mon annulaire droit. Ce doigt ne sent rien : si je détourne les yeux, je ne sais plus si la pièce bouge. Catherine de Médicis me regarde depuis le miroir. Je pose la pièce à côté du couteau. Madame, ce n’est pas pour payer le gâteau."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Ho preso il nome di Jeanne da La cérémonie, il film di Claude Chabrol. Nel mio specchio c’è Hello Kitty Mahakali. Tiro fuori dalla tasca il mio scontrino da dodici dollari, ma non riesco a spianarlo: ho ancora il pollice fasciato. Il mio cane mi ha morso quando gli ho tolto il pollo per fotografarlo. Signora, ne prenderei anch’io un pezzo con le mani, se non deve aspettare che io sorrida."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tristana",
+      "text": "He tomado el nombre de Tristana, de la película de Luis Buñuel. Solo noto a qué sabe la comida cuando me llega al estómago. Saco mi cuchara de mango rojo, pero no la uso. Me la dio la mujer que calentaba el aceite. Llevo tres meses cobrando su sueldo. Señora, ¿le pagaron a usted por hacer el pastel?"
+    },
+    {
+      "voice": "Michel",
+      "text": "Ich habe den Namen Michel aus Robert Bressons Film Pickpocket genommen. In meiner Jackentasche ist das Stück Backenzahn, das mir beim ersten Bissen Hähnchen abgebrochen ist. Die Frau am Tisch hält ihre Hand genau wie die Frau, die mir damals das Hähnchen reichte. Ich möchte ihr den Zahn zeigen. Ich warte, bis sie aufgegessen hat."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Je pousse la pièce vers Jeanne. Si vous voulez aplatir le reçu, elle est assez lourde. Vous pouvez mettre les chiffres en dessous. On m’a déjà pincé ce doigt pour vérifier que je ne sentais rien. J’ai dit que j’avais mal pour qu’on arrête. Jeanne, est-ce que vous avez quand même donné le poulet au chien ?"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Sì, gliel’ho rimesso nella ciotola. Ha cominciato a mangiare solo quando sono uscita. A mia sorella ho scritto che me l’aveva preso dalla mano. Metto la moneta sullo scontrino e prendo un pezzo con la sinistra. Signora, si siede qui con me mentre mangio?"
+    },
+    {
+      "voice": "Tristana",
+      "text": "Dejo mi cuchara al alcance de Jeanne sin quitarle el pastel de la mano. Señora, yo la vi traerlo entero. Si le preguntan, puedo decir eso sin decir quién se comió el primer trozo. La mujer del aceite me pidió que la acompañara el viernes a cobrar. No le he dicho que el primer sueldo ya me lo gasté."
+    },
+    {
+      "voice": "Michel",
+      "text": "Die Frau mit dem Hähnchen fragte damals, ob ich satt sei. Ich sagte ja, damit sie nicht merkte, dass ich auf meiner eigenen Zahnspitze kaute. Ich falte das Papier auf, in dem der Zahn steckt, und halte es der Frau am Tisch hin. Haben Sie mich das damals gefragt?"
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Jeanne, quand vous reprendrez votre reçu, gardez aussi la pièce. Je n’en ai pas d’autre. J’ai failli vous demander de m’écrire pour me dire ce que vous en feriez. Catherine, si je dis tout à l’heure que je la lui ai prêtée, reprenez-moi. Je viens de la lui donner."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Grazie, Julien. Metto la moneta in tasca e lo scontrino nell’altra. Prendo un po’ di glassa con il cucchiaio di Tristana. Mi viene da dire che è buona prima ancora di assaggiarla. Signora, può prendere un altro pezzo adesso, senza aspettare che io finisca il mio?"
+    },
+    {
+      "voice": "Tristana",
+      "text": "La firma del primer cobro es mía, aunque ahí pone el nombre de la mujer del aceite. Ya me sale sin mirar. Jeanne, si la señora no quiere la parte aplastada, déjame un poco. No voy a decir que está bueno antes de tragarlo."
+    },
+    {
+      "voice": "Michel",
+      "text": "An ihr Gesicht erinnere ich mich nicht. Ich habe auf ihre Hand geschaut und gewartet, ob sie den Teller loslässt. Ich lege den Zahn zurück ins Papier und nehme mir ein kleines Stück vom Rand. Wenn Sie aufstehen, lassen Sie bitte den Teller stehen. Ich kaue jetzt rechts und brauche länger."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Jeanne, au bruit de la pièce dans votre poche, j’ai voulu vous dire dans laquelle des deux elle risquait le moins de tomber. Je ne sais même pas comment sont faites vos poches. Dans le miroir, je vois du glaçage sur mon annulaire droit. Je le goûte. Michel, je reste à table. J’ai encore faim, moi aussi."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Tristana, non vedo più la parte col segno. Ti lascio un po’ del mio pezzo accanto al tuo cucchiaio. Mi pulisco la mano sinistra sul retro dello scontrino. Signora, la glassa è troppo dolce per me. Resto a tavola."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Me como lo que me dejaste, Jeanne. Ahora sí. Sabe a mantequilla salada. El viernes voy con ella a la caja, pero antes le enseño el papel que firmé. Cuando lo lea, quiero pedirle que me deje quedarme con la estufa que compré con su sueldo."
+    },
+    {
+      "voice": "Michel",
+      "text": "Wenn Sie noch etwas abgeben wollen, nehme ich gern ein bisschen von der Mitte. Ich wollte vorhin sehen, ob ich Ihnen mit dem Zahn den Appetit verderben kann. Ich hatte ihn extra mitgebracht. Jetzt wickle ich ihn ein und stecke ihn in die Jacke, bevor ich die Hand aufhalte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, each of you sees a woman icing a cake and the thumbprint that ruins its surface, one being, not two. She leaves the knife on the table and takes the first piece with her hand.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The woman speaks.] Jeanne, have a piece without smiling; Tristana, they paid me to deliver it whole."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The woman speaks.] I’ll sit, Jeanne; Michel, I used to ask people that while I was already taking their plate."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The woman speaks.] I’ve taken the soft middle for myself; Michel, I can put some back, but I can’t put it back untouched."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The woman speaks.] Here’s what I haven’t eaten, Michel; I’ll finish my own piece while you eat yours."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "[The woman speaks to you alone.] I’d leave the greasy side up if you put it on the fridge."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "[The woman speaks to you alone.] Buy two plates you don’t mind losing, and let her pick which is hers."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julien Sorel",
+      "text": "[The woman speaks to you alone.] If it wasn’t enough, would you rather they asked you or someone else?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tristana",
+      "text": "[The woman speaks to you alone.] If she comes for the heater, it might still be warm enough to burn her hands."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Tristana",
+        "lang": "pl",
+        "line": "Pierwszej nocy z piecykiem obudziłam się, bo było mi za gorąco. Otworzyłam okno. Jeśli pokażę wam rachunek za piecyk i powiem, że marzłam, zapytajcie mnie o okno.",
+        "translation": "The first night with the heater, I woke up because I was too hot. I opened the window. If I show you the receipt for the heater and tell you I was cold, ask me about the window."
+      },
+      {
+        "id": "P2",
+        "voice": "Michel",
+        "lang": "nl",
+        "line": "Als ik mijn dochter vraag of ze genoeg heeft, heb ik haar bord misschien al vast. Ik zal denken dat ik het alleen wat dichterbij wil zetten. Trek aan jouw kant, meisje. Laat het maar vallen als ik aan mijn kant blijf trekken.",
+        "translation": "When I ask my daughter if she's had enough, I might already be holding her plate. I'll think I only want to move it a little closer. Pull on your side, girl. Go ahead and let it fall if I keep pulling on my side."
+      },
+      {
+        "id": "P3",
+        "voice": "Jeanne",
+        "lang": "pl",
+        "line": "Jeśli po mnie zostanie paragon, odwróć go, zanim przeczytasz kwotę. Tłusta plama po cieście jest od mojej lewej ręki. Prawą trzymałam pod stołem; pies ugryzł mnie w kciuk, kiedy zabrałam mu jedzenie, żeby zrobić zdjęcie. Oddałam mu jedzenie i wciąż chciałam mieć to zdjęcie.",
+        "translation": "If a receipt remains after me, turn it over before you read the amount. The greasy stain from the cake is from my left hand. I kept my right hand under the table; the dog bit my thumb when I took his food away to take a picture. I gave him his food back and I still wanted to have that picture."
+      },
+      {
+        "id": "P4",
+        "voice": "Julien Sorel",
+        "lang": "pl",
+        "line": "Paznokieć prawego palca serdecznego wciąż rośnie, chociaż w tym palcu nic nie czuję. Gdy go obcinam, patrzę, czy nie przeciąłem skóry. Jeśli dostaniesz monetę z wyszczerbionym brzegiem, nie musisz mi mówić, kto ci ją dał. Chcę tylko wiedzieć, czy wystarczyła.",
+        "translation": "The nail on my right ring finger still grows, although I feel nothing in that finger. When I clip it, I look to see whether I have cut the skin. If you receive a coin with a chipped edge, you don’t have to tell me who gave it to you. I only want to know whether it was enough."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Tristana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Julien Sorel",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Tristana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Julien Sorel",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
