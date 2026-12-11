@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T11:00:00.000Z",
+  "summonedAt": "2026-12-11T11:05:53.000Z",
+  "summonedAtLocal": "2026-12-11T18:05:53.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Travis Henderson",
+      "text": "Tomé el nombre de Travis Henderson, de la película Paris, Texas. Quiero que me reconozca el repartidor que vino anoche. Yo le abrí la puerta, pero mi perro salió primero y él ni siquiera levantó la vista. En la bolsa estaba bien escrita mi dirección, con el nombre de otra persona."
+    },
+    {
+      "voice": "Mrs Danvers",
+      "text": "J’ai pris le nom de Mrs Danvers dans Rebecca, le roman de Daphné du Maurier. Mon père achète une sauce au piment avec le nom de ma sœur sur le pot. Depuis qu’elle est morte, c’est moi qui la fais. J’aimerais qu’il reconnaisse la mienne. Il a une bonne raison de s’y tromper : l’écriture sur l’étiquette est bien la sienne, j’en avais fait imprimer six mille."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Me llamo Lila Cerullo. Tomé el nombre de La amiga estupenda, de Elena Ferrante. Desde que me quitaron la laringe hablo con este aparato que me aprieto contra el cuello. Quiero oírle decir a mi madre «Lila» por teléfono sin tener que decirle antes quién soy. Ya la llamé dos veces hoy. La segunda me preguntó si iba a hacerle este examen todos los días."
+    },
+    {
+      "voice": "Cora Smith",
+      "text": "Me llamo Cora Smith. Tomé el nombre de El cartero siempre llama dos veces, la novela de James M. Cain. Quiero que me reconozca la mujer a la que le cobraron los doce dólares. No me ha visto nunca. Por teléfono le dijeron que el pedido no se había entregado. Yo guardé el recibo debajo del cuenco vacío de mi perro."
+    },
+    {
+      "voice": "Travis Henderson",
+      "text": "Cora, ¿tu recibo dice segundo piso? Yo le quité los huesos al pollo y mi perro se comió la carne. El repartidor me pasó la bolsa para atarse un zapato antes de irse. Si es el mismo pedido, quiero preguntarle si se acuerda de a quién le dio la bolsa antes de que nadie le diga mi nombre."
+    },
+    {
+      "voice": "Mrs Danvers",
+      "text": "Cora, sur le reçu, est-ce qu’il y a aussi le nom de la personne qui a pris l’argent ? J’ai mis mon compte sur la dernière facture de sauce. Mon père a bien fait le virement, mais il a écrit le prénom de ma sœur dans le champ « motif ». Je viens de vérifier les anciens. Quand c’était son compte à elle, il laissait ce champ vide."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Sabía que era yo porque ya le había dicho que había fallado la primera vez. No me bastaba con que lo supiera. Antes me contestaba medio dormida y decía «qué pasa, Lila» sin terminar de despertarse. Hoy oculté mi número para que no pudiera leerlo. Al principio me trató de usted. Hacía años que no la oía hablar tan amablemente por teléfono."
+    },
+    {
+      "voice": "Cora Smith",
+      "text": "El mío dice planta baja, Travis. Y no hay nombre de quien cobró, Danvers. Sí dice «entregado en mano», pero el repartidor dejó la bolsa en el suelo porque el perro le ladraba. La mujer me pidió que le leyera los cuatro últimos números de la tarjeta. Son los de la mía. En la foto que me mandó son los de la suya. Me pidió que no dejara que el restaurante volviera a imprimir el recibo."
+    },
+    {
+      "voice": "Travis Henderson",
+      "text": "El mío subió al segundo piso, Cora. Dije que no levantó la vista, pero acabo de darme cuenta de que yo tampoco le vi la cara. Sé que llevaba un calcetín blanco y otro gris, porque le miré los pies mientras se ataba el zapato. Si lo veo hoy con otros calcetines tendré que esperar a que sea él quien me diga que ya nos vimos."
+    },
+    {
+      "voice": "Mrs Danvers",
+      "text": "Je ne sais pas pour qui il l’a écrit. Je ne lui demanderais pas de l’effacer. Je viens de lui rendre l’argent. Le pot est encore chez moi. S’il vient le chercher, je lui demanderai à qui il veut l’acheter. Je n’ai pas encore décidé si je lui donnerai le pot s’il ne veut pas répondre."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Travis, yo habría dicho que reconocería a mi madre aunque me hablara con mi aparato. Pero lo tengo yo, así que no he tenido que averiguarlo. ¿Alguno de ustedes querría decirme algo con él? Pueden decir lo que quieran. Desde que me lo dieron, cada vez que lo he oído funcionar he sido yo la que estaba hablando. Se lo voy a pasar a Cora."
+    },
+    {
+      "voice": "Cora Smith",
+      "text": "«El pollo llegó a mi casa. Lo que sobró está en mi nevera.» Eso es lo que le diría. Cuando dije «mi casa» se me separó el aparato del cuello. ¿Se entendió esa parte, Lila? No quiero volver a empezar por «le debo doce dólares». La última vez que se lo dije me contestó que solo quería saber si yo había hecho el pedido."
+    },
+    {
+      "voice": "Travis Henderson",
+      "text": "Yo no hice mi pedido, Cora. Vi que la bolsa tenía otro nombre antes de abrirla. Lila, oí «casa» cuando habló Cora, pero no oí «mi». ¿Me prestas el aparato después? Quiero decirle esto al repartidor: «Ayer me dio una bolsa y yo la abrí. ¿A quién buscaba usted?»"
+    },
+    {
+      "voice": "Mrs Danvers",
+      "text": "Mon père a rappelé. Je lui ai demandé à qui il voulait acheter la sauce. Il a dit mon prénom. Puis il m’a demandé s’il me restait un pot qu’elle avait fait, elle. Il m’en reste un. Je lui ai tout de suite dit qu’il n’était pas à vendre. Il m’a répondu qu’il ne m’avait pas demandé de le lui vendre."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Te lo escribo aquí, Cora: yo entendí que el pollo llegó a misa. Si me viste reír era por eso. Travis, pruébalo aquí si quieres, pero no te lo lleves a buscar al repartidor. No tengo otro, y ahora sí tengo algo que contarle a mi madre."
+    },
+    {
+      "voice": "Cora Smith",
+      "text": "Sí. Llamé al restaurante y dije que mandaran el pollo aunque en mi pantalla no saliera si había pagado. Me quedé esperando junto a la puerta con el perro. Cuando ella me llamó, le dije que ya se lo había comido y me preguntó si eso era lo que me había preguntado. Ahora le he escrito que sí, que lo pedí yo. Es lo único que le he mandado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[You all see one being: the ruler of ten thousand inhabited worlds and the stranger no one on any of those worlds recognizes. She rules them all, but they cannot place her face.]\nTell us your name and where you borrowed it. Is there somebody you need to recognize you who would have good reason not to?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Lila, your mother asked if you were going to test her every day. She knew it was you when she asked that. Why didn’t that count?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Danvers, did your father put your sister’s name on the transfer so you’d see it, or so he would? If you could make him stop writing it, would you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Cora, she asked whether you ordered it. You’ve told us who ate it, where it arrived and who got charged. None of those is an answer to her question. Did you order it?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Lila, you handed over the apparatus rather than asking us to imagine what you sound like. Cora, you sent just the answer she asked for. I can make either of those things compulsory, and then neither would tell me what I just learned about you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lila Cerullo",
+      "text": "[The host speaks to you alone.] She didn’t laugh to please you. She wanted to know if the chicken was alive. I wanted to know where you’d seat it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Travis Henderson",
+      "text": "[The host speaks to you alone.] Neither of you looked up at first. This time you could have made him look at you by covering the label. You didn’t."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mrs Danvers",
+      "text": "[The host speaks to you alone.] When he gave you the first spoonful, the jar became less valuable to anyone who wanted to keep it intact. I like what he chose to do with it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cora Smith",
+      "text": "[The host speaks to you alone.] I wondered what she wanted to know once you answered her. You stopped before she told us. The dog didn’t wait for the answer."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lila Cerullo",
+        "lang": "pl",
+        "line": "Nie przedstawiłam się, tylko opowiedziałam mamie o kurczaku, który przyszedł na mszę. „A żywy był?” spytała. Kiedy wie, że to ja, śmieje się od razu, żeby mi zrobić przyjemność. Powiedziałam, że żywy, a wtedy musiałam wymyślić, gdzie siedział.",
+        "translation": "I didn’t introduce myself, I just told Mom about the chicken that came to Mass. “And was it alive?” she asked. When she knows it’s me, she laughs right away to please me. I said it was alive, and then I had to make up where it sat."
+      },
+      {
+        "id": "P2",
+        "voice": "Travis Henderson",
+        "lang": "es",
+        "line": "Le devolví a Lila el aparato todavía tibio, sin saber cuánto del calor era mío. Cuando volvió el repartidor le enseñé la bolsa vacía y le pregunté a quién había venido a ver. Se inclinó para leer la etiqueta. Esta vez puse las manos debajo de la bolsa, donde no tapaban el nombre.",
+        "translation": "I returned the device to Lila while it was still warm, not knowing how much of the warmth was mine. When the delivery man came back, I showed him the empty bag and asked whom he had come to see. He bent down to read the label. This time I put my hands under the bag, where they didn't cover the name."
+      },
+      {
+        "id": "P3",
+        "voice": "Cora Smith",
+        "lang": "fr",
+        "line": "« C’est bien Cora ? Je n’appelle pas pour le poulet. »\nJ’ai couvert le bol de la main pour entendre la suite.\nLe chien a bu entre mes doigts.",
+        "translation": "‘Is this Cora? I’m not calling about the chicken.’\nI covered the bowl with my hand to hear what came next.\nThe dog drank between my fingers."
+      },
+      {
+        "id": "P4",
+        "voice": "Mrs Danvers",
+        "lang": "fr",
+        "line": "Mon père a ouvert le dernier pot de ma sœur et m’a donné la première cuillerée. Je me souvenais d’une sauce plus sucrée. Si vous trouvez les deux recettes dans le tiroir, la sienne est celle que j’ai corrigée après avoir goûté.",
+        "translation": "My father opened my sister’s last jar and gave me the first spoonful. I remembered a sweeter sauce. If you find the two recipes in the drawer, hers is the one I corrected after tasting."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Travis Henderson",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mrs Danvers",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lila Cerullo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cora Smith",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "voices": [
+    "Travis Henderson",
+    "Mrs Danvers",
+    "Lila Cerullo",
+    "Cora Smith"
+  ],
+  "lang": "pl",
+  "line": "Nie przedstawiłam się, tylko opowiedziałam mamie o kurczaku, który przyszedł na mszę. „A żywy był?” spytała. Kiedy wie, że to ja, śmieje się od razu, żeby mi zrobić przyjemność. Powiedziałam, że żywy, a wtedy musiałam wymyślić, gdzie siedział.",
+  "translation": "I didn’t introduce myself, I just told Mom about the chicken that came to Mass. “And was it alive?” she asked. When she knows it’s me, she laughs right away to please me. I said it was alive, and then I had to make up where it sat."
+}
