@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T19:00:00.000Z",
+  "summonedAt": "2026-12-11T19:04:35.471Z",
+  "summonedAtLocal": "2026-12-12T02:04:35.471+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Ruth",
+      "text": "Je m’appelle Ruth, de Never Let Me Go. Il reste un repas payé sur ma carte de cantine. La carte est encore au nom de ma mère, qui est morte il y a onze ans. Les soirs où je ne l’utilise pas, ma mâchoire se bloque à huit heures. Est-ce que l’un de vous accepterait de s’asseoir avec moi à table sans rien commander ?"
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Je m’appelle Suzanne Stone, de To Die For. Oui, je veux bien m’asseoir avec toi sans rien commander. Depuis que mon chien a mangé son poulet, j’ai le goût de la friture dans la bouche. Je n’y ai pas touché. Est-ce que tu veux que je reste après huit heures ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Je m’appelle Barbara Covett, du roman Notes on a Scandal. Je veux bien m’asseoir avec vous. Ça m’arrange de ne rien commander : je n’ai qu’un billet de vingt et je tiens à le garder. Quand j’avais huit ans, j’ai coupé le coin d’un billet pour savoir si mon père prenait de l’argent dans ma tirelire. Hier, j’ai fait de la monnaie au livreur de poulet. Le petit coin que j’ai gardé toutes ces années va exactement sur son billet. J’aimerais bien le montrer à mon père, mais il va croire que pendant tout ce temps j’ai attendu de le coincer."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Je m’appelle Thérèse Raquin, du roman d’Émile Zola qui porte ce nom. Je veux bien m’asseoir avec vous. J’ai mon appareil dentaire dans cet étui vert. Quand je le mets devant quelqu’un, cette personne oublie mon prénom, même si elle me connaît depuis longtemps. Tout à l’heure, j’aimerais le mettre et voir si l’une de vous me demande mon prénom de nouveau."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Oui, Suzanne. Je veux que tu restes même si je peux encore parler. J’aimerais savoir si ce goût te donne faim. Si ma mâchoire se bloque, ne passe pas ma carte pour m’aider. La dernière fois que quelqu’un l’a fait, le premier mot que j’ai pu dire a été merci."
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Je reste. Je ne toucherai pas à ta carte. Oui, j’ai faim. J’ai mis le morceau qu’il a laissé dans ma boîte en fer. Depuis que je suis partie, j’ai ouvert la boîte deux fois. Les deux fois, j’ai d’abord regardé si mon chien ouvrait la bouche. Ce soir, j’aimerais manger ce morceau sans vérifier s’il en veut encore."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Ruth, je ne toucherai pas à ta carte non plus. J’ai pris une photo du billet avec le coin à sa place. Je ne l’ai pas envoyée. Depuis hier je prépare des réponses au cas où mon père dirait que ce n’est pas le même billet. Je n’ai toujours rien à lui dire s’il me répond : oui, et alors ? Thérèse, si je me souviens de ton prénom après que tu auras mis ton appareil, tu veux que je te le dise ?"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Une fois, ma sœur m’a dit qu’elle s’en souvenait. Je lui ai demandé si elle mentait avant même de lui demander de dire mon prénom. Elle est rentrée chez elle sans me le dire. Ce soir, oui, Barbara, j’aimerais que tu me le dises. J’ai ouvert l’étui. Est-ce que ça vous va si je mets l’appareil maintenant ?"
+    },
+    {
+      "voice": "Ruth",
+      "text": "Oui, mets-le. Chez moi, il est 19 h 59. Si j’oublie ton prénom et que je ne peux plus te le demander à voix haute, je te poserai la question par écrit. Suzanne, si tu as envie de manger, ne vérifie pas d’abord si moi aussi j’arrive à ouvrir la bouche."
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Oui, mets-le. Ruth, je viens de prendre une bouchée sans regarder sous la table ni de ton côté. Le poulet de ma boîte est froid. Depuis tout à l’heure, j’avais aussi la sensation de chaleur dans la bouche. Je la sens toujours, même en mangeant le morceau froid."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Oui, tu peux le mettre. Je ne vais pas noter ton prénom avant. Si mon père me disait que c’était lui, je lui demanderais de ne pas me rendre l’argent tout de suite. Je voudrais savoir si, en voyant le coin coupé, il avait compris que c’était moi qui l’avais fait. J’ai plus peur qu’il me dise qu’il n’a jamais regardé le billet que de l’entendre nier l’avoir pris."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Si ma sœur avait dit mon prénom, je crois que je l’aurais accusée de l’avoir lu sur l’étui. Il est écrit au feutre, dessous. Je viens de mettre l’appareil. Je laisse l’étui où il est. Si vous voulez le retourner, faites-le."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Il est huit heures. Je ne peux plus ouvrir la bouche. Je n’ai pas retourné l’étui. Sur une serviette, j’ai écrit : « Comment tu t’appelles ? » J’ai remis ma carte dans ma poche. Suzanne, est-ce que tu veux rester quand les autres seront parties ?"
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Oui, j’en ai envie. J’ai fini mon morceau. J’allais te demander si tu m’avais vue le manger. Je préfère qu’on s’asseye côte à côte, si tu veux bien. Comme ça, tu n’auras pas besoin de me regarder pour savoir que je suis restée."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Thérèse. Je n’ai pas retourné l’étui. J’ai failli te dire ton prénom plus fort en voyant ce que Ruth avait écrit, mais c’est à toi que je le dis. J’ai envoyé un message à mon père : « Tu te rappelles ma tirelire ? J’aimerais t’appeler. » Je n’ai pas joint la photo. Je garde le billet, au cas où ce serait lui qui me demanderait de le voir."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Barbara, j’ai entendu ton « Thérèse ». J’ai failli te demander de le dire plus fort pour voir si Ruth allait rayer sa question. Ruth, j’ai écrit « Thérèse » juste en dessous. Je te laisse la serviette. Je reprends mon étui, mais je garde l’appareil en bouche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[The host appears as a continent rising out of the ocean and the last city that drowned beneath it, one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Ruth, Suzanne asked if you want her to stay after eight. If your jaw doesn't lock tonight, do you still want her to stay?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Barbara, you prepared for your father to deny it. Thérèse asked her sister whether she was lying before hearing her say the name. What would you have done if they'd answered without defending themselves?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Thérèse, you thought your sister might have read the name before answering. Now you've left it where anyone can read it. What would you most like one of them to do with that chance?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Ruth wrote a question although an answer was already written on the case. Barbara said the name just to Thérèse. I heard both of you, and neither of you was asking me to settle it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "[The host speaks to you alone.] Your sister heard the question you never let her answer, and this time she let him ask it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barbara Covett",
+      "text": "[The host speaks to you alone.] Had he not taught you to use the scissors, you might have nothing to show him now."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Suzanne Stone",
+      "text": "[The host speaks to you alone.] She held something still without asking you to stop eating."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth",
+      "text": "[The host speaks to you alone.] The charge got you to look at the screen, but the name was somewhere else."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Barbara Covett",
+        "lang": "pt-BR",
+        "line": "O canto e a nota já não têm a mesma cor. Se meu pai disser que não se lembra da nota, mas se lembra de me ensinar a usar a tesoura, escreva as duas coisas. Guarde os pedaços separados. Só um deles ainda compra alguma coisa.",
+        "translation": "The corner and the banknote are no longer the same color. If my father says he doesn’t remember the banknote but remembers teaching me to use scissors, write both things down. Keep the pieces separate. Only one of them still buys something."
+      },
+      {
+        "id": "P2",
+        "voice": "Suzanne Stone",
+        "lang": "pt",
+        "line": "Se herdarem a minha lata, não endireitem a tampa. A marca rasa é dos meus dentes; o cachorro só chegou a lamber a gordura na dobradiça. A mulher ao meu lado segurou a tampa para que ela não batesse. Foi assim que descobri que a língua dele também fazia barulho no metal.",
+        "translation": "If you inherit my tin, don’t straighten the lid. The shallow mark is from my teeth; the dog only managed to lick the grease on the hinge. The woman beside me held the lid so it wouldn’t bang. That was how I discovered that his tongue also made a sound on the metal."
+      },
+      {
+        "id": "P3",
+        "voice": "Ruth",
+        "lang": "es",
+        "line": "Al llegar a casa encontré un cargo de cero, registrado a las ocho en punto. Abrí el extracto del año en que murió mi madre, pero no llegué hasta el final. Usé la luz de la pantalla para leer el nombre que me habían escrito en la servilleta.",
+        "translation": "When I got home I found a charge of zero, recorded at eight sharp. I opened the statement from the year my mother died, but I didn't get to the end. I used the light from the screen to read the name someone had written for me on the napkin."
+      },
+      {
+        "id": "P4",
+        "voice": "Thérèse Raquin",
+        "lang": "fr",
+        "line": "Je suis allée chez ma sœur avec l’appareil en bouche. Elle m’a présenté son fils sans lui dire mon prénom. Il est revenu seul dans l’entrée et m’a demandé comment je m’appelais. De l’autre côté de la porte, ma sœur a cessé de ranger les couverts.",
+        "translation": "I went to my sister’s with the dental appliance in my mouth. She introduced me to her son without telling him my first name. He came back alone into the entryway and asked me what my name was. On the other side of the door, my sister stopped putting away the cutlery."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Suzanne Stone",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Barbara Covett",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ruth",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "voices": [
+    "Ruth",
+    "Suzanne Stone",
+    "Barbara Covett",
+    "Thérèse Raquin"
+  ],
+  "lang": "pt",
+  "line": "Se herdarem a minha lata, não endireitem a tampa. A marca rasa é dos meus dentes; o cachorro só chegou a lamber a gordura na dobradiça. A mulher ao meu lado segurou a tampa para que ela não batesse. Foi assim que descobri que a língua dele também fazia barulho no metal.",
+  "translation": "If you inherit my tin, don’t straighten the lid. The shallow mark is from my teeth; the dog only managed to lick the grease on the hinge. The woman beside me held the lid so it wouldn’t bang. That was how I discovered that his tongue also made a sound on the metal."
+}
