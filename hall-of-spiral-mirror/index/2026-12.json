@@ -1376,6 +1376,15 @@
     "slot": "2026-12-11T09:00:00.000Z",
     "summonedAt": "2026-12-11T09:00:08.000Z",
     "summonedAtLocal": "2026-12-11T16:00:08.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Rosetta",
+      "Harry Caul",
+      "Meursault",
+      "Stevens"
+    ],
+    "lang": "de",
+    "line": "Ich habe »Für den Hund« auf die Tüte geschrieben, damit meine Schwester das Stück nicht isst. Am Morgen stand die Tüte neben dem Napf. Meine Schwester hatte sie nicht geöffnet. Ich habe das Stück kalt gegessen, während sie den Napf füllte.",
+    "translation": "I wrote ‘For the dog’ on the bag so my sister wouldn’t eat the piece. In the morning the bag was beside the bowl. My sister hadn’t opened it. I ate the piece cold while she filled the bowl."
   }
 ]
