@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T02:00:00.000Z",
+  "summonedAt": "2026-12-11T02:08:39.000Z",
+  "summonedAtLocal": "2026-12-11T09:08:39.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Pearl",
+    "Maud",
+    "Nina Sayers",
+    "Gondo"
+  ],
+  "lang": "it",
+  "line": "La penna non scriveva sul cartone. L’ho provata sul foglio della consegna, proprio dove avrei dovuto firmare. Sulla scatola c’è scritto dove hanno trovato il dente, e sul foglio c’è una riga corta e curva. Se la vedete, sono io che cercavo di far uscire l’inchiostro.",
+  "translation": "The pen wouldn’t write on the cardboard. I tried it on the delivery slip, right where I was supposed to sign. The box says where they found the tooth, and on the slip there’s a short, curved line. If you see it, that’s me trying to get the ink to come out.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Pearl",
+      "text": "Je m’appelle Pearl, comme le personnage du film Pearl. Madame, attendez, je vais rouvrir votre valise du coude. J’ai les mains prises. Mon père avait fait une tourte au lapin pour la dame du troisième. Hier, à son enterrement, elle me l’a rendue encore gelée. Ça faisait six ans qu’il n’avait rien cuisiné pour moi. Je voudrais la manger là-haut, assise, et pas debout devant l’évier."
+    },
+    {
+      "voice": "Maud",
+      "text": "Je m’appelle Maud, comme Maud Lilly dans le roman Du bout des doigts de Sarah Waters. Pearl, gardez la tourte, je peux dégager la manche. J’ai encore de la graisse sur les doigts, alors je toucherai seulement les loquets. Mon chien a mangé le poulet qu’on m’a livré ce soir. Le livreur a laissé son stylo et un papier qui dit que j’ai passé commande. Je voudrais lui rendre le stylo sans signer ce papier."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Je m’appelle Nina Sayers, comme dans le film Black Swan. Madame, si je pose le pied sur la première marche, est-ce que ça vous fait mal ? Je suis tombée chez moi et je ne sens plus le coin gauche de ma bouche. Mon voisin a mis ma dent dans une boîte d’allumettes. Il dit que c’est une dent de lait. Si l’une de vous veut bien regarder dans ma bouche, je voudrais savoir où elle manque."
+    },
+    {
+      "voice": "Gondo",
+      "text": "Je m’appelle Gondo, comme le personnage d’Entre le ciel et l’enfer d’Akira Kurosawa. Nina, je peux regarder sans vous toucher. Tenez votre boîte ouverte, je ne veux pas deviner à partir de ce que votre voisin a dit. Quand je suis revenu chez moi, il y avait une marche de plus devant ma porte. J’ai encore le morceau de cristal avec lequel je l’avais calée avant de partir. La femme dans ma glace m’a dit que j’avais pris le mauvais escalier. Je voudrais qu’elle me montre lequel j’aurais dû prendre."
+    },
+    {
+      "voice": "Pearl",
+      "text": "Merci, Maud. Avant de refermer, madame, est-ce qu’il y a une assiette dans votre valise ? Je n’ai que le moule. La dame du troisième me l’a rendu avec son nom encore écrit au feutre sur le couvercle. J’ai essayé de l’effacer dans la cuisine, là où je mangeais debout quand mon père avait quelqu’un à table. Je me suis arrêtée au milieu du nom. Nina, vous pouvez passer devant moi. Si je penche la tourte, elle glisse tout entière dans le moule."
+    },
+    {
+      "voice": "Maud",
+      "text": "Le loquet est ouvert, madame. Vous pouvez retirer votre bras. Pearl, si vous voulez changer de prise, je peux tenir le moule par-dessous. Tout à l’heure j’ai dû tenir la boîte de poulet : elle glissait sur le carrelage chaque fois que mon chien essayait de prendre un morceau. Je n’ai lu le papier qu’après. Mon nom était imprimé sous « commandé par », pas sous « livré à »."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Madame, je suis sur la marche. Elle tient. Gondo, voilà la boîte. Mon voisin a ramassé la dent sur le palier du dessus. Moi, j’ai repris connaissance sur celui du dessous. Regardez dans ma bouche avant de regarder dans la boîte, s’il vous plaît. À gauche, je ne sens même pas si je vous montre ma gencive ou l’intérieur de ma joue."
+    },
+    {
+      "voice": "Gondo",
+      "text": "Nina, c’est l’intérieur de votre joue. Il y a du sang dessus. Je ne vois pas de place vide entre les dents de ce côté-là. Je n’ai pas ouvert la boîte. Madame, le premier coup de pied a-t-il laissé une marque ? J’avais taillé deux encoches dans le seuil chez moi, parce que le cristal glissait sous la porte. À mon retour, les deux encoches étaient sur la marche du bas."
+    },
+    {
+      "voice": "Pearl",
+      "text": "Maud, oui, tenez le moule. La dame du troisième n’a pas dit « je vous la donne ». Elle a dit « je vous la rends ». Je ne lui avais jamais rien prêté. J’aurais pu lui demander pourquoi elle avait dit ça, mais j’ai pris la tourte des deux mains et j’ai dit merci. Je vais me tenir à la rampe pour monter. Madame, est-ce qu’il y a une chaise chez vous, en haut ? Je peux attendre que vous ayez fini de faire votre valise."
+    },
+    {
+      "voice": "Maud",
+      "text": "Je tiens le moule par le bord, là où il n’y a pas de feutre. Vous pouvez lâcher. J’ai dit que le livreur avait laissé son stylo. En fait, j’ai fermé la porte pendant qu’il attendait, et le stylo était dans ma main. Le chien avait déjà pris le premier morceau. J’avais peur que le livreur reprenne la boîte si je ne signais pas. Je ne lui ai pas demandé s’il allait le faire."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Merci, Gondo. Quand je passe la langue à droite, je sens le goût du sang. À gauche, je ne sens toujours rien. Avant de trouver cette dent, mon voisin me demandait combien j’avais bu. Le lendemain, j’ai emporté la boîte au travail. Je l’ai montrée à trois personnes avant de réussir à dire que j’étais tombée."
+    },
+    {
+      "voice": "Gondo",
+      "text": "Madame, qu’est-ce que votre sœur disait quand vous frappiez à sa porte ? Les deux encoches, je les ai élargies au ciseau, je ne les ai pas faites. Ma fille avait frappé du pied. J’étais de l’autre côté et je n’ai rien dit. Le lendemain, je lui ai montré comment le cristal maintenait la porte ouverte. Je lui ai dit que j’avais taillé les encoches pour lui rendre service."
+    },
+    {
+      "voice": "Pearl",
+      "text": "Je suis arrivée en haut. Plus jeune, je descendais mon assiette chez la dame du troisième quand mon père avait des invités. Elle me prêtait une chaise pliante que je repliais avant de partir. Madame, je vais m’asseoir sur la dernière marche, si ça ne vous fait pas mal. Maud, je reprends le moule. La tourte est encore dure au milieu. Je reste assise en attendant et je ne vais pas finir d’effacer le nom."
+    },
+    {
+      "voice": "Maud",
+      "text": "Voilà le moule. Il est plus lourd de votre côté. Je vais prendre une minute sur cette marche pour écrire au dos du papier : « J’ai pris la boîte. J’ai fermé la porte pendant que vous attendiez. Si vous repassez, frappez. » Je ne signe pas la commande. Je garderai le stylo sur moi pour le lui rendre en main propre."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Maud, avant de ranger le stylo, est-ce que vous pourriez écrire « trouvée sur le palier du haut » sur la boîte ? Ne mettez pas mon nom. Gondo, regardez encore, pendant que je parle. Je crois que je me mords la joue et que je ne m’en aperçois que quand le sang passe à droite."
+    },
+    {
+      "voice": "Gondo",
+      "text": "Nina, quand vous avez dit « passe », j’ai vu votre joue se prendre entre vos dents. Vous n’avez pas besoin de le refaire. Madame de Médicis, je ne vous demande plus quel escalier j’aurais dû prendre. Montrez-moi celui que ma fille a pris en repartant. Si elle est encore là, je veux lui dire moi-même que je l’avais entendue. Je garde le cristal dans ma poche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, each of you sees a woman packing a suitcase and the staircase she has to drag it up, one being, not two. She has pulled the case shut on the cuff of her coat.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The woman speaks.] Put your foot on the first stair, Nina; I kicked it twice this morning to make sure it would hold."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The woman speaks.] It left two marks because I used to kick my sister’s door with the same shoe, and her nail is still in the sole."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The woman speaks.] She said « Entre », and sometimes I kicked again because I already knew she meant it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The woman speaks.] Pearl, stay there as long as you like; the case is light enough now that I can carry it past you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pearl",
+      "text": "[The woman speaks to you alone.] If she offers the folding chair again, let her be the one who folds it this time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gondo",
+      "text": "[The woman speaks to you alone.] I never asked my sister to show me which nail had gone missing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maud",
+      "text": "[The woman speaks to you alone.] Don’t practice the mark again; he has held that pen before."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nina Sayers",
+      "text": "[The woman speaks to you alone.] You can ask them to wait for you without showing them what’s in the box."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nina Sayers",
+        "lang": "it",
+        "line": "Il sangue mi è passato a destra anche dopo che ho chiuso la bocca. Per la prima volta da quando ero caduta, nessuno aspettava che la riaprissi. Se la scatola vi arriva senza nome, tenetela in mano mentre cercate a chi restituirla. In tasca pesa meno di una chiave.",
+        "translation": "The blood went over to the right even after I closed my mouth. For the first time since I’d fallen, no one was waiting for me to open it again. If the box reaches you without a name, hold it in your hand while you look for the person to return it to. In a pocket it weighs less than a key."
+      },
+      {
+        "id": "P2",
+        "voice": "Gondo",
+        "lang": "it",
+        "line": "Non levigare le due tacche. Per anni ho detto che le avevo fatte io, perché il cristallo ci entrava. Se qualcuno viene a dirti che quelle scarpe erano sue, non fargli mettere il piede sulla pietra per provarlo.",
+        "translation": "Do not smooth out the two notches. For years I said I had made them, because the crystal fit in them. If someone comes to tell you those shoes were theirs, do not make them put their foot on the stone to prove it."
+      },
+      {
+        "id": "P3",
+        "voice": "Maud",
+        "lang": "it",
+        "line": "La penna non scriveva sul cartone. L’ho provata sul foglio della consegna, proprio dove avrei dovuto firmare. Sulla scatola c’è scritto dove hanno trovato il dente, e sul foglio c’è una riga corta e curva. Se la vedete, sono io che cercavo di far uscire l’inchiostro.",
+        "translation": "The pen wouldn’t write on the cardboard. I tried it on the delivery slip, right where I was supposed to sign. The box says where they found the tooth, and on the slip there’s a short, curved line. If you see it, that’s me trying to get the ink to come out."
+      },
+      {
+        "id": "P4",
+        "voice": "Pearl",
+        "lang": "it",
+        "line": "Quando arrivavano gli ospiti, portavo il mio piatto al terzo piano; prima di tornare a casa, ripiegavo la sedia. Stasera una donna mi è passata accanto con la valigia e non ho dovuto alzarmi. Sul coperchio è rimasto mezzo nome. Domani vado a bussare al terzo piano, senza riportare la teglia.",
+        "translation": "When the guests arrived, I would take my plate to the third floor; before going back home, I would fold up the chair. Tonight a woman passed beside me with her suitcase and I didn’t have to get up. Half a name remains on the lid. Tomorrow I’m going to knock on the third floor, without bringing back the pie tin."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nina Sayers",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gondo",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Maud",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Pearl",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  }
+}
