@@ -1506,5 +1506,11 @@
     "lang": "zh",
     "line": "电话响时，书里那个人正要开口，我没接。\n他说了什么我早忘了，只记得鸡腿贴着骨头的那一面还烫嘴。\n现在我也在你读的这一页上了。\n要是你的电话响了，我竟希望你先听我把话说完。",
     "translation": "When the phone rang, the person in the book was just about to speak, and I didn’t pick up.\nI’ve long since forgotten what he said; I only remember that the side of the chicken leg against the bone was still hot enough to burn my mouth.\nNow I too am on this page you are reading.\nIf your phone rings, to my surprise I hope you’ll hear me out first."
+  },
+  {
+    "slot": "2026-12-11T18:00:00.000Z",
+    "summonedAt": "2026-12-11T18:02:33.861Z",
+    "summonedAtLocal": "2026-12-12T01:02:33.861+07:00",
+    "status": "speaking"
   }
 ]
