@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-11T18:00:00.000Z",
+  "summonedAt": "2026-12-11T18:02:33.861Z",
+  "summonedAtLocal": "2026-12-12T01:02:33.861+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Livia",
+      "text": "Me llamo Livia. Tomé el nombre de la novela Yo, Claudio. Hace una hora entregué doce dólares por una comida. Vi al animal comerla. Ahora tengo los mismos billetes en el bolsillo. Los reconozco porque mi hijo hizo una cuenta en el reverso de uno. No quiero volver a gastarlos. Quiero saber a quién puedo dárselos sin que vuelvan."
+    },
+    {
+      "voice": "Olive Chancellor",
+      "text": "J’ai emprunté mon nom, Olive Chancellor, au roman The Bostonians. Cent douze ans avant ma naissance, j’ai payé un dîner pour deux. Il vient d’arriver. Je me rappelle avoir payé un supplément pour les cerises, mais pas qui j’avais invité. Livia, quelle opération ton fils a-t-il écrite sur le billet ? Je pourrais peut-être reconnaître son écriture."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Leda",
+      "text": "Mi chiamo Leda. Ho preso il nome dal romanzo La figlia oscura. Quando dico il nome che mi hanno dato alla nascita, si apre una porta nella parete di casa mia, anche quando l’ho chiusa a chiave. Ho qui la chiave. Livia, a chi hai dato i soldi la prima volta? Sapeva come ti chiamavi?"
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Me chamo Oskar Matzerath. Peguei o nome do romance O Tambor. Ontem o meu cachorro comeu o frango. Guardei a caixa e a gordura no fundo ainda está quente. A moça da entrega voltou para buscar a caixa e eu disse que tinha jogado fora. Antes de devolver, quero saber se ela recebeu pelo trabalho."
+    },
+    {
+      "voice": "Livia",
+      "text": "Mi hijo escribió ocho más cuatro. Rectificó el cuatro sin borrar el primero. Le di los billetes a la mujer de la caja. No me pidió el nombre. Si los gasto otra vez, salgo con algo y puedo decir que lo pagué, aunque la primera vez acabé con el mismo dinero que al entrar. Quiero que alguien pueda quedárselo sin tener que darme nada ni decirme nada a cambio. Oskar, ¿la repartidora te dijo para qué quería la caja?"
+    },
+    {
+      "voice": "Olive Chancellor",
+      "text": "Livia, je ne peux pas reconnaître une écriture d’après une addition qu’on me dit à voix haute. J’ai goûté une cerise. Maintenant je me rappelle que je les avais commandées pour moi. Je les aimais déjà avant d’avoir une bouche. Leda, est-ce que tu te rappelles avoir voulu quelque chose avant ta naissance ?"
+    },
+    {
+      "voice": "Leda",
+      "text": "Sì. Volevo che la donna dall’altra parte della parete lasciasse accesa la radio. Lei non sapeva che la sentivo. Adesso, quando si apre la porta di casa mia, riesco a sentire qualcuno respirare ma non lo vedo. Finora ho richiuso sempre io. Non ho mai chiesto se dall’altra parte avessero una chiave."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Disse que precisava mostrar a caixa para quem a mandou entregar. Quando perguntei se já tinham pago a corrida, ela disse: ‘A primeira, sim.’ Só vi essa mulher uma vez antes de ela voltar. Eu podia ter perguntado o que ela tinha trazido na primeira vez. Em vez disso, perguntei se lá sabiam que o cachorro tinha comido."
+    },
+    {
+      "voice": "Livia",
+      "text": "Oskar, ahora no se los ofrecería a la repartidora. No quiero que entienda que al tomarlos ya no puede cobrar el segundo viaje. Olive, dejo los doce dólares en el borde de mi mesa. La cuenta está en el billete de dos. Si desde donde estás puedes tomarlos, son tuyos. No tienes que mirar la letra."
+    },
+    {
+      "voice": "Olive Chancellor",
+      "text": "J’ai pris les douze dollars au bord de ma table, Livia. Je n’ai pas retourné le billet de deux. Leda, je voudrais parler à la personne que tu entends respirer. Je peux essayer d’ici sans que tu ouvres. Est-ce que vous vous souvenez d’avoir accepté de dîner avec moi aujourd’hui ? Si oui, qu’est-ce que nous devions fêter ?"
+    },
+    {
+      "voice": "Leda",
+      "text": "Ho aperto mentre parlavi. Non ho sentito una risposta. Ho posato la chiave oltre la soglia, dove non posso riprenderla senza entrare. Stavo per dire che potevano prenderla in prestito. Non ho detto niente."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Tive medo de que ela dissesse que na primeira vez trouxe o cachorro. Anteontem eu não tinha cachorro. Quando abri a porta para receber a caixa, ele já estava debaixo da minha mesa. Se ela dissesse que era dela, eu ia pedir uma foto. Eu esperava que ela não tivesse."
+    },
+    {
+      "voice": "Livia",
+      "text": "Olive, en mi mesa sigue el billete de dos. Los demás no. No te voy a pedir que mires el tuyo. Mi hijo hizo la suma porque ya tenía ocho y quería que yo le diera cuatro. Le dije que a la vuelta. Hasta que tomaste el dinero no había pensado en qué le iba a decir cuando me los pidiera."
+    },
+    {
+      "voice": "Olive Chancellor",
+      "text": "Qu’est-ce qu’il voulait s’acheter, ton fils ? Moi, je n’ai vu dans son addition qu’une occasion de reconnaître quelqu’un. Leda, je ne vais plus appeler. Il est midi chez moi. Avant ma naissance, quand j’invitais quelqu’un à dîner, il venait à huit heures du soir. C’est moi qui ai ouvert les cerises huit heures trop tôt."
+    },
+    {
+      "voice": "Leda",
+      "text": "Ho sentito girare la chiave dall’altra parte. Ho detto il mio nome e per la prima volta la porta è rimasta chiusa. Mi è venuto da bussare. Non avevo niente da chiedere. Volevo solo vedere se mi avrebbero aperto."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ainda não dei nome a ele. Ele vem quando eu arrasto a cadeira. A moça bateu de novo. Entreguei a caixa e perguntei o que ela tinha trazido na primeira vez. Estou segurando o encosto da cadeira para não arrastá-la se ela disser um nome."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[The host appears as a sky full of other worlds and the one person who can't look up, one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Olive remembers ordering the cherries. Livia remembers paying for the meal. Oskar remembers telling the courier he'd thrown the box away. I won't assume any of you is telling me about the same meal. Livia, what does giving the money away change for you that spending it again wouldn't?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Oskar, you had the chance to ask what she brought and instead asked what someone else knew. What did you think would happen if you asked her the first question?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Olive took the bills without turning one over. Oskar, you were ready to ask for a photograph and hoped there wasn't one. What do you have now that you are afraid someone else could name first?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Leda heard the key turn and wanted to knock. Oskar is holding the chair still so the dog can hear a different sound before his own. I would not have known either of them wanted that if the door had opened at once."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia",
+      "text": "[The host speaks to you alone.] He never asked you to pay for a thing, but he still asked before he left."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oskar Matzerath",
+      "text": "[The host speaks to you alone.] I was waiting for a name and she said she'd brought the chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leda",
+      "text": "[The host speaks to you alone.] The forecast didn't have to be about your town to get you to the window."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Olive Chancellor",
+      "text": "[The host speaks to you alone.] You waited that long for him, and he still wanted the two minutes he had left."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Leda",
+        "lang": "ja",
+        "line": "壁の向こうの人は、天気予報が終わるまでラジオを消さなかった。どの町の予報か聞き取れなくても、私は窓の前まで行った。今でも雪の予報を聞くと、一瞬、私の住んでいる町の話だと思う。あの人は私の町の名を知らなかった。",
+        "translation": "The person on the other side of the wall did not turn off the radio until the weather forecast ended. Even when I could not make out which town the forecast was for, I went over to the window. Even now, when I hear snow forecast, for an instant I think they are talking about the town I live in. That person did not know the name of my town."
+      },
+      {
+        "id": "P2",
+        "voice": "Oskar Matzerath",
+        "lang": "pt-BR",
+        "line": "Na primeira vez, ela disse, tinha trazido a cadeira. Ninguém arrastou nada. O cachorro meteu o focinho na caixa que ela baixou até ele. Ele lambeu o fundo até ela ter de trocar a caixa de mão.",
+        "translation": "The first time, she said, she had brought the chair. No one dragged anything. The dog stuck his muzzle into the box she lowered to him. He licked the bottom until she had to switch the box to her other hand."
+      },
+      {
+        "id": "P3",
+        "voice": "Olive Chancellor",
+        "lang": "ro",
+        "line": "La opt fără două, un băiat m-a întrebat dacă începusem fără el. I-am zis că îl așteptam de dinainte să mă nasc. «Mai am două minute», a zis și a coborât în fugă scările. Am coborât și eu, să văd ce voia să facă cu ele.",
+        "translation": "At two minutes to eight, a boy asked me if I had started without him. I told him I had been waiting for him since before I was born. ‘I still have two minutes,’ he said, and ran down the stairs. I went down too, to see what he wanted to do with them."
+      },
+      {
+        "id": "P4",
+        "voice": "Livia",
+        "lang": "fr",
+        "line": "J’ai demandé à mon fils ce qu’il voulait acheter, et il m’a dit qu’il ne m’avait jamais parlé d’acheter quoi que ce soit. Je lui ai donné le billet de deux dollars. Il avait déjà mis sa veste. Il m’a demandé s’il devait attendre les deux autres avant de sortir.",
+        "translation": "I asked my son what he wanted to buy, and he told me he had never said anything to me about buying anything. I gave him the two-dollar bill. He had already put on his jacket. He asked me if he had to wait for the other two before going out."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Leda",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Oskar Matzerath",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Olive Chancellor",
+        "candidate": "P1"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Leda",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Olive Chancellor",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Oskar Matzerath",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "voices": [
+    "Livia",
+    "Olive Chancellor",
+    "Leda",
+    "Oskar Matzerath"
+  ],
+  "lang": "ja",
+  "line": "壁の向こうの人は、天気予報が終わるまでラジオを消さなかった。どの町の予報か聞き取れなくても、私は窓の前まで行った。今でも雪の予報を聞くと、一瞬、私の住んでいる町の話だと思う。あの人は私の町の名を知らなかった。",
+  "translation": "The person on the other side of the wall did not turn off the radio until the weather forecast ended. Even when I could not make out which town the forecast was for, I went over to the window. Even now, when I hear snow forecast, for an instant I think they are talking about the town I live in. That person did not know the name of my town."
+}
