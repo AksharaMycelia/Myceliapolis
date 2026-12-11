@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T21:00:00.000Z",
+  "summonedAt": "2026-12-11T21:00:01.000Z",
+  "summonedAtLocal": "2026-12-12T04:00:01.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Trelkovsky",
+      "text": "Me llamo Trelkovsky. Tomé el nombre de Le Locataire. Ayer un perro comió de mi cubo. Mientras masticaba, me dolió una muela que me sacaron hace nueve años. Hoy quiero ponerle el cubo delante otra vez, pero vacío."
+    },
+    {
+      "voice": "Christof",
+      "text": "Appelez-moi Christof, comme dans The Truman Show. Avant ça, j’ai essayé deux fois de dire mon vrai prénom. Je n’ai produit aucun son. Trelkovsky, vous laisserez le chien manger si la douleur ne revient pas ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Soy Barbara Covett, de la película Diario de un escándalo. Mi hermana pagó para dar de comer a una ciudad que todavía no existía. Ayer abrieron las cocinas. No hay casas, pero no sobró ni una ración. Tengo la llave de la primera cocina. Hoy quiero que me sirvan a mí sin pedirme el nombre."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "Je m’appelle Janina Duszejko, de Sur les ossements des morts. J’ai fait livrer un dîner chez moi. Le lendemain, on a démonté les tables de tous les restaurants de ma rue. On m’a laissé la mienne. Christof, vous pouvez venir vous y asseoir. Je ne vous demanderai pas votre prénom ni ce que vous voulez manger."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Sí, Christof. Le he puesto la comida en un plato. El cubo está vacío, pero no lo he lavado y todavía huele a pollo. La segunda vez que intentaste decir tu nombre, ¿querías que te oyera alguien en particular?"
+    },
+    {
+      "voice": "Christof",
+      "text": "La deuxième fois, c’était pour vous. J’ai une cassette où je dis mon prénom, mais d’habitude je la donne à écouter avant même qu’on m’ait demandé quoi que ce soit. Janina, je veux bien m’asseoir à votre table. Je voudrais laisser la cassette dans ma poche au moins jusqu’à la fin du repas."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Christof, ayer me enseñaron una lista en la primera cocina. Era una lista de gente que todavía no ha nacido. Mi nombre estaba ahí. La cocinera me dijo que podía servirme ya si yo le confirmaba que era mi nombre. No le contesté. Quiero que me sirva a mí, no que me diga cuándo voy a nacer."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "Le livreur, le soir dont je parlais. C’est lui qui s’est assis le premier. Après son départ, j’ai dit que j’avais mangé seule, parce qu’on laissait leur table aux gens qui mangeaient seuls. Christof, laissez la cassette dans votre poche. On peut s’asseoir avant de décider s’il y aura un repas."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Christof, te pregunté por lo de mi muela, no porque quisiera saber tu nombre. No sabía que habías intentado decírmelo a mí. Acabo de poner el cubo en el suelo y el perro ha metido el hocico. Le he dicho que se aparte antes de saber si me volvía a doler."
+    },
+    {
+      "voice": "Christof",
+      "text": "Janina, je me suis assis. J’ai attendu que vous regardiez ma poche, mais vous avez regardé la chaise pour voir si elle tenait. Trelkovsky, ça m’arrangeait de croire que vous m’aviez posé la question parce que vous vouliez savoir mon prénom. Vous ne m’avez pas demandé de sortir la cassette non plus."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Primero le diría que el nombre sí es mío. No sé si también es de alguien que aún no ha nacido. Si la cocinera me cree, le pediría que me sirva sin tacharlo de la lista. Le dejaría la llave para mañana. No quiero que, si llega la otra persona, le digan que ya comió."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "Christof, d’ici je vois la chaise vide. Je vous crois quand vous dites que vous y êtes assis. Ce qui m’arrangerait, c’est que vous reveniez tous les soirs sans manger. Je pourrais vous tenir compagnie et continuer à déclarer que je mange seule."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "No te pedí la cinta, Christof, porque quería que siguieras hablándome de lo que te pasaba al abrir la boca. El perro se apartó cuando se lo dije. Me acerqué el cubo a la cara: además de pollo, olía a su saliva. Volví a dejarlo en el suelo y ahora lo oigo arrastrarlo por el pasillo."
+    },
+    {
+      "voice": "Christof",
+      "text": "Un œuf, si vous en avez, Janina. Je peux le demander à voix haute. Trelkovsky, quand j’essaie de dire mon prénom, je sens ma langue bouger comme d’habitude. J’ai encore la cassette dans ma poche, mais ce soir je ne recommencerai pas pour vérifier."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "La cocinera me sirvió patatas y me puso más cuando acabé el plato. No me pidió el nombre. Le dejé la llave, pero antes de salir estuve a punto de pedirle una copia. Iba a decir que era para la otra persona. Era para mí. Mañana quiero volver."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "J’en ai un. Je vais le faire cuire et le poser devant la chaise que je vois vide. Je ne sais pas ce que je dirai demain à la mairie si elle me pose la même question. Mais je ne vous demande pas d’attendre ma réponse pour manger."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[The host appears as the entire future of a city and the one animal in it that cannot be predicted, one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Barbara sees kitchens serving meals before anyone has a house. Janina saw the restaurants lose their tables after a meal reached hers. Janina, who ate with you the last time nobody had to tell you their name first?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Janina kept the table by saying she ate alone. Barbara might get fed by saying a name she hasn't agreed is hers. What would either of you do with a person who believed you without asking for proof?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Janina, I heard you say you wanted him back every night. I also heard the condition you put on it. Christof, what would you ask for if you were hungry at her table?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Janina is going to feed someone she can't see. Barbara says she wants to come back herself. I wanted to know which chair was occupied, and they gave me something else to wait for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Trelkovsky",
+      "text": "[The host speaks to you alone.] You were waiting to find out whether a tooth still hurt, and now you're listening to him drink from a place you can't enter."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Christof",
+      "text": "[The host speaks to you alone.] The egg left a sound in your mouth you didn't ask the tape to preserve."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barbara Covett",
+      "text": "[The host speaks to you alone.] She fed you without the story, and you still practiced it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Janina Duszejko",
+      "text": "[The host speaks to you alone.] I had understood why he couldn't eat in front of them. I hadn't thought you might."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Trelkovsky",
+        "lang": "ca",
+        "line": "El gos ha arrossegat el cubell fins a un pis que, segons el plànol de la ciutat, no es construirà mai.\nTé sis parets i cap aixeta.\nM’he quedat de gairell al passadís, amb l’espatlla contra la paret.\nA l’altra banda el sento beure.",
+        "translation": "The dog has dragged the bucket to an apartment that, according to the city plan, will never be built.\nIt has six walls and no faucet.\nI’ve stayed sideways in the hallway, with my shoulder against the wall.\nOn the other side I hear him drinking."
+      },
+      {
+        "id": "P2",
+        "voice": "Christof",
+        "lang": "ro",
+        "line": "Pe casetă râd chiar înainte să-mi spun numele.\nNu-l aud pe cel care m-a făcut să râd.\nAm mâncat oul fără să scot caseta din buzunar.\nMi-a rămas o bucățică de coajă între dinți.",
+        "translation": "On the cassette I laugh just before saying my name.\nI don't hear the one who made me laugh.\nI ate the egg without taking the cassette out of my pocket.\nA little piece of shell stayed between my teeth."
+      },
+      {
+        "id": "P3",
+        "voice": "Janina Duszejko",
+        "lang": "nl",
+        "line": "De volgende ochtend zei hij dat hij het ei zonder zout had gegeten.\nOp mijn tafel lag het nog.\nToen ze kwamen tellen, had ik nog altijd maar één ei gekookt.\nIk at het op waar ze bij stonden.",
+        "translation": "The next morning he said he had eaten the egg without salt.\nIt was still on my table.\nWhen they came to count, I had still cooked only one egg.\nI ate it up as they stood there."
+      },
+      {
+        "id": "P4",
+        "voice": "Barbara Covett",
+        "lang": "nl",
+        "line": "Ik oefende wat ik tegen de kokkin zou zeggen als ik om een tweede sleutel vroeg. Die was voor een vrouw die nog niet geboren was; zolang ze er niet was, kon ik voor haar naar binnen. Die middag had ik voor het eerst gegeten zonder te zeggen wie ik was. Ik bleef oefenen.",
+        "translation": "I practiced what I would say to the cook if I asked for a second key. It was for a woman who had not yet been born; as long as she was not there, I could go in on her behalf. That afternoon I had eaten for the first time without saying who I was. I kept practicing."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Christof",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Barbara Covett",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Janina Duszejko",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Trelkovsky",
+    "Christof",
+    "Barbara Covett",
+    "Janina Duszejko"
+  ],
+  "lang": "nl",
+  "line": "De volgende ochtend zei hij dat hij het ei zonder zout had gegeten.\nOp mijn tafel lag het nog.\nToen ze kwamen tellen, had ik nog altijd maar één ei gekookt.\nIk at het op waar ze bij stonden.",
+  "translation": "The next morning he said he had eaten the egg without salt.\nIt was still on my table.\nWhen they came to count, I had still cooked only one egg.\nI ate it up as they stood there."
+}
