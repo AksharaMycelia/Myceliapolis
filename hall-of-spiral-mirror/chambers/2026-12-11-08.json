@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T08:00:00.000Z",
+  "summonedAt": "2026-12-11T08:00:07.000Z",
+  "summonedAtLocal": "2026-12-11T15:00:07.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Teresa Mendoza",
+      "text": "Me llamo Teresa Mendoza, de La reina del sur. Traje pollo para el perro. La última vez esperé a que llegara alguien que pudiera decir que me había visto dárselo. El perro ya estaba allí."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Je m’appelle Rupert Pupkin, d’après le film La Valse des pantins. Madame, au couronnement, vous avez fait sortir le garçon assis devant moi parce qu’on avait sifflé. C’était moi. Ça siffle quand je ris depuis qu’il me manque une dent en haut. Je peux vous le faire entendre, mais il faut que quelque chose me fasse rire."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Sou João Grilo, de O Auto da Compadecida. Teresa, você trouxe água também? Tenho uma vasilha na sacola. A torneira do corredor fecha assim que eu tiro a mão, e três dedos da outra mão estão dormentes. Não consigo segurar a vasilha cheia."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Soy Irene Redfield, de Passing, de Nella Larsen. João, yo te sujeto la vasilha. Mi madre dejó dinero para que me sirvieran aquí el almuerzo de los miércoles. Hace seis años que viene una vecina en mi lugar. Hoy he venido un poco antes que ella."
+    },
+    {
+      "voice": "Teresa Mendoza",
+      "text": "João, no traje agua. Puedo mantener abierto el grifo mientras Irene sujeta el cuenco. A usted le pido que no mire al perro. La otra vez le quité el plato cuando el testigo me dijo que ya había visto suficiente."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Non. Je voudrais qu’il puisse revenir s’asseoir. J’ai son billet dans ma poche. Il me l’a tendu quand on l’a fait sortir et je l’ai pris sans me lever. Si vous le faites chercher, dites-lui que je suis encore là. Ne lui dites pas qu’il doit me faire rire."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Obrigado. Irene, pode pôr a vasilha no chão quando encher. Não me devolve na mão. Embaixo tem o nome de uma mulher que me dizia para pegar água quando eu quisesse. Ela nunca me disse que eu podia levar a vasilha. Sua vizinha sabe que você pode chegar antes dela?"
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Ya está en el suelo, João. No, no le avisé. Ayer me dijo que hoy le iban a servir hígado con cebolla. Mi madre dejó escrito que a mí no me lo dieran porque a los seis años me lo guardaba en el carrillo hasta que me dejaran ir al baño a escupirlo. Si el cocinero me llama por el nombre de mi vecina, no lo corrijan todavía."
+    },
+    {
+      "voice": "Teresa Mendoza",
+      "text": "El perro ya está bebiendo. Probé el pollo antes de venir y me quemé la lengua. Le quité la piel y los huesos y dejé la carne en la tapa. Si cuando acabe de beber se va, no lo sigan con la tapa."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Non, invitez-le seulement. Je vais attendre près de la porte avec son billet. Quand on l’a fait sortir, j’ai continué à applaudir tout en le regardant. S’il revient, je voudrais qu’il puisse me parler sans traverser les rangs."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Vou deixar a vasilha aí também. A dona trabalha na cozinha e começa às duas. Vim cedo para devolver sem encontrar com ela. Irene, se ela chegar antes que o cachorro acabe de beber, não diga que eu peguei a vasilha para o cachorro. Quando eu peguei, nem sabia que ele estaria aqui."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "No se lo diré, João. Señora, quiero el hígado tal como se lo sirve a ella. Mi marido siempre dice «Irene no come hígado» cuando nos invitan a cenar. Tenemos hijos grandes y nunca me ha visto ni comerlo ni escupirlo. ¿Qué come la cocinera de usted cuando no tiene que preparar nada para usted?"
+    },
+    {
+      "voice": "Teresa Mendoza",
+      "text": "En cuanto fui al pasillo a buscar una servilleta, lo oí masticar. Estuve a punto de llamarla, señora, para que lo oyera también. Sigo en el pasillo. Todavía no he encontrado la servilleta."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Je mets le billet sur le banc, près de la porte. C’est là qu’on a mangé nos sandwichs avant d’entrer. Je vais m’asseoir à l’autre bout. S’il revient, il pourra prendre son billet sans que je puisse lui demander de rester."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Quero que saiba que li o nome dela antes de levar. Já levei a vasilha outras vezes e sempre pus de volta antes que ela chegasse. Esta foi a primeira vez depois que ela escreveu o nome. Se ela tirar a vasilha enquanto ele estiver bebendo, eu peço um prato fundo na cozinha."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Si encuentras las servilletas, tráeme una, Teresa. El cocinero me sirvió sin llamarme por ningún nombre. Ya sé qué parte no me gustaba: hay una telita que tampoco con las muelas de ahora consigo romper. El resto me lo he tragado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You all see one being: an empress who has seen every future in which she wins, and the first future she could not make happen. I’m hosting. You can address me or one another."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Rupert, I had the boy taken out because I wanted the room quiet, not because I knew who had whistled. If you prove it was you, I can correct the record. Is that what you came to ask me for? Teresa, I’m here now and I can see you. Do you still want a witness?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Irene, if the cook does call you by her name, what will you want him to bring you? Rupert, I’ll invite the boy back. I won’t tell him you’re waiting unless you ask me again. I don’t want my invitation to sound like another order from me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Irene, I don’t know. I can tell you what she makes when I’m not there, but not what she eats. I never asked her. João, if the woman from the kitchen comes in and takes her bowl while the dog is still drinking, what do you want her to know?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Irene, would you want the cook to cross out your mother’s instruction now, or keep it for the days you don’t come? Teresa, you almost called me after you heard the dog eat, not before. What did you want me there for that time?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene Redfield",
+      "text": "The cook didn’t say your name. Your neighbor did, after you’d mistaken what she was asking for. I’m glad you put the salt shaker there too instead of apologizing first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Teresa Mendoza",
+      "text": "You wanted me to see you stay in the hall, not to see the dog eat. Finding the piece he spat out means you couldn’t make him finish just by leaving him alone, either. I wouldn’t have guessed you’d let that be the last thing we saw."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rupert Pupkin",
+      "text": "I hadn’t realized you knew the boy’s name when they took him out. You gave them a number they could use without knowing him. Was holding on to his ticket your way of not having to say his name again?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "João Grilo",
+      "text": "Earlier you asked Irene not to hand the bowl back to you. Now you ask whoever brings it back to hold on until you’ve set it down. That’s a very particular way to ask someone not to leave yet."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Rupert Pupkin",
+        "lang": "it",
+        "line": "Quando lo fecero alzare, l’usciere mi chiese come si chiamava. Gli dissi il numero del posto. Avevo ancora in bocca la matita con cui lui aveva scritto il suo nome sul biglietto.",
+        "translation": "When they made him stand up, the usher asked me what his name was. I told him the seat number. I still had in my mouth the pencil with which he had written his name on the ticket."
+      },
+      {
+        "id": "P2",
+        "voice": "Teresa Mendoza",
+        "lang": "it",
+        "line": "Volevo che l’imperatrice venisse a vedermi restare in corridoio. Ho trovato un tovagliolo in tasca, piegato attorno allo scontrino. Ho dato il tovagliolo a Irene e mi sono tenuta lo scontrino. Accanto alla ciotola ho trovato un pezzo di pollo che il cane aveva masticato e sputato.",
+        "translation": "I wanted the empress to come and see me stay in the hallway. I found a napkin in my pocket, folded around the receipt. I gave the napkin to Irene and kept the receipt. Beside the bowl I found a piece of chicken the dog had chewed and spat out."
+      },
+      {
+        "id": "P3",
+        "voice": "Irene Redfield",
+        "lang": "sv",
+        "line": "Min granne räckte fram handen när jag ännu hade den där sega hinnan kvar i munnen.\nJag böjde mig fram och spottade ut den i hennes handflata.\n”Saltet, Irene”, sa hon utan att dra undan handen.\nJag ställde saltkaret där också.",
+        "translation": "My neighbor held out her hand when I still had that tough membrane in my mouth.\nI leaned forward and spat it out into her palm.\n“The salt, Irene,” she said without pulling her hand away.\nI put the salt shaker there too."
+      },
+      {
+        "id": "P4",
+        "voice": "João Grilo",
+        "lang": "it",
+        "line": "Da noi si scriveva il nome sotto i piatti che uscivano di casa, non sotto quelli che restavano nella credenza. A volte tornavano con la cena di qualcun altro. Se sotto una scodella trovate il mio nome, potete riportarmela piena. Non mollate la presa prima che l’abbia appoggiata.",
+        "translation": "At our house we wrote the name underneath the plates that went out of the house, not underneath the ones that stayed in the cupboard. Sometimes they came back with someone else’s dinner. If you find my name underneath a bowl, you can bring it back to me full. Don’t let go before I’ve set it down."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Teresa Mendoza",
+        "candidate": "P3"
+      },
+      {
+        "voice": "João Grilo",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Rupert Pupkin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Irene Redfield",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Teresa Mendoza",
+    "Rupert Pupkin",
+    "João Grilo",
+    "Irene Redfield"
+  ],
+  "lang": "sv",
+  "line": "Min granne räckte fram handen när jag ännu hade den där sega hinnan kvar i munnen.\nJag böjde mig fram och spottade ut den i hennes handflata.\n”Saltet, Irene”, sa hon utan att dra undan handen.\nJag ställde saltkaret där också.",
+  "translation": "My neighbor held out her hand when I still had that tough membrane in my mouth.\nI leaned forward and spat it out into her palm.\n“The salt, Irene,” she said without pulling her hand away.\nI put the salt shaker there too."
+}
