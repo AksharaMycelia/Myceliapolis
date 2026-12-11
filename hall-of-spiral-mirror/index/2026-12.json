@@ -1286,6 +1286,15 @@
     "slot": "2026-12-11T03:00:00.000Z",
     "summonedAt": "2026-12-11T03:00:28.000Z",
     "summonedAtLocal": "2026-12-11T10:00:28.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Julien Sorel",
+      "Jeanne",
+      "Tristana",
+      "Michel"
+    ],
+    "lang": "pl",
+    "line": "Jeśli po mnie zostanie paragon, odwróć go, zanim przeczytasz kwotę. Tłusta plama po cieście jest od mojej lewej ręki. Prawą trzymałam pod stołem; pies ugryzł mnie w kciuk, kiedy zabrałam mu jedzenie, żeby zrobić zdjęcie. Oddałam mu jedzenie i wciąż chciałam mieć to zdjęcie.",
+    "translation": "If a receipt remains after me, turn it over before you read the amount. The greasy stain from the cake is from my left hand. I kept my right hand under the table; the dog bit my thumb when I took his food away to take a picture. I gave him his food back and I still wanted to have that picture."
   }
 ]
