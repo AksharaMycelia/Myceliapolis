@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-11T04:00:00.000Z",
+  "summonedAt": "2026-12-11T04:00:04.000Z",
+  "summonedAtLocal": "2026-12-11T11:00:04.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Valmont",
+    "Séverine",
+    "Vera",
+    "Kirilov"
+  ],
+  "lang": "fr",
+  "line": "Le double est arrivé dans une enveloppe au nom de l’homme mort. J’ai mis les deux clés dans la même poche et j’ai tourné la première qui m’est tombée sous la main. Dans l’entrée, le chien s’est levé. Le lendemain, j’ai recommencé jusqu’à ce qu’il reste couché.",
+  "translation": "The duplicate arrived in an envelope addressed to the dead man. I put both keys in the same pocket and turned the first one that came to hand. In the entryway, the dog got up. The next day, I did it again until he stayed lying down.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Valmont",
+      "text": "Je m’appelle Valmont. J’ai pris ce nom dans le roman Les Liaisons dangereuses. Catherine de Médicis est dans mon miroir. Elle m’a rendu cette pièce trois fois. Je vais la poser par terre cette fois. Si elle me la rend encore, je voudrais que quelqu’un regarde comment elle s’y prend."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je m’appelle Séverine. J’ai pris ce nom dans le film Belle de jour de Luis Buñuel. Posez votre pièce, je regarderai. J’ai encore la clé de l’homme qui payait les repas de mon chien. Il est mort depuis trois ans et ce soir, pour la première fois, le chien n’a pas touché à ce qu’on lui a livré. Je voudrais arrêter la prochaine livraison sans avoir à rendre ma clé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vera",
+      "text": "Je m’appelle Vera. J’ai pris ce nom dans le film La piel que habito de Pedro Almodóvar. Mon chien a mangé ce soir. Quand j’ai coché « reçu », l’appareil a imprimé ce ticket avec la date de demain. Je voudrais qu’on puisse noter qu’il a mangé sans que le livreur ait à revenir."
+    },
+    {
+      "voice": "Kirilov",
+      "text": "Je m’appelle Kirilov. J’ai pris ce nom dans le roman Les Démons de Dostoïevski. J’ai encore de la graisse de poulet sur les doigts. Quand le livreur est reparti, le chien a gratté à la porte. Il ne bouge pas quand je l’appelle. J’ai apporté ma laisse, mais je voudrais qu’il fasse les trois pas qui nous séparent avant que je la lui mette."
+    },
+    {
+      "voice": "Valmont",
+      "text": "Merci, Séverine. Je pose la pièce ici et j’enlève mon gant. Les trois autres fois, j’ai retrouvé la pièce dedans au moment de sortir. La dernière fois, j’ai dit merci avant de vérifier. Si je le redis, continuez de regarder."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je regarderai le sol jusqu’à ce que vous ayez remis le gant. Le livreur a un double de ma clé. C’est moi qui le lui ai fait faire la semaine de l’enterrement. Je ne voulais pas ouvrir à quelqu’un tous les soirs. Maintenant, quand je l’entends tourner la clé, je reste assise même les soirs où j’avais prévu de lui parler."
+    },
+    {
+      "voice": "Vera",
+      "text": "Le mien reste dans l’escalier jusqu’à ce que je coche « reçu ». Ce soir, j’ai coché avant d’ouvrir le sac : il lui restait sept livraisons. Si je raye la date de demain sur ce ticket, je ne sais pas si j’annule un repas ou si je lui enlève une course qu’on lui a déjà promise."
+    },
+    {
+      "voice": "Kirilov",
+      "text": "Je viens de rappeler le chien avec le nom que lui donne le livreur. Il n’a pas bougé et ça m’a soulagé. Je n’avais pas prévu d’être content qu’il reste couché. Je pose ma laisse près de mon pied. Vera, votre livreur vous a-t-il déjà vue ouvrir le sac avant de cocher ?"
+    },
+    {
+      "voice": "Valmont",
+      "text": "Je ne sens plus le bout de mon pouce droit. La première fois, Catherine a attendu que je referme la main avant de retirer la sienne. Le lendemain elle a envoyé quelqu’un me payer à sa place. J’ai dit que j’avais déjà été payé. Ce n’était pas vrai."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je n’ai pas vu la pièce bouger, Valmont. J’ai quitté le sol des yeux quand vous avez parlé de votre pouce. Vera, je voudrais que le livreur soit payé pour sa course même s’il repart avec le repas. Je sais à quelle heure il vient, je connais le bruit de sa clé et je ne sais même pas qui il doit appeler si je ne signe pas."
+    },
+    {
+      "voice": "Vera",
+      "text": "Non, Kirilov. Une fois, son remplaçant m’a attendue pendant que j’ouvrais le sac. Je le lui ai rendu alors que je n’avais rien à redire au repas. Je voulais que celui qui vient d’habitude apprenne que je l’avais attendu. Séverine, j’ai son numéro, mais je ne veux pas qu’on lui parle à ma place."
+    },
+    {
+      "voice": "Kirilov",
+      "text": "Je me suis écarté et le chien a levé la tête. Sa gamelle d’eau était derrière mon pied. Je l’avais mise là exprès. Je viens de la poser près de lui. Il boit. Vera, si le livreur habituel revient, est-ce que vous lui direz pourquoi vous avez rendu le sac ?"
+    },
+    {
+      "voice": "Valmont",
+      "text": "La pièce est toujours par terre, Séverine. Je vais laisser le gant à côté. Catherine, si vous envoyez la même femme demain, je prendrai l’argent. Je lui dirai que la dernière fois, ce n’était pas le montant qui me faisait refuser. C’était elle."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Vera, gardez son numéro. J’ai écrit « Pas de repas demain » au dos de mon reçu. Je vais attendre le livreur dehors avec l’argent du trajet dans ma poche. Je ne veux pas qu’il pense que je lui fais signe d’approcher. S’il me rend son double, je ne lui donnerai pas le mien à la place."
+    },
+    {
+      "voice": "Vera",
+      "text": "Oui, Kirilov, mais pas pendant qu’il attend que je coche. Au dos du ticket, j’ai écrit que le chien a mangé ce soir. Sur mon téléphone, j’ai tapé « Vous pouvez passer demain, même sans commande ». J’ai effacé « même sans commande ». Je n’ai pas encore envoyé le reste."
+    },
+    {
+      "voice": "Kirilov",
+      "text": "Il a fait les trois pas et m’a léché les doigts. J’ai retiré la main pour voir s’il s’approcherait quand même. Il s’est recouché. La laisse est toujours à mon pied."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, each of you sees a god of nine thousand suns and the darkness where her reign ends, one being, not two. She has drawn a thousand inhabited worlds into orbit. The world she wants is in the dark. It has never orbited her.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The god speaks.] I once paid for the feeding of an entire world after its people stopped answering me; a hundred generations later, its ships still came, and I mistook every one of them for a reply."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The god speaks.] The world in the dark used to choose which of my suns it would trade with; I bought all its harbors because I wanted to be the only one it could refuse."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The god speaks.] After I bought the harbors they sent me a ship without a cargo hold; I couldn’t tell what they wanted me to do with it, so I went aboard without my court."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The god speaks.] The ship sailed past every harbor I’d bought, and it hasn’t turned around; I can still move nine thousand suns, but none is in front of me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kirilov",
+      "text": "[The god speaks to you alone.] Every log in my fleet has a place to record landfall; I have never seen anyone give a whole page to the sound of somebody getting up."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "[The god speaks to you alone.] My harbormasters carved my face on both keys; still, every child on that coast learned which one opened from the inside."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Valmont",
+      "text": "[The god speaks to you alone.] On the ship I can say any of my names and light will come, but light isn’t what I wanted somebody else to say."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "[The god speaks to you alone.] I can hear the harbors counting my ship as overdue, though not one of them has heard me ask to come back."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Kirilov",
+        "lang": "fr",
+        "line": "Dans le carnet que je vous laisse, j’ai écrit : « Il est venu vers moi. » Sur la page suivante, il y a la marque de mon pouce. J’ai refermé le carnet quand je l’ai entendu se lever. Cette fois-là, je n’ai pas regardé.",
+        "translation": "In the notebook I leave you, I wrote: ‘He came toward me.’ On the next page, there is the mark of my thumb. I closed the notebook when I heard him get up. That time, I did not look."
+      },
+      {
+        "id": "P2",
+        "voice": "Vera",
+        "lang": "fr",
+        "line": "J’ai laissé le ticket sous le sac. La graisse a rendu le papier transparent : on peut lire que le chien a mangé ce soir par-dessus la date de demain. Je n’ai pas envoyé le message. La troisième marche craque même quand on monte les mains vides.",
+        "translation": "I left the receipt under the bag. The grease made the paper transparent: you can read that the dog ate tonight over tomorrow’s date. I didn’t send the message. The third step creaks even when you go up empty-handed."
+      },
+      {
+        "id": "P3",
+        "voice": "Valmont",
+        "lang": "fr",
+        "line": "L’autre femme est revenue sans argent. Elle m’a dit son prénom et m’a demandé si je voulais toujours qu’elle parte. J’ai répété son prénom pour voir à quoi il ressemblait dans ma bouche. Elle ne m’a pas entendu : je l’ai dit face au miroir.",
+        "translation": "The other woman came back without money. She told me her first name and asked me if I still wanted her to leave. I repeated her first name to see what it was like in my mouth. She didn’t hear me: I said it facing the mirror."
+      },
+      {
+        "id": "P4",
+        "voice": "Séverine",
+        "lang": "fr",
+        "line": "Le double est arrivé dans une enveloppe au nom de l’homme mort. J’ai mis les deux clés dans la même poche et j’ai tourné la première qui m’est tombée sous la main. Dans l’entrée, le chien s’est levé. Le lendemain, j’ai recommencé jusqu’à ce qu’il reste couché.",
+        "translation": "The duplicate arrived in an envelope addressed to the dead man. I put both keys in the same pocket and turned the first one that came to hand. In the entryway, the dog got up. The next day, I did it again until he stayed lying down."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Kirilov",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Valmont",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Kirilov",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Valmont",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  }
+}
