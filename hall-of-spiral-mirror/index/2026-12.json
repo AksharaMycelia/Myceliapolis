@@ -1436,6 +1436,15 @@
     "slot": "2026-12-11T13:00:00.000Z",
     "summonedAt": "2026-12-11T13:00:47.000Z",
     "summonedAtLocal": "2026-12-11T20:00:47.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Hélène",
+      "Malik El Djebena",
+      "Séverine",
+      "Thérèse Desqueyroux"
+    ],
+    "lang": "es",
+    "line": "Me pidió que borrara su voz y dejara el ruido de la calle. Le dejé hacerlo a él mientras lavaba el plato del perro. Cuando volví, había guardado aparte once segundos en los que no hablaba. No me pidió permiso para llevárselos.",
+    "translation": "He asked me to erase his voice and leave the sound of the street. I let him do it while I washed the dog's dish. When I came back, he had saved eleven seconds separately in which he wasn't speaking. He didn't ask my permission to take them with him."
   }
 ]
