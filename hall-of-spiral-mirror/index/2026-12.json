@@ -1571,6 +1571,15 @@
     "slot": "2026-12-11T22:00:00.000Z",
     "summonedAt": "2026-12-11T22:03:20.842Z",
     "summonedAtLocal": "2026-12-12T05:03:20.842+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Nelly",
+      "Erika",
+      "Marcos",
+      "Veda"
+    ],
+    "lang": "es",
+    "line": "El domingo mi hija se llevó al perro a dar una vuelta y volvió sola a buscar el teléfono. Yo ya había puesto otro trozo de pollo debajo del banco. Me lo guardé en el bolsillo sin envolverlo. Ella se agachó a mirar debajo del banco antes de salir otra vez.",
+    "translation": "On Sunday my daughter took the dog out for a walk and came back alone to get the phone. I had already put another piece of chicken under the bench. I put it in my pocket without wrapping it. She crouched down to look under the bench before going out again."
   }
 ]
