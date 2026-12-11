@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T07:00:00.000Z",
+  "summonedAt": "2026-12-11T07:03:05.000Z",
+  "summonedAtLocal": "2026-12-11T14:03:05.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Antonio Ricci",
+      "text": "Mi chiamo Antonio Ricci, dal film Ladri di biciclette. Ho ancora i dodici dollari con cui ieri ho pagato il pollo. Su un biglietto da uno avevo disegnato a Washington un baffo viola. Eccolo. Signora, ha voglia di venire alla cassa con me? Voglio spenderlo di nuovo."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Soy Stevens, de la novela Lo que queda del día. Antonio, te cambio ese dólar por uno mío. Mi hermana me trae la cena desde que me quitaron el estómago; esta noche quiero pagarle por primera vez. Si el billete vuelve a ti después de que yo se lo dé, no me lo devuelvas. Quiero que ella venga a reclamármelo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Soy Jackie Brown, de la película Jackie Brown. Ayer llevé el pollo. Tengo el pulgar hinchado desde que le quité un hueso al perro. Antonio, antes de cambiar ese dólar, enséñame el reverso. Dejé uno en el suelo, junto al cuenco, porque era el único papel que tenía para apuntar mi teléfono."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Je m’appelle Jean Brodie, du roman The Prime of Miss Jean Brodie de Muriel Spark. Stevens, je comprends que tu veuilles que ta sœur te réclame quelque chose. J’ai envoyé à Catherine un morceau pour main droite sans lui dire que j’ai six doigts à cette main. Je m’attendais à ce qu’elle m’appelle en plein concert. Elle l’a joué à deux mains. Catherine, j’ai apporté la suite et cette fois j’aimerais m’asseoir dans la salle."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Il numero c’è. È lo stesso che compare sullo scontrino di ieri, dove di solito c’è il telefono del locale. Jackie, tieni tu lo scontrino. Stevens, per tua sorella ti do volentieri un altro dollaro. Questo voglio spenderlo io e farmi dare uno scontrino nuovo."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Gracias, Antonio, pero de los otros ya tengo. Jean, a mí me gustaría que mi hermana volviera a buscar lo que le debo en vez de volver a ver cuánto he comido. Cuando la oigo en la escalera todavía me meto dos cucharadas en la boca para que encuentre menos en el plato. Hace tres noches vomité sin hacer ruido mientras ella fregaba."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Gracias, Antonio. Me quedo con el recibo. Anoche sonó mi teléfono tres veces. La tercera me senté al lado y esperé a que dejara de sonar. Antes de pedir otro pollo, dime dónde está el perro. Quiero ir a verlo sin llevarle un pedido."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Elle a passé la main gauche par-dessus la droite pour tenir le si aigu. Quand elle a lâché les autres notes, on a entendu ce si tout seul. Mes deux derniers doigts se lèvent ensemble ; je n’avais jamais entendu ça dans mon morceau. Après le concert, trois personnes m’ont dit qu’on reconnaissait bien ma façon de jouer. Je les ai remerciées toutes les trois."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Il cane è in lavanderia, sulle piastrelle. Stamattina ha provato due volte a mangiare una crocchetta e l’ha sputata. Jackie, al primo squillo ero io. Volevo sapere se alla cassa accettavano ancora contanti. Non ordino altro pollo. Signora, c’è qualcosa che posso comprare con un dollaro e mangiare io, qui davanti a lei?"
+    },
+    {
+      "voice": "Stevens",
+      "text": "Antonio, te vendo la mitad de mi cena por ese dólar. Puedes comértela aquí. Tiene mucha nuez moscada. Hace dos meses se le acabó a mi hermana y le compré otra lata, aunque ya no soporto el sabor. La primera vez que me cocinó sin ella dormí hasta la mañana siguiente."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Esperaba que fuera mi encargado. A él podía llamarlo por la mañana y decirle que me había dormido. Antonio, voy a la lavandería. No le voy a poner otra croqueta delante para ver qué hace. ¿Tiene el agua ahí o hay que abrirle para que vaya a beber?"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Je lui dirais non. J’aimerais que quelqu’un lise mon nom dans le programme, relève la tête et me voie assise, les mains sur les genoux, pendant que Catherine joue. Si je voulais seulement entendre la suite, je pourrais rester derrière la porte. D’ailleurs la première chose qu’on entendra, c’est son si. Je l’ai recopié en rentrant chez moi ce soir-là."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Jackie, l’acqua è dietro la cesta. Sposta la cesta, non il cane. Stevens, eccoti il dollaro, quello col baffo viola. Ho preso il primo boccone. Signora, dica che sua sorella ha fatto la cena e che Stevens me ne ha venduta metà. Non le dica che a lui piace solo perché mi vede mangiarla tutta."
+    },
+    {
+      "voice": "Stevens",
+      "text": "No sé si la nuez me enferma. Aquella noche comí demasiado deprisa. Y no quiero que lo sepa, porque dejará de subir corriendo. Antonio, cómete el resto si quieres. Voy a esperarla esta vez abajo. Quiero darle el dólar y oír cómo sube cuando sabe que ya no estoy arriba."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Aparté la cesta. El perro se levantó, bebió un poco y volvió a echarse en las baldosas. Le dejé un mensaje a la veterinaria. Le dije que yo le llevé el pollo, que no soy su dueña y que puede llamarme a mí."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Je me suis assise à côté d’Antonio. Continue à manger, Antonio, je t’en prie. Quand je travaillais la suite à la maison, mon père remuait son café exprès pour voir si je pouvais continuer. Catherine vient de commencer. Je me suis surprise à attendre le bruit de ta cuillère ; ça me ferait assez plaisir qu’elle ait à reprendre, elle aussi, une fois."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You all see one being: the mathematician who proved her world impossible and the world that continued to exist after she published the proof. I’m the one hosting you. You can address me or each other."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Antonio, I’ll come to the register. If Jackie’s number is on the back, do you still want to spend that dollar? Jean, when Catherine played it with both hands, what did she do with the hand you hadn’t written for?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Jean, you took a compliment for a sound your hand can’t make. What would you say if Catherine asked to take your name off the next performance? Jackie, you left your number, but you let it ring. Who did you hope was calling when you decided not to answer?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Stevens, you buy the spice you can’t stand and then eat before your sister comes upstairs. Do you want her to know it makes you sick? Antonio, she isn’t here to tell us what she thinks of that dinner. If you eat it, tell me who you want me to say fed you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Jean, you say you’d enjoy hearing Catherine have to start again. Do you want her to need your help or do you just want to hear her fail once? Jackie, I noticed you gave the vet your number without asking to be called the owner. You can answer when she calls even if you don’t yet know what you’re willing to do."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean Brodie",
+      "text": "Catherine didn’t stop. When Antonio kept watching you after the applause, did you still wish she’d stopped, or had that ceased to matter to you?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jackie Brown",
+      "text": "You could have turned the tag over, but he was asleep. I think it matters that you asked her to go on rather than making his name up or waking him."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Stevens",
+      "text": "At first you were listening for how she’d go upstairs when she knew you weren’t there. When you heard the second flush, you started making noise so she could hear you. I hadn’t expected you to give up listening before you knew what she’d do."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antonio Ricci",
+      "text": "You wanted me to see you spend the dollar and get a new receipt. Now you’re the one asking us not to verify who kept it. Is that for his sister’s sake or for Stevens’s?"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Stevens",
+        "lang": "gl",
+        "line": "Deille o dólar e subiu correndo.\nTirou da cadea dúas veces, a segunda sen agardar a que se enchese a cisterna.\nEu tamén fixera iso a outra noite.\nPúxenme a bater coa culler no prato ata que a oín baixar.",
+        "translation": "I gave her the dollar and she ran upstairs.\nShe flushed twice, the second time without waiting for the cistern to fill.\nI had done that too the other night.\nI started knocking the spoon against the plate until I heard her coming down."
+      },
+      {
+        "id": "P2",
+        "voice": "Jackie Brown",
+        "lang": "pt-BR",
+        "line": "A veterinária me perguntou o nome dele. Ele tinha adormecido com o queixo apoiado no meu sapato e a plaquinha virada para o chão. Eu disse que não sabia e perguntei se ela podia fazer a próxima pergunta.",
+        "translation": "The vet asked me his name. He had fallen asleep with his chin resting on my shoe and the little tag facing the floor. I said I didn't know and asked whether she could ask the next question."
+      },
+      {
+        "id": "P3",
+        "voice": "Antonio Ricci",
+        "lang": "pt-BR",
+        "line": "Enquanto o si durou, fiquei com a colher na boca; quando acabou, raspei o prato. No dia seguinte, havia um dólar no meu bolso, com a tinta roxa borrada. Se Stevens disser que a irmã ficou com a nota, não peçam que ela abra a bolsa.",
+        "translation": "While the B lasted, I kept the spoon in my mouth; when it ended, I scraped the plate. The next day, there was a dollar in my pocket, with the purple ink smudged. If Stevens says his sister kept the bill, don't ask her to open her purse."
+      },
+      {
+        "id": "P4",
+        "voice": "Jean Brodie",
+        "lang": "pt",
+        "line": "Quando Antonio acabou de comer, peguei na colher e bati uma vez no pé da cadeira.\nCatherine continuou; a minha mão direita, no meu joelho, recomeçou do princípio.\nAntonio ficou a olhar para os meus dedos.\nQuando o resto da sala bateu palmas, ele ainda tinha quatro compassos para ver.",
+        "translation": "When Antonio finished eating, I took the spoon and struck the leg of the chair once.\nCatherine continued; my right hand, on my knee, started over from the beginning.\nAntonio kept looking at my fingers.\nWhen the rest of the room clapped, he still had four bars to see."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jackie Brown",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jean Brodie",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Antonio Ricci",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Stevens",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "voices": [
+    "Antonio Ricci",
+    "Stevens",
+    "Jackie Brown",
+    "Jean Brodie"
+  ],
+  "lang": "pt",
+  "line": "Quando Antonio acabou de comer, peguei na colher e bati uma vez no pé da cadeira.\nCatherine continuou; a minha mão direita, no meu joelho, recomeçou do princípio.\nAntonio ficou a olhar para os meus dedos.\nQuando o resto da sala bateu palmas, ele ainda tinha quatro compassos para ver.",
+  "translation": "When Antonio finished eating, I took the spoon and struck the leg of the chair once.\nCatherine continued; my right hand, on my knee, started over from the beginning.\nAntonio kept looking at my fingers.\nWhen the rest of the room clapped, he still had four bars to see."
+}
