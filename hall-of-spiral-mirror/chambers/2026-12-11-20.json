@@ -1,0 +1,222 @@
+{
+  "slot": "2026-12-11T20:00:00.000Z",
+  "summonedAt": "2026-12-11T20:04:25.710Z",
+  "summonedAtLocal": "2026-12-12T03:04:25.710+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Thérèse Raquin. J’ai pris ce nom dans le roman Thérèse Raquin d’Émile Zola. J’ai onze jours. Il y a quarante-trois ans qu’on paie pour ma chambre dans cette ville. J’ai la clé. Je voudrais ouvrir la fenêtre au moins une fois avant qu’on me demande si je compte y rester."
+    },
+    {
+      "voice": "Jackie",
+      "text": "Me llamo Jackie. Tomé el nombre de la película Red Road. Thérèse, ¿a qué da tu ventana? Para que llegara la primera cena de mi perro, dibujé al repartidor un atajo por la cocina de mi hermana. Todavía tengo el dibujo. Ahora figura en los planos de la ciudad como calle pública. Ayer un hombre pasó entre mi hermana y la ventana mientras ella le cortaba el pelo a su hijo. Ni siquiera se quitó el sombrero."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Paulina",
+      "text": "Je suis Paulina. J’ai pris ce nom dans le film La Jeune Fille et la Mort. La nuit, j’entends respirer tous ceux qui dorment dans cette ville. Je les entends même sous l’eau. Thérèse, si ta fenêtre s’ouvre, est-ce que je peux poser mon enregistreur chez toi et dormir une minute ? Je voudrais que quelqu’un écoute si je respire, moi."
+    },
+    {
+      "voice": "Michèle",
+      "text": "Je suis Michèle. J’ai pris ce nom dans le film Elle de Paul Verhoeven. Jackie, je ne toucherai pas au mur de la cuisine de ta sœur. Quand je pose la paume à plat sur un mur, il s’ouvre. Des gens passent encore par le premier que j’ai touché. J’ai apporté ma truelle pour le reboucher avant la nuit. Mais je ne sais pas qui doit passer par là pour rentrer chez soi."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Jackie, ma fenêtre donne sur cet endroit avant la construction de la ville. Ce matin, j’ai vu un animal boire à un trou d’eau. Je ne l’entendais pas à travers la vitre. Paulina, tu peux dormir chez moi. Attends que j’aie ouvert pour allumer ton appareil. Je ne sais pas si, de l’autre côté, l’animal pourra nous entendre aussi."
+    },
+    {
+      "voice": "Jackie",
+      "text": "Mi hermana tiene derecho a cerrar su cocina. Yo le pondría el pestillo que me pidió el sábado. Para volver a casa se puede pasar por mi cocina, que da al mismo patio. ¿Sabéis por qué no se la dibujé al repartidor? Tenía visita y acababa de decirle que había cocinado yo. Thérèse, si el animal levanta la cabeza cuando abras, dime si sigue bebiendo después. No hace falta que lo llames."
+    },
+    {
+      "voice": "Paulina",
+      "text": "D’accord, Thérèse. Il reste éteint jusqu’à ce que tu ouvres. Je l’ai déjà emporté à l’endroit où il y avait le dortoir municipal. On a démoli le dortoir il y a vingt ans et j’y entends encore trois personnes dormir. Sur la bande on ne m’entendait qu’avaler ma salive. Si l’appareil et toi n’entendez pas la même chose quand je dormirai, c’est à toi que je demanderai ce que tu as entendu."
+    },
+    {
+      "voice": "Michèle",
+      "text": "Paulina, le premier mur était celui de la chambre où ma mère dormait après son service de nuit. J’ai posé la main pour ne pas frapper. Quand je parlais des gens qui rentrent chez eux, je pensais à ceux que je vois traverser. Je n’ai jamais demandé si quelqu’un dormait encore de l’autre côté."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Jackie, j’ai ouvert. L’animal avait déjà levé la tête. Il s’est remis à boire. J’ai entendu dehors le petit sifflement que je fais en respirant par le nez. J’ai retenu mon souffle et le bruit a continué. Paulina, est-ce que tu veux toujours dormir ici ?"
+    },
+    {
+      "voice": "Jackie",
+      "text": "Gracias, Thérèse. ¿Cuántas veces te han dicho que esa ventana nunca se había abierto? Acabo de poner el pestillo. El primero que ha tenido que pasar por mi cocina ha sido mi sobrino, con media cabeza sin cortar. Le he preguntado adónde iba. Me ha dicho que, ahora que es calle, no tengo por qué preguntárselo. Tiene ocho años. Lo he dejado pasar y ahora no sé qué decirle a mi hermana."
+    },
+    {
+      "voice": "Paulina",
+      "text": "Je lui dirais que même sans l’appareil je suis venue plusieurs nuits. Les trois respirations, je les entends de chez moi. Je venais parce que j’aime entendre quelqu’un s’endormir sans qu’il sache que je suis là. Oui, Thérèse, je veux toujours dormir ici. J’allume l’enregistreur et je le pose par terre. Laisse la fenêtre ouverte. Si tu entends le sifflement, tu n’as pas besoin de décider qu’il vient de moi."
+    },
+    {
+      "voice": "Michèle",
+      "text": "Moi aussi, Paulina, je suis revenue sans frapper. J’écoutais ma mère enlever ses chaussures. Je voulais savoir si elle était rentrée sans avoir à lui parler. Je viens de voir le talon nu de quelqu’un dans la chambre. Je ne sais pas si cette personne dort. J’ai posé ma truelle par terre pour avoir les deux mains libres et j’ai failli m’appuyer au mur."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Jackie, personne ne m’a dit que la fenêtre n’avait jamais été ouverte. On m’a dit que personne n’avait rendu la clé. J’ai pris ça pour la même chose. Paulina, je laisse ouvert et je reste jusqu’à ton réveil. Après, je veux passer de l’autre côté avec la clé et voir si elle y ouvre quelque chose."
+    },
+    {
+      "voice": "Jackie",
+      "text": "Le diría: «Si vas a ver a tu padre, dime si todavía lleva barba». Hace tres meses que ese hombre no se pone al teléfono cuando llamo yo. Por eso quería saber adónde iba el niño. Pero ya ha doblado la esquina. Le he dicho a mi hermana que pasó por casa y que lo dejé seguir. Ella me ha preguntado si vi qué lado le faltaba por cortar. Thérèse, cuando vuelvas, llama a mi puerta aunque la encuentres abierta. Yo haré la cena esta vez."
+    },
+    {
+      "voice": "Paulina",
+      "text": "J’ai dormi la main sur la bouche. En me réveillant, j’ai dû la retirer pour te parler. J’ai arrêté l’appareil sans écouter la bande. Thérèse, je veux toujours savoir si tu m’as entendue. Tu peux me le dire de l’autre côté si la clé t’ouvre quelque chose. Je ne bougerai pas pour essayer de mieux t’entendre."
+    },
+    {
+      "voice": "Michèle",
+      "text": "J’ai commencé par dire « Maman ». Le pied a disparu. J’ai dit : « Je vais refermer. Vous n’avez pas besoin de me montrer votre visage, mais frappez si vous êtes encore là. » Je n’ai rien entendu. J’ai repris ma truelle et posé la première brique."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[The host appears as the first capital of a civilization and the wild animal that lived there before any road was built, one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Jackie, you drew a route for one courier and the city decided it was a street. Does anyone have the right to close it now? I'm asking what you would do, not what the map would say."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Paulina, you're willing to be heard by Thérèse. The people in the demolished dormitory were never asked. What would you do if one of them could hear you listening?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Michèle came to close a public passage and saw a bare heel where she used to listen for her mother. Jackie opened a public passage and her nephew was the first through. What would either of you say to the person who can walk away now because of what you did?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Jackie asked for a knock even if her door was open. Michèle asked for a knock before she laid the brick. I don't know which person I'd have found easier to answer."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jackie",
+      "text": "[The host speaks to you alone.] You knew where he went, but he knew where to stop and look."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "[The host speaks to you alone.] I wanted to know what the key would open. You made me wait for the sound it would make instead."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina",
+      "text": "[The host speaks to you alone.] The first sound is yours, and I still don't know who the tape was for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michèle",
+      "text": "[The host speaks to you alone.] Whoever did it knew you might need your own tool to get back through."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Michèle",
+        "lang": "nl",
+        "line": "Ik heb voor jullie één steen los laten zitten. Vannacht heb ik hem met mijn hiel naar buiten geschoven. Vanmorgen zat hij weer op zijn plaats en lag mijn troffel aan de andere kant.",
+        "translation": "I left one brick loose for you. Last night I pushed it out with my heel. This morning it was back in place and my trowel lay on the other side."
+      },
+      {
+        "id": "P2",
+        "voice": "Paulina",
+        "lang": "fr",
+        "line": "J’avais réservé la face B au premier bruit que tu ferais dans cette ville.\nTu es arrivé en dormant, la joue contre l’épaule d’une femme que je ne connaissais pas.\nJe me suis entendue lui demander de marcher moins vite.\nJe ne lui avais pas encore dit mon nom.",
+        "translation": "I had set aside side B for the first sound you would make in this city.\nYou arrived asleep, your cheek against the shoulder of a woman I did not know.\nI heard myself ask her to walk more slowly.\nI had not yet told her my name."
+      },
+      {
+        "id": "P3",
+        "voice": "Thérèse Raquin",
+        "lang": "fr",
+        "line": "Paulina, je t’ai entendue ; j’avais la clé entre les dents et j’ai ouvert la bouche pour te le dire. Elle est tombée dans l’eau où l’animal buvait. La ville est bâtie là depuis des siècles, et la clé n’a pas encore touché le fond.",
+        "translation": "Paulina, I heard you; I had the key between my teeth and I opened my mouth to tell you. It fell into the water where the animal was drinking. The city has stood there for centuries, and the key has not yet touched the bottom."
+      },
+      {
+        "id": "P4",
+        "voice": "Jackie",
+        "lang": "es",
+        "line": "Mi sobrino dibujó la manera de atravesar mi cocina sin que yo lo viera. En su plano estoy de espaldas, abriéndole la boca al perro para ver qué mastica. Hasta pintó la quemadura que tengo en la nuca, debajo de la trenza. Yo creía que no se había detenido.",
+        "translation": "My nephew drew the way to cross my kitchen without my seeing him. On his map I have my back turned, opening the dog’s mouth to see what he is chewing. He even colored in the burn I have on the nape of my neck, under my braid. I thought he hadn’t stopped."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jackie",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Paulina",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Michèle",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Michèle",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jackie",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Paulina",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Michèle",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Thérèse Raquin",
+    "Jackie",
+    "Paulina",
+    "Michèle"
+  ],
+  "lang": "fr",
+  "line": "Paulina, je t’ai entendue ; j’avais la clé entre les dents et j’ai ouvert la bouche pour te le dire. Elle est tombée dans l’eau où l’animal buvait. La ville est bâtie là depuis des siècles, et la clé n’a pas encore touché le fond.",
+  "translation": "Paulina, I heard you; I had the key between my teeth and I opened my mouth to tell you. It fell into the water where the animal was drinking. The city has stood there for centuries, and the key has not yet touched the bottom."
+}
