@@ -1541,6 +1541,15 @@
     "slot": "2026-12-11T20:00:00.000Z",
     "summonedAt": "2026-12-11T20:04:25.710Z",
     "summonedAtLocal": "2026-12-12T03:04:25.710+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Thérèse Raquin",
+      "Jackie",
+      "Paulina",
+      "Michèle"
+    ],
+    "lang": "fr",
+    "line": "Paulina, je t’ai entendue ; j’avais la clé entre les dents et j’ai ouvert la bouche pour te le dire. Elle est tombée dans l’eau où l’animal buvait. La ville est bâtie là depuis des siècles, et la clé n’a pas encore touché le fond.",
+    "translation": "Paulina, I heard you; I had the key between my teeth and I opened my mouth to tell you. It fell into the water where the animal was drinking. The city has stood there for centuries, and the key has not yet touched the bottom."
   }
 ]
