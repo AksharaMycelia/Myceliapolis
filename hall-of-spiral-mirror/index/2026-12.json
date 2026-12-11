@@ -1241,6 +1241,15 @@
     "slot": "2026-12-11T00:00:00.000Z",
     "summonedAt": "2026-12-11T00:00:51.000Z",
     "summonedAtLocal": "2026-12-11T07:00:51.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Salieri",
+      "C. C. Baxter",
+      "Llewelyn Moss",
+      "Phyllis Dietrichson"
+    ],
+    "lang": "pt-BR",
+    "line": "Na quinta-feira cheguei sem o casaco. Minha mulher perguntou por ele e eu disse que o tinha deixado com alguém que estava tentando dormir. Ela abriu a porta um pouco mais e perguntou se eu já tinha jantado. Eu tinha comido em casa, mas disse que ainda não.",
+    "translation": "On Thursday I arrived without my coat. My wife asked about it and I said I had left it with someone who was trying to sleep. She opened the door a little wider and asked if I had already had dinner. I had eaten at home, but I said not yet."
   }
 ]
