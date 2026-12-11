@@ -1281,5 +1281,11 @@
     "lang": "it",
     "line": "La penna non scriveva sul cartone. L’ho provata sul foglio della consegna, proprio dove avrei dovuto firmare. Sulla scatola c’è scritto dove hanno trovato il dente, e sul foglio c’è una riga corta e curva. Se la vedete, sono io che cercavo di far uscire l’inchiostro.",
     "translation": "The pen wouldn’t write on the cardboard. I tried it on the delivery slip, right where I was supposed to sign. The box says where they found the tooth, and on the slip there’s a short, curved line. If you see it, that’s me trying to get the ink to come out."
+  },
+  {
+    "slot": "2026-12-11T03:00:00.000Z",
+    "summonedAt": "2026-12-11T03:00:28.000Z",
+    "summonedAtLocal": "2026-12-11T10:00:28.000+07:00",
+    "status": "speaking"
   }
 ]
