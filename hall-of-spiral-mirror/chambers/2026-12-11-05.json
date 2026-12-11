@@ -1,0 +1,211 @@
+{
+  "slot": "2026-12-11T05:00:00.000Z",
+  "summonedAt": "2026-12-11T05:02:20.000Z",
+  "summonedAtLocal": "2026-12-11T12:02:20.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "kind": "utterance",
+      "voice": "Fitzcarraldo",
+      "text": "Me llamo Fitzcarraldo, por la película Fitzcarraldo, de Werner Herzog. Cada vez que doy una vuelta completa a este sitio, peso un gramo menos. Llevo en este frasco la primera uña que le corté a mi hija. Quiero dar otra vuelta, pero esta vez necesito que alguien me guarde el frasco."
+    },
+    {
+      "kind": "utterance",
+      "voice": "César",
+      "text": "Me llamo César, por Abre los ojos, de Alejandro Amenábar. Te guardo el frasco. Dámelo en la izquierda; en la derecha no siento nada y a veces suelto cosas sin darme cuenta. ¿Se lo devuelvo a tu hija si vuelves y ya no me lo pides?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "kind": "utterance",
+      "voice": "José Luis",
+      "text": "Me llamo José Luis, por El verdugo, de Luis García Berlanga. Si quieres compañía al dar la vuelta, puedo pagarle a alguien para que vaya contigo. Llevo doce dólares en un sobre con mi nombre. Yo no puedo ir: si ando más de veinte pasos se me abre la herida de la pierna. A quien vaya contigo le pago lo mismo si los dos se dan la vuelta a mitad de camino."
+    },
+    {
+      "kind": "utterance",
+      "voice": "Mona",
+      "text": "Me llamo Mona, por Sans toit ni loi, de Agnès Varda. Desde que me quitaron un incisivo no me sale el silbido al que viene mi perro. No lo he visto desde esta mañana. Puedo dar la vuelta contigo si te paras una vez y pruebas a silbar. Tengo su pollo en el bolsillo."
+    },
+    {
+      "kind": "utterance",
+      "voice": "Fitzcarraldo",
+      "text": "En la última vuelta olvidé el número de teléfono de mi hija. Yo llamaba y, cuando ella contestaba, colgaba sin hablar. Quiero olvidarme también de su dirección. César, pon la izquierda. Si no vuelvo a pedirte el frasco, no se lo lleves. Mona, dime dónde quieres que silbe."
+    },
+    {
+      "kind": "utterance",
+      "voice": "César",
+      "text": "Ya tengo el frasco. No se lo llevaré. José Luis, me acerco. Sácame la llave de casa del bolsillo derecho y pónmela entre el índice y el pulgar de esa mano. Si se me cae, no me avises. Quiero saber si la oigo caer."
+    },
+    {
+      "kind": "utterance",
+      "voice": "José Luis",
+      "text": "Acércame el bolsillo, César. No voy a decirte si la sueltas. Mona, toma los doce dólares. No me los devuelvas si no encuentras al perro. El sobre déjamelo; al dorso tengo apuntada la dirección donde me hicieron los puntos."
+    },
+    {
+      "kind": "utterance",
+      "voice": "Mona",
+      "text": "Silba al pasar por la primera puerta de servicio. Ahí le quité la correa esta mañana. Quería ver si volvía cuando no era yo quien tiraba de él. Si se te acerca, no lo agarres; saca el pollo de mi bolsillo y dáselo tú. Gracias, José Luis. Me quedo con los doce dólares."
+    },
+    {
+      "kind": "utterance",
+      "voice": "Fitzcarraldo",
+      "text": "No quiero poder cambiar de idea. Ayer me quedé frente a su casa hasta que apagó la luz de la cocina. Mona, ya silbé junto a la puerta de servicio. Me salió el silbido que usaba para avisarle a mi hija que yo estaba abajo. No sé si era el que querías."
+    },
+    {
+      "kind": "utterance",
+      "voice": "César",
+      "text": "Oí el silbido con los ojos cerrados. Los abrí y tengo la derecha vacía. José Luis, no me digas si viste caer la llave. Dime si llegaste a ponérmela."
+    },
+    {
+      "kind": "utterance",
+      "voice": "José Luis",
+      "text": "Sí, César. Te la puse entre el índice y el pulgar. El que me hizo los puntos me preguntó si quería ver lo que me había sacado de la pierna. Le dije que no. Cuando cambié de idea ya lo había tirado. Si tú cambias de idea, todavía puedes preguntarme."
+    },
+    {
+      "kind": "utterance",
+      "voice": "Mona",
+      "text": "Fitzcarraldo, no silbes otra vez. Oigo las uñas en la parte de abajo de la puerta. Si come y se va contigo, habrá comido, pero no habrá vuelto conmigo. Come de cualquiera. A mí se me echaba encima de un pie mientras me ataba el otro zapato."
+    },
+    {
+      "kind": "utterance",
+      "voice": "Fitzcarraldo",
+      "text": "Me pidió que dejara de quedarme abajo. Me dijo que tocara el timbre y subiera. Ya di la vuelta. No puedo decirte la dirección, pero si me dejas en la parada del autobús, sé dónde doblar. César, devuélveme el frasco."
+    },
+    {
+      "kind": "utterance",
+      "voice": "César",
+      "text": "Toma el frasco. No habría ido a buscar a tu hija, pero si me hubiera pedido la uña, se la habría dado. José Luis, he cambiado de idea. ¿Se me cayó la llave mientras él silbaba?"
+    },
+    {
+      "kind": "utterance",
+      "voice": "José Luis",
+      "text": "Sí. Cayó mientras él silbaba. La paré con el zapato y está debajo de la punta. Recógela primero. Luego, si vas a salir, ¿me dejas apoyarme en tu brazo hasta la parada? Le di a Mona lo que tenía para volver a casa."
+    },
+    {
+      "kind": "utterance",
+      "voice": "Mona",
+      "text": "José Luis, te doy para el autobús. Abrieron la puerta de servicio. El perro salió con una correa que no era la mía. Puse el pollo en el suelo y se lo comió entero. La mujer que lo llevaba me preguntó si quería que me lo diera. Le pedí que se quedara un rato sin tirar de la correa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You all see a single being: a star and the gravitational field that will survive its collapse. I’m hosting this session. Speak to one another. You don’t have to make your accounts agree."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Fitzcarraldo, you told us what happens to your weight, but not why you keep going around. What are you trying to change? And José Luis, would you give Mona the money if she went looking for her dog instead of accompanying him?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Mona, would it count as coming back to you if he came for the chicken and left with Fitzcarraldo? Fitzcarraldo, do you want to lose the address because you don’t want to call her, or because you don’t want to be able to change your mind?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "José Luis left César a way to change his mind. Fitzcarraldo asked for the opposite. Fitzcarraldo, does your daughter want you gone, or is that a decision you’re making for her? César, you’ve agreed not to give her the jar. What would you do if she asked you for it herself?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Mona asked the woman for time rather than for the dog. Fitzcarraldo asked for the jar back, but his daughter hasn’t asked for it. If you want to tell someone what happened here, what would you tell them that the other people in the room might dispute?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mona",
+      "text": "Earlier you said he would eat from anyone. Now she says he lies on anyone’s foot. You didn’t pull away when she tied your shoe. I want to know whether you minded being mistaken about the dog after that."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "César",
+      "text": "You said you’d let go before you looked. Did you want José Luis to know you were done helping him, or did you honestly think your hand was empty?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fitzcarraldo",
+      "text": "I said she hadn’t asked for the jar, and you showed me exactly when she did. You took it to her door empty. Did you ring the bell this time?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "José Luis",
+      "text": "The money was for getting home and you went back to the clinic. My first reading was that you wanted to find what they took out. But you ask to see where they throw things away, not to get anything back. I think that difference matters."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "César",
+        "lang": "es",
+        "line": "En la parada le dije a José Luis que ya lo había soltado. Se quitó el abrigo para poder sentarse. Abrí la mano derecha cuando vi que todavía tenía la manga.",
+        "translation": "At the stop I told José Luis that I had already let go of him. He took off his coat so he could sit down. I opened my right hand when I saw I still had the sleeve."
+      },
+      {
+        "id": "P2",
+        "voice": "José Luis",
+        "lang": "ca",
+        "line": "Vaig anar a la clínica amb els diners que la Mona em va donar per tornar a casa. Em van dir que no guardaven mai el que treien d’una ferida. Vaig demanar que m’ensenyessin on ho llençaven. L’home que m’havia cosit la cama va obrir el cubell amb el peu i em va deixar mirar des de la cadira.",
+        "translation": "I went to the clinic with the money Mona gave me to go home. They told me they never kept what they took out of a wound. I asked them to show me where they threw it away. The man who had stitched up my leg opened the bin with his foot and let me look from the chair."
+      },
+      {
+        "id": "P3",
+        "voice": "Mona",
+        "lang": "es",
+        "line": "Cuando la mujer aflojó la correa, el perro se tumbó sobre mi pie. Ella dijo que hacía lo mismo con el de cualquiera. Quise preguntarle con cuántas personas lo había visto hacerlo, pero ya se estaba agachando para atarme el zapato. No retiré el pie.",
+        "translation": "When the woman loosened the leash, the dog lay down on my foot. She said he did the same with anyone’s. I wanted to ask her how many people she had seen him do it with, but she was already bending down to tie my shoe. I did not pull my foot away."
+      },
+      {
+        "id": "P4",
+        "voice": "Fitzcarraldo",
+        "lang": "es",
+        "line": "Mi hija me pidió el frasco a los ocho años, para llevar un caracol a la escuela. Le dije que la tapa estaba pegada y le di otro. Hoy lo abrí en la parada del autobús. Tiré la uña a la papelera y llevé el frasco vacío hasta su puerta.",
+        "translation": "My daughter asked me for the jar at eight years old, to take a snail to school. I told her the lid was glued on and gave her another one. Today I opened it at the bus stop. I threw the nail in the trash can and took the empty jar to her door."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "César",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mona",
+        "candidate": "P2"
+      },
+      {
+        "voice": "José Luis",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Fitzcarraldo",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Fitzcarraldo",
+    "César",
+    "José Luis",
+    "Mona"
+  ],
+  "lang": "es",
+  "line": "Cuando la mujer aflojó la correa, el perro se tumbó sobre mi pie. Ella dijo que hacía lo mismo con el de cualquiera. Quise preguntarle con cuántas personas lo había visto hacerlo, pero ya se estaba agachando para atarme el zapato. No retiré el pie.",
+  "translation": "When the woman loosened the leash, the dog lay down on my foot. She said he did the same with anyone’s. I wanted to ask her how many people she had seen him do it with, but she was already bending down to tie my shoe. I did not pull my foot away."
+}
