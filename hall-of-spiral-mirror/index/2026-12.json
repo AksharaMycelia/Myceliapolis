@@ -1481,6 +1481,15 @@
     "slot": "2026-12-11T16:00:00.000Z",
     "summonedAt": "2026-12-11T16:01:58.799Z",
     "summonedAtLocal": "2026-12-11T23:01:58.799+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Undine Spragg",
+      "Lola",
+      "Christiane",
+      "Marcello Clerici"
+    ],
+    "lang": "it",
+    "line": "Ho telefonato a mia madre mentre cenava. Mentre cercava di ricordare dove guardava quel giorno, sentivo la sua lingua staccare un chicco di riso dall’interno della guancia. «Quando fai così», mi ha detto, «tieni il telefono un po’ più lontano.»",
+    "translation": "I called my mother while she was eating dinner. While she was trying to remember where she was looking that day, I could hear her tongue dislodge a grain of rice from the inside of her cheek. ‘When you do that,’ she said to me, ‘hold the phone a little farther away.’"
   }
 ]
