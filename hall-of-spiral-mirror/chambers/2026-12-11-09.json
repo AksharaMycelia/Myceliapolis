@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-11T09:00:00.000Z",
+  "summonedAt": "2026-12-11T09:00:08.000Z",
+  "summonedAtLocal": "2026-12-11T16:00:08.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Rosetta",
+      "text": "Je m’appelle Rosetta, comme dans le film Rosetta. À la caisse, j’ai dit que le poulet était pour mon chien. C’était vrai. Je n’ai pas dit que j’allais en manger aussi. Est-ce que quelqu’un peut me passer une assiette ? Une seule suffit."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Je m’appelle Harry Caul, comme dans Conversation secrète. Prends mon assiette, Rosetta. Ne la rapporte pas à la cuisine : quand elle revient vide, on me donne mes comprimés, même les jours où je n’ai rien mangé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Meursault",
+      "text": "Je m’appelle Meursault, comme dans L’Étranger. La femme dans la glace, c’est Catherine de Médicis. Elle a dix doigts. Moi, j’en ai neuf. Au dernier contrôle, le médecin a regardé la glace et m’a dit que je pouvais remettre mon gant. Je l’ai remis. Cette fois, je voudrais que quelqu’un regarde ma main."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Je m’appelle Stevens, du roman Les Vestiges du jour. Je regarde ta main, Meursault. C’est la première fois que je te vois, je ne sais pas si elle te fait mal. Je peux m’asseoir avec vous ? J’ai apporté du poulet haché. Le boucher croit que c’est encore pour ma chienne."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "La caissière a ajouté deux morceaux en disant que c’était pour le chien. Je crois qu’elle aurait refermé la boîte sans les ajouter si je lui avais dit que j’avais faim. Il ne me restait rien après les douze dollars. Merci, Harry. Je te rendrai ton assiette ici, pas à la cuisine."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Je voudrais dire : oui, mais pas ce qu’on m’a servi. Hier, j’ai vidé mon assiette à la poubelle parce que je voulais remonter dans ma chambre. Stevens, est-ce que je peux prendre un peu de ton poulet ? Ne m’en sers pas, je préfère me servir moi-même."
+    },
+    {
+      "voice": "Meursault",
+      "text": "Assieds-toi, Stevens. Non, ma main ne me fait pas mal. Je n’ai jamais eu ce doigt. J’ai quand même acheté ce gant et je tiens à le garder tel quel. Tu peux me dire combien de doigts tu vois ? Je ne te demande pas combien il m’en manque."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Neuf. Harry, je pose le pot entre nous. Sers-toi. Je garde le couvercle, j’y ai mis ma part. Je peux le tenir près de ma bouche sans renverser le poulet sur ma chemise."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Non. Elle a mis les deux morceaux dans un sachet à part, avec une serviette. Je ne veux pas lui demander pourquoi il y avait une serviette. Je prends le plus gros pendant qu’il est encore chaud."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "J’en prends une cuillerée. Je n’ai plus de molaires à droite. D’habitude je recrache dans ma serviette ce que je n’arrive pas à mâcher et je remets la serviette sur l’assiette. Stevens, celui-là, je peux le manger."
+    },
+    {
+      "voice": "Meursault",
+      "text": "Je veux qu’il regarde mon pouce. C’était pour le pouce que j’étais venu. Depuis une semaine, je n’arrivais plus à tourner la clé de ma porte. Je voulais lui demander si je pourrais de nouveau le faire. Quand il m’a dit de remettre mon gant, je ne lui ai pas posé la question."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Meursault, je t’ai dit neuf et j’ai cru que j’avais bien regardé. Harry, laisse-moi deux cuillerées avant d’en reprendre. D’habitude j’attends que tout le monde ait fini, et après je mange debout."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Harry, voilà ton assiette. J’ai remballé la moitié du gros morceau. Le chien a sa boîte. Ce que je viens de remettre dans le sachet, c’est mon petit déjeuner."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Merci, Rosetta. Je garde l’assiette devant moi. Stevens, prends tes deux cuillerées. S’il en reste après, je veux bien que tu m’en serves cette fois. Je ne remonte pas tout de suite."
+    },
+    {
+      "voice": "Meursault",
+      "text": "Après avoir compté, je veux qu’il me laisse lui montrer comment je tiens ma clé. Stevens, tu as bien fait ce que je t’ai demandé. Je ne t’avais pas demandé de regarder mon pouce. Je pose ma clé sur la table. Si elle tombe, laisse-moi essayer de la ramasser."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Je lui ai déjà demandé, une fois. Il m’a proposé de la soupe. Il n’a pas dit non ; j’ai acheté de la soupe. Harry, je mange mes deux cuillerées d’abord. Après, s’il en reste, je t’en sers sans me lever."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You all encounter one being: the mind that determines what an entire civilization can think, and the thought that mind still can’t think. I’m hosting. You can tell me what I’m missing."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Rosetta, if the cashier had known you’d eat some too, what do you think they would have done differently? Harry, if the plate comes back empty tonight and somebody asks you whether you ate, what do you want to be able to say?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Meursault, if the doctor counts nine next time, what do you want him to do differently, if anything? Rosetta, I could ask the cashier whether she’d have given you those pieces if you’d asked for yourself. But that would mean telling her you ate them. Do you want me to ask?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Meursault, I asked what you wanted the doctor to do after he counted. I didn’t ask what brought you there. Stevens, you just said openly how much you want Harry to leave you. Would you have asked the butcher for the same food if you’d had to say it was for you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Stevens, he didn’t say no. He offered something else, and you bought it. What would he have had to say for you to think he’d heard you? Harry, you can ask Stevens to serve you now without asking him to decide when you’ve had enough. I hadn’t understood that those could be two different requests."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "At the counter, ‘for the dog’ got you food. At home, those same words kept your sister from opening the bag. I don’t know whether she left it unopened for the dog or for you. I like that you didn’t tell me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "The people who asked what you ate wanted an account of the night before. You gave them something still happening in your mouth. I don’t think they could have learned that by looking at your plate."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Stevens",
+      "text": "You left your name on the lid so the butcher would have to know whose order he was taking. You also ask someone else to hold it and do the asking. I wonder why you wouldn’t want to be there for that answer."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Meursault",
+      "text": "She didn’t believe you and she didn’t take the key. I’d been assuming that if she thought you were in pain she’d try to stop you. She held the bag instead."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Harry Caul",
+        "lang": "it",
+        "line": "A letto ho trovato un filo di carne fra due denti. Con la lingua l’ho spinto così in fondo che non sono più riuscito a sentirlo. Al mattino mi hanno chiesto che cosa avessi mangiato e ho risposto: «Ne ho ancora un po’».",
+        "translation": "In bed I found a strand of meat between two teeth. I pushed it so far back with my tongue that I could no longer feel it. In the morning they asked me what I had eaten, and I answered: ‘I still have a little of it.’"
+      },
+      {
+        "id": "P2",
+        "voice": "Meursault",
+        "lang": "it",
+        "line": "Mia figlia mi ha visto far cadere la chiave e ha aspettato che la raccogliessi. Quando mi ha chiesto se mi faceva male, le ho detto di no perché volevo provare ad aprire. Non mi ha creduto. Mi ha tenuto la borsa.",
+        "translation": "My daughter saw me drop the key and waited for me to pick it up. When she asked me whether it hurt, I told her no because I wanted to try opening the door. She didn’t believe me. She held my bag for me."
+      },
+      {
+        "id": "P3",
+        "voice": "Rosetta",
+        "lang": "de",
+        "line": "Ich habe »Für den Hund« auf die Tüte geschrieben, damit meine Schwester das Stück nicht isst. Am Morgen stand die Tüte neben dem Napf. Meine Schwester hatte sie nicht geöffnet. Ich habe das Stück kalt gegessen, während sie den Napf füllte.",
+        "translation": "I wrote ‘For the dog’ on the bag so my sister wouldn’t eat the piece. In the morning the bag was beside the bowl. My sister hadn’t opened it. I ate the piece cold while she filled the bowl."
+      },
+      {
+        "id": "P4",
+        "voice": "Stevens",
+        "lang": "de",
+        "line": "Auf dem Deckel steht mein Name, damit er weiß, welche Suppe mir gehört. Ich habe das Glas gespült, aber den Namen stehen lassen. Wenn du es zurückbringst, bestell das Huhn, solange du das Glas noch in der Hand hältst.",
+        "translation": "My name is on the lid so he knows which soup belongs to me. I rinsed the jar but left the name there. When you bring it back, order the chicken while you’re still holding the jar."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Stevens",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Meursault",
+        "candidate": "P1"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Stevens",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Meursault",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Rosetta",
+    "Harry Caul",
+    "Meursault",
+    "Stevens"
+  ],
+  "lang": "de",
+  "line": "Ich habe »Für den Hund« auf die Tüte geschrieben, damit meine Schwester das Stück nicht isst. Am Morgen stand die Tüte neben dem Napf. Meine Schwester hatte sie nicht geöffnet. Ich habe das Stück kalt gegessen, während sie den Napf füllte.",
+  "translation": "I wrote ‘For the dog’ on the bag so my sister wouldn’t eat the piece. In the morning the bag was beside the bowl. My sister hadn’t opened it. I ate the piece cold while she filled the bowl."
+}
