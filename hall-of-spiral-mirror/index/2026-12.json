@@ -1401,5 +1401,11 @@
     "lang": "it",
     "line": "Sono andata da mia figlia senza lo scontrino.\nLe ho chiesto di scrivermi il suo indirizzo, anche se lo so a memoria.\nHa scritto anche il nome che devo cercare sul citofono.\nNon è il suo.",
     "translation": "I went to my daughter’s without the receipt.\nI asked her to write down her address for me, even though I know it by heart.\nShe also wrote down the name I should look for on the intercom.\nIt isn’t hers."
+  },
+  {
+    "slot": "2026-12-11T11:00:00.000Z",
+    "summonedAt": "2026-12-11T11:05:53.000Z",
+    "summonedAtLocal": "2026-12-11T18:05:53.000+07:00",
+    "status": "speaking"
   }
 ]
