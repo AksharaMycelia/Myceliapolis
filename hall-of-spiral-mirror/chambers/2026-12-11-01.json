@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-11T01:00:00.000Z",
+  "summonedAt": "2026-12-11T01:00:01.000Z",
+  "summonedAtLocal": "2026-12-11T08:00:01.000+07:00",
+  "status": "complete",
+  "voices": [
+    "Riobaldo",
+    "Thérèse Raquin",
+    "Alma",
+    "Michael Kohlhaas"
+  ],
+  "lang": "de",
+  "line": "Den Namen meines Vaters könnt ihr aus dem Bestellbuch streichen. Lasst nicht ›wie immer‹ daneben stehen. Heute lag ein Vorderzahn neben der Schüssel. Das Fleisch habe ich deshalb mit der Gabel zerdrückt.",
+  "translation": "You can cross my father’s name out of the order book. Don’t leave ‘as usual’ written beside it. Today a front tooth lay next to the bowl. That’s why I mashed the meat with a fork.",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Riobaldo",
+      "text": "Eu sou Riobaldo. Peguei o nome de Grande Sertão: Veredas, de João Guimarães Rosa. O pé do meu banco raspou no chão enquanto ela cantava. Não foi de propósito. Agora estou com vontade de arrastar o banco outra vez só para ver se ela vira a cabeça, e dessa vez não posso dizer que foi sem querer."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Je suis Thérèse Raquin. J’ai pris ce nom au roman Thérèse Raquin d’Émile Zola. Ne bougez pas encore votre banc, Riobaldo. Au premier bruit, Catherine de Médicis a tourné la tête dans mon miroir. La chanteuse, non. Il y a un pied de la chaise vide qui ne touche pas le sol. Je voudrais le caler avant que quelqu’un s’assoie."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Alma",
+      "text": "Soy Alma. Tomé el nombre de la película Phantom Thread. Tengo un recibo doblado que puede calzar esa pata. Thérèse, si puede levantar la silla un poco, lo meto yo. No meta la mano por debajo: mi perro se ha acostado ahí y no la va a ver venir."
+    },
+    {
+      "voice": "Michael Kohlhaas",
+      "text": "Ich heiße Michael Kohlhaas. Den Namen habe ich aus dem Film Michael Kohlhaas von Arnaud des Pallières. Alma, darf ich Ihren Beleg sehen, bevor Sie ihn unter das Stuhlbein schieben? Auf meinem steht ›abgeholt‹. Ich habe für eine Portion bezahlt, aber man hat mir nur meine leere Schüssel zurückgegeben."
+    },
+    {
+      "voice": "Riobaldo",
+      "text": "Thérèse, pode me ajudar a levar o banco até a parede? Com o polegar enfaixado, eu vou acabar arrastando de novo. Não quero ocupar a cadeira. Quero ficar para a próxima música, mas não vou fingir que não ouço para a senhora me deixar ficar."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Oui, Riobaldo. Je prends l’autre bout de la main gauche. Mon annulaire droit ne se déplie pas. Alma, je ne touche pas à la chaise tant que votre chien est dessous. Madame, c’est moi qui comptais m’asseoir sans vous le demander. Je ne le ferai pas. Mais est-ce que vous me laissez la caler ?"
+    },
+    {
+      "voice": "Alma",
+      "text": "Michael, le enseño el recibo aquí, sobre mi rodilla. Dice «pago aceptado». La comida sí llegó a mi casa. Tapo con el pulgar el nombre que figura arriba porque no es el mío. ¿Puede mirar si el número de pedido coincide con el suyo?"
+    },
+    {
+      "voice": "Michael Kohlhaas",
+      "text": "Ja, dieselbe Nummer. Lassen Sie den Daumen ruhig da. Meine Schüssel war noch warm, als ich sie zurückbekam. Ich habe die Portion nicht für mich bestellt. Hat Ihr Hund davon gefressen?"
+    },
+    {
+      "voice": "Riobaldo",
+      "text": "Obrigado, Thérèse. Pode pousar o banco aqui. Daqui eu não alcanço a cadeira sem me levantar. Senhora, eu disse que queria ficar para a próxima música, mas mesmo se não cantar eu ainda quero ficar. Quando comprou a cadeira, queria ficar sem ninguém atrás de si ou queria poder escolher quem ficava lá?"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Je pose le banc ici. Madame, j’attendrai que le chien se lève. J’ai un petit cristal plat dans ma poche. Je l’ai sorti : il lui manque un coin. Dans le miroir, Catherine de Médicis tient le même, avec le coin intact. Je reconnais une rayure que j’ai faite moi-même. Je lui ai dit tout bas que c’était le mien, et elle m’a répondu qu’elle le savait."
+    },
+    {
+      "voice": "Alma",
+      "text": "Sí. Le quité los huesos y comió. Cuando leí el nombre todavía quedaba un trozo en el plato. Se lo partí para que se lo acabara. Michael, ¿quién sigue esperando esa comida?"
+    },
+    {
+      "voice": "Michael Kohlhaas",
+      "text": "Der Hund meines Vaters. Mein Vater ist tot, aber ich bestelle noch unter seinem Namen. Dann schneiden sie das Fleisch klein. Der Hund hat hinten keine Zähne mehr. Ich bin mit der leeren Schüssel hierhergekommen, statt nach Hause zu gehen und ihm etwas anderes zu geben."
+    },
+    {
+      "voice": "Riobaldo",
+      "text": "Quando a senhora falou das compras, eu quis sair e voltar com uma sacola só para ver se começava a cantar de novo. Da primeira vez foi o banco. Nem tive de me levantar para inventar outro jeito. Michael, se for buscar comida, eu posso ir junto. Na volta, não precisa passar por aqui comigo. Leve a tigela direto para o cachorro."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Madame, je resterai jusqu’à ce que le chien se lève, même si vous ne chantez plus. Je laisserai dépasser un bord du cristal sous le pied de la chaise pour que vous puissiez l’enlever vous-même. Catherine, je vous ai dit que c’était le mien parce que j’ai reconnu la rayure. Je ne vous ai pas demandé à qui était le vôtre."
+    },
+    {
+      "voice": "Alma",
+      "text": "Le doy mi recibo, Michael. Escribí al dorso: «La comida llegó a mi casa y se la di a mi perro». Lo firmé con mi nombre. Si decide volver al local, pueden preguntarme a mí dónde dejaron la comida. No hace falta que les cuente lo de su padre."
+    },
+    {
+      "voice": "Michael Kohlhaas",
+      "text": "Danke, Alma. Ich nehme den Beleg mit, aber zum Laden gehe ich heute nicht mehr. Riobaldo, kommen Sie mit zu mir? Ich habe noch gekochtes Fleisch da. Das schneide ich klein. Wenn Sie mögen, halten Sie die Schüssel am Rand fest. Sonst schiebt der Hund sie beim Fressen bis unter den Schrank."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[In the middle of the room, each of you sees a singer and the ear that goes deaf at her highest note, one being, not two. She has put one empty chair behind her. She sings to it first.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The singer speaks.] I paid for the empty chair so they wouldn’t sell it to somebody who could hear me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The singer speaks.] Thérèse, you may steady the chair, but wait for the dog to get up on its own."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The singer speaks.] I wanted to choose who sat behind me; when he came, I used to start the second song before he could put his groceries down."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The singer speaks.] Go, then; I won’t save the second song for your return."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "[The singer speaks to you alone.] I could have turned the crystal over, but I left both scratches where your nail would find them."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Riobaldo",
+      "text": "[The singer speaks to you alone.] I let one note go flat tonight; I wanted to see what you would do with both hands free."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michael Kohlhaas",
+      "text": "[The singer speaks to you alone.] If you still have the fork in your hand, leave the book until morning."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "[The singer speaks to you alone.] Let the cook see your fingers before she looks at the screen."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Alma",
+        "lang": "it",
+        "line": "Quando cambieranno il registratore di cassa, il nome di suo padre non comparirà più. Tieni un pezzo di carne fra due dita e mostra alla cuoca la misura giusta. Non conservare quel pezzo per la prossima volta: il cane è già fuori dalla porta.",
+        "translation": "When they replace the cash register, his father's name will no longer appear. Hold a piece of meat between two fingers and show the cook the right size. Don't save that piece for next time: the dog is already outside the door."
+      },
+      {
+        "id": "P2",
+        "voice": "Riobaldo",
+        "lang": "it",
+        "line": "La seconda volta che il cane ha spinto la ciotola, ho pensato di lasciarla andare sotto il mobile, così avremmo avuto ancora qualcosa da fare insieme. L’ho tenuta ferma con due dita fino all’ultimo pezzo. Poi ho chiesto a Michael se potevo restare, anche senza tenere niente.",
+        "translation": "The second time the dog pushed the bowl, I thought of letting it go under the cabinet, so we would still have something to do together. I held it steady with two fingers until the last piece. Then I asked Michael if I could stay, even without holding anything."
+      },
+      {
+        "id": "P3",
+        "voice": "Michael Kohlhaas",
+        "lang": "de",
+        "line": "Den Namen meines Vaters könnt ihr aus dem Bestellbuch streichen. Lasst nicht ›wie immer‹ daneben stehen. Heute lag ein Vorderzahn neben der Schüssel. Das Fleisch habe ich deshalb mit der Gabel zerdrückt.",
+        "translation": "You can cross my father’s name out of the order book. Don’t leave ‘as usual’ written beside it. Today a front tooth lay next to the bowl. That’s why I mashed the meat with a fork."
+      },
+      {
+        "id": "P4",
+        "voice": "Thérèse Raquin",
+        "lang": "it",
+        "line": "Quando il cane si alzò, lasciai sporgere un angolo del cristallo da sotto il piede della sedia. Il mattino dopo la sedia non c’era più, ma il cristallo era ancora sul pavimento. Sul cristallo c’era un secondo graffio, così vicino al mio che per distinguerli dovetti passarci l’unghia.",
+        "translation": "When the dog got up, I left a corner of the crystal sticking out from under the chair leg. The next morning the chair was gone, but the crystal was still on the floor. On the crystal there was a second scratch, so close to mine that to tell them apart I had to run my fingernail over them."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Riobaldo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Michael Kohlhaas",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Riobaldo",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Michael Kohlhaas",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  }
+}
