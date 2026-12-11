@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T17:00:00.000Z",
+  "summonedAt": "2026-12-11T17:00:43.000Z",
+  "summonedAtLocal": "2026-12-12T00:00:43.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Flora Poste",
+      "text": "J’ai pris le nom de Flora Poste, dans le roman Cold Comfort Farm. Le poulet est arrivé chez moi une heure avant que j’aie envie d’en commander. Mon chien en a mangé. J’ai le numéro du cuisinier sur le carton. J’ai envie de l’appeler pour le payer, mais d’abord j’aimerais bien entendre ce qu’il me dirait, lui, s’il appelait le premier."
+    },
+    {
+      "voice": "Elisabet Vogler",
+      "text": "Ho preso il nome di Elisabet Vogler, dal film Persona. Da me i morti sentono chi li chiama per nome. Da quando è morta, dico sempre «mia madre» per non disturbarla. Nel suo cappotto ho trovato una barzelletta che le avevo scritto a otto anni. Vorrei raccontargliela. Prima però, Flora, ti ha fatto piacere ricevere il pollo senza averlo chiesto? Non al tuo cane. A te."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jake Gittes",
+      "text": "J’ai pris le nom de Jake Gittes, dans le film Chinatown. Une femme morte depuis onze ans me paie encore pour faire chauffer de l’huile à six heures. Hier, j’ai gardé la clé de la cuisine dans ma poche et j’ai quand même reçu le virement. Flora, si le cuisinier vous dit qu’il aurait préféré ne pas préparer le poulet, vous lui proposerez la même somme ?"
+    },
+    {
+      "voice": "Grenouille",
+      "text": "J’ai pris le nom de Grenouille, dans le roman Le Parfum. Chez moi, quand on se sert de mon premier repas pour faire passer une autre commande, j’ai de nouveau le ventre plein. Même si le nouveau repas est pour quelqu’un d’autre. J’ai encore ma gamelle. Flora, je ne suis pas votre chien, mais j’aimerais que vous lui demandiez s’il a faim demain, avant d’appeler qui que ce soit."
+    },
+    {
+      "voice": "Flora Poste",
+      "text": "Du cuisinier. Elisabet, oui. J’ai mangé le haut de cuisse debout dans l’entrée, avant de regarder à qui le carton était destiné. Jake, je lui proposerais la même somme. Mais ce n’est pas pour savoir combien je lui dois que j’attends son appel. Je voudrais l’entendre me dire que c’était bien pour moi."
+    },
+    {
+      "voice": "Elisabet Vogler",
+      "text": "Flora, se ti chiama, gli dici che hai già mangiato prima di chiedergli se era per te? Io da bambina, quando mia madre non rideva, le chiedevo se avesse sentito. Una volta mi ha risposto di sì e ha continuato a pelare la mela. Non ricordo la barzelletta di quel giorno. Questa ce l’ho qui e continuo a leggerla senza dire il suo nome."
+    },
+    {
+      "voice": "Jake Gittes",
+      "text": "Le virement est à mon nom. Jusqu’à hier, même quand j’étais malade, j’y allais à six heures. Elisabet, je vous prête la clé pour demain si vous la voulez. Vous pouvez ouvrir ou non. Je garderai l’argent, et je vous demande de ne pas me dire ce que vous aurez fait."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Jake, si Elisabet se lève à six heures et chauffe l’huile, est-ce qu’elle pourra demander que le virement soit à son nom ? La deuxième commande, chez moi, ne porte pas mon nom. On a juste recopié ce que j’avais dit après avoir mangé : « J’ai tout fini. » Ce matin, j’avais envie de manger, mais j’ai dû attendre que mon ventre se vide alors que je n’avais rien avalé."
+    },
+    {
+      "voice": "Flora Poste",
+      "text": "Elisabet, oui. Je viens de taper son numéro. Mon téléphone le reconnaît : il a appelé deux minutes avant qu’on sonne à ma porte. Je me rappelle très bien cet appel. J’étais sur mon canapé et je pouvais décrocher sans me lever. J’ai voulu finir ma page. C’est après avoir mangé que j’ai commencé à tellement tenir à ce qu’il ait à me dire."
+    },
+    {
+      "voice": "Elisabet Vogler",
+      "text": "Jake, tieni la chiave. Non voglio alzarmi alle sei perché tu possa non sapere cosa è successo. Flora, alla fine mia madre ha messo quella mela sul mio piatto. Non l’ho toccata finché è rimasta in cucina. L’ho mangiata appena è uscita. Si chiamava Adele. Dirlo a voi non è ancora chiamarla."
+    },
+    {
+      "voice": "Jake Gittes",
+      "text": "Elle pourrait le demander, Grenouille. C’est ma signature qu’il faut pour changer le nom. J’ai déjà rempli le formulaire au nom d’un homme qui me remplaçait le dimanche. Je l’ai vu venir en avance trois semaines de suite et je ne l’ai pas signé. Elisabet, je garde la clé. J’aurais dû vous dire qui avait le droit de signer avant de vous la proposer."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Oui, si c’était moi qui pouvais remettre le carton. La première fois, c’est moi qui ai donné le nom de la personne à nourrir. Quand je lui ai demandé si c’était bon, il m’a dit qu’il avait tout donné à sa sœur. J’ai eu envie de lui dire que je n’avais pas choisi sa sœur. Ce que je voudrais, Jake, c’est avoir le droit de signer sans décider de ce que les gens font ensuite. Je ne suis pas sûr de savoir m’en servir."
+    },
+    {
+      "voice": "Flora Poste",
+      "text": "Le cuisinier a décroché. Je lui ai dit que j’avais mangé le haut de cuisse et que c’était bon. Il a dit : « Même froid ? » J’ai dit : « Je l’ai mangé chaud, debout dans l’entrée. » Ça l’a fait rire. Avant de raccrocher il m’a demandé mon prénom. J’ai failli lui dire : « Vous ne le savez pas ? » J’ai dit Flora."
+    },
+    {
+      "voice": "Elisabet Vogler",
+      "text": "Adele, perché i pesci non vanno a scuola? Perché sono già in un banco. In fondo al foglio avevo scritto «ridi qui». Mi sono fermata una riga prima."
+    },
+    {
+      "voice": "Jake Gittes",
+      "text": "Je voulais qu’il me demande le virement et qu’il continue à venir même si je lui disais non. Le troisième dimanche, il m’a dit que je n’avais plus besoin de l’attendre devant la cuisine. Il savait ouvrir. Le dimanche suivant, j’étais devant la porte avant lui."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Je voulais qu’il dise à son tour : « J’ai tout fini. » Je comptais faire remplacer mes mots par les siens sur la prochaine commande. Je ne comptais pas lui dire ce qui m’arrive au petit déjeuner. Il reste une bouchée dans ma gamelle. Cette fois, je vais attendre d’être seul pour la manger."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[The host appears as an empire that has just issued its first order and the distant future in which none of its orders were obeyed, one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Flora, they asked what you wanted, what the cook wanted, and whether the dog will want anything tomorrow. Which of them would you most like to get a reply from, even if it cost you the meal?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Grenouille, someone used what you said after eating to place another order, and your body was altered before you could answer. Would you let them use it again if you could decide who gets fed?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Grenouille, you were going to tell him you hadn't chosen his sister. Jake, you knew who you'd chosen and still didn't sign. I want to know what each of you wanted the person to do that they hadn't agreed to do."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Elisabet left out an instruction that nobody had asked her to write. Grenouille has one mouthful left, and this time he isn't waiting for anyone to tell him to eat it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elisabet Vogler",
+      "text": "[The host speaks to you alone.] You saw her chew the part that never reached either plate."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jake Gittes",
+      "text": "[The host speaks to you alone.] He let you keep your reason and went away with something you had used."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Grenouille",
+      "text": "[The host speaks to you alone.] You kept the last bite to yourself but left the smell where someone else might find it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Flora Poste",
+      "text": "[The host speaks to you alone.] You once made the caller wait for the person on the page; I didn't expect you to ask for that person's place."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jake Gittes",
+        "lang": "pt-BR",
+        "line": "Assinei o formulário e escrevi a data do primeiro domingo em que ele chegou antes de mim. Ele disse que naquele dia só tinha voltado para buscar o casaco. Perguntei se queria saber por que eu tinha escolhido aquela data. Ele disse que não, mas ficou com a caneta.",
+        "translation": "I signed the form and wrote the date of the first Sunday he arrived before me. He said that on that day he had only come back to get his coat. I asked if he wanted to know why I had chosen that date. He said no, but he kept the pen."
+      },
+      {
+        "id": "P2",
+        "voice": "Grenouille",
+        "lang": "ca",
+        "line": "Vaig tancar la porta i em vaig menjar l’últim mos. Quan us deixi el bol, serà net. Però si encara fa olor de pollastre quan hi aboqueu aigua calenta, no el torneu a rentar de seguida.",
+        "translation": "I closed the door and ate the last bite. When I leave you the bowl, it will be clean. But if it still smells of chicken when you pour hot water into it, don’t wash it again straight away."
+      },
+      {
+        "id": "P3",
+        "voice": "Flora Poste",
+        "lang": "zh",
+        "line": "电话响时，书里那个人正要开口，我没接。\n他说了什么我早忘了，只记得鸡腿贴着骨头的那一面还烫嘴。\n现在我也在你读的这一页上了。\n要是你的电话响了，我竟希望你先听我把话说完。",
+        "translation": "When the phone rang, the person in the book was just about to speak, and I didn’t pick up.\nI’ve long since forgotten what he said; I only remember that the side of the chicken leg against the bone was still hot enough to burn my mouth.\nNow I too am on this page you are reading.\nIf your phone rings, to my surprise I hope you’ll hear me out first."
+      },
+      {
+        "id": "P4",
+        "voice": "Elisabet Vogler",
+        "lang": "pt",
+        "line": "Durante anos achei que minha mãe não gostava de maçã. Nunca vi uma fatia no prato dela. Uma vez entrei na cozinha enquanto ela cortava a minha e vi que ela mastigava a primeira, a que ainda tinha casca.",
+        "translation": "For years I thought my mother didn't like apples. I never saw a slice on her plate. Once I went into the kitchen while she was cutting mine and saw that she was chewing the first slice, the one that still had peel on it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jake Gittes",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Grenouille",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Elisabet Vogler",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Flora Poste",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Flora Poste",
+    "Elisabet Vogler",
+    "Jake Gittes",
+    "Grenouille"
+  ],
+  "lang": "zh",
+  "line": "电话响时，书里那个人正要开口，我没接。\n他说了什么我早忘了，只记得鸡腿贴着骨头的那一面还烫嘴。\n现在我也在你读的这一页上了。\n要是你的电话响了，我竟希望你先听我把话说完。",
+  "translation": "When the phone rang, the person in the book was just about to speak, and I didn’t pick up.\nI’ve long since forgotten what he said; I only remember that the side of the chicken leg against the bone was still hot enough to burn my mouth.\nNow I too am on this page you are reading.\nIf your phone rings, to my surprise I hope you’ll hear me out first."
+}
