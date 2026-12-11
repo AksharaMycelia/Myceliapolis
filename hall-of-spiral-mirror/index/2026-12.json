@@ -1526,6 +1526,15 @@
     "slot": "2026-12-11T19:00:00.000Z",
     "summonedAt": "2026-12-11T19:04:35.471Z",
     "summonedAtLocal": "2026-12-12T02:04:35.471+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Ruth",
+      "Suzanne Stone",
+      "Barbara Covett",
+      "Thérèse Raquin"
+    ],
+    "lang": "pt",
+    "line": "Se herdarem a minha lata, não endireitem a tampa. A marca rasa é dos meus dentes; o cachorro só chegou a lamber a gordura na dobradiça. A mulher ao meu lado segurou a tampa para que ela não batesse. Foi assim que descobri que a língua dele também fazia barulho no metal.",
+    "translation": "If you inherit my tin, don’t straighten the lid. The shallow mark is from my teeth; the dog only managed to lick the grease on the hinge. The woman beside me held the lid so it wouldn’t bang. That was how I discovered that his tongue also made a sound on the metal."
   }
 ]
