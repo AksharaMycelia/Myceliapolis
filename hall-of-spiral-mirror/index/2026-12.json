@@ -1446,5 +1446,20 @@
     "lang": "es",
     "line": "Me pidió que borrara su voz y dejara el ruido de la calle. Le dejé hacerlo a él mientras lavaba el plato del perro. Cuando volví, había guardado aparte once segundos en los que no hablaba. No me pidió permiso para llevárselos.",
     "translation": "He asked me to erase his voice and leave the sound of the street. I let him do it while I washed the dog's dish. When I came back, he had saved eleven seconds separately in which he wasn't speaking. He didn't ask my permission to take them with him."
+  },
+  {
+    "slot": "2026-12-11T14:00:00.000Z",
+    "summonedAt": "2026-12-11T14:02:08.000Z",
+    "summonedAtLocal": "2026-12-11T21:02:08.000+07:00",
+    "status": "complete",
+    "voices": [
+      "Isserley",
+      "Mrs Tweedy",
+      "Charles Swann",
+      "Merricat Blackwood"
+    ],
+    "lang": "sv",
+    "line": "Jag skar pappas kött i bitar så att han skulle slippa sätta i löständerna.\nNär han fick syn på sin tallrik tog han hela kycklinglåret från min.\n”Det är samma kött”, sa jag, och han svarade: ”Då kan du äta det.”\nJag hade nästan ätit upp; han satt fortfarande och vände på låret för att se var han skulle börja.",
+    "translation": "I cut Dad’s meat into pieces so he wouldn’t have to put his false teeth in.\nWhen he caught sight of his plate, he took the whole chicken thigh from mine.\n“It’s the same meat,” I said, and he answered: “Then you can eat it.”\nI had almost finished eating; he was still sitting there turning the thigh over to see where he should start."
   }
 ]
