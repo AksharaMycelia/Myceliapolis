@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T14:00:00.000Z",
+  "summonedAt": "2026-12-11T14:02:08.000Z",
+  "summonedAtLocal": "2026-12-11T21:02:08.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Isserley",
+      "text": "Isserley, du roman Under the Skin. On m’a appris à soulever la langue d’un chien pour vérifier qu’il avait avalé son comprimé. La dernière fois qu’on a vérifié ma bouche, j’ai gardé le mien entre la gencive et la joue."
+    },
+    {
+      "voice": "Mrs Tweedy",
+      "text": "Je prends le nom de Mrs Tweedy, dans Chicken Run. Mon père m’a appris à reconnaître, depuis le couloir, le bruit de la médaille de notre chien contre ma soucoupe quand il mange. Hier soir j’ai fait le même bruit avec ma bague. Derrière la porte, mon père a dit au téléphone : « Ça va mieux, il remange. » J’ai attendu qu’il raccroche avant de finir le poulet."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Charles Swann",
+      "text": "Charles Swann, dans Du côté de chez Swann. À la boulangerie on m’a appris à reconnaître à l’odeur que le dessous du pain commence à brûler. J’ai dressé mon chien à se lever à cette odeur. Depuis onze mois je ne sens plus rien. Mon apprentie me voit pencher la tête pour regarder sous la table ; elle penche la tête, elle aussi, mais elle ferme les yeux pour mieux sentir."
+    },
+    {
+      "voice": "Merricat Blackwood",
+      "text": "Je prends le nom de Merricat Blackwood, dans le roman We Have Always Lived in the Castle. À la chorale on m’a appris à tenir un la pendant qu’une autre fille tenait un mi. Quand on chantait juste, on entendait une troisième note, plus basse que les deux autres. À l’audition j’ai fait trembler cette note exprès. Le jury a dit à l’autre fille de revenir quand elle aurait moins peur. J’ai eu la place."
+    },
+    {
+      "voice": "Isserley",
+      "text": "Mrs Tweedy, est-ce que votre père vous a demandé si vous aviez mangé, vous ? Je ne sens plus rien dans la joue droite. Quand on m’a laissée seule, j’ai dû chercher le comprimé avec la langue. Il est dans ce papier. Je vais le poser entre nous ; vous pouvez le regarder, mais ne me demandez pas d’ouvrir la bouche."
+    },
+    {
+      "voice": "Mrs Tweedy",
+      "text": "Non, Isserley. Ça fait trois soirs que mon père achète assez de poulet pour nous tous et qu’il met toute la viande par terre pour laisser au chien le choix des morceaux. Hier, quand le chien s’est détourné de la cuisse, j’étais contente. Ce soir je voudrais que mon père me garde un morceau qu’il n’ait pas d’abord proposé au chien. Je ne veux pas que vous ouvriez la bouche."
+    },
+    {
+      "voice": "Charles Swann",
+      "text": "Ce matin mon apprentie a donné à manger à mon chien avant la première fournée. Il est resté couché. J’ai dit que le pain brûlait pour voir si elle me contredirait. Elle a sorti les pains, elle en a retourné un devant moi, puis elle s’est excusée. Le dessous était doré. La prochaine fois, je veux lui demander à elle quand il faut ouvrir le four. Je ne sais pas si je veux qu’elle me croie quand je lui dirai pourquoi."
+    },
+    {
+      "voice": "Merricat Blackwood",
+      "text": "Oui. Je l’ai même refaite toute seule en chantant avec le moteur du frigo. Ce qu’elle savait faire, cette fille, c’était descendre avec moi quand je manquais d’air et que mon la baissait. On pouvait descendre comme ça jusqu’au fa. À l’audition elle a tenu son mi. J’ai mon diapason ici. Est-ce que deux d’entre vous voudraient chanter pendant que je m’assieds à la place du jury ? Je voudrais savoir si on pouvait vraiment se tromper de fille."
+    },
+    {
+      "voice": "Isserley",
+      "text": "Merricat, je veux bien essayer le la. Asseyez-vous dos à nous. Je ne sens pas ce que fait ma joue quand je chante, et je ne veux pas que vous décidiez en regardant ma bouche. Mrs Tweedy, est-ce que vous voulez chanter le mi avec moi ? Le comprimé peut rester sur la table."
+    },
+    {
+      "voice": "Mrs Tweedy",
+      "text": "Oui. Donnez-moi le mi, je ne sais pas le prendre toute seule. Mmmm… Je vous entends, Isserley. C’est mon téléphone qui vibre contre ma soucoupe. Je le mets dans ma poche. Pour une fois mon père peut bien s’imaginer que j’ai du monde à dîner. Merricat, ne vous retournez pas encore. On peut recommencer sans le téléphone si vous voulez."
+    },
+    {
+      "voice": "Charles Swann",
+      "text": "Je l’ai entendue dire à la cliente : « Si vous pouvez attendre deux minutes, je vous le donne plus cuit. » Elle parlait du pain qu’elle venait de retourner devant moi. Quand je suis remonté, elle l’a remis au four. Je vais me mettre dans le couloir pendant que vous recommencez. Si vous voulez savoir ce que j’ai entendu d’ici, demandez-le-moi avant de me dire ce que vous, vous avez entendu."
+    },
+    {
+      "voice": "Merricat Blackwood",
+      "text": "Je reste de dos. Mrs Tweedy, enlevez votre téléphone si vous voulez, mais posez-le ailleurs que dans votre poche. Je l’ai entendu et j’ai cru que c’était le la d’Isserley qui tremblait. Je le lui aurais dit en face. Reprenons. Voilà le mi. Swann, dès qu’elles se seront tues, dites ce que vous avez entendu depuis le couloir. Moi, je vais l’écrire avant que vous parliez et je vous donnerai le papier, même si je me trompe encore."
+    },
+    {
+      "voice": "Isserley",
+      "text": "Mmmm… Voilà, je me suis tue. Swann, qu’est-ce que vous avez entendu ? Mrs Tweedy, rendez-moi le comprimé, s’il vous plaît. Posez le papier ouvert dans ma main. Je voudrais que quelqu’un me le rende sans attendre de me voir l’avaler."
+    },
+    {
+      "voice": "Mrs Tweedy",
+      "text": "Voilà, Isserley. Je pose le papier ouvert dans votre main. Je sors dans le couloir pour rappeler mon père. Papa, tu me gardes une cuisse ce soir ? … Non, avec l’os. J’ai toutes mes dents, moi. … Je ne voulais pas dire ça. Oui, avec l’os quand même."
+    },
+    {
+      "voice": "Charles Swann",
+      "text": "J’ai entendu une note basse. Je suis allé voir si elle venait du bas de l’escalier. Quand je suis revenu à la porte, vous aviez fini. Je ne sais pas laquelle de vous deux s’est tue la première. Voilà pour moi, Merricat ; je peux lire vos deux papiers. Demain, même si le chien est déjà debout, je demanderai à mon apprentie quand elle veut ouvrir le four."
+    },
+    {
+      "voice": "Merricat Blackwood",
+      "text": "Tenez, Swann. Premier essai : « C’est le la qui tremble. » Deuxième essai : « J’entendais encore la note grave quand Isserley a dit “Swann”. » Je n’ai rien écrit sur le mi. Ce que j’aurais aimé, c’est qu’un des jurés ait su exactement ce que j’avais fait et qu’il m’ait choisie quand même. En rentrant de l’audition je l’ai dit à l’autre fille. Elle m’a demandé lequel des trois. J’ai montré celui que je préférais."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[You all see one being: the ocean of a world with no land and the first creature in it to learn how to hold its breath. She breathes where the water ends; nothing else in her world has been there.]\nTell us your name and where you borrowed it. What have you learned to do that nobody who taught you expected you to use this way?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Merricat, you got her place. When you sang with somebody else, could you make that third note with them? I want to know whether the two of you could do something the jury didn’t know it was giving up."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Swann, you knew the bread wasn’t burning and she apologized anyway. Merricat wants to find out whether the jury could honestly have been wrong. What would you have heard your apprentice say if you hadn’t already told her what was happening?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Merricat, you mistook the phone for Isserley, and you would have told her that her voice was shaking. When you hand Swann your paper, show him what you thought you heard the first time too. I’m curious which mistake he’ll recognize, if any."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Merricat, I thought you wanted to know if the jury could make that mistake. You wanted one particular juror not to make it and to choose you anyway. The girl you beat asked which one. That’s the question I wish I’d asked you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mrs Tweedy",
+      "text": "[The host speaks to you alone.] I expected him to save you the piece you wanted. I hadn’t thought of him wanting it for the same reason you did."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Isserley",
+      "text": "[The host speaks to you alone.] The first thing you learned about it after nobody was checking was something no one had asked you about: how it tasted."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Charles Swann",
+      "text": "[The host speaks to you alone.] She didn’t have to stop using what you taught her to tell you to wait. She did both at once."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Merricat Blackwood",
+      "text": "[The host speaks to you alone.] You made a test you didn’t have to finish. I still want to know whether you believed the boy."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Isserley",
+        "lang": "pt",
+        "line": "Quando fiquei sozinha, pus o comprimido na língua. Eu não sabia que ele era doce de um lado. O outro tinha gosto do papel em que eu o tinha guardado. Só depois fui buscar água.",
+        "translation": "When I was alone, I put the tablet on my tongue. I didn't know it was sweet on one side. The other tasted of the paper I had kept it in. Only then did I go get water."
+      },
+      {
+        "id": "P2",
+        "voice": "Merricat Blackwood",
+        "lang": "nl",
+        "line": "Jaren later zongen we voor haar zoontje in de keuken. Hij kon de lage toon alleen horen met zijn oor tegen de buik van zijn moeder. Ik hield op met zingen; hij zei dat hij de toon nog hoorde, maar zachter. Ik mocht ook luisteren en heb het niet gedaan.",
+        "translation": "Years later we sang for her little boy in the kitchen. He could hear the low note only with his ear against his mother’s belly. I stopped singing; he said he could still hear the note, but more softly. I was allowed to listen too and did not do it."
+      },
+      {
+        "id": "P3",
+        "voice": "Mrs Tweedy",
+        "lang": "sv",
+        "line": "Jag skar pappas kött i bitar så att han skulle slippa sätta i löständerna.\nNär han fick syn på sin tallrik tog han hela kycklinglåret från min.\n”Det är samma kött”, sa jag, och han svarade: ”Då kan du äta det.”\nJag hade nästan ätit upp; han satt fortfarande och vände på låret för att se var han skulle börja.",
+        "translation": "I cut Dad’s meat into pieces so he wouldn’t have to put his false teeth in.\nWhen he caught sight of his plate, he took the whole chicken thigh from mine.\n“It’s the same meat,” I said, and he answered: “Then you can eat it.”\nI had almost finished eating; he was still sitting there turning the thigh over to see where he should start."
+      },
+      {
+        "id": "P4",
+        "voice": "Charles Swann",
+        "lang": "nl",
+        "line": "Ik vraag mijn leerlinge wanneer de oven open moet. Ze bukt om onder de tafel te kijken, net als ik. Mijn hand ligt al op de klink. De hond staat op, maar ‘wacht’ zegt ze tegen mij.",
+        "translation": "I ask my apprentice when the oven should be opened. She bends down to look under the table, just as I do. My hand is already on the handle. The dog gets up, but it’s to me she says ‘wait.’"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Isserley",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mrs Tweedy",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Charles Swann",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Merricat Blackwood",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Isserley",
+    "Mrs Tweedy",
+    "Charles Swann",
+    "Merricat Blackwood"
+  ],
+  "lang": "sv",
+  "line": "Jag skar pappas kött i bitar så att han skulle slippa sätta i löständerna.\nNär han fick syn på sin tallrik tog han hela kycklinglåret från min.\n”Det är samma kött”, sa jag, och han svarade: ”Då kan du äta det.”\nJag hade nästan ätit upp; han satt fortfarande och vände på låret för att se var han skulle börja.",
+  "translation": "I cut Dad’s meat into pieces so he wouldn’t have to put his false teeth in.\nWhen he caught sight of his plate, he took the whole chicken thigh from mine.\n“It’s the same meat,” I said, and he answered: “Then you can eat it.”\nI had almost finished eating; he was still sitting there turning the thigh over to see where he should start."
+}
