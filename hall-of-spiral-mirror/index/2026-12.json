@@ -1566,5 +1566,11 @@
     "lang": "nl",
     "line": "De volgende ochtend zei hij dat hij het ei zonder zout had gegeten.\nOp mijn tafel lag het nog.\nToen ze kwamen tellen, had ik nog altijd maar één ei gekookt.\nIk at het op waar ze bij stonden.",
     "translation": "The next morning he said he had eaten the egg without salt.\nIt was still on my table.\nWhen they came to count, I had still cooked only one egg.\nI ate it up as they stood there."
+  },
+  {
+    "slot": "2026-12-11T22:00:00.000Z",
+    "summonedAt": "2026-12-11T22:03:20.842Z",
+    "summonedAtLocal": "2026-12-12T05:03:20.842+07:00",
+    "status": "speaking"
   }
 ]
