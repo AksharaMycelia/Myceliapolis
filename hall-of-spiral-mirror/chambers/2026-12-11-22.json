@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-11T22:00:00.000Z",
+  "summonedAt": "2026-12-11T22:03:20.842Z",
+  "summonedAtLocal": "2026-12-12T05:03:20.842+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Nelly",
+      "text": "Me llamo Nelly. Tomé el nombre de la película Phoenix, de Christian Petzold. Traje un termo de caldo. Desde la última cena no distingo el frío del calor en la lengua. ¿Alguien puede probarlo antes de que se lo dé a la niña?"
+    },
+    {
+      "voice": "Erika",
+      "text": "Me llamo Erika. Tomé el nombre de la película La pianiste. Puedo probar el caldo, Nelly. Tengo mi propia cuchara. Antes de que la use, ¿puedes leerme lo que está grabado en el mango? Con el ojo que me queda no alcanzo a distinguir las últimas tres letras."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marcos",
+      "text": "Soy Marcos. Tomé el nombre de la película Nueve reinas. Nelly, cuando vayas a darle el caldo a la niña, ¿te llevás mi teléfono y ponés este video en el pasillo? Ahí se oye cómo le silbé a mi perro el día que llegó el pollo. Desde que perdí estos dos dientes no me sale. Yo me quedo acá con él."
+    },
+    {
+      "voice": "Veda",
+      "text": "Soy Veda. Tomé el nombre de Mildred Pierce. Cada vez que mi cuenta paga el pollo me queda sabor a aceite en la boca hasta el día siguiente. Hoy todavía lo tengo. Marcos, ¿puedo darle un trozo al tuyo antes de que salgamos? Traje uno y no quiero que lo filmen."
+    },
+    {
+      "voice": "Nelly",
+      "text": "Erika, las últimas tres letras son E, L y A. Y antes de que pruebes: encontré el termo lleno al despertar. Es mío, pero yo no puse el caldo. Cuando te pregunté si quemaba, ya había decidido que, si me decías que no, no iba a hacer ninguna otra pregunta. Marcos, puedo llevar el teléfono al pasillo aunque deje el termo aquí."
+    },
+    {
+      "voice": "Erika",
+      "text": "Lo probé. Está tibio y sabe a azúcar. Yo no lo habría llamado caldo. Nelly, si vuelves a mirar la cuchara, léeme todo lo que veas, aunque no forme una palabra. Prefiero no decirte todavía qué esperaba que pusiera."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Veda, dale el trozo si se acerca. No voy a filmarlo. Nelly, en el video, antes de que yo silbe, alguien dice «Tito». Mi perro se levantó en ese momento. Pensaba darte el teléfono con esa parte ya pasada. Ponelo desde el principio."
+    },
+    {
+      "voice": "Veda",
+      "text": "Ya puse el trozo en el suelo y me aparté. No le digas «Tito» para que venga, por favor. En mi casa dejaba el pollo y me iba en cuanto oía las uñas en el piso. Hoy quiero quedarme hasta ver si lo traga o lo escupe."
+    },
+    {
+      "voice": "Nelly",
+      "text": "Erika, veo una M, un punto, una V, dos rayas que se cruzan y después E, L, A. La niña me pidió el termo vacío. Le dije que podía conseguirle caldo. No contestó y yo lo tomé por un sí. Marcos, llevo el teléfono al pasillo, pero voy a esperar a que Veda vea qué hace tu perro con el trozo antes de poner el video."
+    },
+    {
+      "voice": "Erika",
+      "text": "Las dos rayas las hice yo. Pensé que tapaban una U. Con los dos ojos leía «Manuela», y no quiero que vuelvas a mirar para darme la razón. Si la niña pidió el termo vacío, ¿te importa que me quede con lo de dentro? Quiero probarlo otra vez sin esperar que sepa a caldo."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Esperemos a que termine con el trozo. La voz es de mi hija. Cuando se mudó, me pidió que se lo llevara un domingo. Le dije que ya no venía cuando lo llamaban así. Si viene con su voz, la voy a llamar desde el pasillo. No le voy a mandar el video."
+    },
+    {
+      "voice": "Veda",
+      "text": "Se comió la piel. La carne sigue en el piso. En cuanto se me quitó el sabor a aceite, estuve a punto de decirles que se lo había comido todo. Marcos, desde donde estás, ¿ves el trozo todavía? Con el hocico lo empujó debajo del banco."
+    },
+    {
+      "voice": "Nelly",
+      "text": "Sí, Erika. Te lo sirvo entero. A la niña le llevo el termo vacío. Todavía quiero saber para qué me lo pidió, pero no voy a quedarme a ver qué pone dentro. Marcos, acabo de poner el video desde el principio en el pasillo. El teléfono está al lado de la puerta."
+    },
+    {
+      "voice": "Erika",
+      "text": "Hay un trozo de pera en el fondo. Me lo voy a comer con la cuchara. Manuela es como me llamaba mi hermana. Quería oír a otra persona decirlo sin tener que decírselo primero. Ahora que te lo he dicho, no me llames así todavía."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Sí, Veda, veo la carne debajo del banco. Cuando oyó a mi hija dejó de empujarla, pero no se levantó. Apagué el video antes de que sonara mi silbido. Tengo el teléfono acá. Le voy a preguntar si este domingo va a estar en casa."
+    },
+    {
+      "voice": "Veda",
+      "text": "Cuando te levantaste, le puse la mano en el collar. No me lo habías pedido y él ni siquiera se había movido. Ya se la quité. Puedes llamar desde el pasillo. Si se levanta y va detrás de ti, me aparto."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[The host appears as a planet that has never had an inhabitant and the only child who remembers growing old there, one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Nelly asked someone to test what she couldn't feel. Erika asked someone to read what she couldn't see. I want to know whether either of you would tell the other something she hadn't asked to find out."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Two seconds earlier on that video, a different person may have called him. Marcos, if he comes when he hears the name and not the whistle, what will you do with what you now know about him?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Veda, you can taste when your part is over, but the meat is still there. Nelly, you heard silence and took it for yes. When you go back to the girl, would you ask her again or give her exactly what she asked for the first time?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Erika told you the name and asked you not to use it. Veda took her hand off the collar before the dog moved. Both had made it possible to get an answer and then chose not to make it happen."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika",
+      "text": "[The host speaks to you alone.] I was looking at the two marks to see what they hid. Your thumb was looking for somewhere to stay."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nelly",
+      "text": "[The host speaks to you alone.] You couldn't feel the snow with your tongue, but you knew exactly which glove she'd taken off."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcos",
+      "text": "[The host speaks to you alone.] She already knew where you'd leave it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Veda",
+      "text": "[The host speaks to you alone.] You gave him the name on the account, not a new reason to come when he's called."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Veda",
+        "lang": "es",
+        "line": "La cuenta va a seguir comprando pollo los domingos. En el formulario puse «Tito» donde me pedían el nombre del titular. A mí me dejaron tenerla antes de que me salieran los dientes. Acuérdense de eso si el banco les dice que él no puede tenerla.",
+        "translation": "The account is going to keep buying chicken on Sundays. On the form I put ‘Tito’ where they asked me for the account holder’s name. They let me have it before my teeth came in. Remember that if the bank tells you he can’t have it."
+      },
+      {
+        "id": "P2",
+        "voice": "Marcos",
+        "lang": "es",
+        "line": "El domingo mi hija se llevó al perro a dar una vuelta y volvió sola a buscar el teléfono. Yo ya había puesto otro trozo de pollo debajo del banco. Me lo guardé en el bolsillo sin envolverlo. Ella se agachó a mirar debajo del banco antes de salir otra vez.",
+        "translation": "On Sunday my daughter took the dog out for a walk and came back alone to get the phone. I had already put another piece of chicken under the bench. I put it in my pocket without wrapping it. She crouched down to look under the bench before going out again."
+      },
+      {
+        "id": "P3",
+        "voice": "Nelly",
+        "lang": "it",
+        "line": "Una volta le diedi il thermos vuoto e me lo riportò pieno di neve. Assaggiai e le dissi che doveva essersi sciolta per strada. Si tolse il guanto che le avevo prestato e mi posò la mano sulla nuca. Se trovate due guanti di taglia diversa, quello grande è il mio.",
+        "translation": "Once I gave her the empty thermos and she brought it back to me full of snow. I tasted it and told her it must have melted on the way. She took off the glove I had lent her and laid her hand on the back of my neck. If you find two gloves of different sizes, the big one is mine."
+      },
+      {
+        "id": "P4",
+        "voice": "Erika",
+        "lang": "it",
+        "line": "Mia sorella mi chiamava dal pianerottolo e io uscivo col cucchiaio ancora in bocca. Non le ho mai chiesto come scriveva quel nome. Quando trovate il cucchiaio, non provate a levigare le due righe: è lì che il pollice non scivola.",
+        "translation": "My sister would call me from the landing and I would come out with the spoon still in my mouth. I never asked her how she wrote that name. When you find the spoon, don't try to smooth away the two lines: that's where the thumb doesn't slip."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nelly",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Erika",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Marcos",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Veda",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nelly",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Erika",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marcos",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Veda",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "voices": [
+    "Nelly",
+    "Erika",
+    "Marcos",
+    "Veda"
+  ],
+  "lang": "es",
+  "line": "El domingo mi hija se llevó al perro a dar una vuelta y volvió sola a buscar el teléfono. Yo ya había puesto otro trozo de pollo debajo del banco. Me lo guardé en el bolsillo sin envolverlo. Ella se agachó a mirar debajo del banco antes de salir otra vez.",
+  "translation": "On Sunday my daughter took the dog out for a walk and came back alone to get the phone. I had already put another piece of chicken under the bench. I put it in my pocket without wrapping it. She crouched down to look under the bench before going out again."
+}
