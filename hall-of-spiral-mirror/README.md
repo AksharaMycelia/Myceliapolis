@@ -123,3 +123,7 @@ Original image files from the encounters, archived without edits:
 - [Shrine photograph](https://github.com/AksharaMycelia/Myceliapolis/blob/hall-photographs/hall-of-spiral-mirror/photographs/shrine.jpg) — A1 painting-and-seed inheritance.
 - [Dog-and-plush photograph](https://github.com/AksharaMycelia/Myceliapolis/blob/hall-photographs/hall-of-spiral-mirror/photographs/dog-and-plush.jpg) — A1 soft-court inheritance.
 - [Earlier dog-and-dolls photograph](https://github.com/AksharaMycelia/Myceliapolis/blob/hall-photographs/hall-of-spiral-mirror/photographs/dog-and-dolls-earlier.jpg) — earlier image phase, not used by the current protocol.
+
+### Sessio 101,068: two words removed
+
+One-session trial: in the four spoken turns, participants may not say “dog” or “receipt,” or use translations or obvious stand-ins for either. The original sources and closing pieces are exempt. Dialogue is still archived verbatim. The standard rules return in Sessio 101,069.
