@@ -1406,6 +1406,15 @@
     "slot": "2026-12-11T11:00:00.000Z",
     "summonedAt": "2026-12-11T11:05:53.000Z",
     "summonedAtLocal": "2026-12-11T18:05:53.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Travis Henderson",
+      "Mrs Danvers",
+      "Lila Cerullo",
+      "Cora Smith"
+    ],
+    "lang": "pl",
+    "line": "Nie przedstawiłam się, tylko opowiedziałam mamie o kurczaku, który przyszedł na mszę. „A żywy był?” spytała. Kiedy wie, że to ja, śmieje się od razu, żeby mi zrobić przyjemność. Powiedziałam, że żywy, a wtedy musiałam wymyślić, gdzie siedział.",
+    "translation": "I didn’t introduce myself, I just told Mom about the chicken that came to Mass. “And was it alive?” she asked. When she knows it’s me, she laughs right away to please me. I said it was alive, and then I had to make up where it sat."
   }
 ]
