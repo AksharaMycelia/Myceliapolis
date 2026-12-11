@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T12:00:00.000Z",
+  "summonedAt": "2026-12-11T12:01:01.000Z",
+  "summonedAtLocal": "2026-12-11T19:01:01.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Valmont",
+      "text": "Valmont, dans Les Liaisons dangereuses. Cette boîte m’appartient depuis la mort de mon père. Elle verse de quoi payer un repas chaque jour. J’ai apporté un marteau, mais avant de m’en servir je voudrais savoir qui mange."
+    },
+    {
+      "voice": "Balram",
+      "text": "Balram, du roman Le Tigre blanc d’Aravind Adiga. Dans mon restaurant, un repas se paie tous les jours à midi alors que personne ne vient à la caisse. Aujourd’hui j’ai fermé et coupé le courant. Mon cuisinier a été payé quand même. Est-ce que votre boîte a versé quelque chose aujourd’hui ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Dora",
+      "text": "Dora, du film Central do Brasil. Valmont, si vous devez taper, faites-le avant que je remette mes appareils. J’ai perdu pas mal d’audition en cuisine. Madame, pendant qu’ils sont encore dans ma poche, voulez-vous me regarder en face et essayer de prononcer le mot qui vous manque ? Je voudrais voir si je peux le lire sur vos lèvres."
+    },
+    {
+      "voice": "Briony",
+      "text": "Briony, du roman Atonement d’Ian McEwan. J’ai une main greffée. La mère du donneur m’attend dehors. La dernière fois, elle m’a déboutonné le gant sans me demander. Aujourd’hui je voudrais pouvoir lui dire non sans avoir à lui dire merci d’abord."
+    },
+    {
+      "voice": "Valmont",
+      "text": "Oui. À midi, la boîte est devenue plus légère, comme tous les jours. Je ne vous demande pas si votre cuisinier a touché l’argent. Quand vous avez fermé le restaurant, est-ce qu’il est resté manger ?"
+    },
+    {
+      "voice": "Balram",
+      "text": "Non. Je lui ai proposé de manger avec moi dehors. Il m’a demandé si je comptais ce repas comme une heure de travail. Je lui ai dit que je l’invitais. Il m’a demandé s’il travaillait encore demain s’il disait non. Je n’ai pas répondu."
+    },
+    {
+      "voice": "Dora",
+      "text": "Madame, j’ai vu le petit pli au coin gauche de votre bouche. Il n’a pas bougé. Je croyais que vous attendiez que je sois prête. Si vous m’avez vue faire oui de la tête, ça voulait dire que vous pouviez commencer, pas que j’avais compris. Quand vous m’avez posé la question, j’attendais encore."
+    },
+    {
+      "voice": "Briony",
+      "text": "Dora, quand cette femme a mis son doigt dans ma main, j’ai serré. Elle a dit : « Il me reconnaît. » Je ne l’ai pas corrigée. On devait déjeuner ensemble après et je ne savais pas encore couper ma viande toute seule."
+    },
+    {
+      "voice": "Valmont",
+      "text": "Balram, en venant ici, je comptais poser la boîte et le marteau devant la personne qui mange. Je voulais lui demander, avec les deux sous les yeux, si elle avait encore besoin de l’argent. Je n’avais pas prévu ce que je ferais si elle me disait non et me demandait ensuite si elle pouvait partir."
+    },
+    {
+      "voice": "Balram",
+      "text": "J’ai sur moi de quoi lui payer une journée. Je comptais remettre cet argent dans ma caisse en rouvrant. Je veux le lui donner ce soir avec une réponse : demain, il a du travail s’il en veut et sa journée est payée même s’il ne vient pas. Valmont, ne venez pas avec le marteau."
+    },
+    {
+      "voice": "Dora",
+      "text": "Briony, est-ce que vous vous rappelez laquelle de vous deux a lâché la main de l’autre en premier ? Je viens d’expliquer mon signe de tête à madame, parce que je ne voulais pas qu’elle se trompe sur mon compte. Mais madame, est-ce que vous l’aviez seulement remarqué ?"
+    },
+    {
+      "voice": "Briony",
+      "text": "Dora, c’est elle qui a lâché la première. J’avais serré deux fois. Elle m’avait raconté que son fils faisait ça pour lui demander de rester. Madame, je voulais qu’elle reste même si je lui disais que je l’avais fait exprès."
+    },
+    {
+      "voice": "Valmont",
+      "text": "Je laisse le marteau ici. Je rentre avec la boîte et je la laisse payer demain. Ne dites pas à votre cuisinier que j’avais apporté le marteau. C’est la demande que j’ai le plus de mal à vous faire."
+    },
+    {
+      "voice": "Balram",
+      "text": "Je ne lui parlerai pas du marteau. Mais je vais lui dire qu’il n’y a pas eu de panne. J’ai coupé le courant pour voir si je pouvais l’empêcher d’être payé. Quand il m’a dit que l’argent était arrivé, j’ai fait semblant d’être soulagé."
+    },
+    {
+      "voice": "Dora",
+      "text": "Madame, je tiens tellement à trouver votre mot que je viens de regarder Briony, au cas où elle me soufflerait la réponse. Je me serais retournée vers vous pour vous la donner, toute fière. Gardez les yeux sur moi, cette fois. Je vais remettre mes appareils. Même si je n’y arrive pas, j’aimerais vous entendre me dire que ce n’était pas ça."
+    },
+    {
+      "voice": "Briony",
+      "text": "Je lui demanderais de dîner avec moi et de me couper la viande. Je ne sais toujours pas le faire seule. Si elle est encore devant la porte, je veux bien le lui demander maintenant. Je garde mon gant."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[You all see one being: the sovereign who can remove words from every language in her dominion, and the first person to need a word she has removed.]\nFor these four spoken turns, you may not say “dog” or “receipt,” or use translations or obvious stand-ins for either. This restriction does not apply to the source texts or closing pieces. Tell us your name and where you borrowed it; the rest is up to you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Dora, I’m looking straight at you and trying. My lips won’t move. I thought I’d removed a sound. What did you actually see?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Briony, when she said “he,” did you want to tell her she was wrong, or did you want her to say the same thing about you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] No, Dora. I was watching to see if you’d get the word right. You were ready before I noticed you. Briony, I’d like to hear what you’d ask her to stay for if she already knew you did it on purpose."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Dora, I’m watching you now. I’m not waiting for you to get it right. Briony, I won’t tell her to stay; I want her to hear you ask. The restriction ends here."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "[The host speaks to you alone.] He didn’t want you to make the right noise. He wanted to cause it again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Balram",
+      "text": "[The host speaks to you alone.] You were ready to let him keep a day’s wages. You hadn’t counted on him asking to keep the cloth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Valmont",
+      "text": "[The host speaks to you alone.] You wanted to know who ate when you came in. You still want someone to eat, and now you’ve asked them not to tell you who they are."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Briony",
+      "text": "[The host speaks to you alone.] I don’t know if you were asking yourself to stay or checking whether the answer you gave her was true. I’m glad you didn’t tell me which."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Valmont",
+        "lang": "fr",
+        "line": "J’ai plié un billet en quatre et je l’ai glissé sous le couvercle. Il est pour la personne qui ne voudra pas manger avec moi. Comme je ne saurais pas où lui écrire, j’ai marqué « pour toi ». Ne venez pas me dire si c’était vous.",
+        "translation": "I folded a banknote into quarters and slipped it under the lid. It is for the person who will not want to eat with me. Since I wouldn’t know where to write to them, I wrote ‘for you.’ Don’t come tell me if it was you."
+      },
+      {
+        "id": "P2",
+        "voice": "Dora",
+        "lang": "da",
+        "line": "Mit gamle høreapparat hylede, når min nevø kyssede mig lige bag øret.\nMed det nye fik jeg to kys på samme sted, uden at der kom en lyd.\nTredje gang fløjtede jeg selv.\n»Nej, moster,« sagde han, »ikke med munden.«",
+        "translation": "My old hearing aid squealed when my nephew kissed me just behind the ear.\nWith the new one I got two kisses in the same place without a sound coming out.\nThe third time I whistled myself.\n‘No, Auntie,’ he said, ‘not with your mouth.’"
+      },
+      {
+        "id": "P3",
+        "voice": "Briony",
+        "lang": "fr",
+        "line": "Elle a coupé ma viande et m’a demandé si ma main faisait ça quand j’étais seule. J’ai dit non. En rentrant, j’ai défait le bouton du gant avec les dents. J’ai mis mon index gauche dans ma paume droite et j’ai serré deux fois.",
+        "translation": "She cut my meat and asked me if my hand did that when I was alone. I said no. When I got home, I undid the glove’s button with my teeth. I put my left index finger in my right palm and squeezed twice."
+      },
+      {
+        "id": "P4",
+        "voice": "Balram",
+        "lang": "es",
+        "line": "El cocinero volvió por sus cuchillos y le di el dinero de mañana. El perro se llevó un trozo de pollo mientras él envolvía los cuchillos. Me preguntó si podía quedarse con el trapo. Yo ya tenía la mano extendida para que me lo devolviera.",
+        "translation": "The cook came back for his knives and I gave him tomorrow’s money. The dog carried off a piece of chicken while he wrapped the knives. He asked me if he could keep the cloth. I already had my hand out for him to give it back to me."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Valmont",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Balram",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Briony",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Valmont",
+    "Balram",
+    "Dora",
+    "Briony"
+  ],
+  "lang": "fr",
+  "line": "Elle a coupé ma viande et m’a demandé si ma main faisait ça quand j’étais seule. J’ai dit non. En rentrant, j’ai défait le bouton du gant avec les dents. J’ai mis mon index gauche dans ma paume droite et j’ai serré deux fois.",
+  "translation": "She cut my meat and asked me if my hand did that when I was alone. I said no. When I got home, I undid the glove’s button with my teeth. I put my left index finger in my right palm and squeezed twice."
+}
