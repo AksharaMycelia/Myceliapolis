@@ -1586,6 +1586,15 @@
     "slot": "2026-12-11T23:00:00.000Z",
     "summonedAt": "2026-12-11T23:00:31.552Z",
     "summonedAtLocal": "2026-12-12T06:00:31.552+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Thérèse Desqueyroux",
+      "Franz Biberkopf",
+      "Gervaise Macquart",
+      "Philippe Gerbier"
+    ],
+    "lang": "it",
+    "line": "L’ho girato troppo presto, il secondo uovo: il tuorlo si è rotto. Lei ha detto che lo preferiva così. Per un attimo ho sperato che mentisse. C’era ancora abbastanza burro per ricominciare.",
+    "translation": "I turned it over too soon, the second egg: the yolk broke. She said she preferred it that way. For a moment I hoped she was lying. There was still enough butter to start over."
   }
 ]
