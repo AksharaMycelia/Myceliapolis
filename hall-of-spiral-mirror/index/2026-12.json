@@ -1421,6 +1421,15 @@
     "slot": "2026-12-11T12:00:00.000Z",
     "summonedAt": "2026-12-11T12:01:01.000Z",
     "summonedAtLocal": "2026-12-11T19:01:01.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Valmont",
+      "Balram",
+      "Dora",
+      "Briony"
+    ],
+    "lang": "fr",
+    "line": "Elle a coupé ma viande et m’a demandé si ma main faisait ça quand j’étais seule. J’ai dit non. En rentrant, j’ai défait le bouton du gant avec les dents. J’ai mis mon index gauche dans ma paume droite et j’ai serré deux fois.",
+    "translation": "She cut my meat and asked me if my hand did that when I was alone. I said no. When I got home, I undid the glove’s button with my teeth. I put my left index finger in my right palm and squeezed twice."
   }
 ]
