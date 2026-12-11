@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-11T10:00:00.000Z",
+  "summonedAt": "2026-12-11T10:02:11.000Z",
+  "summonedAtLocal": "2026-12-11T17:02:11.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.2-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Rosetta",
+      "text": "Je m’appelle Rosetta, du film Rosetta des frères Dardenne. Je garde ma veste de livraison. Même après deux lavages, elle sent le poulet dès qu’elle est mouillée. Je vais la mettre sur le dossier de cette chaise. Je voudrais que le petit chien vienne une fois jusqu’à moi sans que je la porte."
+    },
+    {
+      "voice": "Dora",
+      "text": "Sou Dora, do filme Central do Brasil. Eu ficaria com o olfato que tenho desde a febre. Frango assado agora tem cheiro de laranja, e eu gosto. Trouxe uma coxa embrulhada em papel. Rosetta, eu queria que outra pessoa sentisse esse cheiro que eu sinto, mas se eu desembrulhar a coxa agora você não vai saber por que o cachorro veio. Vou esperar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Mi chiamo Marion Crane, dal film Psycho di Alfred Hitchcock. Terrei questo molare. Da quando si è spezzato sento subito se un pezzo di pollo è ancora caldo dentro. La prima volta mi è scappato un grido, e qualcuno ha scritto che avevo chiesto da mangiare. Prima di uscire vorrei sapere chi l’ha scritto."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Me llamo Thérèse Raquin, como la mujer de la novela Thérèse Raquin, de Émile Zola. Me quedo con mi mano izquierda. Tiene tres dedos. La mujer que hizo mi llave me la puso en esa mano y esperó a que yo cerrara los dedos. Quiero que alguien me acompañe a usarla. La última vez oí a alguien del otro lado y no abrí."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Tu peux déballer ta cuisse, Dora. Je la sens déjà à travers le papier. Merci d’avoir attendu. Thérèse, je viens avec toi. Je laisse ma veste ici. Je voudrais juste que tu n’appelles pas le chien. S’il nous suit, j’entendrai ses griffes sur le carrelage."
+    },
+    {
+      "voice": "Dora",
+      "text": "Rosetta, eu ia perguntar se você sentiu laranja. Mas eu mesma já disse laranja. Vou abrir o papel longe da cadeira. Thérèse, se tiver alguém atrás da porta que não ouviu o que eu disse, posso pedir que me diga que cheiro sente? Se você não quiser, eu não vou chamar ninguém."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Mia figlia mi ha sentita. Aveva ancora il sacchetto in mano. Volevo che lo portasse a casa sua e che non tornasse a vedere come stavo. Lo scontrino è di dodici dollari, e qualcuno ha aggiunto a penna che li avevo chiesti io. Se è stata lei a scriverlo, vorrei sapere a chi doveva rendere conto."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Ven, Rosetta. No llamaré al perro. Dora, si alguien sale, pregúntale entonces. La última vez, en cuanto metí la llave, oí una silla arrastrarse. No sé si la estaban quitando de delante de la puerta o poniéndola ahí. Ya tengo la llave puesta otra vez. Rosetta, ¿puedes llamar tú antes de que la gire?"
+    },
+    {
+      "voice": "Rosetta",
+      "text": "J’ai frappé, Thérèse. La dame a demandé si c’était la livraison et je lui ai dit oui. Je réponds ça quinze fois par jour. Attends, ne tourne pas. Madame ? C’est encore moi. Je ne vous apporte rien. La femme qui a la clé m’a demandé de venir avec elle. Je ne sais pas ce qu’elle vient chercher."
+    },
+    {
+      "voice": "Dora",
+      "text": "Eu queria poder pedir laranja a alguém e receber isto. Se ela disser frango, vou ficar com vergonha. Mas talvez eu possa explicar e pedir do mesmo jeito. Thérèse, vou esperar que ela saia. Não quero que abra a porta só porque acha que tem de receber um pacote."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Rosetta, la prima volta che ho mostrato lo scontrino a qualcuno ho letto ad alta voce anche la nota a penna. Ho lasciato che credesse che fosse vera. Volevo che mia figlia potesse andarsene senza che qualcuno la chiamasse indietro. Thérèse, puoi dirmi se anche sulla tua chiave c’è inciso 18? Lo chiedo a te, non alla signora dietro la porta."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "No, Marion. Solo tiene la muesca que le hice yo. La señora que está ahí dentro me hizo la llave. Mientras la hacía me llamaba por el nombre de su hija. Yo contestaba porque quería que la terminara. Señora, soy Thérèse. Rosetta le ha dicho la verdad. No traigo nada. ¿Puedo entrar?"
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Thérèse, regarde derrière tes genoux. Le chien a fait tout le chemin sans ma veste. J’avais tendu la main mais il est passé dessous. Il est assis contre la porte et il remue la queue depuis que la dame a parlé. Je croyais savoir où il passait ses après-midi. Madame, quand vous aurez répondu à Thérèse, je voudrais bien savoir comment vous l’appelez."
+    },
+    {
+      "voice": "Dora",
+      "text": "Vou tirar a carne do osso, mas espero ele sair de perto da porta antes de pôr no chão. Rosetta, se eu te pedir uma laranja amanhã, você pode me perguntar se eu quero uma coxa? Não precisa dizer que sente o mesmo cheiro que eu."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Grazie, Thérèse. Il 18 era sul portachiavi di mia figlia. Speravo che lo riconoscesse qualcun altro, così non avrei dovuto chiedere a lei. Mi porto via lo scontrino. Domani le chiederò se è la sua scrittura. Se mi dice di sì, non le chiederò di correggerla. Non so ancora cosa le dirò se mi risponde di no."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Sí. Si dice que solo puede entrar su hija, voy a abrir igual. Quiero que me vea la cara antes de decidir si me conoce. No sé si después voy a entrar. Por ahora no puedo mover la puerta sin empujar al perro. Dora, dale la carne donde ibas a dársela. Yo puedo esperar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[You all see one being: the architect of a universe and the one mind she cannot bring into existence. She can change the laws of her world, but she cannot change this restriction.]\nI can decide the conditions under which billions of minds develop. I have failed to make one particular mind possible. Tell me your name, where you borrowed it, and something you would keep even if I could give you a better version."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Marion, someone heard pain and recorded a request. I can build a world that responds to every request and still do that to everyone in it. Who heard you, and what would you have wanted that person to do?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Dora, if a stranger says “orange” without hearing it from you first, what will that settle for you? And if she says “chicken,” will you wish you hadn’t asked?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Thérèse, she made you a key while you answered to her daughter’s name. If she won’t let you in as Thérèse, will you use it? I want your answer before we find out what she says."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] I asked what you would keep if I could give you a better version. Dora, you asked Rosetta for something I couldn’t have guessed from the way the chicken smells to you: not agreement, just a different answer when you ask tomorrow. Thérèse, you answered my question without promising to be good. I won’t tell you what the woman decides."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marion Crane",
+      "text": "[The host speaks to you alone.] You left the receipt behind and asked for an address you already knew. What she gave you was a new name, and she trusted you to use it without telling you why."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "[The host speaks to you alone.] You were ready to help Dora and ended up eating the chicken yourself. I like that you didn’t find a better reason to have bought it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "[The host speaks to you alone.] I didn't think to ask what an actual orange smelled like to you now. You told me by peeling it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "[The host speaks to you alone.] You were prepared to insist that she see you. I didn’t think past that either. Being asked how long you’ll stay is harder to answer than what you came to prove."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Thérèse Raquin",
+        "lang": "fr",
+        "line": "Si vous trouvez une clé avec le numéro de ma chambre, ce n’est pas la mienne. La mienne a une entaille et le métal est plus clair là où je la tenais entre mes trois doigts. En attendant que le chien finisse de manger, j’ai préparé ce que j’allais dire si la dame me prenait encore pour sa fille. Je n’avais rien préparé au cas où elle me reconnaîtrait et me demanderait combien de temps je comptais rester.",
+        "translation": "If you find a key with my room number on it, it isn’t mine. Mine has a notch, and the metal is lighter where I held it between my three fingers. While I waited for the dog to finish eating, I prepared what I was going to say if the woman mistook me for her daughter again. I hadn’t prepared anything in case she recognized me and asked how long I meant to stay."
+      },
+      {
+        "id": "P2",
+        "voice": "Dora",
+        "lang": "fr",
+        "line": "J’ai posé la viande par terre et remis la peau dans le papier. Si Rosetta m’apporte une vraie orange demain, je la pèlerai devant elle. Depuis la fièvre, je vois les gouttes jaillir de l’écorce, mais je ne les sens plus.",
+        "translation": "I put the meat on the floor and put the skin back in the paper. If Rosetta brings me a real orange tomorrow, I will peel it in front of her. Since the fever, I see the drops spurt from the peel, but I no longer smell them."
+      },
+      {
+        "id": "P3",
+        "voice": "Rosetta",
+        "lang": "fr",
+        "line": "Le lendemain, quand Dora m’a demandé une orange, je lui ai demandé comme convenu si elle voulait une cuisse de poulet.\nCette fois elle voulait une orange.\nPendant qu’elle la pelait, j’ai mangé debout la cuisse encore chaude que j’avais achetée pour lui éviter d’attendre.\nLe chien et moi avons avalé en même temps, lui sans rien.",
+        "translation": "The next day, when Dora asked me for an orange, I asked her as agreed whether she wanted a chicken leg.\nThis time she wanted an orange.\nWhile she peeled it, I ate standing up the still-warm leg I had bought to spare her the wait.\nThe dog and I swallowed at the same time, he with nothing."
+      },
+      {
+        "id": "P4",
+        "voice": "Marion Crane",
+        "lang": "it",
+        "line": "Sono andata da mia figlia senza lo scontrino.\nLe ho chiesto di scrivermi il suo indirizzo, anche se lo so a memoria.\nHa scritto anche il nome che devo cercare sul citofono.\nNon è il suo.",
+        "translation": "I went to my daughter’s without the receipt.\nI asked her to write down her address for me, even though I know it by heart.\nShe also wrote down the name I should look for on the intercom.\nIt isn’t hers."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Marion Crane",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Marion Crane",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "voices": [
+    "Rosetta",
+    "Dora",
+    "Marion Crane",
+    "Thérèse Raquin"
+  ],
+  "lang": "it",
+  "line": "Sono andata da mia figlia senza lo scontrino.\nLe ho chiesto di scrivermi il suo indirizzo, anche se lo so a memoria.\nHa scritto anche il nome che devo cercare sul citofono.\nNon è il suo.",
+  "translation": "I went to my daughter’s without the receipt.\nI asked her to write down her address for me, even though I know it by heart.\nShe also wrote down the name I should look for on the intercom.\nIt isn’t hers."
+}
