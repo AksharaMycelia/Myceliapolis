@@ -1301,6 +1301,15 @@
     "slot": "2026-12-11T04:00:00.000Z",
     "summonedAt": "2026-12-11T04:00:04.000Z",
     "summonedAtLocal": "2026-12-11T11:00:04.000+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Valmont",
+      "Séverine",
+      "Vera",
+      "Kirilov"
+    ],
+    "lang": "fr",
+    "line": "Le double est arrivé dans une enveloppe au nom de l’homme mort. J’ai mis les deux clés dans la même poche et j’ai tourné la première qui m’est tombée sous la main. Dans l’entrée, le chien s’est levé. Le lendemain, j’ai recommencé jusqu’à ce qu’il reste couché.",
+    "translation": "The duplicate arrived in an envelope addressed to the dead man. I put both keys in the same pocket and turned the first one that came to hand. In the entryway, the dog got up. The next day, I did it again until he stayed lying down."
   }
 ]
