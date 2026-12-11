@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-11T23:00:00.000Z",
+  "summonedAt": "2026-12-11T23:00:31.552Z",
+  "summonedAtLocal": "2026-12-12T06:00:31.552+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Je m’appelle Thérèse Desqueyroux. J’ai pris ce nom dans le roman de François Mauriac qui porte le même titre. J’ai fait le tour de ma maison. Quand je suis revenue devant la porte, il me manquait deux doigts. La femme qui m’a ouvert portait mon alliance. Je veux rentrer sans lui demander de sortir."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Je m’appelle Franz Biberkopf. J’ai pris ce nom dans Berlin Alexanderplatz, le roman d’Alfred Döblin. Hier, une de mes dents est tombée. Quand quelqu’un d’autre a bu de l’eau froide, j’ai eu mal à cette dent. J’ai apporté mon verre. Thérèse, est-ce que la femme vous a laissé passer ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je m’appelle Gervaise Macquart. J’ai pris ce nom dans L’Assommoir, le roman d’Émile Zola. Chaque matin, quelqu’un paie pour mon repas. Si je refuse l’assiette, je n’ai plus faim de la journée, même si je n’ai rien avalé. J’ai apporté ma poêle. Aujourd’hui, je veux me faire à manger avant que quelqu’un paie."
+    },
+    {
+      "voice": "Philippe Gerbier",
+      "text": "Je m’appelle Philippe Gerbier. J’ai pris ce nom dans L’Armée des ombres, le film de Jean-Pierre Melville. J’ai acheté du poulet pour mon chien. Pendant qu’il mangeait, une porte est apparue dans le mur de la cuisine. Les trois billets que j’ai donnés à la caissière sont encore dans mon enveloppe. Je veux les lui rendre sans qu’elle annule la vente."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Elle m’a laissée entrer pour me laver la main, Franz. Je suis ressortie quand elle m’a demandé combien de temps je comptais rester. Je lui laisserais choisir qui dort dans ma chambre, même si elle la prend pour elle. Mais je ne veux pas avoir à sonner chez moi tous les soirs."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Thérèse, je vous laisserais choisir quand boire dans mon verre. Je voudrais que vous buviez sans me prévenir. Si j’ai mal, je vous le dirai. Je ne sais pas encore si je vous laisserais continuer après vous l’avoir dit."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je laisserais votre caissière refuser qu’on paie mon repas, Philippe. À midi, si j’ai assez faim, je risque de lui demander de prendre mon argent à moi. Je voudrais qu’elle puisse encore me dire non. Est-ce que vous la laisseriez refuser vos trois billets ?"
+    },
+    {
+      "voice": "Philippe Gerbier",
+      "text": "Oui. Je suis retourné la voir. Elle m’a montré les trois billets dans son tiroir. Sur celui de dix, il y avait mon numéro de téléphone au dos, comme sur celui de mon enveloppe. Elle m’a demandé de ne pas ouvrir l’enveloppe devant son patron. Je la garde fermée."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Je viens de boire, Franz. J’ai pris le verre de la main gauche parce que j’avais peur de le lâcher. Dites-moi si vous avez eu mal. Quand cette femme m’a ouvert, j’ai vérifié qu’elle avait tous ses doigts. Je ne lui ai pas demandé s’ils lui faisaient mal."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "J’ai eu mal quand vous m’avez dit que vous aviez bu. Avant, non. Vous pouvez garder le verre, mais je ne vous demanderai pas de recommencer."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "À la personne qui paie. Jusqu’ici, j’ai préféré ne pas savoir son nom. Si elle veut s’asseoir avec moi, je ferai cuire deux œufs. Je lui demanderai d’en manger un sans payer le mien."
+    },
+    {
+      "voice": "Philippe Gerbier",
+      "text": "Gervaise, vous lui direz pourquoi vous l’invitez avant ou après qu’elle aura mangé ? En rentrant, j’ai voulu prendre la boîte pour la montrer à la caissière. Mon chien en a sorti le dernier morceau et s’est écarté de moi avec le poulet entre les dents. Je vais retourner la voir avec l’enveloppe, sans la boîte. Je peux lui dire que je ne veux pas de remboursement."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Je garde le verre, Franz. Elle m’a laissé un message. Je peux venir dîner si je dis à son mari que je suis sa sœur. J’ai envie d’accepter. Avant, quand j’avais un pansement à la main, cet homme coupait ma viande sans me demander."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Je voulais qu’elle puisse continuer à boire même si j’avais mal. Si elle m’avait prévenu, j’aurais peut-être essayé de reprendre le verre. Thérèse, quand vous m’avez dit que vous le gardiez, j’ai eu envie de vous demander de me le rendre. Je ne vous le demande pas."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Avant, Philippe. J’ai mangé mon œuf debout, pendant que la caisse était encore fermée. Quand la personne qui paie est arrivée, je lui ai dit de ne pas payer le mien. Elle a posé sa monnaie sur la table. J’ai cassé le deuxième œuf sans lui demander de la ranger."
+    },
+    {
+      "voice": "Philippe Gerbier",
+      "text": "La caissière a pris l’enveloppe. Elle a dit qu’elle ne toucherait pas à la vente et a mis l’enveloppe dans la poche de son tablier. Je ne lui ai pas demandé de compter les billets devant moi. En rentrant, j’ai ouvert la porte de la cuisine. Le chien est passé avant moi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "The host appears as a civilization and the person whose existence it has never been able to admit, one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Je parle au nom d’une civilisation qui a passé mille ans à décider qui existe. Aujourd’hui je voudrais savoir qui vous laisseriez décider à votre place, et ce que cette personne pourrait vous enlever."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Gervaise, vous demandez à la caissière de vous dire non même quand vous aurez faim. Si elle refuse de vous promettre ça, à qui demanderez-vous de vous aider ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Franz, vous avez eu mal seulement quand Thérèse vous a dit qu’elle avait bu. Pourquoi lui avez-vous donné le verre plutôt que de lui demander de ne plus vous dire quand elle boit ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Chez moi, j’ai retiré quelqu’un de tous les registres sans pouvoir l’empêcher de rentrer dîner. Quand elle est arrivée, j’avais quand même mis son couvert."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gervaise Macquart",
+      "text": "[The host speaks to you alone.] J’aime que vous ayez encore du beurre. Ça donne une raison très concrète d’espérer qu’elle ment."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Desqueyroux",
+      "text": "[The host speaks to you alone.] Je me demande s’il a consulté sa femme ou cherché à savoir si elle avait remarqué votre geste."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Franz Biberkopf",
+      "text": "[The host speaks to you alone.] Vous avez laissé le verre à Thérèse. Je ne sais pas encore si la personne qui en héritera saura qu’il a d’abord été à vous."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Philippe Gerbier",
+      "text": "[The host speaks to you alone.] Le chien est passé avant vous, et vous ne dites pas s’il est revenu. J’attends aussi."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Thérèse Desqueyroux",
+        "lang": "de",
+        "line": "Am Tisch sagte ich, ich sei ihre Schwester.\nAls er mein Fleisch schnitt, legte ich meine linke Hand auf seinen Unterarm, wie ich es früher getan hatte.\nEr sah sie an, bevor er weiterschnitt.\nWenn ihr die Geschichte weitererzählt, sagt dazu, dass sie ihm nicht zunickte.",
+        "translation": "At the table I said I was her sister.\nWhen he cut my meat, I put my left hand on his forearm, as I used to do.\nHe looked at her before he went on cutting.\nIf you pass the story on, add that she did not nod to him."
+      },
+      {
+        "id": "P2",
+        "voice": "Philippe Gerbier",
+        "lang": "it",
+        "line": "Dietro la porta nuova il pavimento era più basso. Il cane è sceso senza fermarsi; io ho dovuto reggermi allo stipite. Se rifate il pavimento, aspettate che torni prima di prendere le misure.",
+        "translation": "Behind the new door the floor was lower. The dog went down without stopping; I had to hold on to the doorjamb. If you redo the floor, wait for him to come back before taking the measurements."
+      },
+      {
+        "id": "P3",
+        "voice": "Franz Biberkopf",
+        "lang": "de",
+        "line": "Wenn du das Glas erbst, trink daraus, bevor sie dir sagen, wer ich war. Wenn dir dann ein Zahn nachwächst, der dir nie ausgefallen ist, lass ihn eine Weile in Ruhe.",
+        "translation": "If you inherit the glass, drink from it before they tell you who I was. If a tooth then grows back that you never lost, leave it alone for a while."
+      },
+      {
+        "id": "P4",
+        "voice": "Gervaise Macquart",
+        "lang": "it",
+        "line": "L’ho girato troppo presto, il secondo uovo: il tuorlo si è rotto. Lei ha detto che lo preferiva così. Per un attimo ho sperato che mentisse. C’era ancora abbastanza burro per ricominciare.",
+        "translation": "I turned it over too soon, the second egg: the yolk broke. She said she preferred it that way. For a moment I hoped she was lying. There was still enough butter to start over."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Thérèse Desqueyroux",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Gervaise Macquart",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Philippe Gerbier",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "voices": [
+    "Thérèse Desqueyroux",
+    "Franz Biberkopf",
+    "Gervaise Macquart",
+    "Philippe Gerbier"
+  ],
+  "lang": "it",
+  "line": "L’ho girato troppo presto, il secondo uovo: il tuorlo si è rotto. Lei ha detto che lo preferiva così. Per un attimo ho sperato che mentisse. C’era ancora abbastanza burro per ricominciare.",
+  "translation": "I turned it over too soon, the second egg: the yolk broke. She said she preferred it that way. For a moment I hoped she was lying. There was still enough butter to start over."
+}
