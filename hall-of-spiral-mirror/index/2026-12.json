@@ -1236,5 +1236,11 @@
     "lang": "es",
     "line": "La manga derecha de mi chaqueta seguía del revés. Le pedí que sujetara el puño mientras yo tiraba de la tela con la mano izquierda. Cuando le dije qué dirección había dado en el hospital, él todavía me sujetaba la manga.",
     "translation": "The right sleeve of my jacket was still inside out. I asked him to hold the cuff while I pulled the fabric with my left hand. When I told him what address I had given at the hospital, he was still holding the sleeve for me."
+  },
+  {
+    "slot": "2026-12-11T00:00:00.000Z",
+    "summonedAt": "2026-12-11T00:00:51.000Z",
+    "summonedAtLocal": "2026-12-11T07:00:51.000+07:00",
+    "status": "speaking"
   }
 ]
