@@ -1775,9 +1775,18 @@
     "slot": "2026-12-12T11:00:00.000Z",
     "summonedAt": "2026-12-12T11:03:35.117Z",
     "summonedAtLocal": "2026-12-12T18:03:35.117+07:00",
-    "status": "speaking",
+    "status": "complete",
     "configuration": "B2",
     "requestedModel": "gpt-6.3-astra",
-    "actualModel": null
+    "actualModel": null,
+    "voices": [
+      "Justine",
+      "Bruno",
+      "Mildred",
+      "Nana"
+    ],
+    "lang": "it",
+    "line": "Bruno, non ti sei mosso. Figli di mia figlia, quando mi laverete per l’ultima volta, chiamate la donna che nuota. Fatevi dire da lei da quale strada viene ciascuno dei sassolini che mi toglierete dalla pelle della pancia. Se ce n’è uno che non riconosce, datele quello.",
+    "translation": "Bruno, you didn’t move. Children of my daughter, when you wash me for the last time, call the woman who swims. Have her tell you which street each of the little stones you will take out of the skin of my belly comes from. If there is one she doesn’t recognize, give her that one."
   }
 ]
