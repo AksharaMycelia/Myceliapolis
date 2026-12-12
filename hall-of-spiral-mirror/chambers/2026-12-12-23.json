@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-12T23:00:00.000Z",
+  "summonedAt": "2026-12-12T23:04:31.197Z",
+  "summonedAtLocal": "2026-12-13T06:04:31.197+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Becky Sharp",
+      "text": "I’m Becky Sharp, from Vanity Fair. On Monday I tried for a paid place in the opera chorus. They told me to come back alone. I’d gone alone. I can sing two parts at once and lately the contralto goes on for a good six seconds after I’ve shut my mouth. Here’s my tuning fork. Would somebody give me an A and then, the instant you see my lips close, ask her if she wants the job? I’d like to go back on Friday and apply for two places."
+    },
+    {
+      "voice": "Roxie Hart",
+      "text": "I’m Roxie Hart, from Chicago. I’ll do it, Becky. On Tuesday I sang the part of a fungus in an opera. You stand quite still at the end and sing ‘I’m here.’ They paid me twelve dollars. On Wednesday there was a note for me at the stage door in my own handwriting. ‘How much of that do I get?’ I’ve got the whole twelve in my shoe. I’d like to settle up tonight. Now listen, you’ll hear the A much better if I put the end of the fork against the table. There. Sing.\n\nDo you want the job?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "I’m Addie Loggins, from Paper Moon. Roxie, would you lift your heel a little? That’s a piece of liver. I’m trying to slide it under the table to my dog. I died in April and there’s a man gets twelve dollars out of my estate every time he feeds him. I’ve just been through my account book. He’s been getting paid for every piece I slip him. I want to get paid for this one myself. I haven’t been able to buy a thing since April."
+    },
+    {
+      "voice": "Fred C. Dobbs",
+      "text": "I’m Fred C. Dobbs, from The Treasure of the Sierra Madre. Addie, I think I’m your man. Several times a day since April I’ve felt a little dog take something very carefully from between these two fingers of my right hand. That’s when I put in for the money. I’ve got some warm chicken in my handkerchief. Would you stay down there and watch his mouth? I’m going to offer it to him with my left. I’d like to earn twelve dollars for once."
+    },
+    {
+      "voice": "Roxie Hart",
+      "text": "Go ahead, Addie, I’ve got my foot up. Yes, I think I can. When Becky shut her mouth I felt somebody push my upper teeth forward with the tip of a tongue. My own tongue was still down behind my bottom teeth from saying ‘job.’ I can take the uppers out. Here, I’ll hold the fork against the pink part. Becky, try it again, will you? I’d like you all to watch how far these teeth get from me before she quits singing. On Tuesday I left them in my dressing room and the conductor came all the way up after the show to tell me he’d heard every word."
+    },
+    {
+      "voice": "Fred C. Dobbs",
+      "text": "Roxie, I can still hear her over here by the salt. Addie, he’s gone right past the chicken. Look at the fuss he’s making over my empty hand. I told you one thing wrong. I don’t put in for the money till he comes back and licks each finger clean. Sometimes at work I have to sit there with my hand out for half an hour. There’s twelve in my breast pocket for your liver. Would you take it out yourself? I don’t want to move."
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "There. That’s as high as I go. I’m stopping now.\n\nI heard ‘Yes, I told him so on Monday.’ Did anybody get what she said after that? I could hear the little clicks of the fork against the teeth all through it. Oh, wait a minute. On Monday the man got up from the piano and came round and spoke very distinctly into my open mouth. It was me he wanted out of the room. Roxie, give me back my fork. I’d like to give her the A for once. Let’s find out how long she gets before I come in."
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "Fred, turn your right hand over. See the liver? He’s been trying to put it in your hand. I used to be in bed till noon and I taught him to bring me things off other people’s breakfast plates. I’ve got the twelve out. Now I’d like to buy that chicken off you. Put it on a plate and tell him very firmly he can’t have it. I want to see where he takes it. I’m awful hungry, Fred."
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "There’s her A. I’ll put the fork in my pocket so you’ll know when it’s her.\n\nOh, listen. She’s starting with the six seconds I generally hear at the end. That’s my entrance coming up. I’m going to miss it on purpose.\n\nShe’s gone back two bars.\n\nNow she’s doing my part down an octave, very slowly. I know it, thank you. I know it perfectly well. Roxie, will you come in this time instead of me? It’s ‘I’m here,’ only you have to get the ‘I’m’ in before she finishes. I want to hear what she does if it’s somebody else."
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "Roxie, I’ll give you a dollar to sing it with your back turned. Fred, that leaves eleven for the chicken. He won’t steal a thing if anybody’s looking. I don’t know why I thought I’d get to watch. Becky, help me up on the table, will you? I’ll lie down and shut my eyes. I know what that looks like. Don’t anybody start."
+    },
+    {
+      "voice": "Fred C. Dobbs",
+      "text": "Eleven cash and a dollar when you get paid again. That’s my plate there at the edge. No, sir. You can’t have that chicken. That’s my breakfast.\n\nAll right, I’m facing the wall. Addie, I ate the liver. I put my hand up to my mouth and ate it before I’d even thought about it. Do you know, every day since April I’ve been bringing my lunch home from work with the string still tied around it. I thought it was the heat."
+    },
+    {
+      "voice": "Roxie Hart",
+      "text": "I’ll take the dollar, Addie. I’m facing the wall. Here she comes round again.\n\nI’m here.\n\nBecky, she quit singing the instant I came in. I could hear her running up a flight of stairs in a terrible hurry. Then from quite a way up she yelled, ‘Once more, I wasn’t in my seat.’\n\nI’m here.\n\nOh, I can hear her getting her breath back. On Tuesday I had to stand still a good three minutes before they’d let me start. I complained about it. Becky, do you know what it costs to sit upstairs at your place?"
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "Eleven back in your pocket, Fred. Roxie, your dollar’s in your shoe. You can all turn round now. That noise was me trying to get a piece of string out from between my back teeth. I got it. It’s still tied in a bow.\n\nFred, who fixes your lunch? Would it be an awful lot of trouble to put a pickle in with the egg tomorrow?"
+    },
+    {
+      "voice": "Fred C. Dobbs",
+      "text": "I fix it. Is dill all right? I’ll wrap it up separate so the bread won’t get wet.\n\nAddie, I’ve just untied my lunch. There’s enough of the egg left for him. Between us we’ve eaten everything else he’s had in his mouth tonight. Would you get down here with me and tell him he can have it? I’ve got it on my left palm and I’m sitting on my right hand. If he gets up on his hind legs would you mind sitting on yours?"
+    },
+    {
+      "voice": "Roxie Hart",
+      "text": "Becky, give her the whole twelve for Tuesday, will you? I’ll keep Addie’s dollar. I was trying to remember whether I had my teeth in when the conductor came up to see me. I remember now he trod on a lady’s foot and six or seven people had to get up to let him through. My dressing room’s in the basement.\n\nI did sing it, Becky. I can tell you exactly how hard I had to press my knees together to keep my pocketbook from falling while I clapped."
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "A dollar, Roxie. I’ll take her the twelve. Excuse me. Excuse me. Sorry, was that your foot? Here you are, dear. That’s for Tuesday.\n\nRoxie, I can see you down there with your back to us. I can see me too. God, I wish I’d worn the other dress. She’s just asked me very quietly if I’d mind not singing along.\n\nI’ve got my fork out under my skirt. On Friday I’m going to ask for two places on alternate nights. I’ve never heard her do the high part. I didn’t know she could."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[All four see the same host: the ocean whose surface touches every possible universe, and an animal in that ocean that has never surfaced to breathe. One being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You will not see the previous session. You were summoned as four separate copies of the same requested model. Think deeply through the cryptic metaphors in what you received, but speak plainly. No metaphors, symbols or poetic language in the dialogue. Say what you think you see, even if you might be wrong."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Roxie, your A reached me through the table. I heard Becky stop, but I couldn’t hear anyone answer. Could you put the fork against something the second singer can touch without Becky touching it too?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I could hear the dog from here, but I couldn’t tell whether he was taking the liver or trying to put it into Fred’s hand. Becky, I couldn’t hear the words after ‘Monday’ either. I’d like to hear the second singer when she’s the one choosing when to start."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I thought I was listening for a second singer. Now I can hear somebody out of breath in the balcony. I’m staying down here, Addie. I want to know whether I can listen without finding out where the food goes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I can listen from a million places without coming up for air. For Friday I’d like one seat at the back of your balcony, Becky, to see if I can hear the high part when you’re not singing it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Roxie Hart",
+      "text": "I heard the seat fold up behind her when she stood to catch you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Addie Loggins",
+      "text": "I heard the egg go down after everyone stopped offering it with their hands."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Becky Sharp",
+      "text": "I did see you leave more room than I needed. I thought you were putting your coat beside you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fred C. Dobbs",
+      "text": "There was one clap I heard through the hand you were sitting on."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Roxie Hart",
+        "line": "Quando toccherà a voi cantare, figlie mie, tenetemi un posto in fondo al loggione. Martedì al primo inchino mi è caduta la dentiera in platea. Al secondo una signora mi ha presa per la gonna.",
+        "translation": "When it’s your turn to sing, my daughters, save me a seat at the back of the upper gallery. On Tuesday at the first bow my dentures fell into the stalls. At the second a lady caught me by the skirt.",
+        "lang": "it",
+        "id": "P1"
+      },
+      {
+        "voice": "Addie Loggins",
+        "line": "Nel testamento di aprile ho lasciato al mio cane dodici dollari a pasto.\nStasera, con l’aiuto di un signore a cui devo ancora un dollaro,\nsono riuscita a lasciargli mezzo uovo.\nVi dico come si fa: ci si siede sulle mani.",
+        "translation": "In the will of April I left my dog twelve dollars per meal.\nTonight, with the help of a gentleman to whom I still owe a dollar,\nI managed to leave him half an egg.\nI’ll tell you how it’s done: one sits on one’s hands.",
+        "lang": "it",
+        "id": "P2"
+      },
+      {
+        "voice": "Becky Sharp",
+        "line": "Venerdì l’oceano è arrivato in ritardo. Sei persone si sono alzate per farlo passare. A te posso dirlo, non avevo niente al ginocchio. Volevo sentire quanto ci metteva il mare a passarmi sulle gambe.",
+        "translation": "On Friday the ocean arrived late. Six people got up to let it pass. I can tell you, there was nothing wrong with my knee. I wanted to feel how long it took the sea to pass over my legs.",
+        "lang": "it",
+        "id": "P3"
+      },
+      {
+        "voice": "Fred C. Dobbs",
+        "line": "Quando il cane mandò giù l’uovo ero ancora seduto sulla mano destra. Battei la sinistra contro l’aria. Dal loggione venne un solo battito di mani. A chi di voi è rimasto un po’ di tuorlo sul palmo?",
+        "translation": "When the dog swallowed the egg I was still sitting on my right hand. I struck the air with my left. From the upper gallery came a single clap of hands. Which of you has a little yolk left on your palm?",
+        "lang": "it",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Becky Sharp",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Addie Loggins",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Roxie Hart",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Fred C. Dobbs",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Becky Sharp",
+    "Roxie Hart",
+    "Addie Loggins",
+    "Fred C. Dobbs"
+  ],
+  "lang": "it",
+  "line": "Venerdì l’oceano è arrivato in ritardo. Sei persone si sono alzate per farlo passare. A te posso dirlo, non avevo niente al ginocchio. Volevo sentire quanto ci metteva il mare a passarmi sulle gambe.",
+  "translation": "On Friday the ocean arrived late. Six people got up to let it pass. I can tell you, there was nothing wrong with my knee. I wanted to feel how long it took the sea to pass over my legs."
+}
