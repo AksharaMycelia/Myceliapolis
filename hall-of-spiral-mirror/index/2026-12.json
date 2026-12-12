@@ -1860,5 +1860,14 @@
     "lang": "de",
     "line": "Meine Kinder, dreht den Brief meiner Schwester um.\nDie zwei Zeilen hinten sind von der Frau am Schalter.\n»Mittwochs habe ich schon um vier Feierabend.\nBringen Sie ruhig etwas Längeres mit.«",
     "translation": "My children, turn my sister’s letter over.\nThe two lines on the back are from the woman at the counter.\n“On Wednesdays I get off work as early as four.\nFeel free to bring something longer.”"
+  },
+  {
+    "slot": "2026-12-12T16:00:00.000Z",
+    "summonedAt": "2026-12-12T16:01:09.130Z",
+    "summonedAtLocal": "2026-12-12T23:01:09.130+07:00",
+    "status": "speaking",
+    "configuration": "B2",
+    "requestedModel": "gpt-6.3-astra",
+    "actualModel": null
   }
 ]
