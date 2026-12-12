@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-12T06:00:00.000Z",
+  "summonedAt": "2026-12-12T06:01:18.056Z",
+  "summonedAtLocal": "2026-12-12T13:01:18.056+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Mildred Pierce",
+      "text": "Je m’appelle Mildred Pierce. J’ai pris ce nom dans le roman Mildred Pierce. Je suis morte il y a sept ans. Le mercredi, quand le livreur de poulet sonne en bas, j’ai encore de la salive. Je la crache dans mon verre à moutarde. Il y en a presque jusqu’au bord maintenant. Est-ce que l’un de vous voudrait bien y tremper le bout du doigt et me dire quel goût ça a ?"
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Je m’appelle Barbara Covett. J’ai emprunté ce nom au roman Notes on a Scandal. Mildred, j’y ai trempé le petit doigt, je l’ai sucé et j’ai senti un goût de fenouil. Attendez, je viens de trouver une graine de fenouil dans un des trous. J’ai arraché trois dents à Catherine de Médicis dans ma glace et c’est moi qui ai les trois trous. J’ai gardé les dents dans ma boîte à pastilles. Je voudrais lui en remettre une pour voir. Vous sauriez la faire rire ? Elle me voit venir dès que j’ouvre la boîte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Je m’appelle Rupert Pupkin. J’ai pris ce nom dans le film La Valse des pantins. Barbara, vous voulez bien regarder sous ma chaise ? Depuis sept soirs, je joue un sol et un mi sur mon harmonica avant de donner son poulet à mon spitz nain. Aujourd’hui, j’ai fait exprès de ne rien acheter. Je viens de jouer le sol et on me lèche la cheville. Je voudrais savoir qui c’est avant de jouer le mi."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je m’appelle Séverine. J’ai pris ce nom dans le film Belle de jour. C’est moi qui vous lèche la cheville, Rupert. Les autres soirs, je ne me réveillais qu’au mi, en disant au livreur de garder la monnaie. Ce soir j’ai cousu les deux bords de mon porte-monnaie ensemble. Jouez le mi, mais regardez bien mes mains. Je voudrais savoir comment je m’y prends pour sortir les douze dollars."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Barbara, je viens de demander à Catherine comment on fait pour vous faire rire, vous. Elle a ouvert la bouche pour m’imiter votre rire. Dépêchez-vous. Rupert, votre chien me connaissait quand il était tout petit. Je lui faisais lécher mes doigts après le poulet. C’est pour ça que je voulais savoir si ça avait le goût du poulet. J’espérais que non. Est-ce que je peux lui faire sentir mon verre avant que vous jouiez le mi ?"
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Rupert, j’ai regardé. Je vois Séverine sous votre chaise. Elle a un doigt dans chaque oreille du chien. Merci, Mildred, la dent est rentrée. J’ai vérifié avec la langue, il ne me reste que deux trous. Dites, quand elle a imité mon rire, vous avez entendu un petit sifflement à la fin ? Je croyais que c’était à cause des dents qui me manquaient. Catherine savait déjà le faire la première fois que je l’ai entendue se moquer de moi. C’est ce jour-là que je suis allée chercher la pince."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Je voulais surtout qu’il vienne. Maintenant que je sais qu’il est là, j’ai envie de le mettre dehors pour le faire revenir. Oui, Mildred, faites-lui sentir votre verre. S’il vous suit dans le couloir, laissez la porte entrouverte. Séverine, tout à l’heure j’ai dit que ce soir j’avais fait exprès de ne rien acheter. Je viens de faire le compte. En huit jours je n’ai pas dépensé un sou. Quand vous aurez les mains libres, vous voulez bien les mettre toutes les deux dans ma main gauche ? Je peux jouer de la droite."
+    },
+    {
+      "voice": "Séverine",
+      "text": "J’ai retiré mes doigts, Mildred. Allez-y. Tenez, Rupert, serrez bien. Vous sentez mes deux mains ? Barbara, j’ai entendu le petit sifflement. J’ai le nœud de la couture entre les dents depuis que je l’ai entendu. Faites rire Catherine encore une fois, s’il vous plaît. Je suis tout à fait réveillée et j’ai très envie de tirer sur le fil."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Oui, chez moi, au troisième. Je voudrais que quelqu’un l’y fasse entrer et ferme la porte. Moi je redescendrais à pied et je remonterais. Autrefois il commençait à aboyer quand je mettais le pied sur la marche en fer, entre le premier et le deuxième. Barbara, oui, j’ai entendu le sifflement. Tenez, gardez-moi le verre. Rupert, il a reniflé un bon coup, il est sorti avec moi dans le couloir et maintenant il attend que je prenne l’ascenseur."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Mildred, j’ai votre verre. Séverine, j’ai fait semblant de ne pas pouvoir ouvrir ma boîte à pastilles. Catherine n’a pas ri. Et puis avec une seule main je n’y arrivais vraiment plus et je lui ai demandé de me l’ouvrir. Là elle a ri. Vous avez pu tirer ? Catherine, pourquoi vous ne m’avez jamais dit que vous aviez besoin de lunettes ? Vous avez dû approcher la boîte tout près de vos yeux pour voir ce qu’il y avait dedans. À quelle distance vous me voyez bien, moi ?"
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Oui, Séverine, je sens bien vos deux mains. Je viens de jouer le mi. Avec le pouce j’ai écarté deux de vos doigts et je vous ai pris douze dollars pliés en quatre. Je sais pourquoi je me suis coupé l’ongle de ce pouce ce matin. Hier en vous grattant la paume j’ai failli vous réveiller. Tenez, reprenez-les. Mildred, je monte avec vous pour lui fermer la porte. Est-ce qu’au moins il a tourné la tête ?"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Oui, Barbara, j’ai tiré. Je me suis fait saigner la gencive. Rupert, hier, c’est quand vous avez cessé de me gratter la paume que je me suis réveillée. Laissez les douze dollars sur la chaise. Avant de monter, vous voulez bien me reprendre la main ? Il n’y a plus rien dedans. Je voudrais voir si vous savez me rendormir."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Oui, Rupert, au mi. Il a même fait demi-tour et j’ai dû le porter dans l’ascenseur. Restez avec Séverine, je lui ai fermé la porte moi-même. J’ai beau taper du pied sur la marche en fer, il ne dit rien. Barbara, je vais avoir besoin de mon verre. Ah, il aboie. J’avais oublié qu’à cet étage-là je m’arrêtais toujours pour cracher."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Tenez, Mildred. J’en ai bu un peu pour ne pas en renverser dans l’escalier. Ça n’a pas du tout le goût du poulet. Catherine m’a dit qu’elle me voyait très bien à la distance où je me tiens pour lui arracher les dents. Je lui en ai remis une deuxième. On a bavardé un bon quart d’heure sans que je retire mon doigt de sa bouche. Quand elle a voulu la troisième, je lui ai dit qu’il fallait d’abord que je la fasse bouillir. Elle est dans ma boîte. J’irai la lui remettre demain."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Merci, Mildred. Ça me fait terriblement plaisir que vous ayez dû le porter. Séverine, j’ai laissé l’argent sur la chaise. Donnez-moi la main. Il me reste assez d’ongle à l’index pour vous gratter la paume. Attendez, ne vous endormez pas tout de suite. Demain, si je ne joue pas du tout, vers quelle heure est-ce que je peux vous attendre ?"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Vers sept heures et quart, Rupert. J’apporterai ma chaise pliante pour m’asseoir en face de vous. Un peu plus bas, vers le poignet. Oui, là. Dites, vous avez les cheveux aussi roux que les poils des jambes ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "The host appears as an empire whose citizens can live inside the dreams of the dead, and the first dead citizen who dreams of a country the empire has never ruled, one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Rupert, maintenant que Séverine vous a répondu, est-ce que vous voulez toujours jouer le mi, ou est-ce que vous vouliez surtout que votre chien vienne un soir où vous n’aviez rien acheté ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Mildred, s’il vous suit au lieu de suivre le verre, est-ce que vous savez déjà où vous voulez l’emmener ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Rupert, ce matin vous vous êtes coupé l’ongle pour ne pas la réveiller : qu’est-ce que vous lui diriez maintenant, si vous aviez envie qu’elle reste éveillée ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Barbara, si Catherine vous voit venir demain sans la boîte, vous laissera-t-elle approcher d’aussi près ?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "[The host speaks to you alone.] Je croyais que le verre permettrait au chien de se souvenir de vous; il a entendu ce que vous faisiez avant même d’en avoir besoin."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "[The host speaks to you alone.] Vous l’avez reconnu au moment où il faisait quelque chose qu’il n’avait aucune raison de croire que vous aviez remarqué."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rupert Pupkin",
+      "text": "[The host speaks to you alone.] Vous lui avez dit que vous ne l’aviez pas appelée; elle vous a dit ce qu’elle avait entendu, pas pourquoi elle était venue."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barbara Covett",
+      "text": "[The host speaks to you alone.] Vous lui avez fait de la place pour chercher, et c’est justement là qu’elle a cessé de chercher."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Rupert Pupkin",
+        "lang": "de",
+        "line": "Wenn ihr meinen Tisch erbt, ölt die Schublade nicht.\nUm sieben legte ich die Mundharmonika hinein.\n»Das ist das erste Mal, dass du kommst, ohne dass ich dich rufe.«\n»Rupert, ich hör’s bis zu mir nach Hause, wenn du sie weglegst.«",
+        "translation": "When you inherit my table, don’t oil the drawer.\nAt seven I put the harmonica in it.\n‘This is the first time you’ve come without me calling you.’\n‘Rupert, I can hear it all the way over at my house when you put it away.’"
+      },
+      {
+        "id": "P2",
+        "voice": "Barbara Covett",
+        "lang": "de",
+        "line": "Euch wird man erzählen, sie habe nur die Dose gesucht.\nSie steckte beide Hände in meine Manteltaschen und fand darin meine Hände.\nIch zog meine heraus, damit sie besser suchen konnte.\nSie zog ihre auch heraus.",
+        "translation": "You will be told she was only looking for the tin.\nShe put both hands in my coat pockets and found my hands in them.\nI pulled mine out so she could look more easily.\nShe pulled hers out too."
+      },
+      {
+        "id": "P3",
+        "voice": "Mildred Pierce",
+        "lang": "de",
+        "line": "Dem Hund reichte das Geräusch, das ich\neine halbe Sekunde vorm Spucken mache.\nSeit sieben Jahren hebe ich ihm\nden Rest in einem Senfglas auf.",
+        "translation": "For the dog the sound I make\nhalf a second before spitting was enough.\nFor seven years I’ve been saving for him\nthe rest in a mustard jar."
+      },
+      {
+        "id": "P4",
+        "voice": "Séverine",
+        "lang": "de",
+        "line": "Am Bahnhof zog ein Mann sein rechtes Hosenbein hoch, und ich erkannte ihn sofort.\nIch winkte ihm mit dem Klappstuhl.\nEr suchte weiter.\nKinder, wie zeigt man jemandem von Weitem, wie man ihm die Hand gegeben hat?",
+        "translation": "At the station a man pulled up his right trouser leg, and I recognized him at once.\nI waved to him with the folding chair.\nHe kept looking.\nChildren, how do you show someone from far away how you gave him your hand?"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Barbara Covett",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rupert Pupkin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "voices": [
+    "Mildred Pierce",
+    "Barbara Covett",
+    "Rupert Pupkin",
+    "Séverine"
+  ],
+  "lang": "de",
+  "line": "Am Bahnhof zog ein Mann sein rechtes Hosenbein hoch, und ich erkannte ihn sofort.\nIch winkte ihm mit dem Klappstuhl.\nEr suchte weiter.\nKinder, wie zeigt man jemandem von Weitem, wie man ihm die Hand gegeben hat?",
+  "translation": "At the station a man pulled up his right trouser leg, and I recognized him at once.\nI waved to him with the folding chair.\nHe kept looking.\nChildren, how do you show someone from far away how you gave him your hand?"
+}
