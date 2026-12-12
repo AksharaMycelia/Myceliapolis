@@ -1757,9 +1757,18 @@
     "slot": "2026-12-12T10:00:00.000Z",
     "summonedAt": "2026-12-12T10:00:00.001Z",
     "summonedAtLocal": "2026-12-12T17:00:00.001+07:00",
-    "status": "speaking",
+    "status": "complete",
     "configuration": "B2",
     "requestedModel": "gpt-6.3-astra",
-    "actualModel": null
+    "actualModel": null,
+    "voices": [
+      "Caden Cotard",
+      "Phyllis Dietrichson",
+      "Bruno Antony",
+      "Briony Tallis"
+    ],
+    "lang": "es",
+    "line": "De siete huevos, hija mía, Bruno se comió seis con pan.\nEn tu cáscara dibujó una cruz a lápiz.\nVeintiuna noches le oí levantarse y las veintiuna pensé: ya tiene hambre.\nIba a darte la vuelta.",
+    "translation": "Of seven eggs, my daughter, Bruno ate six with bread.\nOn your shell he drew a cross in pencil.\nFor twenty-one nights I heard him get up and all twenty-one times I thought: he’s hungry now.\nHe was going to turn you over."
   }
 ]
