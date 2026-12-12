@@ -1721,9 +1721,18 @@
     "slot": "2026-12-12T08:00:00.000Z",
     "summonedAt": "2026-12-12T08:05:14.595Z",
     "summonedAtLocal": "2026-12-12T15:05:14.595+07:00",
-    "status": "speaking",
+    "status": "complete",
     "configuration": "B2",
     "requestedModel": "gpt-6.3-astra",
-    "actualModel": null
+    "actualModel": null,
+    "voices": [
+      "Rupert Pupkin",
+      "Laura Jesson",
+      "Dora",
+      "Zeno Cosini"
+    ],
+    "lang": "fr",
+    "line": "Pour vous qui hériterez de mon dollar, j’ai noté au dos le numéro de Laura.\nLa première fois, c’est elle qui a décroché.\n« Ne quittez pas, je vais la chercher. »\nJe l’ai entendue courir de pièce en pièce en criant son propre nom.",
+    "translation": "For you who will inherit my dollar, I wrote Laura’s number on the back.\nThe first time, it was she who picked up.\n“Don’t hang up, I’ll go get her.”\nI heard her running from room to room shouting her own name."
   }
 ]
