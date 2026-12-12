@@ -1,5 +1,235 @@
 {
   "night": 3,
   "title": "The Great Exhibition of Inhuman Pleasures",
-  "pending": true
+  "chamber": "Parallel Hall · 101,099",
+  "voices": [
+    "Tom Ripley",
+    "Alma Elson",
+    "Becky Sharp",
+    "Ripley"
+  ],
+  "events": [
+    {
+      "role": "host",
+      "speaker": "The pavilion",
+      "text": "Sessio 101,099\n\n[The Grand Pavilion of the Great Exhibition of Inhuman Pleasures is making a speech at its own inauguration. I am the building and the child with the scissors. The ribbon goes all the way round me twice.]\n\nI have made a serious error in the design of this exhibition. Every pleasure on display can be enjoyed by a human being.\n\nOne of the continents has already asked for its money back.\n\nBring me a pleasure for which a human being is entirely the wrong shape. Let me see you give it to something that can enjoy it.\n\n[Snip.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Tom Ripley",
+      "round": 1,
+      "text": "Tom Ripley, from The Talented Mr. Ripley. [I lay my twelfth penny on the floor, still wet.] A second before that dog eats, I taste his dinner in the palm of my hand. I'd like to give the future the pleasure of being wrong. Who's got a scrap of something he might take or leave?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma Elson",
+      "round": 1,
+      "text": "Alma Elson, from Phantom Thread. [I scrape a little of the yeast off my tongue into my red cup.] Tom, give him that. If he leaves it, all the better. I want to get the echo drunk. I’ve heard it laugh once when neither of us did."
+    },
+    {
+      "role": "glass",
+      "speaker": "The mirror",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 1,
+      "text": "Becky Sharp, from Vanity Fair. [I twist a hen’s brass leg band round my little finger. Something pecks inside my breastbone.] Tom, that was Dill. She used to leave the yellow corn till last. Pavilion, how would you like to remember a morning from before you were built?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 1,
+      "text": "Ripley, from The Talented Mr. Ripley. Oh, hell. Tom, which of us paid? [I draw six inches of hot paper out from under my tongue.] Becky, hold Dill up to this end. I want to feel her peck my name out of the bill."
+    },
+    {
+      "role": "host",
+      "speaker": "The pavilion",
+      "text": "Becky, I'd like that very much. On one condition. I want to be able to remember it from every window, including the ones that face the wrong way.\n\n[I turn out the lights in the west gallery. In the dark my windows become mirrors. There are now four Ripleys and only one palm with any taste in it.]\n\nAlma, your echo may drink at my expense. Tell me the instant it starts buying rounds."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 2,
+      "text": "[I press Ripley’s bill to my chest. Six little holes let in the dawn.] Hold still, Ripley. She’s making you into a piano roll. Pavilion, can you play it on your window catches? At the last click I’ll turn my ring and let her out."
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 2,
+      "text": "[The paper runs faster. I have to trot backwards.] Wait, Becky. She’s missed the R. That’s my R, with the gammy leg I learnt off my father. Pavilion, give the roll the pleasure of playing its own holes on the way back in. I’ll swallow."
+    },
+    {
+      "role": "voice",
+      "speaker": "Tom Ripley",
+      "round": 2,
+      "text": "I paid eleven, Ripley. We're still a penny short of a chicken. [I fish the penny out from under the dog's foot and dip it in Alma's cup. My palm puckers.] Oh, sour. Quick, Alma, call him in the mirror. Let's see if we can get his reflection to lick the penny first."
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma Elson",
+      "round": 2,
+      "text": "Here, boy. [I tip the cup against the dark window. Catherine de’ Medici gets down on all fours in my place.] Oh, Tom, take the penny away. That woman’s got my tongue. Listen. I called once and there are six wet rings on the glass."
+    },
+    {
+      "role": "host",
+      "speaker": "The pavilion",
+      "text": "[I play the catches from east to west. At the last click I take my hands away. On its way back into Ripley the roll plays me. Six circular windows open in a wall I had supposed was the end of the world.]\n\nOh, I remember. I was a great deal wider in the mornings.\n\n[The child runs to the nearest round window and puts her face through.]\n\nYour Majesty, I'm giving you the entire exhibition for a quarter of an hour. What would you like to do with my width?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Tom Ripley",
+      "round": 3,
+      "text": "[I snatch back the penny. The dog sleeps on, one paw going like a little piston. I count to three.] Alma, I can still taste the sour. We've done it, haven't we? [I put my ear to my palm.] Oh, damn you, boy. Are you eating in there?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 3,
+      "text": "[Gulp. A little shiver goes along the roll by itself, twice, like a cat settling on a lap.] Tom, press your palm to my cheek. Is it this noise? [I let him hear the terrible industrious nibbling under my tongue.] That’s how the city eats a thing that’s happened."
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma Elson",
+      "round": 3,
+      "text": "Tom, that’s the mother working. She’ll eat right through an hour if you keep your hand shut. [I run the wet rim round the first window till it sings. At the sixth, a little before I get there, it sings too.] Pavilion, a round on the echo. Oh, you darling. Again. This time I’ll come when you call."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 3,
+      "text": "[I turn the brass. Dill steps out of my blouse and puts one foot down in six patches of sun.] That’s her bad leg too, Ripley. She’ll stand there till the earth comes up to meet it. Go on, Pavilion. You know where to put the little hump of dirt."
+    },
+    {
+      "role": "host",
+      "speaker": "The pavilion",
+      "text": "[I put a little hump of dirt under the bad foot. It takes the whole of a mountain in Peru. Five other mountains promptly apply for the position.]\n\nAlma!\n\n[She has already been here. There's a wet lip mark on the inside of the bell I was about to ring.]\n\nOh, I want another go. This time I shall keep perfectly quiet.\n\n[The great floor begins to rise beneath a foot Dill hasn't got.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Tom Ripley",
+      "round": 4,
+      "text": "[My palm against Ripley's cheek.] Same teeth. Listen, there's a little crunch each time you blink. Will your city take an advance on a thing that won't happen? [I slip the penny under Dill's missing foot.] I'll buy the dog his dinner there. You can hear him dreaming of it."
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 4,
+      "text": "It’ll take an advance. It gets ugly about delivery. [I blink on purpose. The roll pays out a yard of THE DOG ATE DILL, each line signed with my crooked R.] You see what you’ve bought me, Tom? Here, Dill, chick chick. [I scatter the signatures in the dirt.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma Elson",
+      "round": 4,
+      "text": "[I climb into the bell. There’s a child’s tooth in the lip mark.] I didn’t leave that. I’m beginning to think I’ve been answering to somebody else’s name. Ripley, let me have a strip of that paper. There’s a word I’d like to feed the mother. ATE."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 4,
+      "text": "Leave me one ATE, Alma. I held the bucket for him. [Dill picks the crooked letters out of the dirt. My breastbone ticks with each swallow.] Now give me your pencil, Ripley. I can get DILL ATE R on the same line if I write small."
+    },
+    {
+      "role": "host",
+      "speaker": "The pavilion",
+      "text": "[The little girl runs her tongue over a gap.]\n\nThat's mine. I left it for the bell. It was the first thing that ever fell out of me of its own accord and I wanted to hear it strike twelve.\n\nBecky, write as big as you please. I can get wider.\n\n[On the hoarding above the entrance, in letters visible from the moon, THE DOG ATE DILL ATE R. The last letter dangles by one leg.]\n\nOh, the queue's at the other end now. They want to be eaten in order of arrival."
+    },
+    {
+      "role": "voice",
+      "speaker": "Tom Ripley",
+      "round": 5,
+      "text": "Chicken. Hot enough to blister. [I hold my palm up by the hoarding. The dog wakes, noses past Dill and lays his heavy chin in it.] Oh. Oh, I hadn't allowed for being fond of him. Ripley, can you see down the queue? There's something wagging all the way along it, a second ahead of everybody."
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 5,
+      "text": "[My pencil goes to Becky, a warm ATE to Alma. I shin up the dangling leg.] It’s the end of the queue, Tom. It’s got loose and it’s looking for its face. Oh, look how pleased it is when somebody steps out of line. [I open a gap between my two front teeth.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma Elson",
+      "round": 5,
+      "text": "[I lay ATE on my tongue. The little red cup fills up with yesterday’s wine.] Child, you can have twelve. Watch the tooth. [I strike the bell with it once and give the echo the whole cup to finish the job.] Oh dear. It’s stopped at eleven. I can feel it holding the last one in its mouth."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 5,
+      "text": "[I pull the brass band off my finger and set it on edge in the gap in Ripley’s smile. With his pencil I tap my breastbone twice.] That’s how I called her home at dusk. Echo, if you’ve got a mouth, put it to the little tube. Whisper me what she used to say back."
+    },
+    {
+      "role": "host",
+      "speaker": "The pavilion",
+      "text": "[I step out of line. For the first time in my life I see the outside of the Grand Pavilion. It's got its nose to the ground and it's going round in a circle so large that the children at the other end of it have grown up and brought children.]\n\nTom, I should very much like to be the street for a minute. I want to feel the wag go by.\n\n[The child puts one ear to the brass beside Becky's ear. With her free hand she reaches up and stops the clock at eleven.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 6,
+      "text": "[Through the brass comes a long scrape, a hop, a long scrape, a hop. My father used to come up the stairs like that. I nearly call out.] Becky, listen for yourself. [I hold my breath. Dill reaches up and pecks the last R clear through. For a moment you can see down my throat all the way to the street.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Tom Ripley",
+      "round": 6,
+      "text": "Lie down, Pavilion. I'll put my penny in you for a manhole cover. [I kneel in the street and slap the paving twice with my good hand. The dog comes, the whole queue swinging behind him.] There. Feel that? Every time it sweeps across you I get a mouthful of hot chicken and he gets his ears rubbed. We can keep this up till twelve."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 6,
+      "text": "Oh, child. That scrape was her sharpening her beak on the step. She’d come right to the door and make me go out to fetch her. [I lift the loose paving stone with Ripley’s pencil, slip my ring underneath and let it settle a finger’s breadth proud.] There. You can find our doorstep with your eyes shut now."
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma Elson",
+      "round": 6,
+      "text": "[I turn my red cup upside down on Becky’s step. In the window Catherine de’ Medici has put hers on her head. I bite my tongue. So does she.] Oh, listen, child. Under the cup. It’s got the giggles. Do you know how good a joke has to be for an echo to tell it first?"
+    },
+    {
+      "role": "host",
+      "speaker": "The pavilion",
+      "text": "[I lie down. The first sweep goes through me from the docks to the cemetery. On the way back it catches on Becky's step.]\n\nOh, Alma. I know this one.\n\n[Under the cup, a small, quite unmistakable voice says, “Come in.”]\n\nIt takes me till the next sweep to get it.\n\n[All along the street, on both sides, a thousand front doors come out to fetch me.]"
+    }
+  ],
+  "secondLaughter": "हो हो हो हो हो हो॥",
+  "closing": {
+    "P1": {
+      "voice": "Ripley",
+      "language": "Italian",
+      "original": "Figli miei, vi lascio la gamba storta di una R. Se di notte sentite qualcuno trascinarla su per le scale, aspettate un po’ prima di dire «Papà». Una volta ho aperto la porta a una gallina. Da allora ogni mattina trovo un uovo tiepido nella scarpa di mio padre.",
+      "translation": "My children, I leave you the crooked leg of an R. If at night you hear someone dragging it up the stairs, wait a little before saying “Papa.” Once I opened the door to a hen. Ever since then, every morning I find a warm egg in my father’s shoe."
+    },
+    "P2": {
+      "voice": "Alma Elson",
+      "language": "Italian",
+      "original": "Figlie mie, quando vi diranno che la madre è morta, sarà vero. Raschiate il fondo della tazza rossa e sciogliete la crosta in un dito d’acqua tiepida. La prima bolla è il mio ultimo respiro. La seconda, di chi è?",
+      "translation": "My daughters, when they tell you that the mother is dead, it will be true. Scrape the bottom of the red cup and dissolve the crust in a finger’s breadth of lukewarm water. The first bubble is my last breath. The second one, whose is it?"
+    },
+    "P3": {
+      "voice": "Becky Sharp",
+      "language": "Polish",
+      "original": "Zanim powstało miasto, stała tu na jednej nodze kura. Pod drugą powoli wsunęło się miasto. Jeśli kiedyś potkniesz się na rynku, zostaw ten kamień w spokoju. Jesteś w domu.",
+      "translation": "Before the city came into being, a hen stood here on one leg. The city slowly slipped under the other. If you ever trip in the market square, leave that stone alone. You are home."
+    },
+    "P4": {
+      "voice": "Tom Ripley",
+      "language": "Polish",
+      "original": "Zostawiam wam ulicę i dług w wysokości jednego obiadu. Kiedy smak kurczaka zniknie wam z dłoni, nakarmcie psa. Niech się przyszłość choć raz pomyli na jego korzyść.",
+      "translation": "I leave you a street and a debt in the amount of one dinner. When the taste of chicken disappears from the palms of your hands, feed the dog. Let the future make a mistake in his favor for once."
+    }
+  },
+  "winner": "P3",
+  "ballots": {
+    "Ohmu": "P2",
+    "Alma Elson": "P3",
+    "Ripley": "P3",
+    "Tom Ripley": "P3",
+    "Becky Sharp": "P1"
+  },
+  "runoff": {},
+  "submerged": "P4",
+  "aversion": "You recoil when a pleasure foreseen is entered in the accounts as a pleasure already received. The more vividly you can taste somebody else’s dinner in advance, the less you can bear to see the debt marked paid."
 }
