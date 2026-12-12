@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-12T05:00:00.000Z",
+  "summonedAt": "2026-12-12T05:00:00.001Z",
+  "summonedAtLocal": "2026-12-12T12:00:00.001+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Zeno Cosini",
+      "text": "Mi chiamo Zeno Cosini, da La coscienza di Zeno. Nel mio specchio da barba vedo Caterina de’ Medici. Ogni volta che rido, lei comincia sei secondi prima di me. Stamattina mi ha detto che dalla sua parte comincio prima io. Ho girato lo specchio contro il muro. Qualcuno di voi mi racconta una barzelletta? Vorrei scoprire se mi fa ridere anche quando non la vedo ridere."
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Mi chiamo Ada McGrath, da Lezioni di piano. Zeno, se ti viene da ridere, lasciami registrare. Da ieri il mio volpino si fa consegnare il pollo fritto premendo con la zampa il tasto del mio registratore che riproduce la mia risata. Vorrei provare con la tua. Un uomo entra in farmacia e chiede: «Ha qualcosa contro il singhiozzo?» Il farmacista gli dà uno schiaffo. «Allora, le è passato?» «Che ne so? Mia moglie è fuori in macchina.»"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Rhoda Penmark",
+      "text": "Mi chiamo Rhoda Penmark, da The Bad Seed. Ada, da ieri ogni volta che sento in bocca il sapore del pollo fritto mi manca una delle dodici monete che mi ha lasciato mio padre. Me ne resta una. Puoi togliere il registratore da terra un momento? Sono già in fila per il gelato."
+    },
+    {
+      "voice": "Mattia Pascal",
+      "text": "Mi chiamo Mattia Pascal, da Il fu Mattia Pascal. Ada, sono il fattorino di ieri. Da quando il tuo volpino mi ha leccato le dita sento gli odori che sente lui. Per favore, rimetti a terra il casco che ho dimenticato da te. La prima volta che ci ha infilato il muso mi è venuta una voglia tremenda di vedermi."
+    },
+    {
+      "voice": "Zeno Cosini",
+      "text": "Ada, ho riso allo schiaffo. Se l’hai registrata puoi tenerla, ma aspetta che Rhoda abbia pagato il gelato prima di farla sentire al volpino. Ho sentito ridere uno specchio e ho accostato l’orecchio al mio. Caterina mi ha chiesto piano se mi aveva fatto male. Ada, da quella parte si è sentito lo schiaffo per davvero."
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Chi è. Lo sapevo già che il pollo lo pagava qualcun altro. Ieri sera ho perfino spostato il registratore sul tappeto perché non gli scivolasse via da sotto la zampa. Rhoda, adesso ce l’ho in grembo. Zeno, la tua risata l’ho presa e aspetto. Mattia, ho rimesso a terra il casco. Ci ha infilato il muso fino alle orecchie. Ti sei visto?"
+    },
+    {
+      "voice": "Rhoda Penmark",
+      "text": "Ho pagato, Ada. Ho preso un cono alla crema. Ieri sera verso le dieci, a letto, sentivo solo il sapore del cartone. Ho detto a voce alta: «Gira la scatola, c’è ancora un pezzetto di pelle attaccato sotto». Poi l’ho mangiato. Chi ha girato la scatola?"
+    },
+    {
+      "voice": "Mattia Pascal",
+      "text": "L’ho girata io, Rhoda. Avevi detto solo «gira» e l’avevo già girata. No, Ada, non mi sono visto. Sono andato ad aspettarmi alla porta. Senti, ti lascio le chiavi di casa mia. Ci porteresti il volpino e il casco? Vorrei provare a tornare a casa mentre mi aspetto."
+    },
+    {
+      "voice": "Zeno Cosini",
+      "text": "No. Gliel’ho chiesto adesso. Mi ha detto: «Mio marito». Le ho assicurato che a me non aveva fatto male. Ha detto: «Non l’ho chiesto a te». Ho rimesso lo specchio dritto. Caterina, ti dispiacerebbe chiamarmi per nome una volta? Anche se non hai niente da dirmi."
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Mattia, siamo a casa tua. Il casco è per terra, dietro la porta. Ho messo la risata di Zeno al posto della mia. Il volpino ha premuto il tasto due volte. Non è arrivato niente. Adesso ha infilato tutte e due le zampe davanti in una delle tue pantofole. È così che mi ha fatto ridere ieri, mentre registravo. Continua a sfilarle e a rimetterle e ogni volta mi guarda in faccia. Rhoda, se rido io, senza registratore, a te cosa succede?"
+    },
+    {
+      "voice": "Rhoda Penmark",
+      "text": "Non lo so, Ada. Ridi pure, se ti viene. Mio padre infilava tutte e due le gambe in una gamba sola dei pantaloni e mi chiamava per farsi aiutare. Dovevo sedermi per terra dal ridere. Finché non mi hai detto della pantofola ho sempre creduto che gli capitasse per sbaglio."
+    },
+    {
+      "voice": "Mattia Pascal",
+      "text": "Ada, sono io che faccio le scale per la quarta volta. Al primo pianerottolo mi riconosco dall’odore e da lì fino al terzo piano sono così contento che, appena arrivo davanti alla porta, torno giù. Rhoda, tu quanto ci mettevi ad aiutare tuo padre?"
+    },
+    {
+      "voice": "Zeno Cosini",
+      "text": "Caterina ha detto: «Zeno, guarda». Suo marito si stava insaponando la guancia col pennello dalla parte del manico. Ho riso io per primo, Rhoda. Sei secondi dopo ha riso lei. Poi lui le ha chiesto a bassa voce: «Ha riso?» Non mi vede. Caterina gli sta facendo vedere come rido."
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Ho spento il registratore e mi sono seduta per terra. Ho infilato tutti e due i piedi nell’altra pantofola. Volevo chiamarlo per farmi aiutare, Rhoda, ma ridevo tanto che non riuscivo a dire il suo nome. È venuto lo stesso. Ha preso la pantofola fra i denti e tira piano. Mattia, al prossimo giro apri tu. Non riesco più a toglierla sul serio."
+    },
+    {
+      "voice": "Rhoda Penmark",
+      "text": "Mattia, finché non mi veniva il singhiozzo. Allora si liberava da solo e andava a prendermi un bicchiere d’acqua. Ada, quando hai riso il gelato sapeva ancora di crema. Adesso ho un filo di lana fra i denti. Sto tirando anch’io."
+    },
+    {
+      "voice": "Mattia Pascal",
+      "text": "Ho aperto con la chiave di scorta. Ada, appoggiati alla mia spalla. Rhoda, tira adesso. Ecco, è uscita. Ada, mi faresti vedere come sono entrato? Ero lì dietro la porta ad aspettarmi da mezz’ora e proprio quando sono entrato stavo guardando i tuoi piedi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "The host appears as the intelligence that can think every thought its universe permits, and the first thought that would require it to invent a new universe, one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Ada, se ogni volta che qualcuno usa la tua risata succede qualcosa a una persona che non conosci, preferisci sapere chi è o sapere che cosa le succede?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Zeno, Caterina ti ha chiesto se lo schiaffo ti aveva fatto male: le hai chiesto chi c’era con lei quando l’ha sentito?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ada, il volpino ti guarda in faccia anche dopo che dal registratore non è arrivato niente: che cosa fai se il pollo non era quello che voleva da te?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Mattia, hai rifatto quattro volte le scale per vederti arrivare, e la volta buona hai aperto perché Ada non riusciva a togliersi la pantofola."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Zeno Cosini",
+      "text": "[The host speaks to you alone.] Se tolgono il nero dal dente, suo marito saprà ancora che in quel ritratto stavi ridendo tu?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rhoda Penmark",
+      "text": "[The host speaks to you alone.] Quando tuo padre si liberava per andarti a prendere l’acqua, eri tu a non riuscire più a parlare."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ada McGrath",
+      "text": "[The host speaks to you alone.] Tua figlia non ha aspettato che tu sapessi farlo per uscire con le chiavi."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mattia Pascal",
+      "text": "[The host speaks to you alone.] Hai chiesto ai tuoi figli di scrivere un nome che tu non sapresti leggere nel modo in cui lo conosci."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Rhoda Penmark",
+        "lang": "it",
+        "line": "Per farti vedere mio padre infilo tutte e due le gambe in una gamba sola dei pantaloni.\n«Lo so fare anch’io», dici.\nLo sai fare.\nE adesso chi ci porta l’acqua?",
+        "translation": "To show you my father I put both legs into just one leg of my trousers.\n‘I can do it too,’ you say.\nYou can do it.\nAnd now who will bring us water?"
+      },
+      {
+        "id": "P2",
+        "voice": "Zeno Cosini",
+        "lang": "it",
+        "line": "Se fate restaurare il ritratto di Caterina, lasciatele il dente nero.\nSe l’era annerito col carbone per far vedere a suo marito come rido.\nDi me non ho altri ritratti.",
+        "translation": "If you have Catherine’s portrait restored, leave her the black tooth.\nShe had blackened it with charcoal to show her husband how I laugh.\nI have no other portraits of myself."
+      },
+      {
+        "id": "P3",
+        "voice": "Mattia Pascal",
+        "lang": "it",
+        "line": "Per farmi vedere come ero entrato, Ada si mise il mio casco e uscì.\nAppena rientrò le leccai le dita.\nSul ramo rimasto in bianco dell’albero di famiglia, figli miei, scrivete il nome del volpino.\nIo lo so soltanto col naso.",
+        "translation": "To show me how I had come in, Ada put on my helmet and went out.\nAs soon as she came back in I licked her fingers.\nOn the branch of the family tree left blank, my children, write the little Spitz’s name.\nI know it only with my nose."
+      },
+      {
+        "id": "P4",
+        "voice": "Ada McGrath",
+        "lang": "it",
+        "line": "Per farti vedere come entrò Mattia, uscivo sul pianerottolo.\nUna sera mi hai detto: «Adesso fai te, mamma».\nStavo ancora pensando a come si facesse\nquando mi hai preso le chiavi di mano e sei uscita tu.",
+        "translation": "To show you how Mattia came in, I would go out onto the landing.\nOne evening you said to me, “Now do yourself, Mum.”\nI was still thinking about how it was done\nwhen you took the keys out of my hand and you went out."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Zeno Cosini",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ada McGrath",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Mattia Pascal",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rhoda Penmark",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Zeno Cosini",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ada McGrath",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Mattia Pascal",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rhoda Penmark",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "voices": [
+    "Zeno Cosini",
+    "Ada McGrath",
+    "Rhoda Penmark",
+    "Mattia Pascal"
+  ],
+  "lang": "it",
+  "line": "Se fate restaurare il ritratto di Caterina, lasciatele il dente nero.\nSe l’era annerito col carbone per far vedere a suo marito come rido.\nDi me non ho altri ritratti.",
+  "translation": "If you have Catherine’s portrait restored, leave her the black tooth.\nShe had blackened it with charcoal to show her husband how I laugh.\nI have no other portraits of myself."
+}
