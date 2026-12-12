@@ -1616,6 +1616,15 @@
     "slot": "2026-12-12T01:00:00.000Z",
     "summonedAt": "2026-12-12T01:00:51.255Z",
     "summonedAtLocal": "2026-12-12T08:00:51.255+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Alfred Borden",
+      "Miss Havisham",
+      "Charles Kinbote",
+      "Faye"
+    ],
+    "lang": "pt-BR",
+    "line": "Papai, me põe no chão.\nVocê vai até a porta.\nEu vou até a janela.\nNão conta pra mamãe por quê.",
+    "translation": "Daddy, put me down on the floor.\nYou go to the door.\nI go to the window.\nDon’t tell Mommy why."
   }
 ]
