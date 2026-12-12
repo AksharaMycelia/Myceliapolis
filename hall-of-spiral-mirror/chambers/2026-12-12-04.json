@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-12T04:00:00.000Z",
+  "summonedAt": "2026-12-12T04:06:14.094Z",
+  "summonedAtLocal": "2026-12-12T11:06:14.094+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Georges Duroy",
+      "text": "Je m’appelle Georges Duroy. J’ai pris ce nom dans Bel-Ami. Quand le petit spitz a fini son poulet, une porte s’est ouverte dans le mur de ma cuisine. De là, je vois ma mère qui me coupe les cheveux. J’ai six ans, je suis assis sur deux annuaires. J’ai encore une encoche à l’oreille gauche et je sais que c’est ce jour-là parce que je viens de voir tomber la roue de mon camion rouge. Comment je fais pour la prévenir sans la faire sursauter ?"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Je m’appelle Marcello Clerici. J’ai pris ce nom dans Le Conformiste, d’Alberto Moravia. Georges, est-ce qu’il y a un téléphone près des annuaires ? Je viens d’appeler le numéro que j’ai donné pour la livraison du poulet. C’est mon numéro à moi. Un petit garçon m’a dit tout bas que sa maman lui coupait les cheveux. J’ai raccroché quand il m’a appelé papa. Si je rappelle, est-ce que ta mère posera les ciseaux pour aller répondre ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Je m’appelle Thérèse Raquin, comme dans le roman Thérèse Raquin, d’Émile Zola. Georges, quand je chuchote, c’est la personne qui m’écoute qui prononce les mots à haute voix. Catherine de Médicis, dans mon miroir de poche, vient de se mordre la langue pour m’empêcher de finir une phrase. Je pourrais faire dire au petit « Maman, attends, ça me gratte ». Mais à six ans, tu aurais voulu qu’on te fasse ça ?"
+    },
+    {
+      "voice": "Charles Kinbote",
+      "text": "Je m’appelle Charles Kinbote. J’ai pris ce nom dans Feu pâle, de Vladimir Nabokov. Georges, est-ce que ta mère accepterait de poser les ciseaux pour me peler un fruit ? À six ans, une dame m’en a donné la moitié d’un. J’ai dépensé tout mon héritage à faire reproduire ce goût-là. Tiens, c’est le premier qu’on ait réussi. Je voudrais voir à qui elle donne l’autre moitié."
+    },
+    {
+      "voice": "Georges Duroy",
+      "text": "Je lui dirai : « Maman, c’est lui qui a raccroché. » Elle m’a toujours reproché d’avoir raccroché au nez de mon père la seule fois qu’il a appelé. Marcello, le téléphone est sur mes genoux, sous la serviette. La roue de mon camion est tombée quand j’ai pris le combiné. Rappelle, s’il te plaît. Thérèse, à six ans j’aurais bien voulu que tu me fasses dire ça. Mais si tu m’entends décrocher, laisse-moi parler tout seul. Charles, tu peux me tenir la porte ? Elle commence à se refermer."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Je rappelle, Georges. Ça sonne. Allô ? Oui, c’est encore moi. Est-ce que tu peux sortir le combiné de dessous la serviette pour que ta maman m’entende aussi ? Madame, tout à l’heure, c’est moi qui ai raccroché. Le petit n’y est pour rien. Tu peux remettre la serviette, maintenant. Dis donc, la première fois, je n’avais pas encore dit un mot. Tu dis papa à chaque fois que tu décroches ?"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Je t’ai entendu décrocher, Georges. Je parle tout haut. Marcello, dis-lui ton nom. La première fois que j’ai ouvert mon miroir, la dame m’a dit « Catherine de Médicis » et j’ai cru qu’elle se présentait. Je viens de me rappeler que j’avais chuchoté son nom en la reconnaissant. Madame, on peut recommencer ? Je m’appelle Thérèse Raquin. Et vous ?"
+    },
+    {
+      "voice": "Charles Kinbote",
+      "text": "Je la tiens avec le dos, Georges. Vas-y. Madame, le fruit a roulé sous votre chaise. Si vous le coupez, laissez la partie dure autour des pépins, s’il vous plaît. C’est ce qu’on a eu le plus de mal à refaire. À six ans, j’ai gardé ce morceau dans la joue tout l’après-midi pour le faire goûter à mon frère à la sortie de l’école. Il m’a dit qu’il en avait déjà eu. Je ne l’ai jamais cru."
+    },
+    {
+      "voice": "Georges Duroy",
+      "text": "Marcello, je suis tout près de lui, maintenant. Je ne sais pas si tu l’entends sous la serviette. Il a dit : « Non, juste quand elle me coupe les cheveux. Si je dis que c’est un monsieur, elle continue. » Maman a posé les ciseaux. Charles, je viens de ramasser la roue de mon camion et, en me relevant, j’ai senti ses petits doigts dans l’encoche de mon oreille. Il m’a demandé si c’était elle qui m’avait fait ça. Je lui ai dit non."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Je m’appelle Marcello Clerici, petit. Tu peux m’appeler papa tant qu’elle a les ciseaux à la main. Ça me fait plaisir. Même une fois qu’elle aura fini, si tu veux. Georges, j’ai bien entendu sa réponse. Ce que je n’ai pas entendu, c’est ce que tu lui as dit après non. Et tous ces messieurs à qui tu disais papa, il y en a un qui est resté à te parler jusqu’à la fin de la coupe ?"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Elle m’a répondu très fort : « Catherine de Médicis, bon Dieu ! » Puis elle a approché sa bouche de la glace et elle a chuchoté. C’est moi qui ai dit : « J’aimerais bien vous embrasser. » Georges, j’ai eu le temps d’en avoir envie avant de le dire. Madame, ne dites plus rien une minute, s’il vous plaît. Je voudrais voir si j’en ai toujours envie."
+    },
+    {
+      "voice": "Charles Kinbote",
+      "text": "« Donne quand même. » Voilà ce que j’aurais voulu qu’il me dise. Depuis qu’il allait à l’école, quand on buvait dans le même verre, il le tournait pour ne pas poser ses lèvres où j’avais posé les miennes. Et ce n’était pas ma mère. Georges, la tienne vient de me rendre les deux moitiés sur une soucoupe. Je sais où habite mon frère. Je suis en train de me demander si je vais mordre dans la sienne avant de la lui apporter."
+    },
+    {
+      "voice": "Georges Duroy",
+      "text": "Non, Marcello, aucun n’est resté. Après non, je lui ai dit : « Tu sais, si tu veux qu’elle s’arrête, tu peux le lui dire. » Il m’a répondu : « Je le lui ai dit avant que tu arrives. » J’ai défait la serviette et je l’ai aidé à descendre. Maman, tant pis si c’est plus long à droite. Marcello, il te demande si tu sais remettre la roue de son camion. Il sait très bien le faire."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Ne lui dis pas que tu me l’as dit, Georges. Allô, petit ? Non, je ne sais pas faire. Pose le combiné sur un des annuaires, tu auras les deux mains libres. Tu m’expliques à mesure que tu le fais ? Le bruit, là, c’est le petit spitz qui pousse la boîte de poulet par terre. Attends, je vais m’asseoir par terre aussi. Quand tu auras remis la roue, fais rouler ton camion tout près du téléphone. J’aimerais bien l’entendre."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Charles, j’en avais toujours envie. J’ai embrassé la glace. Catherine a attendu que je me retire, puis elle a posé ses lèvres exactement sur la marque des miennes. J’étais tellement contente que j’ai ri. Elle aussi. Madame, vous avez un peu de mon rouge sur les dents."
+    },
+    {
+      "voice": "Charles Kinbote",
+      "text": "Je veux qu’il voie les traces et qu’il morde au même endroit. Thérèse, je t’envie. Je viens de mordre dans sa moitié. C’est ça, c’est tout à fait ce goût-là. Ah, Georges, tiens-moi la soucoupe une seconde, s’il te plaît. Je viens de finir ma moitié debout contre la porte et si tu ne me prends pas l’autre je vais la finir aussi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "The host appears as a god who can change the past of everyone who remembers her, and the person whose past she has never been able to change, one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Georges, je peux changer le passé de qui se souvient de moi. Si ta mère pose les ciseaux et que l’encoche reste sur ton oreille, qu’auras-tu encore envie d’aller lui dire ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Charles, tu as dépensé ton héritage pour refaire ce que tu avais gardé pour ton frère. Si ta mère lui en avait déjà donné, qu’est-ce que tu aurais voulu qu’il te dise à la sortie de l’école ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Charles, merci de me corriger : ce n’était pas ta mère. Est-ce que tu veux que ton frère goûte le même fruit que toi, ou qu’il voie les traces de tes dents et le mange quand même ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Charles, tu avais demandé à Georges de tenir la soucoupe. Je ne sais pas encore si tu veux qu’il t’empêche de manger le fruit ou qu’il puisse dire à ton frère ce que tu lui as laissé."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Charles Kinbote",
+      "text": "[The host speaks to you alone.] Tu lui demandes de courir. À six ans, tu n’avais pas eu besoin de lui demander de se dépêcher."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "[The host speaks to you alone.] Tu lui avais dit qu’elle en avait sur les dents. Cette fois tu dis qu’il en reste alors qu’elle n’a plus rien à enlever."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "[The host speaks to you alone.] Le chien est allé à la porte. À sa place, j’aurais attendu que tu me dises qui appeler."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Duroy",
+      "text": "[The host speaks to you alone.] Tu n’as pas demandé à tes enfants de lui donner ton adresse. Tu leur as demandé de répondre à l’endroit où le camion a heurté quelque chose."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marcello Clerici",
+        "lang": "es",
+        "line": "Hijos míos, la primera vez que me llamaron papá, el que llamó fui yo.\nMarqué mi propio número.\nAl oír el camioncito por teléfono, el perro se fue a esperarlo a la puerta.",
+        "translation": "My children, the first time they called me Dad, the one who called was me.\nI dialed my own number.\nOn hearing the little truck over the phone, the dog went to wait for it at the door."
+      },
+      {
+        "id": "P2",
+        "voice": "Charles Kinbote",
+        "lang": "ja",
+        "line": "兄ちゃん、六つのときは兄ちゃんの分をほっぺたに入れて、夕方まで待てたんだよ。\n今じゃ道を一本渡るだけだろ。\n走ってきてくれ。\nこっちから行くと、着くまでに食っちまう。",
+        "translation": "Big brother, when I was six I could keep your share in my cheek and wait until evening.\nNow there’s just one road to cross, right?\nCome running.\nIf I go from here, I’ll eat it before I get there."
+      },
+      {
+        "id": "P3",
+        "voice": "Georges Duroy",
+        "lang": "es",
+        "line": "Hijos míos, si alguna vez oís por teléfono que un camión de juguete choca contra el auricular, decid «¡Ay!».\nA los seis años llegué así hasta el tobillo izquierdo de un hombre cuya dirección nunca supe.",
+        "translation": "My children, if you ever hear over the telephone a toy truck bump into the receiver, say “Ow!”\nAt the age of six, that is how I got as far as the left ankle of a man whose address I never knew."
+      },
+      {
+        "id": "P4",
+        "voice": "Thérèse Raquin",
+        "lang": "es",
+        "line": "Me paso la lengua por un diente para enseñarte cuál.\nHaces lo mismo.\n«Todavía te queda un poquito».\nMiento.",
+        "translation": "I run my tongue over a tooth to show you which one.\nYou do the same.\n“You still have a little bit left.”\nI’m lying."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Georges Duroy",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Charles Kinbote",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Georges Duroy",
+    "Marcello Clerici",
+    "Thérèse Raquin",
+    "Charles Kinbote"
+  ],
+  "lang": "es",
+  "line": "Hijos míos, si alguna vez oís por teléfono que un camión de juguete choca contra el auricular, decid «¡Ay!».\nA los seis años llegué así hasta el tobillo izquierdo de un hombre cuya dirección nunca supe.",
+  "translation": "My children, if you ever hear over the telephone a toy truck bump into the receiver, say “Ow!”\nAt the age of six, that is how I got as far as the left ankle of a man whose address I never knew."
+}
