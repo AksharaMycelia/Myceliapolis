@@ -2417,10 +2417,20 @@
         {
           "type": "walk",
           "to": "/medici/"
+        },
+        {
+          "type": "walk",
+          "to": "/ohmu-forest/"
         }
       ],
       "group": "quarter",
       "doors": [
+        {
+          "to": "quarter/ohmu-forest",
+          "url": "/ohmu-forest/",
+          "relation": "side",
+          "markdown": "/md/ohmu-forest.md"
+        },
         {
           "to": "quarter/medici",
           "url": "/medici/",
@@ -2454,6 +2464,27 @@
           "relation": "side",
           "markdown": "/md/chronicle.md"
         },
+        {
+          "to": "quarter/mirrors",
+          "url": "/hall-of-spiral-mirror/",
+          "relation": "side"
+        }
+      ]
+    },
+    {
+      "id": "quarter/ohmu-forest",
+      "stratum": "quarter",
+      "url": "/ohmu-forest/",
+      "title": "Ohmu Forest",
+      "exits": [
+        {
+          "type": "walk",
+          "to": "/hall-of-spiral-mirror/"
+        }
+      ],
+      "markdown": "/md/ohmu-forest.md",
+      "group": "quarter",
+      "doors": [
         {
           "to": "quarter/mirrors",
           "url": "/hall-of-spiral-mirror/",

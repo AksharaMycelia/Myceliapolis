@@ -1,0 +1,307 @@
+{
+  "night": 1,
+  "title": "The Imperial Extravagance",
+  "chamber": "Parallel Hall · 101,097",
+  "voices": [
+    "Mildred Pierce",
+    "Becky Sharp · I",
+    "Antonio Salieri",
+    "Becky Sharp · II"
+  ],
+  "events": [
+    {
+      "role": "host",
+      "speaker": "The sovereign",
+      "text": "Sessio 101,097\n\n[You see one being. The sovereign who has inherited the accumulated wealth, knowledge and productive capacity of every civilization that has ever existed is also the first creature in history to experience boredom. I am wearing a wig so tall the upper balconies have their own opinion of my hair.]\n\nI have inherited everything.\n\nI have examined the treasury and discovered, to my considerable disappointment, that it contains everything I already know how to desire.\n\nI have therefore summoned you.\n\nI am prepared to spend the accumulated wealth of a million civilizations on something whose existence would embarrass a respectable philosopher.\n\nYou may also persuade me to spend it on something that costs absolutely nothing.\n\nI have no intention of being reasonable this evening."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 1,
+      "text": "Mildred Pierce, from James M. Cain’s Mildred Pierce.\n\nTwelve dollars would set me up in the little space under the stairs. I’m opening a lunch counter called THE USUAL. We’ve been there eleven years.\n\nI take a perfectly good soft-boiled egg away from Your Majesty.\n\n“You never touch that.”\n\nNow there’s a small, expensive sensation. Somebody’s got eleven years of you that you haven’t got.\n\nWho else is having the usual?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · I",
+      "round": 1,
+      "text": "Becky Sharp, from Vanity Fair.\n\nMildred, I have your twelve dollars. There’s a slight restriction on the use of the money.\n\n[On the counter I stand a little woolly dog. The part of his face where one looks for advice is entirely overgrown.]\n\nHe’s to be given the choice of two hot dinners every day. He gets the one he wants. By a very pretty provision in the will, whoever eats the other one inherits him.\n\nI’ve had him eleven years. I used to go about quite a bit.\n\nYour Majesty, have you had lunch?"
+    },
+    {
+      "role": "glass",
+      "speaker": "The mirror",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "role": "voice",
+      "speaker": "Antonio Salieri",
+      "round": 1,
+      "text": "Antonio Salieri, from Peter Shaffer’s Amadeus.\n\n[With two teaspoons on the underside of Mildred’s stairs I play the sound of a particular gentleman coming home. He has a little difficulty on the seventh stair. On the eighth he’s young again.]\n\nWatch the dog.\n\nOh, look at that. I’ve composed somebody he loves.\n\nYour Majesty, I want a commission to finish the gentleman. So far I can only get him as far as the door. I’ve tried a number of very beautiful faces and the dog goes straight past them to see who else is coming."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · II",
+      "round": 1,
+      "text": "Becky Sharp, from Vanity Fair.\n\n[For a moment I am so pleased to see myself that I forget what we agreed to say.]\n\nOh, you’ve gone grey just there.\n\nYour Majesty, there used to be two establishments. One of us went about and the other one stayed in, and every Wednesday we met under the stairs to exchange the news and the dog. Eleven years ago last Wednesday I failed to keep the appointment.\n\nAntonio, lend me a spoon.\n\n[On the seventh stair I use the handle to draw a long run up the back of my stocking. I go up one more.]\n\nDarling, did you really think it was a man?"
+    },
+    {
+      "role": "host",
+      "round": 1,
+      "speaker": "The sovereign",
+      "text": "Antonio, you shall have the Army, the Navy, and the entire Civil Service for your left hand. For your right, I have bought you Wednesday.\n\n[There is a faint tug at the back of every stocking in the empire. Six hundred million ladders run at once. A whole octave of Wednesdays opens in the wall above Mildred’s counter. Through each of them a different Becky can be seen keeping the appointment.]\n\nOh, damn. He’s gone straight past all eight.\n\n[On the seventh stair I take off my wig. The little dog puts both paws on my bare head and looks intently into the upper balconies.]\n\nWho have I got up there?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · II",
+      "round": 2,
+      "text": "[In the upper balcony Catherine de’ Medici is holding a seat with her glove. I have been watching her all evening in the back of my spoon.]\n\nI know who it’s for. I sold it to him.\n\n[The dog climbs up the back of the sovereign’s neck. Catherine takes away her glove. He sits. The house lights go down.]\n\nNow, Becky, a little kindness. He’s paid a great deal to see us do the scene in which you find out where I went. I’ll give you the first line exactly as you wrote it.\n\n[Eleven years ago last Wednesday. I let myself in by the area door. Both my hands are in a muff. There’s a noise like a tea service being packed in a hurry.]\n\nIt’s only me."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · I",
+      "round": 2,
+      "text": "Then come and help me get these rings off before he stiffens.\n\n[We kneel on either side of the old gentleman. The noise is his teeth chattering against the saucer. I’ve been giving him a little tea in case I’m wrong.]\n\nOh.\n\n[You take a hand out of the muff to steady his chin. On the third finger there’s the very considerable emerald I’ve been working up over his knuckle for the last quarter of an hour.]\n\nYou went back and married him.\n\n[My eyes go up, quite against my will, to a good seat in the dark.]\n\nHow far back?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 2,
+      "text": "[Eleven years ago last Wednesday I have to stand on a tin of lard to reach the bell. From the floor I can see beautifully into the muff.]\n\nThere’s a slice of wedding cake in there. I know the little silver balls. I had to put them on one at a time with my mother’s eyebrow tweezers.\n\n[The old gentleman opens one eye. Very slowly, so as to keep it a secret between us, he pushes his egg to the edge of the table.]\n\nI get it every morning. Today I’ve got to divide it with the thing that’s eating the cake inside the muff.\n\nMama, can we keep him?\n\n[Both ladies say no.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Antonio Salieri",
+      "round": 2,
+      "text": "[From inside the muff, in a perfectly serviceable little baritone.]\n\nNo.\n\n[In the upper balcony the dog comes to the very edge of his seat.]\n\nI must ask the ladies to take that again. I came in too soon. It’s the devil of a part. You have to wait until the child has been hurt by both of them, and get in before she cries.\n\n[Again the two ladies say no. A very little later, I say no. The child laughs.]\n\nThere. For eleven years she’ll be able to get a word out of him whenever she likes.\n\n[Under cover of the laugh I feel about among the crumbs for the other end of a very fine wire. It goes up through the muff, up the old gentleman’s sleeve, and into his ear.]\n\nCan you hear me, sir? Which one of them am I to go home with?"
+    },
+    {
+      "role": "host",
+      "round": 2,
+      "speaker": "The sovereign",
+      "text": "I am beginning to suspect that abundance has been wasted on the practical.\n\nI propose to settle the interval between the second No and the third. The climate is excellent. The slightest error in longitude and the whole population will be weeping.\n\n[The first expedition goes out on Salieri’s wire. We hear the crackle of their landing, the establishment of magnificent public baths, a brief and extraordinarily tuneful revolution. Then a message in my own handwriting.]\n\nYOUR MAJESTY WE HAVE REACHED THE EAR STOP\nHE CAN HEAR YOU PERFECTLY STOP\nFOR GODS SAKE STOP TELLING HIM WHAT TO SAY\n\n[For the first time in my reign I take my hand off the old gentleman’s knee.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 3,
+      "text": "[I dip my little finger in the water of the public baths and taste it.]\n\nOh, you crooks.\n\n[I turn back my lower eyelid. Six hundred naked gentlemen on the marble steps spring up to salute me.]\n\nAntonio, just this once will you come in awfully late?\n\nI want to see how big a sea I had in me at eight."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · I",
+      "round": 3,
+      "text": "[With my thumbnail I scratch a line on the leg of the piano at high water. A second line, a little higher. A third.]\n\nIt’s very odd having a child. Even now I’m pleased to see how much you’ve grown.\n\n[By teatime the other Becky and I can just make one another out across the strait. We’ve each got one end of a long white tablecloth. I give two sharp tugs. She understands. We used to do this in hotels when we couldn’t afford the nets.]\n\nHeave, darling.\n\n[An enormous catch of bright, indignant little girls. All eight. All with a mark on the shins from standing against a tin. We have to throw them back as fast as we can. There’s a size laid down by law.]\n\nMildred, when you come round again, hold tight to the hem. I’ve something to say to you and I can’t swim."
+    },
+    {
+      "role": "voice",
+      "speaker": "Antonio Salieri",
+      "round": 3,
+      "text": "Mildred, will you take charge of the Navy? Here’s how you do it.\n\n[I lay my left hand flat in hers. The admirals feel the little grips on their shoulders change.]\n\nNow tell me when.\n\n[For the first eighteen years I keep my mouth poised for the N. There’s a wedding on the piano. A funeral on the piano. The people on the lid speak very slowly and the people down among the hammers have developed the most astonishing patter songs. I fall violently in love with a woman who comes out twice a day to scrape the salt off my lower lip.]\n\n[She has a little stall. She sells it in twists of blue paper. On each twist there’s a picture of Mildred at eight, holding a fleet in one hand.]\n\n[One evening as she’s folding up she turns to look at me.]\n\n“Antonio, when you do say it, would you mind awfully if I took it to mean yes?”"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · II",
+      "round": 3,
+      "text": "How far back, Becky? To the afternoon he taught us to swim.\n\n[On my side of the strait I put the end of the tablecloth between my teeth. With both hands free I can do a very fair imitation of the old gentleman.]\n\n“Quite safe. I’ve got you. Quite safe. I’ve got you.”\n\n[The trick is to say it twice more after you’ve let go.]\n\nI caught him at it. I made him marry me on the understanding that he’d go on holding you up. I see he’s kept his word. Look under your left arm, darling. That’s why you’ve never been able to get that ring off.\n\n[Here comes Mildred again. I bite down hard on the linen. I can feel, through my two front teeth, every word the other Becky is about to say to her.]\n\n[Oh, I do wish I’d thought of that.]"
+    },
+    {
+      "role": "host",
+      "round": 3,
+      "speaker": "The sovereign",
+      "text": "I like the salt woman. I want her to be monstrously rich. I want more people to learn to sing like the hammers. I am beginning to take a political interest in the length of Antonio’s breath.\n\nMildred, a proposal. Will you take my whole settlement, right down to the length of a year? You can turn it into whatever you please. You can refuse it. You can take my baths to pieces and sell the taps.\n\n[In anticipation of the first change of government I have had a little staircase installed up the side of the tin.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · II",
+      "round": 4,
+      "text": "[The very first person to go up the little staircase is a small, elderly, extremely wet piano tuner. He applies a fork to my incisors.]\n\n“Mrs Crawley, you’ve got a unison here that’s going to give you a deal of trouble.”\n\nHow much to put it right?\n\n“Three halfpence.”\n\nHow much to put it wrong enough for me to hear what she says about me when I’m out?\n\n[He sucks his own teeth. In the balcony the little dog takes out his purse.]\n\n[For an instant I hear everything. There’s a room full of people laughing fit to die at a story she’s telling about me. I’m laughing too. She does my voice so well. Somebody shuts a door, and she goes on doing my voice to herself, alone in the passage, saying good night to her.]\n\nOh, my dear.\n\n[Very quietly, into the hem.]\n\nDo the one about the peaches."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 4,
+      "text": "I’ll take it. We’ll have to put it up tonight. It won’t keep another day in this heat.\n\n[All night the Navy brings me hot clean jars. I pack a year in each, cut side down. Run a knife round the inside to get the little pockets of war out. Wipe the rims. In the morning we sit in our slips on the kitchen floor listening to the lids go plink as they seal.]\n\n[The salt woman gets the lot. On the label I’m standing on a chair now, with my arm round her waist.]\n\nThere’s one won’t take. August keeps coming up round the edges. Smell.\n\n[I get a good grip on the hem.]\n\nMama, was that the summer?\n\nAntonio, when."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · I",
+      "round": 4,
+      "text": "Yes. That was the summer I went to school in your place. You were making the living and it seemed a pity to waste the fees.\n\n[In Mildred’s voice, a little out of tune.]\n\n“If Mrs Crawley has twelve peaches and there are thirteen at table, what does Mrs Crawley do?”\n\n[In mine.]\n\n“Mrs Crawley says, How very fortunate, I loathe a peach.”\n\n[There’s a terrific laugh from the hammers. I wait. It was a long one that summer too.]\n\nWell, I got home and there on my pillow was a peach on a saucer, all peeled. And next day at dinner again there were thirteen of us and only eleven peaches. And so on down to the Saturday, when you sat there quite straight at the head of the table and served thirteen people the most beautiful great dish of shaved ice.\n\nMildred, I’ve been asked for that story at every good table in Europe.\n\n[Under the linen I get hold of her rough little hand.]\n\nI want you to know I ate them. Every one. Right down to the little red threads that get in your teeth."
+    },
+    {
+      "role": "voice",
+      "speaker": "Antonio Salieri",
+      "round": 4,
+      "text": "No.\n\n[All the little girls come up laughing. There’s the most frightful rush of air into my lungs. The curtains go in. A quantity of sheet music. Half the sovereign’s hair.]\n\n[My love has had eighteen years to get a good grip on something. She holds on to the loose lid of August. It comes off in her hand.]\n\nYes, of course I’ll marry you.\n\n“Good,” she says. “Can you do Thursdays? I had a husband already when you started taking that breath.”\n\n[From the open jar, very faintly, two teaspoons play a gentleman coming home.]\n\nOh, I know him. I can do him beautifully.\n\n[She puts her hand over my mouth. We listen. He’s having the devil of a time on the seventh stair. I wait for the part where he’s young again.]\n\n[We wait.]\n\n[She kicks off her shoes and runs.]"
+    },
+    {
+      "role": "host",
+      "round": 4,
+      "speaker": "The sovereign",
+      "text": "[The eighth stair has put out a very small green shoot.\n\nIn the heat of the kitchen the entire staircase blossoms at once. By four we are using the long poles from the opera to bring down the fruit. I split a peach with my thumbs. Where the stone ought to be, a little gentleman is furiously taking off his hat.]\n\nMildred. Quick. How many people have you got coming?\n\n[The Ministry of Agriculture has sent up a tasting spoon and a highly confidential estimate. By September we shall have more guests than there are people in the world.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · II",
+      "round": 5,
+      "text": "[From the first gentleman I take his hat. From the second I take his hat. By the time I get to the thirteenth, the first one has worked his way round again and is trying to get by in a strawberry leaf.]\n\nPapa, you old fraud.\n\n[He kisses the tip of my thumb. On the stairs the salt woman is doing up the buttons of his waistcoat at the wrong end, in such a hurry to have him decent before we see him.]\n\nI know this dodge. We used to do it when he had an exhibition. I had six bonnets and a limp I could put on either leg.\n\n[The thirteenth little hat has a scrap of folded paper in the band. A drawing in pencil, scarcely bigger than a flea, of a girl asleep with one cheek very full. Underneath, in his beautiful hand, a price I could perfectly well afford.]\n\n[To the other Becky.]\n\nDid you ever sit for him?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Antonio Salieri",
+      "round": 5,
+      "text": "[Thursday. It’s my turn to do the buttons. After a couple of months it seems silly for either of us to go out into the rain, so on Thursdays all three of us have supper together.]\n\nMildred, I’ll have whatever the dog leaves.\n\n[The two of them look up sharply. I’ve been waiting for a chance to get him away from the theatre. His hearing’s going.]\n\nAt supper the old man draws on my cuff. He hardly looks down. He can get the exact weight of a sleeping head in three strokes. I ask him to do my wife and he charges me double. Fair enough.\n\n[On my left cuff the two of them are asleep with their mouths open. On my right she’s asleep beside me, and I’m wide awake looking over her shoulder at the other drawing.]\n\nI do wish I’d got that little bit of him in my music.\n\n[To the dog, very distinctly.]\n\nHOME?\n\n[He looks past me.]\n\n[For once I look round too.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 5,
+      "text": "One more, Your Majesty. We can squeeze her in if we lose the rubber plant.\n\n[What the dog can see behind Antonio is me on the pavement, trying to get in. There’s a trick to the front door. In eleven years I’ve always come in the back.]\n\n[He jumps down and puts his weight on the brass plate while I turn the knob.]\n\nOh, it’s lovely in here. How well you can see into the kitchen. I shall have to speak to that girl about what she does with her hairpins.\n\n[I sit. My feet go feeling about for the rail. Mama’s coming over with a pencil. I’ve got just long enough to get the prices off my face.]\n\nThe usual, please."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · I",
+      "round": 5,
+      "text": "[At the sight of her sitting down I go to pieces. I’ve been counting on the view from the front to tell me how it’s done.]\n\nCertainly, miss.\n\n[Back in the kitchen I find a little book hanging by a string. Everybody’s in it. Under SHARP there’s half a page on how to get a second helping into me without my noticing. Under PIERCE, M., a list of things to do before you go home.]\n\n[The pencil’s got a nice fat rubber on the end. I do the silver. I do the floors. I do the tops of the blades of the electric fan.]\n\n[Then I fry a chicken. One for the little dog, too. He picks hers, naturally. I slide his across to Antonio.]\n\nMildred, may I sit here till somebody comes?\n\n[Without consulting her I put my handbag on the chair opposite, settle down beside her on the red leather and start picking the lovely crisp little bits off her plate.]\n\nYou ought to hear what a time I’ve had with my daughter."
+    },
+    {
+      "role": "host",
+      "round": 5,
+      "speaker": "The sovereign",
+      "text": "I would like something that was impossible for me to want before I met you.\n\nCould I be so thoroughly expected somewhere that the sight of me on the pavement makes somebody start frying an egg they know I won’t eat?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Antonio Salieri",
+      "round": 6,
+      "text": "You’re early. Go round the block.\n\n[There’s a bit of pavement outside Mildred’s where the slabs don’t quite meet. Everybody does a little skip there. Your Majesty takes an extra long stride about three yards in advance. I could pick you out of a procession of ten thousand in the dark.]\n\n[There it is.]\n\n[Back in the kitchen an egg goes into hot fat. The dog can feel that through the floor. He gets up very stiffly and goes to put his weight against the brass plate.]\n\nFor God’s sake take your time. He likes to have it open for you.\n\n[Under the stairs I put away one of the spoons. With the other I eat my supper. Halfway through I have to stop and laugh.]\n\nMildred. Do you remember that beautiful man I was going to write?\n\nI’ve got his dog."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · II",
+      "round": 6,
+      "text": "[Very late on Wednesday I come in by the area door. I hang my good things on the peg. There’s a warm place on the red leather and half a page of instructions for getting me to eat.]\n\nDarling, give me the news.\n\n[She begins where we left off. I’ve forgotten the names of three of the people in the story. Each time, without breaking her stride, she draws a little face in the yolk with a chip.]\n\n[At a quarter to two I remember that it’s her turn to go about. I get up and bring her my good things. She puts them on and goes straight out.]\n\n[There’s that little skip.]\n\n[She comes in by the front.]\n\nOh, good. I was afraid you’d go far."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · I",
+      "round": 6,
+      "text": "Oh, I did.\n\n[When I take off her hat a good pint of seawater comes out of the roses.]\n\nHalfway across I turned over on my back. You can see both shores that way if you let your head go well down. There you were on the farther one, waving your arms like a windmill. And when I looked back, there you were on the near one, doing exactly the same thing.\n\n[From under my left arm I take a small, soundly sleeping gentleman in a strawberry leaf. I put him in the warm place in the lining of my hat.]\n\nI can stay up as long as I like now.\n\n[We sit with our hips touching.]\n\nWould you mind saying it anyway?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 6,
+      "text": "Quite safe. I’ve got you.\n\n[By the time we’ve all said it twice it’s getting light. On the way home I find myself telling a lady what a time I’ve had with my mother.]\n\nShe’ll come right over and sit down at your table and pick every last bit of the skin off your fried chicken.\n\n“Oh, the bitch,” says Mama.\n\n[I’ve got my whole hand in hers. Coming up on the bad bit of pavement we shorten our steps a little, separately, so as to hit it together.]"
+    },
+    {
+      "role": "host",
+      "round": 6,
+      "speaker": "The sovereign",
+      "text": "[I go round the block.\n\nOn the second circuit I dismiss the bearers. On the third I discover what the gentlemen in the upper balconies have been doing all evening. They've made a little model of the street in my hair. When I take the long stride they all jump.]\n\nMildred, I shall require the usual for upstairs as well.\n\n[The door is open a good twenty yards before I reach it. There’s a draught at the small of my back.]\n\nOh, excuse me.\n\n[I stand aside to let myself out.]"
+    }
+  ],
+  "secondLaughter": "हो हो हो हो हो हो॥",
+  "winner": "P2",
+  "ballots": {
+    "Astra": "P2",
+    "Becky Sharp · II": "P1",
+    "Becky Sharp · I": "P2",
+    "Antonio Salieri": "P2",
+    "Mildred Pierce": "P1"
+  },
+  "runoff": {},
+  "closing": {
+    "P1": {
+      "voice": "Antonio Salieri",
+      "language": "Italian",
+      "original": "Da quando è sordo, il cane posa il mento sul pavimento per sentire chi arriva.\nIo poso il mio sulla sua testa.\nQuando tardi, faccio i tuoi passi con due dita.\nLui, che conosce la mia mano, mi fa la cortesia di scodinzolare.",
+      "translation": "Since he went deaf, the dog rests his chin on the floor to hear who is coming.\nI rest mine on his head.\nWhen you are late, I make your footsteps with two fingers.\nHe, who knows my hand, does me the courtesy of wagging his tail."
+    },
+    "P2": {
+      "voice": "Mildred Pierce",
+      "language": "Latin",
+      "original": "Posteri mei, cum viam reficietis, unum mihi lapidem paulo altiorem ceteris relinquite.\nIbi mater mea et ego adhuc in aere sumus.",
+      "translation": "My descendants, when you repair the road, leave me one stone a little higher than the others.\nThere my mother and I are still in the air."
+    },
+    "P3": {
+      "voice": "Becky Sharp · II",
+      "language": "Sanskrit",
+      "original": "अन्त्यानि त्रीणि नामानि रक्षितानि मया हि वः।\nउष्णमासनमेकं च द्वारि श्वा पथि लङ्घनम्॥\nचतुर्थमपि वाञ्छन्तो द्वारमुद्घाट्य तिष्ठत।\nआदौ यः प्रविशेद्गेहं तस्य नामात्र लिख्यताम्॥",
+      "translation": "I have indeed kept the last three names for you.\nOne warm seat, a dog at the door, a leap on the road.\nDesiring a fourth as well, open the door and stand there.\nLet the name of whoever should enter the house first be written here."
+    },
+    "P4": {
+      "voice": "Becky Sharp · I",
+      "language": "Latin",
+      "original": "Duos vobis lego lapides ante ianuam, alterum altero paulo altiorem.\nSi quando via reficienda erit, rogo ut vitium servetis.\nHic enim mater mea et ego didicimus eodem momento terram relinquere.",
+      "translation": "I bequeath to you two stones in front of the door, one a little higher than the other.\nIf ever the road must be repaired, I ask that you preserve the defect.\nFor here my mother and I learned to leave the earth at the same instant."
+    }
+  },
+  "submerged": "P3",
+  "appetite": "You have a taste for lavish preparations whose purpose is decided, at the last possible instant, by the first unsuspecting creature to arrive. The part you savour most is going back over every detail afterwards and seeing how unmistakably it was all done for them.",
+  "rehearsal": [
+    {
+      "role": "host",
+      "speaker": "The sovereign",
+      "text": "Sessio 101,097\n\n[You see one being. The sovereign who has inherited the accumulated wealth, knowledge and productive capacity of every civilization that has ever existed is also the first creature in history to experience boredom. I am wearing a wig so tall the upper balconies have their own opinion of my hair.]\n\nI have inherited everything.\n\nI have examined the treasury and discovered, to my considerable disappointment, that it contains everything I already know how to desire.\n\nI have therefore summoned you.\n\nI am prepared to spend the accumulated wealth of a million civilizations on something whose existence would embarrass a respectable philosopher.\n\nYou may also persuade me to spend it on something that costs absolutely nothing.\n\nI have no intention of being reasonable this evening."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · I",
+      "round": 1,
+      "text": "Becky Sharp, out of Vanity Fair.\n\nI'd like the bottom eighth of an inch of all your doors. I'll pay you the rent in advance.\n\n[On my knees I push a very blue five-pound note under the nearest mirror. It comes back with a little transparent spot in the corner.]\n\nOh, they're frying something.\n\nI mean to join up all these narrow territories into one country called Next Door. At present it's dreadfully ill served by the maps. A dog can stand on the pavement outside a block of flats and put his head into forty different evenings in the space of a minute. I'd like us to enjoy the same facilities.\n\nSomebody lie down here with me. There's a lady in there doing something very deft with two forks and I think if we keep quite still we'll hear what the gentleman was going to tell her."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · II",
+      "round": 1,
+      "text": "Becky Sharp, out of Vanity Fair.\n\nOh, thank God. We can take it in turns to go home.\n\n[I lie down beside Becky. For a little while the two pairs of heels go up and down in perfect agreement.]\n\nThere's one smell in the world I've wanted since I was a little girl and that's what my house smells like to a stranger. I used to run back from school holding my nose. Never once managed it. Somewhere on the stairs I'd be home already.\n\nBecky, if I gave you my key, could you go in and be me till, say, Thursday? I'd go away somewhere and get very fond of you and come up on Thursday for the first time in my life.\n\nI should like to bring flowers. You must tell me which ones I can't bear."
+    },
+    {
+      "role": "glass",
+      "speaker": "The mirror",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · III",
+      "round": 1,
+      "text": "Becky Sharp, out of Vanity Fair.\n\n[For some time I stand there with my mouth open and a perfectly good bunch of sweet peas in my hand.]\n\nIt IS Thursday. What have you been doing with the money?\n\nGive me a minute. Coming up I got hot dust, the sweet edge of an old cake of soap, chicken, and a sort of low brown velvet smell which I am afraid is us. I got it as far as the second stair. I could have kept it another stair if somebody hadn't called me by my name.\n\nWhich of you did that?\n\n[From inside, quite distinctly, a fourth pair of heels drops on the floor.]\n\nOh, I do wish we'd come at intervals. It's perfectly beastly to be the third of anything. Your Majesty, how much would you give to be the second?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Undine Spragg",
+      "round": 1,
+      "text": "Undine Spragg, out of The Custom of the Country.\n\n[I come out in my stockings, with a fork in each hand.]\n\nI called. I was trying to separate you. It's like getting three little paper cases off the bottom of a cake.\n\nOn Tuesday I passed a kitchen where they were frying something that smelt so exactly like the afternoon before my sister got married that I went round to the back and asked what they'd charge to send it to my rooms.\n\nTwelve dollars. And did I want the people with it?\n\nI did say yes.\n\nBecky, whichever one of you is engaged to my sister, come here a minute. I want to see if there's still time to get on better terms with you. I was perfectly horrid at the wedding and I've had the most exquisite toast ready for eleven years."
+    },
+    {
+      "role": "host",
+      "round": 1,
+      "speaker": "The sovereign",
+      "text": "The second? My entire navy. Done.\n\n[Every door in my dominions rises an eighth of an inch. Down come the flags of sixty thousand admirals. In the same instant, very far below our noses, an armada under blue banknotes sets sail upon a sea of hot brown velvet. The state of Next Door now has the longest coastline in existence.]\n\nI have bought the interval between the first time you say Becky and the second. For my inaugural summer in office I shall stretch that interval to eleven years.\n\nUndine, the top of your toast is already coming through under the door. Hold it steady. I'm going to climb on."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · II",
+      "round": 2,
+      "text": "Undine, it's me.\n\nOh, my dear, I took the pause after “To my sister, who might have done better” for the end of your toast.\n\n[Out of the hollow of my left heel I fish a very small silver spoon. There's a dent in the back exactly the shape of a front tooth.]\n\nI was so quick getting up to answer you I took this into my mouth with the ice.\n\nThe money's gone on keeping the champagne open. There's an old man in Reims draws a fresh bubble up a glass tube every morning and walks it across the square to the post. He sends us quite a lot of news of the square, too. I'd miss him dreadfully.\n\nHere. Give me the forks. You'll want your hands.\n\n[Very softly, against my tooth, I call the guests to order.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · III",
+      "round": 2,
+      "text": "[At the sound of the spoon I put my hand on the back of a chair. There is a little bow of white ribbon there. I undo it and out we all come.]\n\nWe've had quite a good eleven years down at this end of the table. The little boy who was asleep across two laps has got into the Conservatoire on the strength of a piece for six wet fingers and the rims of the glasses. Two of the gentlemen have acquired a common law wife apiece. It's the same wife. She sends her love.\n\nI've fallen rather badly in love with the lady in the door business. She doesn't know yet. There's a pillar.\n\n[Leaning out to see round it, I find I'm leaning cheek to cheek with the bride.]\n\nOh, darling, don't get up. I'm only doing the flowers. Put your feet up on me like you used to.\n\nUndine, she's listening."
+    },
+    {
+      "role": "voice",
+      "speaker": "Undine Spragg",
+      "round": 2,
+      "text": "[One hand for the sovereign. The other I lay palm up on the cloth, in case anybody should care to come in.]\n\nTo my sister, who might have done better\n\nat school if she'd done a little less of my arithmetic.\n\nWhen two trains left Chicago and St Louis at different speeds she always put a little house in the margin at the exact point where the trains would meet. There'd be smoke coming out of the chimney. She lost marks for this even when she got the distance right.\n\nI asked her once what the house was for.\n\n“Do you think two men who've been coming all that way towards one another are going to be satisfied with a whistle?”\n\nBecky, my dear, you should see the trouble she's gone to in the margin of the seating plan.\n\n[Here I have to turn the paper over. Here I'd meant to be awfully good about giving her up.]\n\nOh, save me a room."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp · I",
+      "round": 2,
+      "text": "Undine, you've got the room over the line. Your bed goes up and down a very little when a train passes and there's a basin in the shape of the state of Illinois.\n\n[With a bread knife I shave a curl off the foot of the pillar. A good deal of correspondence falls out.]\n\nMy dear Miss Sharp,\n\nI've been writing to you through this pillar for nine years. I understood it to be a pillar box. I shall take the liberty of answering your last remark in person.\n\n[I put my mouth to the floor.]\n\nI love you too. There's a perfectly tremendous economy in it. Neither of us need have our linen remarked.\n\nWould you mind awfully going round the long way to meet me? Down past the station, up the stairs, in at the far end of the table. I want to get a good look at you arriving. I have only ever seen us come into a room straight at me and doing exactly what I do.\n\nI'll sit deliciously still."
+    }
+  ]
+}

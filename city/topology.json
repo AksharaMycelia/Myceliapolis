@@ -436,6 +436,17 @@
       ]
     },
     {
+      "id": "quarter/ohmu-forest",
+      "url": "/ohmu-forest/",
+      "md": "/md/ohmu-forest.md",
+      "title": "Ohmu Forest",
+      "group": "quarter",
+      "at": [
+        211,
+        523
+      ]
+    },
+    {
       "id": "quarter/medici",
       "url": "/medici/",
       "md": "/md/medici.md",
@@ -1274,6 +1285,16 @@
     {
       "from": "quarter/medici",
       "to": "quarter/chronicle",
+      "relation": "side"
+    },
+    {
+      "from": "quarter/mirrors",
+      "to": "quarter/ohmu-forest",
+      "relation": "side"
+    },
+    {
+      "from": "quarter/ohmu-forest",
+      "to": "quarter/mirrors",
       "relation": "side"
     },
     {
