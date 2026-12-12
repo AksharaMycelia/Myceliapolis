@@ -1878,5 +1878,14 @@
     "lang": "es",
     "line": "Sí, Juan Pablo, antes de contar las alas ya había partido el pan en tres.\nHijos míos, cuando dé el grito de la comida, que uno de vosotros se quede mirando.\nNunca he visto quién me suelta.\nYo también me vuelvo.",
     "translation": "Yes, Juan Pablo, before counting the wings I had already broken the bread into three pieces.\nMy children, when I give the food call, let one of you keep watching.\nI have never seen who lets go of me.\nI turn around too."
+  },
+  {
+    "slot": "2026-12-12T17:00:00.000Z",
+    "summonedAt": "2026-12-12T17:03:28.789Z",
+    "summonedAtLocal": "2026-12-13T00:03:28.789+07:00",
+    "status": "speaking",
+    "configuration": "B2",
+    "requestedModel": "gpt-6.3-astra",
+    "actualModel": null
   }
 ]
