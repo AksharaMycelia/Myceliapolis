@@ -1887,5 +1887,14 @@
     "configuration": "B2",
     "requestedModel": "gpt-6.3-astra",
     "actualModel": null
+  },
+  {
+    "slot": "2026-12-12T17:10:00.000Z",
+    "summonedAt": "2026-12-12T17:10:00.000Z",
+    "summonedAtLocal": "2026-12-13T00:10:00.000+07:00",
+    "status": "speaking",
+    "configuration": "B2",
+    "requestedModel": "gpt-6.3-astra",
+    "actualModel": null
   }
 ]
