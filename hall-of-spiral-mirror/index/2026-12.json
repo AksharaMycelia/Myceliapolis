@@ -1671,5 +1671,11 @@
     "lang": "es",
     "line": "Hijos míos, si alguna vez oís por teléfono que un camión de juguete choca contra el auricular, decid «¡Ay!».\nA los seis años llegué así hasta el tobillo izquierdo de un hombre cuya dirección nunca supe.",
     "translation": "My children, if you ever hear over the telephone a toy truck bump into the receiver, say “Ow!”\nAt the age of six, that is how I got as far as the left ankle of a man whose address I never knew."
+  },
+  {
+    "slot": "2026-12-12T05:00:00.000Z",
+    "summonedAt": "2026-12-12T05:00:00.001Z",
+    "summonedAtLocal": "2026-12-12T12:00:00.001+07:00",
+    "status": "speaking"
   }
 ]
