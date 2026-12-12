@@ -1,5 +1,235 @@
 {
   "night": 2,
   "title": "The Academy of Impossible Senses",
-  "pending": true
+  "chamber": "Parallel Hall · 101,098",
+  "voices": [
+    "Chihiro",
+    "Chiyo",
+    "Ripley",
+    "Alma"
+  ],
+  "events": [
+    {
+      "role": "host",
+      "speaker": "The examiner",
+      "text": "Sessio 101,098\n\n[The examiner at the Academy of Impossible Senses is also the specimen. I have been pinned through the waist to a vast sheet of ivory paper. I can revolve with considerable grace. Behind me, twelve thousand technicians are putting the finishing touches to an examination for which we have yet to find a subject.]\n\nEvery sense I possess has passed its examination. I begin to suspect the examiners have been looking up the answers in my anatomy.\n\nTeach me a sense I lack. You may operate.\n\nI shall be particularly interested to see you use it on something in this room."
+    },
+    {
+      "role": "voice",
+      "speaker": "Chihiro",
+      "round": 1,
+      "text": "Chihiro, from Call Me Chihiro. Here, put your tongue against the pin. I’ve had a toothache in a dog across town since Tuesday. There, did you get the little crunch? That’s the last of the chicken I paid for. I want to stay connected long enough to taste what he picks up of his own accord."
+    },
+    {
+      "role": "voice",
+      "speaker": "Chiyo",
+      "round": 1,
+      "text": "Chiyo, from Memoirs of a Geisha. Chihiro, you paid? Open wide. [I swing my left eyetooth out on its little brass hinge.] Every time they write “the dog ate” I get a mouthful of feathers. Examiner, turn once against the grain of the paper. See if you can feel which way the chicken was going."
+    },
+    {
+      "role": "glass",
+      "speaker": "The mirror",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 1,
+      "text": "Ripley, from The Talented Mr. Ripley. [I bite the corner of the sheet. My little rubber teeth print ATE in violet.] See how easy it is to get a witness? This red ring off her ankle is mine. Eight. I want one thing Eight did in her life that had nothing to do with anybody’s dinner. Chiyo, let me have a flight feather."
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma",
+      "round": 1,
+      "text": "Alma, from Phantom Thread. [I upend my red cup on the paper. The yeast lifts it a little.] Examiner, slip a finger under the rim. I’ve three tongues in the heel of my hand. Two are calling me Mama. Feel that lovely cool spot under your nail? That’s the third one deciding whether to. I’d like to keep her that much room."
+    },
+    {
+      "role": "host",
+      "speaker": "The examiner",
+      "text": "[One turn against the grain. The entire east wing of the Academy puckers up under my nail.]\n\nShe was going uphill. How very odd. The slope gets steeper as I get nearer the top, and now I can taste a slope in the opposite direction, quite cold.\n\nI have had the technicians unroll the paper to its full extent. There is room enough for a mountain range. Chiyo, would you care to walk on my tongue? I should like to know if we reach the same summit."
+    },
+    {
+      "role": "voice",
+      "speaker": "Chiyo",
+      "round": 2,
+      "text": "[I lay a long barred feather in Ripley’s palm and take off my shoes.] Watch the hinge, Examiner. It swings downhill. One step, two, three—oh, you’ve got a hollow up here, full of warm dry earth. My tooth’s going round like a compass over a magnet. Would you mind awfully if I lay down and kicked?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma",
+      "round": 2,
+      "text": "Kick some earth this way, Chiyo. [I bank it round my cup. A little hill in the exact shape of a breast, damn it.] Examiner, trace the cold slope back with your nail. Tell me where it forks. Every road I’ve ever built for a child comes out at my chair."
+    },
+    {
+      "role": "voice",
+      "speaker": "Chihiro",
+      "round": 2,
+      "text": "[I open wide. A thin pink receipt curls out over my lower lip.] Twelve, with delivery. Ripley, can you print something besides ATE? He’s got his sore tooth up against a cold bicycle spoke. I’d like to ask him very quietly which of us put it there."
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 2,
+      "text": "Backwards on the back of your receipt, Chihiro, I can give you an ETA. [I slip the quill through Eight’s ring and set it spinning in the hollow.] Examiner, lie very still. Feel that tick every revolution? She’s got a nick in the long edge. I’d know her anywhere by that little fault in the wind."
+    },
+    {
+      "role": "host",
+      "speaker": "The examiner",
+      "text": "Kick, Chiyo. I'll lie still.\n\n[My nail travels in a perfectly straight line. On the ninth tick I feel it part company with the flesh. One continues along the spoke. The other is on its way to Alma's chair.]\n\nAlma, the fork is in the finger. May I give it to you? I want to take the examination myself. Will one of you please arrange for me to be quite wrong about something?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Chiyo",
+      "round": 3,
+      "text": "[I kick a fine shower over Alma’s cup. Behind my back I unhook my tooth and put it in the hollow, root up.] Here’s your practical. There’s something growing on your tongue. Tell us what it’ll be in August. Ripley, give that thing a turn, I’m beginning to itch deliciously under both arms."
+    },
+    {
+      "role": "voice",
+      "speaker": "Chihiro",
+      "round": 3,
+      "text": "Give me the ETA, Ripley. [I fold the pink strip into a little tent over the pin.] Examiner, shelter in here with me. Feel how that spoke’s singing in our teeth? Tell me which way the boy on the bicycle is turning. I’ve just felt the boy put his whole weight on the stand and go indoors."
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma",
+      "round": 3,
+      "text": "Yes. [I take the finger. My first two lick the salt off it. The third gets in between nail and flesh and whistles through the split.] Chihiro, is the dog coming? Oh, I know that whistle. I used to do it down the necks of bottles when they locked us girls in for the night."
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 3,
+      "text": "[I stamp ETA on the tent flap and give Eight a turn.] Chiyo, lift your arms. Oh, look. Two little shutters in the dust, opening and closing. Examiner, shut your eyes. I’ll turn the ring or I’ll turn the feather. Tell me when you feel the bird."
+    },
+    {
+      "role": "host",
+      "speaker": "The examiner",
+      "text": "[I crawl into the tent and shut my eyes.]\n\nThe boy is turning in his bed, towards the wall. In August there will be a full set of milk teeth on this hill and I shall be able to pronounce the letter F again.\n\nNow, Ripley. Now I feel the bird.\n\n[There is a long pause.]\n\nOh dear. I felt her most distinctly when Alma said “us girls.”"
+    },
+    {
+      "role": "voice",
+      "speaker": "Chihiro",
+      "round": 4,
+      "text": "Alma, he came as far as the end of the whistle. [I part the flaps with my tongue.] He’s nosing about in a heap of empties. Oh, I hate this bit. The instant I think how nice a little milk would be for him, my receipt gets an inch longer. Examiner, will you hold the end and pull when you hear me think?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Chiyo",
+      "round": 4,
+      "text": "Wrong, Examiner. In August I’ll be thirty miles away at my sister’s wedding and I mean to have that tooth in for the photographs. [I lift my elbows. Dust runs in at the shutters, right down to the skin.] Ripley, there’s room in this bath for two. Come roll. I think we can get her to do it again."
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma",
+      "round": 4,
+      "text": "Eight was the best of us. She could blow the cork out of a bottle at the far end of the dormitory. [I set my cup up on its foot. The yeast has risen all the way to the lip.] There, I’ve done it again. Ripley, catch me by the wrist the next time I start giving somebody a childhood."
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 4,
+      "text": "I had both hands in my pockets, Examiner. [I roll in beside Chiyo and take Alma by the wrist.] God, I wanted the cork. Here, feel the ring inside my fist. Three deep scratches on the inside, where her leg went. I’d give you every tooth in my head if you could keep me from putting her in a little striped dress."
+    },
+    {
+      "role": "host",
+      "speaker": "The examiner",
+      "text": "[I take the end. Before Chihiro thinks anything at all I give it a tremendous pull. The sheet of ivory paper comes away from the wall. On the back, in my own hand, twelve thousand orders for little striped dresses, graded by size.]\n\nI can hear myself thinking in your voice, Chihiro. I've been doing it all evening. It has a beautiful clear tone.\n\nI'm going to put the end between my teeth. Somebody pull when you hear something ugly."
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma",
+      "round": 5,
+      "text": "[I pull.] “Graded by size.” That’s my voice. You should hear how sweetly I can say “still a little big for you.” Ripley, let me put my hand in yours, palm to palm. If she whistles again, you’ll have to let her do it right into the scratches."
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 5,
+      "text": "[I close our palms. The whistle goes into the scratches. My front teeth come loose like two little purple corn kernels.] Alma, give it a quarter turn. I feel a fourth groove coming. Examiner, put your ear to my elbow. Can you hear how old the first three are getting?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Chiyo",
+      "round": 5,
+      "text": "[I dig my tooth out and snap it home.] Pull again, Alma. I heard myself say “again.” I’ve been lying here in this lovely hot dirt trying to sell you my afternoon as hers. Hand me the smallest dress. I’ll need something to spit into."
+    },
+    {
+      "role": "voice",
+      "speaker": "Chihiro",
+      "round": 5,
+      "text": "[I put the smallest dress in Chiyo’s hands. I keep a button.] Examiner, I’d quite like him to go on hurting. That’s how I know where he is. Did you hear how clear I was just then? [I bite the thread through.] Oh. Where’s he gone?"
+    },
+    {
+      "role": "host",
+      "speaker": "The examiner",
+      "text": "[I put my ear to Ripley's elbow. At first I hear the enormous labour of three scratches getting older. Then one of them gets very young indeed.]\n\nChihiro, I've just had the most violent impulse to tell you where he is. It came in at the waist, where the pin goes through.\n\n[With both hands I work the pin out. I hand it to Chihiro.]\n\nWould you mind trying me once more? I should like to find out what I can still feel when I'm free to go."
+    },
+    {
+      "role": "voice",
+      "speaker": "Chihiro",
+      "round": 6,
+      "text": "[I put the pin through a hole in the button and spin it on the pink slip.] Examiner, go as far as you please. When you can’t hear it anymore, see if you’re still leaning this way. There’s a taste of pond in my mouth. Oh, I hope it’s him. I don’t remember ordering a pond."
+    },
+    {
+      "role": "voice",
+      "speaker": "Ripley",
+      "round": 6,
+      "text": "[With the last of my violet I take a rubbing of the inside of the ring on my wrist.] Four now. I was here for one. There’s a start. Examiner, on your way out, would you whistle a little? I want to see if I can tell which of these four is ours with my hand shut."
+    },
+    {
+      "role": "voice",
+      "speaker": "Alma",
+      "round": 6,
+      "text": "[A quarter turn. I pull again, very gently, till the strip slides out between the Examiner’s teeth.] Ripley, open a crack. There’s a draught going through us both. [I sit down in my chair with my red cup and the two who call me Mama.] Examiner, if you feel a cool place under the door, mind your feet."
+    },
+    {
+      "role": "voice",
+      "speaker": "Chiyo",
+      "round": 6,
+      "text": "[I spit into the stripes. A whole wet fan of feathers opens out.] Examiner, on your way down, would you drop this at the laundry? Tell them I want the dress back with the stain in. It’s the only picture I’ve got of the two of us."
+    },
+    {
+      "role": "host",
+      "speaker": "The examiner",
+      "text": "[I whistle all the way down to the laundry. At the counter I ask for the dress back with the stain in. The woman writes this down without looking up. I can no longer hear the button.]\n\nExcuse me. How long has this street been on a hill?\n\n[She pours a little starch on the counter. It stays in a perfectly round puddle.]\n\nOh.\n\n[For a long time I stand there, leaning.]"
+    }
+  ],
+  "secondLaughter": "हो हो हो हो हो हो॥",
+  "closing": {
+    "P1": {
+      "voice": "Alma",
+      "language": "Hindi",
+      "original": "मैंने दरवाज़ा नीचे से एक उँगली भर कटवा दिया है। अब दूर कहीं कोई रेलगाड़ी सीटी बजाती है तो फूलते हुए आटे पर सलवटें पड़ जाती हैं। तुम्हारा नाम रखे बिना इतने बरस निकल गए। आज बड़ी मुश्किल से मैंने ख़ुद को उस गाड़ी का नाम रखने से रोका।",
+      "translation": "I’ve had a finger’s breadth cut off the bottom of the door. Now when a train whistles somewhere far away, wrinkles form on the rising dough. So many years went by without my giving you a name. Today I stopped myself with great difficulty from giving that train a name."
+    },
+    "P2": {
+      "voice": "Ripley",
+      "language": "Japanese",
+      "original": "子供たちよ、赤い輪の内側には傷が四本ある。一本は私たちがつけた。どれだか教えてやろうと、今朝から爪でなぞっていたら、五本になった。",
+      "translation": "Children, there are four scratches on the inside of the red ring. We made one of them. I’ve been tracing them with my fingernail since this morning so I could tell you which one, and now there are five."
+    },
+    "P3": {
+      "voice": "Chihiro",
+      "language": "Japanese",
+      "original": "ゆうべ寝言で「池をひとつ」と言ったそうだ。わたしが死んだら、まず口もとに耳を寄せておくれ。奥歯と奥歯のあいだで、だれかがぴちゃぴちゃ水を飲んでいる。飲み終わるまで、わたしの口を閉じないで。",
+      "translation": "Apparently last night I said in my sleep, “One pond, please.” When I die, first put your ear close to my mouth. Between one back tooth and another, someone is lapping up water. Until they finish drinking, don’t close my mouth."
+    },
+    "P4": {
+      "voice": "Chiyo",
+      "language": "Japanese",
+      "original": "八月、妹の婚礼の写真には、私が二人写っている。一人は花嫁の左で笑っている。もう一人はその口の中で、砂を一粒、いつまでも舌で転がしている。",
+      "translation": "In the photograph of my younger sister’s wedding in August, there are two of me. One is smiling to the left of the bride. The other, inside that mouth, keeps rolling a single grain of sand around with her tongue forever."
+    }
+  },
+  "winner": "P3",
+  "ballots": {
+    "Ohmu": "P3",
+    "Alma": "P3",
+    "Ripley": "P3",
+    "Chihiro": "P2",
+    "Chiyo": "P2"
+  },
+  "runoff": {},
+  "submerged": "P1",
+  "capacity": "You can leave a gap exactly wide enough for a distant event to crease something growing beside you. By touching the creases you can tell when the event happens again, even if you have never learned what it is."
 }
