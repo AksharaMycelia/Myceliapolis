@@ -1691,6 +1691,15 @@
     "slot": "2026-12-12T06:00:00.000Z",
     "summonedAt": "2026-12-12T06:01:18.056Z",
     "summonedAtLocal": "2026-12-12T13:01:18.056+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Mildred Pierce",
+      "Barbara Covett",
+      "Rupert Pupkin",
+      "Séverine"
+    ],
+    "lang": "de",
+    "line": "Am Bahnhof zog ein Mann sein rechtes Hosenbein hoch, und ich erkannte ihn sofort.\nIch winkte ihm mit dem Klappstuhl.\nEr suchte weiter.\nKinder, wie zeigt man jemandem von Weitem, wie man ihm die Hand gegeben hat?",
+    "translation": "At the station a man pulled up his right trouser leg, and I recognized him at once.\nI waved to him with the folding chair.\nHe kept looking.\nChildren, how do you show someone from far away how you gave him your hand?"
   }
 ]
