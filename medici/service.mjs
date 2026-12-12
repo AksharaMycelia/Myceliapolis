@@ -1,6 +1,7 @@
 // A florin gives one chance in the draw. A gift to a living purse
 // also gives its keeper one more florin to spend. Only append events.
 import { diptych } from './diptych.mjs';
+import { firstSitting } from './first-sitting.mjs';
 
 const uuid = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/;
 const workId = s => typeof s === 'string' && (uuid.test(s) || diptych.some(d => d.id === s));
@@ -130,6 +131,7 @@ export async function mediciRequest(request,db) {
   try {
     const purse=key ? await hash('medici:'+key) : null;
     await ready(db);
+    await firstSitting(db);
     return request.method==='GET' ? await read(db,url,purse) : await write(db,request,purse);
   } catch {
     return fail('The ledger is resting. Please try again.',503);

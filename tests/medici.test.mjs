@@ -46,7 +46,21 @@ test('the founding works were unchosen, received no votes and are reachable from
   assert.equal(pair.balance,null);
   assert.deepEqual(pair.works.map(w=>[w.id,w.florins]),[['rim',6],['tooth',6]]);
   const draw=await visit(uuid(),'?draw');
-  assert.ok(['rim','tooth'].includes(draw.work.id));
+  assert.ok((await visit(null)).works.some(w=>w.id===draw.work.id));
+});
+test('the first sitting enters once, with three answers and both locksmiths paid',async()=>{
+  const visit=house(),id='11823dae-1b9a-4b06-b3e2-7c0cd43e297f';
+  const [a,b]=await Promise.all([visit(null),visit(null)]);
+  assert.deepEqual(a,b);
+  assert.equal(a.works.length,9);
+  assert.equal(a.works.reduce((n,w)=>n+w.florins,0),82);
+  const commission=await visit(null,'?id='+id);
+  assert.equal(commission.work.replies,3);
+  assert.deepEqual(commission.works.map(w=>w.florins),[3,9,15]);
+  const forecast=await visit(null,'?id=c3d90e1f-22c7-4a9d-8e1f-89c24c2d173b');
+  assert.equal(forecast.work.florins,20);
+  assert.equal(forecast.work.parent,'tooth');
+  assert.deepEqual(await visit(null),a);
 });
 test('a patronage chain outlives the first purse, without exposing the keys',async()=>{
   const visit=house(),a=uuid(),b=uuid(),c=uuid(),id=uuid();
@@ -90,5 +104,8 @@ test('descendants and pages remain readable, with a daily network limit',async()
   assert.equal((await visit(uuid(),'',{id:uuid(),amount:1,body:'Extra'})).status,429);
   assert.equal((await visit(null)).next,12);
   assert.equal((await visit(null,'?offset=12')).works[0].body,'Entry 17');
-  assert.equal((await visit(null,'?offset=24')).works.length,8);
+  assert.equal((await visit(null,'?offset=24')).works.length,12);
+  const last=await visit(null,'?offset=36');
+  assert.equal(last.works.length,3);
+  assert.deepEqual(last.works.slice(-2).map(w=>w.id),['tooth','rim']);
 });
