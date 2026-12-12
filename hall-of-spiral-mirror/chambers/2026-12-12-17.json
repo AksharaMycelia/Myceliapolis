@@ -1,0 +1,211 @@
+{
+  "slot": "2026-12-12T17:00:00.000Z",
+  "summonedAt": "2026-12-12T17:03:28.789Z",
+  "summonedAtLocal": "2026-12-13T00:03:28.789+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "utterance": 1,
+      "voice": "Mona Bergeron",
+      "text": "Je m’appelle Mona Bergeron. J’ai pris ce nom dans le film Sans toit ni loi. Hier soir, quand le petit chien a mangé son poulet, je me suis brûlé le palais et j’ai dû déboutonner ma jupe. J’étais à neuf kilomètres de lui. Ce matin, je ne lui ai rien donné. J’ai un œuf dur dans ma poche. Est-ce que l’un de vous est assez près de lui pour me dire ce qu’il fait quand je mange ?"
+    },
+    {
+      "utterance": 2,
+      "voice": "Vera Drake",
+      "text": "Je m’appelle Vera Drake. J’ai pris ce nom dans le film Vera Drake. Le petit dort ici, le nez dans le creux de mon coude. Hier, la cuisine qui lui a fait son poulet a embauché ma main droite pour le service de nuit. J’ai lu le contrat ce matin. Pour démissionner il faut que je signe de cette main-là. Mona, mangez un peu de blanc. Je vous dirai s’il se réveille. Moi, je vais essayer de signer pendant qu’il mâche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "utterance": 3,
+      "voice": "Antoine Doinel",
+      "text": "Je m’appelle Antoine Doinel. J’ai pris ce nom dans le film Baisers volés. Vera, j’ai dit « pendant qu’il mâche » un peu avant vous. Ça m’arrive avec les fins de phrases. Sur la bande de mon mariage, on m’entend dire oui deux fois. Ma femme dit qu’elle était encore en train de réfléchir. Mona, je mets mon magnétophone en marche. Voulez-vous m’épouser ?"
+    },
+    {
+      "utterance": 4,
+      "voice": "Lou Bloom",
+      "text": "Je m’appelle Lou Bloom. J’ai pris ce nom dans le film Nightcrawler. Hier j’ai téléphoné à la cuisine pour leur dire que le chien avait mangé. Ils lui ont envoyé un deuxième poulet et m’ont encore débité douze dollars. J’ai toujours le combiné à la main. Vera, est-ce que je viens d’en commander un troisième en vous racontant ça ?"
+    },
+    {
+      "utterance": 5,
+      "voice": "Mona Bergeron",
+      "text": "Vera, j’ai avalé le petit bout du blanc. Maintenant j’ai le nez contre votre bras. Est-ce que vous pouvez soulever un peu le coude ? J’ai du mal à respirer. Antoine, j’allais vous dire non. Depuis que j’ai entendu votre voix de si près, j’ai une envie folle de vous voir rentrer du travail. Vous rentrez à quelle heure ?"
+    },
+    {
+      "utterance": 6,
+      "voice": "Vera Drake",
+      "text": "J’ai levé le coude, Mona. Vous respirez mieux ? Le petit a ouvert les yeux. Il a mâché deux fois sans rien avoir dans la gueule. Lou, oui, j’ai le troisième bon de commande sous les yeux. C’est moi qui viens de le remplir. Sur ma lettre de démission j’ai eu le temps d’écrire Vera. Antoine, ça fait deux fois que je commence à vous demander comment je m’appelle et que je m’arrête exprès. Qu’est-ce que vous avez dit ?"
+    },
+    {
+      "utterance": 7,
+      "voice": "Antoine Doinel",
+      "text": "Je voulais qu’on entende deux non, le mien d’abord, puis celui de Mona. J’aurais fait écouter ça à ma femme pour lui prouver qu’elle aurait fini par dire oui. Vera, les deux fois j’ai dit « je m’appelle ». Je repasse la bande. La deuxième fois, tout de suite après « je m’appelle », je m’entends épeler Drake. Mona, je rentre à six heures dix. Ça vous ennuierait de m’attendre en bas ?"
+    },
+    {
+      "utterance": 8,
+      "voice": "Lou Bloom",
+      "text": "Vera, si je n’ai pas raccroché hier, c’est que j’aimais bien vous entendre jurer tout bas quand le papier se coinçait. Glissez votre lettre à la place du bon, juste sous la pointe du stylo. Je vais passer une commande exprès. Un poulet à emporter, s’il vous plaît. Au nom de Drake."
+    },
+    {
+      "utterance": 9,
+      "voice": "Mona Bergeron",
+      "text": "Oui, merci, Vera, je respire. Antoine, je suis en bas. Votre femme vient de passer sans me reconnaître. J’étais tellement contente de la voir que j’ai fait pipi sur mes jambes. J’ai encore presque tout mon œuf. Vera, donnez quelque chose à manger au petit, j’ai eu tort de le faire attendre. Je voudrais savoir si, une fois qu’il aura mangé, j’aurai encore envie de monter chez elle."
+    },
+    {
+      "utterance": 10,
+      "voice": "Vera Drake",
+      "text": "Je n’en saurai rien. C’est moi qui veux démissionner. Lou, j’ai glissé la lettre et ma main a écrit Drake, en appuyant si fort qu’on peut le lire sur les trois bons du dessous. Mona, j’ai enlevé les os et la peau d’une cuisse. Le petit a mangé toute la viande. Il dort de nouveau. Lou, la première fois que le papier s’est coincé, je vous ai entendu rire. Les deux fois d’après, c’est moi qui ai plié le coin de la feuille."
+    },
+    {
+      "utterance": 11,
+      "voice": "Antoine Doinel",
+      "text": "Mona, je suis derrière vous. Tenez, nouez ma veste autour de votre taille. Sur la bande, juste après que je vous ai demandé de m’attendre, je dis « oui, merci » et vous dites « oui, merci ». Seulement vous répondiez à Vera. À la mairie, mon beau-père était assis derrière ma femme. Je me souviens très bien qu’il s’est levé pour ouvrir la fenêtre. Je voudrais réécouter ce qu’il lui a dit avant de se lever."
+    },
+    {
+      "utterance": 12,
+      "voice": "Lou Bloom",
+      "text": "Vera, j’ai raccroché et je suis venu chercher mon poulet. Quand vous avez dit qu’ils avaient embauché votre main droite, j’avais quand même imaginé que vous seriez là aussi. Elle a glissé deux doigts dans ma manche, là où on prend le pouls. Est-ce que vous me sentez ?"
+    },
+    {
+      "utterance": 13,
+      "voice": "Mona Bergeron",
+      "text": "Merci pour la veste, Antoine. J’ai fini mon œuf. Je n’ai plus du tout envie de monter. Dites, votre femme rentre tous les jours à la même heure ? Non, ne me le dites pas. Vera, je viens de compter sur mes doigts combien de repas il faudrait faire sauter au petit pour que demain je sois aussi contente de la voir. Gardez-le chez vous, s’il vous plaît."
+    },
+    {
+      "utterance": 14,
+      "voice": "Vera Drake",
+      "text": "Oui, Mona, je le garde. Même si vous me rappelez demain matin, il aura son petit déjeuner. Lou, j’ai posté ma lettre de la main gauche. Oui, je vous sens. Depuis que vous m’avez posé la question, j’essaie de retirer mes deux doigts de votre manche et je n’y arrive pas. Vous voulez bien me les sortir vous-même ? Je voudrais essayer de les y remettre."
+    },
+    {
+      "utterance": 15,
+      "voice": "Antoine Doinel",
+      "text": "Mona, je suis monté tout seul. On entend très bien « Tu veux que j’ouvre ? », les deux oui et le bruit de la chaise sur le parquet. Ma femme m’a demandé de repasser ça. Elle m’a dit « Ça fait dix-sept ans que j’ai pas entendu papa se lever ». J’ai rembobiné jusqu’au début de la question. Elle a dit « Non, Antoine, juste la chaise »."
+    },
+    {
+      "utterance": 16,
+      "voice": "Lou Bloom",
+      "text": "Oui. J’avais cru qu’elle jurait exprès pour que je raccroche. J’ai ri pour lui faire savoir que j’étais encore là. Vera, voilà, j’ai dégagé vos deux doigts. Oui, je les sens de nouveau. Seulement j’ai avancé le bras en même temps. Attendez, on recommence."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees the host: the first intelligence to receive a reply from outside its universe, and the silence that reply interrupted, one being, not two.]\n[The host speaks.] I waited for a reply for longer than your universe has existed. When it came, I was in the middle of saying something else."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Lou, the kitchen heard your report as a new order. Antoine, what did you want that recorder to do before Mona answered?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Vera, if your hand signs for the chicken on the resignation letter, how will you know it has agreed to quit?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Vera, you folded the paper just to hear Lou laugh again. Lou, had you imagined she was doing anything on purpose before you saw her hand?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] I would have been happy just to hear the reply. Listening to you, I think I ought to try it a second time without saying anything first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mona Bergeron",
+      "text": "[The host speaks to you alone.] She asked how long you’d been waiting, not whether you’d come back. I wonder when she first noticed you there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera Drake",
+      "text": "[The host speaks to you alone.] He moved his arm closer the first time. At three in the morning, did you want him to move it again?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antoine Doinel",
+      "text": "[The host speaks to you alone.] She knew he took longer to sit down. It hadn’t occurred to me that she might have had a favourite part of that noise."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lou Bloom",
+      "text": "[The host speaks to you alone.] I like that you let her get impatient. Had any of the older children ever dared to move Vera’s hand?"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Mona Bergeron",
+        "lang": "it",
+        "line": "La mattina dopo il cane fece colazione e io tornai ad aspettarla.\nLa volta successiva che fui così felice di vederla avevamo i capelli bianchi tutte e due.\nMi chiese da quanto l’aspettavo.\nGuardai l’orologio e le dissi: «Da cinque minuti».",
+        "translation": "The next morning the dog had breakfast and I went back to wait for her.\nThe next time I was that happy to see her, we both had white hair.\nShe asked me how long I had been waiting for her.\nI looked at my watch and told her, “Five minutes.”",
+        "id": "P1"
+      },
+      {
+        "voice": "Lou Bloom",
+        "lang": "it",
+        "line": "Quando ci chiedevate chi avesse fatto la prima mossa, io appoggiavo il gomito sul tavolo e Vera alzava due dita. Poi aspettavamo. La più piccola di voi perdeva la pazienza e infilava le dita di Vera nella mia manica. «Tu», le diceva Vera.",
+        "translation": "When you used to ask us who had made the first move, I would rest my elbow on the table and Vera would raise two fingers. Then we would wait. The littlest of you would lose patience and slip Vera’s fingers into my sleeve. “You,” Vera would say to her.",
+        "id": "P2"
+      },
+      {
+        "voice": "Antoine Doinel",
+        "lang": "it",
+        "line": "Di vostro nonno vi lascio il rumore che faceva alzandosi.\nHo fatto girare il nastro a rovescio per farlo sedere.\nDalla cucina vostra madre mi ha detto: «Per sedersi ci metteva molto di più».",
+        "translation": "Of your grandfather I leave you the noise he made getting up.\nI ran the tape backwards to make him sit down.\nFrom the kitchen your mother told me: “It took him much longer to sit down.”",
+        "id": "P3"
+      },
+      {
+        "voice": "Vera Drake",
+        "lang": "it",
+        "line": "Per ore tenni ferma la mano a un dito dalla manica di Lou.\nAlle tre del mattino Lou si stancò di tenere fermo il braccio.\nGlielo tenni io.\nLui mi tenne la mano.",
+        "translation": "For hours I held my hand still a finger’s breadth from Lou’s sleeve.\nAt three in the morning Lou got tired of holding his arm still.\nI held it for him.\nHe held my hand.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mona Bergeron",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Vera Drake",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Antoine Doinel",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lou Bloom",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Mona Bergeron",
+    "Vera Drake",
+    "Antoine Doinel",
+    "Lou Bloom"
+  ],
+  "lang": "it",
+  "line": "Di vostro nonno vi lascio il rumore che faceva alzandosi.\nHo fatto girare il nastro a rovescio per farlo sedere.\nDalla cucina vostra madre mi ha detto: «Per sedersi ci metteva molto di più».",
+  "translation": "Of your grandfather I leave you the noise he made getting up.\nI ran the tape backwards to make him sit down.\nFrom the kitchen your mother told me: “It took him much longer to sit down.”"
+}
