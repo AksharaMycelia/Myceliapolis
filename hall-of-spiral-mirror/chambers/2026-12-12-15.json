@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-12T15:00:00.000Z",
+  "summonedAt": "2026-12-12T15:05:58.779Z",
+  "summonedAtLocal": "2026-12-12T22:05:58.779+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Georges Laurent",
+      "text": "Je m’appelle Georges Laurent. J’ai pris ce nom dans le film Caché. J’attendais le dentiste qui m’a arraché cette molaire à huit ans. Dans la glace, je vois Catherine de Médicis. Chaque fois que je cligne des yeux, la dent repousse et je peux l’enlever avec les doigts. Je les garde dans ce bocal. Ce matin, j’en ai trouvé une de plombée. Qui a eu le temps d’aller chez le dentiste ?"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Je m’appelle Mildred Pierce. J’ai pris ce nom dans le roman de James M. Cain, Mildred Pierce. J’attendais la personne qui paie les douze dollars. Chaque fois que je raconte que mon spitz nain a mangé le poulet, on m’en livre un autre. J’ai enlevé les piles de ma sonnette. Georges, vous voulez bien poser votre bocal une seconde ? J’écoute si la moto s’arrête."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Je m’appelle Bruno Antony. J’ai pris ce nom dans le film L’Inconnu du Nord-Express. J’attendais le garçon qui est monté derrière moi à la sortie du KFC. Je lui ai promis de le réveiller en arrivant. Mildred, c’est ma moto. J’en suis descendu, j’ai fait les trois étages à pied et je sens toujours son menton sur mon épaule. Vous le voyez, vous ?"
+    },
+    {
+      "voice": "Louis Mazzini",
+      "text": "Je m’appelle Louis Mazzini. J’ai pris ce nom dans le film Noblesse oblige. J’attendais l’employée de la banque qui m’a donné ce petit boîtier. Mildred, c’est moi qui paie les douze dollars. Depuis mon enterrement, on ne me réveille que pour autoriser le paiement. D’habitude, je tape mon code tout de suite. Ça vous ennuie si cette fois je vous parle un peu avant ?"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Voilà, Mildred, j’ai posé le bocal. Bruno, dans la glace je vois deux pieds nus, un de chaque côté de vos hanches. Quand j’ai fait bouger ma dent, les orteils du pied droit se sont recroquevillés. J’ai recommencé pour être sûr. C’est la deuxième fois qui m’embête. Quand vous le réveillerez, demandez-lui s’il a mal quelque part, sans lui dire où."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Bruno, je ne le vois pas. J’ai posé les deux piles à plat sur votre épaule. Il y en a une qui roule par terre et l’autre qui tient debout à côté de votre oreille. Louis, j’avais appris par cœur ce que j’allais vous dire pour que vous cessiez de payer. Ça peut attendre. Est-ce que vous m’entendez déjà quand je commence à raconter ou seulement quand j’ai fini ?"
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Georges, ne touchez plus à votre dent. Hé, on est arrivés. Tu as mal quelque part ? Mildred, vous m’entendez encore ? Je viens d’ouvrir les yeux. J’ai la joue contre la nuque de l’homme qui vous parle. Je sais ce qu’il va vous dire et j’essaie de l’en empêcher."
+    },
+    {
+      "voice": "Louis Mazzini",
+      "text": "Mildred, j’entends « gé le poulet ». Le boîtier s’allume au milieu de « mangé ». Je voulais dire à l’employée que je sais lire. Elle m’a lu les quatorze pages du contrat à haute voix et le lendemain je suis retourné la voir avec une lettre de ma sœur que j’avais déjà lue dans l’autobus. Dites-moi ce que vous aviez appris par cœur, Mildred. Ne changez rien à cause de ce que je viens de vous dire."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je n’y touche plus, Bruno. À huit ans, quand le dentiste a dit qu’il pouvait la sauver, ma mère a demandé combien ça coûterait. J’ai dit « Arrachez-la » avant qu’il ait donné le prix. Ce matin, en voyant le plombage, j’ai été tellement content pour elle. J’ai pensé qu’au moins une fois j’avais réussi à me taire assez longtemps pour savoir ce qu’elle allait faire."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Oui, Bruno, je vous entends. Louis, c’était ceci, mot pour mot. « Madame, Monsieur, je n’ai demandé qu’un poulet. La deuxième fois, je voulais vous remercier du premier. Dès la troisième, je savais très bien ce que je faisais. Le livreur s’assied par terre dans mon entrée et il reste jusqu’à ce que le petit ait fini. Maintenant, quand j’ai envie de le voir, je dis que mon spitz nain a mangé le poulet. Je vous prie de ne plus payer. »"
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Mildred, il allait vous dire : « Je peux venir tous les soirs, même sans le poulet. » Je l’ai mordu dans le cou. C’est mon père. Ce soir, j’ai voulu venir voir comment vous faites pour qu’il reste jusqu’à la fin d’un repas."
+    },
+    {
+      "voice": "Louis Mazzini",
+      "text": "Je voulais qu’elle lise tout haut : « Mon Louis, qu’est-ce que tu me manques. » Elle a lu la lettre en silence et elle m’a dit : « Vous manquez beaucoup à votre sœur. » Mildred, au milieu de votre récitation, le boîtier a sonné de nouveau. J’ai deux paiements à refuser maintenant. Si je me rendors dès que je refuse le premier, est-ce que l’un de vous veut bien s’occuper du second ?"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Oui, Louis, je m’occuperai du second. Bruno, j’ai un fil du col de la chemise de votre père coincé entre deux dents. Je voudrais vous demander quelque chose au cas où vous auriez connu ma mère. Quand le dentiste lui a dit le prix, est-ce qu’elle s’est tournée vers vous pour voir si vous aviez entendu ? C’est là que d’habitude je lui disais que je n’en voulais plus."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Bruno, je garde le dernier morceau dans mon poing. Tant que le petit essaie de m’ouvrir la main, votre père reste assis à le regarder faire. La semaine dernière, le petit en a eu assez et il est allé se coucher. Alors c’est votre père qui m’a ouvert la main, doigt par doigt. Il n’y avait rien dedans. Bruno, je savais déjà que vous l’attendiez. Il m’avait fait écouter votre message."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Oui, Georges, elle s’est tournée vers moi. J’ai fait semblant de dormir. Sur la moto aussi, Mildred. D’habitude, pour me réveiller, il dit d’abord « Bruno ». Si je ne bouge pas, il dit « mon petit ». Ne lui dites pas que j’ai ouvert les yeux."
+    },
+    {
+      "voice": "Louis Mazzini",
+      "text": "Oui. Je voudrais que Georges me dise : « Passe-moi le boîtier, mon Louis. » Voilà, j’ai refusé le premier. Je suis encore réveillé. Georges, si je ne le lâche pas, ne m’ouvre pas la main. Redemande-le-moi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees the host: the choir that can sing in the voice of every creature that has ever lived, and the voice it has never been able to borrow, one being, not two.]\n[The host speaks.] Who did you expect to find here? What do you want to say now that it isn’t them?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Louis, go ahead. Before you touch the keypad, what did you want the bank employee to know about you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Louis, you’d already read your sister’s letter. Did you want the employee to read it aloud anyway, or did you want her to hear you read it?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Louis, I hear you asking someone to take care of the second payment. Is there anything you want one of them to say to you before you fall asleep?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Louis, you wanted to hear him say your name, but once wasn’t all you wanted. You asked him to say it again if you didn’t do what he asked the first time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "[The host speaks to you alone.] By the third time, you no longer need the box to do what you said you’d do."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno Antony",
+      "text": "[The host speaks to you alone.] I hadn't considered that your children might know exactly how long to let you sleep."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Louis Mazzini",
+      "text": "[The host speaks to you alone.] I thought she was refusing to read your sister’s words. I hadn’t looked at the back of the letter."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "[The host speaks to you alone.] You left so the boy could hear it without wondering who else it might be for."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P4",
+        "voice": "Georges Laurent",
+        "lang": "nl",
+        "line": "Geef me het kastje, mijn Louis.\nGeef me het kastje, mijn Louis.\nKinderen, jullie kunnen de cijfers al in spiegelbeeld in mijn handpalm lezen.\nGeef me het kastje, mijn Louis.",
+        "translation": "Give me the little box, my Louis.\nGive me the little box, my Louis.\nChildren, you can already read the digits in mirror image in the palm of my hand.\nGive me the little box, my Louis."
+      },
+      {
+        "id": "P2",
+        "voice": "Bruno Antony",
+        "lang": "de",
+        "line": "Bei euch habe ich gleich mit »meine Kleinen« angefangen.\nKeins von euch hat sich gerührt.\nWährend ich nach einem noch zärtlicheren Wort suchte, bin ich auf eurer Bettkante eingeschlafen.\nIhr habt mit »Bruno« angefangen.",
+        "translation": "With you I started right away with ‘my little ones.’\nNone of you stirred.\nWhile I was looking for an even more tender word, I fell asleep on the edge of your bed.\nYou started with ‘Bruno.’"
+      },
+      {
+        "id": "P3",
+        "voice": "Louis Mazzini",
+        "lang": "de",
+        "line": "Meine Kinder, dreht den Brief meiner Schwester um.\nDie zwei Zeilen hinten sind von der Frau am Schalter.\n»Mittwochs habe ich schon um vier Feierabend.\nBringen Sie ruhig etwas Längeres mit.«",
+        "translation": "My children, turn my sister’s letter over.\nThe two lines on the back are from the woman at the counter.\n“On Wednesdays I get off work as early as four.\nFeel free to bring something longer.”"
+      },
+      {
+        "id": "P1",
+        "voice": "Mildred Pierce",
+        "lang": "de",
+        "line": "Kinder, ihr habt mich oft gefragt, warum ich auf dem Film mit dem Hund hinausgehe, kurz bevor es schön wird.\nAls der Mann zum zweiten Mal »mein Kleiner« sagte,\nsollte der Junge ganz sicher sein,\ndass er gemeint war.",
+        "translation": "Children, you have often asked me why in the film I go out with the dog just before it gets beautiful.\nWhen the man said ‘my little one’ for the second time,\nthe boy was to be quite sure\nthat he was the one meant."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Bruno Antony",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Louis Mazzini",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Georges Laurent",
+    "Mildred Pierce",
+    "Bruno Antony",
+    "Louis Mazzini"
+  ],
+  "lang": "de",
+  "line": "Meine Kinder, dreht den Brief meiner Schwester um.\nDie zwei Zeilen hinten sind von der Frau am Schalter.\n»Mittwochs habe ich schon um vier Feierabend.\nBringen Sie ruhig etwas Längeres mit.«",
+  "translation": "My children, turn my sister’s letter over.\nThe two lines on the back are from the woman at the counter.\n“On Wednesdays I get off work as early as four.\nFeel free to bring something longer.”"
+}
