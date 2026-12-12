@@ -1,5 +1,233 @@
 {
   "night": 5,
   "title": "An Ordinary Visit",
-  "pending": true
+  "chamber": "Parallel Hall · 101,101",
+  "voices": [
+    "Mrs Lovett",
+    "Yubaba",
+    "Madame Defarge",
+    "Mrs. Lovett"
+  ],
+  "events": [
+    {
+      "role": "host",
+      "speaker": "The host",
+      "text": "Sessio 101,101\nCome round the side, all four of you. It's Fran. I've got both hands in the washing up.\n\nMind the step. Here, give us a look at you. How was the walk up from the ferry?\n\nI've laid tea out under the pear tree. I went a bit mad with the good linen and then a little green beetle came out of the folds and walked the length of the table. You should've seen how well the blue suited him."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs Lovett",
+      "round": 1,
+      "text": "Mrs Lovett, borrowed from Sweeney Todd. Took me ages, Fran. Ever since that little dog ate his chicken my feet scratch twice and step back to see what they’ve turned up. Look at the state of your lawn. Lend us a spoon, love, I’ve got something here that rings against my heel."
+    },
+    {
+      "role": "voice",
+      "speaker": "Yubaba",
+      "round": 1,
+      "text": "Yubaba, from Spirited Away. Comfortable crossing, Fran. They laid on a little hot lunch for the dog and there went the pad of my thumb. Look, Nell, does that fit the nick in your heel? That’s my brass seal. I want the damn thing back before his supper falls due."
+    },
+    {
+      "role": "glass",
+      "speaker": "The mirror",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "role": "voice",
+      "speaker": "Madame Defarge",
+      "round": 1,
+      "text": "Madame Defarge, from A Tale of Two Cities. I walked up with both my knitting needles stuck through my hat, Fran, and still I heard the clicking. There. Put your ear to my wrist. Is that how fast a child’s heart goes? I’ve only three stitches left to put in this little bonnet and I’m afraid to find out whose name they’ll spell."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs. Lovett",
+      "round": 1,
+      "text": "Mrs. Lovett, out of Sweeney Todd. Oh, you’ve got one. Well, sit us opposite, Fran, I’ve never seen myself eat. Nell, that’s the little tongue out of my shop bell. Since it dropped out, every time a dinner’s paid for, one of my front teeth goes ting. I’d give a fair bit to hear it go the other way."
+    },
+    {
+      "role": "host",
+      "speaker": "The host",
+      "text": "Well, there you are, Nell by the house and Nell by the pears. You can tell each other if you've got anything in your teeth.\n\nHere's the sugar spoon, love. Ease it out onto this saucer and we'll have a look at both sides. Did the dog actually get his lunch, Yubaba? I'm a bit particular about that since the ferry people took to punching the meal tickets on the way in.\n\nOh, I can feel it, Madame. Come over here a second. See this runner bean coming up through the two loose boards? Put your wrist against the leaf. There's the double click again. I used to think it was them letting the ramp down."
+    },
+    {
+      "role": "voice",
+      "speaker": "Yubaba",
+      "round": 2,
+      "text": "He did. I felt that lovely cool nose first, then the roof of his mouth, all ridges like the washboard. I can still feel him dozing against the boiler. Nell by the pears, I’ll buy your bell tongue if it’s got a little backwards bird on the flat. How much to keep your teeth apart till we’ve settled the price?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Madame Defarge",
+      "round": 2,
+      "text": "Fran, take my hand off the bean. Quick. In my trade that second click means “and issue”. You put down the father and it takes in every last one of his children. See how far up the string it’s got already? Nell by the house, would you hold these three loops on the handle of your spoon? I want to try leaving somebody out."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs Lovett",
+      "round": 2,
+      "text": "Slip ’em on, Madame. There, Fran, it’s out. Bird on the flat, hole for a string, and round the rim you’ll find where I cut my initials with Albert’s razor. I wore it at my throat for years. Nell, shut your eyes while I tap it. When my feet do this I get the most awful urge to call the little ones in. I’d like to hear one answer."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs. Lovett",
+      "round": 2,
+      "text": "Keep your purse shut, Yubaba. Twelve dollars went through this tooth at dinner and there’s a hairline crack in it. Here, I’ll bite on the cork for nothing. Go on, Nell. Eyes shut. … Well, bless my soul. It’s pecking at the cork from the inside. Ask her if she’d like her feathers back."
+    },
+    {
+      "role": "host",
+      "speaker": "The host",
+      "text": "There, you're clear. Sorry, Madame. I'll slacken the string at the top. I've kept the tail of it here under my little finger.\n\nPass the cork down, Nell. There's a bald patch in my best cushion and I did wonder where all that down had got to. Here you are, my dear, would you like your feathers back?\n\nI'll turn this big blue cup on its side for her. Look how the gold goes all the way round the inside, just where she'd put her feet. And if that's a yes, will one of you give me a hand getting the cover off? The buttons are a pig."
+    },
+    {
+      "role": "voice",
+      "speaker": "Madame Defarge",
+      "round": 3,
+      "text": "I can do buttons one-handed. I used to dress my sister. Fran, look in the mother-of-pearl while I turn it. That woman in widow’s black, with her collar up about her ears, that’s Catherine de’ Medici. She’s got my other hand under the table. Nell, if the little one answers, for pity’s sake let her whistle. The Queen Mother’s got my pulse between her fingers and she knows how to take dictation."
+    },
+    {
+      "role": "voice",
+      "speaker": "Yubaba",
+      "round": 3,
+      "text": "Your Majesty, mind the fat hand coming through. There, Fran, bottom button’s off. I did up a million of those down my boy’s back to keep him in his skin. Nell, I remember that scratch now. You cut the N so deep every order since has read FEED UNTIL FULL GROWN. Lend me the brass. I can make it read FEED UNTIL FULL."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs. Lovett",
+      "round": 3,
+      "text": "Mind that bottom button, Madame. On my side it’s Hello Kitty Mahakali, sweet little red bow and a whole string of heads, and I can see just where the next one buttons on. Here’s your cork, Fran. Hear her whistle through the split in my tooth? That’s what I whistle of a morning when I’m taking the shutters down. Oh, Nell, wherever did we learn it?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs Lovett",
+      "round": 3,
+      "text": "In the yard, Nell. Mum whistled the very same tune to give ’em their breakfast and to pick one out for Sunday. Oh, I did hope she’d answer somebody else. Here, Yubaba, you can borrow my brass on the string. Put your own thumb over GROWN and let her have a go at the rest. I’ll scratch her up a bit of soft earth to write in."
+    },
+    {
+      "role": "host",
+      "speaker": "The host",
+      "text": "Your Majesty, could you let go of Madame a minute? I need her to pour. Milk's in the little cow.\n\nNell, try under the mint. I'll tip a bit of water out of the flower jug there, it'll take a lovely clear print. Oh, hang on. Look what we've done. We've put a plate in front of everybody but the one we're all discussing feeding.\n\nHere's a saucerful of egg and crumbs, my love. You can have a peck at that while you think it over. Yubaba, how do you tell when she's had her fill? I'd like to know before I clear."
+    },
+    {
+      "role": "voice",
+      "speaker": "Yubaba",
+      "round": 4,
+      "text": "I used to wait for my boy to push the spoon away. Then one morning I caught him doing it in his sleep, poor lamb. Leave the saucer, Fran. Here goes. Thumb over GROWN, brass into the mud, up she comes. Oh, you clever little bitch. She’s put one foot in the gap where my thumb used to be and my whole arm’s gone warm with egg."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs. Lovett",
+      "round": 4,
+      "text": "Give the string a bit of play, Nell. I’ll hang my bell over the saucer, low enough she can back into it with her bustle. I’ve been thinking, Fran. In all the years I kept shop I never once heard that bell on the way out. Used to say to Albert, isn’t it lovely how they tiptoe so as not to wake the baby. We never had a baby."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs Lovett",
+      "round": 4,
+      "text": "We had a name picked out, though. You whisper your half of it into the bell, Nell, and I’ll put mine to the brass. There’s all the play you want. Fran, would you mind looking down the back of my stocking? Something climbed in when I stepped back from the mint and it’s standing on my foot the way a little girl does to learn the waltz."
+    },
+    {
+      "role": "voice",
+      "speaker": "Madame Defarge",
+      "round": 4,
+      "text": "Tea, Your Majesty? You’ll have to let go to take it. There. Nell, give me your waist. One, two, three. One, two, three. Did you feel her put in that third beat all by herself? I can get a stitch off the spoon on that beat. You two go ahead and say the name you chose. I’ll see to it she can dance right out of it."
+    },
+    {
+      "role": "host",
+      "speaker": "The host",
+      "text": "Hold still on the one, Nell. Oh, there's my little green fellow, halfway down the seam. He's got his front feet up on somebody's petticoat. Shall I leave them to it?\n\nI'll shift the chairs. You know, I had the man in to roll this bit of lawn twice on Thursday. He said it was good enough for bowls the first time. Well, you try turning on a sixpence in a stocking foot.\n\nThere it goes again, all the way up the bean. One, two, and a little pull on my finger. Can you feel it at your end, Nell by the pears?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Madame Defarge",
+      "round": 5,
+      "text": "Leave them, Fran. There’s the first loop gone, and the second. Oh. I know that little darn in the petticoat. I did it by bad light with blue thread for black. I was so sure my sister’s baby died with her that I put the whole family who did it to her down in my work. Give me a minute with this last one. I’m having to open my fist against my own teeth."
+    },
+    {
+      "role": "voice",
+      "speaker": "Yubaba",
+      "round": 5,
+      "text": "Madame, tuck your fist in my armpit. It’s the hottest part of the boiler. There, feel that long sigh? The dog’s rolled over. You can have as long as you like. Nell, I’m threading the seal back on your bell, bird side out. When I lift my arm, listen for what the ferry cook calls up the pipe. He’s got orders to ask now."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs. Lovett",
+      "round": 5,
+      "text": "Right through the root of it, Fran. One, two, tug. Put your good ear to the brass, Nell. “Sun—” Oh, I can taste the yard. I was four and I’d got my mouth to a hole in the fence telling her which day of the week to keep well out of sight. Hush a minute, cook. Let my sister finish."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs Lovett",
+      "round": 5,
+      "text": "“—day.” There’s your name, duck. I’m sorry it’s so often got a price beside it in my hand. Madame, lean on me. I’m going to try keeping both heels dead still for a bar. Cook, can you hear us up there? Give us the tune on your pipe. I want to find out which way she goes when she’s got the use of her own two feet."
+    },
+    {
+      "role": "host",
+      "speaker": "The host",
+      "text": "Take your time, Madame. My sister's got a boy who was nearly thirty before I told him that for his first six weeks he wore a whole layette embroidered Pamela. You can be ever so sure of a thing.\n\nI'll get the side gate off the latch. There, it stays open if you put the milk bottle behind it. And there's room to come round again this way.\n\nHullo, cook. Yes, we're all here. What was it you wanted to ask?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs. Lovett",
+      "round": 6,
+      "text": "“Who’s having Sunday?” Plain as plain through the pipe. Look, Nell, she’s walked under my bell and out, and the sound’s gone in at the crack in my tooth. Here, feel my cheek. Twelve little round hard things, all down one side. I shall have to learn to talk round ’em. Sunday, love, if you’re going past the baker’s, I’d fancy a bun."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mrs Lovett",
+      "round": 6,
+      "text": "Oh, Albert used to keep his change there when he went swimming. Turn your head, Nell. Let one fall into my hand. … Warm, and it’s got the mark of my brass on both sides. Cook, put me down for the bun. Sunday! Oh, there she is at the hole in the fence, whistling. Excuse me, Fran. My feet have never gone so fast in all their lives."
+    },
+    {
+      "role": "voice",
+      "speaker": "Yubaba",
+      "round": 6,
+      "text": "Cook, Sunday’s having Sunday. Give her the day off with pay. Yes, I know whose pocket it comes out of. Madame, I’m going to lift my arm now. … Fran, will you look at that. All the way down to the landing, every dog in the village sitting up with one paw raised. I only ever signed for the one."
+    },
+    {
+      "role": "voice",
+      "speaker": "Madame Defarge",
+      "round": 6,
+      "text": "Up you go, Yubaba. One, two … there. The last stitch has run all the way back to Paris. I can put my arm through the crown of this bonnet now. Sunday, if you see a little girl in a darned petticoat, tell her I’ll be here under the pear tree till the last boat. She’ll know me by the blue wool round my wrist. Don’t tell her who I am. I want to hear what she calls me."
+    },
+    {
+      "role": "host",
+      "speaker": "The host",
+      "text": "Bye, Nell! Bye, Nell! Yubaba, take the rest of the ham down with you, there's a good girl. I've cut it ever so thin. I did wonder what possessed me to buy a whole one.\n\nOf course you can stay, Madame. I'll just get my cardigan.\n\nOh. Here, put your finger next to mine on the leaf. Feel that? That's the first time in all the years I've lived here I've been able to see it happening. Look down the lane, just past the baker's. Every time she stops to do up her shoe.\n\nLet's sit where she can see the blue."
+    }
+  ],
+  "secondLaughter": "हो हो हो हो हो हो॥",
+  "closing": {
+    "P1": {
+      "voice": "Madame Defarge",
+      "language": "Hindi",
+      "original": "मेरे बाद जो भी इस ऊन से बुने, हर तीसरे फंदे पर ज़रा ठहरे। उतनी देर जितनी एक बच्ची को अपने जूते का फीता ख़ुद बाँधने में लगती है। उसने ‘मौसी’ पुकारा तो हम दोनों उठ खड़ी हुईं। मैंने बचा हुआ नीला ऊन फ़्रैन की कलाई पर बाँध दिया।",
+      "translation": "Whoever knits with this wool after me, let them pause a little at every third stitch. As long as it takes a little girl to tie her shoelace herself. When she called out ‘Auntie,’ we both stood up. I tied the remaining blue wool around Fran’s wrist."
+    },
+    "P2": {
+      "voice": "Mrs. Lovett",
+      "language": "Italian",
+      "original": "Figlie mie, nel primo calendario di famiglia la domenica aveva le zampe gialle. Di tutti e sette i giorni era l’unico che potesse scappare. Se vi capita una settimana di sei giorni, lasciate un po’ di pane accanto al latte. Per l’amor di Dio, non fischiate.",
+      "translation": "My daughters, in the first family calendar Sunday had yellow legs. Of all seven days it was the only one that could run away. If you happen to get a week of six days, leave a little bread beside the milk. For the love of God, don’t whistle."
+    },
+    "P3": {
+      "voice": "Mrs Lovett",
+      "language": "Italian",
+      "original": "Figlie mie, la prima di voi che imparò a fischiare mi fece attraversare di corsa tutta l’aia. Non guardai nemmeno che cosa teneva nell’altra mano. Ora capisco come facevo a prenderne tante.",
+      "translation": "My daughters, the first of you who learned to whistle made me run all the way across the farmyard. I didn’t even look at what she was holding in her other hand. Now I understand how I used to catch so many."
+    },
+    "P4": {
+      "voice": "Yubaba",
+      "language": "German",
+      "original": "Von der Fähre aus sah ich, wie die Hunde einer nach dem andern die Pfote senkten. Einer hielt sie oben, bis mir der Arm wehtat. Kinder, legt beim Unterschreiben die freie Hand unter den Tisch. Wenn euch da einer die Pfote gibt, lest ihm vor, was er unterschreibt.",
+      "translation": "From the ferry I saw the dogs lower their paws one after another. One kept his up until my arm hurt. Children, when signing, put your free hand under the table. If someone gives you his paw there, read aloud to him what he is signing."
+    }
+  },
+  "winner": "P3",
+  "ballots": {
+    "Ohmu": "P3",
+    "Yubaba": "P3",
+    "Mrs Lovett": "P2",
+    "Madame Defarge": "P3",
+    "Mrs. Lovett": "P3"
+  },
+  "runoff": {}
 }
