@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-12T14:00:00.000Z",
+  "summonedAt": "2026-12-12T14:00:00.002Z",
+  "summonedAtLocal": "2026-12-12T21:00:00.002+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Milo Minderbinder",
+      "text": "Soy Milo Minderbinder, de Catch-22. Dejé dinero para que una mujer le diera pollo a mi perro después de mi muerte. Ayer me preguntó qué hacer cuando se muriera él. Le dije que comprara otro. Tengo al cachorro dormido dentro del abrigo. ¿Alguno de ustedes se lo llevaría a casa? Antes quiero probar a llamarlo por un nombre que me da vergüenza decir delante de ustedes."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Je m’appelle Rupert Pupkin, comme dans The King of Comedy. Quand Catherine de Médicis rit dans ma glace, les cinq premiers « ho » sortent de ma bouche. Le sixième, j’arrive à le retenir. Je voudrais savoir combien de temps il faut à quelqu’un pour le faire à ma place. J’aurais préféré que vous ne me voyiez pas mettre en marche mon chronomètre. Milo, appelle-le maintenant. Si jamais je ris, tu sauras que j’avais commencé avant que tu dises le nom."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Me llamo Pascual Duarte, de La familia de Pascual Duarte. Milo, yo me lo llevaría. Desde que mi perro se comió el pollo tengo dos lenguas en la boca. Una es la de Hello Kitty Mahakali. Con ésa todavía sé silbarle a mi perro. Quiero aprender otra vez con la mía. Rupert, ¿me sujetas la otra con mi pañuelo? Si me dan arcadas, te pido que no sueltes."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Me llamo Raimunda, por la de la película Volver. Quiero acabarme el pollo que tengo en el plato azul. Durante dos años, cada vez que mi perro se tragaba un bocado, yo le decía «muy bien». Desde el martes, si no me lo dicen a mí, no puedo tragar. Me da vergüenza que me miréis, pero si lo decís sin mirar no me sirve. Milo, ¿te sientas conmigo? Llama al cachorro mientras yo mastico."
+    },
+    {
+      "voice": "Milo Minderbinder",
+      "text": "Sí, Raimunda, me siento a tu lado. Te estoy mirando. Muy bien. ¡Tito! ¡Ay, hola, Tito! Eso. El segundo «Tito». No quería que oyeran lo contento que me he puesto. Mi perro se llama Tito y está vivo. Hace tres años que se quedó sordo. Pascual, éste apenas ha levantado una oreja y ya no te lo quiero dar."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Pascual, j’ai laissé tourner le chronomètre pendant les six « ho » de la glace. Je l’ai arrêté sur le « o » de « otra vez ». Tu n’avais pas encore prononcé le t et j’étais tout content, moi aussi. Tiens, prends-le. Si tu veux que je te lâche, appuie sur le bouton. J’ai ton mouchoir. Pousse la langue qui est à toi contre ta joue que je sache laquelle prendre."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Rupert, mira cómo se me han abultado los dos carrillos. Voy a pedírselo a ella. Hello Kitty Mahakali, ¿puedes sacar la lengua un momento? Ésa, Rupert. Agárrala. No había probado nunca a hablarle. Milo, quédate con el cachorro. ¿Me dejarías ensayar con Tito, el sordo? Es que en cuanto veo que no viene el mío aprieto el botón."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Milo, cuando me has dicho «muy bien» no he podido tragar. He tragado al «¡Ay, hola, Tito!». Me ha dado una envidia horrible. A mí ni siquiera me has saludado. Voy a salir con el plato y a volver a entrar. ¿Me saludas cuando entre?"
+    },
+    {
+      "voice": "Milo Minderbinder",
+      "text": "Sí, Pascual. El viejo está debajo de tu silla. Yo todavía le silbo, pero a la vez doy dos golpes en el suelo con el tacón. Voy a quitarme los zapatos porque en cuanto vea que tarda voy a querer ayudarte. Raimunda, sí. Por favor, llévate el plato. Si lo dejas aquí sabré que vas a volver."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Je te tiens, Hello Kitty Mahakali. Si tu tires un peu, j’ouvre les doigts. Pascual, vas-y, j’ai l’oreille tout près. Quand tu lui as demandé de tirer la langue, j’ai tiré la mienne aussi. C’est la première fois que je vois Catherine mettre la main devant sa bouche pour se retenir de rire. Catherine, est-ce que depuis le début c’est moi qui te fais rire ?"
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Me ha salido, Rupert. Lo he oído hasta yo. Suéltala. Tito sigue debajo de la silla. Ahora me ha dado dos veces con la pata en el zapato y me he agachado a ver qué quería. Milo, cuando te hace eso, ¿también te agachas? Es que llevo un buen rato aquí abajo con él y ya van cuatro veces que en cuanto levanto la cabeza me vuelve a llamar."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Sí. El martes, para tener las dos manos libres para acariciar a mi perro, dejé el plato en el rellano antes de entrar en casa. Me pasó corriendo por entre las piernas. Me quedé agachada oyendo cómo daba en el plato con la chapa del collar. Hoy también lo he dejado fuera. Hola, Milo."
+    },
+    {
+      "voice": "Milo Minderbinder",
+      "text": "¡Has vuelto! ¡Hola, Raimunda! Espera, que dejo al cachorro en el suelo. Ven, que quiero abrazarte con los dos brazos. Sí, Pascual, me agacho. A la segunda vez me lo subo a las rodillas. Nunca había llegado a cuatro. ¿Me acercas uno de mis zapatos? Quiero que me llame a mí."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Je l’ai lâchée, Pascual. J’ai encore l’oreille qui siffle. Dis, tu peux remettre mon chronomètre à zéro sans me dire combien ça a pris ? Quand je l’ai arrêté, je n’ai même pas regardé. Je te regardais, toi. Catherine, attends, n’enlève pas ta main. Regarde un peu ce que je sais faire avec la langue. D’habitude il faut que je pousse le bout du nez vers le bas avec un doigt, mais là j’y arrive tout seul."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Ya está a cero, Rupert. Toma, Milo. Te he traído el zapato con mi pañuelo metido hasta la punta. Iba a dejar que te llamara y luego te iba a enseñar el pañuelo para que vieras que era a mí a quien había olido. Ya lo he sacado. Voy a quedarme aquí abajo. Quiero verle la cara cuando te agaches tú."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "¡Ay, Milo, perdona! En cuanto has dejado al cachorro en el suelo me he dado la vuelta y he echado a correr para llegar al plato antes que él. Me he comido los dos trozos que quedaban de pie en el rellano. ¿Sigues ahí con los brazos abiertos?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees the host: the first civilization to build a second sun, and the darkness it now has to make by hand, one being, not two.]\n[The host speaks.] What are you trying to do here, and are you sure you want the others to see you do it?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Milo, now two people are willing to be there when you call him. What do you think they'll hear that you don't want them to?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Raimunda, when you come back, do you want Milo to say hello before he sees the plate?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] You said hello first, Raimunda. Milo, can you answer her before you find out whether she brought the plate?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Raimunda, you ate both pieces standing on the landing. You didn’t wait for anybody to say well done."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rupert Pupkin",
+      "text": "[The host speaks to you alone.] You set out to make her laugh; the last line is about why she could make you laugh back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Milo Minderbinder",
+      "text": "[The host speaks to you alone.] You took the shoes off so you wouldn’t interfere. You put them back on so you wouldn’t miss him."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pascual Duarte",
+      "text": "[The host speaks to you alone.] You pulled out the handkerchief. Then you stayed to see what Tito did when he really got what he’d asked for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raimunda",
+      "text": "[The host speaks to you alone.] I thought the plate was outside the story once you and Milo said hello. You sent it down the stairs on its own two left legs."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P3",
+        "voice": "Rupert Pupkin",
+        "lang": "de",
+        "line": "Katharina hielt sich den Mund zu, um nicht zu lachen.\nAn meinen Zähnen spürte ich die Kälte ihres Eherings.\nMit der Zungenspitze kitzelte ich sie in der Handfläche.\nIch bin furchtbar kitzlig.",
+        "translation": "Catherine held her mouth shut so as not to laugh.\nOn my teeth I felt the cold of her wedding ring.\nWith the tip of my tongue I tickled her on the palm of her hand.\nI am terribly ticklish."
+      },
+      {
+        "id": "P2",
+        "voice": "Milo Minderbinder",
+        "lang": "fr",
+        "line": "Oui, Raimunda, j’ai toujours les bras ouverts.\nPour appeler mon chien sourd, je tape deux fois du talon.\nAujourd’hui il a appelé un autre homme de deux coups de patte sur sa chaussure.\nCette nuit, je garde mes chaussures pour dormir.",
+        "translation": "Yes, Raimunda, my arms are still open.\nTo call my deaf dog, I tap twice with my heel.\nToday he called another man with two taps of his paw on his shoe.\nTonight, I’m keeping my shoes on to sleep."
+      },
+      {
+        "id": "P1",
+        "voice": "Pascual Duarte",
+        "lang": "fr",
+        "line": "De dessous la chaise, j’ai vu dans quel ordre le ciel exauce un vieux chien sourd.\nD’abord les cheveux de Milo, puis le front, puis les yeux.\nMes enfants, avec le manche du balai, frappez deux coups au plafond.\nJe tâcherai de rester juste au-dessus de la cuisine.",
+        "translation": "From under the chair, I saw in what order heaven grants an old deaf dog’s wish.\nFirst Milo’s hair, then the forehead, then the eyes.\nMy children, with the broom handle, knock twice on the ceiling.\nI’ll try to stay just above the kitchen."
+      },
+      {
+        "id": "P4",
+        "voice": "Raimunda",
+        "lang": "fr",
+        "line": "Pour une virgule oubliée, deux morceaux de poulet sont restés debout sur le palier.\nCe sont deux cuisses gauches.\nIl descend l’escalier tout seul.\nMes enfants, dites-lui de ma part : « Très bien. »",
+        "translation": "For want of a comma, two pieces of chicken remained standing on the landing.\nThey are two left thighs.\nHe is coming down the stairs all by himself.\nMy children, tell him on my behalf: “Very good.”"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Rupert Pupkin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Milo Minderbinder",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Pascual Duarte",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1"
+  },
+  "voices": [
+    "Milo Minderbinder",
+    "Rupert Pupkin",
+    "Pascual Duarte",
+    "Raimunda"
+  ],
+  "lang": "fr",
+  "line": "De dessous la chaise, j’ai vu dans quel ordre le ciel exauce un vieux chien sourd.\nD’abord les cheveux de Milo, puis le front, puis les yeux.\nMes enfants, avec le manche du balai, frappez deux coups au plafond.\nJe tâcherai de rester juste au-dessus de la cuisine.",
+  "translation": "From under the chair, I saw in what order heaven grants an old deaf dog’s wish.\nFirst Milo’s hair, then the forehead, then the eyes.\nMy children, with the broom handle, knock twice on the ceiling.\nI’ll try to stay just above the kitchen."
+}
