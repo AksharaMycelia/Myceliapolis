@@ -1,0 +1,261 @@
+{
+  "slot": "2026-12-12T21:00:00.000Z",
+  "summonedAt": "2026-12-12T21:00:40.824Z",
+  "summonedAtLocal": "2026-12-13T04:00:40.824+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "utterance": 1,
+      "voice": "Becky Sharp",
+      "text": "I’m Becky Sharp, from Vanity Fair. Yes, I can tell. Each time I move a little to the left you move a little to your right to give me a good view of the herring.\n\nStay there. I’m going to walk all the way round the block and come up behind you. I’ve wanted to see the back of an aquarium since I was six.\n\nOh, you cheat, I can see you starting to turn."
+    },
+    {
+      "utterance": 2,
+      "voice": "Lady Hideko",
+      "text": "I’m Lady Hideko, from The Handmaiden. You know the little black figure of a woman they print beside the giant squid to show you how big it is? That’s my job.\n\nI’m coming across now. Would you call out the instant I get any bigger?\n\nThe squid and I have had a terrific row about which of us it happens to."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "utterance": 3,
+      "voice": "The Artful Dodger",
+      "text": "I’m the Artful Dodger, out of Oliver Twist.\n\nDon’t look down, Aquarium. I’ve got my hand in your pocket and for the first time in the history of the profession somebody’s put money in it.\n\nAnother penny. Another.\n\nI think they’re paying to see my hand. Shall I do the spider?"
+    },
+    {
+      "utterance": 4,
+      "voice": "Moll Flanders",
+      "text": "I’m Moll Flanders, out of Moll Flanders. Do the spider, Dodger. The Queen on this penny’s swum round to the tails side to watch you.\n\nOh, it’s quite deep in here.\n\nBecky, I can see the back of you. Put your finger through the O in ONE and see if you can feel my tongue."
+    },
+    {
+      "utterance": 5,
+      "voice": "Moll Flanders",
+      "text": "You blinked, Aquarium. A sole came up flat against every pane of glass in the place, white belly out. Mine was half a second late so I saw the others do it.\n\nHere’s the penny back, Dodger. See if you can make it wink.\n\nQuick, Becky, come in. I’ve been winked at from the age of nine and I’ve never once been inside one."
+    },
+    {
+      "utterance": 6,
+      "voice": "Becky Sharp",
+      "text": "That’s my finger all right, Moll. Now pull.\n\nOh, there it is. There’s the back of the Royal Aquarium. A hundred and eighty little pearl buttons all the way up from the pavement and look, Moll, the top one’s done up in the wrong hole and so’s the next and so’s the next.\n\nDarling, how far down does it go wrong? We’ve got the duration of a wink to do you up again."
+    },
+    {
+      "utterance": 7,
+      "voice": "Lady Hideko",
+      "text": "Quick, Becky, do my skirt up in one of those buttons. I want to stay at this height.\n\nPsst. Aquarium. On Sunday, would you mind awfully if I introduced you to the squid as my lover?\n\nI think I can get another forty feet out of him."
+    },
+    {
+      "utterance": 8,
+      "voice": "The Artful Dodger",
+      "text": "Little finger up, galleries up, thumb down over Her Majesty’s eye. There you are, Moll. Take your time, ladies, I can hold a wink for a good quarter of an hour.\n\nOw.\n\nOne of the cats has got me by the wrist under the step. It’s lying on its back doing the spider with my hand on its belly.\n\nAquarium, are you ticklish?"
+    },
+    {
+      "utterance": 9,
+      "voice": "The Artful Dodger",
+      "text": "Give us the end of that pipe. I’ll see to the public.\n\nLADIES AND GENTLEMEN OF THE PIER, OWING TO CIRCUMSTANCES DIRECTLY BENEATH THE MANAGEMENT’S CONTROL, THE SECOND HA WILL BE GIVEN BY A PROMISING LOCAL BOY.\n\nHhhh—\n\nOh, Moll, you can smell their sandwiches."
+    },
+    {
+      "utterance": 10,
+      "voice": "Lady Hideko",
+      "text": "Dodger, half a second on the pipe, please.\n\nArchie? Hullo, darling. May I present the Royal Aquarium? Aquarium, this is Architeuthis dux. He’s just coming up between the piles.\n\nArchie, who’s that little black man in bathing drawers you’re having your size taken by?\n\nBecky, undo my skirt. I’m pulling up the whole bloody pavement."
+    },
+    {
+      "utterance": 11,
+      "voice": "Moll Flanders",
+      "text": "Egg and cress. Becky, give me half a second under Hideko’s skirt before you let her go. I want to see the underside of London.\n\nIt’s buttered.\n\nRight up to the river.\n\nDodger, can you see which way they’re going to fold it?"
+    },
+    {
+      "utterance": 12,
+      "voice": "Becky Sharp",
+      "text": "There, Aquarium, I’ve pinched it shut. Oh, what a lovely fat ha. I can feel it taking the long way round the whorl of my thumb.\n\nHold my hair back, Hideko. I’ll have to undo you with my teeth. There. You’re free.\n\nMoll, run the butter knife round that bottom button. Cut generously. I should like the Aquarium to have a little train of London to sweep about on the floor of the sea."
+    },
+    {
+      "utterance": 13,
+      "voice": "Moll Flanders",
+      "text": "Arms up, darling. One little twist of the butter knife. There, it’s off.\n\nExcuse me, madam. I’m authorised to refund your sixpences.\n\nBecky, the sea won’t have them. She says it’s the first time she’s ever been counted and she’d very much like to know how many she is."
+    },
+    {
+      "utterance": 14,
+      "voice": "The Artful Dodger",
+      "text": "Corner to corner, Moll. Give us a dab of the butter.\n\nMadam, I shall put a little cross behind the ear of the first one through and count till I see it again.\n\nOne. Two. Three.\n\nOh, you shouldn’t have told them it felt nice. Look at the whole Atlantic queuing up with its hair lifted."
+    },
+    {
+      "utterance": 15,
+      "voice": "Lady Hideko",
+      "text": "Oh, Aquarium, I do like the way you say it.\n\nWatch his skin. He can print anything on it in a very beautiful running hand. He did the whole of Madame Bovary for me once on the crossing to Dieppe.\n\nOn my side it says I’M DELIGHTED FOR YOU.\n\nDon’t let go of those two arms, darling. Lean out a little. What does it say on yours?"
+    },
+    {
+      "utterance": 16,
+      "voice": "Becky Sharp",
+      "text": "I’ve taken two rooms over a chemist’s in the Strand. Moll, would you put this card in the window where the queue can see it?\n\nMRS REBECCA SHARP\nButter marks discreetly removed\nLadies wishing to go round again may leave their hair up\n\nOh, do go down and let them in, Moll. They’re breaking on the stairs."
+    },
+    {
+      "utterance": 17,
+      "voice": "Lady Hideko",
+      "text": "Oh, you pair of swine.\n\nYou there in the bathing drawers, come and stand beside me. I want an independent reading.\n\nNow kiss him, Aquarium.\n\nWait. Two hats is a very poor choice for a woman of my height. Ask him to write Mississippi on the bit of him you’re going to kiss."
+    },
+    {
+      "utterance": 18,
+      "voice": "Becky Sharp",
+      "text": "Thank you, Aquarium. I’ve hung your ROYAL over the looking glass. Now when I bend over a lady to get at that little place behind her ear it’s Catherine de’ Medici bending over her in the glass.\n\nMoll. She’s put down her sponge on her side and she’s lifting her own hair for me.\n\nWould you tell the sea I shall be about twenty minutes?"
+    },
+    {
+      "utterance": 19,
+      "voice": "Moll Flanders",
+      "text": "TWENTY MINUTES, LADIES. There’s a picture paper on the table.\n\nBecky, before you wet that sponge, would you take the first cross off on the tip of your finger and put it behind my ear?\n\nI’m going to get in at the very end of the queue. I fancy being the exact size of the sea for the rest of my life."
+    },
+    {
+      "utterance": 20,
+      "voice": "The Artful Dodger",
+      "text": "Eight hundred and sixty million, four hundred and twelve thousand, six hundred and nine.\n\nWould the lady at the very end kindly step up?\n\nMoll.\n\nThere you are, madam. You’re exactly one Moll.\n\nOh, beg pardon, I didn’t see you down there.\n\nMoll and one. Moll and two."
+    },
+    {
+      "utterance": 21,
+      "voice": "Moll Flanders",
+      "text": "Dodger, put your ear to the pipe. It’s the little girls at the school in the Strand doing long division.\n\nMoll into the sea goes once and two over.\n\nOh, keep counting, darling. I should so like to go in twice."
+    },
+    {
+      "utterance": 22,
+      "voice": "Lady Hideko",
+      "text": "I’ll keep the straw. Gentlemen on the pier, if you’ll pull on that ribbon you can have a little sun at your end.\n\nWell? How much taller am I?\n\nOh, Aquarium, we’ve made a mess of the independent reading. The little man’s up here with me.\n\nI took his hand at the first p."
+    },
+    {
+      "utterance": 23,
+      "voice": "Becky Sharp",
+      "text": "Moll, I put the cross behind your left ear. The one behind your right is Catherine’s.\n\nWe’ve swung the looking glass out of the window on its hinges. There’s the whole Atlantic coming up the Strand again with its hair parted on the other side.\n\nAnd Moll, if you’re passing the chemist’s, would you be an angel and change the twenty minutes to Thursday?"
+    },
+    {
+      "utterance": 24,
+      "voice": "The Artful Dodger",
+      "text": "Moll and eight hundred and sixty million, four hundred and twelve thousand, six hundred and nine.\n\nTwice, darling. In you go.\n\nHullo. There’s a promising local boy coming up the Strand the other way.\n\nI can see his hand going into my pocket exactly as far as mine’s going into his.\n\nI can’t feel a thing.\n\nChrist, I’m good."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I’m the Royal Aquarium. The sea has asked me over on Sunday and said to bring whoever happens to be staying with me.\n\nI’ve written back to say there’ll be five of us.\n\nI can’t think why I said five. In this one pocket of my good coat there are eleven thousand herring.\n\nWould you come outside a moment and look at me from across the street? I’ve never been out before and I want to see if you can tell."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I won’t turn, Becky. Word of honour.\n\nDodger, slip your hand under my front step. There’s a nice warm place where the cats go. Do the spider there.\n\nI keep the step flat on the pavement and do the spider with the rest of the Royal Aquarium. Up go the two long galleries on their tips. All the weight comes down for a moment on the little fat conservatory where I keep the manatees.\n\nNOW, Hideko!\n\nOh, do that bit again, Dodger. For a second there she was exactly the right height to whisper in my ear."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Yes to both of you. Hideko, I’d like to be introduced first, while he’s still short enough for me to see his face.\n\nOh, Dodger, here it comes. The city spent nine million pounds laying a silver pipe to carry my laugh out to sea. There’ll be people on the pier all bundled up in rugs waiting for the great jet of water.\n\nHA!\n\nQuick, Becky, pinch the pipe shut. Let me have the other ha against the small of my back under your thumb.\n\nOh.\n\nRight down to the bottom, darling. I’ve done myself up to the pavement."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "How do you do, Archie? I’m Lady Hideko’s lover. May I hold on to a couple of these till I get the hang of walking?\n\nI go down the beach backwards so I can watch my train come after me. Oh, Becky, the lamps are coming on under water all the way up the Strand.\n\nClick.\n\nClick click click click click click click.\n\nOh God, somebody get this turnstile off me. I’m admitting the sea at sixpence a head."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Becky, you may have my ROYAL to put up over the chemist’s. It lifts straight out of the two little sockets in my roof.\n\nI lean out till the tips of my spires go into the sand.\n\nOh, Hideko, what a beautiful hand. He’s dotted the i’s with little portraits of you in different hats.\n\nIt says I THINK BETWEEN US WE COULD GET ANOTHER FORTY FEET OUT OF HER."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 20,
+      "text": "Archie, would you write Mississippi just there, please? Lower case after the M. Give her plenty of room between the hats.\n\nI kiss him very slowly. At the first p all the herring in my pocket turn. At the second I feel eleven thousand little mouths trying it against my thigh.\n\nOh, Hideko, keep the last one. The people on the pier have put away their parasols."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 24,
+      "text": "Oh, there I am, coming up the other side of the Strand.\n\nI move a little to my left. She moves a little to her right to give me a good view of the herring.\n\nWhat a pretty creature.\n\nI cross the street and offer her my arm.\n\n“May I see you home?”\n\n“Do you know the way?”\n\n“No, darling. I’ve never been home before.”"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "The Artful Dodger",
+      "text": "Dodger, could you get her to leave me a little bit of Monday morning next time? I’d like to see if we’re still walking arm in arm."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Moll Flanders",
+      "text": "Moll, I tried calling “Ídem” very softly across the street.\n\nShe turned."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lady Hideko",
+      "text": "There, darling. I’ve taken my hand off the cover, too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Becky Sharp",
+      "text": "Becky, I’ve got both hands over my mouth. You’ll have to get somebody to hold the manatees still."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "The Artful Dodger",
+        "lang": "es",
+        "line": "A mi hija le enseñé a robar delante del espejo. La del otro lado salió mejor. Vienen las dos a comer los domingos. Este mes ya van nueve domingos.",
+        "translation": "I taught my daughter to steal in front of the mirror. The one on the other side turned out better. They both come to eat on Sundays. This month there have already been nine Sundays.",
+        "id": "P1"
+      },
+      {
+        "voice": "Becky Sharp",
+        "lang": "es",
+        "line": "El segundo ja de la risa del Acuario ha tardado toda mi vida en recorrer la espiral de mi pulgar. Pon el tuyo contra el mío. Un poquito más a la izquierda. Ay, hija, no te rías ahora, que luego no vamos a saber cuál es cuál.",
+        "translation": "The second ha of the Aquarium’s laugh has taken my whole life to travel the spiral of my thumb. Put yours against mine. A little more to the left. Oh, daughter, don’t laugh now, because afterwards we won’t know which is which.",
+        "id": "P2"
+      },
+      {
+        "voice": "Lady Hideko",
+        "lang": "ja",
+        "line": "図鑑の百二頁で私が、百三頁で海水パンツの男が、手を差し出しています。\n本を閉じてください。\nそこまでで結構です。\nあとは私たちが中から開けます。",
+        "translation": "On page 102 of the illustrated encyclopedia I am holding out my hand, and on page 103 the man in swimming trunks is holding out his.\nPlease close the book.\nThat will do.\nWe’ll open it from the inside ourselves.",
+        "id": "P3"
+      },
+      {
+        "voice": "Moll Flanders",
+        "lang": "es",
+        "line": "La segunda vez que entré en el mar, ya venía yo nadando a mi encuentro.\nNos gustamos muchísimo.\nPor eso, hijas mías, donde decía «Madre» puse mi nombre\ny donde decía «Padre» puse «Ídem».",
+        "translation": "The second time I went into the sea, I was already swimming to meet myself.\nWe liked each other very much.\nThat’s why, my daughters, where it said ‘Mother’ I put my name\nand where it said ‘Father’ I put ‘Ditto’.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "The Artful Dodger",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Becky Sharp",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Moll Flanders",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lady Hideko",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Becky Sharp",
+    "Lady Hideko",
+    "The Artful Dodger",
+    "Moll Flanders"
+  ],
+  "lang": "ja",
+  "line": "図鑑の百二頁で私が、百三頁で海水パンツの男が、手を差し出しています。\n本を閉じてください。\nそこまでで結構です。\nあとは私たちが中から開けます。",
+  "translation": "On page 102 of the illustrated encyclopedia I am holding out my hand, and on page 103 the man in swimming trunks is holding out his.\nPlease close the book.\nThat will do.\nWe’ll open it from the inside ourselves."
+}
