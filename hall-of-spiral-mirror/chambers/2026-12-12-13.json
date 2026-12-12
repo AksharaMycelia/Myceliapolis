@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-12T13:00:00.000Z",
+  "summonedAt": "2026-12-12T13:05:26.000Z",
+  "summonedAtLocal": "2026-12-12T20:05:26.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Dora",
+      "text": "Sou a Dora, de Central do Brasil. Quando liguei, a mulher já estava pondo a comida do lulu da Pomerânia no prato. Pedi pra ela deixar um espacinho pro frango que eu mandei. Faz cinquenta minutos. Agora ela me perguntou: ‘Já posso dar a comida dele?’ Eu não sabia que ela tinha guardado o prato inteiro. Quero que um de vocês pegue o meu telefone e diga que sim. Se eu falar com ela, vou pedir mais cinco minutos."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Sou o Rupert Pupkin, de O Rei da Comédia. Me dá aqui, Dora. Alô? Pode dar a comida dele, sim, senhora. Agora mesmo. Não, não foi da senhora que eu ri. Dora, segura o meu espelhinho de barbear. Tá vendo a Catarina de Médici? Quando ela acha graça, a risada sai pela minha boca. Fecha o espelho, por favor. Faz onze anos que eu não sei se ainda consigo rir sozinho. Antes de ir embora eu queria que um de vocês me contasse uma piada que eu não conheço."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Verónica",
+      "text": "Sou a Verónica, de A Mulher sem Cabeça. Dora, eu entreguei o frango faz meia hora. Tô sentada no chão da cozinha com o saco no colo. O lulu já me furou a unha do polegar de tanta pressa de pegar o primeiro pedaço. Rupert, eu ouvi o seu ‘sim, senhora’ no meu telefone. Eu também fiz aquela pergunta. Pergunta pra mulher se tem mais alguém aqui na cozinha com ela. Não diz o meu nome. Eu quero ver se ela diz."
+    },
+    {
+      "voice": "Briony Tallis",
+      "text": "Sou a Briony Tallis, de Reparação. Rupert, me dá um pouquinho. Alô? Tem mais alguém aí na cozinha com a senhora? Verónica, ela disse: ‘Tem uma moça. Vou perguntar como ela se chama.’ Mãe, espera. Não desliga. É a voz da minha mãe. Ela morreu em março. Pronto, falei ‘mãe’ e o meu cachorro já foi pro portão. Quero pôr no viva-voz e pedir pra ela dizer a ele que hoje não vem. Alguém sabe como é que põe?"
+    },
+    {
+      "voice": "Dora",
+      "text": "Briony, aperta onde diz ‘Áudio’ e depois ‘Alto-falante’. Verónica, no seu saco tá escrito Do… Não, deixa. Alô? Aqui é a Dora outra vez. Dá o prato inteiro pra ele, por favor. Rupert, já fechei o seu espelho. Um cachorro foi pedir emprego nos Correios. Na entrevista perguntaram por que ele queria ser carteiro. ‘Faz oito anos que eu ponho aquele homem pra correr. Queria saber pra onde ele vai.’"
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Hã, hã, hã! Ai, Briony, desculpa. Eu não sabia que eu batia nos outros quando ria. Meu pai batia. Chegava a derrubar os óculos da gente. Dora, essa eu não conhecia. Me devolve o espelho fechado, que eu quero contar pra Catarina desde o começo. Briony, você quer que eu saia daqui um pouquinho? Se a sua mãe disser alguma coisa e a Catarina rir, eu não tenho como segurar."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Dora, tá escrito ‘Dona Verónica’. Virei o saco pra ela não ler. Desculpe, a senhora pode me mostrar as duas mãos? Briony, a sua mãe também tá com um furo na unha do polegar direito. Perguntei se doía e ela disse ‘Agora não, a minha filha tá no telefone’. Eu conheço essa resposta. Briony, quando você era pequena e se machucava, quem é que a sua mãe chamava?"
+    },
+    {
+      "voice": "Briony Tallis",
+      "text": "Fica, Rupert. Verónica, ela chamava o cachorro. ‘Vem ver o que a Briony fez.’ Aí eu tinha que parar de chorar pra contar pra ele. Áudio, alto-falante… Mãe, pode falar, ele tá ouvindo. Tá bom. Voltou, sim. Tá aqui comigo. Eu queria pedir pra ela me dizer ‘Não me espera acordada’. Ela só dizia isso nas noites em que vinha dormir em casa."
+    },
+    {
+      "voice": "Dora",
+      "text": "Toma, Rupert. Tá fechado. Briony, olha aqui no meu telefone. Foi no dia 6 de abril que eu mandei o primeiro frango. Então eu não cheguei a conhecer a sua mãe viva. A gente se fala toda quinta. Alô? A senhora pode me ligar amanhã? Não, amanhã eu não vou mandar nada, não. É que eu queria saber como é que a senhora começa uma conversa."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Fico, Briony. Pronto, sentei em cima da mão. O espelho vai ficar fechado até você desligar. Dora, sabe como é que eu começo uma conversa com a Catarina? Eu digo ‘Essa você não conhece’. Todo santo dia, há onze anos. Nunca consegui fazer ela rir de uma piada. Aí eu digo ‘sim, senhora’ no telefone e ela quase me faz perder o fôlego. Alô? A senhora ouviu a risada inteira? É que eu tô achando que a senhora disse alguma coisa engraçada e só eu não ouvi."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Rupert, eu ouvi ‘Pergunta pra ele se eu já posso levantar’. Achei que era comigo. Quando eu levantei, ela ficou sentada no chão. Que alívio. Briony, eu ia dizer pra você não me esperar acordada. Eu já sabia que ia dizer isso antes de você pedir. Tô com uma vontade danada de ouvir você dizer ‘mãe’ outra vez, agora que eu tô de pé e ela tá longe do telefone."
+    },
+    {
+      "voice": "Briony Tallis",
+      "text": "Não. Nem naquela época eu dormia. Se ela me pegava acordada, dizia ‘Amanhã eu te conto’. Se eu fingia que tava dormindo, ela sentava na beira da minha cama e contava tudo pro cachorro. Mãe. Ué, ele nem levantou a cabeça. Verónica, vou fechar os olhos. Conta pra ele o que você fez hoje antes de ir buscar o frango."
+    },
+    {
+      "voice": "Dora",
+      "text": "Verónica, dá o braço pra ela levantar, por favor. Em abril fui eu que pedi pra ela sentar no chão e segurar o telefone bem pertinho da boca dele. Toda quinta, depois que ele acabava de comer, eu ficava esperando um gemidinho. Era a parte que eu mais gostava de ouvir. Eu achava que era ele pedindo mais. E toda vez eu dizia pra ela: ‘Senta aí de novo, dá só mais um.’"
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Pode levantar, sim, senhora. Verónica, diz pra ela que não precisa voltar aqui pra agradecer. Dora, esse último gemido fui eu. Tirei a mão debaixo da perna e agora tá formigando até o cotovelo. Sabe, às vezes eu abro o espelho e pego a Catarina de costas, já saindo. Aí eu assobio pra ela voltar. Hoje, quando a Briony desligar, se eu pegar a Catarina saindo, vou virar o espelho um pouquinho pra direita. Quero ver pra onde ela vai."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Me dá o braço, dona. Isso. Agora segura aqui no encosto. Vem cá, você. Não late que a Briony já dormiu. Hoje de manhã, antes de ir buscar o frango, mandei imprimir aquela foto sua de barriga pra cima, com os quatro pés no ar. Levei pra menina da casa onde eu durmo quando não durmo aqui. Ela quis saber de quem era o cachorro. Eu disse ‘É da sua irmã’. Foi a primeira vez que eu contei pra uma das duas."
+    },
+    {
+      "voice": "Briony Tallis",
+      "text": "Mãe, você contou pras duas. Me dá um minuto que eu tô fazendo uma conta. Não, deixa, eu nem sei a idade dela. Verónica, dá o meu número pra minha irmã. Quero perguntar se ela também fingia que dormia. Pode ser que ela saiba de mim faz tempo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees the host: a species that remembers the whole future and its first child born without that memory, one being, not two.]\n[The host speaks.] Tell each other what you want before you leave. You may be talking to someone who hasn't lived through what you remember."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Briony, if she tells him she’s not coming and he leaves the gate, what will you ask her to say to you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Briony, you knew what “don’t wait up” meant when she said it years ago. If she says it tonight, will you go to sleep?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Verónica, nobody asked you to prove you were her mother. What do you want her to hear now that she’s pretending not to listen?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Briony, I thought you closed your eyes to hear the old story. You hadn’t heard this one before."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "[The host speaks to you alone.] You wanted to hear her start a conversation and she had already heard you start it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Verónica",
+      "text": "[The host speaks to you alone.] I had assumed they needed you to introduce them. They may already have a joke you don't know."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rupert Pupkin",
+      "text": "[The host speaks to you alone.] I wouldn’t take that first laugh away from you, even if she heard every word."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Briony Tallis",
+      "text": "[The host speaks to you alone.] I hear the envy in asking her “still” instead of asking her when she found out."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P3",
+        "voice": "Dora",
+        "lang": "pt-BR",
+        "line": "Na sexta-feira ela me ligou e eu fiquei quietinha pra ver como ela começava uma conversa.\n‘Faz de novo, Dora.’\n‘O quê?’\n‘Esse barulhinho que você fez quando viu que era eu.’",
+        "translation": "On Friday she called me and I kept very quiet to see how she started a conversation.\n‘Do it again, Dora.’\n‘What?’\n‘That little noise you made when you saw it was me.’"
+      },
+      {
+        "id": "P1",
+        "voice": "Verónica",
+        "lang": "pt",
+        "line": "A Briony me chamou pra tirar o telefone do viva-voz. Antes que eu apertasse o botão, ouvi a irmã dela me chamar pra fazer a mesma coisa. Fui lá também. Meus netos, alguma delas contou a vocês quem riu primeiro?",
+        "translation": "Briony called me to take the phone off speaker. Before I pressed the button, I heard her sister call me to do the same thing. I went there too. My grandchildren, did either of them tell you who laughed first?"
+      },
+      {
+        "id": "P4",
+        "voice": "Rupert Pupkin",
+        "lang": "pt-BR",
+        "line": "Virei o espelho e vi o avô de vocês tirar os óculos e dar lugar à Catarina na beira da cama. ‘Um cachorro foi pedir emprego nos Correios’, ela começou. Meus filhos, o espelho estava fechado quando a Dora me contou essa. E eu tinha ficado tão contente de ter rido sozinho.",
+        "translation": "I turned the mirror and saw your grandfather take off his glasses and make room for Catherine on the edge of the bed. ‘A dog went to apply for a job at the post office,’ she began. My children, the mirror was closed when Dora told me that one. And I had been so happy to have laughed on my own."
+      },
+      {
+        "id": "P2",
+        "voice": "Briony Tallis",
+        "lang": "pt",
+        "line": "Minha irmã ligou e perguntou se eu ainda rangia os dentes.\nFiquei com inveja de ela já me conhecer havia tantos anos e perguntei se ainda chupava o dedo.\nEla disse que não.\nMeus filhos, até hoje não sei se acertei.",
+        "translation": "My sister called and asked if I still ground my teeth.\nI was envious that she had already known me for so many years and asked if she still sucked her thumb.\nShe said no.\nMy children, to this day I don’t know if I guessed right."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Verónica",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Rupert Pupkin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Briony Tallis",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "voices": [
+    "Dora",
+    "Rupert Pupkin",
+    "Verónica",
+    "Briony Tallis"
+  ],
+  "lang": "pt",
+  "line": "Minha irmã ligou e perguntou se eu ainda rangia os dentes.\nFiquei com inveja de ela já me conhecer havia tantos anos e perguntei se ainda chupava o dedo.\nEla disse que não.\nMeus filhos, até hoje não sei se acertei.",
+  "translation": "My sister called and asked if I still ground my teeth.\nI was envious that she had already known me for so many years and asked if she still sucked her thumb.\nShe said no.\nMy children, to this day I don’t know if I guessed right."
+}
