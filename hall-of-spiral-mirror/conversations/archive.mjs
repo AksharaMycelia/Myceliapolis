@@ -1,3 +1,4 @@
+const ADHOC='2026-12-12T17:10:00.000Z', ADHOC_AT=Date.parse(ADHOC);
 const EXTRA='2026-12-08T14:22:00.000Z', EXTRA_AT=Date.parse(EXTRA), EXTRA_NUMBER=27;
 const LATIN='Quisque vestrum alia in speculis videt.';
 const ordinal=t=>t===EXTRA_AT?EXTRA_NUMBER:Math.floor((t-START)/HOUR)+1+(t>EXTRA_AT?1:0);
@@ -11,7 +12,7 @@ const monthLabel=new Intl.DateTimeFormat('en-GB',{month:'long',year:'numeric',ti
 const local=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'medium',timeZone:'UTC'});
 const tzHour=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'});
 const language=new Intl.DisplayNames(['en'],{type:'language',fallback:'code'});
-const lineKey=slot=>(slot===EXTRA?slot.slice(0,16):slot.slice(0,13)).replace('T','-').replace(':','-');
+const lineKey=slot=>((slot===EXTRA||slot===ADHOC)?slot.slice(0,16):slot.slice(0,13)).replace('T','-').replace(':','-');
 const node=(tag,text,css)=>{const t=document.createElement(tag);if(text!=null)t.textContent=text;if(css)t.className=css;return t};
 function hashSession(){const parsed=/^#(?:session|rerun)-([1-9][\d,]*)$/.exec(location.hash);if(!parsed)return null;const n=Number(parsed[1].replace(/,/g,''));if(!Number.isSafeInteger(n))return null;return n>=101001?n-101001+30:n>=100001&&n<=100029?n-100000:n;}
 function hashMonth(){const n=hashSession();if(!Number.isSafeInteger(n))return null;const t=n===EXTRA_NUMBER?EXTRA_AT:START+(n-1-(n>EXTRA_NUMBER?1:0))*HOUR;return t<=Date.now()?month(t):null;}
@@ -46,8 +47,8 @@ async function transcript(slot,row,inside){
 }
 function makeSession(t,row,state){
  const slot=new Date(t).toISOString(), no=ordinal(t);
- const cell=node('li'), label=node('strong',sessio(no)),stamp=node('span',null,'slot');
- cell.id='session-'+no;
+ const cell=node('li'), label=node('strong',t===ADHOC_AT?'Sessio extraordinaria':sessio(no)),stamp=node('span',null,'slot');
+ cell.id=t===ADHOC_AT?'extra-'+lineKey(slot):'session-'+no;
  const actual=row?.summonedAt;stamp.append(time(actual&&Number.isFinite(Date.parse(actual))?actual:slot,Boolean(actual)));
  if(!['complete','unresolved'].includes(state)){
   cell.append(label,stamp);if(t>=EXTRA_AT){const cue=node('p',LATIN,'slot');cue.lang='la';cell.append(cue);}cell.append(node('p',state==='speaking'?'Still speaking':state==='failed'?'Failed':'Empty','state'));return cell;
@@ -68,7 +69,7 @@ function makeSession(t,row,state){
  let loaded=false,loading=false;
  const load=async()=>{if(loaded||loading)return;loading=true;loaded=await transcript(slot,row,inside);loading=false;};
  d.addEventListener('toggle',()=>{if(d.open)load();});
- if(hashSession()===no||(firstOpen&&hashSession()==null)){d.open=true;firstOpen=false;load();}
+ if((t!==ADHOC_AT&&hashSession()===no)||(t===ADHOC_AT&&location.hash==='#'+cell.id)||(firstOpen&&hashSession()==null)){d.open=true;firstOpen=false;load();}
  return cell;
 }
 function paint(rows,selectedMonth){
@@ -78,6 +79,7 @@ function paint(rows,selectedMonth){
  const end=Math.min(Math.floor(Date.now()/HOUR)*HOUR,Date.parse(shift(selectedMonth,1)+'-01T00:00:00Z')-HOUR);
  const times=[];for(let t=end;t>=begin;t-=HOUR)times.push(t);
  if(EXTRA_AT>=begin&&month(EXTRA_AT)===selectedMonth&&EXTRA_AT<=Date.now()&&bySlot.has(EXTRA))times.push(EXTRA_AT);
+ if(ADHOC_AT>=begin&&month(ADHOC_AT)===selectedMonth&&ADHOC_AT<=Date.now()&&bySlot.has(ADHOC))times.push(ADHOC_AT);
  times.sort((x,y)=>y-x);
  for(const [i,t] of times.entries()){
   const slot=new Date(t).toISOString(),r=bySlot.get(slot);
