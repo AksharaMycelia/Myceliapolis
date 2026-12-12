@@ -1611,5 +1611,11 @@
     "lang": "sv",
     "line": "Jag hörde grannen öppna och erbjuda henne en stol. Jag höll inte andan av rädsla för att hon skulle berätta vad jag hade gjort. Jag var rädd att hon skulle sätta sig. Fråga inte efter mig först om hon fortfarande sitter där när ni kommer.",
     "translation": "I heard the neighbor open the door and offer her a chair. I wasn't holding my breath for fear that she would tell him what I had done. I was afraid she would sit down. Don't ask for me first if she's still sitting there when you arrive."
+  },
+  {
+    "slot": "2026-12-12T01:00:00.000Z",
+    "summonedAt": "2026-12-12T01:00:51.255Z",
+    "summonedAtLocal": "2026-12-12T08:00:51.255+07:00",
+    "status": "speaking"
   }
 ]
