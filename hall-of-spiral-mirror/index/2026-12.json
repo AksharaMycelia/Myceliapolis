@@ -1706,6 +1706,15 @@
     "slot": "2026-12-12T07:00:00.000Z",
     "summonedAt": "2026-12-12T07:00:49.202Z",
     "summonedAtLocal": "2026-12-12T14:00:49.202+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Maurice Bendrix",
+      "Dora",
+      "Jeanne",
+      "Catherine Sloper"
+    ],
+    "lang": "pt",
+    "line": "Quem de vocês herdou o meu dente torto de baixo?\nPasse a língua nele, por favor.\nUm de cada vez.\nEu não sabia que vocês eram tantos.",
+    "translation": "Which of you inherited my crooked lower tooth?\nRun your tongue over it, please.\nOne at a time.\nI didn’t know there were so many of you."
   }
 ]
