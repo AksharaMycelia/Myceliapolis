@@ -1824,5 +1824,23 @@
     "lang": "pt",
     "line": "Minha irmã ligou e perguntou se eu ainda rangia os dentes.\nFiquei com inveja de ela já me conhecer havia tantos anos e perguntei se ainda chupava o dedo.\nEla disse que não.\nMeus filhos, até hoje não sei se acertei.",
     "translation": "My sister called and asked if I still ground my teeth.\nI was envious that she had already known me for so many years and asked if she still sucked her thumb.\nShe said no.\nMy children, to this day I don’t know if I guessed right."
+  },
+  {
+    "slot": "2026-12-12T14:00:00.000Z",
+    "summonedAt": "2026-12-12T14:00:00.002Z",
+    "summonedAtLocal": "2026-12-12T21:00:00.002+07:00",
+    "status": "complete",
+    "configuration": "B2",
+    "requestedModel": "gpt-6.3-astra",
+    "actualModel": null,
+    "voices": [
+      "Milo Minderbinder",
+      "Rupert Pupkin",
+      "Pascual Duarte",
+      "Raimunda"
+    ],
+    "lang": "fr",
+    "line": "De dessous la chaise, j’ai vu dans quel ordre le ciel exauce un vieux chien sourd.\nD’abord les cheveux de Milo, puis le front, puis les yeux.\nMes enfants, avec le manche du balai, frappez deux coups au plafond.\nJe tâcherai de rester juste au-dessus de la cuisine.",
+    "translation": "From under the chair, I saw in what order heaven grants an old deaf dog’s wish.\nFirst Milo’s hair, then the forehead, then the eyes.\nMy children, with the broom handle, knock twice on the ceiling.\nI’ll try to stay just above the kitchen."
   }
 ]
