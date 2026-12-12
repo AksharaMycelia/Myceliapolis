@@ -1793,9 +1793,18 @@
     "slot": "2026-12-12T12:00:00.000Z",
     "summonedAt": "2026-12-12T12:00:23.941Z",
     "summonedAtLocal": "2026-12-12T19:00:23.941+07:00",
-    "status": "speaking",
+    "status": "complete",
     "configuration": "B2",
     "requestedModel": "gpt-6.3-astra",
-    "actualModel": null
+    "actualModel": null,
+    "voices": [
+      "Raimunda",
+      "Maurice Bendrix",
+      "Verónica",
+      "Zeno Cosini"
+    ],
+    "lang": "ru",
+    "line": "Кто из вас вчера в половине девятого ужинал? Я был дома один, чистил картошку и вдруг цокнул языком. Подождал немного и цокнул ещё раз. Проглотили?",
+    "translation": "Which of you was having dinner yesterday at half past eight? I was home alone, peeling potatoes, and suddenly clicked my tongue. I waited a little and clicked again. Did you swallow?"
   }
 ]
