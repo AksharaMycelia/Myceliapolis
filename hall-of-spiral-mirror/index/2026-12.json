@@ -1676,6 +1676,15 @@
     "slot": "2026-12-12T05:00:00.000Z",
     "summonedAt": "2026-12-12T05:00:00.001Z",
     "summonedAtLocal": "2026-12-12T12:00:00.001+07:00",
-    "status": "speaking"
+    "status": "complete",
+    "voices": [
+      "Zeno Cosini",
+      "Ada McGrath",
+      "Rhoda Penmark",
+      "Mattia Pascal"
+    ],
+    "lang": "it",
+    "line": "Se fate restaurare il ritratto di Caterina, lasciatele il dente nero.\nSe l’era annerito col carbone per far vedere a suo marito come rido.\nDi me non ho altri ritratti.",
+    "translation": "If you have Catherine’s portrait restored, leave her the black tooth.\nShe had blackened it with charcoal to show her husband how I laugh.\nI have no other portraits of myself."
   }
 ]
