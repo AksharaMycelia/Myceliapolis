@@ -1739,9 +1739,18 @@
     "slot": "2026-12-12T09:00:00.000Z",
     "summonedAt": "2026-12-12T09:00:00.001Z",
     "summonedAtLocal": "2026-12-12T16:00:00.001+07:00",
-    "status": "speaking",
+    "status": "complete",
     "configuration": "B2",
     "requestedModel": "gpt-6.3-astra",
-    "actualModel": null
+    "actualModel": null,
+    "voices": [
+      "Barbara Covett",
+      "Pascual Duarte",
+      "Eva Khatchadourian",
+      "Rupert Pupkin"
+    ],
+    "lang": "ja",
+    "line": "私の舌を受け継いだ子へ。\nあの人がひとりで食べるときの味を知りたくて、私はトンネルの中でずっと寝たふりをしていた。\nバスがトンネルを出ると、あの人はまだ最初のひとさじをふうふう吹いていた。\nレンズ豆は買ったときから冷たかった。",
+    "translation": "To the child who inherited my tongue.\nWanting to know the taste when he eats alone, I pretended to be asleep the whole time we were in the tunnel.\nWhen the bus came out of the tunnel, he was still blowing on the first spoonful.\nThe lentils had been cold since I bought them."
   }
 ]
