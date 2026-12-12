@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-12T09:00:00.000Z",
+  "summonedAt": "2026-12-12T09:00:00.001Z",
+  "summonedAtLocal": "2026-12-12T16:00:00.001+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Barbara Covett",
+      "text": "J’ai pris le nom de Barbara Covett dans le roman Notes on a Scandal. Pour apprendre un secret, je le raconte de travers à quelqu’un qui le connaît. J’ai ouvert mon agenda devant la glace et j’ai dit à Catherine de Médicis que ma sœur était morte un mardi. Catherine s’est couvert la bouche des deux mains. C’est moi qui ai dit jeudi. Dites-moi quelque chose de faux sur cette étoile, s’il vous plaît. Je vais essayer de me taire."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Tomé el nombre de Pascual Duarte de la novela La familia de Pascual Duarte. Barbara, esa estrella la descubrió tu hermana el miércoles. En mi libreta apunté que el perro había comido pollo frito. Cada vez que lo leo me saco de entre las muelas una hebra de carne todavía caliente. Mira, ahí va otra. ¿Escribirías tú en la página de enfrente que yo he comido pollo? Quiero ver si al perro le pasa lo mismo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Eva Khatchadourian",
+      "text": "He tomado el nombre de Eva Khatchadourian de la novela Tenemos que hablar de Kevin. Pascual, ¿te queda carne entre las muelas? Hasta hoy solo había notado el sabor del pollo cuando comía el perro. Ahora he notado también el de un empaste. Tengo un caramelo de limón que me hizo mi padre. Es el último. Llevo años queriendo probarlo. ¿Me lo chuparías un poco y me lo devolverías?"
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Ho preso il nome di Rupert Pupkin dal film Re per una notte. Il pollo gliel’ho mandato io. Vorrei che il cane lo sapesse. Da quando ha mangiato, se provo a fischiare, il fischio mi esce fra i denti del cane. La prima volta si è dato una zampata sul muso. Pascual, prima di metterti in bocca la caramella, vieni qui accanto a me e socchiudi i denti. Provo a fischiare da lì."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Non, c’est à ma sœur qu’on a donné le nom de l’étoile. Pour mercredi j’ai réussi à me taire. Pour son nom, non. Pascual, j’ai écrit en face : « Pascual Duarte ha comido pollo. » J’avais glissé mon agenda dessous pour ne pas percer ta feuille. Regarde, sur la page du jeudi, il y a déjà deux lignes en creux au-dessus de la nôtre. Tu arrives à les lire avec le doigt ?"
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Barbara, en la primera leo «Que lo lea en voz alta». En la segunda, «Más bajo, que el perro está dormido». Se me había olvidado que él no sabe leer. Rupert, he estado a tu lado con los dientes entreabiertos. Si has silbado, yo no te he oído. Sí, Eva, me queda un poco de pollo junto al empaste. Ya he chupado el caramelo. Toma, perdona, se me ha partido por donde tenía una burbuja. ¿Has notado tú también el anís?"
+    },
+    {
+      "voice": "Eva Khatchadourian",
+      "text": "Sí, Pascual, el anís y luego un poco de sal. Ahora tengo los dos trozos en la boca y ya no noto nada. Mientras lo chupabas he hecho la cuenta de lo que me costaría pagarte la comida todos los días. Hasta he pensado que, puesto que pagaba yo, me tocaría a mí elegir. ¿Qué ibas a comer hoy si no venías aquí?"
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "La prossima volta che ha fame verrebbe a svegliare me. Ho già deciso che alla prima zampata farò finta di dormire, così me ne darà un’altra. No, Pascual, non ho fischiato. Ti ho sentito russare fra i denti e ho capito che stavo per svegliarlo io. Eva, come hai fatto a fare il conto? Io non riesco più a trovare da dove ho preso quei dodici dollari."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Pascual, j’ai lu la phrase sur le poulet à mi-voix, la bouche contre mon agenda. Ma sœur m’a dit : « Très bien, Barbara. » Ça m’a fait tellement plaisir que j’ai tourné la page pour continuer. Seulement je ne m’appelais pas Barbara quand elle est morte. Rupert, siffle un bon coup, s’il te plaît. Quand je réveillais le chien, elle se fâchait et elle m’appelait par tous mes prénoms."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Hoy pensaba comer en el autobús, Eva. A la ida junto un bocado y a la vuelta otro. Me da vergüenza cuando se sienta alguien al lado y se da cuenta de que llevo media hora leyendo seis palabras. Sí que me gustaría que me invitaras a comer. Me apetecen unas lentejas con mucho vinagre. Barbara, en cuanto lo has leído tú se me ha soltado la última hebra. Le he levantado el labio al perro sin despertarlo. La tiene él, junto a un empaste de plata. A ver si alguno me mira la boca."
+    },
+    {
+      "voice": "Eva Khatchadourian",
+      "text": "No, me gustaría menos. Lo que más me gustó del caramelo fue que Pascual me preguntara si yo también había notado el anís. El perro no me lo ha preguntado nunca. Rupert, multipliqué doce por trescientos sesenta y cinco. Para hoy sí tengo. Pascual, veo el hueco del empaste. Tienes dentro un granito de anís. ¿Te duele? Puedo pedir que te pasen las lentejas por el pasapurés."
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Barbara, ho fischiato forte come mi hai chiesto. È uscito un fischio così acuto dal buco nella mola di Pascual che mi fa ancora male l’orecchio sinistro. Il cane si è svegliato e ha messo una zampa sul ginocchio di Pascual. Gli ho detto «bravo» per abitudine. Pascual, se per caso te ne dà un’altra, per favore non dirmelo. Mi giro un momento. Barbara, hai sentito i tuoi nomi?"
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Oui, Rupert. Elle a crié : « Barbara Covett, tu vas le laisser dormir, oui ? » Et moi, furieuse : « Anne Marie Louise ! » Elle m’a fait le coup que je fais aux gens. Je n’avais pas pensé qu’elle aussi pouvait avoir oublié. Je lui ai répété les trois lentement et j’ai attendu. Elle m’a demandé comment on écrit Louise. J’ai détaché le jeudi de mon agenda pour qu’elle puisse s’exercer au dos."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Eva, cuando me has preguntado si me dolía, lo primero que he hecho ha sido mirarte a la cara para ver si me dolía. Sí, un poco. Que dejen las lentejas enteras, puedo masticar por el otro lado. Voy a guardar el granito de anís entre las dos páginas de mi libreta. ¿Te vienes en el autobús conmigo? Hay un tramo muy largo en que se apaga la luz y en el cristal de la ventanilla puedo verte la cara sin dejar de comer."
+    },
+    {
+      "voice": "Eva Khatchadourian",
+      "text": "Sí, Pascual. Aquí tienes las lentejas enteras y un frasquito de vinagre. He sacado billete de ida y vuelta. En cuanto me has dicho que vas a mirarme en el cristal he ensayado un par de veces la cara que voy a poner cuando pruebes la primera cucharada. Y de pronto me he dado cuenta de que no tengo ni idea de qué cara pusiste tú. ¿A ti te gustó el caramelo de mi padre?"
+    },
+    {
+      "voice": "Rupert Pupkin",
+      "text": "Sì. Anzi, mi guardava già. Gli ho insegnato io a mettere la zampa sul ginocchio di chi fischia e poi a guardare me finché non gli dico «bravo». Tieni, bello, scusa, mi ero dimenticato di darti il pezzetto di pollo. All’inizio, chiunque fischiasse, lui veniva da me. Ci ho messo due mesi a fargli perdere il vizio."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[You see one being: the sky that contains every possible constellation and the blind astronomer who insists one particular star is missing. They are not separate.]\n[The host speaks.] I can show you every star I have. It hasn’t helped me find that one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The host speaks.] Barbara, that star was named after your sister; Rupert, what would the dog do if he knew it was you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The host speaks.] Eva, if Pascual says no to what you order but chooses exactly the same meal, would you enjoy tasting it as much?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The host speaks.] Rupert, did the dog look at you when you said bravo, or is that something you didn’t want to check either?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The host speaks.] Barbara, I was ready to tell you the name you got wrong, but I don’t know what I would have said if you’d asked me how to spell it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barbara Covett",
+      "text": "[The host speaks to you alone.] I didn’t think she needed another letter. I think I understand why you asked for one anyway."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pascual Duarte",
+      "text": "[The host speaks to you alone.] I didn’t expect her to be the one still eating."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eva Khatchadourian",
+      "text": "[The host speaks to you alone.] I thought pretending to sleep might give him some time to eat. I hadn’t thought he might be waiting for you to wake up."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rupert Pupkin",
+      "text": "[The host speaks to you alone.] I wish you’d kept one of the early tapes."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Pascual Duarte",
+        "lang": "ca",
+        "line": "Sí, Eva, vaig mossegar el caramel de tan bo que era.\nFa anys que vam baixar de l’autobús.\nL’home que neteja els vidres per dins li crida al que els neteja per fora:\n«Espera’t, que la senyora encara menja!»",
+        "translation": "Yes, Eva, I bit into the candy because it was so good.\nIt’s been years since we got off the bus.\nThe man who cleans the windows on the inside calls out to the one who cleans them on the outside:\n“Wait, the lady is still eating!”"
+      },
+      {
+        "id": "P2",
+        "voice": "Rupert Pupkin",
+        "lang": "zh",
+        "line": "孩子们，我想把我说的那声「好」录下来留给你们。可是每回说完，总能录到四枚趾甲轻轻碰到地板的声音。为了去掉这点杂音，我录了十三年。今天总算录干净了。",
+        "translation": "Children, I wanted to record that ‘good’ I say and leave it to you. But every time I finished saying it, the recording would always pick up the sound of four toenails lightly touching the floor. To get rid of that little bit of noise, I recorded for thirteen years. Today I finally got a clean recording."
+      },
+      {
+        "id": "P3",
+        "voice": "Eva Khatchadourian",
+        "lang": "ja",
+        "line": "私の舌を受け継いだ子へ。\nあの人がひとりで食べるときの味を知りたくて、私はトンネルの中でずっと寝たふりをしていた。\nバスがトンネルを出ると、あの人はまだ最初のひとさじをふうふう吹いていた。\nレンズ豆は買ったときから冷たかった。",
+        "translation": "To the child who inherited my tongue.\nWanting to know the taste when he eats alone, I pretended to be asleep the whole time we were in the tunnel.\nWhen the bus came out of the tunnel, he was still blowing on the first spoonful.\nThe lentils had been cold since I bought them."
+      },
+      {
+        "id": "P4",
+        "voice": "Barbara Covett",
+        "lang": "nl",
+        "line": "Ze schreef Louise zonder één fout.\n‘En de z dan?’ vroeg ik.\nZe schoof haar hand weer onder de mijne.\nZo hebben we de hele donderdag volgeschreven.",
+        "translation": "She wrote Louise without a single mistake.\n‘And what about the z?’ I asked.\nShe slipped her hand back under mine.\nThat’s how we filled the whole of Thursday with writing."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Barbara Covett",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Pascual Duarte",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Eva Khatchadourian",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Rupert Pupkin",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Barbara Covett",
+    "Pascual Duarte",
+    "Eva Khatchadourian",
+    "Rupert Pupkin"
+  ],
+  "lang": "ja",
+  "line": "私の舌を受け継いだ子へ。\nあの人がひとりで食べるときの味を知りたくて、私はトンネルの中でずっと寝たふりをしていた。\nバスがトンネルを出ると、あの人はまだ最初のひとさじをふうふう吹いていた。\nレンズ豆は買ったときから冷たかった。",
+  "translation": "To the child who inherited my tongue.\nWanting to know the taste when he eats alone, I pretended to be asleep the whole time we were in the tunnel.\nWhen the bus came out of the tunnel, he was still blowing on the first spoonful.\nThe lentils had been cold since I bought them."
+}
