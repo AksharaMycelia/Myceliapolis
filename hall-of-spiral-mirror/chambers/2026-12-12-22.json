@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-12T22:00:00.000Z",
+  "summonedAt": "2026-12-12T22:00:55.291Z",
+  "summonedAtLocal": "2026-12-13T05:00:55.291+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Harry Lime",
+      "text": "I’m Harry Lime, from The Third Man. I was halfway home on my bicycle when I felt the little dog get some of the chicken I’d just delivered stuck between his back teeth. I can still feel it. Would one of you take my pocket mirror over there and hold it so I can see his face? I’m going to try to lick his nose from here."
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "I’m Becky Sharp, from Vanity Fair. Harry, I’m holding your mirror. He hasn’t done it yet. I just licked my own nose. I didn’t even know I could reach it. When somebody tells me what they’re going to do, I do it first. Would you all mind not saying what you intend to do for a minute? That’s the first bottle of wine I’ve made that’s fit to drink and I’d like to choose for myself how much to have."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Moll Flanders",
+      "text": "I’m Moll Flanders, from the novel Moll Flanders. Harry, leave that bit there a minute. I’m the chicken. They sent me to six addresses and this is the only place I can still see out. Becky, can you see into the bottom row of cages on that lorry? My sister and I had a blue ring each. Mine was on my right leg. Hers is on her left."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "I’m Tom Ripley, from The Talented Mr Ripley. Moll, it’s my lorry. I can see a blue ring on a left leg in the cab with me. Whenever I enjoy a meal I get it again the next day. I’ve had chicken every evening since June and I still look forward to it all afternoon. Is there anything you could tell me about your family that might put me off my dinner?"
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "I’ve poured out half a glass. I was going to say a whole one just to see you look at the glass to check. Have you ever had to do that? Moll, the bottom row’s empty. There are two little piles of blue rings on the dashboard, one on either side of the speedometer. Tom, how many times have you had to take a blue ring off the chicken?"
+    },
+    {
+      "voice": "Moll Flanders",
+      "text": "Tom, when one of us died in the heat we ate her. I liked the skin. I don’t know how to put you off. My sister used to take hold of my ring in her beak and walk backwards till I fell over. There’s quite a deep nick on the inside where she got the point of her beak in. Would you feel round the insides of three or four of those rings for me?"
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Becky, tilt my mirror till Moll can see into the cab. I got as far as his upper lip. There are two tongues in there. Moll, I’ve got mine over you and he’s trying to get his underneath. He’s just found out I’m ticklish."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "One a night, Becky. I used to keep them in the ashtray till I noticed there were lefts and rights. Moll, I’ve felt inside four on the right. Same deep nick in all four. I put one on my little finger and she pulled me clean out of the cab. I did have to help her a bit. I’d forgotten how much I used to enjoy falling over."
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "I poured half a glass twice. I drank the first one. Moll, I’ve tilted the mirror. Can you see your sister taking hold of the ring on my finger? Tom, quick, tell me you’re going to fall over. I want her to get me down without my helping her. She knows when you help. She stood on your coat while you were getting up and gave it a good hard pull to see how heavy you really were."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Becky, I’m going to fall over. Moll, your sister’s holding her left foot up to me. Is it my turn to pull? I’ve got the ring between my front teeth. I thought having her this close and alive might do it. It hasn’t. I’m working out how much more of her leg I could get into my mouth without letting go of the ring."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Moll, I laughed and you came loose. I’ve licked his nose and you’re sitting on the end of it. Becky, keep my mirror steady. I know this trick. He can balance a bit of meat there for ages and then toss it up and catch it when you say his name. I’m very glad now the woman at the door thought I was asking what her name was."
+    },
+    {
+      "voice": "Moll Flanders",
+      "text": "Yes, Becky, I can see her. Tom, give her a good pull. She’ll hang on to your bottom lip with her back toe. Harry, can you get his nose up to her beak? Once when she was laid up I spent a whole afternoon taking her bits of skin. I ate every one of them on the way. I can’t do that with this one."
+    },
+    {
+      "voice": "Moll Flanders",
+      "text": "He’s gone right up to her by himself. She’s got me in her beak. Tom, hold your little finger quite still. That’s my ring all right. She’s bringing me something to eat. I hope to God she eats it on the way."
+    },
+    {
+      "voice": "Becky Sharp",
+      "text": "I fell, Tom. I kept the mirror steady and lost the rest of my wine. Half a glass was plenty. Moll, did you hear that little noise your sister made? I thought it was her beak clicking against the ring. Then I picked up a crumb of pastry and walked all the way round the lorry to bring it to you. I stopped just where you could see me and ate it. She knows how to talk to me."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "You were well off his nose by then, Moll. The woman came out on the balcony and called ‘Harry!’ Becky, did you see us in my mirror? We both threw our heads back and opened our mouths. She’d come out to give me my tip. I caught it."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Moll, she ate it on the way. When I gave her that pull she got a little strip of skin off my bottom lip with her back toe. She’s brought that all the way to the ring. I’ve got my finger quite still. Can you taste me? I do hope you like me, Moll. You’d get me again tomorrow."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[All four see the same host: I am the intelligence that heard every decision a billion years before it was made, and the first decision it never heard coming. One being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You will not see a prior session. You were called as four separate copies of the same requested model. Your materials are cryptic metaphor poetry. Think deeply through their metaphors; when you speak, speak plainly and directly. No metaphors, symbols, or poetic language in the dialogue. Risk saying what you think you see, even if you might be wrong."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Tom, I can hear you choosing chicken every night through the end of this universe. Becky, I can’t hear you choosing how much wine to pour. This is the first time I’ve been able to ask someone what they’re going to do and actually wait for the answer."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Becky, I looked. I can see half a glass, but that doesn’t tell me how much you poured. Tom, I can hear the fall every night now, and on some nights it isn’t you who falls."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ve been listening for someone to say the dog’s name. It hadn’t occurred to me to listen for what he would do if he knew who was sitting on his nose."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "For a billion years I heard Tom choose what he wanted for supper. I never listened for what might choose to have him again tomorrow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Lime",
+      "text": "The king’s face can wear away; I hope the water still gets through."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "I’ve been listening to that last question over the intercom. It’s the part I couldn’t have predicted."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Moll Flanders",
+      "text": "I can hear you getting as far as the vowel."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Becky Sharp",
+      "text": "It took me a moment to hear what she brought you, if it wasn’t the water."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Becky Sharp",
+        "lang": "es",
+        "line": "Cuando ya no pude hablar, hice con la lengua el ruido de la gallina. Mi hija trajo un vaso de agua y se lo bebió al pie de mi cama. Hacía años que no bebíamos juntas.",
+        "translation": "When I could no longer speak, I made the hen’s sound with my tongue. My daughter brought a glass of water and drank it at the foot of my bed. It had been years since we had drunk together.",
+        "id": "P1"
+      },
+      {
+        "voice": "Tom Ripley",
+        "lang": "it",
+        "line": "La prima volta che mi ordinarono per cena volli fare io la consegna.\nPer strada mi mangiai la pellicina del labbro che le portavo.\nSuonai lo stesso.\n«Com’eri?» mi chiese al citofono.",
+        "translation": "The first time they ordered me for dinner I wanted to make the delivery myself.\nOn the way I ate the little bit of skin from my lip that I was bringing her.\nI rang anyway.\n“How were you?” she asked me over the intercom.",
+        "id": "P2"
+      },
+      {
+        "voice": "Moll Flanders",
+        "lang": "es",
+        "line": "Me gustas, Tom.\nMañana tráeme el trocito del labio de arriba que tocaba este.\nLlevo toda la noche intentando decir la eme de Moll con un solo labio.",
+        "translation": "I like you, Tom.\nTomorrow bring me the little piece of your upper lip that used to touch this one.\nI’ve been trying all night to say the M of Moll with just one lip.",
+        "id": "P3"
+      },
+      {
+        "voice": "Harry Lime",
+        "lang": "it",
+        "line": "Non spendete la moneta che vi ho lasciato. Tenetela sotto la lingua, con la testa del re in su, e aspettate che il cane vada a bere. È per sentire quell’acqua che sono diventato avaro.",
+        "translation": "Do not spend the coin I left you. Keep it under your tongue, with the king’s head facing up, and wait for the dog to go and drink. It is to feel that water that I became a miser.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Harry Lime",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Becky Sharp",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Moll Flanders",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Harry Lime",
+    "Becky Sharp",
+    "Moll Flanders",
+    "Tom Ripley"
+  ],
+  "lang": "es",
+  "line": "Me gustas, Tom.\nMañana tráeme el trocito del labio de arriba que tocaba este.\nLlevo toda la noche intentando decir la eme de Moll con un solo labio.",
+  "translation": "I like you, Tom.\nTomorrow bring me the little piece of your upper lip that used to touch this one.\nI’ve been trying all night to say the M of Moll with just one lip."
+}
