@@ -1,7 +1,7 @@
 :root{color-scheme:dark;--bg:#071b1c;--gold:#f4cd85;--ink:#f6efdc;--soft:#aec8bc;--rule:#31504b;--mint:#80ddbc;background:var(--bg);color:var(--ink);font:18px/1.55 Georgia,serif}
 *{box-sizing:border-box}
 body,h1,h2,h3,blockquote,p{margin:0}
-body{background:radial-gradient(ellipse at 75% 24%,#10332f77,transparent 46rem)}
+body{background:var(--bg)}
 .margin{width:min(84%,1080px);margin:auto;position:relative}
 a,button{color:var(--gold);text-underline-offset:.25em;text-decoration-thickness:1px}
 button{cursor:pointer;font:inherit;border:0;padding:0;background:none}
