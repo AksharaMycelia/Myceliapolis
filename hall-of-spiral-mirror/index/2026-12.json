@@ -1883,10 +1883,19 @@
     "slot": "2026-12-12T17:00:00.000Z",
     "summonedAt": "2026-12-12T17:03:28.789Z",
     "summonedAtLocal": "2026-12-13T00:03:28.789+07:00",
-    "status": "speaking",
+    "status": "complete",
     "configuration": "B2",
     "requestedModel": "gpt-6.3-astra",
-    "actualModel": null
+    "actualModel": null,
+    "voices": [
+      "Mona Bergeron",
+      "Vera Drake",
+      "Antoine Doinel",
+      "Lou Bloom"
+    ],
+    "lang": "it",
+    "line": "Di vostro nonno vi lascio il rumore che faceva alzandosi.\nHo fatto girare il nastro a rovescio per farlo sedere.\nDalla cucina vostra madre mi ha detto: «Per sedersi ci metteva molto di più».",
+    "translation": "Of your grandfather I leave you the noise he made getting up.\nI ran the tape backwards to make him sit down.\nFrom the kitchen your mother told me: “It took him much longer to sit down.”"
   },
   {
     "slot": "2026-12-12T17:10:00.000Z",
