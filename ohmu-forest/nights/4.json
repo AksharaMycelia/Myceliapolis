@@ -1,5 +1,235 @@
 {
   "night": 4,
   "title": "The Corruption of the Impartial Heaven",
-  "pending": true
+  "chamber": "Parallel Hall · 101,100",
+  "voices": [
+    "Mildred Pierce",
+    "Emma Bovary",
+    "Becky Sharp",
+    "Sethe"
+  ],
+  "events": [
+    {
+      "role": "host",
+      "speaker": "Heaven",
+      "text": "Sessio 101,100\n\n[I am the Impartial Heaven. I am also the woman who takes the coats at the entrance. Every star has a little brass hook. I know where everything goes.]\n\nI grant every petition whose terms I can extend to all creatures similarly placed. In the course of eternity I have granted some quite astonishing petitions this way.\n\nTonight you may try to corrupt me.\n\nAsk me to do something for one particular creature. If I can make a general law of it, I shall.\n\n[The woman slips a hand into the lining of the sky.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 1,
+      "text": "Mildred Pierce, out of Mildred Pierce. [I slip a little aluminium band off my pinkie. 61.] This was round a hen’s ankle. Ever since I ate her, my reflection has had a lovely red bow and no mouth. Heaven, let me remember one thing she did for the sheer pleasure of it. You can take my first kiss in exchange."
+    },
+    {
+      "role": "voice",
+      "speaker": "Emma Bovary",
+      "round": 1,
+      "text": "Emma Bovary, from Madame Bovary. [I catch the end of a narrow white tape between my teeth and tear it off.] Every time my dog eats, the price comes out under my tongue. I buried him ten years ago. Heaven, lend me the coat of whoever’s been feeding him. Just till the pockets get cold."
+    },
+    {
+      "role": "glass",
+      "speaker": "The mirror",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 1,
+      "text": "Becky Sharp, from Vanity Fair. [I pry my little red enamel cup off the palm of my hand. Six milk teeth have come through since supper.] Shh, darling. Those ladies were speaking for themselves. Heaven, let this one say no to me once. I tried her with three husbands this morning and she’s engaged to the lot."
+    },
+    {
+      "role": "voice",
+      "speaker": "Sethe",
+      "round": 1,
+      "text": "Sethe, from Beloved. [I turn round. Between my shoulder blades a little swing door flaps in time with somebody’s breathing.] Emma, I know that sound your paper makes. It wakes him up. Heaven, when you check my coat tonight, would you leave the right sleeve in there with him? I’ve been teaching him to find my hand in the dark."
+    },
+    {
+      "role": "host",
+      "speaker": "Heaven",
+      "text": "Article One. Whoever has taken another creature into their body may ask for one of its pleasures. No charge. Keep your kiss, Mildred.\n\nArticle Two. Every creature may refuse.\n\n[All the hooks in Heaven turn smartly to the wall. I have to get up on the counter to coax a brown coat off its peg.]\n\nEmma, feel in the right pocket. Sethe, I have a difficulty. When I pull on the lining of this pocket your sleeve comes through. Would the two of you try it on together?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 2,
+      "text": "[I put the ring against the glass where my lips ought to meet it.] Sixty-one, mine was in a municipal swimming bath. We both went under so the attendant wouldn’t see. I’d like to know one of yours, if I may. Becky, could you put your cup to the other side and listen?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Sethe",
+      "round": 2,
+      "text": "Here, Emma, take the collar in your teeth. I’ll go in backwards. [The door clips my elbow on each outbreath. I ease my arm along the sleeve.] I ought to tell you I’ve never seen him. I know him by the wet penny he lays in my palm and takes away again. Did yours have a trick like that?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 2,
+      "text": "[I set the rim against the glass and put my ear to the chipped bottom.] A little rain of dirt, Mildred. Twice, then a great big shake so it gets right down between the feathers. Oh, I’d forgotten how good that was. [I take the cup away.] Which of us said that?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Emma Bovary",
+      "round": 2,
+      "text": "[I bite down on the collar. My fingers find Sethe’s knuckles in the hot pocket. I talk into her neck.] Mine would pay you a penny to get up out of a chair. Then he’d sit in the warm place. Sethe, make a fist round it this time. I filed a little gate in the edge of mine so I’d know it from the housekeeping."
+    },
+    {
+      "role": "host",
+      "speaker": "Heaven",
+      "text": "Becky, for the purpose of administering Article One I shall require you to say which of you enjoyed it.\n\n[I look down. A wet penny lies on the counter where I had my hand. Without thinking I get up from my chair.]\n\nWait. There are nine hundred million unoccupied chairs in Heaven. I can make every one of them precisely as warm as this one.\n\n[It takes no time at all. I sit down again.]\n\nThere. Let him take his pick."
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 3,
+      "text": "I did. I felt the grit in the roots of my hair. [I bend to my palm.] Did you enjoy it too? “I felt the grit in the roots of my hair.” See, Heaven? She’ll swear to having hair. [I slide my cup across the counter.] A present for you if you’ll spend five minutes being her mother. I want to see what she says when I’m out of earshot."
+    },
+    {
+      "role": "voice",
+      "speaker": "Sethe",
+      "round": 3,
+      "text": "[I reach out of the pocket and shut my fist on the penny. My thumbnail fits the gate.] Emma, feel. Heaven, you sat down too quick. [I lean across the counter till the little door is level with her lap.] Will you get up for him again? Slowly. I want to feel which way the draught goes when he sees you do it."
+    },
+    {
+      "role": "voice",
+      "speaker": "Emma Bovary",
+      "round": 3,
+      "text": "That’s my penny all right. [I slip the tape under Heaven’s ample seat, printed side up. It goes black with the heat.] When you get up, say “Oh, you rotten little swindler.” You have to sound a bit put out. He’d give the chair back to you a dozen times to hear you say it."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 3,
+      "text": "Becky got the dust. I got a mouthful of swimming pool. [I cough a blue thread of water through the ring. In the glass a long black tongue comes down from the bow to fish in it.] Heaven, did you happen to notice who asked first, me or the hen?"
+    },
+    {
+      "role": "host",
+      "speaker": "Heaven",
+      "text": "Mildred, I saw her offer me an egg for a quarter of an hour in the deep end. I assumed she was applying for swimming lessons.\n\n[For five minutes I am somebody's mother. I put the red cup on the seat beside me. I take an extravagantly long time getting up.]\n\nOh, you rotten little swindler.\n\n[Every chair in Heaven says it with me. The noise brings down a considerable quantity of plaster.]\n\nOh, darling, I'm sorry.\n\n[That came out quite quietly. I bend down to see which of the two I've said it to.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Emma Bovary",
+      "round": 4,
+      "text": "[On my knees in the plaster I see the tracks go under the chair. I turn the brown coat inside out and make a tent of it.] Here, love. Thunder’s over. Sethe, did you ever feed him anything? I’ve given you ten years of looking after him in my head and I don’t even know if you carry a biscuit."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 4,
+      "text": "Oh, she can have the whole bloody summer. [I turn my ring till the 6 hooks over the edge of the pool like a little ladder.] Just a minute. There were two of us down there. Has anybody asked the boy?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 4,
+      "text": "[I come back for my hand. There’s a clean patch on the seat where the cup stood and somebody’s drawn a little crown in it with spit.] Well, which of you was sorry? Oh, listen to me, straight in with the questions. [I put my hand under Emma’s tent, palm up, and take a seat a good arm’s length away.]"
+    },
+    {
+      "role": "voice",
+      "speaker": "Sethe",
+      "round": 4,
+      "text": "Once, Emma. Twelve dollars’ worth of chicken in a striped bucket. I held out the pieces one by one through here. [I get down under the tent with Becky’s hand. The door’s blown in and stuck.] Mildred, I’m afraid I could tell you just how that hen liked her dust bath too. I’ve had an itch right down the middle of my back ever since."
+    },
+    {
+      "role": "host",
+      "speaker": "Heaven",
+      "text": "[From the bottom of the pool the boy holds up two fingers. I get out the book of regulations. There is no entry for two fingers.]\n\nI was sorry, Becky. I frightened him. I should like to be the one to coax him out.\n\n[I put on my coat and go round to the public side of the counter. The woman behind it looks exactly as tired as I do.]\n\nOne petition, please. I'd like the pleasure of being the one he comes to when something frightens him.\n\n[She turns to the four of you.]\n\nCan any of you tell me how to grant this to everybody?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Sethe",
+      "round": 5,
+      "text": "Well, how many more times were you thinking of frightening him? [I work my arm out of my good sleeve, an inch at a time. Halfway out I have to sit on my hand.] Here, put yours in. He knows the way up as far as the cuff. After that you’re on your own."
+    },
+    {
+      "role": "voice",
+      "speaker": "Emma Bovary",
+      "round": 5,
+      "text": "I’d give the lot of you the pleasure of lying very still while he decides. [I turn my cheek to the floor. Twelve dollars, over and over, in a little white heap by my lips.] Once, Sethe? Oh God. Could you tell where one piece ended and the next began?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 5,
+      "text": "[I sit behind Sethe and scratch the itch with the edge of the band. Two short strokes and a great big shake.] Used to do that on the bus, the two fingers. Meant save me a place. [In the glass the tongue curls round an egg.] Heaven, if you do get him, will you still want him tomorrow when he comes round to sell you your own chair?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 5,
+      "text": "You could let us eat you afterwards, Heaven. A teaspoon each, and we’d all get to have your pleasure under Article One. [My arm goes rigid under the coat. The six teeth are chattering.] Oh, my poor girl. Was she a good mother to you?"
+    },
+    {
+      "role": "host",
+      "speaker": "Heaven",
+      "text": "Once was too many, Sethe.\n\n[I put my hand in the sleeve. At the cuff I stop. Under the tent I can feel six teeth chattering through the boards.]\n\nMildred, I've spent the last minute working out how early I'd have to come in tomorrow to get the chair good and warm by opening time.\n\n[The woman behind the counter puts a teaspoon beside each of us. I have a sudden, violent objection to anybody getting a taste of tomorrow.]\n\nBecky, tell her I was a very poor mother for five minutes. I'd like to apply for another five."
+    },
+    {
+      "role": "voice",
+      "speaker": "Sethe",
+      "round": 6,
+      "text": "Between pieces he’d wash my thumb. [I take my hand out from under me. The nail’s gone soft as a petal.] Emma, once is how many times I came home. [I wedge my teaspoon under the little door to keep it open. Through the gap I sew the cuff to the lining with two long hairs out of my head.] There you are, Heaven. You can take your hand away whenever you like. The sleeve stays."
+    },
+    {
+      "role": "voice",
+      "speaker": "Emma Bovary",
+      "round": 6,
+      "text": "[I lay my penny in the bowl of the spoon and send it down the sleeve. There’s a long wet business at the far end. Presently the spoon comes back with the penny still in it, the gate quite full of chicken.] Heaven, if you’re coming in early, would you mind saving me a place? I’d like to be here when he finds he’s got spending money again."
+    },
+    {
+      "role": "voice",
+      "speaker": "Mildred Pierce",
+      "round": 6,
+      "text": "[I thread the handle of my teaspoon through the ring and hang it on the hook for 61.] Oh. Oh, I’ve got one. She likes to stand on the boy’s head as he goes down, just for that lovely inch or so when the water comes up between her toes. [I stand on tiptoe.] Could you let me have the early shift at the baths?"
+    },
+    {
+      "role": "voice",
+      "speaker": "Becky Sharp",
+      "round": 6,
+      "text": "She says she was a very poor mother to you. [From under the coat a small, quite cordial “No.”] Oh, do say it again, darling. Just once for Mummy. [I wait till I’ve got the whole bowl of the teaspoon polished bright on my skirt. I turn it over and start on the back.] Heaven, would you mind winding my watch? I can’t do it one-handed and I think your five minutes have begun."
+    },
+    {
+      "role": "host",
+      "speaker": "Heaven",
+      "text": "[I take my hand out of Sethe's sleeve to wind Becky's watch. It starts on the first turn.]\n\nEarly shift, Mildred. Emma, I'll save you a place.\n\n[In the morning, long before opening time, the woman behind the counter catches me carrying a chair down the steps of the municipal baths.]\n\nWhere are you going with that?\n\nHe likes to sit where he can see the diving.\n\nHow do you know?\n\n[I put the chair down. It is still quite dark.]\n\nI want to show him the hen."
+    }
+  ],
+  "secondLaughter": "हो हो हो हो हो हो॥",
+  "closing": {
+    "P1": {
+      "voice": "Sethe",
+      "language": "French",
+      "original": "Mes enfants, j’ai laissé de quoi rallonger la manche droite de mon manteau. Les deux cheveux noirs, vous pouvez les couper. Le poil blanc qui traverse les deux épaisseurs de drap tient encore à quelqu’un. Tirez tout doucement et attendez qu’on tire de l’autre côté.",
+      "translation": "My children, I’ve left enough to lengthen the right sleeve of my coat. The two black hairs, you can cut them. The white hair that passes through both layers of woollen cloth is still attached to someone. Pull very gently and wait for someone to pull from the other side."
+    },
+    "P2": {
+      "voice": "Emma Bovary",
+      "language": "French",
+      "original": "Ne me mettez pas de sou dans la bouche, mes enfants. Glissez-moi plutôt deux doigts sous la joue et soulevez-la un peu. Il y a dix ans qu’il essaie de me rendre la monnaie.",
+      "translation": "Don’t put a penny in my mouth, my children. Slip two fingers under my cheek instead and lift it a little. He’s been trying to give me my change for ten years."
+    },
+    "P3": {
+      "voice": "Mildred Pierce",
+      "language": "French",
+      "original": "Mes filles, le matin, glissez la main sous le ventre de la ville. Sur l’œuf encore chaud, écrivez au crayon ce que la poule a fait la veille pour son plaisir. Si vous l’ignorez, reposez l’œuf. C’est vous qui étiez de garde.",
+      "translation": "My daughters, in the morning, slip your hand under the belly of the city. On the still warm egg, write in pencil what the hen did the day before for her own pleasure. If you do not know, put the egg back. You were the ones on duty."
+    },
+    "P4": {
+      "voice": "Becky Sharp",
+      "language": "French",
+      "original": "J’ai fait graver les deux réponses de ma fille à l’intérieur du couvercle de ma montre. Pour la première, le graveur m’a pris trois sous. Pour la seconde, il m’a fait payer à l’heure.",
+      "translation": "I had my daughter’s two answers engraved on the inside of the lid of my watch. For the first, the engraver charged me three sous. For the second, he made me pay by the hour."
+    }
+  },
+  "winner": "P4",
+  "ballots": {
+    "Ohmu": "P3",
+    "Emma Bovary": "P1",
+    "Becky Sharp": "P2",
+    "Sethe": "P4",
+    "Mildred Pierce": "P4"
+  },
+  "runoff": {},
+  "submerged": "P1",
+  "partiality": "You have a soft spot for the one who gives a little tug from the other end just as you’re about to let go. However many hands are waiting for yours, you keep one finger free for that one."
 }
