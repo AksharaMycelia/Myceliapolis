@@ -1641,5 +1641,11 @@
     "lang": "fr",
     "line": "Il est trois heures sept, Harry.\nMa fille, cette fois je t’ai laissée me fermer la bouche.\nJ’ai dit « maman » dans tes mains.\nTu as couru à la cuisine les faire écouter à ma mère.",
     "translation": "It’s three oh seven, Harry.\nMy daughter, this time I let you close my mouth.\nI said “mama” into your hands.\nYou ran to the kitchen to have my mother listen to them."
+  },
+  {
+    "slot": "2026-12-12T03:00:00.000Z",
+    "summonedAt": "2026-12-12T03:00:11.314Z",
+    "summonedAtLocal": "2026-12-12T10:00:11.314+07:00",
+    "status": "speaking"
   }
 ]
