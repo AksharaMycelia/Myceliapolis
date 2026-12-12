@@ -1,0 +1,82 @@
+:root{color-scheme:dark;--ink:#f6edd9;--gold:#edc382;--dim:#c2b5ad;--line:#bf905858;--bg:#13151f;font:18px/1.48 Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 24%,#33304766,transparent 60%),linear-gradient(90deg,#080a1344,transparent 30% 70%,#080a1344);min-height:100vh}
+a,button,select{color:inherit;cursor:pointer;touch-action:manipulation}
+a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em;text-decoration-color:var(--line)}
+button,select,textarea{font:inherit}
+button{border:0;padding:0;background:transparent}
+button:disabled{opacity:.5;cursor:default}
+:is(a,button):hover{color:#ffe3b8;text-decoration-color:currentColor}
+:focus-visible{outline:2px solid #fbd38d;outline-offset:4px}
+[hidden],:empty:is(#message,#problem){display:none}
+header{max-width:1220px;margin:auto;padding:18px 36px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;color:var(--gold);font-size:.88rem;border-bottom:1px solid var(--line)}
+header a,.tabs a{text-decoration:none}
+header a:first-child{justify-self:start}
+.home,.small,.folio{font:normal .64rem/1.6 Georgia,serif;text-transform:uppercase;letter-spacing:.21em;color:var(--gold)}
+#purse{justify-self:end;display:flex;align-items:center;gap:9px;font-variant-numeric:tabular-nums}
+.coin{display:inline-grid;place-content:center;border-radius:50%;width:26px;height:26px;font:17px Georgia;color:#563315;background:linear-gradient(130deg,#a76532,#ffe5a1 44%,#b4713c);border:3px double #775020;box-shadow:0 0 0 1px #e1bd77}
+main{max-width:1030px;margin:auto;padding:0 28px;text-align:center}
+.heading{padding:29px 0 23px}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;font-size:1.7rem;line-height:1;color:var(--gold)}
+.ornament i{width:78px;background:linear-gradient(90deg,transparent,var(--gold));height:1px}
+.ornament i:last-child{transform:rotate(180deg)}
+h1,h2,p,blockquote{margin:0;font-weight:400}
+h1{font-size:clamp(2.1rem,6vw,4rem);line-height:1.12;letter-spacing:-.042em;margin:10px 0}
+h1 em{font-size:.76em;color:var(--gold)}
+.heading p{color:var(--dim);font-style:italic;font-size:1.09rem}
+.tabs{display:flex;justify-content:center;align-items:stretch;gap:clamp(22px,4vw,56px);font-size:.92rem;color:var(--dim);margin:0 auto 26px;border-block:1px solid var(--line)}
+.tabs>*{padding:13px 0}
+.tabs [aria-current]{color:var(--gold);box-shadow:0 1px var(--gold)}
+.tabs button{color:var(--gold)}
+#works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+#works>p,#works>h2,.pages{grid-column:1/-1}
+#works>p,#message{color:var(--gold);padding:12px 0 22px}
+article{position:relative;border:1px solid #a886595c;background:#1d202e;padding:27px 32px 23px;display:flex;flex-direction:column;align-items:stretch;text-align:left;min-width:0;box-shadow:0 8px 24px #03050a29}
+article:before{content:"";position:absolute;inset:6px;pointer-events:none;border:1px solid #bb956b26}
+article.original{background:radial-gradient(ellipse 80% 45% at 50% 4%,#49426599,transparent),linear-gradient(155deg,#272a43,#191b29 78%);text-align:center;padding-top:13px}
+article.tooth{background:radial-gradient(ellipse 85% 50% at 50% 4%,#78363880,transparent),linear-gradient(195deg,#422532,#201a28 78%)}
+.engraving{width:100%;height:155px;display:block;margin:0 auto 10px;color:var(--gold)}
+.original .folio{font-size:.71rem;letter-spacing:.18em}
+.words{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1.13rem;line-height:1.43;margin:15px 0 22px}
+.original .words{font-size:clamp(1.06rem,1.66vw,1.22rem);letter-spacing:-.012em;text-wrap:pretty}
+.credit{margin-top:auto;color:var(--dim);font-size:.83rem}
+.credit>*{margin:0 5px}
+.credit button{font-style:italic;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:13px;border-top:1px solid var(--line);padding-top:17px;margin-top:19px;font-size:.87rem}
+.actions a{color:var(--gold);margin-inline-end:auto;text-decoration:none}
+.gold{padding:7px 16px;border:1px solid #c8985e;border-radius:2px;background:#edc382;color:#261722}
+.gold:hover{background:#ffdda6;color:#251421}
+.foot{margin:34px auto;max-width:570px;font-size:.9rem;color:var(--dim)}
+.foot p{font-style:italic;margin-bottom:10px}
+.foot a,.foot button,.pages a,#works>p a,dialog a{color:var(--gold)}
+.pages{display:flex;justify-content:center;align-items:center;gap:25px}
+#works>article:only-of-type,#works>article.featured{grid-column:1/-1;width:min(100%,650px);margin:auto}
+h2{font-size:1.75rem;line-height:1.2;color:var(--gold);margin:.4rem 0}
+dialog{width:min(480px,94vw);max-height:90dvh;border:1px solid #c4985d;background:#1c1d2c;padding:32px;color:var(--ink);box-shadow:0 20px 80px #0009}
+dialog::backdrop{background:#080812ce;backdrop-filter:blur(4px)}
+dialog p,dialog blockquote{font-size:.93rem;color:#e2d6c7;margin:14px 0}
+.x{position:absolute;right:10px;top:6px;width:44px;height:44px;font-size:1.7rem;color:var(--gold)}
+dialog blockquote{font-style:italic;border-left:1px solid var(--line);padding-left:14px;overflow-wrap:anywhere}
+textarea,select{background:#10111c;border:1px solid #9e7e5899;color:var(--ink);padding:8px}
+textarea{width:100%;display:block;resize:vertical;margin:7px 0}
+label{display:block;margin-top:20px;color:var(--gold)}
+small,#left{font-size:.8rem;color:var(--dim)}
+.stake{display:flex;align-items:center;gap:14px}
+#submit{width:100%;margin-top:6px;padding:11px}
+#problem{color:#ffbaa8}
+@media(max-width:760px){
+ #works{grid-template-columns:minmax(0,1fr)}main{max-width:570px;padding:0 15px}header{padding:14px 18px}
+ .heading{padding:25px 0 20px}.heading p{font-size:1rem}
+ .tabs{gap:0;justify-content:space-around;font-size:.83rem;flex-wrap:wrap;margin-bottom:18px}
+ .tabs>*{padding:13px 3px}
+ .engraving{height:135px}article{padding:22px 23px}.actions{gap:12px;font-size:.83rem}
+}
+@media(max-width:490px){
+ .home{display:none}header{grid-template-columns:1fr 1fr}
+ h1{font-size:clamp(1.66rem,8vw,2.05rem)}
+ .tabs{font-size:.79rem}
+ .gold{padding:8px 12px}.actions{flex-wrap:wrap}
+ .credit>*{margin:0 3px}.credit{font-size:.78rem}
+ dialog{padding:25px 20px}
+}
+@media(max-width:375px){.tabs>*{width:50%}}

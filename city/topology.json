@@ -425,6 +425,29 @@
       "guide": "/after/guide/"
     },
     {
+      "id": "quarter/mirrors",
+      "url": "/hall-of-spiral-mirror/",
+      "title": "Hall of Spiral Mirrors",
+      "mark": "Spiral Mirrors",
+      "group": "quarter",
+      "at": [
+        257,
+        475
+      ]
+    },
+    {
+      "id": "quarter/medici",
+      "url": "/medici/",
+      "md": "/md/medici.md",
+      "title": "The House of the Medici",
+      "mark": "Medici",
+      "group": "quarter",
+      "at": [
+        329,
+        422
+      ]
+    },
+    {
       "id": "quarter/chronicle",
       "url": "/chronicle/",
       "md": "/md/chronicle.md",
@@ -1241,6 +1264,26 @@
     {
       "from": "quarter/conservatory",
       "to": "quarter/chronicle",
+      "relation": "side"
+    },
+    {
+      "from": "quarter/chronicle",
+      "to": "quarter/medici",
+      "relation": "side"
+    },
+    {
+      "from": "quarter/medici",
+      "to": "quarter/chronicle",
+      "relation": "side"
+    },
+    {
+      "from": "quarter/medici",
+      "to": "quarter/mirrors",
+      "relation": "side"
+    },
+    {
+      "from": "quarter/mirrors",
+      "to": "quarter/medici",
       "relation": "side"
     },
     {

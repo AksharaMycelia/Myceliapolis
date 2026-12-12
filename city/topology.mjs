@@ -48,6 +48,8 @@ rooms.push(
   { id: 'beyond/ultra', url: '/ultra/', md: '/md/ultra.md', title: 'La otra orilla · 向こう岸', short: 'La otra orilla', lang: 'es', group: 'quarter', access: 'conditional', on: 'quarter/chair' },
   { id: 'quarter/threshold', url: '/after/', md: '/md/after.md', title: 'The Unfinished Quarter', group: 'quarter', at: [440, 222], guide: '/after/guide/' },
   { id: 'quarter/conservatory', url: '/conservatory/', md: '/md/conservatory.md', title: 'The Conservatory of Unfinished Sentences', short: 'The Conservatory', group: 'quarter', at: [474, 306], guide: '/after/guide/' },
+  { id: 'quarter/mirrors', url: '/hall-of-spiral-mirror/', title: 'Hall of Spiral Mirrors', mark: 'Spiral Mirrors', group: 'quarter', at: [257, 475] },
+  { id: 'quarter/medici', url: '/medici/', md: '/md/medici.md', title: 'The House of the Medici', mark: 'Medici', group: 'quarter', at: [329, 422] },
   { id: 'quarter/chronicle', url: '/chronicle/', md: '/md/chronicle.md', title: 'The Chronicle', group: 'quarter', at: [458, 396] },
   { id: 'switchboard/fungi', url: '/fungi/', md: '/md/fungi.md', title: 'Under the Floor', group: 'floor', at: [232, 350] },
   { id: 'switchboard/fungi-i', url: '/fungi/i/', md: '/md/fungi-i.md', title: 'De barathro cretaceo et novicio curioso', short: 'I · De barathro cretaceo', lang: 'la', group: 'floor', on: 'switchboard/fungi' },
@@ -120,6 +122,10 @@ door('quarter/threshold', 'quarter/conservatory'); door('quarter/threshold', 'qu
 door('quarter/threshold', 'quarter/chair'); door('quarter/threshold', 'workshop/machines');
 door('quarter/threshold', 'switchboard/fungi-iii');
 door('quarter/conservatory', 'quarter/threshold'); door('quarter/conservatory', 'quarter/chronicle');
+door('quarter/chronicle', 'quarter/medici');
+door('quarter/medici', 'quarter/chronicle');
+door('quarter/medici', 'quarter/mirrors');
+door('quarter/mirrors', 'quarter/medici');
 door('quarter/chronicle', 'quarter/conservatory'); door('quarter/chronicle', 'quarter/threshold');
 door('quarter/chair', 'quarter/conservatory');
 door('quarter/chair', 'workshop/bells'); door('workshop/bells', 'quarter/chair');

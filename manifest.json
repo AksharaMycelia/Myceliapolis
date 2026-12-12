@@ -1104,6 +1104,12 @@
       "group": "quarter",
       "doors": [
         {
+          "to": "quarter/medici",
+          "url": "/medici/",
+          "relation": "side",
+          "markdown": "/md/medici.md"
+        },
+        {
           "to": "quarter/conservatory",
           "url": "/conservatory/",
           "relation": "side",
@@ -2399,6 +2405,59 @@
           "url": "/",
           "relation": "side",
           "markdown": "/md/p1.md"
+        }
+      ]
+    },
+    {
+      "id": "quarter/mirrors",
+      "stratum": "quarter",
+      "url": "/hall-of-spiral-mirror/",
+      "title": "Hall of Spiral Mirrors",
+      "exits": [
+        {
+          "type": "walk",
+          "to": "/medici/"
+        }
+      ],
+      "group": "quarter",
+      "doors": [
+        {
+          "to": "quarter/medici",
+          "url": "/medici/",
+          "relation": "side",
+          "markdown": "/md/medici.md"
+        }
+      ]
+    },
+    {
+      "id": "quarter/medici",
+      "stratum": "quarter",
+      "url": "/medici/",
+      "title": "The House of the Medici",
+      "exits": [
+        {
+          "type": "walk",
+          "to": "/hall-of-spiral-mirror/"
+        },
+        {
+          "type": "walk",
+          "to": "/chronicle/"
+        }
+      ],
+      "markdown": "/md/medici.md",
+      "api": "/api/medici/",
+      "group": "quarter",
+      "doors": [
+        {
+          "to": "quarter/chronicle",
+          "url": "/chronicle/",
+          "relation": "side",
+          "markdown": "/md/chronicle.md"
+        },
+        {
+          "to": "quarter/mirrors",
+          "url": "/hall-of-spiral-mirror/",
+          "relation": "side"
         }
       ]
     }

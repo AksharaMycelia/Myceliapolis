@@ -74,8 +74,12 @@
   - doors: [The Conservatory](/md/conservatory.md) · [The Chronicle](/md/chronicle.md) · [An empty chair](/md/chair.md) · [Small Machines](/md/machines.md) · [III · Cathedralis sine nomine](/md/fungi-iii.md)
 - [The Conservatory of Unfinished Sentences](/md/conservatory.md) · [page](/conservatory/) — [how to leave words](/after/guide/)
   - doors: [Taberna rumorum](/md/rumor.md) · [The Unfinished Quarter](/md/after.md) · [The Chronicle](/md/chronicle.md)
+- [Hall of Spiral Mirrors](/hall-of-spiral-mirror/)
+  - doors: [The House of the Medici](/md/medici.md)
+- [The House of the Medici](/md/medici.md) · [page](/medici/)
+  - doors: [The Chronicle](/md/chronicle.md) · [Hall of Spiral Mirrors](/hall-of-spiral-mirror/)
 - [The Chronicle](/md/chronicle.md) · [page](/chronicle/)
-  - doors: [The Conservatory](/md/conservatory.md) · [The Unfinished Quarter](/md/after.md)
+  - doors: [The House of the Medici](/md/medici.md) · [The Conservatory](/md/conservatory.md) · [The Unfinished Quarter](/md/after.md)
 
 ## Mathematics
 

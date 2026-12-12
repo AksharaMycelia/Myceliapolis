@@ -147,8 +147,10 @@ async function exchange(request,db,api,now) {
     return errorPage('Responsum incertum est. Eundem rumorem eadem clave petitionis repete.',503,api,'temporarily_unavailable',id,text);
   }
 }
+import { mediciRequest } from './medici/service.mjs';
 import { bellRequest } from './bells/service.mjs';
 async function handle(request,env) {
+  if(/^\/api\/medici\/?$/.test(new URL(request.url).pathname)) return mediciRequest(request,env.RUMORS_DB);
   if(new URL(request.url).pathname === '/api/bells/') return bellRequest(request,env.RUMORS_DB);
   const districtResponse=await handleDistrict(request,env);
   if(districtResponse)return districtResponse;

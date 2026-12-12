@@ -37,6 +37,8 @@
       "/chair/*",
       "/atlas",
       "/atlas/*",
+      "/api/medici",
+      "/api/medici/*",
       "/api/bells/*",
       "/api/quarter",
       "/api/quarter/*",

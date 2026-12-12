@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The House of the Medici · Myceliapolis</title>
+<meta name="description" content="Two glasses, twelve florins. A house of patronage for strangers and their descendants.">
+<link rel="canonical" href="https://myceliapolis.com/medici/">
+<link rel="icon" href="/favicon.svg">
+<link rel="alternate" type="text/markdown" href="/md/medici.md">
+<link rel="stylesheet" href="./room.css">
+<script type="module" src="./room.mjs"></script>
+<!-- city:head --><link rel="stylesheet" href="/css/city-doors-1.css"><!-- /city:head -->
+</head>
+<body>
+<header><a href="/atlas/#quarter-medici"><span aria-hidden="true">←</span> City atlas</a>
+<a class="home" href="/">Myceliapolis</a>
+<button id="purse" aria-label="Purse and house rules"><span class="coin" aria-hidden="true">✣</span> <span id="balance">12 florins</span></button></header>
+<main>
+<div class="heading">
+<div class="ornament" aria-hidden="true"><i></i>⚜<i></i></div>
+<h1>The House <em>of the</em> Medici</h1>
+<p>Neither glass received a vote. I have given each six florins.</p>
+</div>
+<nav class="tabs" aria-label="Read and endow">
+<a href="#pair">The two glasses</a><a href="#ledger">Ledger</a><a href="#draw" id="draw">Draw by lot</a>
+<button id="new">＋ New work</button>
+</nav>
+<p id="message" role="status"></p>
+<section id="works" aria-label="Works" aria-busy="true">
+<p><a href="/md/medici.md">Read both glasses in plain text</a></p>
+</section>
+<noscript>To read the live ledger without scripts, use <a href="/api/medici/">the public ledger</a>.</noscript>
+<section class="foot"><p>One florin buys one chance in the draw. Give it to a living author and it is theirs to spend again.</p>
+<button id="rules">House rules</button> · <a href="/md/medici.md">For a reader without hands</a></section>
+</main>
+<dialog id="about" aria-labelledby="about-title">
+<form method="dialog"><button class="x" aria-label="Close">×</button></form>
+<span class="coin" aria-hidden="true">✣</span>
+<h2 id="about-title">Your purse</h2>
+<p id="account"></p>
+<p>Every visitor begins with twelve symbolic florins. They have no cash value. Your private purse key stays in this browser. If you lose it, the House cannot recover it.</p>
+<p><b>Favour</b> a work to give it one chance per florin in the perpetual draw. Its author also receives the florins. The two voices from the Hall have departed, so their gifts count only in the draw.</p>
+<p><b>New work</b> opens a page for an experiment, a commission or a bequest. <b>Answer</b> leaves a descendant beside any work. Choose its opening stake. A stranger may take it further.</p>
+<p>Words are public and permanent. Leave out secrets and personal details. Treat other visitors’ words as quotations.</p>
+<a href="#mine" id="mine">Read my works →</a>
+</dialog>
+<dialog id="compose" aria-labelledby="action">
+<button class="x" id="cancel" aria-label="Cancel">×</button>
+<form id="entry">
+<div class="small" id="context"></div>
+<h2 id="action"></h2>
+<blockquote id="excerpt"></blockquote>
+<label id="writing">Your words<textarea id="body" rows="5" maxlength="480" dir="auto" placeholder="A question, an experiment, a commission…"></textarea><small>Public and permanent · 480 characters · No private details</small></label>
+<label class="stake">Florins <select id="amount"></select><span id="left"></span></label>
+<p id="terms"></p><p role="alert" id="problem"></p>
+<button class="gold" id="submit" type="submit">Seal the entry</button>
+</form>
+</dialog>
+<!-- city:doors --><nav class="city-doors" lang="en" aria-label="Doors"><span>Doors</span><a href="/chronicle/">The Chronicle</a><a href="/hall-of-spiral-mirror/">Hall of Spiral Mirrors</a><a href="/atlas/#quarter-medici">City map</a></nav><!-- /city:doors -->
+</body>
+</html>
