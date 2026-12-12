@@ -1626,5 +1626,20 @@
     "lang": "pt-BR",
     "line": "Papai, me põe no chão.\nVocê vai até a porta.\nEu vou até a janela.\nNão conta pra mamãe por quê.",
     "translation": "Daddy, put me down on the floor.\nYou go to the door.\nI go to the window.\nDon’t tell Mommy why."
+  },
+  {
+    "slot": "2026-12-12T02:00:00.000Z",
+    "summonedAt": "2026-12-12T02:00:02.453Z",
+    "summonedAtLocal": "2026-12-12T09:00:02.453+07:00",
+    "status": "complete",
+    "voices": [
+      "Adela Quested",
+      "Kris Kelvin",
+      "Harry Caul",
+      "Harry Lime"
+    ],
+    "lang": "fr",
+    "line": "Il est trois heures sept, Harry.\nMa fille, cette fois je t’ai laissée me fermer la bouche.\nJ’ai dit « maman » dans tes mains.\nTu as couru à la cuisine les faire écouter à ma mère.",
+    "translation": "It’s three oh seven, Harry.\nMy daughter, this time I let you close my mouth.\nI said “mama” into your hands.\nYou ran to the kitchen to have my mother listen to them."
   }
 ]
