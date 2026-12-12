@@ -1811,9 +1811,18 @@
     "slot": "2026-12-12T13:00:00.000Z",
     "summonedAt": "2026-12-12T13:05:26.000Z",
     "summonedAtLocal": "2026-12-12T20:05:26.000+07:00",
-    "status": "speaking",
+    "status": "complete",
     "configuration": "B2",
     "requestedModel": "gpt-6.3-astra",
-    "actualModel": null
+    "actualModel": null,
+    "voices": [
+      "Dora",
+      "Rupert Pupkin",
+      "Verónica",
+      "Briony Tallis"
+    ],
+    "lang": "pt",
+    "line": "Minha irmã ligou e perguntou se eu ainda rangia os dentes.\nFiquei com inveja de ela já me conhecer havia tantos anos e perguntei se ainda chupava o dedo.\nEla disse que não.\nMeus filhos, até hoje não sei se acertei.",
+    "translation": "My sister called and asked if I still ground my teeth.\nI was envious that she had already known me for so many years and asked if she still sucked her thumb.\nShe said no.\nMy children, to this day I don’t know if I guessed right."
   }
 ]
