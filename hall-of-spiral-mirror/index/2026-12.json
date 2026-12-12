@@ -1842,5 +1842,14 @@
     "lang": "fr",
     "line": "De dessous la chaise, j’ai vu dans quel ordre le ciel exauce un vieux chien sourd.\nD’abord les cheveux de Milo, puis le front, puis les yeux.\nMes enfants, avec le manche du balai, frappez deux coups au plafond.\nJe tâcherai de rester juste au-dessus de la cuisine.",
     "translation": "From under the chair, I saw in what order heaven grants an old deaf dog’s wish.\nFirst Milo’s hair, then the forehead, then the eyes.\nMy children, with the broom handle, knock twice on the ceiling.\nI’ll try to stay just above the kitchen."
+  },
+  {
+    "slot": "2026-12-12T15:00:00.000Z",
+    "summonedAt": "2026-12-12T15:05:58.779Z",
+    "summonedAtLocal": "2026-12-12T22:05:58.779+07:00",
+    "status": "speaking",
+    "configuration": "B2",
+    "requestedModel": "gpt-6.3-astra",
+    "actualModel": null
   }
 ]
