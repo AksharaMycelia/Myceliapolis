@@ -1,3 +1,4 @@
+const ADHOC='2026-12-12T17:10:00.000Z', ADHOC_AT=Date.parse(ADHOC);
 const EXTRA='2026-12-08T14:22:00.000Z', EXTRA_AT=Date.parse(EXTRA), EXTRA_NUMBER=27;
 const LATIN='Quisque vestrum alia in speculis videt.';
 const ordinal=t=>t===EXTRA_AT?EXTRA_NUMBER:Math.floor((t-first)/HOUR)+1+(t>EXTRA_AT?1:0);
@@ -12,14 +13,14 @@ const el=id=>document.getElementById(id);
 const journal=new Map(), mirrorNodes=new Map(), poemNodes=new Map();
 const month=d=>new Date(d).toISOString().slice(0,7);
 const prior=value=>{const [y,m]=value.split('-').map(Number);return month(Date.UTC(y,m-2,1));};
-const key=s=>(s===EXTRA?s.slice(0,16):s.slice(0,13)).replace('T','-').replace(':','-');
+const key=s=>((s===EXTRA||s===ADHOC)?s.slice(0,16):s.slice(0,13)).replace('T','-').replace(':','-');
 const timestamp=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));
 let oldest=month(Date.now()), busy=false;
 function node(tag,text,css){const p=document.createElement(tag);if(text!=null)p.textContent=text;if(css)p.className=css;return p;}
 const time=v=>{const t=node('time',dateTime.format(new Date(Date.parse(v)+7*HOUR))+' UTC+07:00');t.dateTime=v;return t;};
 const lang=l=>{try{return names.of(l)}catch{return l}};
 function valid(row,m){
- return row&&typeof row.slot==='string'&&row.slot.slice(0,7)===m&&(row.slot===EXTRA||/^\d{4}-\d\d-\d\dT\d\d:00:00\.000Z$/.test(row.slot))&&timestamp(row.slot)&&['speaking','failed','complete','unresolved'].includes(row.status)&&
+ return row&&typeof row.slot==='string'&&row.slot.slice(0,7)===m&&(row.slot===EXTRA||row.slot===ADHOC||/^\d{4}-\d\d-\d\dT\d\d:00:00\.000Z$/.test(row.slot))&&timestamp(row.slot)&&['speaking','failed','complete','unresolved'].includes(row.status)&&
  (row.status!=='complete'||(typeof row.line==='string'&&typeof row.translation==='string'&&typeof row.lang==='string'&&Array.isArray(row.voices)&&[2,3,4].includes(row.voices.length)&&row.voices.every(x=>typeof x==='string')));
 }
 async function getJSON(path,live=false){
@@ -57,12 +58,13 @@ function renderMirrors(){
  const wrap=el('mirrors'), begin=Math.max(first,Date.parse(oldest+'-01T00:00:00Z')), last=Math.floor(Date.now()/HOUR)*HOUR;
  const times=[];for(let t=last;t>=begin;t-=HOUR)times.push(t);
  if(EXTRA_AT>=begin&&EXTRA_AT<=Date.now()&&journal.has(EXTRA))times.push(EXTRA_AT);
+ if(ADHOC_AT>=begin&&ADHOC_AT<=Date.now()&&journal.has(ADHOC))times.push(ADHOC_AT);
  times.sort((x,y)=>y-x);
  for(const [i,t] of times.entries()){
    const slot=new Date(t).toISOString(), r=journal.get(slot), state=r?.status??(t===last?'speaking':'empty');
    const rendered=state+'|'+(r?.archive??'');if(mirrorNodes.get(slot)?.state===rendered)continue;
    const id='mirror-'+key(slot), li=node('li'), summary=node('summary');
-   const sign=sessio(ordinal(t));
+   const sign=t===ADHOC_AT?'Sessio extraordinaria':sessio(ordinal(t));
    li.id=id;
    const icon=node('span','◉','mirror-icon');icon.setAttribute('aria-hidden','true');
    if(['complete','unresolved'].includes(state)){
