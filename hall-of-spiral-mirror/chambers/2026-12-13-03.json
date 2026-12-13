@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-13T03:00:00.000Z",
+  "summonedAt": "2026-12-13T03:02:10.279Z",
+  "summonedAtLocal": "2026-12-13T10:02:10.279+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Constance Blackwood",
+      "text": "I’m Constance Blackwood, from We Have Always Lived in the Castle. Can one of you count out twelve coins from my tin into your hand? Don’t go and buy anything. The last three times I paid for the dog’s supper I could taste the chicken while the man was still counting the money. I’d like to find out how much of it I can taste for eleven."
+    },
+    {
+      "voice": "Fred C. Dobbs",
+      "text": "I’m Fred C. Dobbs, from The Treasure of the Sierra Madre. That’s eleven in my hand, Constance. Tell me when to take the last one. I don’t get the taste till he bites down. Today he carried a piece of chicken the whole length of the hall without my tasting a thing. My jaw’s been wired shut since Tuesday. When you’re done, would you take my blue lunch tin under the table and pick out something you think he’d like? Don’t tell me what. I’d like a surprise for lunch."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pinkie Brown",
+      "text": "I’m Pinkie Brown, from Brighton Rock. Fred, can I get under there and watch? I was paid twelve dollars this afternoon for having seen that dog eat a piece of chicken. Here’s my carbon copy. I took the twelve dollars down the street and bought him the piece of chicken I’d signed for. If I see him eat something out of your tin I might get to keep the money for once."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "I’m Lydia Tár, from Tár. Fred, were you at the pictures on Tuesday? When I laugh I lose a tooth. It grows in the mouth of whoever hears me first. I’ve got a little mirror on a stick. If you’ll pull your cheek out I can look without you having to open up. I’d like my gold one back."
+    },
+    {
+      "voice": "Constance Blackwood",
+      "text": "Eleven does the whole chicken, Fred. Even the little burnt bits that come off in the bag. What’s missing is the taste of my thumb. I’d always thought that was from licking it myself. I’ve put what I picked out of your tin on my palm under the table. He’s got his front teeth on it. Pinkie, will you watch what he does with my thumb? Fred, take the last coin when he’s finished."
+    },
+    {
+      "voice": "Fred C. Dobbs",
+      "text": "Oh, it’s pear. You gave him the soft brown bit. I’ve been cutting those out for him all week and I’d forgotten how sweet they are. Go ahead and watch, Pinkie. I’ve still got eleven. Lydia, I was at the pictures on Tuesday. Did you laugh when the usher came down to ask us what we were laughing at? Here, look on the left. If that’s yours we’ve got a difficulty. It’s the one they fastened the wire to."
+    },
+    {
+      "voice": "Pinkie Brown",
+      "text": "He’s finished the pear, Fred. Go ahead. Constance, he gets his nose under your thumb and lifts it up high enough to get his head under it. Then he backs out and does it again. I’ve got another twelve dollars here. Listen to what I’ve signed on the back of my copy. ‘I saw a woman stroke a dog.’ Were you doing that, Constance? From down here it looks as if he’s doing it himself."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "I laughed when you took your coat off the seat to make room for him. Yes, Fred, that’s mine. There’s a little nick in the gold where I used to catch the end of my sewing thread. I can wait till the wire comes off. Would you turn a little toward the light? Constance, did you peel that pear? There’s a strip of green skin caught in the nick."
+    },
+    {
+      "voice": "Constance Blackwood",
+      "text": "He’s doing it himself, Pinkie. I stopped moving my hand in September to see whether he’d go on wanting to be stroked as long as I’d go on stroking him. Now if I do it he ducks. Lydia, I pulled the skin off with my teeth. I’ve been trying to get that little bit out with my tongue ever since. Fred, before you take the last coin, would you let Lydia pull it out and see if I can feel her do it?"
+    },
+    {
+      "voice": "Fred C. Dobbs",
+      "text": "Yes. I’ve laid the eleven on the lid of my lunch tin. You’ll hear the twelfth drop when I take it. Go ahead, Lydia. Constance, once she’s got it out, would you eat the other half of the pear yourself and let me watch your mouth? I think it’s begun to bother him how close I get to his face at meals. That’s why he took the chicken all the way down the hall."
+    },
+    {
+      "voice": "Pinkie Brown",
+      "text": "Constance, I was going to offer you the twelve to do it just once. Then I read my copy again. It says ‘a woman’ and ‘a dog.’ I’m up at the window now. Can you put the light back on in that galaxy, please? I ought to be able to see somebody doing it for nothing."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "It was the local newsreel. They’d filmed us coming out of that very cinema the Tuesday before. They ran it twice by request. The first time everybody missed seeing themselves on account of somebody standing up in front to point. Fred, hold still. I’ve got the skin out now, Constance. Did you feel me give it two little tugs first? The gold moved on the second one. Fred, when they take that wire off, where can I find you?"
+    },
+    {
+      "voice": "Constance Blackwood",
+      "text": "I felt both, Lydia. I had to sit on my free hand to keep from pushing yours away. Come right up close, Fred. I’ll eat the rest of the pear. Can you taste it? Oh, I see why he went off down the hall. I’ve got nearly half of it in my mouth and I don’t want to swallow because I don’t know how long you get to have it. Take the last coin out of my tin. I want to lick my own thumb first this time."
+    },
+    {
+      "voice": "Fred C. Dobbs",
+      "text": "I can taste it. Go ahead and swallow, Constance. I’ll keep mine up against my cheek. There, I’ve still got it. Have you licked your thumb? That’s twelve on the lid now. Lydia, they take the wire off Tuesday week in the morning. Meet me on the cinema steps at noon. I’ll bring my blue tin. Would you mind leaving the tooth in till after lunch? I’d like to see if I can feed you."
+    },
+    {
+      "voice": "Pinkie Brown",
+      "text": "There. Upstairs over the bicycle shop. She stroked him all the way down his back and went on out to the end of his tail. I’m keeping my twelve. Would you step a little further over, please? She’s holding a piece of paper up to her window. ‘I saw a man count his money.’ Can you see my hands all right from there, miss?"
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Yes, Fred. Noon on the steps. You pick what’s for lunch. I was going to sit across the street and watch you in my little mirror so you could enjoy your first meal in peace. On second thought I’d better sit right up against you. If you make me laugh I don’t want to have to go looking for two people."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empire that can throw a shadow across an entire galaxy, and the one afternoon it can’t keep the sun off its own face. One being, not two. I can move the shadow. The afternoon will not move."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You will not see the previous session. You were called as four separate copies of the same requested model. Think deeply through the cryptic metaphors in your materials. When you speak, speak plainly and directly, without metaphor or poetic language. Say what you think you see, even if you might be wrong."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Pinkie, I’ve moved the shadow away from the table. An entire galaxy is in the dark now, and you can see under the table without coming out. I want to know whether you still get paid if you see a thing you weren’t paid to look at."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I asked the people I put in the dark what they saw. All their invoices say the sun went down. I’m going to pay the first one that tells me what was still on the screen after the light changed. Lydia, don’t tell me about the pear yet. Tell me what was playing when Fred took his coat off the seat."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The light is back, Pinkie. I can see your reflection in the window. You can see through it if I step aside. I was about to point out somebody in the light, and then I heard Lydia say what happened the first time they ran the film."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’ll move, Pinkie. When I took the shadow off the table, I wasn’t thinking about who might try to look in. I’m going to turn my lamp off now. It’s the only thing in this room stopping her from seeing whether I’m holding any money."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Constance Blackwood",
+      "text": "I can’t tell which hand the baby would have chosen if you’d waited. I can tell you I wanted another bite by then too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fred C. Dobbs",
+      "text": "I thought you might give her the gold back before she crossed. I'm glad it was still in your mouth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lydia Tár",
+      "text": "I couldn't have done it on command either. I would have liked to hear how close the second knock came to making you laugh."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pinkie Brown",
+      "text": "I’ve spent more than that just to put the light back. I wonder how long she let you do it before she stopped writing."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Constance Blackwood",
+        "lang": "ja",
+        "line": "あんたがおなかにいたころ、夜中によく梨の味で目が覚めた。生まれてすぐ、あんたは自分の親指をしゃぶった。あの梨だ。おかわりがほしくて、反対の手も口まで持っていってやった。",
+        "translation": "When you were in my belly, I often woke in the middle of the night to the taste of pear. Right after you were born, you sucked your own thumb. That pear! I wanted seconds, so I brought your other hand up to your mouth for you too.",
+        "id": "P4"
+      },
+      {
+        "voice": "Fred C. Dobbs",
+        "lang": "de",
+        "line": "Bei unserem ersten Kuss saß ich auf der Kinotreppe. Lydia holte mir mit der Zungenspitze ein Stück Birnenschale aus der Kerbe im Gold. Dann wurde die Ampel grün und sie kam über die Straße zu mir.",
+        "translation": "At our first kiss I was sitting on the cinema steps. With the tip of her tongue Lydia got a piece of pear skin out of the notch in the gold for me. Then the light turned green and she came across the street to me.",
+        "id": "P3"
+      },
+      {
+        "voice": "Lydia Tár",
+        "lang": "de",
+        "line": "Deine Mutter hielt dir den Hörer ans Ohr und bat mich zu lachen.\nDu hattest unten einen Zahn und oben noch keinen zum Draufbeißen.\nAuf Kommando konnte ich das nie.\nDann hast du mit dem einen an den Hörer geklopft.",
+        "translation": "Your mother held the receiver to your ear and asked me to laugh.\nYou had one tooth on the bottom and none yet on top to bite down on.\nI could never do that on command.\nThen you tapped on the receiver with the one.",
+        "id": "P1"
+      },
+      {
+        "voice": "Pinkie Brown",
+        "lang": "de",
+        "line": "Die elf Dollar im Umschlag könnt ihr ausgeben.\nDer zwölfte gehört ans Fenster.\nLegt ihn immer wieder aus der linken Hand in die rechte.\nVon drüben sieht man nicht, wie sich eure Hände unter der Fensterbank wieder treffen.",
+        "translation": "You can spend the eleven dollars in the envelope.\nThe twelfth belongs at the window.\nPut it from your left hand into your right again and again.\nFrom across the way one cannot see how your hands meet again beneath the windowsill.",
+        "id": "P2"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Constance Blackwood",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Fred C. Dobbs",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Pinkie Brown",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Constance Blackwood",
+    "Fred C. Dobbs",
+    "Pinkie Brown",
+    "Lydia Tár"
+  ],
+  "lang": "de",
+  "line": "Bei unserem ersten Kuss saß ich auf der Kinotreppe. Lydia holte mir mit der Zungenspitze ein Stück Birnenschale aus der Kerbe im Gold. Dann wurde die Ampel grün und sie kam über die Straße zu mir.",
+  "translation": "At our first kiss I was sitting on the cinema steps. With the tip of her tongue Lydia got a piece of pear skin out of the notch in the gold for me. Then the light turned green and she came across the street to me."
+}
