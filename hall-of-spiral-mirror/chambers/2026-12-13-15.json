@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-13T15:00:00.000Z",
+  "summonedAt": "2026-12-13T15:00:10.799Z",
+  "summonedAtLocal": "2026-12-13T22:00:10.799+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Miss Jean Brodie",
+      "text": "I’m Miss Jean Brodie, from The Prime of Miss Jean Brodie. Which of you said ‘I’m Miss Jean’? The first three words of every sentence I speak come out of the mouth of whoever’s listening. I’ve got my little tape recorder running. When you get clear of the last star I’d like the rest of you to put your fingers in your ears. I have a suspicion I stammer."
+    },
+    {
+      "voice": "Ida Arnold",
+      "text": "I did, Miss Brodie. I’m Ida Arnold, from Brighton Rock. A Pomeranian ate the end of my left forefinger along with a bit of fried chicken last June. I still get a good deal of feeling in it. For the last ten minutes I’ve been running it round the rim of a very thin glass. Is that one of you doing that? I’d like to have a go at moving it myself."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Sue Trinder",
+      "text": "I’m Sue Trinder, from Fingersmith. Ida, I’m turning the glass. Last June a mouth opened in the palm of my right hand. It likes a drink this way. I’ve had three dentists look at it and they all say those are milk teeth. If you can get it to point at somebody when I say ‘Where’s Mum?’ I’d be very grateful. I keep turning my hand towards myself without meaning to."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "I’m Mildred Pierce, from Mildred Pierce. Miss Brodie, would you say ‘I’ve had enough’ into my purse? Last June I paid twelve dollars for all the fried chicken I could eat. They bring it wherever I go. On Tuesday I had a back tooth out and the waiter brought two plates, one for me and one for the tooth. I’d like to get the tooth off the arrangement. I’m quite happy to go on myself."
+    },
+    {
+      "voice": "Miss Jean Brodie",
+      "text": "I’ve had enough. Did the tooth say all three, Mildred? Now I’ll try it without the contraction so I get the last word. I have had e-e-e-e-e-e-e… No, leave it running. I generally say ‘plenty’ about here."
+    },
+    {
+      "voice": "Ida Arnold",
+      "text": "Take your hand off the glass a minute, Sue. I’m going to bend the end of my finger. Oh, I can do it. I can feel the backs of the little bottom teeth. Now the top ones. Miss Brodie, I’m sorry, I can’t get it anywhere near my ear. Sue, before you ask it where Mum is, would you have a good look and see if it’s got a tongue besides me?"
+    },
+    {
+      "voice": "Sue Trinder",
+      "text": "Yes, Ida. Lift up a bit. There’s a little tongue underneath you. It’s got the print of your finger on it. How long do you reckon you’re in there each day? I’ve been getting up two or three times a night to walk it round the kitchen and I thought I was getting quite good at settling it. Do you go to sleep about half past two?"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "It said all three, Miss Brodie. I put it on the clasp of my purse. The waiter brought me another thigh and cleared its place. Then he asked how everything was and it said ‘The service was excellent.’ Did you say ‘excellent’? Because if that tooth can talk I’d like to know why it let me have the two on either side of it out first."
+    },
+    {
+      "voice": "Miss Jean Brodie",
+      "text": "I didn’t. On the tape the whole of ‘excellent’ comes between my fifth and sixth e. Mildred, hold it close to the microphone. I’ll make the question three words long so if it’s listening it’ll have to ask itself. Which tooth ached?"
+    },
+    {
+      "voice": "Ida Arnold",
+      "text": "All day, I think, Sue. Yes, I go to sleep about half past two. I go to sleep at eleven as well. I’ve been setting my alarm for two so as not to miss being carried. There’s one bit on every lap where you go up on your toes and come down ever so gently. What are you stepping over?"
+    },
+    {
+      "voice": "Sue Trinder",
+      "text": "Nothing. There’s a little shaving mirror screwed to the wall over the sink, too high for me. I like to see how I look carrying a baby. If I get up just far enough I can see my face and the top of the shawl and you can’t tell I’m only holding my own hand. Ida, I’m going to ask it now. Where’s Mum?"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "It asked ‘Which tooth ached?’ right up against the microphone. It didn’t answer till I opened my mouth to laugh at Ida setting her alarm. Then it said ‘The one opposite.’ I’ve still got that one. Would you lift my purse a couple of inches? A little higher, please. There. Can somebody get a hand under my shoes?"
+    },
+    {
+      "voice": "Miss Jean Brodie",
+      "text": "Eleven seconds between the question and the answer. Sue, listen just after you say ‘Where’s Mum?’ There’s a little ‘nough’. That’s me. I remember catching my bottom lip under my front teeth just then. I’ve been switching this machine off too soon for years."
+    },
+    {
+      "voice": "Ida Arnold",
+      "text": "Keep your wrist still, Sue. There. That’s me pointing at you. The little tongue started to go the other way and I held it down. I’m going to lift up now. Will you still get up for me if it points to somebody else?"
+    },
+    {
+      "voice": "Sue Trinder",
+      "text": "Yes, Ida. Oh, it’s you. Move over by Mildred a minute. Yes, it’s following you. Miss Brodie, would you play me the bit where it was me? I know there’s nothing to hear. I’d just like to know how long I was Mum."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Could you put me down on that chair and put my purse on the one opposite? Sue, it was me that asked the waiter to lay a place for the tooth. I tipped him five dollars to do it. Then every time I raised my fork it raised its fork and I got so sick of it I could’ve cried. I’m going to put my plate halfway between us and sit on my hands."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,119\n\n[In the middle of the room is one being: the gravity that keeps every star in its galaxy, and the first planet moving too fast to be captured by any star.]\n\nThere are galaxies whose stars I have held for thirteen billion years. I’m passing out of the last of them now. I’d like to know what stays close when I stop holding it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I can get the glass and the purse past the last star at the same time. I’m going to leave the purse open. Mildred, would you put your tooth down somewhere you can see it while Miss Brodie speaks? I want to see which of you the waiter brings the next plate to."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Mildred, I’ve stopped holding on to your purse. It’s still keeping pace with me. I expected the clasp to go first. Miss Brodie, let the tape run; I want to hear whether there’s an interval before the tooth answers a question no one has asked it before."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I put my hand beneath your shoes, Mildred. You haven’t put any weight on it. I thought I was bringing the purse along with me; I’ve just found I can let go of everything except the distance between those two teeth."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’ve put the chairs down. The purse is still keeping pace with me, and so are you. I’ve taken my hand out from under the plate. If it moves now, I want to find out which of us notices first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ida Arnold",
+      "text": "You could have pointed to the wall. I like that you waited for her to tell you when to stop rising."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "I’d have thought taking the fork meant taking the food. I’m glad it didn’t."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Miss Jean Brodie",
+      "text": "I like that she catches you cheating and then puts her thumb on the reel herself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sue Trinder",
+      "text": "You asked how long you were Mum. I like that she found a way to run past the answer."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Miss Jean Brodie",
+        "lang": "de",
+        "line": "»Wie lange war ich Mutter?«\nIch spielte ihr die Stelle mit halber Geschwindigkeit vor.\n»Du schummelst«, sagte sie und legte den Daumen an den Rand der Spule.\n»Ungefähr so lange.«",
+        "translation": "“How long was I a mother?”\nI played her that part at half speed.\n“You’re cheating,” she said and put her thumb against the rim of the reel.\n“About that long.”"
+      },
+      {
+        "id": "P2",
+        "voice": "Mildred Pierce",
+        "lang": "de",
+        "line": "Mein Zahn hielt mir ein Stückchen hin und machte selber den Mund auf.\nIch nahm ihm die Gabel ab und steckte ihm das Stückchen in den Mund.\nKinder, ich wollte euch damals gar nicht zeigen, wie man den Mund aufmacht.\nIch hatte auch Hunger.",
+        "translation": "My tooth held a little piece out to me and opened its own mouth.\nI took the fork from it and put the little piece in its mouth.\nChildren, back then I wasn’t trying to show you how to open your mouth at all.\nI was hungry too."
+      },
+      {
+        "id": "P3",
+        "voice": "Ida Arnold",
+        "lang": "de",
+        "line": "Du warst schon zweiundfünfzig, als du Sue den Rasierspiegel tiefer gehängt hast.\nUm halb drei standest du mit dem Schraubenzieher an meinem Bett.\n»Mama, wie hoch hing er denn?«\nIch nahm dich auf den Arm und hob ganz langsam die Fersen, bis du »so« sagtest.",
+        "translation": "You were already fifty-two when you hung the shaving mirror lower for Sue.\nAt half past two you stood by my bed with the screwdriver.\n“Mum, how high did it hang, then?”\nI took you in my arms and very slowly raised my heels until you said “like that.”"
+      },
+      {
+        "id": "P4",
+        "voice": "Sue Trinder",
+        "lang": "de",
+        "line": "Als du klein warst, hast du dir immer die Stelle auf dem Band vorspielen lassen, wo ich deine Mutter bin. Du bist dann einmal um den Küchentisch gerannt. Jahrelang warst du nie rechtzeitig wieder bei mir. Als du es zum ersten Mal geschafft hast, bist du mir auf dem Arm noch ein Stück weitergelaufen.",
+        "translation": "When you were little, you always had the bit on the tape where I am your mother played for you. Then you ran once round the kitchen table. For years you were never back with me in time. The first time you made it, you kept running a little farther in my arms."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Miss Jean Brodie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ida Arnold",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sue Trinder",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "voices": [
+    "Miss Jean Brodie",
+    "Ida Arnold",
+    "Sue Trinder",
+    "Mildred Pierce"
+  ],
+  "lang": "de",
+  "line": "Als du klein warst, hast du dir immer die Stelle auf dem Band vorspielen lassen, wo ich deine Mutter bin. Du bist dann einmal um den Küchentisch gerannt. Jahrelang warst du nie rechtzeitig wieder bei mir. Als du es zum ersten Mal geschafft hast, bist du mir auf dem Arm noch ein Stück weitergelaufen.",
+  "translation": "When you were little, you always had the bit on the tape where I am your mother played for you. Then you ran once round the kitchen table. For years you were never back with me in time. The first time you made it, you kept running a little farther in my arms."
+}
