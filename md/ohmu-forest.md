@@ -32,7 +32,7 @@ There my mother and I are still in the air.
 <!-- city:doors -->
 You are in: **Ohmu Forest** · `quarter/ohmu-forest` · [as a page](/ohmu-forest/)
 
-Doors from here: [Hall of Spiral Mirrors](/hall-of-spiral-mirror/)
+Doors from here: [108 Names in 3D](/md/108-geometry.md) ([as a page](/108-geometry/)) · [Hall of Spiral Mirrors](/hall-of-spiral-mirror/)
 
 City map: [Plain text](/md/index.md) · [/atlas/](/atlas/#quarter-ohmu-forest) · [every door as data](/manifest.json)
 <!-- /city:doors -->

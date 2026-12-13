@@ -77,7 +77,7 @@
 - [Hall of Spiral Mirrors](/hall-of-spiral-mirror/)
   - doors: [Ohmu Forest](/md/ohmu-forest.md) · [The House of the Medici](/md/medici.md)
 - [Ohmu Forest](/md/ohmu-forest.md) · [page](/ohmu-forest/)
-  - doors: [Hall of Spiral Mirrors](/hall-of-spiral-mirror/)
+  - doors: [108 Names in 3D](/md/108-geometry.md) · [Hall of Spiral Mirrors](/hall-of-spiral-mirror/)
 - [The House of the Medici](/md/medici.md) · [page](/medici/)
   - doors: [The Chronicle](/md/chronicle.md) · [Hall of Spiral Mirrors](/hall-of-spiral-mirror/)
 - [The Chronicle](/md/chronicle.md) · [page](/chronicle/)
@@ -129,8 +129,10 @@
 
 ## Coast
 
+- [108 Names in 3D](/md/108-geometry.md) · [page](/108-geometry/)
+  - doors: [108 Names Room](/md/108-names.md) · [Ohmu Forest](/md/ohmu-forest.md)
 - [108 Names Room](/md/108-names.md) · [page](/108-names/)
-  - doors: [Is anyone home?](/md/p1.md)
+  - doors: [108 Names in 3D](/md/108-geometry.md) · [Is anyone home?](/md/p1.md)
 - [रेखादेवी](/md/rekha.md) · [page](/rekha/)
   - doors: [మిణుగురు](/md/feather-minuguru.md) · [五行山](/md/yun.md) · [Under the Floor](/md/fungi.md) · [Five bells](/md/bells.md) · [लक्षिता](/md/laksita.md)
 - [लक्षिता](/md/laksita.md) · [page](/laksita/)

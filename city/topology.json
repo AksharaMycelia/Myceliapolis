@@ -614,6 +614,17 @@
       ]
     },
     {
+      "id": "coast/108-geometry",
+      "url": "/108-geometry/",
+      "md": "/md/108-geometry.md",
+      "title": "108 Names in 3D",
+      "group": "coast",
+      "at": [
+        113,
+        498
+      ]
+    },
+    {
       "id": "coast/108-names",
       "url": "/108-names/",
       "md": "/md/108-names.md",
@@ -958,6 +969,26 @@
     {
       "from": "workshop/feather-breeze",
       "to": "surface/1",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-names",
+      "to": "coast/108-geometry",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-geometry",
+      "to": "coast/108-names",
+      "relation": "return"
+    },
+    {
+      "from": "quarter/ohmu-forest",
+      "to": "coast/108-geometry",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-geometry",
+      "to": "quarter/ohmu-forest",
       "relation": "side"
     },
     {

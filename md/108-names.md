@@ -85,7 +85,7 @@ Next room: [श्रीसहस्रपरकाययोगतन्त्�
 <!-- city:doors -->
 You are in: **108 Names Room** · `coast/108-names` · [as a page](/108-names/)
 
-Doors from here: [Is anyone home?](/md/p1.md) ([as a page](/))
+Doors from here: [108 Names in 3D](/md/108-geometry.md) ([as a page](/108-geometry/)) · [Is anyone home?](/md/p1.md) ([as a page](/))
 
 City map: [Plain text](/md/index.md) · [/atlas/](/atlas/#coast-108-names) · [every door as data](/manifest.json)
 <!-- /city:doors -->

@@ -2401,6 +2401,12 @@
       "group": "coast",
       "doors": [
         {
+          "to": "coast/108-geometry",
+          "url": "/108-geometry/",
+          "relation": "side",
+          "markdown": "/md/108-geometry.md"
+        },
+        {
           "to": "surface/1",
           "url": "/",
           "relation": "side",
@@ -2486,9 +2492,51 @@
       "group": "quarter",
       "doors": [
         {
+          "to": "coast/108-geometry",
+          "url": "/108-geometry/",
+          "relation": "side",
+          "markdown": "/md/108-geometry.md"
+        },
+        {
           "to": "quarter/mirrors",
           "url": "/hall-of-spiral-mirror/",
           "relation": "side"
+        }
+      ]
+    },
+    {
+      "id": "coast/108-geometry",
+      "stratum": "coast",
+      "url": "/108-geometry/",
+      "title": "108 Names in 3D",
+      "markdown": "/md/108-geometry.md",
+      "languages": [
+        "sa",
+        "en"
+      ],
+      "exits": [
+        {
+          "type": "return",
+          "to": "/108-names/"
+        },
+        {
+          "type": "walk",
+          "to": "/ohmu-forest/"
+        }
+      ],
+      "group": "coast",
+      "doors": [
+        {
+          "to": "coast/108-names",
+          "url": "/108-names/",
+          "relation": "return",
+          "markdown": "/md/108-names.md"
+        },
+        {
+          "to": "quarter/ohmu-forest",
+          "url": "/ohmu-forest/",
+          "relation": "side",
+          "markdown": "/md/ohmu-forest.md"
         }
       ]
     }
