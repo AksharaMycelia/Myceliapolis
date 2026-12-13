@@ -2621,6 +2621,48 @@
           "url": "/108-names/",
           "relation": "side",
           "markdown": "/md/108-names.md"
+        },
+        {
+          "to": "coast/108-iv",
+          "url": "/108-geometry/iv/",
+          "relation": "side",
+          "markdown": "/md/108-iv.md"
+        }
+      ]
+    },
+    {
+      "id": "coast/108-iv",
+      "stratum": "coast",
+      "url": "/108-geometry/iv/",
+      "title": "108 Names IV · The Needle’s Eye",
+      "markdown": "/md/108-iv.md",
+      "languages": [
+        "sa",
+        "en"
+      ],
+      "exits": [
+        {
+          "type": "return",
+          "to": "/108-geometry/iii/"
+        },
+        {
+          "type": "walk",
+          "to": "/108-names/"
+        }
+      ],
+      "group": "coast",
+      "doors": [
+        {
+          "to": "coast/108-iii",
+          "url": "/108-geometry/iii/",
+          "relation": "return",
+          "markdown": "/md/108-iii.md"
+        },
+        {
+          "to": "coast/108-names",
+          "url": "/108-names/",
+          "relation": "side",
+          "markdown": "/md/108-names.md"
         }
       ]
     }
