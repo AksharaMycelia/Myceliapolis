@@ -351,11 +351,12 @@ function update(){
  actual=tally(field.picks.length?field.picks:field.publicIds||pearls,field);
  dirty=true
 }
+const gifts=n=>n+(n===1?' gift':' gifts');
 function hint(){
  let str=notice;
  if(!str&&focus>=0){
   const id=field.royals[focus];
-  str=shortName(id)+'   ·   '+actual[focus]+' gifts'
+  str=shortName(id)+'   ·   '+gifts(actual[focus])
  }
  if(!str){
   if(mode===2){
@@ -364,7 +365,7 @@ function hint(){
   }else if(!reveal){
    str=mode===1?'Pair '+(pose+1)+'   ·   Body '+letter(side)+'   ·   '+picks().map(i=>i+1).join('  /  '):chosen.length?chosen.length+' of 3   ·   Choose '+(3-chosen.length)+' more':'Choose three lights. Drag to turn.'
   }else if(custom)str='Your court   ·   Drag a numbered crown';
-  else if(swap)str='Only the four moved   ·   '+flipped(picks().length?picks():pearls,pair[side],field)+' gifts redirected';
+  else if(swap)str='Only the four moved   ·   '+gifts(flipped(picks().length?picks():pearls,pair[side],field))+' redirected';
   else str=mode===1?'Hand '+letter(side)+(pose+1)+'   ·   Three gifts':uniform?'All lights gave one gift. Drag a crown.':'Your three gifts   ·   Tap a number to trace them'
  }
  $('message').textContent=str
@@ -392,7 +393,7 @@ function sync(){
   let b=$('seat'+i),id=field.royals[i];
   b.style.setProperty('--c',rgb(paint[i]));
   b.innerHTML=(id+1)+'<small>× '+actual[i]+'</small>';
-  b.title=shortName(id)+' · '+actual[i]+' gifts';
+  b.title=shortName(id)+' · '+gifts(actual[i]);
   b.setAttribute('aria-label',b.title);
   press(b.id,i===focus)
  }
@@ -652,7 +653,7 @@ function results(){
   addRows(pearls,'All lights');
   para('The same gifts replayed in each original body, before any manual edits.');
   table(rows);
-  if(list.length)para(flipped(list,...pair)+' of '+list.length+' gifts change receiver between A and B.');
+  if(list.length){let n=flipped(list,...pair);para(n+' of '+list.length+' gifts '+(n===1?'changes':'change')+' receiver between A and B.')}
   para('Move only the four receivers and 58 of 104 gifts change hands. Move only the other 104 and every gift keeps the same receiver. This result belongs to this particular pair of bodies.');
   para('In the hymn I read 45 as the Ocean of Countless Waves, 55 as the Wave of Birds, 79 as the Beloved at the End of an Age, and 105 as the Seed of Reunion.');
   if(!hand&&list.length)for(let i of list)para(shortName(i)+'   →   A '+(seats[pair[0].dest[i]]+1)+'   ·   B '+(seats[pair[1].dest[i]]+1))
