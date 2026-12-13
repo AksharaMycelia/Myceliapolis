@@ -10,7 +10,7 @@ Six strands follow the six seed sounds. Each strand carries two verses. This rea
 <!-- city:doors -->
 You are in: **108 Names in 3D** · `coast/108-geometry` · [as a page](/108-geometry/)
 
-Doors from here: [108 Names Room](/md/108-names.md) ([as a page](/108-names/)) · [Ohmu Forest](/md/ohmu-forest.md) ([as a page](/ohmu-forest/))
+Doors from here: [108 Names II · Partiality](/md/108-ii.md) ([as a page](/108-geometry/ii/)) · [108 Names Room](/md/108-names.md) ([as a page](/108-names/)) · [Ohmu Forest](/md/ohmu-forest.md) ([as a page](/ohmu-forest/))
 
 City map: [Plain text](/md/index.md) · [/atlas/](/atlas/#coast-108-geometry) · [every door as data](/manifest.json)
 <!-- /city:doors -->

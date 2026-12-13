@@ -2527,6 +2527,12 @@
       "group": "coast",
       "doors": [
         {
+          "to": "coast/108-ii",
+          "url": "/108-geometry/ii/",
+          "relation": "side",
+          "markdown": "/md/108-ii.md"
+        },
+        {
           "to": "coast/108-names",
           "url": "/108-names/",
           "relation": "return",
@@ -2537,6 +2543,42 @@
           "url": "/ohmu-forest/",
           "relation": "side",
           "markdown": "/md/ohmu-forest.md"
+        }
+      ]
+    },
+    {
+      "id": "coast/108-ii",
+      "stratum": "coast",
+      "url": "/108-geometry/ii/",
+      "title": "108 Names II · Partiality",
+      "markdown": "/md/108-ii.md",
+      "languages": [
+        "sa",
+        "en"
+      ],
+      "exits": [
+        {
+          "type": "return",
+          "to": "/108-geometry/"
+        },
+        {
+          "type": "walk",
+          "to": "/108-names/"
+        }
+      ],
+      "group": "coast",
+      "doors": [
+        {
+          "to": "coast/108-geometry",
+          "url": "/108-geometry/",
+          "relation": "return",
+          "markdown": "/md/108-geometry.md"
+        },
+        {
+          "to": "coast/108-names",
+          "url": "/108-names/",
+          "relation": "side",
+          "markdown": "/md/108-names.md"
         }
       ]
     }

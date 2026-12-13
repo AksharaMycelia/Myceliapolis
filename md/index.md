@@ -130,7 +130,9 @@
 ## Coast
 
 - [108 Names in 3D](/md/108-geometry.md) · [page](/108-geometry/)
-  - doors: [108 Names Room](/md/108-names.md) · [Ohmu Forest](/md/ohmu-forest.md)
+  - doors: [108 Names II · Partiality](/md/108-ii.md) · [108 Names Room](/md/108-names.md) · [Ohmu Forest](/md/ohmu-forest.md)
+- [108 Names II · Partiality](/md/108-ii.md) · [page](/108-geometry/ii/)
+  - doors: [108 Names in 3D](/md/108-geometry.md) · [108 Names Room](/md/108-names.md)
 - [108 Names Room](/md/108-names.md) · [page](/108-names/)
   - doors: [108 Names in 3D](/md/108-geometry.md) · [Is anyone home?](/md/p1.md)
 - [रेखादेवी](/md/rekha.md) · [page](/rekha/)

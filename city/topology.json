@@ -625,6 +625,18 @@
       ]
     },
     {
+      "id": "coast/108-ii",
+      "url": "/108-geometry/ii/",
+      "md": "/md/108-ii.md",
+      "title": "108 Names II · Partiality",
+      "mark": "Partiality",
+      "group": "coast",
+      "at": [
+        91,
+        537
+      ]
+    },
+    {
       "id": "coast/108-names",
       "url": "/108-names/",
       "md": "/md/108-names.md",
@@ -969,6 +981,21 @@
     {
       "from": "workshop/feather-breeze",
       "to": "surface/1",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-geometry",
+      "to": "coast/108-ii",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-ii",
+      "to": "coast/108-geometry",
+      "relation": "return"
+    },
+    {
+      "from": "coast/108-ii",
+      "to": "coast/108-names",
       "relation": "side"
     },
     {
