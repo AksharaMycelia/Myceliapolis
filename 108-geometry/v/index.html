@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>V · The Regent — 108 Names</title>
+<meta name="description" content="Choose three lights in a living sea of 108 Names. See who receives your gifts, move the four unseen names and watch the seats change hands.">
+<link rel="canonical" href="https://myceliapolis.com/108-geometry/v/">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/indic-1.css"><link rel="stylesheet" href="sea.css">
+<script type="module" src="sea.js"></script>
+<!-- city:head --><link rel="stylesheet" href="/css/city-doors-1.css"><!-- /city:head -->
+</head><body>
+<header><a href="/108-geometry/iv/" aria-label="Back to The Needle’s Eye">← IV</a><h1>V &nbsp; <i>The Regent</i></h1>
+<button id="sound" aria-label="Sound" title="Sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Z"/><path id="mute" d="m16 10 5 5m-5 0 5-5"/><path id="sing" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>
+<button id="share" aria-label="Copy link to this view" title="Copy link"><svg viewBox="0 0 24 24"><path d="M10 14l4-4m-4-2 3-3a4 4 0 0 1 6 6l-3 3m-2 2-3 3a4 4 0 0 1-6-6l3-3"/></svg></button>
+<button id="info" aria-label="About the room">i</button></header>
+<nav id="tabs" aria-label="Experiment"><button id="offer">Offer</button><button id="six">Six hands</button><button id="heirs">Succession</button></nav>
+<main id="pool"><canvas id="sea" aria-label="A three-dimensional colony of lights. Drag to orbit. Tap to offer."></canvas></main>
+<section id="desk">
+<div id="message" aria-live="polite"></div>
+<div id="blind" class="row">
+<button id="undo" aria-label="Undo choice" title="Undo choice">↶</button>
+<button id="dots" aria-label="Choices" disabled><span></span><span></span><span></span></button>
+<button id="every">All 104</button>
+</div>
+<div id="court" hidden>
+<div class="row" id="tally" aria-label="Crown and number of gifts received">
+<button id="seat0"></button><button id="seat1"></button><button id="seat2"></button><button id="seat3"></button></div>
+<div class="row" id="controls">
+<div class="segment"><button id="a">A</button><button id="b">B</button></div>
+<button id="switch" title="Exchange the four hidden positions">Swap four</button><button id="all">All 104</button>
+<button id="reset" title="Begin again" aria-label="Begin again">↻</button>
+<button id="far">Farthest</button>
+<button id="near">Nearest</button>
+</div></div>
+<div class="row" id="players" hidden>
+<button id="left" aria-label="Previous pair">‹</button><button id="pair"></button><button id="right" aria-label="Next pair">›</button>
+<button id="veil">Reveal</button><button id="record">Record</button></div>
+<div class="row" id="twin" hidden><button id="first">Body A</button><button id="second">Body B</button></div>
+<div id="succession" hidden>
+<div class="row"><button id="play" aria-label="Play" title="Play">▶</button>
+<input id="step" aria-label="Round" type="range" min="0" max="194" value="0"><output id="count"></output></div>
+<div class="row" id="jumps"><button id="start"></button><button id="roster"></button><button id="repeat"></button></div>
+</div>
+<div class="row fine"><button id="home" aria-label="Restore camera">Centre</button><span>·</span><button id="spin" aria-label="Turn automatically">Turn</button><span>·</span><button id="notes">How it works</button></div>
+</section>
+<dialog id="about"><button class="close" aria-label="Close">×</button>
+<small>108 NAMES &nbsp; / &nbsp; V</small><h2>The Regent</h2>
+<p>Two bodies come from <a href="/108-geometry/iv/#432">The Needle’s Eye</a>. Body A followed its inherited view for 432 turns. Body B saw every knot for a single choice after turn 216. Then it returned to the same rule. Each ended up alternating between two names.</p>
+<p><b>Offer.</b> The four repeating names are hidden. Touch three lights. Each gift passes to the nearest hidden name in three dimensions. Choose <b>All 104</b> to give every light one equal vote. The coloured membranes mark the borders between the four regions.</p>
+<p>Each coloured button shows a name number and how many gifts it received. Switch between the two bodies with <b>A</b> and <b>B</b>. <b>Swap four</b> moves only the four receivers to their positions in the other body. You can also drag a numbered crown to move it yourself. Drag the water to turn the body. Pinch or scroll to zoom.</p>
+<p><b>Six hands.</b> Six fresh AI participants each chose three lights from a still image. Each pair saw the two bodies from the same angle. They received no names or rules about gifts. See each choice and the three pairs in the record.</p>
+<p><b>Succession.</b> The four crowns now pass to the farthest or nearest giver. Colour stays with the seat. The number is the name occupying it. A crown without gifts keeps its occupant. The jump buttons find the first repeated set of rulers and the return of the exact seating order.</p>
+<p>The three blanks, 106–108, can take any seat. They make no sound. Positions are shared through the link button. The room keeps no visitor history on a server.</p>
+<div class="links"><a href="/108-names/">Hymn</a><a href="/md/108-v.md">Method</a><a href="/atlas/#coast-108-v">Atlas</a><a href="/108-geometry/iv/">IV</a></div>
+</dialog>
+<dialog id="book"><button class="close" aria-label="Close">×</button>
+<small>RECORD &nbsp; / &nbsp; V</small><h2 id="heading">Six hands</h2>
+<div id="report"></div></dialog>
+<noscript>JavaScript is needed to play this experiment.</noscript>
+<!-- city:doors --><nav class="city-doors" lang="en" aria-label="Doors"><span>Doors</span><a href="/atlas/#coast-108-v">City map</a></nav><!-- /city:doors -->
+</body></html>

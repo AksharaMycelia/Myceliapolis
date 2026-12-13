@@ -2663,6 +2663,48 @@
           "url": "/108-names/",
           "relation": "side",
           "markdown": "/md/108-names.md"
+        },
+        {
+          "to": "coast/108-v",
+          "url": "/108-geometry/v/",
+          "relation": "side",
+          "markdown": "/md/108-v.md"
+        }
+      ]
+    },
+    {
+      "id": "coast/108-v",
+      "stratum": "coast",
+      "url": "/108-geometry/v/",
+      "title": "108 Names V · The Regent",
+      "markdown": "/md/108-v.md",
+      "languages": [
+        "sa",
+        "en"
+      ],
+      "exits": [
+        {
+          "type": "return",
+          "to": "/108-geometry/iv/"
+        },
+        {
+          "type": "walk",
+          "to": "/108-names/"
+        }
+      ],
+      "group": "coast",
+      "doors": [
+        {
+          "to": "coast/108-iv",
+          "url": "/108-geometry/iv/",
+          "relation": "return",
+          "markdown": "/md/108-iv.md"
+        },
+        {
+          "to": "coast/108-names",
+          "url": "/108-names/",
+          "relation": "side",
+          "markdown": "/md/108-names.md"
         }
       ]
     }
