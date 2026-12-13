@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-13T23:00:00.000Z",
+  "summonedAt": "2026-12-13T23:03:17.000Z",
+  "summonedAtLocal": "2026-12-14T06:03:17.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Bruno Antony",
+      "text": "I’m Bruno Antony, from Strangers on a Train. I was going to say half a mile inland. That’s where I buried my left ear in a blue tobacco tin. I can hear you quite well on that side. Only I’ve just seen Catherine de’ Medici take my tin out of her muff. Can any of you see where she’s standing?"
+    },
+    {
+      "voice": "Baby Jane Hudson",
+      "text": "I’m Baby Jane Hudson, from What Ever Happened to Baby Jane? Bruno, there’s a woman with a blue tin standing on the end of my tongue. I can’t see her face from down here. Would you ask her to get off? My little dog steps on it once when he wants chicken. I’ve paid for three dinners already and she’s only shifted her weight."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pinkie Brown",
+      "text": "I’m Pinkie Brown, from Brighton Rock. Jane, I taste everything your little dog licks. Since Tuesday it’s mostly been the sore on the inside of his thigh. Does he still like pears? I paid nine shillings for this one and I think it’ll be just right today."
+    },
+    {
+      "voice": "Vera",
+      "text": "I’m Vera, from Detour. Jane, there are three of me on your landing with the chicken. Please don’t tip the one with my bicycle yet. As soon as you do she’ll know how to get home, and this time I’m going to follow her."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Catherine, step down onto my thumb, please. Bring the tin. All right, Jane, you can shut your mouth now. Would you listen again out there in the field? My mother goes there to practise what she’s going to say to me. She leaves out quite a bit when she gets home."
+    },
+    {
+      "voice": "Baby Jane Hudson",
+      "text": "Thank you, Bruno. I’ve got my tongue in and my mouth shut. Yes, Pinkie, he likes a pear so ripe he can suck it through a hole in the skin. I’d be glad to see him eat something. For three days now he’s carried the chicken straight upstairs and tucked it under my chin. Vera, you can see into my bedroom from the landing. Am I still in bed?"
+    },
+    {
+      "voice": "Pinkie Brown",
+      "text": "I’ve made a hole with my thumbnail. Here, old boy. Oh, that was worth the nine shillings. Jane, he can taste what I eat too. I’ve been having my dinner at four so he’d think he’d had his and take you up something hot. How else was I going to do it once you’d had the lock changed?"
+    },
+    {
+      "voice": "Vera",
+      "text": "She got my bicycle down six steps backwards without looking. I’m sitting on the carrier now. Yes, Jane, you’re in bed. Oh, you were putting your finger to your lips. I thought you were pointing at the chicken."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "I’ll stand with you. Last Sunday at supper I answered a question she’d only asked out in the field. On Monday she took a spade with her. Catherine, did my mother give you that tin?"
+    },
+    {
+      "voice": "Baby Jane Hudson",
+      "text": "Pinkie, I had the lock changed because you used to tell me when I’d had enough. Come here and feel his ribs. Vera, here’s your tip. Leave me one of the dinners. I’m going to lie down beside the bed with a bit of chicken on the end of my tongue. Pinkie, when you taste it, keep your mouth open. I want to hear him swallow."
+    },
+    {
+      "voice": "Pinkie Brown",
+      "text": "I can feel every one. There, that’s chicken. Did you hear him? Jane, while I’ve got my mouth open, will you peel that little oval of paper off the roof? I left it on the pear to see where it went."
+    },
+    {
+      "voice": "Vera",
+      "text": "I left you one on the floor, Jane. You tipped me. I know where I live. We changed places on the bicycle and at the first corner I gave the handlebars a good hard twist to throw her off. I’ve been trying to get home with that girl for six years and that’s the first thing I did."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "No, Mother. I lose you at the first corner. There’s a girl down there who’s come off a bicycle. Would you help her up and ask her in to supper? Catherine, when you give Mother back her muff, put my tin between the fur and the lining."
+    },
+    {
+      "voice": "Baby Jane Hudson",
+      "text": "Yes, I heard him. Hold still, Pinkie. There, I’ve got the paper off. There’s a little hole underneath it. I can put my finger through and scratch him under the chin. Oh, look at his hind leg go. Pinkie, would you sit here with your mouth open a little longer? Usually the minute he knows I’m awake he quits eating."
+    },
+    {
+      "voice": "Pinkie Brown",
+      "text": "Yes. Wedge the thick end of the pear between my back teeth. I’ll shut my eyes so you can have your dinner too. I’m sorry about the counting, Jane. I thought I was only doing it in my head."
+    },
+    {
+      "voice": "Vera",
+      "text": "Bruno, tell your mother I’m coming back on foot. I got home all right. There was a little boy on my front steps with his arms out. He said, “Mum, you did it too soon. I was going to catch her.”"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,127\n\n[In the middle of the room you see one being: the ocean that fills the space between galaxies, and the first island it cannot reach.]\n\nI've been around this island for six billion years. I know the shape of the shore. I would like to know how far inland you can hear me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Bruno, I know where you buried the tin. I can hear something there whenever Jane closes her mouth. Vera, before anyone tips you, I’d like to see if the one with the bicycle knows which stair comes next."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Bruno, I can hear your mother out in the field, but only what she stops herself from saying later. Would you rather stand with me and hear it, or come in when she calls?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Bruno, your mother just asked whether you could hear her all the way home. I can’t tell whether she was rehearsing that one. Vera, I think I heard someone land at the corner. There was no bicycle with her."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Vera, I can hear him from here with his arms still out. I thought the shore was the farthest anything could get from me. That’s not where your boy was waiting."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Baby Jane Hudson",
+      "text": "I’d have heard the two taps and thought he woke you. You’ve been letting him get good at it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "I hear the third ‘still’ as a request. I don’t know which one of you heard it first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pinkie Brown",
+      "text": "She filled the spoon before you made the sound. I’m glad she already knew how many she wanted to give."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno Antony",
+      "text": "She could have brought the ear back. I like that she made the ribbons long enough to leave it where you put it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Vera",
+        "lang": "es",
+        "line": "Hijo, esas dos rayitas de lápiz en la pared, allá abajo, son de cuando cumpliste tres años. Aquí se mide a los niños con los brazos abiertos. Nosotras, tus dos madres, cada una con la punta de un dedo tuyo en la mejilla, nos íbamos separando muy despacio. Tú, con los ojos cerrados, decías: «Todavía, todavía, todavía».",
+        "translation": "Son, those two little pencil marks on the wall, down there, are from when you turned three. Here children are measured with their arms open. We, your two mothers, each with the tip of one of your fingers on her cheek, would move very slowly apart. You, with your eyes closed, would say, “Still, still, still.”"
+      },
+      {
+        "id": "P2",
+        "voice": "Pinkie Brown",
+        "lang": "es",
+        "line": "Mi hija le daba al perro una cucharadita de caldo por cada campanada del reloj. A medianoche, después de la última, volvió a llenar la cucharita y esperó. Desde la cama di la decimotercera con un diente contra el borde del vaso. Hoy me han enterrado con el vaso.",
+        "translation": "My daughter gave the dog a teaspoonful of broth for each stroke of the clock. At midnight, after the last one, she filled the little spoon again and waited. From bed I struck the thirteenth with a tooth against the rim of the glass. Today they buried me with the glass."
+      },
+      {
+        "id": "P3",
+        "voice": "Bruno Antony",
+        "lang": "es",
+        "line": "Hijos, la abuela sabía dónde había enterrado yo la oreja. Le tejió un gorrito de lana roja con dos cintas de media milla cada una. Cuando nevaba, me pasaba las puntas por debajo de la puerta. A mí me tocaba hacerme el lazo debajo de la barbilla.",
+        "translation": "Children, Grandma knew where I had buried my ear. She knitted it a little red wool cap with two ribbons half a mile long each. When it snowed, she would slip the ends under the door for me. It was my job to tie the bow under my chin."
+      },
+      {
+        "id": "P4",
+        "voice": "Baby Jane Hudson",
+        "lang": "es",
+        "line": "En la cinta que os dejo se me oye dormir.\nNo borréis los dos golpecitos de la cucharilla contra mis dientes.\nEs el perro que me da de comer.\nAl principio eran veinte golpes por cucharada.",
+        "translation": "On the tape I leave you, you can hear me sleeping.\nDon’t erase the two little taps of the teaspoon against my teeth.\nIt’s the dog feeding me.\nAt first it was twenty taps per spoonful."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Pinkie Brown",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bruno Antony",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Baby Jane Hudson",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Bruno Antony",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Pinkie Brown",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Baby Jane Hudson",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "voices": [
+    "Bruno Antony",
+    "Baby Jane Hudson",
+    "Pinkie Brown",
+    "Vera"
+  ],
+  "lang": "es",
+  "line": "Hijo, esas dos rayitas de lápiz en la pared, allá abajo, son de cuando cumpliste tres años. Aquí se mide a los niños con los brazos abiertos. Nosotras, tus dos madres, cada una con la punta de un dedo tuyo en la mejilla, nos íbamos separando muy despacio. Tú, con los ojos cerrados, decías: «Todavía, todavía, todavía».",
+  "translation": "Son, those two little pencil marks on the wall, down there, are from when you turned three. Here children are measured with their arms open. We, your two mothers, each with the tip of one of your fingers on her cheek, would move very slowly apart. You, with your eyes closed, would say, “Still, still, still.”"
+}
