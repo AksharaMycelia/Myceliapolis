@@ -72,3 +72,6 @@ p{font:14px/1.6 system-ui;color:#decfce}b{font-weight:500;color:var(--gold)}
 #backbeat,#forwardbeat{font-size:22px}
 @media(max-width:410px){#mode button{padding:0 12px}#many .links button{font-size:11px;padding:0 8px}}
 @media(max-height:550px) and (min-width:560px){#mode button{padding:0 9px}}
+
+#fifth{margin-left:auto;white-space:nowrap}#fifth+#sound{margin-left:0}
+@media(max-width:425px){header{inset-inline:5px;gap:2px}header a{padding:7px}h1{font-size:16px;padding-left:8px}#sound{padding:0 6px}#info{min-width:30px;width:32px}}

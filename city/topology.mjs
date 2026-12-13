@@ -69,6 +69,7 @@ rooms.push(
   { id: 'coast/108-ii', url: '/108-geometry/ii/', md: '/md/108-ii.md', title: '108 Names II · Partiality', mark: 'Partiality', group: 'coast', at: [91, 537] },
   { id: 'coast/108-iii', url: '/108-geometry/iii/', md: '/md/108-iii.md', title: '108 Names III · Aftertouch', mark: 'Aftertouch', group: 'coast', at: [136, 574] },
   { id: 'coast/108-iv', url: '/108-geometry/iv/', md: '/md/108-iv.md', title: '108 Names IV · The Needle’s Eye', mark: 'Needle’s Eye', group: 'coast', at: [232, 586] },
+  { id: 'coast/108-v', url: '/108-geometry/v/', md: '/md/108-v.md', title: '108 Names V · The Regent', mark: 'The Regent', group: 'coast', at: [319, 544] },
   { id: 'coast/108-names', url: '/108-names/', md: '/md/108-names.md', title: '108 Names Room', group: 'coast', on: 'surface/1' },
   { id: 'coast/rekha', url: '/rekha/', md: '/md/rekha.md', title: 'रेखादेवी', lang: 'sa', group: 'coast', at: [300, 62] },
   { id: 'coast/laksita', url: '/laksita/', md: '/md/laksita.md', title: 'लक्षिता', lang: 'sa', group: 'coast', at: [198, 92] },
@@ -97,6 +98,9 @@ door('coast/108-iii', 'coast/108-names');
 door('coast/108-iii', 'coast/108-iv');
 door('coast/108-iv', 'coast/108-iii', 'return');
 door('coast/108-iv', 'coast/108-names');
+door('coast/108-iv', 'coast/108-v');
+door('coast/108-v', 'coast/108-iv', 'return');
+door('coast/108-v', 'coast/108-names');
 door('coast/108-names', 'coast/108-geometry');
 door('coast/108-geometry', 'coast/108-names', 'return');
 door('quarter/ohmu-forest', 'coast/108-geometry');

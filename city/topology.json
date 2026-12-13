@@ -661,6 +661,18 @@
       ]
     },
     {
+      "id": "coast/108-v",
+      "url": "/108-geometry/v/",
+      "md": "/md/108-v.md",
+      "title": "108 Names V · The Regent",
+      "mark": "The Regent",
+      "group": "coast",
+      "at": [
+        319,
+        544
+      ]
+    },
+    {
       "id": "coast/108-names",
       "url": "/108-names/",
       "md": "/md/108-names.md",
@@ -1049,6 +1061,21 @@
     },
     {
       "from": "coast/108-iv",
+      "to": "coast/108-names",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-iv",
+      "to": "coast/108-v",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-v",
+      "to": "coast/108-iv",
+      "relation": "return"
+    },
+    {
+      "from": "coast/108-v",
       "to": "coast/108-names",
       "relation": "side"
     },
