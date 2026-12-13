@@ -110,3 +110,9 @@ meter::-webkit-meter-optimum-value{background:var(--fill)}
 meter::-moz-meter-bar{background:var(--fill)}
 #status{overflow-wrap:anywhere}
 @media(max-width:500px){.stacked #gap small{font-size:8px}#gap strong{font-size:21px}.tag small{font-size:10px}#gap span{font-size:11px}}
+#gap span{display:flex;align-items:center;gap:4px}
+#gap svg{width:11px;height:11px}
+#gap{background:radial-gradient(ellipse,#040d17c9,transparent 74%)}
+#gap:hover{background-color:#0c1925de}
+@media(min-width:761px){#gap{padding:18px}}
+@media(max-width:620px) and (orientation:landscape){h1{display:none}#mode{left:44%}#mode svg{display:none}}
