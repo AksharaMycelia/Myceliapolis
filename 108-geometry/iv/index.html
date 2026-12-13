@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IV · The Needle’s Eye — 108 Names</title>
+<meta name="description" content="A three-dimensional hanging instrument made from the 108 Names. Each new stitch costs one old thread. Each cut decides who can see.">
+<link rel="icon" href="/favicon.svg">
+<link rel="canonical" href="https://myceliapolis.com/108-geometry/iv/">
+<link rel="stylesheet" href="/css/indic-1.css">
+<link rel="stylesheet" href="eye.css">
+<script type="module" src="eye.js"></script>
+<!-- city:head --><link rel="stylesheet" href="/css/city-doors-1.css"><!-- /city:head -->
+</head><body>
+<header><a href="/108-geometry/iii/" aria-label="Back to Aftertouch">← III</a><h1>IV &nbsp; <i>The Needle’s Eye</i></h1>
+<button id="sound" aria-label="Enable sound" title="Enable sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Z"/><path id="mute" d="m16 10 5 5m-5 0 5-5"/><path id="sing" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>
+<button id="info" aria-label="About this instrument">i</button></header>
+<nav id="mode" aria-label="Views"><button id="body" aria-pressed="true">Body</button><button id="eye" aria-pressed="false">Eye</button><button id="tilt">Tilt <span>↗</span></button><button id="deep">432 <span>↗</span></button></nav>
+<main id="scene"><canvas id="instrument" aria-label="Rotatable three-dimensional instrument. Tap to pluck a knot."></canvas><canvas id="vision" width="720" height="720" aria-label="Choose a light from the inherited view" hidden></canvas></main>
+<section id="desk">
+<div id="hint" aria-live="polite"></div>
+<div class="bar" id="gauge">
+<button id="pull">Pull ↑</button><input id="draw" aria-label="Amount pulled through the eyelet" type="range" min="0" max="100" value="0"><button id="widen" title="Change the size of the eyelet">Eyelet 4</button>
+</div>
+<div class="bar" id="hands" hidden><button id="mark">Show choice</button><button id="undo">Undo</button><button id="original">Original</button></div>
+<div id="counter"><button id="log" title="Read the turn record"></button><output id="counts"></output></div>
+<div class="bar" id="timebar">
+<button id="play" aria-label="Play turns"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8Z"/></svg></button>
+<button id="prev" aria-label="Previous turn">‹</button>
+<input type="range" id="time" aria-label="Turn" min="0" max="12" value="6">
+<button id="next" aria-label="Next turn">›</button>
+<button id="home" aria-label="Centre the body"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></button>
+<button id="share" aria-label="Copy a link to this state"><svg viewBox="0 0 24 24"><path d="M10 14l4-4m-4-2 3-3a4 4 0 0 1 6 6l-3 3m-2 2-3 3a4 4 0 0 1-6-6l3-3"/></svg></button>
+</div>
+</section>
+<dialog id="about"><button class="close" aria-label="Close">×</button><small>108 NAMES &nbsp; / &nbsp; IV</small>
+<h2>The Needle’s Eye</h2>
+<p>Three agents argued about who should see after a thread breaks. Three others played. Each player saw only the lights in <b>Eye</b> and picked one. The twelve original choices are recorded here.</p>
+<p>105 names and three blanks share 107 threads. Each favour takes one thread from elsewhere to make a new stitch. A triangle binds its names into a single light. Joined triangles can grow into a larger knot. The two ends of the stolen thread spring back. Whoever moves farther gives their part of the body to the next eye.</p>
+<p><b>Body</b> lets you see what the players couldn’t. Drag to rotate. Pinch or scroll to zoom. Turn on sound and touch a bead to pluck its whole knot. Every name has weight. The last three carry no tone.</p>
+<p><b>Pull</b> draws everything still attached to the first choice through the brass eyelet. Try turn five, then six. The eyelet’s number sets the largest knot that fits. Tap it to change the opening.</p>
+<p><b>Eye</b> shows what the next player sees. Tap a light to take their turn. Later hands replay their original screen positions in the changed view. The link carries your version. <b>Tilt</b> tests a separate rule. <b>432</b> follows it further and gives one hand a different view.</p>
+<div class="links"><a href="/108-names/">Hymn</a><a href="/md/108-iv.md">Method</a><a href="/atlas/#coast-108-iv">Atlas</a><button id="reset">Reset</button></div></dialog>
+<dialog id="book"><button class="close" aria-label="Close">×</button>
+<small>THE TWELVE HANDS</small><h2 id="logtitle">Turn record</h2><p id="logdetail"></p><div id="ledger"></div></dialog>
+<dialog id="test"><button class="close" aria-label="Close">×</button>
+<small>A SEPARATE EXPERIMENT</small><h2>One degree</h2>
+<p>Two players said they favoured the highest light. Here a rule always takes the highest. Each of twelve views gets the same tilt. Try 3° and 4°.</p>
+<div id="results"><div><strong>3°</strong><canvas id="left" width="720" height="720"></canvas><output id="base"></output></div>
+<div><strong id="angle"></strong><canvas id="right" width="720" height="720"></canvas><output id="result"></output></div></div>
+<div class="bar"><button id="less" aria-label="One degree less">−</button><input type="range" id="slant" min="0" max="90" value="4" aria-label="Tilt in degrees"><button id="more" aria-label="One degree more">+</button></div>
+<p id="difference"></p><div class="links"><button id="inspect">See this body →</button><button id="real">Original hands</button></div>
+</dialog>
+<dialog id="many"><button class="close" aria-label="Close">×</button>
+<small>432 TURNS &nbsp; / &nbsp; 3°</small><h2>One extra look</h2>
+<p>The rule takes the highest light. After 216 turns, let the right side see every knot for a single choice. Then the usual rule returns. Both sides keep the same tilt.</p>
+<div id="twin"><div><strong>Inherited</strong><canvas id="kept" width="720" height="720"></canvas><output id="old"></output></div>
+<div><strong>Opened once</strong><canvas id="wide" width="720" height="720"></canvas><output id="new"></output></div></div>
+<div class="bar"><button id="backbeat" aria-label="One turn back">‹</button><input type="range" id="longtime" min="0" max="432" value="0" aria-label="Long experiment turn"><button id="forwardbeat" aria-label="One turn forward">›</button></div>
+<output id="reading" aria-live="polite"></output>
+<p id="consequence"></p>
+<div class="links"><button id="intervene">Open for one turn</button><button id="compareBody">See both bodies</button></div>
+</dialog>
+<noscript>JavaScript is needed to play this instrument.</noscript>
+<!-- city:doors --><nav class="city-doors" lang="en" aria-label="Doors"><span>Doors</span><a href="/atlas/#coast-108-iv">City map</a></nav><!-- /city:doors -->
+</body></html>
