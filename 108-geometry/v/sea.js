@@ -74,8 +74,8 @@ function partition(p,royals){
  const dest=p.map(x=>who(x,q));
  return {p,q,royals,publicIds,dest}
 }
-function coronation(body,far){
- const p=sources[body].p,seq=[],rosters=new Map(),orders=new Map(),seen=new Set();
+function coronation(body,far,four=body){
+ const p=positions(body,four).p,seq=[],rosters=new Map(),orders=new Map(),seen=new Set();
  let members=seats.slice(),shared;
  for(let k=0;k<1000;k++){
   const f=partition(p,members),key=members.join('/'),setKey=members.slice().sort((a,b)=>a-b).join('/');
@@ -95,6 +95,8 @@ function coronation(body,far){
 }
 const dynasties=[0,1].map(b=>[coronation(b,false),coronation(b,true)]);
 const nameOf=i=>names[i]||'◯';
+// Retain exactly the four original receiver positions and exchange the 104 others.
+const grafts=[0,1].map(b=>[coronation(b,false,1-b),coronation(b,true,1-b)]);
 // A colony of 104 visible lights. The pigment, skirt, and movement depend on
 // the visible site only. No invisible positions enter the veiled drawing.
 const ivory=[255,240,181],ice=[107,225,255];
@@ -317,13 +319,14 @@ let step=0,far=1,play=false,spin=!reduce,cam=eyeAt(0),zoom=1;
 let W,H,px,w,h,topY,leftX,lastLayout,drawn,proj,field,actual,prior=null,transition=0;
 let last=0,t=0,clock=0,dirty=true,paused=false,notice='',noticeId;
 const tabs=['offer','six','heirs'],bound=n=>clamp(n,0,1),letter=n=>n?'B':'A';
-const line=()=>dynasties[side][far],face=()=>mode===1?pose+side*3:0;
+const line=()=>(swap?grafts:dynasties)[side][far],face=()=>mode===1?pose+side*3:0;
 const picks=()=>mode===1?visits[face()]:mode===0&&!uniform?chosen:[];
 const shortName=i=>String(i+1)+' · '+nameOf(i);
 function home(){
  cam=eyeAt(mode===1?pose:0);zoom=1;spin=false;dirty=true
 }
 function route(){
+ if(location.hash==='#exchange'){mode=2;side=0;step=1;return}
  if(location.hash==='#return'){mode=2;side=1;step=52;return}
  if(location.hash==='#hands'){mode=1;return}
  if(location.hash==='#equal'){uniform=reveal=true;return}
@@ -331,7 +334,7 @@ function route(){
   if(!location.hash.startsWith('#s'))return;
   const [m,b,p,a,v,k,f,l,u,E]=JSON.parse(atob(location.hash.slice(2,960)));
   const int=(x,max)=>Number.isInteger(x)&&x>=0&&x<=max;
-  if(!int(m,2)||!int(b,1)||!int(p,2)||![v,k,f,u].every(x=>int(x,1))||!int(l,dynasties[b][f].period[1]))return;
+  if(!int(m,2)||!int(b,1)||!int(p,2)||![v,k,f,u].every(x=>int(x,1))||!int(l,(k?grafts:dynasties)[b][f].period[1]))return;
   if(!Array.isArray(a)||a.length>3||a.some(i=>!pearls.includes(i))||a.length!==new Set(a).size)return;
   if(E!==null&&(!Array.isArray(E)||E.length!==4||E.some(pt=>!Array.isArray(pt)||pt.length!==3||pt.some(x=>!Number.isFinite(x))||len(pt)>5.5)))return;
   mode=m;side=b;pose=p;chosen=a;reveal=!!v;swap=!!k;far=f;step=l;uniform=!!u;custom=E
@@ -382,6 +385,8 @@ function sync(){
  const order=mode===2,hand=mode===1;
  tabs.forEach((x,j)=>press(x,mode===j));
  hide('blind',hand||reveal);hide('court',!reveal);hide('players',!hand);hide('twin',!hand||reveal);hide('succession',!order);
+ hide('normal',order);hide('people',!order);hide('rulers',!order);
+ $('people').textContent='104 · '+letter(side);$('rulers').textContent='4 · '+letter(swap?1-side:side);
  hide('switch',mode!==0);hide('all',mode!==0);hide('reset',mode!==0);hide('far',!order);hide('near',!order);
  for(let i=0;i<4;i++){
   let b=$('seat'+i),id=field.royals[i];
@@ -401,6 +406,7 @@ function sync(){
  $('notes').textContent=reveal?'Results':'How it works';
  if(order){
   const {shared:[k,l],period:[,m]}=line();
+  $('one').disabled=step===m;
   $('step').max=m;$('step').value=step;
   $('count').value=step+' / '+m;$('play').textContent=play?'Ⅱ':'▶';$('play').setAttribute('aria-label',play?'Pause':'Play');
   $('start').textContent='Round '+k;$('roster').textContent='Same four · '+l;
@@ -552,6 +558,15 @@ $('pair').onclick=$('right').onclick=()=>pickPose(pose+1);
 $('left').onclick=()=>pickPose(pose-1);
 $('veil').onclick=()=>{reveal=!reveal;home();change();if(reveal)chime(picks().map(i=>seats[field.dest[i]]))};
 $('step').oninput=e=>{play=false;setRound(Number(e.target.value))};
+$('people').onclick=()=>{
+ play=false;side=1-side;swap=!swap;step=min(step,line().period[1]);change(true);
+ say('104 givers from '+letter(side)+' · four original seats fixed')
+};
+$('rulers').onclick=()=>{
+ play=false;swap=!swap;step=min(step,line().period[1]);change(true);
+ say('Four original rulers from '+letter(swap?1-side:side)+' · 104 fixed')
+};
+$('one').onclick=()=>{play=false;setRound(step+1)};
 $('play').onclick=()=>{
  play=!play;if(play&&step===line().period[1])setRound(0);clock=performance.now()+260;sync()
 };
@@ -608,10 +623,12 @@ function results(){
  if(mode===2){
   $('heading').textContent='Who returns?';
   const {shared,period,seen,seq}=line();
-  para('Body '+letter(side)+' · '+(far?'Farthest':'Nearest')+' giver. Each light gives to the closest ruler. Each ruler then passes its coloured seat to one of those givers. An empty seat keeps its ruler.');
+  para('104 givers from '+letter(side)+', four initial rulers from '+letter(swap?1-side:side)+' · '+(far?'Farthest':'Nearest')+' giver. Each light gives to the closest ruler. Each ruler then passes its coloured seat to one of those givers. An empty seat keeps its ruler.');
   let rounds=[...new Set([0,shared[0],shared[1],period[1]])];
   table([['Round','Coral','Jade','Lilac','Gold'],...rounds.map(k=>[k,...seq[k].royals.map(i=>i+1)])]);
   para(seen+' of 108 names occupy a seat at least once. From round '+shared[0]+', the set of names repeats after '+(shared[1]-shared[0])+' rounds. The seats repeat after '+(period[1]-period[0])+'.');
+  para('Change 104 or 4 to borrow just those starting positions from the other body. Try it on rounds 1 and 2. Under Farthest, swapping the 104 alone preserves every initial gift and the first heirs. The next heirs change.');
+  table([['104 from','4 from','Rounds to repeat seats'],...[dynasties[0],grafts[1],grafts[0],dynasties[1]].map((d,i)=>[i%2?'B':'A',i<2?'A':'B',d[far].period[1]-d[far].period[0]])]);
   para('106, 107 and 108 are the three blanks. The 108 positions stay fixed throughout succession. Only the seats travel.')
  }else{
   let hand=mode===1;
