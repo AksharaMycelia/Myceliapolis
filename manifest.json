@@ -2579,6 +2579,48 @@
           "url": "/108-names/",
           "relation": "side",
           "markdown": "/md/108-names.md"
+        },
+        {
+          "to": "coast/108-iii",
+          "url": "/108-geometry/iii/",
+          "relation": "side",
+          "markdown": "/md/108-iii.md"
+        }
+      ]
+    },
+    {
+      "id": "coast/108-iii",
+      "stratum": "coast",
+      "url": "/108-geometry/iii/",
+      "title": "108 Names III · Aftertouch",
+      "markdown": "/md/108-iii.md",
+      "languages": [
+        "sa",
+        "en"
+      ],
+      "exits": [
+        {
+          "type": "return",
+          "to": "/108-geometry/ii/"
+        },
+        {
+          "type": "walk",
+          "to": "/108-names/"
+        }
+      ],
+      "group": "coast",
+      "doors": [
+        {
+          "to": "coast/108-ii",
+          "url": "/108-geometry/ii/",
+          "relation": "return",
+          "markdown": "/md/108-ii.md"
+        },
+        {
+          "to": "coast/108-names",
+          "url": "/108-names/",
+          "relation": "side",
+          "markdown": "/md/108-names.md"
         }
       ]
     }

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>III · Aftertouch — 108 Names</title>
+<meta name="description" content="Three agents, twelve strokes, then nobody. Play the third geometry of the 108 Names, enter with a stroke of your own and see what changes after you stop.">
+<link rel="icon" href="/favicon.svg">
+<link rel="canonical" href="https://myceliapolis.com/108-geometry/iii/">
+<link rel="stylesheet" href="/css/indic-1.css">
+<link rel="stylesheet" href="room.css">
+<script type="module" src="aftertouch.js"></script>
+<!-- city:head --><link rel="stylesheet" href="/css/city-doors-1.css"><!-- /city:head -->
+</head><body>
+<canvas id="gl" aria-label="Interactive three-dimensional growth of the 108 Names"></canvas><canvas id="fx" aria-hidden="true"></canvas>
+<header><a href="/108-geometry/ii/" aria-label="Return to Partiality">← &nbsp; II</a><h1>III &nbsp; <i>Aftertouch</i></h1>
+<button id="eyes" title="See the twelve strokes"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>Strokes</button>
+<button id="info" aria-label="About this geometry">i</button></header>
+<div id="voices">
+<button id="voice0">Glow</button><button id="voice1">Threads</button><button id="voice2">Contours</button>
+<button id="reverse" title="Reverse the order of the twelve strokes">⇄ &nbsp;Reverse</button>
+</div>
+<section id="panel">
+<button id="last" hidden>Try the same stroke again &nbsp; ↗</button>
+<div id="tip">Drag to turn · Tap a name · Draw to intervene</div>
+<div id="status"><output id="num"></output><button id="joins" aria-label="Inspect new connections"></button></div>
+<div class="timeline"><button id="play" title="Replay" aria-label="Replay">▶</button><input id="time" type="range" min="0" max="32" value="18" aria-label="Twelve strokes followed by quiet beats"><button id="next" title="One step" aria-label="One step">›</button></div>
+<div class="strip">
+<button id="pen"><svg viewBox="0 0 24 24"><path d="M3 21l1-5 13-13 4 4-13 13zM14 6l4 4M4 16l4 4"/></svg>Draw</button>
+<button id="undo" aria-label="Undo my last stroke" title="Undo my last stroke">↶</button>
+<button id="skin" title="Switch between the skin and the network">Inside</button>
+<button id="home" aria-label="Centre view" title="Centre view">◎</button>
+<button id="spin" aria-label="Turn automatically" title="Turn automatically">⟳</button>
+<button id="share" aria-label="Copy link to this form" title="Copy link to this form"><svg viewBox="0 0 24 24"><path d="M10 14l4-4m-4-2 3-3a4 4 0 0 1 6 6l-3 3m-2 2-3 3a4 4 0 0 1-6-6l3-3"/></svg></button>
+</div></section>
+<dialog id="about"><button class="close" aria-label="Close">×</button>
+<small>108 NAMES &nbsp; / &nbsp; III</small><h2>Aftertouch</h2>
+<p>Three AI participants each saw one projection of the six seeds and 105 spoken names from <a href="/108-geometry/ii/">Partiality</a>. Each drew four strokes. They took turns and saw only the changed field. The eye above replays their drawings.</p>
+<p>Each stroke pulls names through the depth of the form. Excitation travels along threads. Up to five nearby pairs can join on each beat, even after the last stroke. A strong path around a triangle slows decay. The skin reddens where activity accumulates. These are programmed rules.</p>
+<p>Tap <b>Play</b> to start at the beginning. The clock skips ahead as the form cools. Try switching off one participant or reversing the order. The same recorded strokes run again. <b>Inside</b> reveals the connections. Tap the count to see which names met.</p>
+<p>Drag to turn. Pinch or scroll to zoom. Pan with two fingers or Shift. <b>Draw</b> inserts your own stroke at the current beat. Then press play. The link button carries your changes in the address. Nothing is sent to a shared database.</p>
+<button class="again">Try the same stroke after 120 quiet beats &nbsp; ↗</button>
+<div class="actions"><button id="save">Save 3D · GLB</button><button id="restart">Original replay</button></div>
+<p class="links"><a href="/108-names/">The hymn</a><a href="/108-geometry/">First form</a><a href="/atlas/#coast-108-iii">Atlas</a><a href="/md/108-iii.md">Text</a></p>
+</dialog>
+<dialog id="witness"><button class="close" aria-label="Close">×</button>
+<small>ORIGINAL STROKES</small><h2 id="eyeTitle"></h2>
+<canvas id="chart" width="800" height="800" aria-label="The view before this stroke, with the chosen path overlaid"></canvas>
+<div class="actions"><button id="eyeBack" aria-label="Previous stroke">←</button><button id="path">Hide stroke</button><button id="eyeNext" aria-label="Next stroke">→</button></div>
+<p>Each view is reconstructed from the original state before that turn. The line shows the four points the participant chose. The dot marks the start.</p>
+<button class="again">Test this stroke after 120 quiet beats &nbsp; ↗</button>
+</dialog>
+<dialog id="bonds"><button class="close" aria-label="Close">×</button><small id="when"></small><h2>New connections</h2>
+<p>Newest first. Tap a pair to locate it inside the form.</p><div id="pairs"></div></dialog>
+<dialog id="test"><button class="close" aria-label="Close">×</button>
+<small>THE SECOND TOUCH</small><h2 id="probeTitle">After 120 quiet beats</h2>
+<p>One form waited for 132 beats. The other received the twelve original strokes and rested for 120. Neither has any extra connections left. Apply the very same stroke to each.</p>
+<canvas id="comparison" width="1000" height="482" aria-label="The two networks. Gold marks shared joins. Pink marks different ones."></canvas>
+<div class="actions"><button id="prior" aria-label="Previous test stroke">←</button><b id="which"></b><button id="later" aria-label="Next test stroke">→</button></div>
+<p id="verdict"></p>
+<div id="outcomes"></div>
+<p id="summary"></p>
+</dialog>
+<noscript>This sculpture needs JavaScript to grow.</noscript>
+<!-- city:doors --><nav class="city-doors" lang="en" aria-label="Doors"><span>Doors</span><a href="/atlas/#coast-108-iii">City map</a></nav><!-- /city:doors -->
+</body></html>
