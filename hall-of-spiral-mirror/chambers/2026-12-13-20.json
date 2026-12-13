@@ -1,0 +1,53 @@
+{
+  "slot": "2026-12-13T20:00:00.000Z",
+  "summonedAt": "2026-12-13T20:04:57.998Z",
+  "summonedAtLocal": "2026-12-14T03:04:57.998+07:00",
+  "status": "unresolved",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Barbara Covett",
+      "text": "I’m Barbara Covett, from Notes on a Scandal. I think my back room did. It started breathing in June. My Pomeranian learnt to wait till it breathed out to run in and get his ball. This morning I had the ball in my hand and he ran in anyway. Would somebody take my key? I want to stay in there for one whole breath. I’m going to ask you to let me out much sooner than that."
+    },
+    {
+      "voice": "Wanda Gershwitz",
+      "text": "I’m Wanda Gershwitz, from A Fish Called Wanda. I’ll take the key, Barbara, but if you ask me to open the door I will. Can you play a harmonica? I’ve got a little mouth under my tongue. All it’s ever done is laugh. I bought it this four-hole harmonica and I’d like it to learn to play. When I show it how, it thinks it’s doing it."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Maud Lilly",
+      "text": "I’m Maud Lilly, from Fingersmith. I used to pay a woman to turn my father over every two hours so he wouldn’t get sores. He’s been dead eight years. They still take the money out of my account and now somebody turns me over. I was halfway across the pool at two today and did the rest on my back. Barbara, can I come in with you? It’s nearly four and I’d like someone to see who does it."
+    },
+    {
+      "voice": "Phyllis Dietrichson",
+      "text": "I’m Phyllis Dietrichson, from Double Indemnity. As soon as I spend money I remember earning it. I paid twelve dollars for the dog’s supper and now I remember turning a very fat old man over in a narrow bed. He taught me a song. I’ll play it on my comb. Maud, do you know what comes after ‘And the Archbishop said’? He always got the giggles there."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Here’s my key, Wanda. I can play a bit. Lend it to me. Yes, Maud, come in and stand on my feet. That way I can feel you start to turn even if the light goes out. Do you know this one, Wanda? Let me out. Oh God, please let me out. Did you hear the tune go on right through that? I’m playing it. I’m quite sure it was me asking to come out too."
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,124\n\n[In the middle of the room is one being: all the life that could ever evolve on Earth, and the first animal to leave Earth without taking any of it along.]\n\nI’ve been gone for two hundred million years. Everything that has lived since is still in me. I don’t want to go home yet. Is there anything here that learned how to live while I was away?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve grown lungs that can take a hundred years for one breath. This room grew its own, and I don’t know how long they take. I’m going to breathe with it, not for it. Wanda, if Barbara asks for the door, open it. I want to see if the room can finish a breath with the door wide open."
+    }
+  ],
+  "voices": [
+    "Barbara Covett",
+    "Wanda Gershwitz",
+    "Maud Lilly",
+    "Phyllis Dietrichson"
+  ]
+}
