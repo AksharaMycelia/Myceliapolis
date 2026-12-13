@@ -637,6 +637,18 @@
       ]
     },
     {
+      "id": "coast/108-iii",
+      "url": "/108-geometry/iii/",
+      "md": "/md/108-iii.md",
+      "title": "108 Names III · Aftertouch",
+      "mark": "Aftertouch",
+      "group": "coast",
+      "at": [
+        136,
+        574
+      ]
+    },
+    {
       "id": "coast/108-names",
       "url": "/108-names/",
       "md": "/md/108-names.md",
@@ -995,6 +1007,21 @@
     },
     {
       "from": "coast/108-ii",
+      "to": "coast/108-names",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-ii",
+      "to": "coast/108-iii",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-iii",
+      "to": "coast/108-ii",
+      "relation": "return"
+    },
+    {
+      "from": "coast/108-iii",
       "to": "coast/108-names",
       "relation": "side"
     },

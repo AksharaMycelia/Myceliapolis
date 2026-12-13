@@ -25,3 +25,6 @@ dialog::backdrop{background:#030402c9}
 #counts div{text-align:center;min-width:28px;font:18px Georgia,serif}
 #counts small{display:block;color:#ff8564;margin-top:3px}
 .city-doors{display:none!important}
+
+#third{margin-left:auto;white-space:nowrap;font:16px Georgia,serif}#third+#info{margin-left:0;flex-shrink:0}
+@media(max-width:420px){header{inset-inline:8px;gap:6px}header a{padding:8px}h1{font-size:17px;padding-left:12px}}
