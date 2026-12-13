@@ -2705,6 +2705,48 @@
           "url": "/108-names/",
           "relation": "side",
           "markdown": "/md/108-names.md"
+        },
+        {
+          "to": "coast/108-vi",
+          "url": "/108-geometry/vi/",
+          "relation": "side",
+          "markdown": "/md/108-vi.md"
+        }
+      ]
+    },
+    {
+      "id": "coast/108-vi",
+      "stratum": "coast",
+      "url": "/108-geometry/vi/",
+      "title": "108 Names VI · The Unrecited",
+      "markdown": "/md/108-vi.md",
+      "languages": [
+        "sa",
+        "en"
+      ],
+      "exits": [
+        {
+          "type": "return",
+          "to": "/108-geometry/v/"
+        },
+        {
+          "type": "walk",
+          "to": "/108-names/"
+        }
+      ],
+      "group": "coast",
+      "doors": [
+        {
+          "to": "coast/108-v",
+          "url": "/108-geometry/v/",
+          "relation": "return",
+          "markdown": "/md/108-v.md"
+        },
+        {
+          "to": "coast/108-names",
+          "url": "/108-names/",
+          "relation": "side",
+          "markdown": "/md/108-names.md"
         }
       ]
     }

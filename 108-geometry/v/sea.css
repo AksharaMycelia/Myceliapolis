@@ -77,3 +77,6 @@ b,a,dialog a{color:var(--mint);font-weight:500}
 #people,#rulers{border:1px solid #9ce9e54a;background:#0b283b99;color:#bcedea;font-size:13px}
 #one{font:24px Georgia,serif}
 @media(max-width:355px){#controls button{font-size:12px}}
+
+#sixth{margin-left:auto;white-space:nowrap}#sixth+#sound{margin-left:0}
+@media(max-width:425px){header{inset-inline:5px;gap:2px}header a{padding:6px}h1{font-size:16px;padding-left:7px}header button{padding:0 5px;min-width:31px}}

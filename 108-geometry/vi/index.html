@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VI · The Unrecited — 108 Names</title>
+<meta name="description" content="One field grew up with discarded names. The other received the finished hymn. Play both in three dimensions and see what a name can leave behind.">
+<link rel="canonical" href="https://myceliapolis.com/108-geometry/vi/">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/indic-1.css"><link rel="stylesheet" href="room.css">
+<script defer src="field.js"></script><script defer src="bloom.js"></script><script defer src="play.js"></script>
+<!-- city:head --><link rel="stylesheet" href="/css/city-doors-1.css"><!-- /city:head -->
+</head><body>
+<header>
+<div><a href="/108-geometry/v/" aria-label="Back to The Regent">← V</a><span class="brand">108 Names &nbsp; / &nbsp; VI</span></div>
+<h1>The Unrecited</h1>
+<div><button id="sound" title="Sound" aria-label="Sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Z"/><path class="off" d="m16 10 5 5m-5 0 5-5"/><path class="on" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>
+<button id="share" aria-label="Copy link to this experiment" title="Copy link"><svg viewBox="0 0 24 24"><path d="M10 14l4-4m-4-2 3-3a4 4 0 0 1 6 6l-3 3m-2 2-3 3a4 4 0 0 1-6-6l3-3"/></svg></button>
+<button id="info" aria-label="About this room" title="About"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5m0-3v-.3"/></svg></button></div>
+</header>
+<div id="mode">
+<button id="story"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-7L3 8m0-5v5h5"/><path d="M12 7v5l3 2"/></svg>Childhood</button>
+<div class="switch"><button id="form" aria-pressed="true">Shape</button><button id="sense" aria-pressed="false">Sensitivity</button></div>
+<button id="join" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="8" cy="12" r="7"/><circle cx="16" cy="12" r="7"/></svg><span>Overlap</span></button>
+</div>
+<main id="stage">
+<canvas id="pool" aria-label="Two folded, living surfaces. Drag to rotate, pinch or scroll to zoom, tap either to disturb both. The controls below also reach all 108 names."></canvas>
+<div id="one" class="tag"><span>A</span><div><b id="titleA">Grown</b><small id="outA"></small></div></div>
+<div id="two" class="tag"><span>B</span><div><b id="titleB">Given</b><small id="outB"></small></div></div>
+<button id="gap" aria-label="Compare all 108 possible next responses"><small id="metric">Shape gap</small><strong id="distance"></strong><span>Probe all ↗</span></button>
+<button id="home" title="Centre the view" aria-label="Centre the view" hidden><svg viewBox="0 0 24 24"><path d="M3 9V4h5M16 4h5v5m0 6v5h-5M8 20H3v-5"/><circle cx="12" cy="12" r="3"/></svg></button>
+</main>
+<section id="desk">
+<div id="status" role="status"></div>
+<div id="live">
+<div id="choose">
+<button id="prev" class="arrow" aria-label="Previous name">‹</button>
+<button id="name" aria-label="Choose a name"><span id="sanskrit"></span><span id="english"></span></button>
+<button id="next" class="arrow" aria-label="Next name">›</button>
+</div>
+<div class="row actions">
+<button id="foreign">Stranger</button><button class="bright" id="send"><svg viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>Invoke</button>
+<button id="repeat">×108</button>
+</div>
+</div>
+<div id="past" hidden>
+<div class="row"><button id="run" aria-label="Play or pause childhood">▶</button><input id="time" type="range" min="0" max="12" value="0" aria-label="Childhood verse"><output id="verse"></output></div>
+<div class="row"><select id="historyKind" aria-label="Preparation of the first field"><option value="grown">With drafts</option><option value="clean">Without drafts</option><option value="drafts">Isolate drafts</option><option value="twins">Both given</option></select><button id="enter" class="bright">Play both →</button></div>
+</div>
+<footer><button id="demo"><svg viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></svg>The last blank</button><span id="turns"></span><button id="undo">Undo</button><button id="reset">Reset</button></footer>
+</section>
+<dialog id="about"><button class="close" aria-label="Close">×</button>
+<small>108 Names &nbsp; / &nbsp; VI</small><h2>The Unrecited</h2>
+<p>One field grew up with a hymn. The other received it whole. How long can they remember the difference?</p>
+<p><b>Childhood.</b> A receives twelve verses in turn. Each arrives with a temporary Sanskrit fragment that leaves before the next verse. Six stems return with altered endings. I invented these drafts for this experiment. B waits, then receives the finished hymn all at once. Both end with the same 105 spoken names and three unfilled places.</p>
+<p>Try <b>Without drafts</b> to grow A with the verses alone. <b>Both given</b> starts two identical fields. <b>Isolate drafts</b> grows both verse by verse, adding drafts only to A. Changing the preparation replays your existing gestures. You can change it back.</p>
+<p><b>Play.</b> Drag either body to turn both, scroll or pinch to zoom. Tap a light to invoke its name. Tap between lights to press the nearest part of the surface. Choose a name by number below the fields or invite a <b>Stranger</b> in any script. Repeating a blank touches its place in silence.</p>
+<p><b>Shape</b> shows the current folds. <b>Sensitivity</b> reveals the gain that will amplify or soften the next disturbance. Warm and cool threads trace different parts of each fold. Choose <b>Overlap</b> to compare A in amber and B in blue.</p>
+<p><b>Gap</b> measures the root mean square difference across 108 sites, multiplied by 100. <b>Response</b> compares the result of the last impulse with a copy that spent the same turn in silence, in the same units. A smaller response can follow a large one. All values come from this simulation.</p>
+<p><b>Probe all</b> tests each of the 108 possible next names on fresh copies. The fields stay as they were. Choose any row to bring that name back to the room.</p>
+<p><b>The last blank</b> resets the room, plays 108 silent touches on 108, then leaves 97 ready to invoke. Undo restores each previous gesture. Reset starts a new experiment. A shared link includes any words you typed. Nothing is saved automatically.</p>
+<nav><a href="/md/108-vi.md">Method</a><a href="/108-names/">Hymn</a><a href="/atlas/#coast-108-vi">Atlas</a><a href="/108-geometry/v/">The Regent</a></nav></dialog>
+<dialog id="list"><button class="close" aria-label="Close">×</button><small>Invocation</small><h2>The 108 names</h2>
+<input id="search" type="search" autocomplete="off" placeholder="Number, English or Sanskrit" aria-label="Search names"><div id="items"></div></dialog>
+<dialog id="scan"><button class="close" aria-label="Close">×</button><small>108 possible next touches</small>
+<h2>Probe all</h2><p>Each name gets fresh copies of both fields. Largest difference first. Pick a name to try it.</p>
+<div class="axis"><b>A · response</b><b>B · response</b></div><div id="probes"></div></dialog>
+<dialog id="visitor"><button class="close" aria-label="Close">×</button><small>A foreign disturbance</small><h2>Invite a stranger</h2>
+<form id="word"><label for="text">Give both fields a word or phrase in any script.</label>
+<input id="text" placeholder="Nausicaä" required maxlength="60" autocomplete="off"><p>Only the spelling enters the field. If you share a link, the word travels with it.</p>
+<button class="bright">Invite</button></form></dialog>
+<dialog id="sharebox"><button class="close" aria-label="Close">×</button><h2>This performance</h2><p id="shareNote"></p><input readonly id="url" aria-label="Link"><button id="copy" class="bright">Copy link</button></dialog>
+<noscript>Enable JavaScript to play the two fields.</noscript>
+<!-- city:doors --><nav class="city-doors" lang="en" aria-label="Doors"><span>Doors</span><a href="/atlas/#coast-108-vi">City map</a></nav><!-- /city:doors -->
+</body></html>

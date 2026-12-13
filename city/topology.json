@@ -673,6 +673,19 @@
       ]
     },
     {
+      "id": "coast/108-vi",
+      "url": "/108-geometry/vi/",
+      "md": "/md/108-vi.md",
+      "title": "108 Names VI · The Unrecited",
+      "mark": "Unrecited",
+      "group": "coast",
+      "at": [
+        409,
+        579
+      ],
+      "inspect": "/108-geometry/vi/field.js"
+    },
+    {
       "id": "coast/108-names",
       "url": "/108-names/",
       "md": "/md/108-names.md",
@@ -1076,6 +1089,21 @@
     },
     {
       "from": "coast/108-v",
+      "to": "coast/108-names",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-v",
+      "to": "coast/108-vi",
+      "relation": "side"
+    },
+    {
+      "from": "coast/108-vi",
+      "to": "coast/108-v",
+      "relation": "return"
+    },
+    {
+      "from": "coast/108-vi",
       "to": "coast/108-names",
       "relation": "side"
     },
