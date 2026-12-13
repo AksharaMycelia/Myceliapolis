@@ -73,3 +73,7 @@ b,a,dialog a{color:var(--mint);font-weight:500}
  #message{font-size:14px}#desk button{padding:0 6px;min-width:26px;font-size:12px;min-height:30px}#desk #jumps button{font-size:10px}
  #desk .row{gap:3px}#pair{min-width:70px}
 }
+
+#people,#rulers{border:1px solid #9ce9e54a;background:#0b283b99;color:#bcedea;font-size:13px}
+#one{font:24px Georgia,serif}
+@media(max-width:355px){#controls button{font-size:12px}}
