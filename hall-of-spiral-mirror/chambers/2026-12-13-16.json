@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-13T16:00:00.000Z",
+  "summonedAt": "2026-12-13T16:01:45.326Z",
+  "summonedAtLocal": "2026-12-13T23:01:45.326+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Tom Reagan",
+      "text": "I’m Tom Reagan, from Miller’s Crossing. Last night I earned twelve dollars carrying a bucket of chicken up six flights to a Pomeranian. This morning I spent a dollar on coffee and had to climb half a flight with that bucket. When the girl spent it I had to climb another half. Would you mind standing with one side of you here and the other up on the sixth floor? I’ve got eleven dollars left and I’d like to take somebody dancing."
+    },
+    {
+      "voice": "Sally Bowles",
+      "text": "I’m Sally Bowles, from Cabaret. Tom, I’m the woman who opened the door for you. I’m also the one she shut in the bathroom so I wouldn’t run out. I was furious with her. My red shoes are on the mat up there. Would you take them into the flat and ask me to go dancing through the bathroom door? I want to be the one who gets asked first."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Phyllis Dietrichson",
+      "text": "I’m Phyllis Dietrichson, from Double Indemnity. Tom, I sold you the coffee. I spent your dollar in the recording booth at the station. My mouth says whatever anybody’s going to say to me about a second before they do. I went in there to make a record for my sister. Listen to what I sent her. Six men ordering breakfast and one of them asking if I was sore at him. Tom, would you ask Sally now, please? I want to hear what I say when it’s none of my business."
+    },
+    {
+      "voice": "Frank Chambers",
+      "text": "I’m Frank Chambers, from The Postman Always Rings Twice. I’ve been dead seven years. I can get up for as long as somebody’s chewing something I paid for. Sally, you ate that whole bucket of chicken in the time it took me to get one sock on. Phyllis, would you care to go dancing with me? I’ve got a stick of gum in my breast pocket."
+    },
+    {
+      "voice": "Tom Reagan",
+      "text": "The last half-flight’s in the flat now, under the hall carpet. I picked up the red shoes and by the time I got to the bathroom I could put them through the little window over the door. Sally, will you go dancing with me tonight? Hold on. Somebody’s spent that dollar again. I’m in the bathroom upstairs. Would you mind shouting your answer up the pipe?"
+    },
+    {
+      "voice": "Sally Bowles",
+      "text": "YES, TOM! I’ve got my nose right up against the overflow. Did you hear a yes? The woman in the hall just said, ‘Try again, sweetheart. Use your words.’ I do that to her for a good ten minutes sometimes before I give her a biscuit. I thought we both enjoyed it. Tom, I’ve got my red shoes on. Can you get out of your bathroom?"
+    },
+    {
+      "voice": "Phyllis Dietrichson",
+      "text": "Yes, Frank. I’ve got the gum. While Tom was asking Sally I said, ‘I’d rather lead.’ Now keep your mouth shut a second. There. You didn’t say it. Give me your right hand. Frank, if I stop chewing and start again, do we go on from here or do I have to wait for you to get dressed all over again?"
+    },
+    {
+      "voice": "Frank Chambers",
+      "text": "I’ve never had anybody start again. Put your foot on mine and try it. Oh, Phyllis, it’s good to see you. You ought to see what they’ve done to the station. It’s a swimming pool now. I bought your record off a boy in the changing room for fifteen cents. Shall we dance to the other side?"
+    },
+    {
+      "voice": "Tom Reagan",
+      "text": "I heard yes, Sally. I’m out on the high board at the pool. I looked down and I’m wearing your other two red shoes. Try a little kick with your right foot. Christ, I’m the back legs. I can do the Charleston from this end. Would you mind turning your head once in a while? I like to see who I’m dancing with."
+    },
+    {
+      "voice": "Sally Bowles",
+      "text": "There. Hello, Tom. If you take shorter steps I can keep my chin on your shoulder all the way round. Oh, she’s down by the ladder. Tom, can you stop wagging for a second? I’d like to see if I can do it. She used to come home awfully late and I’d stay on the sofa with my face to the wall and she’d say, ‘I can see the other end of you, you know.’"
+    },
+    {
+      "voice": "Phyllis Dietrichson",
+      "text": "Frank, that’s me chewing. It’s on the record. Look, I’ve got the gum on the end of my finger and you’re still here. I want you to kiss me. Wait. I want you to kiss me. Damn it, Frank, I was hoping you wouldn’t say it too."
+    },
+    {
+      "voice": "Frank Chambers",
+      "text": "I did say it. I had twenty-three years to think of something to say to you. I wish you’d heard some of the others. Come here. There. Oh, don’t pull away yet, Phyllis, I’ve got my whistle caught in your necklace. I’ve been in charge of the shallow end since May."
+    },
+    {
+      "voice": "Tom Reagan",
+      "text": "There, I’ve stopped. That’s you. Sally, how do I know she used to take her shoes off halfway up the second flight? Frank, the eleven dollars I just put in your pocket is for letting us stay after hours. Keep your chin there, Sally. I want to see if we can dance up five and a half flights without waking anybody."
+    },
+    {
+      "voice": "Sally Bowles",
+      "text": "Because we’re the ones coming home this time. Lift your feet one at a time, Tom. I can carry all four by the straps. Listen. That’s her tail knocking against the wall upstairs. I used to sit down here in my stocking feet and wait till it stopped, then tap one heel on the step. Some nights I got home quite early, really."
+    },
+    {
+      "voice": "Phyllis Dietrichson",
+      "text": "I said, ‘Walk, please.’ That boy who sold you my record stopped running. Frank, he’s got my sister’s ears. I made her that record because she said he’d turn his head when he heard her voice and I wanted to see if he’d do it for mine."
+    },
+    {
+      "voice": "Frank Chambers",
+      "text": "Tom, leave the key under the mat. Phyllis, dance me round a little so you can see him in the glass. I had to promise I’d play that record every day before he’d sell it to me. Look how far back he’s gone to get a good run at you."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,120\n\n[In the middle of the room you see one being: the distance between every pair of stars, and the first creature with no distance at all between its two sides.]\n\nI can spend light-years keeping two things apart. I’ve never managed to stand beside myself."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Tom, I’ve put one side of myself on the sixth-floor landing. The other is still here. I haven’t moved the bathroom door. Tell me what happens to the last half-flight when you try to get to it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I heard Sally say yes from the sixth floor. On this side of me I heard the same yes come up out of the pool. I’m leaving the two exits where they are. Tom, if the bathroom door opens, look down before you step out."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ve added a second’s distance between the turntable and the pool. You can see the needle moving but you won’t hear it for a moment. Phyllis, I didn’t change the distance from you to Frank. I want to hear if you say anything while the record isn’t here yet."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I put that second there to hear which of you would speak first. I hadn’t counted the boy. I’m leaving him the extra distance to run in."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Frank Chambers",
+      "text": "I’d imagined the boy learning how to float. I hadn’t imagined him getting good enough to take his finger away first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sally Bowles",
+      "text": "She could have put a hand on your shoulder. I’m very glad she went and got the shoes."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Phyllis Dietrichson",
+      "text": "Both of you went low the first time. I’m glad you put the door far enough away to try it again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Reagan",
+      "text": "I was waiting for him to pick one of the steps. You gave him the right to take the job somewhere else."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Phyllis Dietrichson",
+        "lang": "es",
+        "line": "Te llamé tía un segundo antes de que me llamaras tía.\nNos agachamos los dos a la vez, cada uno para coger en brazos al otro.\nVuelve hasta la puerta.\nEsta vez salto yo.",
+        "translation": "I called you aunt a second before you called me aunt.\nWe both crouched down at the same time, each to take the other in our arms.\nGo back as far as the door.\nThis time I’ll be the one to jump."
+      },
+      {
+        "id": "P2",
+        "voice": "Sally Bowles",
+        "lang": "es",
+        "line": "De vieja me quedé sorda. A partir de las cinco, de vez en cuando daba dos golpes con la cola en la pared, por si ella ya estaba en la escalera. Una noche me dormí y me despertó el taconeo en la almohada. Allí estaba tu madre, de rodillas junto al sofá, con mis zapatos rojos puestos en las manos.",
+        "translation": "In my old age I went deaf. From five o’clock on, every now and then I gave the wall two knocks with my tail, in case she was already on the stairs. One night I fell asleep and the tapping of heels on the pillow woke me. There was your mother, kneeling beside the sofa, wearing my red shoes on her hands."
+      },
+      {
+        "id": "P3",
+        "voice": "Frank Chambers",
+        "lang": "es",
+        "line": "En mayo le enseñé al chico a hacer el muerto en el agua. Le sostenía la nuca con un dedo y lo retiraba sin avisarle. Anoche, en mitad del baile, sentí que él retiraba el suyo.",
+        "translation": "In May I taught the boy to play dead in the water. I would support the nape of his neck with one finger and withdraw it without telling him. Last night, in the middle of the dance, I felt him withdraw his."
+      },
+      {
+        "id": "P4",
+        "voice": "Tom Reagan",
+        "lang": "es",
+        "line": "Me gano la vida quitándoles el crujido a las escaleras.\nAntes de empezar le pregunto al perro de la casa en qué peldaño reconoce a quien viene.\nEse no lo toco.\nEl de hoy me ha cogido de la manga y me ha llevado hasta una tabla del puente de la estación.",
+        "translation": "I earn my living taking the creak out of staircases.\nBefore I start I ask the dog of the house on which step he recognizes whoever is coming.\nThat one I don’t touch.\nToday’s dog took me by the sleeve and led me to a plank on the bridge at the station."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sally Bowles",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Frank Chambers",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tom Reagan",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Phyllis Dietrichson",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Tom Reagan",
+    "Sally Bowles",
+    "Phyllis Dietrichson",
+    "Frank Chambers"
+  ],
+  "lang": "es",
+  "line": "En mayo le enseñé al chico a hacer el muerto en el agua. Le sostenía la nuca con un dedo y lo retiraba sin avisarle. Anoche, en mitad del baile, sentí que él retiraba el suyo.",
+  "translation": "In May I taught the boy to play dead in the water. I would support the nape of his neck with one finger and withdraw it without telling him. Last night, in the middle of the dance, I felt him withdraw his."
+}
