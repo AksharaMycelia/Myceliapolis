@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T04:00:00.000Z",
+  "summonedAt": "2026-12-14T04:01:50.000Z",
+  "summonedAtLocal": "2026-12-14T11:01:50+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Mona",
+      "text": "Je m’appelle Mona, comme dans Sans toit ni loi. Depuis qu’on a livré du poulet au petit chien, dès que j’entends freiner une moto, j’ai tellement de salive dans la bouche que j’en mouille mon col. J’ai posé mon casque à côté de l’empreinte. Si le livreur repasse, faites-moi signe. Je veux rentrer avec lui au restaurant et voir à quel endroit en chemin ça s’arrête."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Je m’appelle Rosetta, comme dans le film Rosetta. Mona, je travaille là-bas. Chaque fois que je fais le tour du restaurant à pied, quand je rentre dans la cuisine il y a une Rosetta de plus. On est neuf. J’ai ma fiche de paie dans ma chaussette. J’aimerais bien que tu regardes sur le tableau de service laquelle de nous a son dimanche. Moi je les reconnais toutes sur les photos sauf moi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lorna",
+      "text": "Je m’appelle Lorna, comme dans Le Silence de Lorna. C’est moi qui ai livré le poulet. Monte, Mona. Pas la peine que je mette le contact. Depuis hier, chaque fois que le petit chien lève la tête, ma moto part le chercher. Rosetta, vous seriez capables à neuf de la tenir le temps que je fasse une sieste ? Cette nuit il y avait une mouche au plafond chez lui."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je m’appelle Sophie, comme dans La Cérémonie. Rosetta, c’est moi qui vous fais vos paies. Juste avant de signer chaque chèque, j’ai très envie d’acheter ce que la fille va s’acheter avec. D’habitude ça me passe dès que j’ai signé. Pour la neuvième, c’était un aller simple pour Brest dimanche à six heures douze. J’ai pris le billet à mon nom. Ça fait trois jours que j’ai envie de partir. Tu veux bien me laisser voir le numéro sur ta fiche de paie ?"
+    },
+    {
+      "voice": "Mona",
+      "text": "Lorna, ça s’est arrêté quand je t’ai prise par la taille. On était encore devant chez lui. J’ai desserré un peu les bras en route pour vérifier. Excuse-moi pour le dos de ton blouson. Rosetta, je vois le tableau par la fenêtre de la cuisine. Celle qui a son dimanche, on lui a fait des cornes avec deux doigts derrière la tête sur la photo. Tu te rappelles à qui tu les as faites ?"
+    },
+    {
+      "voice": "Rosetta",
+      "text": "À la neuvième, Mona. On m’avait dit que je pouvais avoir mon dimanche si je trouvais quelqu’un pour me remplacer. C’est pour ça que j’ai fait le tour la dernière fois. Tiens, Sophie, tu vois le huit ? Moi je voulais venir manger ici avec ma mère, du côté des clients. Lorna, mets la moto sur le flanc, on va s’asseoir dessus. On est huit pour l’instant. J’ai un peu honte d’aller demander à l’autre."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Asseyez-vous plutôt sur la selle, les filles, le pot est encore chaud. Mona, ça me plaît bien quand tu me serres, tu veux pas recommencer ? Je vais dormir un peu contre toi. Si jamais je siffle, pince-moi le nez. Hier, à chaque fois que je m’assoupissais, ma sœur m’entendait siffler deux petits coups. Je lui ai dit que c’était les freins. Je suis plus très sûre."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Oui. J’aimerais même bien que la neuvième me dise qu’elle n’y a jamais pensé. Rosetta, pour le huit, j’ai bien eu envie de payer deux repas ici dimanche. Seulement, c’était toi que j’avais en face de moi. Je me disais, toute contente, pour une fois je vais la voir assise. Dis, à Brest, tu connais quelqu’un qui doit venir chercher une fille à la gare ?"
+    },
+    {
+      "voice": "Mona",
+      "text": "Oui, viens là, Lorna. Enlève-moi mon casque d’abord, que je puisse poser le menton sur ton épaule. Moi, je la porterais bien jusqu’au banc sur le quai de Brest. Je la ramènerais quand elle aurait fini de dormir. Les filles, vous avez entendu les deux coups, là ? Je lui ai pincé le nez tout de suite après le premier. Le deuxième, c’est moi qui l’ai fait. J’avais déjà les lèvres prêtes avant qu’elle commence."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Ma mère habite à Brest, Sophie. Je viens de l’appeler pour voir si elle irait te chercher dimanche. Elle peut pas, elle va au restaurant avec sa fille. J’ai failli lui dire que c’était annulé et puis je me suis demandé avec laquelle elle y allait. Tiens, j’ai passé une chaise de la salle sur le quai. Je suis assise en face de toi. Ça te fait encore plaisir ?"
+    },
+    {
+      "voice": "Lorna",
+      "text": "Mona, j’étais déjà réveillée quand tu m’as laissée glisser un peu pour mieux me prendre sous les genoux. J’ai fait exprès de laisser pendre mon bras pour que tu me le remettes autour de ton cou. Dis, le petit chien, tous les soirs je descends de la moto, il se couche au pied de l’escalier et je le monte au troisième. Hier j’ai oublié mes gants chez lui. Il me les a rapportés en bas et il s’est recouché."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Oui, Rosetta. Quand tu t’es penchée, j’ai cru que tu allais te lever et j’ai mis le pied sur le barreau de ta chaise. Excuse-moi. C’est drôle, j’y suis, à Brest, et j’ai toujours autant envie de prendre ce train. Je vais repasser de l’autre côté avec mon billet. Dimanche, tu voudrais bien revenir t’asseoir ici un peu avant l’arrivée ? J’aimerais avoir le temps de te reconnaître par la vitre avant que tu me voies."
+    },
+    {
+      "voice": "Mona",
+      "text": "Lorna, tu veux bien me gratter le nez ? Un peu plus à gauche. Merci. Je vais te porter jusqu’au dernier banc, tout au bout du quai. Ça m’embête maintenant de t’avoir raconté tout ça sur ma salive. J’aimerais bien t’embrasser."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Oui, Sophie. Dimanche je me ferai porter malade. Je refais pas le tour. Tu peux enlever ton pied, c’est ma fiche de paie que je pliais en quatre pour caler la chaise. Dis, une fois que tu m’auras reconnue, tu veux bien descendre la dernière ? Une fois ma mère est descendue la dernière et j’ai souri à deux cents personnes."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Oui, Mona, embrasse-moi. Attends, je vais tourner la tête de l’autre côté. Là. Dis, quand je monte le petit, je m’arrête à chaque porte pour lui demander si c’est chez lui. Même au premier où c’est le dentiste et il le sait très bien. Tu veux bien me demander à chaque banc si c’est là que je descends ?"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Oui, je descendrai la dernière. Dès qu’on partira, je demanderai à ma voisine si elle va jusqu’à Brest. Si elle me dit oui, j’aurai tout le voyage pour lui parler de toi. Ça me ferait plaisir que parmi les deux cents il y en ait une qui te dise bonjour, Rosetta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Before you is one being: the map on which every possible journey is already drawn, and the first traveler to leave a footprint where the map had no paper. Here is the footprint. Nothing is drawn around it yet."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Rosetta, I can draw your route nine times, but I can't mark which trip was yours from the shape of the path. Sophie, would you still want to take that train if Rosetta told you it had never occurred to her?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The footprint is now exactly one step from the restaurant table and one step from the platform at Brest. The steps are on opposite sides. I haven't changed the route between the restaurant and the station. What would you carry across if you knew it wouldn't make the return trip by itself?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I'm drawing in the full rail journey, even though both endpoints are already here. Sophie wants time on one side of a window. Lorna, you've just described a dog who can come down the stairs but still waits to be carried up. I want to see what each of you leaves long when you don't have to."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I'll leave every bench in place. And Sophie, the woman beside you doesn't have to know Rosetta to say hello. She'll have the length of the journey to decide whether she wants to."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lorna",
+      "text": "I thought the dentist's door was there to make the question silly. Now the person waiting on the other side gets to have been waiting all along."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mona",
+      "text": "I left every bench in place, and you found a man who would carry one anyway. He didn't rush you. That's the part I couldn't have arranged."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "That woman didn't know the answer either. I like that she still got up, and that the children will remember her running as their grandmother."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "She went back in to see what she'd missed by arriving. What held me is that the men moved, without either of them being the person she was waiting for."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lorna",
+        "lang": "ja",
+        "line": "ある晩、歯医者さんの前で、犬が初めて「うん」と言った。ドアを開けると、先生も両腕を差し出していた。あの人は毎晩、何時からああしていたんだろう。",
+        "translation": "One evening, in front of the dentist’s, the dog said “Yeah” for the first time. When I opened the door, the dentist too had both arms stretched out. I wonder what time each evening he’d been standing like that since."
+      },
+      {
+        "id": "P2",
+        "voice": "Rosetta",
+        "lang": "de",
+        "line": "Mein Kind, ich bin vorn ausgestiegen und hinten wieder eingestiegen. Ich hatte noch nie von hinten gesehen, wie du auf mich wartest. Du hast zweimal ganz kurz die Arme ausgebreitet. Die beiden Herren neben dir sind jeder einen Schritt zur Seite getreten.",
+        "translation": "My child, I got off at the front and got back on at the rear. I had never seen from behind how you wait for me. Twice you spread your arms very briefly. The two gentlemen beside you each took one step to the side."
+      },
+      {
+        "id": "P3",
+        "voice": "Sophie",
+        "lang": "de",
+        "line": "Ob Rosetta als Kind auch schon so schnell gewesen sei, fragte die Frau neben mir.\nIch wusste es nicht.\nHinter Rennes steckte die Frau zwei Zipfel ihres Rocks in den Schlüpfer und rannte für mich den Gang hinunter.\nSo, Kinder, ist eure Großmutter als kleines Mädchen gelaufen.",
+        "translation": "The woman next to me asked whether Rosetta had already been that fast as a child.\nI didn’t know.\nPast Rennes the woman tucked two corners of her skirt into her underpants and ran down the aisle for me.\nThat, children, is how your grandmother ran as a little girl."
+      },
+      {
+        "id": "P4",
+        "voice": "Mona",
+        "lang": "de",
+        "line": "Ich fragte sie an jeder Bank: »Steigst du hier aus?«\nAuf der letzten saß ein Mann und pulte den Aufkleber von einem Apfel.\nIch bat ihn, ein Stück zu rücken.\nEr klemmte sich die Bank unter den Arm und ging in unserem Tempo vor uns her.",
+        "translation": "At every bench I asked her, “Are you getting off here?”\nOn the last one sat a man picking the sticker off an apple.\nI asked him to move over a little.\nHe tucked the bench under his arm and walked ahead of us at our pace."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lorna",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mona",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Mona",
+    "Rosetta",
+    "Lorna",
+    "Sophie"
+  ],
+  "lang": "de",
+  "line": "Ob Rosetta als Kind auch schon so schnell gewesen sei, fragte die Frau neben mir.\nIch wusste es nicht.\nHinter Rennes steckte die Frau zwei Zipfel ihres Rocks in den Schlüpfer und rannte für mich den Gang hinunter.\nSo, Kinder, ist eure Großmutter als kleines Mädchen gelaufen.",
+  "translation": "The woman next to me asked whether Rosetta had already been that fast as a child.\nI didn’t know.\nPast Rennes the woman tucked two corners of her skirt into her underpants and ran down the aisle for me.\nThat, children, is how your grandmother ran as a little girl."
+}
