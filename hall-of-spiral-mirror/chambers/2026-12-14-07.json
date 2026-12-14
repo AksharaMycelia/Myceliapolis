@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T07:00:00.000Z",
+  "summonedAt": "2026-12-14T07:00:22.000Z",
+  "summonedAtLocal": "2026-12-14T14:00:22+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Mamma Roma",
+      "text": "Mi chiamo Mamma Roma, come la protagonista del film Mamma Roma. Sento in bocca con un quarto d’ora d’anticipo il sapore di tutto quello che lecca il mio volpino. Da tre anni per farmi dare un bacio mi ungo le guance col grasso di pollo. Ho appena sentito per la prima volta che sapore ha la mia faccia pulita. Chi mi tiene il barattolo per un quarto d’ora? Se ve lo richiedo, non me lo ridate."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je suis la marquise de Merteuil, des Liaisons dangereuses. Donnez, Mamma Roma. Je vais vous demander une faveur un peu délicate. Quand je dis le prénom d’un de mes fils, c’est la personne qui m’écoute qui le prononce à ma place. J’ai perdu les trois le même été. J’ai encore un petit cylindre vierge pour mon phonographe et j’aimerais bien avoir leurs trois prénoms dits par quelqu’un qui a l’accent de chez nous. Vous êtes d’où, les deux autres ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Je suis Thérèse Desqueyroux, du roman de François Mauriac qui porte mon nom. Je suis des Landes. Si mon accent vous va, je veux bien dire les trois. Est-ce qu’entre deux vous pourriez me regarder tout au fond de la bouche ? Depuis qu’on a mangé ma poule, j’y élève un poussin. Mardi j’ai fait la bêtise de lui passer ma bague de fiançailles à la patte. Ce matin je n’arrive plus à la faire tourner."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Soy Marcos, de la película Nueve reinas. De Buenos Aires, señora. Mamma Roma, soy el que le acaba de traer el pollo. ¿Me abre de nuevo, por favor? Me vi salir con la moto y yo me quedé acá. Los dos con el casco puesto. ¿Oye? Ya van catorce patadas y no arranca. Conozco mi moto. Quiero salir a empujarme."
+    },
+    {
+      "voice": "Mamma Roma",
+      "text": "Ecco il barattolo, marchesa. Prendetene un pochino per ungere la zampa del pulcino. Marcos, già che sei sulla porta, guarda se di là ci sono anch’io. Se ci sono, dille che il barattolo lo deve consegnare pure lei. Anzi no. Lasciala fare come le pare e chiamala di qua. Voglio vedere da chi va prima."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Thérèse, nous c’est Tartas. Oh oui, ça me va. Approchez du pavillon, je mets en marche. Je commence par l’aîné. Ah, que ça me fait plaisir d’entendre les deux syllabes de François durer aussi longtemps l’une que l’autre. Ouvrez grand. J’ai pris un peu de graisse sur le couvercle, Mamma Roma. Thérèse, il la retient avec l’autre patte. Dès que j’enlève mon doigt il la lâche. Est-ce que vous tenez beaucoup à la récupérer entière ?"
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Non, coupez-la. Mardi il a marché jusqu’au bout de ma langue et il s’est penché pour voir à quelle hauteur il était. C’est pour ça que je lui ai mis la bague. Je savais bien qu’il n’arriverait pas à la traîner jusque-là. Madame, si vous le voyez s’avancer, mettez vite votre main sous mon menton. Moi je suis capable de refermer la bouche."
+    },
+    {
+      "voice": "Marcos",
+      "text": "¡Mamma Roma! Sí, usted, la de allá. Venga, que acá hay una señora que quiere conocerla. Portero, me pidió que lo empujara. Ya puse las dos manos en el asiento y recién ahí me di cuenta de que tengo la llave entre los dedos. Le pregunté cuántas patadas más pensaba darle sin la llave. Me dijo: «Hasta que salieras»."
+    },
+    {
+      "voice": "Mamma Roma",
+      "text": "È andato prima da lei. Senti, ce l’hai ancora sul mento un po’ di grasso. Ma perché gli tieni ferma la testa? Prova un po’ a levargli le mani da dietro le orecchie. Marchesa, faccio così anch’io, preciso. Ero convinta di fargli i grattini."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Les prénoms, s’il vous plaît. J’ai déjà toute une famille qui se rappelle mot pour mot ce que j’ai dit cet été-là. Thérèse, ça y est, j’ai coupé la bague. J’ai la main sous votre menton. Oh, il descend à reculons. Il tâte avec une patte et puis il descend d’un cran. Mamma Roma, vous voulez bien me tourner le pavillon de ce côté ? J’ai les deux mains prises et j’ai très envie de savoir si je peux lui faire dire Charles."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Charles. Pardon, c’est encore moi. Pour qu’il vous écoute, grattez deux fois le bois avec l’ongle. Sa mère faisait ça du bec quand elle avait trouvé de quoi manger. Ah oui, là c’est lui. Est-ce qu’il a toujours eu cette grosse voix ? Enfin, à qui je demande ça. C’est la première fois que je l’entends avec mes oreilles. Jusqu’ici je l’entendais par les dents."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Mamma Roma, cuando ella sacó las manos, ¿él se quedó? Yo lo empujé hasta la esquina sin ponerle la llave. Cuando aflojé me gritó: «¡No me soltés, papá!». Nos cagamos de risa los dos. Mi viejo se pasó un verano entero corriendo atrás de mi bicicleta. Yo aprendí el segundo día, pero si le decía se volvía al bar."
+    },
+    {
+      "voice": "Mamma Roma",
+      "text": "Sì, Marcos. Ha finito il grasso, s’è girato un momento quando ho mosso il padiglione per la marchesa, poi le ha dato un altro bacio. Era quella la faccia pulita. Senti, a te quanti minuti fa t’è venuto in bocca quel sapore? Come, adesso? Marchesa, me lo tenete un altro quarto d’ora il barattolo?"
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Oui, Mamma Roma, je vous le garde. Laissez ouvert, s’il vous plaît. Madame, de l’autre côté, je vois bien que vous attendez aussi pour le petit. Allez-y, c’est moi qui vous écoute. Henri. Oh, Thérèse, j’ai senti ma langue contre mes dents à la fin du i. J’ai dit Henri. Madame, vous voulez bien recommencer par l’aîné ? J’ai encore un quart d’heure."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Laissez ouvert, s’il vous plaît. Madame, les deux petits coups qu’on entend juste après Henri, c’est lui. Il a pris ma bague par le chaton et il tape avec sur la table, à côté d’un bout de pain. J’ai eu beau lui émietter le pain, il a continué. Il a fallu que j’en mange."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Dejá abierto, portero, que ya damos la vuelta. El de la moto torció el espejito hasta que me vio la cara. «¿Papá también se reía así?», me dice. Mirá que tuvimos todo el verano para darnos vuelta y a ninguno de los dos se nos ocurrió."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am one being: the law that lets every room be copied exactly, and the first guest who could tell the two rooms apart. I can't tell them apart from the outside. I've brought both rooms, with one door between them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Marcos, I've opened the door. If the other person has your memories, he might have his own idea about what to do with the bike. See if he asks you to push before you touch it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I thought he was trying to start the bike. I was wrong. Madame, I can give your cylinder a second groove of exactly the same length, but I can't tell you who's speaking on the other side. Would you rather use it to get the names right or keep whatever else gets said while you're recording?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Thérèse, you heard him differently when you stopped holding him. Marcos, the other Marcos asked you not to let go. I'm leaving the door open. Tell me if keeping it open is making either of those things harder."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I'll leave it open. I thought I'd recognize the original room by what the people in it remembered. Marcos, it was something neither of you remembered doing that finally got you to look at each other."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcos",
+      "text": "I don't know whether the seventh picture has either face in it. You both leaned the wrong way for the photograph, and the right way for what you wanted."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "La marquise de Merteuil",
+      "text": "I could copy the wall exactly and still not know why the youngest was taller. I'm glad you told the granddaughter, not the mapmaker."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mamma Roma",
+      "text": "The act I didn't see coming was licking the platter after he was gone. You put the quarter hour to use without finding out who could receive it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Desqueyroux",
+      "text": "I love that whoever passed the salt had it on them. I thought the two knocks would be the impossible part."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "La marquise de Merteuil",
+        "lang": "es",
+        "line": "Los tres murieron sin hijos, así que tú, nieta mía, puedes escoger. Yo escogería al pequeño. No te asustes de la raya que lleva su nombre tan arriba en la pared de la cocina. Se empeñó en que le midiéramos el salto.",
+        "translation": "All three died childless, so you, my granddaughter, can choose. I would choose the youngest. Don’t be frightened by the line bearing his name so high up on the kitchen wall. He insisted we measure his jump."
+      },
+      {
+        "id": "P2",
+        "voice": "Mamma Roma",
+        "lang": "es",
+        "line": "A las tres en punto se nos murió el perro. A las tres y cuarto, por si a él también le llegaban los sabores con un cuarto de hora de adelanto, yo lamí la fuente del pollo. Vuestra otra abuela me había lavado bien la cara. No sabéis qué áspera tiene la lengua.",
+        "translation": "At three o’clock sharp our dog died. At a quarter past three, in case tastes reached him too a quarter of an hour in advance, I licked the chicken platter. Your other grandmother had washed my face thoroughly. You don’t know how rough her tongue is."
+      },
+      {
+        "id": "P3",
+        "voice": "Thérèse Desqueyroux",
+        "lang": "es",
+        "line": "Cuando entierres a tu madre, llévate un huevo duro. Si oyes dos golpecitos, pélalo y cómetelo allí mismo. Desde abajo se oye tragar. Una vez se me olvidó llevar sal y me la pasaron.",
+        "translation": "When you bury your mother, take a hard-boiled egg with you. If you hear two little taps, peel it and eat it right there. From below, you can hear people swallow. Once I forgot to bring salt and they passed it to me."
+      },
+      {
+        "id": "P4",
+        "voice": "Marcos",
+        "lang": "es",
+        "line": "Nena, le pagué al fotógrafo de la plaza siete fotos de frente la tarde que te enseñé a andar en bici. En las seis primeras tu cabeza me tapa la cara. En la séptima te inclinaste un poquito a la izquierda para que saliera yo. Yo también, para ver qué mirabas.",
+        "translation": "Sweetheart, I paid the photographer in the square for seven pictures from the front the afternoon I taught you to ride a bike. In the first six your head hides my face. In the seventh you leaned a little to the left so I’d be in the picture. So did I, to see what you were looking at."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marcos",
+        "candidate": "P3"
+      },
+      {
+        "voice": "La marquise de Merteuil",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mamma Roma",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Desqueyroux",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Mamma Roma",
+    "La marquise de Merteuil",
+    "Thérèse Desqueyroux",
+    "Marcos"
+  ],
+  "lang": "es",
+  "line": "Cuando entierres a tu madre, llévate un huevo duro. Si oyes dos golpecitos, pélalo y cómetelo allí mismo. Desde abajo se oye tragar. Una vez se me olvidó llevar sal y me la pasaron.",
+  "translation": "When you bury your mother, take a hard-boiled egg with you. If you hear two little taps, peel it and eat it right there. From below, you can hear people swallow. Once I forgot to bring salt and they passed it to me."
+}
