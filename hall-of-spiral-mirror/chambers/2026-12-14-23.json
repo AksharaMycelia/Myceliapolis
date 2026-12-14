@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T23:00:00.000Z",
+  "summonedAt": "2026-12-14T23:00:27.602Z",
+  "summonedAtLocal": "2026-12-15T06:00:27.602+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Séverine",
+    "Jeanne",
+    "Cabiria",
+    "Suzanne Stone"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Séverine",
+      "text": "Je m’appelle Séverine, du film Belle de jour. Je suis née sans le sens du goût. Depuis que je paie les repas du petit chien de ma voisine, je goûte tout ce qu’il mange à mes frais. Je sais même à quel moment il se lèche les couilles. Ça, je ne sais pas pourquoi. Qui veut bien descendre à la confiserie avec ma carte et s’acheter une truffe au chocolat ? J’aimerais tellement savoir quel goût ça a."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Moi, c’est Jeanne, du film La Cérémonie, de Claude Chabrol. Séverine, tu m’as entendue dire « couilles » juste avant toi ? Je dis tout ce qu’on va me dire une seconde à l’avance. Dans la glace, Catherine de Médicis a déjà commencé à me raconter trois histoires drôles. Chaque fois elle s’arrête et elle me dit : « Ah, tu la connais. » Donne-moi ta carte, j’y vais. Pendant que je suis en bas, tu veux bien lui faire finir la première sur mon magnétophone ? Celle où l’évêque demande au coiffeur de lui garder ses cheveux."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Moi, c’est Cabiria, du film Les Nuits de Cabiria. Jeanne, avant de descendre, tu veux bien me regarder manger mon œuf dur ? Depuis le soir où j’ai raconté au mur de ma cuisine comment le petit chien avait mangé son poulet, j’ai une porte à cet endroit-là. Derrière, ça respire. Tous les soirs je raconte le dîner du chien et quand j’ai fini, ça rote. Ce soir je voudrais que quelqu’un lui raconte comment je mange, moi. Ça me ferait de la peine si tu disais juste « Elle a mangé son œuf ». Des fois, pour le chien, j’y passe une heure."
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Moi, c’est Suzanne Stone, du film Prête à tout. Cabiria, garde-moi un peu de jaune. Je suis bruiteuse. C’est moi qui double le petit chien de ta voisine, Séverine. Pour avoir le même bruit de langue, je me suis fait arracher deux molaires du bas. Jeanne, tu me passes ton magnétophone une minute ? Sur ma cassette, il mange une aile de poulet et moi aussi. Je voudrais que vous me disiez, sans chercher à reconnaître qui c’est, à qui vous donneriez l’autre aile."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Tiens, Jeanne, voilà ma carte. J’ai mis ton magnétophone en marche. Allez-y, Catherine, je ne la connais pas. Suzanne, on t’a enlevé tes deux dents le mercredi 8 ? Ce jour-là, de quatre heures à cinq heures et quart, j’ai eu dans la bouche du sang et puis du coton, du sang et puis du coton. J’ai fait venir la police chez ma voisine."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Séverine, j’ai ta carte et la dame m’a donné la truffe. Je viens de mordre dedans. J’ai du mal à avaler parce que, depuis la troisième marche, je dis « Monseigneur » toutes les deux secondes. C’est bien à toi qu’elle la raconte ? Suzanne, dès qu’elle a fini, change la cassette. Cabiria, ouvre un peu ta porte que je commence. Bonsoir, je suis avec Cabiria. Elle a passé son œuf dans la main gauche pour me faire signe de la droite de venir plus près. J’y suis allée. Elle m’a encore fait signe de venir plus près. Maintenant j’ai le menton sur son épaule et elle continue à me faire signe."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Jeanne, bouge pas le menton, je vais ouvrir avec le pied. Tiens, Suzanne, prends du jaune. J’en ai mis un peu de côté dans le creux de mon genou. J’ai eu peur d’avoir fini avant que Jeanne ait eu grand-chose à raconter. Tous les soirs, quand j’éteins dans la cuisine, le petit chien va chercher un bout de poulet qu’il a caché dans mon lit. Il me le rapporte, je rallume et je me rassieds pour le regarder finir. Ça fait huit mois que je lui achète des ailes de plus en plus grosses."
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Non, celui que tu aurais le plus de plaisir à entendre manger une deuxième fois. Oui, Séverine, le 8. C’est ta voisine qui m’a emmenée chez le vétérinaire. J’ai encore la feuille de soins. À « Espèce », il a coché « Autre ». Bon, Catherine a fini, je change la cassette. Voilà le premier. Le petit cri, là, c’est la peau qui se déchire. Et voilà le deuxième. Non, Jeanne, laisse tourner. Le deuxième, il fallait que de temps en temps le monsieur du son lui dise « C’est bon, ça ? » pour qu’il continue."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Oui, Jeanne, c’est à moi qu’elle l’a racontée. Tu as tout sur la bande. Je crois que ça y est. C’est amer et j’en veux déjà une autre alors que j’ai encore la bouche pleine. Jeanne, toi, tu en veux une autre ? Dis-moi que non, ça me ferait tellement plaisir. Suzanne, je donne l’aile au deuxième. Dis, la montagne, quand l’avalanche est remontée, est-ce que tu as reconnu quelqu’un dedans ?"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Non, Séverine, j’ai même recraché le reste dans la boîte. Tiens, je te rends ta carte. Suzanne, moi je donne l’aile au premier. Je voudrais lui retirer la peau moi-même et vérifier une chose. Cabiria, j’ai pas bougé. Madame, monsieur, elle a mis du jaune de côté pour une amie et elle a mangé le blanc tout autour de l’endroit où elle avait posé son pouce. Il lui en reste juste assez pour qu’on voie les petites raies de la peau du pouce. Dis, la montagne, il t’est déjà arrivé de te rappeler très bien le nom de quelqu’un et de devoir attendre qu’il te parle pour savoir si c’était un homme ou un chien ?"
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Jeanne, laisse ouvert. Ça a roté à « pour une amie » mais moi j’ai pas fini. Suzanne, je donne l’aile au deuxième et c’est moi qui lui demanderai si c’est bon. Dis, la montagne, si je te traverse toute seule et qu’en chemin je raconte à quelqu’un ce que j’ai fait ce soir avec mon amie Suzanne Stone, est-ce que tu vas te rappeler son nom aussi ou il faut qu’elle fasse le trajet ?"
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Tu peux enlever la peau, Jeanne. Ça me le fait aussi quand je mange du yaourt. C’est moi, la première. Cabiria, tu veux bien me le demander quand même ? J’ai encore ton jaune dans la main. Dis, l’avalanche, quand tu es remontée demander ton nom, est-ce que tu as fait beaucoup de bruit ? Au studio, pour la descente, on est une quarantaine à la faire ensemble. La montée, j’aimerais bien l’essayer toute seule."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Merci, Jeanne. J’ai mangé ce que tu as recraché. Aucun goût. J’ai toujours envie d’une autre truffe. Tu redescends avec moi ? J’ai repris ma carte, je vais m’en acheter une douzaine. Après chacune, je voudrais que tu me demandes si c’était bon. Et si jamais tu dis oui, ne me fais pas ce que Catherine t’a fait. Laisse-moi le dire aussi."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "J’ai écouté ma bande. « Si vous vouliez les garder, Monseigneur, fallait me le dire avant. » Suzanne, il faut que t’entendes comment elle fait avec sa bouche le bruit de la pédale du fauteuil. Cabiria, excuse-moi, en rigolant je t’ai craché un peu dans l’oreille. Madame, monsieur, je laisse la porte ouverte, je descends avec Séverine et je reviens. Garde-moi ma place, Cabiria. Oui, Séverine, promis, je te laisserai le dire aussi. Seulement, une fois sur les douze, si tu m’entends dire oui, essaie de me dire non. J’ai jamais su si vous aviez encore le temps."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Je te garde ta place, Jeanne. Suzanne, c’est bon, ça ? Dis, si tu veux essayer la montée maintenant, j’ai toute la coquille de mon œuf. Je peux t’en émietter un peu dans les manches. Arrête-toi quand tu voudras. Je vais passer de l’autre côté de ma porte. Bonsoir, c’est encore moi. Poussez-vous un peu que je puisse m’asseoir à côté de vous. On va écouter mon amie Suzanne Stone."
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Oui. C’est salé du côté qui touchait ton genou. Mets-moi toute la coquille dans la manche gauche, j’ai le micro dans la droite. Je retourne ma cassette. Je vais rejoindre les filles en bas. On remontera toutes les trois en courant et chacune s’arrêtera où elle voudra. Cabiria, dès que tu me reconnais, dis à Jeanne : « C’est Suzanne. » Même tout bas, de l’autre côté de ta porte. Je vais monter le bras droit autour des épaules de Jeanne."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,151\n[At the center of the room you see one being: the mountain that remembers the name of everybody who has ever crossed it, and the first avalanche that came back to ask what it was called.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Suzanne, I’ll listen without trying to tell you apart. But if I give the second wing to whichever sounds hungrier, is that what you want me to be listening for?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Cabiria, I can remember Suzanne’s name without her making the trip. I won’t know what she sounds like out of breath. Suzanne, the loudest thing on my way back up was the snow falling out of my sleeves when I stopped."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Suzanne, I’d give the wing to the first. I’d also like to hear you stop on the way up, without anybody telling you to go on."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "I’d been counting chocolates. I don’t think anyone but you knew the difference between twelve chocolates and half a second."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cabiria",
+      "text": "I thought you were waiting for the breathing on the staircase. You found out it could be yours."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I like that you wanted the sound of the step more than either of the voices that recognized her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Suzanne Stone",
+      "text": "I asked where you’d stop just once. I didn’t expect you to keep recording the same sound until the steps changed places."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Suzanne Stone",
+        "lang": "ru",
+        "line": "Я остановилась на четвёртой ступеньке. Жанна выскользнула у меня из-под руки, а ты с седьмой ступеньки просунула туда голову. Каждый год в твой день рождения мы записывали этот шорох заново. Сегодня я впервые стояла на ступеньку выше тебя.",
+        "translation": "I stopped on the fourth step. Jeanne slipped out from under my arm, and from the seventh step you slipped your head in there. Every year on your birthday we recorded that rustle anew. Today for the first time I stood one step higher than you."
+      },
+      {
+        "id": "P2",
+        "voice": "Cabiria",
+        "lang": "ja",
+        "line": "「スザンヌだよ」とジャンヌが言った。\n私もそう言おうと息を吸ったけれど、一秒後に「スザンヌだよ」と言ったのは、ドアの向こうで私の隣に座っていたものだった。\n「どうしてわかったんですか」\n「あなたの息の吸い方で」",
+        "translation": "“It’s Suzanne,” Jeanne said.\nI drew breath to say the same thing, but the one who said “It’s Suzanne” a second later was the thing sitting beside me on the other side of the door.\n“How did you know?”\n“By the way you drew breath.”"
+      },
+      {
+        "id": "P3",
+        "voice": "Séverine",
+        "lang": "ru",
+        "line": "На двенадцатой конфете Жанна сказала «да».\nЯ успела тебя родить, вырастить и научить говорить.\nДоченька, не подсказывай.\nУ меня ещё полсекунды.",
+        "translation": "At the twelfth chocolate Jeanne said “yes.”\nI had time to give birth to you, raise you and teach you to speak.\nLittle daughter, don’t prompt me.\nI still have half a second."
+      },
+      {
+        "id": "P4",
+        "voice": "Jeanne",
+        "lang": "pt",
+        "line": "Entre o meu «É a Suzanne» e o «É a Suzanne» da Cabiria há quase cinco centímetros de fita.\nCortei esse pedaço e colei as pontas.\nDá certinho no teu dedo anelar.\nAntes de pôr o anel, gira ele bem perto do meu ouvido, que eu quero ouvir em que degrau ela parou.",
+        "translation": "Between my “It’s Suzanne” and Cabiria’s “It’s Suzanne” there are almost five centimeters of tape.\nI cut out that piece and glued the ends together.\nIt fits your ring finger just right.\nBefore putting on the ring, spin it very close to my ear, because I want to hear which step she stopped on."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cabiria",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Suzanne Stone",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "line": "Entre o meu «É a Suzanne» e o «É a Suzanne» da Cabiria há quase cinco centímetros de fita.\nCortei esse pedaço e colei as pontas.\nDá certinho no teu dedo anelar.\nAntes de pôr o anel, gira ele bem perto do meu ouvido, que eu quero ouvir em que degrau ela parou.",
+  "translation": "Between my “It’s Suzanne” and Cabiria’s “It’s Suzanne” there are almost five centimeters of tape.\nI cut out that piece and glued the ends together.\nIt fits your ring finger just right.\nBefore putting on the ring, spin it very close to my ear, because I want to hear which step she stopped on.",
+  "lang": "pt"
+}
