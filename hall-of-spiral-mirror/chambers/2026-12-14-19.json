@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T19:00:00.000Z",
+  "summonedAt": "2026-12-14T19:00:51.775Z",
+  "summonedAtLocal": "2026-12-15T02:00:51.775+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Catherine",
+    "Pascual Duarte",
+    "Juan Pablo Castel",
+    "Jeanne"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Catherine",
+      "text": "J’ai pris le nom de Catherine dans Jules et Jim. La Catherine que je vois dans la glace, c’est Catherine de Médicis. Chaque fois que je bâille, quelqu’un naît. J’ai fait exprès de bâiller pour avoir mes deux premières filles. Pour les autres, j’avais sommeil. Vous voulez bien feuilleter mon album et me dire si vous vous reconnaissez ?"
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "He tomado el nombre de Pascual Duarte de la novela La familia de Pascual Duarte. Catherine, el del cochecito soy yo. Ya entonces llevaba mi caja atada a la muñeca. Por cada bocado de pollo que se traga el perro me cae dentro una peseta. Hoy, a fuerza de cortar fino, le he sacado a un ala ciento catorce. Me faltan seis para el billete de tren. El perro me ha visto contar el dinero y ahora hace como que come. ¿Quiere usted levantar la tapa a ver si ha caído algo? A mí me da vergüenza."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Soy Juan Pablo Castel, de El túnel. Pascual, abrí la caja. Hay ciento catorce. Catherine, ¿tiene otra foto del cochecito tomada de más lejos? Desde que mi perro se comió el pollo frito que le compré anoche, me acuerdo de haber pasado toda una tarde tratando de sacar la cabeza por el alambre de un gallinero. Quería alcanzar una uva que se le había caído a ese chico entre las ruedas. La uva la tengo en el bolsillo. Quisiera verme a mí."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je m’appelle Jeanne, comme la postière dans La Cérémonie. Catherine, c’est ma sacoche de livraison qui pend au guidon du landau. J’avais déjà recousu le fond avec du fil de pêche. Chaque fois qu’on lit à haute voix la légende de cette photo, je remonte les six étages avec le poulet. Est-ce que l’un de vous voudrait bien se poster au troisième avant qu’on la lise ? Je voudrais savoir ce que je fais en redescendant."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Oui, la boîte au poignet. J’ai envoyé un tirage de cette photo à chacun de mes fils avec un mot au dos : « Tu vois, je t’emmenais partout. » Je comptais bien qu’on ne pourrait pas savoir lequel c’était. Pascual, à vous aussi je l’ai écrit. Je viens d’apprendre que c’était vrai. Juan Pablo, dépliez la photo du côté du poulailler. J’avais dû la plier pour qu’elle tienne dans l’album. Jeanne, j’y suis, au troisième. Vous pouvez lire."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Gracias, Juan Pablo. Saque seis de las ciento catorce y déjelas caer otra vez, una a una, cuando vea que el perro traga. Que las oiga. Jeanne, leo lo que pone al pie de la foto: «De vuelta de la estación. No nos dejaron subir con el perro». Mamá, ¿por qué me ha dicho usted siempre que fuimos a ver el mar y que yo era demasiado pequeño para acordarme?"
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Ya está, Pascual. A la sexta moneda el perro se acostó y me dejó de mirar. Desdoblé la foto, Catherine. Hay veintitrés gallinas con la cabeza afuera. Pasé la uva de un extremo al otro de la foto para ver cuál me reconocía y las veintitrés siguieron la uva. Pascual, ¿usted de chico nos distinguía?"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Au quatrième, j’ai croisé une femme qui descendait avec ma sacoche. On s’est rangées deux fois du même côté et on a ri. Elle m’a demandé si j’étais nouvelle. Je suis en bas maintenant, Catherine. Entre le moment où vous avez vu descendre cette femme et celui où vous m’avez vue descendre, il s’est passé combien de temps ?"
+    },
+    {
+      "voice": "Catherine",
+      "text": "Jeanne, une seconde à peine. Quand j’ai bâillé, elle m’a mis l’index dans la bouche pour me faire rire. C’est vous que j’ai mordue. Pascual, tous les matins à cinq heures tu venais me soulever une paupière pour me demander si c’était aujourd’hui qu’on allait à la mer. La première fois que je t’ai dit qu’on y était déjà allés, tu m’as laissée dormir jusqu’à dix heures. Et vous, au milieu, à quelle distance de la Terre faudrait-il se placer aujourd’hui pour nous voir rentrer de la gare ? Je voudrais voir si je l’ai pris dans mes bras une fois le photographe parti."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Mamá, yo seguí levantándome a las cinco. A usted sí lo distinguía, Juan Pablo. Le pasaba la uva por el alambre y usted salía por un agujero que había detrás del gallinero y venía a ponérmela en la mano. Hasta las diez nos duraba una uva. Mamá, ¿me presta seis pesetas? Hay un tren a las once."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Pascual, disculpe. En cuanto vi que abría la mano para pedirle el dinero a su madre le puse la uva. Ni me di cuenta. Al señor del medio le quería preguntar si desde algún sitio se alcanza a ver quién le abrió al perro para que los siguiera a la estación. Me acuerdo perfectamente de lo que costaba levantar ese pasador con el pico."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Catherine, il vous manque un petit bout de dent en bas à gauche, non ? Pascual, avant de partir, vous voudrez bien relire la légende ? J’ai envie de revoir cette femme. J’ai l’impression de lui avoir plu. Et vous, au milieu, quand vous dites que personne n’a jamais regardé cette étoile, est-ce que vous vous comptez ?"
+    },
+    {
+      "voice": "Catherine",
+      "text": "Oui, Jeanne. J’ai cassé cette dent sur le manche d’une petite cuillère en essayant de retenir un bâillement. Pascual, tiens, voilà les six pesetas. Je vais laisser le chien chez la voisine et t’accompagner sur le quai. Quand tu ne me verras plus du tout, fais-moi encore un signe de la main. Je voudrais savoir si moi je te vois encore."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Gracias, mamá. Ya tengo el billete. Jeanne, ahí va: «De vuelta de la estación. No nos dejaron subir con el perro». Juan Pablo, tenga su uva. Mamá, ya no la veo. Le estoy diciendo adiós con la mano de la caja. Juan Pablo, ¿por dónde ha atajado usted? Acabo de cerrar la mano y tengo otra vez la uva."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "No atajé, Pascual. Asómese un poco más. Voy corriendo al lado del tren. Por favor, salude a su madre con la otra mano. Si se le vuelve a caer la uva voy a volver a buscarla."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Oui. Je voulais qu’elle se souvienne des deux fois où on s’était rangées du même côté, pour qu’à la troisième elle sache que je le faisais exprès. Au quatrième, elle a posé ma sacoche et m’a dit : « Allez-y doucement, je ne sais pas danser. »"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,147\n[At the center of the room you see one being: the astronomer who can tell, from any point in any universe, exactly when every star went out, and the last light from a star nobody ever looked at.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Catherine, they’ve all found something they recognize in one photo. Before you read the caption, is there anything in that picture you wish they hadn’t noticed?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "No, I didn’t count myself. Jeanne, if Pascual reads it again, that woman might think she’s meeting you for the first time. Is there anything you’d rather she remembered?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Catherine, light from that afternoon has travelled one light-year for every year since the photograph. But the question you asked Pascual doesn’t need an old picture. He waved after he couldn’t see you. Did you see him?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Juan Pablo Castel",
+      "text": "The engine driver knew when to give way. I don’t know how he explained the sound to anyone on the platform."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I like that she could turn and keep hold of you while she put the light back on."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pascual Duarte",
+      "text": "I thought he’d stop once he didn’t have to bring the grape back. I wouldn’t have thought to run for the seeds."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine",
+      "text": "You did finally let someone get you up for the sea. I like that it didn’t have to be light for you to know you were there."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jeanne",
+        "lang": "es",
+        "line": "Levanté la mano de tu madre para que diera una vuelta. Por debajo pasaste tú. Se apagó la luz de la escalera. Tu madre apretó el botón con el codo por si venías con alguien.",
+        "translation": "I raised your mother’s hand so she could turn around. You passed underneath. The stairwell light went out. Your mother pressed the button with her elbow in case you were coming with someone."
+      },
+      {
+        "id": "P2",
+        "voice": "Juan Pablo Castel",
+        "lang": "es",
+        "line": "El maquinista me hizo señas de que pasara yo adelante.\nA las ocho y cuarto me agaché a picotear un bichito.\nEn los doce vagones sonaron las cucharitas contra las tazas.",
+        "translation": "The engine driver signaled for me to go ahead of him.\nAt a quarter past eight I bent down to peck at a little bug.\nIn all twelve carriages the teaspoons rang against the cups."
+      },
+      {
+        "id": "P3",
+        "voice": "Catherine",
+        "lang": "es",
+        "line": "Sí, Pascual, te vi. Después bostecé a propósito. La vieja que barría el andén dejó la escoba, me levantó un párpado con el pulgar y me dijo: «Mamá, es hoy». Llegamos al mar de noche.",
+        "translation": "Yes, Pascual, I saw you. Then I yawned on purpose. The old woman who was sweeping the platform put down the broom, lifted one of my eyelids with her thumb and said to me, “Mama, it’s today.” We reached the sea at night."
+      },
+      {
+        "id": "P4",
+        "voice": "Pascual Duarte",
+        "lang": "es",
+        "line": "Me preguntáis, hijos, de qué color era el mar. Al entrar en el túnel me comí la uva para que Juan Pablo dejara de correr. Al salir seguía corriendo con la mano ahuecada bajo mi barbilla por si quería escupir las pepitas. La palma era de un amarillo muy pálido.",
+        "translation": "You ask me, children, what color the sea was. On entering the tunnel I ate the grape so that Juan Pablo would stop running. On coming out he was still running with his hand cupped under my chin in case I wanted to spit out the seeds. The palm was a very pale yellow."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Juan Pablo Castel",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Pascual Duarte",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Catherine",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "line": "Me preguntáis, hijos, de qué color era el mar. Al entrar en el túnel me comí la uva para que Juan Pablo dejara de correr. Al salir seguía corriendo con la mano ahuecada bajo mi barbilla por si quería escupir las pepitas. La palma era de un amarillo muy pálido.",
+  "translation": "You ask me, children, what color the sea was. On entering the tunnel I ate the grape so that Juan Pablo would stop running. On coming out he was still running with his hand cupped under my chin in case I wanted to spit out the seeds. The palm was a very pale yellow.",
+  "lang": "es"
+}
