@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T21:00:00.000Z",
+  "summonedAt": "2026-12-14T21:03:38.939Z",
+  "summonedAtLocal": "2026-12-15T04:03:38.939+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Emma Bovary",
+    "王佳芝",
+    "Nicole Horner",
+    "Jeanne"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Emma Bovary",
+      "text": "Je prends le nom d’Emma Bovary, dans Madame Bovary. J’ai commandé par téléphone un poulet pour mon chien. Le patron m’a fait écouter la bande pour me prouver que j’avais dit « sans frites ». Pendant qu’on écoutait, un deuxième poulet est parti de la cuisine à mon adresse. Au commissariat ils ont écouté la bande deux fois. J’ai quatre poulets et on m’a débité quatre fois douze dollars. C’est moi qui ai la bande à présent. Est-ce que l’un de vous saurait la lire des yeux ?"
+    },
+    {
+      "voice": "王佳芝",
+      "text": "我叫王佳芝，名字是从张爱玲的《色，戒》里借来的。爱玛，带子给我看看，先别放。我一听见人说话，舌头底下就往外冒酒。今天我去戒酒会领这块十周年纪念章，大家挨个儿起来祝贺我，我吐了满满一保温瓶。刚才镜子里凯瑟琳·德·美第奇跟我说话，我咽了一口。爱玛，你说到薯条的时候，我又咽了一口。你们当中有没有谁说起话来我能放心听的？"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "Je prends le nom de Nicole Horner, du film Les Diaboliques. Mademoiselle Wang, je vous écris au dos de ma feuille de service. À la radio, c’est moi qui fais le petit chien qui mange du poulet. On avait essayé avec celui qui est sous ma chaise, mais il mange trop proprement. Ça fait onze ans que je viens le mardi avec ma soucoupe bleue. Ce soir on le fait mourir. Vous voulez bien le sortir pendant que j’enregistre ? Il connaît le chemin et vous n’aurez pas à lui parler."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "J’écris à la suite de Nicole. Je prends le nom de Jeanne, la postière de La Cérémonie, de Claude Chabrol. Le rire de fille qu’on passe le dimanche après chaque imitation du président, c’est le mien. À chaque passage mon chien touche douze dollars. C’est moi qui ai gardé la bande. Nicole, chez vous, qu’est-ce qu’on fait des petits bouts qu’on coupe au montage ? Je donnerais cher pour avoir les dix secondes d’avant. J’avais dix-sept ans, j’ai ri à en pisser dans ma culotte et je ne sais plus du tout de quoi."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Wang, voilà la cassette. Je t’écris sur la boîte. Jeanne, on est lundi. Regarde si ton chien a touché quarante-huit dollars aujourd’hui. Juste avant que je dise « sans frites », on entend une fille rire à n’en plus finir. Au téléphone j’avais cru qu’elle se moquait de moi. Je venais de demander qu’on enlève la peau du poulet et qu’on me la mette à part, pour moi."
+    },
+    {
+      "voice": "王佳芝",
+      "text": "爱玛，对不起，我把带子拉出来看了，什么也看不出来。我拿铅笔给你卷回去了。妮可，我带它出去。你先当着我的面叫它一声，等它跑到你跟前，你再叫一声佳芝，好不好？我想试试，话不是对我说的，跟对我说的，有没有分别。我家里人吃饭的时候已经写了九年的字了。我每天吃完饭坐电车去听别人打电话。"
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "Jeanne, ma mère emporte les chutes le vendredi pour attacher ses pieds de tomates. Vous aviez dix-sept ans en quelle année ? Mademoiselle Wang, je pose le crayon et je l’appelle. « Nicole ! » Le voilà sur mes genoux. C’est ce qu’il entend crier dans le couloir depuis onze ans quand c’est à nous d’entrer. Maintenant je vous regarde bien en face. « 佳芝 ! »"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "À mon père. Quand je demande au téléphone « C’est toi, papa ? », il répond « Un instant, madame, je vais vous la chercher » et il monte dans ma chambre. Si je ris, il me reconnaît tout de suite. Lundi dernier j’ai attendu pour voir qui allait décrocher en haut. Nicole, j’ai eu dix-sept ans en juin 1974. Emma, il y a bien quatre versements de douze dollars aujourd’hui. Tu veux bien que je t’achète les quatre poulets avec l’argent du chien ? Tu gardes la peau et je voudrais écouter ce que tu as dit au garçon, au mot près."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Jeanne, achète-m’en trois. Mon chien a mangé le premier. Je te laisse écouter la bande une fois si tu prends aussi celui qui va arriver. D’abord j’ai une question à poser à la personne du milieu. En juin 1974, dans les dix secondes avant que Jeanne se mette à rire, est-ce qu’on m’entend déjà dire : « Vous pourriez me l’éplucher, s’il vous plaît ? C’est pour le chien. Non, les épluchures, c’est pour moi » ?"
+    },
+    {
+      "voice": "王佳芝",
+      "text": "妮可，你叫它的时候我吐了一口在保温瓶盖里。你叫佳芝的时候，一滴也没有。我没想到我会这么失望。中间那位，你能替我听听昨天晚上八点一刻六路电车最后一排的那通电话吗？男的说这个星期天他又来不了了。我只想知道电话那头有没有人，别告诉我是谁。那男的是我丈夫。他每天比我晚一站上车。"
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "佳芝, voilà sa laisse. Vous pouvez descendre tous les deux, je vous vois de la cabine jusqu’à l’arrêt du tramway. Jeanne, en 74 maman ne faisait que des haricots à rames. Elle enroulait les bandes sur des bobines de fil vides à la fin de la saison. J’ai une question pour la personne du milieu. Tous les mardis je laisse un morceau de poulet dans la soucoupe devant le micro pendant que je vais à la caisse toucher mes douze dollars. Quand je ne suis pas là, est-ce qu’on l’entend manger ?"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "D’accord, Emma. Voilà les quarante-huit dollars. Attends que 佳芝 soit sortie avec le chien pour mettre la cassette. Lundi dernier, en haut, une fille a décroché. Je lui ai demandé si on pouvait se voir. Elle a mal bouché le cornet avec sa main et je l’ai entendue dire tout bas : « Papa, qu’est-ce que je lui dis ? » À vous, au milieu, je voudrais demander si, les jours où je ris tout de suite, on entend quand même la fille décrocher en haut."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Je vois 佳芝 à l’arrêt. J’ai pris les quarante-huit dollars et j’ai mis la cassette. Jeanne, pendant que la petite riait sur la bande, j’ai eu tellement envie de te faire rire aussi que j’ai rappelé le restaurant devant toi. « Excusez-moi, monsieur, est-ce que vous pourriez lui remettre sa peau, finalement ? Mon chien ne l’a pas reconnu. » Le sixième, c’est moi qui le paie."
+    },
+    {
+      "voice": "王佳芝",
+      "text": "谢谢你。电话那头有人，我就放心了。有一阵我以为他每天跑到下一站去赶车，专为让我喝上两口。妮可，你从窗口看得见我吧？我把纪念章别到狗项圈上了。麻烦你给我家里打个电话，告诉我丈夫我今天领了章，想带条狗回来过夜。你别挂，等他走到饭桌旁边写字。你问问他，家里又没有我，他写给谁看呢？"
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "佳芝, je vous vois. Vous pouvez le garder cette nuit. J’ai fait la mort du chien en une seule prise et j’ai appelé votre mari. Je lui ai dit pour la médaille et pour le chien. J’ai attendu. On entend très bien le crayon à bille sur la toile cirée. Je lui ai demandé pour qui il écrivait puisque vous n’étiez pas là. Il m’a dit : « Pour vous, madame. Ah merde, vous voyez pas. » Il vient de me lire son papier : « Est-ce que la dame qui fait le chien veut rester coucher aussi ? »"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je voulais entendre papa lui dire : « Demande-lui si elle veut bien me voir aussi. » Emma, il va falloir retourner le coussin du fauteuil. J’ai fait le numéro de papa pendant que je riais encore. C’est la fille qui a décroché. Elle m’a laissé rire un bon moment et puis elle a dit : « C’est toi, papa ? » Je lui ai dit : « Un instant, madame, je vais vous la chercher. »"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,149\n[At the center of the room you see one being: the empire that has kept a copy of every sound made within its borders, and a citizen whose voice exists only while nobody is recording it.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Jeanne, before they look for the missing ten seconds, is there anyone you’d still let hear you laugh like that? Wang, you can write your answer. I can read without moving my mouth."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Wang, there was someone on the other end. I won’t tell you who. Jeanne, when you asked to meet her, did you want her to say yes, or did you want to hear what your father would tell her?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Emma, the girl had already started laughing before you said the peels were for you. I can play you the ten seconds. But I think Jeanne just made a laugh I’d rather hear again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nicole Horner",
+      "text": "I like that he found a way to tell the two of you apart without giving either of you a new name."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "王佳芝",
+      "text": "He asked you first. I didn’t expect him to ask the dog too, instead of taking your word for both of you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I’d been trying to hear who was upstairs. I didn’t think to ask whether your house had stairs."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Emma Bovary",
+      "text": "I like that when the order finally came as you wanted it, you needed someone else to get it off."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nicole Horner",
+        "lang": "zh",
+        "line": "那晚我留下来过夜了。隔着两道门，我听见有人用圆珠笔在铺着油布的饭桌上写「妮可」。我俩都下了床。那边又写：「穿拖鞋的那个。」",
+        "translation": "That night I stayed over. Through two doors I heard someone writing “Nicole” with a ballpoint pen on the oilcloth-covered dinner table. We both got out of bed. From the other side came more writing: “The one in slippers.”"
+      },
+      {
+        "id": "P2",
+        "voice": "王佳芝",
+        "lang": "zh",
+        "line": "那天晚上，两位妮可都在我们家过夜。半夜你爸爸问我渴不渴。我说渴。他就撑起半个身子，越过我，贴着狗耳朵又问了一遍。",
+        "translation": "That evening both Nicoles spent the night at our house. In the middle of the night your father asked me if I was thirsty. I said I was. So he propped himself halfway up, leaned across me and asked again with his mouth against the dog’s ear."
+      },
+      {
+        "id": "P3",
+        "voice": "Jeanne",
+        "lang": "zh",
+        "line": "孩子们，外公留给你们的那双拖鞋是往手上穿的。咱家没有二楼。他每回在电话里答应上楼去叫我，就把拖鞋套在手上，沿着饭桌一步一步慢慢往上走。下楼的时候我把两只手也搁到桌上，光着脚跟他一起跑下来。",
+        "translation": "Children, the slippers your grandfather left you are worn on the hands. Our house has no second floor. Every time he promised someone on the telephone that he would go upstairs to fetch me, he slipped the slippers onto his hands and slowly walked up along the dining table, step by step. On the way down I put both my hands on the table too and ran down with him barefoot."
+      },
+      {
+        "id": "P4",
+        "voice": "Emma Bovary",
+        "lang": "ja",
+        "line": "六羽目の鶏の皮は、背中で小さな貝ボタンを七つ留めるようにできていた。\n一番上のがどうしても外せなくて、二階の娘を呼んだ。\n「ほら、後ろ向いて」と娘は言った。\n私は髪を両手で持ち上げた。",
+        "translation": "The sixth chicken’s skin was made to fasten up the back with seven little shell buttons.\nI couldn’t undo the top one no matter what I did, so I called the girl upstairs.\n“Come on, turn around,” the girl said.\nI lifted my hair with both hands."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nicole Horner",
+        "candidate": "P3"
+      },
+      {
+        "voice": "王佳芝",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Emma Bovary",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "line": "孩子们，外公留给你们的那双拖鞋是往手上穿的。咱家没有二楼。他每回在电话里答应上楼去叫我，就把拖鞋套在手上，沿着饭桌一步一步慢慢往上走。下楼的时候我把两只手也搁到桌上，光着脚跟他一起跑下来。",
+  "translation": "Children, the slippers your grandfather left you are worn on the hands. Our house has no second floor. Every time he promised someone on the telephone that he would go upstairs to fetch me, he slipped the slippers onto his hands and slowly walked up along the dining table, step by step. On the way down I put both my hands on the table too and ran down with him barefoot.",
+  "lang": "zh"
+}
