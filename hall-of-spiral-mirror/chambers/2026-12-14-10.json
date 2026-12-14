@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T10:00:00.000Z",
+  "summonedAt": "2026-12-14T10:05:00.000Z",
+  "summonedAtLocal": "2026-12-14T17:05:00+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Manon Lescaut",
+      "text": "Je m’appelle Manon Lescaut, du roman Manon Lescaut. Ce matin, en me rinçant la bouche, j’ai craché trois dents de lait. J’ai compté les miennes deux fois, j’en ai bien trente-deux. J’ai mis les petites dans ma boîte à pastilles. Dans ma glace, Catherine de Médicis déshabille un petit garçon pour le coucher. Je voudrais voir s’il lui manque des dents. Qui sait faire rire un gosse de six ans ?"
+    },
+    {
+      "voice": "Henri Verdoux",
+      "text": "Henri Verdoux, du film Monsieur Verdoux. Je sais roter « Bonjour, Madame la marquise » et me répondre en fausset. Approchez la glace, Manon. Tenez, prenez ma sonnette et coincez bien le battant avec le pouce. Dès que je rote, elle sonne toute seule et en bas on me remet un poulet à la broche. J’aimerais bien avoir faim une fois avant de me remettre à table."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Thérèse Raquin, du roman Thérèse Raquin, d’Émile Zola. Chaque fois que mon loulou de Poméranie avale une bouchée de poulet, quelqu’un me gratte derrière l’oreille gauche. Hier je lui ai donné les deux blancs. Il se sauve sous le lit maintenant quand j’ouvre mon poudrier. Tenez, il me reste un petit bout de blanc dedans. Manon, vous qui avez les ongles longs, vous voudriez bien essayer de me gratter là, dans le pli ? J’aimerais bien le laisser dormir."
+    },
+    {
+      "voice": "Michel",
+      "text": "Michel, du film Pickpocket. Thérèse, vous avez deux petits grains de beauté dans le pli, l’un au-dessus de l’autre, non ? C’est moi qui vous gratte. Je reconnais au toucher le fermoir de votre boucle d’oreille. Ce matin ma main droite a payé le poulet douze dollars. Je n’avais pas un sou. Henri, faites-moi le plaisir de compter votre argent. Je vais lâcher mon poignet pour voir à qui elle le prend."
+    },
+    {
+      "voice": "Manon Lescaut",
+      "text": "Je tiens le battant, Henri. Thérèse, penchez la tête, je peux vous gratter de la gauche. Là ? Tiens, il bâille. Il lui en manque une seule, en haut, devant. Henri, ouvrez donc ma boîte. Sur chacune des trois dents, du côté qui touche la langue, il y a un petit M que j’ai gravé à l’épingle ce matin sur la première. Je n’avais pas encore craché les deux autres. Allez-y pour la marquise, je vais tâcher de garder la bouche ouverte."
+    },
+    {
+      "voice": "Henri Verdoux",
+      "text": "Douze dollars, Michel, en billets d’un. Lâchez. Oui, Manon, trois M, et trois fois le petit accroc à droite où l’épingle a dû déraper. Attention, je gonfle les joues. « BÔÔÔNJOUR, MADAME LA MARQUISE ! » « Un instant, Henri, je mets mes dents et je vous mords ! » Dites donc, Thérèse, pendant que je faisais la dame, j’ai failli vous prendre le bout de blanc. Rouvrez donc un peu votre poudrier, pour voir."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Oui, Manon, là. C’est bon, mais je vous entends encore parler. Michel, vous me bouchez l’oreille gauche avec le pouce et je n’entends plus rien des deux côtés. C’est ça que j’aime. Henri, j’ouvre le poudrier sous mon jupon pour étouffer le déclic. Servez-vous. Non, attendez un peu. Vous pourriez refaire la dame ? J’ai envie de lui donner le morceau entre les dents, à elle."
+    },
+    {
+      "voice": "Michel",
+      "text": "Oui, Thérèse, j’avais déjà le pouce dans votre oreille quand le dernier billet m’a glissé des doigts. Je lâche mon poignet. Vous m’entendez encore ? Thérèse ? Henri, j’ai la main dans votre poche. Il y en a déjà une dedans qui me compte les billets un à un dans la paume. Remuez donc le petit doigt, que je sache si c’est vous."
+    },
+    {
+      "voice": "Manon Lescaut",
+      "text": "Henri, il a ri. Il a même essayé de roter en faisant la dame et il a eu le hoquet. Je lui ai montré ma boîte. Il m’a dit : « Dis, c’est encore ce soir qu’on me l’arrache ? » J’ai dit non. Qu’est-ce que j’en sais, moi ? Il veut que je lui rende la première. Henri, quand vous avez ouvert la boîte, il y en avait une de coincée dans la charnière, non ?"
+    },
+    {
+      "voice": "Henri Verdoux",
+      "text": "Oui, Manon, je l’ai dégagée avec l’ongle et je l’ai laissée à part dans le couvercle. Michel, regardez, je remue les deux petits doigts, un de chaque côté de mon nez. Tiens, je sens des genoux dans le creux des miens. Thérèse, je crois qu’elle se tient debout juste derrière moi. Gardez le morceau à la hauteur de ma bouche. Je m’accroupis. Si elle vous en laisse un bout, même tout petit, je le veux bien."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Michel, ôtez le pouce une seconde, la dame me parle. Oui, madame, je peux vous le tenir pendant que vous tirez dessus. Oh, elle a de la force dans les gencives ! Henri, elle vous en a laissé un long fil au coin de sa bouche. Elle se baisse, allez-y. Michel, depuis quand est-ce qu’il gratte à la porte, mon petit chien ?"
+    },
+    {
+      "voice": "Michel",
+      "text": "Je l’ai ôté, Thérèse. Il gratte depuis que le petit a le hoquet. Je vais lui ouvrir de la gauche. Henri, le petit doigt n’a pas bougé dans votre poche. Par contre, à chaque hoquet, tout le bras sursaute jusqu’au coude. Manon, demandez donc au petit combien on lui laisse sous l’oreiller pour une dent. J’ai bien peur qu’il vous dise quatre dollars."
+    },
+    {
+      "voice": "Manon Lescaut",
+      "text": "Tiens, petit, prends celle du couvercle. Oui, tu peux aussi garder la boîte. Tu ne me dois rien du tout. Dis, combien on te laisse sous l’oreiller pour une dent ? Quatre dollars, Michel, vous aviez raison. Seulement, hier soir, il a déchiré un tout petit peu le coin du premier billet à mesure qu’on le lui glissait dans la main. Les trois autres étaient déjà déchirés. Comment sont les vôtres ?"
+    },
+    {
+      "voice": "Henri Verdoux",
+      "text": "Manon, il me reste un seul petit coin de billet dans la couture de ma poche. Tenez, Michel, voyez donc à combien des vôtres il va. Un peu plus bas, madame, s’il vous plaît. Merci. Bon Dieu, que j’ai faim ! Manon, rendez-moi ma sonnette, je vais descendre la leur rendre. Oui, madame, j’ai fini le poulet. Ça vous ennuierait de rester penchée encore un tout petit peu ?"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Laisse ouvert, Michel, merci. Tiens, mon petit, sens le poudrier, il est vide. Regardez bien sa gorge quand je vais lui dire un mot. « Encore. » Vous avez vu ? Il a appris à avaler à vide. Et j’ai de nouveau votre pouce dans l’oreille, Michel. Allez, va te coucher, mon petit. Encore."
+    },
+    {
+      "voice": "Michel",
+      "text": "La porte reste ouverte. Le coin va aux douze, Henri. Tiens, petit, voilà tes quatre dollars. Compte bien. Les huit autres, je les plie en deux et je les mets dans la poche intérieure de mon veston. Attends, Thérèse, je t’enlève le pouce. Je tiens à ce que tu m’entendes. Ceux-là, c’est moi qui les ai volés. De la main gauche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[You see one being: the law that keeps cause forever ahead of its effects, and the first effect to arrive before the universe that could have caused it.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Henri, don’t wait for the boy to laugh. I want Manon to see his mouth before you’ve made a sound. Michel, tell Thérèse whether your hand was already behind her ear when the money left."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Thérèse, I heard you ask for the woman, not the voice. Henri, can you give her another chance to feed the woman without making the voice first?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Before the boy tells you the price, I’d like him to be able to get one tooth back without borrowing from his next one. Manon, you have the box. Michel, leave the door open."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The boy has his tooth and four dollars. Michel, you just told her what the hand did when it was yours to move. I’m still waiting to see who pays on the night the boy has nothing left to put under the pillow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "You put the hand that took the money under his pillow. I like that the boy doesn’t ask whose it is before checking what’s loose."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "The strongest part is that you knew a way to make him swallow less and didn’t use it. I want to know which one of those calls you would miss."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Henri Verdoux",
+      "text": "You found a way for both people to be reaching up, even when one is already two stairs below the other."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Manon Lescaut",
+      "text": "Wilhelm had to see what was already carved before he got to choose. I like that the old tooth stayed on the table."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Michel",
+        "lang": "de",
+        "line": "In der ersten Nacht, in der er nichts mehr unters Kopfkissen zu legen hatte, schob ich meine linke Hand darunter. Der Junge prüfte jeden Finger einzeln. »Der hier wackelt schon«, flüsterte er jemandem zu, um mich nicht zu wecken.",
+        "translation": "On the first night he had nothing left to put under his pillow, I slipped my left hand underneath it. The boy tested each finger separately. “This one’s already loose,” he whispered to someone so as not to wake me."
+      },
+      {
+        "id": "P2",
+        "voice": "Thérèse Raquin",
+        "lang": "de",
+        "line": "Immer schön der Reihe nach, Kinder, sonst kriegt der kleine Hund Angst.\nSo hab ich euch das damals erklärt.\nDabei hätte er nur einmal schlucken müssen, wenn ich euch alle vier auf einmal gerufen hätte.",
+        "translation": "One at a time now, children, or the little dog will get scared.\nThat’s how I explained it to you back then.\nAnd yet he’d only have had to swallow once if I’d called all four of you at once."
+      },
+      {
+        "id": "P3",
+        "voice": "Manon Lescaut",
+        "lang": "de",
+        "line": "Jedem Kind in unserer Familie habe ich den Zahn mit meinem M auf den Tisch gelegt und gefragt, mit welchem Buchstaben sein Name anfangen soll. Wilhelm, du warst der Erste, der mir gegenübersaß.",
+        "translation": "For every child in our family I put the tooth with my M on the table and asked which letter their name should begin with. Wilhelm, you were the first to sit opposite me."
+      },
+      {
+        "id": "P4",
+        "voice": "Henri Verdoux",
+        "lang": "de",
+        "line": "Als ich aufstand, um eure Großmutter zu küssen, richtete sie sich auch auf. Ich stieg auf einen Schemel, sie stellte sich auf die Zehenspitzen. Erst auf der Treppe wurden wir uns einig. Zwei Stufen unter mir sagte sie mit meiner tiefen Stimme: »Noch ein bisschen tiefer, gnädige Frau.«",
+        "translation": "When I stood up to kiss your grandmother, she straightened up too. I climbed onto a stool, she stood on tiptoe. Only on the stairs did we come to an agreement. Two steps below me she said in my deep voice, “A little lower still, madam.”"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Henri Verdoux",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Manon Lescaut",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Manon Lescaut",
+    "Henri Verdoux",
+    "Thérèse Raquin",
+    "Michel"
+  ],
+  "lang": "de",
+  "line": "Jedem Kind in unserer Familie habe ich den Zahn mit meinem M auf den Tisch gelegt und gefragt, mit welchem Buchstaben sein Name anfangen soll. Wilhelm, du warst der Erste, der mir gegenübersaß.",
+  "translation": "For every child in our family I put the tooth with my M on the table and asked which letter their name should begin with. Wilhelm, you were the first to sit opposite me."
+}
