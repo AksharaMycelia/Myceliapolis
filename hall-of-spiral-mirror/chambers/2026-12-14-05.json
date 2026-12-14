@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T05:00:00.000Z",
+  "summonedAt": "2026-12-14T05:04:10.000Z",
+  "summonedAtLocal": "2026-12-14T12:04:10+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Mona Bergeron",
+      "text": "Je m’appelle Mona Bergeron, du film Sans toit ni loi. C’est moi qui ai livré le poulet. Depuis, chaque fois que le petit chien veut sortir, je gratte la porte la plus proche. Hier, dans le train, j’ai fait ça de Dijon à Lyon. La cabine de plage à roulettes, là, elle est à moi. Qui veut bien m’y enfermer et aller voir ce qu’il fait de ses pattes quand c’est moi qui veux sortir ?"
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Je suis Harry Caul, du film Conversation secrète. Entre, Mona, je pousse le verrou. Depuis le dîner, quand je ferme les yeux, je vois par les yeux du petit chien. Pour les pattes de devant, ça va. Pour celles de derrière, il faudra que quelqu’un incline un peu mon miroir de barbier. Après, j’aimerais qu’on me laisse seul avec lui. Je voudrais me voir dormir et je n’arrive pas à m’endormir tant qu’il me regarde."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Je suis Thérèse Raquin, du roman Thérèse Raquin, de Zola. Je t’incline ta glace, Harry. Il vient de lever la patte arrière gauche. Je l’ai senti. Chaque fois que je fais le tour de cette salle, je retrouve un bout de ma figure par terre. La lame de parquet sur laquelle il se tient, c’est ma lèvre supérieure. Mona, si je la descelle, tu me laisseras la passer par la petite fenêtre de ta cabine ? Je voudrais sentir un peu l’air de la mer avant qu’on me remette de la cire."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je suis la marquise de Merteuil, du roman Les Liaisons dangereuses. On m’a enterrée mardi. Pour les livraisons, on me réveille parce qu’il faut ma signature. Mona, tu m’as laissé ton casque sur la tête pour me faire rire et j’ai signé tout de suite. J’ai eu tort. Cette fois, j’ai dévissé la pointe de mon stylo sous la table. Je voudrais rester jusqu’à ce que le petit ait fini de manger. Je ne sais même pas s’il vient me voir après."
+    },
+    {
+      "voice": "Mona Bergeron",
+      "text": "Oui, Thérèse, passe ta lèvre. Je relève le store du côté du large. Harry, tu peux dormir un peu. La patte gauche, c’était pas moi. Depuis que tu m’as enfermée ici, au sec, avec la certitude que personne ne va me foutre dehors cette nuit, j’ai plus du tout envie de sortir. Madame, vous avez encore mon casque sur la tête ? Dans la doublure, au-dessus de l’oreille droite, il y a douze dollars. Si on vous réveille pour le petit déjeuner, payez d’avance pour nous deux."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Madame, il vient vous voir entre les bouchées. Il fait les trois derniers pas à reculons pour s’asseoir sur vos pieds. Il a fallu que j’ouvre les yeux pour le savoir. Thérèse, laisse ma glace comme ça, je me vois très bien couché d’ici. Madame, vous me raconteriez tout bas quelque chose d’assez long que vous connaissez bien ? Quelque chose dont je n’aurai pas trop envie de savoir la suite."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "J’ai trois poils assez longs à gauche. Quand le vent vient de la droite, il y en a un qui me rentre dans le nez. Tiens, Mona, prends par le bout où il y a encore un clou. Encore un peu. Là. Ah, ça fait du bien. Dans ma glace il y a Catherine de Médicis. Elle vient de se pincer le nez entre deux doigts et le poil ne me gêne plus. Madame, vous qui avez été à la cour, est-ce qu’on peut lui demander de lâcher ?"
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Thérèse, tendez-lui mon mouchoir du côté où elle se pince le nez. Elle va lâcher pour le prendre. Mona, j’ai payé votre petit déjeuner. Il faut que le mien reste à payer. Harry, je sens son poids maintenant que j’ai retiré mes souliers. Je vais vous dire tout bas où je range mon linge. Dans le premier tiroir de la commode de droite, il y a douze serviettes qui ont rétréci. Les six du dessus ont rétréci dans la largeur. Les six du dessous ont rétréci également dans la largeur."
+    },
+    {
+      "voice": "Mona Bergeron",
+      "text": "Madame, j’ai enlevé mes godasses aussi. Ça y est, j’ai envie de sortir. Je voudrais m’asseoir par terre à côté de vous, mettre mes pieds à la place des vôtres pendant qu’il mange et qu’il se trompe en reculant. Thérèse, d’où tu es, tu vois ses pattes ? J’ai les deux mains sur ta lèvre et il y a quelqu’un qui gratte tout en bas de la porte, de mon côté."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Mona, je tire le verrou. Pousse un peu, j’ai dû coincer la manche de ma veste en dessous. Madame, je me suis vu dormir. Quand vous vous êtes arrêtée, c’est moi qui ai continué à dire où vous rangez votre linge. Dans le deuxième tiroir de la commode de droite, il y a une petite chemise de garçon dont vous avez décousu les initiales. Est-ce que c’est vrai ?"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Mona, il gratte de la patte avant droite, mais dans le fond de son plat. Il y a des petits copeaux de peinture bleue dans la sauce. C’est bleu chez toi, en bas de la porte ? Tu peux me lâcher la lèvre, j’ai calé le clou dans la rainure du store. Madame, ça a marché pour le mouchoir. J’ai dû faire le tour pour vous le rapporter et maintenant j’ai le nez par terre entre vos pieds. Mona, à mon avis, il y a très peu de chances qu’il se trompe."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Oui, Harry. J’ai décousu les initiales pour la donner et puis je l’ai gardée. Mon fils a soixante-deux ans. Si vous le voyez, dites-lui qu’il suffit de m’envoyer n’importe quoi contre signature. Il me fait dire des messes à un prix fou et je n’entends rien du tout. Mona, asseyez-vous, je retire mes pieds. S’il se trompe, laissez-le bien s’installer avant de bouger les orteils. Vous allez voir ce qu’il fait avec ses fesses."
+    },
+    {
+      "voice": "Mona Bergeron",
+      "text": "Oui, Thérèse, c’est bleu. Et il y a de la sauce sur la manche de Harry. Tiens, Harry, t’es libre. Madame, il m’a coincé le gros orteil entre les fesses. Ça fait trois fois que je le retire et trois fois qu’il vient le rechercher à reculons. La deuxième fois, il s’est retourné pour voir qui riait. La troisième fois, il savait que c’était moi."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Madame, quand il s’est retourné, j’ai vu nos deux figures côte à côte dans ma glace. J’ai quarante-neuf ans. J’ai tout de même refait le calcul en partant de mon année de naissance. Mona, tu veux bien lui livrer ma glace demain matin contre signature ? J’irai la reprendre le soir. J’en ai besoin tous les jours."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Mona, laisse le store levé cette nuit, tu veux bien ? De temps en temps il y a un peu d’eau de mer qui me mouille la lèvre. Tout à l’heure, en me passant la langue dessus, j’ai fait tomber un monsieur de sa chaise pliante. J’ai cru qu’il allait venir gueuler à la fenêtre. Il a enlevé ses lunettes, il les a mises dans leur étui et il s’est rassis exactement au même endroit."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Harry, je signerai le soir quand vous viendrez reprendre votre glace. Ça nous fera toute la journée. Le petit a fini de manger. Il est venu s’essuyer la gueule dans ma jupe des deux côtés. Je peux revisser mon stylo. Non, si c’était mon fils, je fermerais les yeux. À quatre ans, pour me réveiller, il me soulevait une paupière avec les deux pouces et il me disait tout bas dans l’œil : « C’est moi. » Je voudrais voir comment il s’y prend à soixante-deux ans."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am one being: a universe in which every point has a reflection, and the point whose reflection never came. There is still a whole side of this room I have never seen."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Harry can see what the dog sees, but Mona wants to know what he does when nobody asks him to look. I'm leaving both of you your view. Thérèse, what would tell you the air had reached your lip rather than just the floor?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can now hear the other side of the room, but only when someone repeats a sentence without adding information. Please don't repeat anything for my benefit. I want to find out what repeats when no one is trying to let me in."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Madame, I thought your son paid for the masses because he wanted to speak to you. You said you hear nothing. If he sends something for you to sign for and turns up with it himself, would you let him find you awake?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I was waiting to hear from the side I'd never seen. All this time I could have made a sound myself. I'll knock once from this side, and once again in exactly the same place."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "I was watching the mirror and missed that the two people not being shaved were the ones who made it work."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "The photo answers his question but doesn't answer theirs. I like that he goes on drawing anyway, and that someone who hasn't understood him yet can still watch for traffic."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "La marquise de Merteuil",
+      "text": "She finally gets to see how he does it at sixty-two. I like that the grandson already needs him for something else."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mona Bergeron",
+      "text": "I like the moment when a mother in a mirror has an expression nobody on this side thought to make."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "La marquise de Merteuil",
+        "lang": "es",
+        "line": "A los sesenta y dos años mi hijo me levantó el párpado con los dos pulgares y me dijo bajito en el ojo: «Sujétame las gafas, mamá, que se me caen». Le puse un dedo en el puente de las gafas. Y de abajo, de muy abajo, oí: «Papá, cuando acabes de mirar, aúpame».",
+        "translation": "At sixty-two my son lifted my eyelid with both thumbs and said softly into my eye, “Hold my glasses for me, Mum, they’re slipping off.” I put a finger on the bridge of his glasses. And from below, from way down below, I heard, “Dad, when you’re done looking, lift me up.”"
+      },
+      {
+        "id": "P2",
+        "voice": "Harry Caul",
+        "lang": "es",
+        "line": "El día que cumplí sesenta y dos años le afeité el bigote al hijo de la señora, que ya tenía setenta y cinco. La señora nos sostenía el espejo. Para que yo pudiera pasar la navaja por debajo de la nariz, los tres estiramos el labio de arriba.",
+        "translation": "On the day I turned sixty-two I shaved off the mustache of the lady’s son, who was already seventy-five. The lady was holding the mirror for us. So that I could pass the razor under the nose, all three of us stretched our upper lip."
+      },
+      {
+        "id": "P3",
+        "voice": "Thérèse Raquin",
+        "lang": "zh",
+        "line": "你们外公年轻时，逢人就从皮夹里掏出一张海滩的照片，说，这是我女朋友。人家问，哪一位呀？他就蹲下来，把照片搁在人行道上，掏出半截粉笔，顺着海岸线接着画。画到我嘴角的时候，总得有人替他看着点儿车。",
+        "translation": "When your maternal grandfather was young, he’d pull a photograph of a beach out of his wallet for everyone he met and say, This is my girlfriend. People would ask, Which one? He’d squat down, put the photograph on the pavement, take out half a stick of chalk and carry on drawing along the coastline. By the time he got to the corner of my mouth, somebody always had to keep an eye on the traffic for him."
+      },
+      {
+        "id": "P4",
+        "voice": "Mona Bergeron",
+        "lang": "es",
+        "line": "Te llevaba en brazos cuando el niño del espejo del rellano te dijo adiós con la mano. Tú ya no lo veías y di dos pasos hacia atrás. Hijo, si hubieras visto la cara que puso su madre al ver que volvíamos.",
+        "translation": "I was carrying you in my arms when the boy in the mirror on the landing waved goodbye to you. You could no longer see him and I took two steps backward. Son, if only you had seen the face his mother made when she saw us coming back."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mona Bergeron",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P3"
+      },
+      {
+        "voice": "La marquise de Merteuil",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Mona Bergeron",
+    "Harry Caul",
+    "Thérèse Raquin",
+    "La marquise de Merteuil"
+  ],
+  "lang": "zh",
+  "line": "你们外公年轻时，逢人就从皮夹里掏出一张海滩的照片，说，这是我女朋友。人家问，哪一位呀？他就蹲下来，把照片搁在人行道上，掏出半截粉笔，顺着海岸线接着画。画到我嘴角的时候，总得有人替他看着点儿车。",
+  "translation": "When your maternal grandfather was young, he’d pull a photograph of a beach out of his wallet for everyone he met and say, This is my girlfriend. People would ask, Which one? He’d squat down, put the photograph on the pavement, take out half a stick of chalk and carry on drawing along the coastline. By the time he got to the corner of my mouth, somebody always had to keep an eye on the traffic for him."
+}
