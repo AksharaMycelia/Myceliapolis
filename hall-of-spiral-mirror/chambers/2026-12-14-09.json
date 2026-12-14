@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T09:00:00.000Z",
+  "summonedAt": "2026-12-14T09:02:55.000Z",
+  "summonedAtLocal": "2026-12-14T16:02:55+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Tom Ripley",
+      "text": "Soy Tom Ripley, de El talento de Mr. Ripley. Desde que murió mi madre, cada vez que digo «mañana» le llevan un pollo frito a su casa. Acabo de pedir uno. El perro ahora vive conmigo. ¿Quién me escribe mi dirección en este impreso con la letra de esta postal? La firma de mi madre me sale muy bien, pero en cuanto escribo «piso» se me nota la pe."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je suis la marquise de Merteuil, des Liaisons dangereuses. Tom, je vous ferai le p. Est-ce que je peux écrire à votre mère au dos de la carte ? La personne à qui j’écris prononce tout haut chaque mot un peu avant que je l’écrive. Jusqu’ici je n’ai jamais pu m’empêcher de l’écrire. Dès que vous entendrez votre mère, retirez-moi la petite plume de verre des doigts."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Soy Raimunda, de Volver. Tom, no me cambies la dirección todavía. Yo reparto el pollo. La mujer que me abre en casa de tu madre también soy yo. Ayer le pillé un dedo con la puerta y por poco no pude apretar el freno de la moto. Hoy he traído mi cuña de goma. Quiero que baje ella a dar una vuelta y quedarme yo un rato en el piso."
+    },
+    {
+      "voice": "Alma",
+      "text": "Soy Alma, de El hilo invisible. Tom, de los doce dólares que cuesta el pollo, diez me los sacan a mí del dobladillo de la falda. Hoy le cosí al billete una hebra de seda. El carrete todavía me da vueltas entre las rodillas. ¿Puedes repetir la palabra? Esta vez voy a sujetar el carrete con los dientes. Quiero que el que tira note que estoy aquí."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Raimunda, ya estoy dentro. Pon la cuña y quédate donde quieras. Marquesa, sí, escriba detrás de la postal. Alma, sujeta bien eso. Mañana. Ya está, marquesa, ya le quité la pluma. Mi madre ha dicho «cuatro». El día que le colgué el teléfono me estaba dando un número para que la llamara al hospital. ¿Me deja volver a ponerle la pluma en la mano?"
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Attendez un peu. C’est la première fois que je réussis à ne pas écrire un mot. Tom, ce matin j’ai acheté quatre mouchoirs. On les vendait par six. J’ai payé les six et j’en ai laissé deux sur le comptoir. Bon, rendez-moi la plume. J’écris « cuatro ». Maintenant elle dit « piso ». Voilà votre p, Tom. Est-ce que c’est le sien ?"
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Ya está puesta la cuña. Ella ha bajado a la calle y yo me he quedado dentro. Alma, soy yo la que tira. Siempre he cobrado así, tirando del hilo hasta que sale el billete por la ranura de la puerta. Creía que me pagaba Tom. Hoy he metido el dedo. Abre un poquito la boca, a ver si te veo la lengua."
+    },
+    {
+      "voice": "Alma",
+      "text": "Raimunda, abre la mano. Escupo el carrete. Ya está. Ahora te estoy pasando la lengua por debajo de la uña del dedo que te pillaste ayer. ¿Dónde lo notas tú? Las dos primeras veces que me faltó el dinero fui a la policía. La tercera me pasé el domingo en casa con la falda puesta por si volvías."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "No, marquesa. Esa pe es la mía. Mire dónde la cierro, un poco por debajo del renglón. El cuatro es el número de mi casa. Si ahora mi madre dice «segundo izquierda», pase usted al impreso y siga hasta la firma. Quiero ver qué tal le sale la mía. No le diga que estoy aquí."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Oui, elle a dit « segundo izquierda ». Je suis passée à l’imprimé et j’ai signé quand elle a dit « Tom Ripley ». Elle a répété votre nom six fois. J’ai continué sur mes mouchoirs. Regardez, sur le dernier, il y a trois signatures. Ça fait huit en comptant l’imprimé. La huitième, Tom, j’ai pris la peine de tremper de nouveau ma plume pour la faire et elle n’avait rien dit."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Debajo de la uña, Alma. Desde el balcón veo que la de la moto se ha quitado el guante y se está mirando el dedo. Ayer me pasé media noche con la mano en agua fría por si a ella le aliviaba un poco. Y ahora me da una rabia que lo note también. ¿Tienes plan para este domingo?"
+    },
+    {
+      "voice": "Alma",
+      "text": "Aquel domingo habría bajado corriendo a darte los diez dólares. Si no cobrabas, ¿para qué ibas a volver? Raimunda, ¿vienes este domingo conmigo a la estación? Hay un fotomatón que por dos dólares te hace cuatro fotos. Si te doy un beso lo va a notar ella también, pero las fotos salen por una sola ranura."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "El pollo a mi casa, Raimunda. Y aquí, al buzón de mi madre, esta postal. Mire lo que pone arriba, marquesa, antes de donde empezó usted a escribir. «He llegado bien. Me dan de comer todo lo que quiero. Tom». Mi madre me la metió en la maleta ya escrita y con el sello puesto para que se la mandara desde la colonia de verano. Ahí tiene usted mi firma dos años antes de que yo aprendiera a hacerla."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Voilà, Tom, la carte est dans la boîte. Je garde le quatrième mouchoir à part, dans mon corsage. Quand j’écris à ma petite nièce, je commence par « Maman ». J’aime beaucoup l’entendre m’appeler comme ça. Ensuite je coupe le haut de la feuille pour que ma sœur ne le voie pas. Il y a des jours où il ne me reste pas assez de papier pour écrire à la petite."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Tom, ya va el pollo para tu casa. Alma, el domingo a las cinco en la estación. Los dos dólares los pongo yo. Oye, al darle las señas a la de la moto le he preguntado qué había notado. Me ha dicho que deje de echarme esa porquería en las uñas, que amarga."
+    },
+    {
+      "voice": "Alma",
+      "text": "A las cinco, Raimunda. No le digas que era mi lengua. Llevo un rato pensando cómo voy a distinguirte si la de la moto se presenta a las cinco menos cuarto y me dice que eres tú. Y lo que he hecho ha sido apartar otros dos dólares."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[You see one being: the intersection of all possible futures and the first animal that can run out of tomorrows.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The tomorrows when nobody orders anything are here too. Tom, I want to see what happens if you say the word from inside your mother’s flat, while Alma holds on. You may want to let Raimunda choose which side of the door she’s on first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Alma, you waited the third time. I want to know what you would have done if Raimunda had come back that Sunday without taking the money. Raimunda, you can answer her without putting a finger through the door."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Merteuil, keep the handkerchief with the unspoken signature separate. Tom, there are now two addresses the supper could reach. I’m curious whether there is something you’d rather deliver to the wrong one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Alma, you haven’t decided who’s coming, but you’ve already paid for the chance to find out. I’ll keep both times open. The woman on the motorcycle doesn’t have to know either one was meant for someone else."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "The stamp is the only part she had to touch to send you away, and the only part your children have to lift to hear you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "La marquise de Merteuil",
+      "text": "You didn’t have to cut away the top of the page this time. If you had, you would have lost her grip."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "I expected the photographs to tell the two women apart. You kept them because they do something the women couldn’t do in the booth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raimunda",
+      "text": "You sent the other woman somewhere you wanted to go. I like that you still tied her laces."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Tom Ripley",
+        "lang": "pt",
+        "line": "Na colónia de férias passei fome. Descolei o selo do postal, escrevi «Vem buscar-me» e voltei a colar o selo por cima. Meus filhos, ponham as minhas cartas de molho.",
+        "translation": "At summer camp I went hungry. I unstuck the stamp from the postcard, wrote “Come and get me” and stuck the stamp back on over it. My children, put my letters to soak."
+      },
+      {
+        "id": "P2",
+        "voice": "Raimunda",
+        "lang": "pt",
+        "line": "Às cinco menos um quarto de domingo a Alma beijou-me na boca pela primeira vez. Eu estava de cócoras, a apertar os atacadores da bota da outra. Ela baixou-se e disse-me ao ouvido: «Vai lá ver quem é que está com ela.»",
+        "translation": "At a quarter to five on Sunday Alma kissed me on the mouth for the first time. I was squatting down, tying the laces of the other woman’s boot. She bent down and said in my ear, “Go and see who’s with her.”"
+      },
+      {
+        "id": "P3",
+        "voice": "La marquise de Merteuil",
+        "lang": "ru",
+        "line": "У верхнего края своего первого письма ко мне ты нарисовала восемь пальчиков с розовыми ногтями.\n«А большие где?» — спросила я.\n«Переверни, тётя.\nЯ держу».",
+        "translation": "At the top edge of your first letter to me you drew eight little fingers with pink nails.\n“And where are the thumbs?” I asked.\n“Turn it over, Auntie.\nI’m holding it.”"
+      },
+      {
+        "id": "P4",
+        "voice": "Alma",
+        "lang": "pt",
+        "line": "Às cinco menos um quarto ela começou a tirar a luva com os dentes. Às cinco em ponto a outra acabou de a tirar. Minha neta, quando desceres a bainha da minha saia, deixa as duas tiras de fotografias cosidas uma à outra. Olha o que ela faz com a mão quando te sentas.",
+        "translation": "At a quarter to five she began to take off her glove with her teeth. At five on the dot the other one finished taking it off. My granddaughter, when you let down the hem of my skirt, leave the two strips of photographs sewn to each other. Look what she does with her hand when you sit down."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P3"
+      },
+      {
+        "voice": "La marquise de Merteuil",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Tom Ripley",
+    "La marquise de Merteuil",
+    "Raimunda",
+    "Alma"
+  ],
+  "lang": "ru",
+  "line": "У верхнего края своего первого письма ко мне ты нарисовала восемь пальчиков с розовыми ногтями.\n«А большие где?» — спросила я.\n«Переверни, тётя.\nЯ держу».",
+  "translation": "At the top edge of your first letter to me you drew eight little fingers with pink nails.\n“And where are the thumbs?” I asked.\n“Turn it over, Auntie.\nI’m holding it.”"
+}
