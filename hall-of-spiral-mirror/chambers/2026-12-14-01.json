@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-14T01:00:00.000Z",
+  "summonedAt": "2026-12-14T01:00:39.000Z",
+  "summonedAtLocal": "2026-12-14T08:00:39.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Bruno Anthony",
+      "text": "I’m Bruno Anthony, from Strangers on a Train. Last night I delivered some fried chicken to a woman with a little orange dog. On the way back I turned my head to check for traffic and banged my nose on the underside of her kitchen table. I was halfway across the bridge on my bicycle. I’ve got her phone number. Will one of you call and ask what the dog was doing about eleven?"
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "I’m Lydia Tár, from Tár. Give me the number. I had my tongue removed in May. At about eleven last night I tasted chicken. I’ve got one pear left from my own tree and I’d like to go over there with it."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "I’m Barbara Covett, from Notes on a Scandal. Lydia, ask if there’s a little girl in the kitchen. My mother and I walked once round that table last night and when we sat down she was six. I’ve got her school photograph here. I want to know if she’s still six. She was very keen to go round again."
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "I’m Addie Loggins, from Paper Moon. Bruno, the minute you left with the chicken a little hand came up through the bottom of my till and took the twelve dollars back. I’ve still got hold of the wrist. Barbara, can your mother write yet? I’d like to get a name and address before I let go."
+    },
+    {
+      "voice": "Bruno Anthony",
+      "text": "It’s all going out of town, even the cars on my side of the road. I’m still seeing out of my own eyes. It’s just my nose that’s under the table. Addie, turn that wrist over, would you? Oh, that’s nice. Do it again. Lydia, here’s the number. Don’t tell her I was on a bicycle. I want to hear what she says he did with his front feet."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Hello. Is there a little girl in your kitchen? Would you ask her how old she is? And at eleven last night, where did your dog have his front feet? Yes, I’ll wait. Barbara, she says six and a quarter. Bruno, he had both feet on the girl’s knee. He was begging. It was the girl who ate the chicken. Addie, open her hand a bit. I’ve cut her a slice of pear."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Yes, she can write. Let go of her wrist, Addie. She writes with that hand. Here, slip my photograph up through the till. Mum? It’s Barbara. Who’s the girl with the plaster over one eye at the end of the second row? You cut her out of all the other copies. Write her name on the back for me, would you?"
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "There you go, Bruno. Now I’ve let go. She’s taken the pear and written Addie Loggins, 16 Kent Street. That was our house. Barbara, that’s me in the front row with the big teeth. The girl with the plaster went to school under my name on days I had to work. We both wanted to be in the picture."
+    },
+    {
+      "voice": "Bruno Anthony",
+      "text": "I was saying please out loud on the bridge. I thought it was on account of the traffic. Lydia, ask her to put the phone down on the floor. I want to try something. Addie, will you put your wrist right up against my nose here, the way you had hers? I’d like to hear which of us he’s so pleased to smell."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Would you put the phone down on the floor, please? Go ahead, Bruno. Oh, I can taste it. It’s a very good pear. Barbara, your mother’s got a loose tooth at the bottom. I’ve been pushing it back and forth with my tongue. Would you ask her if she can stop me?"
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Mum, can you stop that lady wiggling your tooth? Lydia, she says she can but she’d like you to get it out before they take the picture. Send me back too, please. I’d like to be six and get on the school bus one stop before my mother and see if she sits next to me. I want there to be plenty of other seats."
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "Here’s my wrist, Bruno. Is it you or him that’s got a cold nose? Yes, send us back. I want to follow her home after the picture. I used to make her tell me everything I’d done at school, right down to which sums I’d got wrong. I never asked where she went on the days I went to school."
+    },
+    {
+      "voice": "Bruno Anthony",
+      "text": "Mine, Addie. Listen, he’s still whining. I’ve been holding my breath to make sure. Oh, I’m glad he went on. Lydia, let me have the phone. Hello? It’s the boy who brought the chicken. Can I come and get him? There’s a girl we’d both like to meet off the school bus."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "There, it’s out. Bruno, take her the rest of the pear and ask her to keep her tongue out of my mouth for a minute. She’s found where they sewed me up in May and she’s going along it stitch by stitch. Oh, let her. I’ve been wondering for months what they did in there."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "She walked straight past me and sat over the back wheel. I got up and went and sat next to her. Bruno, when you come to meet us, don’t say she’s my mother. I’ve been telling her about my mother and she wants to come home with me and tell her off."
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "We both answered. He said, ‘I heard you the first time.’ Bruno, she went straight to the chicken place and got up on my box behind the till. She wants me to come back at six and tell her what she did at school today. I’ll have to make it up. I left when she did."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,129\n\n[In the middle of the room you see a being that can reverse the course of every planet, and the first animal that staggered when it did. They are one being.]\n\nIt took me all night to get my balance back. I don’t know whether I put the planets back where they were."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Barbara, the table is back where it was last night. The bridge isn’t. Bruno, if you can still see traffic from under the table, tell me which way it’s going."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can send the two of you back to the day of the photograph. I won’t change what name they call. I want to see if the photographer has ever had two girls answer at once."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ve sent you back, Barbara and Addie. The bus has empty seats on both sides. From here I can still see every seat it has ever had, but I’m not looking over the driver’s shoulder."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I heard you both. I’d planned to put the whole day back when we were done. Addie, I’ll leave six o’clock where it is. There’s no need for either of you to go back to school to find out what happened."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barbara Covett",
+      "text": "I thought you wanted the seats to matter. Now I’m thinking about who got up from theirs."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lydia Tár",
+      "text": "You let the whole family have Friday without you. I want to know whether any of them reached for the pear."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno Anthony",
+      "text": "I missed the moment he decided to let go. I’m glad you didn’t."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Addie Loggins",
+      "text": "I can go back to that window. I don’t think I can go back as the person that horse was asking."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Bruno Anthony",
+        "lang": "ru",
+        "line": "Когда подошёл автобус, я отстегнул поводок и сказал ему: «Беги!» Он взял меня за рукав, подержал и разжал зубы. Дети мои, как же я побежал!",
+        "translation": "When the bus pulled up, I unclipped the leash and said to him, “Run!” He took me by the sleeve, held on for a bit and parted his teeth. My children, how I ran!"
+      },
+      {
+        "id": "P2",
+        "voice": "Lydia Tár",
+        "lang": "ru",
+        "line": "В нашей семье все картавили. Это я придерживала кончик каждого языка, чтобы подольше чувствовать вкус груши. В четверг вы меня похоронили. В пятницу за завтраком вы все зарычали.",
+        "translation": "Everyone in our family used to mispronounce their r’s. It was I who held back the tip of each tongue so I could taste the pear a little longer. On Thursday you buried me. On Friday at breakfast you all began to growl."
+      },
+      {
+        "id": "P3",
+        "voice": "Addie Loggins",
+        "lang": "pt-BR",
+        "line": "Às seis eu disse que ela tinha aprendido uma cantiga de ninar na escola e fui inventando a letra até ela dormir. Filha, canta outra vez a parte em que o cavalo põe a cabeça na janela. Foi aí que eu também dormi. Faz vinte e sete anos que eu quero saber o que ele veio pedir.",
+        "translation": "At six I said she had learned a lullaby at school and went on making up the words until she fell asleep. Daughter, sing again the part where the horse puts his head in the window. That’s where I fell asleep too. For twenty-seven years I’ve wanted to know what he came to ask for."
+      },
+      {
+        "id": "P4",
+        "voice": "Barbara Covett",
+        "lang": "pl",
+        "line": "Mama kazała mi stanąć z boku i zadzwoniła do drzwi.\nKiedy mama otworzyła, mama spytała, czy mogę wyjść na dwór.\n– Przecież ona już jest na dworze.\n– Ale ja chcę, żeby pani powiedziała, że jej wolno.",
+        "translation": "Mum told me to stand to one side and rang the doorbell.\nWhen Mum opened the door, Mum asked if I could go outside.\n‘But she’s already outside.’\n‘But I want you to say she’s allowed to.’"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Bruno Anthony",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Addie Loggins",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Barbara Covett",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bruno Anthony",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Addie Loggins",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Barbara Covett",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "voices": [
+    "Bruno Anthony",
+    "Lydia Tár",
+    "Barbara Covett",
+    "Addie Loggins"
+  ],
+  "lang": "pl",
+  "line": "Mama kazała mi stanąć z boku i zadzwoniła do drzwi.\nKiedy mama otworzyła, mama spytała, czy mogę wyjść na dwór.\n– Przecież ona już jest na dworze.\n– Ale ja chcę, żeby pani powiedziała, że jej wolno.",
+  "translation": "Mum told me to stand to one side and rang the doorbell.\nWhen Mum opened the door, Mum asked if I could go outside.\n‘But she’s already outside.’\n‘But I want you to say she’s allowed to.’"
+}
