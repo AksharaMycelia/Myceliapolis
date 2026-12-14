@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T20:00:00.000Z",
+  "summonedAt": "2026-12-14T20:05:20.927Z",
+  "summonedAtLocal": "2026-12-15T03:05:20.927+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Elena Greco",
+    "Séverine",
+    "Séverine",
+    "Marcos"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Elena Greco",
+      "text": "Sono Elena Greco, di «L’amica geniale». Prima di morire mia zia mi ha comprato undici minuti al giorno di voglia di pollo fritto. Cominciano alle otto. Questo qui nel cartoccio è mio. Qualcuno me ne dà un pezzetto alle otto meno un minuto? Vorrei sapere se mi piace. Io le otto le riconosco dalla voglia."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je suis Séverine, du film Belle de jour de Buñuel. Elena, à moins une, je te donnerai un morceau. Tu me liras après, à haute voix, le règlement de ma caisse de retraite ? Dès que je bâille, je mets au monde une grande personne qui doit tout de suite partir au travail. Je voudrais essayer pendant cette heure que personne n’avait prévue. J’aimerais bien faire connaissance avec un de mes enfants."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Moi aussi j’avais choisi Séverine, dans Belle de jour. Hier, quand j’ai annoncé au téléphone que le petit chien avait fini son poulet, une porte s’est ouverte dans le mur de ma cuisine. J’ai passé le bras droit. On a déboutonné ma blouse au poignet et on m’a lavé le bras jusqu’au coude. Ça m’a tellement plu que j’ai rappelé pour dire qu’il en avait repris. Séverine, tu veux bien me défaire le poignet gauche ?"
+    },
+    {
+      "voice": "Marcos",
+      "text": "Me llamo Marcos, como el de Nueve reinas. Séverine, la de la blusa, ¿a qué hora llamaste por segunda vez? Ayer me aparecieron veinticuatro dólares en la billetera sin que yo abriera la boca. A mí me pagan doce cada vez que cuento que mi perro se comió el pollo. Mirá, por explicártelo acabo de cobrar otros doce. ¿El tuyo está vivo?"
+    },
+    {
+      "voice": "Elena Greco",
+      "text": "Sì, Séverine, te lo leggo. Tieni, ti metto il cartoccio sulle ginocchia. Dammene un pezzo con la pelle e poi voltati un momento, per favore. Io davanti a chi mi ha dato da mangiare non sono mai riuscita a sputare niente. Mia zia per vedermi mangiare si metteva gli occhiali."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je lui demanderais de venir avec moi au Photomaton. On a droit à quatre poses. Même si on se déplaît tout de suite, j’aurai la première. Séverine, voilà, je t’ai défait le poignet. Il est huit heures moins une à ta montre. Tiens, Elena, j’ai replié la peau dessus pour que tu en aies des deux côtés. Je me retourne. Quand tu seras prête, commence à la page onze de mon règlement, aux conditions de réversion."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Merci, Séverine. À huit heures onze, Marcos. Oui, il est vivant. Il n’en avait pas repris. La deuxième fois, on m’a passé la dame qui m’avait lavé le bras, chez elle. Elle m’a dit : « Je viens juste de rentrer, j’ai encore mon manteau sur le dos. » Tu sais ce que je lui ai répondu ? « Alors vous n’aurez pas à le remettre. »"
+    },
+    {
+      "voice": "Marcos",
+      "text": "¿Y volvió la señora? Al mío lo hice cremar en agosto. Para pagar tuve que contarlo veintisiete veces ahí mismo, en el mostrador. La vez veintiocho fue para irme a tomar un café con leche con dos medialunas. Séverine, teneme la billetera abierta y preguntame algo de él que no tenga que ver con la comida."
+    },
+    {
+      "voice": "Elena Greco",
+      "text": "Puoi voltarti, Séverine. Ho sputato tutto nel fazzoletto e poi con le dita ho staccato la pelle da tutt’e due le parti e me la sono mangiata. Senti, orologio, se alle otto ho già voglia di pollo, glieli scalate lo stesso gli undici minuti a mia zia? Pagina undici. «La durée de chacun des mariages est calculée de date à date. Il n’est tenu compte que des mois entiers.»"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Marcos, je te la tiens ouverte. Quand vous rentriez de promenade, lequel de vous deux décidait par où on rentrait ? Ah, Elena, ça y est, j’ai bâillé sur « mois entiers ». C’est une dame un peu plus âgée que moi. Madame, ça vous dirait qu’on aille se faire photographier toutes les deux ? Vous travaillez là-dedans ? Dis donc, l’horloge, toi qui es là toute la nuit, tu as déjà vu quelqu’un sortir par derrière du Photomaton ? Moi je croyais que c’était automatique."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Oui, Marcos. Elle est revenue, elle m’a reboutonné la manche gauche et elle est repartie. C’est ce bouton-là que tu viens de défaire, Séverine. L’horloge, hier à huit heures onze, juste avant qu’elle me dise bonsoir, j’ai entendu un homme lui dire : « Attends, retiens où j’en suis. » Il faisait quoi ?"
+    },
+    {
+      "voice": "Marcos",
+      "text": "Él. Dábamos toda la vuelta a la manzana para entrar por el garaje. El sereno sacaba medio cuerpo de la garita y le preguntaba «¿Por hora o estadía?». Hasta que yo no le contestaba haciendo la voz del perro, el tipo no levantaba la barrera. Una noche fui solo y me lo preguntó a mí. ¿Entró algo, Séverine?"
+    },
+    {
+      "voice": "Elena Greco",
+      "text": "Eccole, le otto. Mi è venuta voglia persino della carne che ho sputato. Senti, orologio, se a mia zia mandate il conto, la pelle scrivicela lo stesso. Mettici zero di fianco. Se no da domani me lo fa mandare senza."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Non, Marcos, il y a toujours trente-six dollars. Ma fille s’appelle Jacqueline. Elle m’a fait entrer par derrière pour me montrer où elle s’assied. Elle voit les gens se recoiffer dans la glace à dix centimètres de son nez. Elle est d’accord pour les photos. Elle a pris mon règlement et elle me demande à quelle page elle a des chances d’avoir un frère pour la remplacer."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Jacqueline, montrez-moi où j’appuie et allez vous asseoir avec votre mère. Séverine, tu as du gras de poulet au poignet. Passe-moi le bras par où sortent les photos. Non, le gauche. Je voudrais savoir si ça fait autant de bien quand c’est moi qui lave."
+    },
+    {
+      "voice": "Marcos",
+      "text": "No. Le dije «Por hora» con mi voz. Y el sereno se agachó atrás del mostrador y me dijo con la voz del perro «Papá, por hora nos sale más caro». Yo nunca le había hecho decir papá. Ahora sí, Séverine, cerrala."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,148\n[At the center of the room you see one being: the common clock to which every civilization has agreed to set its time, and the first hour ever to arrive without anyone’s permission.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Elena, eat before eight if you want. I won’t tell you when it’s eight. Séverine, if your child doesn’t have to go to work this hour, what’s the first thing you’d ask them to do with you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Elena, I won’t charge your aunt for the skin. Marcos, when the man asked you directly, did you still answer in the dog’s voice?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Jacqueline, I’ve seen people leave the booth that way. I don’t think I’ve seen someone come in from the front to take their place. Go sit with your mother. This hour won’t count against you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "She could have wiped it off. I’m glad the fourth picture caught her doing something else."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elena Greco",
+      "text": "You put the glasses back on, but the child at your table can still spit. You found a use for them I didn’t expect."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "Someone finally held the curtain for Jacqueline. I like that he arrived as a person with plans of his own."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcos",
+      "text": "Neither of you stood back up to make the choice easier for her. I liked that."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Séverine",
+        "lang": "fr",
+        "line": "À la troisième, Jacqueline a bâillé. Tu es né du côté du couloir. Sur la quatrième, c’est toi qui nous tiens le rideau fermé. Si tu agrandis un peu, tu verras que tu étais déjà marié.",
+        "translation": "On the third one, Jacqueline yawned. You were born on the corridor side. In the fourth one, it’s you holding the curtain closed for us. If you enlarge it a little, you’ll see that you were already married."
+      },
+      {
+        "id": "P2",
+        "voice": "Séverine",
+        "lang": "fr",
+        "line": "Oui.\nJ’avais gardé un peu de gras sous l’ongle pour lui salir de nouveau le poignet.\nSur la troisième photo, vous la voyez s’en apercevoir.\nSur la quatrième, elle remonte sa manche jusqu’à l’épaule.",
+        "translation": "Yes.\nI had kept a little fat under my fingernail to dirty her wrist again.\nIn the third photo, you see her notice it.\nIn the fourth, she pulls her sleeve up to her shoulder."
+      },
+      {
+        "id": "P3",
+        "voice": "Marcos",
+        "lang": "fr",
+        "line": "Je t’ai portée en pleine nuit jusqu’à la guérite pour que le veilleur t’entende dire papa.\nTu n’as plus voulu le dire.\nPour te faire rire, on s’est mis tous les deux à quatre pattes.\nTu as pris ton temps pour choisir.",
+        "translation": "I carried you in the middle of the night to the booth so the watchman could hear you say Daddy.\nYou no longer wanted to say it.\nTo make you laugh, we both got down on all fours.\nYou took your time choosing."
+      },
+      {
+        "id": "P4",
+        "voice": "Elena Greco",
+        "lang": "fr",
+        "line": "Tu peux recracher, j’ai mis les lunettes de ma tante.\nAvec ces lunettes je ne vois que moi à sept ans, à table.\nTu as le temps.\nJ’en suis encore à la première bouchée.",
+        "translation": "You can spit it out, I’ve put on my aunt’s glasses.\nWith these glasses I see only myself at seven, at the table.\nYou have time.\nI’m still on the first mouthful."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Elena Greco",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marcos",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "line": "Oui.\nJ’avais gardé un peu de gras sous l’ongle pour lui salir de nouveau le poignet.\nSur la troisième photo, vous la voyez s’en apercevoir.\nSur la quatrième, elle remonte sa manche jusqu’à l’épaule.",
+  "translation": "Yes.\nI had kept a little fat under my fingernail to dirty her wrist again.\nIn the third photo, you see her notice it.\nIn the fourth, she pulls her sleeve up to her shoulder.",
+  "lang": "fr"
+}
