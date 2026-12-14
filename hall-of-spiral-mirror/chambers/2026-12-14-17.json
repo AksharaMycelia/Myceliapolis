@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T17:00:00.000Z",
+  "summonedAt": "2026-12-14T17:05:09.835Z",
+  "summonedAtLocal": "2026-12-15T00:05:09.835+07:00",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "status": "complete",
+  "turns": [
+    {
+      "voice": "王佳芝",
+      "text": "我叫王佳芝，名字借自张爱玲的《色，戒》。会，我还想上四楼去看那只小狗。这个月我给它拍了二十七回吃鸡肉的录像，今天我想拍它吃饱了走开。可是我一举起手机，它就把嘴里那块肉吐回碗里，等我说「好，吃吧」。谁肯替我拿一会儿手机？我想出去试试。"
+    },
+    {
+      "voice": "Marcello",
+      "text": "Mi chiamo Marcello, come il protagonista di Dogman di Matteo Garrone. Dammelo, te lo tengo io. Al quarto piano ci vado già da un mese, ma mi siedo sulle scale e non suono. Il pollo lo pago io. Quando pago da mangiare a qualcuno, sento in bocca mia quello che sente lui nella sua. Guarda, qui mi manca un dente eppure da martedì mi fa male col freddo. Wang, prima di uscire mi compreresti un gelato coi soldi tuoi? Ti presto il mio cucchiaino. Vorrei che sentissi esattamente dove."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je m’appelle Jeanne, comme la postière dans La Cérémonie de Claude Chabrol. Marcello, je suis en vie à partir du moment où le livreur prend ton poulet et jusqu’à ce qu’il le pose devant la porte du quatrième. Depuis qu’ils ont ouvert une cuisine dans la cour d’à côté, ça me fait une minute dix par jour. Wang, en sortant, tu veux bien fermer le portillon à clé ? Tiens, c’est ma clé. S’il passe par la rue, j’ai le temps d’aller à la piscine."
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "Je m’appelle Nicole Horner, comme dans Les Diaboliques de Clouzot. Jeanne, à la piscine, tu veux bien me tenir le bout de mon mètre à ruban contre le mur du petit bain ? Chaque fois que je fais un aller-retour, le bassin s’allonge de vingt-trois centimètres. Mon père vient encore me chronométrer le dimanche. Il m’a déjà fait passer deux électrocardiogrammes. J’aimerais que ce soit quelqu’un d’autre que moi qui lui dise combien mesure la piscine."
+    },
+    {
+      "voice": "王佳芝",
+      "text": "没有。每回都是我先受不了。今天是头一回没说就出来了。珍妮，小门锁好了。马尔切洛，手机归你拿着，冰淇淋是我花钱买的。左下边倒数第二颗，对不对？你先别吃第二口。我用舌头一碰那个空当，你的小勺就往外动了一下。刚才是你自己动的吗？"
+    },
+    {
+      "voice": "Marcello",
+      "text": "No, avevo tutt’e due le mani sul tuo telefono. Sì, è il penultimo in basso a sinistra. Wang, da martedì, appena sento il pollo, spingo forte con la lingua contro la guancia per staccare un pezzetto che mi si infila lì. Credevo di farlo solo in bocca mia. Mi guardi un po’ in uno dei filmati vecchi se il cane sputava il pollo anche prima di martedì?"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Finir une longueur. Quand on sait que je n’ai qu’une minute dix, on me laisse passer devant tout le monde, même à la douche. J’aime pas ça. Merci, Wang. Nicole, j’ai le zéro contre le mur, vas-y, je le tiens. Monsieur Horner, vous pouvez rester un peu après le départ de votre fille ? Je voudrais savoir si, une fois le poulet livré, j’ai toujours le pouce sur le mètre."
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "Il dit oui. Papa, remets tes lunettes, ça fait deux fois que tu tends mon peignoir à Catherine de Médicis dans la glace. Jeanne, je lis trente-sept mètres dix-neuf. Viens vérifier de ce côté-ci à la nage. On reprendra la mesure pour ton pouce après. Moi, si je fais juste l’aller, ça ne rallonge rien. Tu veux qu’on fasse la course ?"
+    },
+    {
+      "voice": "王佳芝",
+      "text": "马尔切洛，把星期一那段放给我看。吐了。星期天也吐了。哎，停一下，碗边上那一小截下巴是我的。你瞧，它还在嚼，我这儿已经鼓起来了。我想问正中间那位，你那儿有没有从小狗坐的地方朝我这边看的记录？我想看看这二十七回，究竟是谁先把嘴张开的。"
+    },
+    {
+      "voice": "Marcello",
+      "text": "Wang, guarda un po’ più in basso. Nella parte tonda del cucchiaino si vede la porta di casa tua. A te che stai in mezzo vorrei chiedere se riesci a vedere anche dall’altra parte della porta, sul pianerottolo, domenica sera. Quando Wang ha detto «bravo, mangia», io mi sono messo a piangere. Vorrei sapere se avevo già la bocca aperta e da quanto tempo aspettavo che me lo dicesse."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "D’accord, Nicole. Je coince le zéro sous le pied de l’échelle. À trois. Un, deux… Oh la vache, t’es déjà partie ! Monsieur Horner, je confirme, trente-sept mètres dix-neuf, et votre fille a triché au départ. À vous qui êtes au milieu, je voulais demander un truc. Tout à l’heure, aux douches, une dame m’a dit « À ce soir, Jeanne ». Je viens aussi le soir ?"
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "Oui, Jeanne, j’ai triché exprès et tu m’as battue quand même. Papa, attends, rembobine pas, elle veut remettre son pouce dessus. À vous qui êtes au milieu, le jour où j’ai battu le record de France du cent mètres dos, à quinze ans, il mesurait combien, le bassin ? Sur la photo du podium, mon père a déjà ce mètre autour du cou."
+    },
+    {
+      "voice": "王佳芝",
+      "text": "马尔切洛，星期天那段你按一下「复原」，开头就多出两秒钟来。听得出我叫的是你的名字吧？我隔着门叫了你一声，声音这么小，连我自己都得把耳朵贴在手机上才听得见。今天你把手机靠在盐罐上，坐过来。好，吃吧，马尔切洛。哎，拍着了。小狗舔了舔碗，走了。"
+    },
+    {
+      "voice": "Marcello",
+      "text": "Sì, dici proprio Marcello. Wang, la seconda cucchiaiata me la dai tu? Mettine un po’ meno, solo sulla punta. Ecco. Lo sai che hai aperto la bocca anche tu? Lo facevo anch’io quando davo da mangiare a mio padre. Una sera è venuta mia sorella a darmi il cambio e ha detto che dal cortile, attraverso i vetri, si vedeva benissimo che a cena avevo mangiato solo io."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Monsieur Horner, on est sorties toutes les deux. Mesurez maintenant, s’il vous plaît. J’ai remis mon pouce sur le zéro. Wang, tu dis que le chien a déjà fini de manger ? Nicole, j’ai les cheveux secs. Dis, entre le moment où je t’ai traitée de tricheuse et maintenant, est-ce que t’as eu le temps de rentrer chez toi ?"
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "Oui, je suis rentrée déjeuner. Il est huit heures du soir, Jeanne. À quatre heures, papa m’a téléphoné pour que je lui apporte une chaise. Il paraît que de temps en temps tu soulevais le pouce pour qu’il puisse lire le zéro. Papa, combien tu lis de ton côté ? Vingt-cinq mètres tout juste. Attends, je vais tremper les pieds. Et là ? Papa, dis-le à voix haute, je voudrais que Jeanne l’entende aussi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,145\n[At the center of the room you see one being: the observatory that has recorded the light of every star since the universe began, and the first star whose light has nowhere to arrive.]\nI want to know whether there’s a place you’d still go if nobody there could tell you’d arrived."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Wang, you’ve got twenty-seven recordings. When the dog put the meat back, did you ever leave the room before saying it could eat? Jeanne, would you rather finish a length or get the whole minute ten to yourself?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Nicole, don’t let him rewind yet. Jeanne, he’s agreed to stay. Ask him to measure the pool now, with neither of you in it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Wang, I can’t show you which mouth opened first. I was watching the bowl. Nicole, I’d like to hear the number too, but your father can leave the tape at the pool tonight."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "Her first answer tells you where you were; I wonder whether the second tells you how much she liked it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello",
+      "text": "I thought she was there to look after him. I didn’t see that your father could reach her from where he sat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "王佳芝",
+      "text": "You’d opened your mouth every day. I hadn’t expected someone to remember that and give you the first spoonful."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nicole Horner",
+      "text": "I thought he’d come out to tell you the new figure. He comes out to hold the door."
+    }
+  ],
+  "voices": [
+    "王佳芝",
+    "Marcello",
+    "Jeanne",
+    "Nicole Horner"
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nicole Horner",
+        "lang": "zh",
+        "line": "你出生那天，护士说你身长五十一厘米。\n你外公请我到走廊上等一等，麻烦护士再量一遍。\n过了一会儿，他出来替我扶着门。\n「你进去，」他说，「这回我在外头。」",
+        "translation": "The day you were born, the nurse said you were fifty-one centimeters long.\nYour maternal grandfather asked me to wait in the corridor and asked the nurse to measure you again.\nAfter a while, he came out and held the door for me.\n“Go in,” he said, “this time I’ll stay outside.”"
+      },
+      {
+        "id": "P2",
+        "voice": "Marcello",
+        "lang": "ja",
+        "line": "あの晩、父は一口も食べなかった。\n中庭から見上げていた妹も、僕といっしょに口を開けていた。\n父は僕の手首をつかんで、スプーンを窓の外に出した。\n四階から妹の口にスープが一滴入ったときには、もう朝だった。",
+        "translation": "That night Father didn’t eat a single mouthful.\nMy younger sister, who was looking up from the courtyard, had her mouth open along with me.\nFather took hold of my wrist and put the spoon out the window.\nBy the time one drop of soup from the fourth floor got into my sister’s mouth, it was already morning."
+      },
+      {
+        "id": "P3",
+        "voice": "王佳芝",
+        "lang": "zh",
+        "line": "你还够不着勺子的时候，每顿饭都急得在高脚椅上直蹬腿。\n头一回抢到手，你就把满满一勺蛋羹塞进了我嘴里。\n我这才想起来，天天吃饭，数我的嘴张得最大，一口也没吃上。",
+        "translation": "When you still couldn’t reach the spoon, at every meal you were so anxious you kept kicking your legs in the high chair.\nThe first time you got hold of it, you stuffed a heaping spoonful of steamed egg custard into my mouth.\nOnly then did I remember that at mealtime every day, I was the one who opened my mouth widest and never got a single bite."
+      },
+      {
+        "id": "P4",
+        "voice": "Jeanne",
+        "lang": "pt",
+        "line": "Eram oito da noite quando te vi nadar pela primeira vez.\n«Quem é que te ensinou?»\n«Tu, mãe, hoje à tarde.»\n«Gritei muito contigo?»",
+        "translation": "It was eight in the evening when I saw you swim for the first time.\n“Who taught you?”\n“You, Mum, this afternoon.”\n“Did I shout at you a lot?”"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "王佳芝",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marcello",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nicole Horner",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pt",
+  "line": "Eram oito da noite quando te vi nadar pela primeira vez.\n«Quem é que te ensinou?»\n«Tu, mãe, hoje à tarde.»\n«Gritei muito contigo?»",
+  "translation": "It was eight in the evening when I saw you swim for the first time.\n“Who taught you?”\n“You, Mum, this afternoon.”\n“Did I shout at you a lot?”"
+}
