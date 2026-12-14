@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T00:00:00.000Z",
+  "summonedAt": "2026-12-14T00:01:12.000Z",
+  "summonedAtLocal": "2026-12-14T07:01:12.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Addie Loggins",
+      "text": "I’m Addie Loggins, from Paper Moon. Don’t pull your chair out just yet. There’s a hand under the seat sticking pennies to the wood with chewing gum. That’s how my father used to leave me my dinner money. I’ve collected twelve cents a day for nine years since he died and this is the first time I’ve got here early. Will somebody get down here with me and look in my compact? I’m afraid I’ll say it’s him whoever it is."
+    },
+    {
+      "voice": "Joe Gillis",
+      "text": "I’m Joe Gillis, from Sunset Boulevard. I’m down here, Addie. All I can see in your compact is his mouth. He’s chewing on the left. So am I. I’ve been waking up with gum in my mouth for nine years and I sleep with my teeth in a glass. Hold the compact still a minute. I’m going to take my teeth out. I want to see what he does."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vera",
+      "text": "I’m Vera, from Detour. Addie, would you ask him for thirteen cents today? Every night I take twelve pennies out of my mouth and put them in this pink purse. Yesterday I finally had enough to buy my little dog a chicken dinner. Did you get to eat yesterday?"
+    },
+    {
+      "voice": "Dora",
+      "text": "I’m Dora, from Central Station. Addie, I can see him without the compact. When I came in I was tall enough to look Catherine de’ Medici in the eye. I’ve been round the table twice and now I can stand up under it. He’s got my red comb in his shirt pocket. I can see where I melted the teeth trying to get a curl into my bangs. Will you hold his wrist while I get it back?"
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "I caught all twelve. Dora, I’ve got his wrist. Go ahead. Joe, I’ve got the compact steady against my knee. Yes, Vera, I ate yesterday. They’ve been giving me dinner free at school for six years. I didn’t tell him because I was afraid he’d quit coming. Mister, could I have thirteen cents today?"
+    },
+    {
+      "voice": "Joe Gillis",
+      "text": "He’s still got his teeth. He put out his free hand for mine and I gave them to him. Addie, look what he’s doing with his thumbnail. There’s a penny set flat in the pink part of my upper plate. I’ve been back to the dentist six times about that sore spot. Mister, before you give her that one, would you mind telling me how often you come into my bedroom?"
+    },
+    {
+      "voice": "Vera",
+      "text": "Joe, get him to quit digging. That’s my tongue he’s got his nail in. Addie, I’ve got thirteen now. I’m putting twelve in my purse and I’ll try to push the odd one back into Joe’s plate. What have you been doing with your dinner money for the last six years?"
+    },
+    {
+      "voice": "Dora",
+      "text": "I’ve got my comb. You can let go, Addie. I thought I’d need both hands to lift it by now but it still fits in my back pocket. Mister, will you bend your head down a little? My father used to let me part his hair wherever I liked on Sundays. Once I did it all the way round just above his ears and he went to Mass that way."
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "Mister, leave that penny in Joe’s teeth. I’ve let go of you. Vera, I pay the boy at the newsstand to get somebody to come up behind me on my way home and put their hands over my eyes and say guess who. He used to do it himself for a dime but I got to know his hands. I’m going to shut my compact and turn around now. Dora, don’t tell me who gets up."
+    },
+    {
+      "voice": "Joe Gillis",
+      "text": "Vera, he’s stopped. Keep the penny. I’ve got my teeth back. I know how often now. Every morning just before I wake up somebody takes his hands off my eyes. I thought that was how you woke up. Addie, I’ve put my teeth in and I’m going to let him use my mouth if he wants to. Guess who."
+    },
+    {
+      "voice": "Vera",
+      "text": "Oh, Addie, I know you from the back. I’m the one who used to button my little dog inside my coat and put his front feet out through my cuffs. The boy told me he was sweet on you and he had to mind the stand. I didn’t know you were paying."
+    },
+    {
+      "voice": "Dora",
+      "text": "I won’t tell you, Addie. I’d like the first Sunday after I die, please. I’ve slipped my comb back into his pocket. Don’t let him know I’m in church. I want to see if he still parts it that way when he hasn’t got me to please. Could you stand me up on the pew behind him?"
+    },
+    {
+      "voice": "Addie Loggins",
+      "text": "Daddy. I said that to your little dog too, Vera. I knew it was him. As soon as I get it right they take their hands away. Once I kept that boy there till his mother had to come down and sell the evening papers. Joe, say no."
+    },
+    {
+      "voice": "Joe Gillis",
+      "text": "No. Take your time, Addie. While you’re thinking, would you put your hands over my eyes? I’d like to be awake for the part where they go on."
+    },
+    {
+      "voice": "Vera",
+      "text": "Addie, open your hand. That’s twelve out of my purse and one from under my tongue. Tomorrow I want you to wear my coat. I’ve had that little dog eleven years and I don’t know what his feet feel like on my eyes."
+    },
+    {
+      "voice": "Dora",
+      "text": "He’s done it. The two ends of the part miss each other at the back by a good inch. I can fix that if I can get my comb out of his pocket again. Would you all sing, please? He knows the squeak in my left shoe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,128\n\n[You each see one being in the middle of the room: the world that contains the dead, and the dead person who still takes up space in this world.]\n\nI can fit everyone who has ever died. I couldn’t get my own chair out from under the table this morning."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve lifted the table instead of moving the chair. Dora, you can reach the comb without going round again. Addie, if the hand lets go of the pennies, I’d like to know which of you catches them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "There’s a church here with every Sunday still in it. Dora, if you want him to go in again, tell me which Sunday. You can choose one that hasn’t happened."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Dora, you’re behind him on the pew. I’ve left the doors open. He can leave before you see the top of his head if he wants to. Addie, I won’t tell you who just put their hands out."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’ll sing. The dead in the next six Sundays have started too. Dora, he might know your shoe through all that. You don’t have to go back for the comb if he turns around."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Addie Loggins",
+      "text": "I hadn’t thought of a funeral where getting it right means you can stay and watch."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Joe Gillis",
+      "text": "I wouldn’t help you skip the directory. You’ve gone to some trouble to make sure she can keep her hands there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "I wanted those two routes on a map, then I realized I’d have to wake him to draw it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "I was singing to cover the squeak. I’d stop now. He meant you."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Addie Loggins",
+        "lang": "it",
+        "line": "Quando mi chiusero gli occhi, per la prima volta dissi subito il nome giusto. Così vi ho visti tutti al mio funerale. Il più piccolo di voi stava in piedi sulla panca e con due dita faceva camminare un omino su per la schiena della mamma. A ogni bottone l’omino si sedeva.",
+        "translation": "When they closed my eyes, for the first time I said the right name straight away. That’s how I saw you all at my funeral. The littlest of you was standing on the pew and with two fingers was making a little man walk up his mother’s back. At each button the little man sat down."
+      },
+      {
+        "id": "P2",
+        "voice": "Joe Gillis",
+        "lang": "it",
+        "line": "Quando mi chiuderai gli occhi, Anna, comincerò dalla A.\nHo imparato a memoria l’elenco telefonico di Roma.\nTu vieni dopo la Z.",
+        "translation": "When you close my eyes, Anna, I’ll start with A.\nI’ve learned the Rome telephone directory by heart.\nYou come after Z."
+      },
+      {
+        "id": "P3",
+        "voice": "Vera",
+        "lang": "pl",
+        "line": "Pies zasnął z łapami na moich oczach i śniło mu się, że biegnie.\nRaz widziałam jednym okiem, raz drugim.\nLewym wracałam ze szkoły.\nPrawym szłam po siebie.",
+        "translation": "The dog fell asleep with his paws on my eyes and dreamed he was running.\nI could see now with one eye, now with the other.\nWith the left I was coming home from school.\nWith the right I was going to pick myself up."
+      },
+      {
+        "id": "P4",
+        "voice": "Dora",
+        "lang": "pt-BR",
+        "line": "Tirei o sapato esquerdo e papai parou de cantar. Apertei o sapato com as duas mãos pra ele ranger. Sem se virar, papai fez com o dedo no ar aquela rodinha que o maestro faz quando é pra gente continuar.",
+        "translation": "I took off my left shoe and Daddy stopped singing. I squeezed the shoe with both hands to make it squeak. Without turning around, Daddy made that little circle in the air with his finger that the conductor makes when we’re supposed to keep going."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Addie Loggins",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Joe Gillis",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "voices": [
+    "Addie Loggins",
+    "Joe Gillis",
+    "Vera",
+    "Dora"
+  ],
+  "lang": "it",
+  "line": "Quando mi chiusero gli occhi, per la prima volta dissi subito il nome giusto. Così vi ho visti tutti al mio funerale. Il più piccolo di voi stava in piedi sulla panca e con due dita faceva camminare un omino su per la schiena della mamma. A ogni bottone l’omino si sedeva.",
+  "translation": "When they closed my eyes, for the first time I said the right name straight away. That’s how I saw you all at my funeral. The littlest of you was standing on the pew and with two fingers was making a little man walk up his mother’s back. At each button the little man sat down."
+}
