@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-14T11:00:00.000Z",
+  "summonedAt": "2026-12-14T11:02:52.000Z",
+  "summonedAtLocal": "2026-12-14T18:02:52.000+07:00",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "status": "complete",
+  "turns": [
+    {
+      "voice": "Annie Wilkes",
+      "text": "Je m’appelle Annie Wilkes, comme dans le roman Misery. Je suis morte en avril. J’avais payé d’avance les repas du chien, mais il faut quand même que je revienne tous les jours signer à la livraison. Dès que je signe, je repars. Ce matin j’ai lu le dos de mon carnet de bons. Si le chien refuse le poulet, je dois rester sur place jusqu’au passage de l’inspecteur. Il ne travaille pas le samedi. Comment vous feriez, vous, pour que le chien refuse le poulet sans lui faire peur ?"
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Me llamo Raimunda, como la de la película Volver. Annie, en abril el veterinario le hizo tragar a ese perro una bolita de acero y a la mañana siguiente la cagué yo. Mire, la guardo en el monedero. Desde entonces él ha perdido cuatrocientos gramos y yo he engordado dos kilos. ¿Me deja comerme yo el pollo de hoy? A ver si así le llega a él."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri, come la contessa del film Senso. Annie, da aprile, ogni volta che lei firma, mi spunta un dente da latte. Guardi quanti ne ho sul palato. In questa bustina ho il primo dentino che ho perso da bambina. La data ce l’ha scritta lei. Prima di aiutarla a restare vorrei che mi dicesse quanti anni avevo. Senza guardare la busta."
+    },
+    {
+      "voice": "Dora",
+      "text": "Sou a Dora, do filme Central do Brasil. Raimunda, conte o dinheiro do seu porta-moedas e feche bem. De abril pra cá, toda vez que eu digo “o cachorro comeu”, me aparecem doze dólares na mão. Pronto. É a primeira vez que eu digo isso sem ele ter comido. Abra, por favor. Acho que esses doze eu tirei da senhora."
+    },
+    {
+      "voice": "Annie Wilkes",
+      "text": "Cinq ans, Livia. La date sur le sachet, c’est le lendemain. Chez nous la petite souris donnait une lire par année d’âge et tu m’as fait attendre minuit pour écrire la date parce qu’à minuit tu aurais six ans. Je me rappelle même que tu t’es endormie à onze heures vingt. Est-ce que j’étais ta mère ?\n\nRaimunda, oui, mangez une cuisse. Je garde l’autre sur mes genoux pour voir si, pendant que vous mangez, il cesse de me gratter le genou."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Dora, están los tres dólares del autobús y la bolita. No falta nada. Annie, ya me he comido medio muslo. ¿Le sigue rascando la rodilla? Le voy a decir una cosa. Lo de probar al revés se me ocurrió el mismo día que encontré la bolita. Es que en abril cerraron el comedor donde me daban de comer gratis."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Sì, mamma. Ti ho dato del lei per vedere se tu mi davi del tu. Nella bustina ci sono ancora le sei lire, te le faccio vedere. Da maggio devo farmi passare tutto al setaccio. Ieri mi hanno telefonato per chiedermi se alla scadenza di settembre volevo sospendere le consegne. Ho pagato fino a Natale."
+    },
+    {
+      "voice": "Dora",
+      "text": "Raimunda, fique com os doze. Dá pra almoçar amanhã? Só não gaste a nota de dez até a gente fazer uma coisa. Olhe aqui onde eu escrevi meu telefone a lápis. Essa nota eu dei ontem de gorjeta pro rapaz que trouxe o frango. Nunca me ocorreu perguntar a ele se chegou em casa com o dinheiro."
+    },
+    {
+      "voice": "Annie Wilkes",
+      "text": "Oui. Livia, donne-moi ton adresse. Tous les matins je suis déjà dans la cuisine quand j’ouvre les yeux. Je n’ai jamais vu ta maison de dehors.\n\nRaimunda, il gratte toujours. Je lui ai tendu un morceau et juste au moment où il ouvrait la gueule j’ai retiré ma main. Je l’ai fait trois fois. J’avais déjà coché « refus » la deuxième fois.\n\nTiens, mon petit, mange. Livia, tu veux bien descendre attendre le livreur avec moi demain matin ? J’aimerais bien voir par où j’arrive."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Dora, con los dos sueltos me compro pan y un par de huevos. Los diez guárdemelos hasta que hable con el chico, que si me los llevo me los gasto. Annie, en cuanto se ha tragado el trocito se me ha quitado el hambre. Mire dónde me ha puesto la pata ahora. En el codo. Cada vez que me llevo el muslo a la boca me suelta y en cuanto lo bajo me vuelve a empujar el codo. ¿Desde cuándo sabrá él cómo se hace?"
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Via delle Ruote 18, Firenze. Te lo scrivo dietro la bustina. Sì, ti accompagno. Anzi, scendiamo adesso a chiedere a quelli del bar se ci lasciano dormire nella saletta dove giocano a carte. Da lì si vede il portone. Ho un po’ paura che domattina tu mi rimanga nel letto e di sopra mi chiami l’altra. Se succede, mamma, io vado a vedere. Te lo dico subito."
+    },
+    {
+      "voice": "Dora",
+      "text": "Raimunda, segure a nota aqui pra eu poder ler. Alô, Cláudio? É a Dora. Chegou em casa com aqueles dez dólares que eu te dei ontem? Ah, então tira aí da carteira e lê o número pra mim, faz favor. Não, Cláudio, esse é o meu telefone, eu sei. É que eu queria que você me ligasse. Quero, ué. Mas agora lê o número da nota. Começa com um B?"
+    },
+    {
+      "voice": "Annie Wilkes",
+      "text": "Je laisse la croix dans la case « refus ». Lundi j’expliquerai moi-même à l’inspecteur ce que j’ai fait avec le poulet.\n\nJe t’attendrai dans la salle où ils jouent aux cartes, Livia. Si elle te demande si elle était ta mère, dis-lui oui tout de suite. Ça m’a paru très long, tout à l’heure.\n\nTu veux bien fermer la porte de la cuisine avant de l’appeler maman ? De la salle on entend même quand tu rinces le tamis."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Sí, Dora, empieza por B. Me he acabado el muslo y ha eructado él. Annie, ya me acuerdo de cuándo empezó a empujarme el codo. Fue al día siguiente de ir al veterinario. Metí la bolita en el monedero con unas cuantas monedas y cada vez que me empujaba lo sacudía para asustarlo. En tres días aprendió a no pedir en la mesa. Ya con abrir el bolso bastaba."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Sì, chiudo la porta. E le dico subito di sì. Tieni tu la bustina, mamma, se no quando scendiamo faccio paura al cane con tutti questi spiccioli. Senti, io per sciacquare il setaccio ho sempre aspettato che tu andassi via. Da quanto tempo sei giù al bar?"
+    },
+    {
+      "voice": "Dora",
+      "text": "Isso. Oito, oito, dois, A. Cláudio, o que é que você quer fazer com esses dez dólares? Comigo? Quero. Pode ser no bar aqui embaixo. É que eu tô com outra nota de dez aqui, com o mesmo número até o A do fim. Essa eu dei pra Raimunda.\n\nRaimunda, ponha no bolso da saia, não precisa abrir a bolsa.\n\nCláudio, pode vir me buscar em casa? Eu sei que é só descer a escada. É que eu queria uma vez ouvir você tocar a campainha e poder gritar lá pra dentro que é pra mim."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the being that can put every point of the universe within reach of every other, and the first creature to discover that one step can take it somewhere it has never been. These are one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Annie, you’re asking them to stop the delivery so you can stay. Livia is asking what you remember from before the deliveries. Answer her before anyone touches the food or counts the money."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Livia, you’ve paid until Christmas without asking whether Annie wants to keep signing. Annie, would you still knock tomorrow if nothing had been ordered and no signature was needed?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Dora, if both notes have the same number, ask Cláudio what he wants to do with his before you tell him about yours. Livia, you’ve told Annie whom you’ll go to see. Let her tell you where she’ll wait."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Dora, you know where he’ll be, and you still want him to come to the door. Livia, the two bills matched all the way to the last letter; nobody had to give one back. I don’t know if the same will be true upstairs tomorrow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raimunda",
+      "text": "I like that your hand reaches for the bag before you’ve even decided what the kick is asking for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I thought they might have to compete to remember you. You made one teach the other, and you left the tap running."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "You gave him a reason to stay at the window that had nothing to do with keeping you home."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Annie Wilkes",
+      "text": "At midnight you did the same thing you did with the date on the envelope, but this time there was nobody there to insist on it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Livia Serpieri",
+        "lang": "ja",
+        "line": "台所で「お母さん」と呼ぶときだけ、私は蛇口をひねった。\n一度、水を出したまま、そっと階段をのぞいてみた。\n踊り場で母が二人で煙草を吸っていた。\n下の母が上の母の手のひらに、ボールペンで「五歳、六リラ」と書いていた。",
+        "translation": "Only when I called out ‘Mum’ in the kitchen did I turn on the tap.\nOnce, leaving the water running, I quietly peered down the stairs.\nOn the landing my two mothers were smoking together.\nThe mother from downstairs was writing ‘Five years old, six lire’ in ballpoint pen on the palm of the mother from upstairs."
+      },
+      {
+        "id": "P2",
+        "voice": "Raimunda",
+        "lang": "ja",
+        "line": "あなたがおなかの中から初めて私を蹴ったとき、私はつい鞄に手を伸ばしました。\n二度目は六時間後でした。\nさて、その六時間にお母さんは卵をいくつ食べたでしょう。",
+        "translation": "When you first kicked me from inside my belly, I reached for my bag without thinking.\nThe second time was six hours later.\nNow, how many eggs do you suppose Mum ate in those six hours?"
+      },
+      {
+        "id": "P3",
+        "voice": "Annie Wilkes",
+        "lang": "zh",
+        "line": "从四月起，莉维娅。\n每回你洗完筛子，在水池边上磕两下，我就在牌桌底下回你两下。\n有一回你一连磕了五下。\n我等到半夜十二点，替你补了一下。",
+        "translation": "Since April, Livia.\nEvery time you finish washing the sieve and tap it twice against the edge of the sink, I tap twice back to you on the underside of the card table.\nOnce you tapped five times in a row.\nI waited until twelve at night and added one tap for you."
+      },
+      {
+        "id": "P4",
+        "voice": "Dora",
+        "lang": "pt",
+        "line": "Filha, na noite em que seu pai veio me buscar, as meninas já tinham saído.\nFoi ele mesmo que tocou a campainha e gritou lá da cozinha: «Dora, vê quem é!»\nQuando a gente ia dobrando a esquina, ele apareceu na janela de camiseta pra ver com quem eu tinha saído.",
+        "translation": "Daughter, on the night your father came to pick me up, the girls had already gone out.\nIt was he himself who rang the doorbell and shouted from the kitchen, “Dora, see who it is!”\nAs we were rounding the corner, he appeared at the window in a T-shirt to see who I had gone out with."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Annie Wilkes",
+        "candidate": "P1"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Annie Wilkes",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "voices": [
+    "Annie Wilkes",
+    "Raimunda",
+    "Livia Serpieri",
+    "Dora"
+  ],
+  "lang": "ja",
+  "line": "台所で「お母さん」と呼ぶときだけ、私は蛇口をひねった。\n一度、水を出したまま、そっと階段をのぞいてみた。\n踊り場で母が二人で煙草を吸っていた。\n下の母が上の母の手のひらに、ボールペンで「五歳、六リラ」と書いていた。",
+  "translation": "Only when I called out ‘Mum’ in the kitchen did I turn on the tap.\nOnce, leaving the water running, I quietly peered down the stairs.\nOn the landing my two mothers were smoking together.\nThe mother from downstairs was writing ‘Five years old, six lire’ in ballpoint pen on the palm of the mother from upstairs."
+}
