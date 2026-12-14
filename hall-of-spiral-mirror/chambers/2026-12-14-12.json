@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-14T12:00:00.000Z",
+  "summonedAt": "2026-12-14T12:01:46.000Z",
+  "summonedAtLocal": "2026-12-14T19:01:46.000+07:00",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "status": "complete",
+  "turns": [
+    {
+      "voice": "Raimunda",
+      "text": "Soy Raimunda, de Volver. Le he silbado al perro para que viniera a comer y he venido yo a todo correr. Allí en la cocina sigo yo de espaldas con dos dedos en la boca. ¿Quién me sujeta el plato un momento? Cuidado, que es mi plato bueno, el de las perdices. Voy a dar la vuelta a esa mujer. Quiero ver si se alegra tanto de verme como yo de verla a ella."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Soy Marcos, de Nueve reinas. Dame el plato, Raimunda. ¿Tenés un baño acá? Yo le traje el pollo al perro el martes en mi moto. Desde entonces, en cuanto traga el primer bocado de lo que sea, salgo de casa y le traigo otro pollo. Hoy llegué en pelotas, con champú en los ojos. Quiero que le den de comer mientras me enjuago y que uno de ustedes se siente atrás en la moto y me diga por dónde voy a buscar el pollo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Margo Channing",
+      "text": "Soy Margo Channing, de Eva al desnudo. Marcos, yo me subo detrás. Raimunda, ¿me guardas el casete? Es una grabación de mi padre llamándome a merendar desde el patio. Desde que murió la pongo todos los días y todos los días digo yo «Mar» justo a tiempo para que él diga «go». Hoy me he mordido la lengua para oírle decir mi nombre entero. Lleva veinte minutos cogiendo aire."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Soy Catherine Sloper, de La heredera. Marcos, fui yo la que te pidió el pollo el lunes. Hasta el miércoles creí que lo había elegido yo. A mí me viene a la boca el sabor de lo que va a comer ese perro al día siguiente. Raimunda, traigo en el bolso dos higos de mi higuera. ¿Le das con el dedo un poquito de la pulpa de uno? Ayer no me supo la boca a higo."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Ya le he dado la vuelta. Se ha agachado, me ha cogido la cara con las dos manos y me ha dicho: «¿Quién se ha hecho pis de la alegría? ¿Quién?». Ella. Le está corriendo por las piernas a ella. Marcos, el baño es la segunda puerta a la derecha. Déjame el plato encima de la lavadora. Margo, te guardo la cinta en el bolsillo del delantal. Catherine, le he puesto al perro un poquito de higo en la lengua con el dedo. Ya se lo ha tragado. ¿Marcos?"
+    },
+    {
+      "voice": "Marcos",
+      "text": "¡Acá, Raimunda! ¡El plato te lo dejé arriba de la ropa sucia, que la máquina está centrifugando! Margo, agarrate de mí, que ya estamos en la avenida. A mí se me ve de atrás y de abajo. Veo la patente de mi moto, el caño de escape y, cada vez que agarro un pozo, un huevo mío. Me parece que vengo corriendo atrás de la moto. Date vuelta y fijate quién viene. Y mirá dónde doblamos, por favor."
+    },
+    {
+      "voice": "Margo Channing",
+      "text": "A la derecha en la farmacia, Marcos. Es mi padre. Viene a cuatro patas y lleva en la boca media barra de pan con chocolate. Acaba de dejarla en el suelo para llamarnos. He dicho «Mar» sin querer y él ha dicho «cos». Da la vuelta en la rotonda, por favor. Quiero preguntarle desde cuándo te conoce."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "No. Lo de mañana me sabe hoy. El lunes ya me sabía la boca a pollo cuando llamé. Raimunda, he probado el higo que has abierto y está insípido. ¿Me dejas chuparte el dedo? Sí. A esto me supo la boca ayer. Le pedí a la chica de la frutería que me diera a probar una pera así, con el dedo. Me dijo que no. Fui a otras dos fruterías."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Catherine, espera a que te diga yo que sí. Te iba a decir que sí, pero me gusta decirlo. La de la cocina ha ido a echar las bragas a la ropa sucia y me ha traído mi plato. Dice que va a salir un momento al descansillo. Le he preguntado que para qué. Dice que para volver a entrar. Ay, Catherine, cógeme el plato, que ya la oigo sacar las llaves."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Ya di la vuelta. Pará, Margo, a tu viejo lo conozco yo. El martes entré en esa farmacia a comprarle una gasa. Tenía las dos rodillas hechas mierda y yo estaba seguro de que me lo había llevado por delante. Señor, ¿usted ya venía en cuatro patas antes de que yo doblara? Margo, levantale un poquito el pantalón de la pierna izquierda. Si le hice yo la curación tiene que tener dos curitas cruzadas porque no me alcanzó la guita para la cinta."
+    },
+    {
+      "voice": "Margo Channing",
+      "text": "Sí, Marcos, dos tiritas en cruz. Me he callado. Lo primero que ha dicho ha sido «No le cuente usted a mi hija que corro detrás de las motos». Le he preguntado qué le digo entonces a su hija si le ve las rodillas así. «Dígale que he vuelto a rezar». Marcos, pregúntale cómo se llama su hija. A mí me está dando la mano para levantarse."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Perdóname, Raimunda. Ya tengo el plato. Corre, que está abriendo. Acabo de partir el otro higo por la mitad. Este sí que huele. Mira, al perro le he puesto una mitad en el plato y la otra me la he metido yo en la boca. Ha venido a olerme los labios. Se ha sentado. Llevo un rato con la boca abierta y los dos estamos esperando."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "¡Ay, mi boca! Hemos saltado las dos a la vez para que nos cogiera en brazos la otra. Estamos en el suelo del descansillo. Catherine, mira a ver si ha ido a parar a la cocina un trocito de diente y si lo encuentras me lo guardas en el plato. A las dos nos falta una esquina de la pala derecha. Aquí sólo hemos encontrado un trozo y nos lo estamos probando por turnos porque a las dos nos encaja."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Señor, ¿cómo se llama su hija? Acercate, Margo, que me lo dijo al oído. Se llama Margo. Y me preguntó cuánto le cobro por dar otra vuelta a la manzana. Le dije que nada, que suba, y me dijo que arriba de la moto no tiene ninguna gracia. Bueno, vamos por la derecha en la farmacia, ya sé el camino. Voy a ir en primera, despacito. ¿Qué dice? Que así tampoco tiene gracia."
+    },
+    {
+      "voice": "Margo Channing",
+      "text": "Me ha pedido que lo sujete por el cuello de la camisa y le riña en cuanto pase la moto. Dale, Marcos. ¡Quieto! ¡He dicho que quieto! Ay. Se ha vuelto a mitad de la calle a recogerme las gafas. Me las ha puesto y me ha dicho «Margo, hija, tú me tienes que agarrar con las dos manos»."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Raimunda, estaba debajo de la nevera. Te lo he puesto en el plato, entre las dos perdices. Le he dicho que sí al perro. Ha cogido su mitad del higo y con el hocico me la ha metido en la boca. Me he comido las dos mitades. Oye, ¿tú sabes dónde estuvo ayer este perro? ¿Y si a él le supo la boca a higo y se pasó la tarde buscándome?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[You see one being: the eye that can look out from every living creature at once, and the first animal to turn its head because it wants to see who called.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Catherine, you said you thought the order was your choice. If you decide today what the dog eats tomorrow, can you tell that apart from having tasted it yesterday? Raimunda, turn her around before you answer either of us."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Margo, you were waiting for him to finish your name, and he finished somebody else’s. Don’t give him the next syllable. I want to hear what he starts with if you let him speak first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Margo, you asked Marcos to find out whether he knows your name. I’d also like to know whether you can hear him ask you for something he’d never have asked his daughter."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Catherine, yesterday you visited three shops and he may have been looking for you. Neither of you knew the other was looking. Raimunda, tell her whether you remember seeing him come home tired."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcos",
+      "text": "The people on the right get to keep their numbers in your handwriting’s company. You didn’t say which column the next rider should believe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raimunda",
+      "text": "I asked if he came home tired. You gave me the only part of him that could still tell you where he wanted to go."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Margo Channing",
+      "text": "The teacher seems to have thought she was being given a specimen. I like that what you ask the child to bring next is a reason for him to run."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine Sloper",
+      "text": "He couldn’t tell her what you looked like. A fig and two fingers were enough to show her how you went by."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Margo Channing",
+        "lang": "it",
+        "line": "Alla lezione sugli animali estinti hai portato il nastro del bisnonno che prende fiato. Mi ha telefonato la maestra tutta mortificata. Non c’è stato verso di farlo correre. Amore mio, uno di voi deve fare la moto.",
+        "translation": "To the lesson on extinct animals you brought the tape of your great-grandfather drawing breath. Your teacher phoned me, quite mortified. There was no way to get him to run. My love, one of you has to play the motorcycle."
+      },
+      {
+        "id": "P2",
+        "voice": "Raimunda",
+        "lang": "it",
+        "line": "Sì, ieri è tornato così stanco che la coda gliel’ho dovuta portare dentro io. Giù in strada una donna ha chiesto se poteva assaggiare una pera. Figli miei, vi auguro di avere in mano almeno una volta la coda di qualcuno nell’istante in cui riconosce una voce.",
+        "translation": "Yes, yesterday he came home so tired that I had to carry his tail inside for him myself. Down in the street a woman asked if she could taste a pear. My children, I wish for you to have in your hand at least once someone’s tail at the instant they recognize a voice."
+      },
+      {
+        "id": "P3",
+        "voice": "Catherine Sloper",
+        "lang": "it",
+        "line": "La ragazza del terzo negozio mi ha fatto vedere come il cane le aveva chiesto di me.\nHa posato un fico sul banco e con due dita gli ha fatto fare una passeggiata.\nLe ho chiesto di rifarlo.\nFigli miei, non sapevo di camminare proprio come mia madre.",
+        "translation": "The girl at the third shop showed me how the dog had asked her about me.\nShe set a fig on the counter and with two fingers made it go for a walk.\nI asked her to do it again.\nMy children, I didn’t know I walked just like my mother."
+      },
+      {
+        "id": "P4",
+        "voice": "Marcos",
+        "lang": "it",
+        "line": "Sotto la sella della moto che vi lascio c’è un quaderno a quadretti. Accanto a ogni nome troverete due velocità. A sinistra ho scritto io a quanti chilometri all’ora riescono a raggiungermi. A destra hanno scritto loro.",
+        "translation": "Under the seat of the motorcycle I’m leaving you there’s a squared-paper notebook. Next to each name you’ll find two speeds. On the left I wrote at how many kilometers per hour they can catch up with me. On the right they did the writing."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Catherine Sloper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marcos",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Margo Channing",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marcos",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Catherine Sloper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Margo Channing",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P1"
+  },
+  "voices": [
+    "Raimunda",
+    "Marcos",
+    "Margo Channing",
+    "Catherine Sloper"
+  ],
+  "lang": "it",
+  "line": "Alla lezione sugli animali estinti hai portato il nastro del bisnonno che prende fiato. Mi ha telefonato la maestra tutta mortificata. Non c’è stato verso di farlo correre. Amore mio, uno di voi deve fare la moto.",
+  "translation": "To the lesson on extinct animals you brought the tape of your great-grandfather drawing breath. Your teacher phoned me, quite mortified. There was no way to get him to run. My love, one of you has to play the motorcycle."
+}
