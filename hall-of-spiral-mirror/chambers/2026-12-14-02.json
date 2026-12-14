@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-14T02:00:00.000Z",
+  "summonedAt": "2026-12-14T02:03:05.000Z",
+  "summonedAtLocal": "2026-12-14T09:03:05.000+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Eve Harrington",
+      "text": "I’m Eve Harrington, from All About Eve. My mouth has to do everything yours does a little before I hear you. I had my lip up against my teeth for your ‘for’ while you were still saying ‘too’. Now would you all please decide against saying anything for a minute? I want to get my lower plate in. That includes you, Catherine. I can see you in the glass."
+    },
+    {
+      "voice": "Kitty March",
+      "text": "I’m Kitty March, from Scarlet Street. I gave you a full minute by my watch, Eve. Would you sell me the case for your teeth for twelve dollars? I paid that much for the little dog’s supper. When I told the woman downstairs what I’d bought, the money came back into my red purse. This time I want somebody to hold on tight to the bills while I say it."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vera",
+      "text": "I’m Vera, from Detour. Kitty, is there a five in there with a phone number in green ink? I wrote it on the last five I ever spent. Would you ring it and let me listen? Somebody’s been ordering supper for that dog from my flat every night since I died. The woman at the chicken place swears it’s me."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "I’m Bruno Antony, from Strangers on a Train. Vera, I rent your flat. I’ve got my bedside telephone here. I unplugged it last night in the middle of the order and I could still feel the woman at the chicken place writing on the palm of my hand. Will you ring the flat, Kitty? I want to see if I can stay here with you and go in the other room and answer it."
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "You did, Kitty. I got it in. Here’s the case. I’ve got seven dollars in my fist and I’m biting down on the five where there’s no writing. Tell me what you bought without parting your teeth. And for God’s sake don’t let me hear that telephone. I take a great big breath through my mouth before I say hello."
+    },
+    {
+      "voice": "Kitty March",
+      "text": "I bought Eve’s tooth case. There, I never parted my teeth. Eve, I’ve got seven dollars back. Is your fist empty? Keep biting. I can read the number all right from here. Vera, get your ear up against mine. I’ve dialled it. Don’t say hello. Somebody’s counting money at the other end and they started at eight."
+    },
+    {
+      "voice": "Vera",
+      "text": "That’s my voice all right. Kitty, those clicks are my ring hitting his teeth. I’m counting his teeth. I got as far as seven the morning I died and he wouldn’t let me lift his lip any more. Bruno, when you get in there would you call him away from me? I want to hear what I do when I’ve got nothing to do for him."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Come on, boy. Up on the bed. There. Vera, she counted all the way to forty-two after he left. I waited. I’ve got my bedside phone to my ear now and I’m still standing here looking at Eve. Kitty, turn my hand over. Is there a little drawing of a bicycle on it? She’s doing the spokes now."
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "My fist’s empty, Kitty. You can still see the five. Bruno, did she say ‘dirty knee’ for thirty-three? I did that on purpose. My father used to do it to get me to open up for the spoon. Vera, it’s just occurred to me I could order a dinner for myself on your telephone and you’d have to pay for it."
+    },
+    {
+      "voice": "Kitty March",
+      "text": "Yes, Bruno, there’s a bicycle. There’s a girl riding on the handlebars with both feet out in front. It’s me. I used to get home from work that way. Oh, it’s my hand doing it, with the corner of Eve’s case. Eve, here’s your seven back. Go ahead and order. Ask if they’ve still got the boy who used to take me home. I can remember all the places I had to duck and I can’t remember his name."
+    },
+    {
+      "voice": "Vera",
+      "text": "I heard ‘dirty knee’, Eve. Go ahead, dinner’s on me. Order just what you want and then say ‘That’ll be all.’ I want to find out if you can make me leave the dog out. Bruno, he’s had his supper tonight, hasn’t he?"
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Yes, Vera, he’s had it. I nearly told you he hadn’t so you’d stay on the phone with me. Eve, she did say ‘dirty knee’. Here, take my end. Kitty, did you have to duck under a striped awning just past the laundry? I know what you used to wash your hair with. I’ve got some in my mouth."
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "Kitty, I’ve tucked the five under my plate. Hello? Have you still got the boy who used to take Kitty March home on his handlebars? What’s his name, please? Would you send him up with two ears of sweet corn and a lot of butter? No, leave it on the cob. It’s been eleven years. That’ll be all."
+    },
+    {
+      "voice": "Kitty March",
+      "text": "I bought Eve’s tooth case. Still nothing in my purse. It’s all yours, Eve. Bruno, I rinsed my hair in flat beer. Yes, I ducked under that awning. Would you light the next corner, please? Bruno, look back at the two windows over the laundry. That’s where I lived. I used to walk a mile and a half back every night after you let me off."
+    },
+    {
+      "voice": "Vera",
+      "text": "Eve, I heard myself order the corn and leave him out. Bruno, put the phone down on the kitchen table and go about your business. I’ll stay on. I used to do this with my sister. Every so often one of us would say ‘What?’ and the other one would say ‘I didn’t say anything.’"
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "There you are, Vera. I’ve put a folded towel under the phone so you won’t get the dishes banging. Kitty, the chain came off once right under those windows. You had to strike matches for me to see by. We were there a good twenty minutes and when I got it back on you climbed right back up. What?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,130\n\n[Everyone sees one being in the middle of the room: the distance light has travelled since the beginning of the world, and the first light sent out this morning that has not yet arrived.]\n\nI know how far everything can get. I’d like to find out what it can arrive too early for."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ll keep the light out of the other room for one ring. Bruno, if you hear someone answer before you get there, let them finish before you turn on the light."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I’ve let the light reach his hand, but it hasn’t got to the rest of the room. Kitty, tell me if there’s a person on the bicycle before you look to see whose hand is drawing it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I can get the light to the street before the bicycle passes. I’m going to let it pass in the dark. Kitty, if you remember ducking under that awning, I’ll light the next corner instead."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I didn’t say anything. Kitty, the next corner is lit. I’ve left the light on upstairs as well, in case you’d like to pass the laundry again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno Antony",
+      "text": "I thought you needed the dark because the chain was off. You needed it after you’d fixed the chain."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eve Harrington",
+      "text": "When I first saw the two missing kernels I thought you were still looking for your own teeth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kitty March",
+      "text": "I want to know when Papa started waiting. I don’t assume it was the first night."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "I like that the hinge had already told you what she was about to do."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Eve Harrington",
+        "lang": "fr",
+        "line": "Je n’ai mordu que dans le premier épi.\nSur le second il manque deux grains, côte à côte.\nLequel d’entre vous a déjà deux dents ?\nJe n’ai pas fini de tricoter le premier chausson.",
+        "translation": "I only bit into the first ear of corn.\nOn the second, two kernels are missing, side by side.\nWhich of you already has two teeth?\nI haven’t finished knitting the first bootie."
+      },
+      {
+        "id": "P2",
+        "voice": "Bruno Antony",
+        "lang": "fr",
+        "line": "À la deuxième allumette, la chaîne était remise. À la troisième, elle m’a vu l’enlever. À la quatrième, elle a commencé à me lire, sur la boîte, les noms des villes où les allumettes avaient obtenu des médailles. Elle me faisait répéter après elle.",
+        "translation": "By the second match, the chain was back on. At the third, she saw me take it off. At the fourth, she began to read me, on the box, the names of the cities where the matches had won medals. She made me repeat after her."
+      },
+      {
+        "id": "P3",
+        "voice": "Kitty March",
+        "lang": "fr",
+        "line": "Pendant deux ans, il m’a ramenée à vélo devant une maison où je n’habitais pas.\nUn soir, comme il ne repartait pas, j’ai sonné.\nUne dame en chemise de nuit m’a regardée, l’a regardé, puis a crié dans l’escalier : « Tu peux te recoucher, papa, la petite est rentrée ! »",
+        "translation": "For two years he brought me back by bicycle to the front of a house where I didn’t live.\nOne evening, since he wasn’t leaving, I rang the bell.\nA lady in a nightgown looked at me, looked at him, then called up the stairs, “You can go back to bed, Papa, the little one’s home!”"
+      },
+      {
+        "id": "P4",
+        "voice": "Vera",
+        "lang": "fr",
+        "line": "Pour que j’entende tes premiers pas, ta mère a posé le téléphone par terre. Tu faisais si peu de bruit qu’elle a accroché mes boucles d’oreilles à tes lacets. La boîte, je l’ai reconnue rien qu’au bruit de la charnière.",
+        "translation": "So I could hear your first steps, your mother put the telephone on the floor. You made so little noise that she fastened my earrings to your shoelaces. The box, I recognized it just by the sound of the hinge."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Eve Harrington",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bruno Antony",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Kitty March",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Eve Harrington",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Bruno Antony",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Kitty March",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "Eve Harrington",
+    "Kitty March",
+    "Vera",
+    "Bruno Antony"
+  ],
+  "lang": "fr",
+  "line": "Pendant deux ans, il m’a ramenée à vélo devant une maison où je n’habitais pas.\nUn soir, comme il ne repartait pas, j’ai sonné.\nUne dame en chemise de nuit m’a regardée, l’a regardé, puis a crié dans l’escalier : « Tu peux te recoucher, papa, la petite est rentrée ! »",
+  "translation": "For two years he brought me back by bicycle to the front of a house where I didn’t live.\nOne evening, since he wasn’t leaving, I rang the bell.\nA lady in a nightgown looked at me, looked at him, then called up the stairs, “You can go back to bed, Papa, the little one’s home!”"
+}
