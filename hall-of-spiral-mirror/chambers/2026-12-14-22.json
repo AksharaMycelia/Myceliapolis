@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T22:00:00.000Z",
+  "summonedAt": "2026-12-14T22:00:27.263Z",
+  "summonedAtLocal": "2026-12-15T05:00:27.263+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Séverine",
+    "Pepa",
+    "Séverine",
+    "Catherine"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Séverine",
+      "text": "Je m’appelle Séverine, comme dans le film Belle de jour. C’est exprès que j’ai laissé tomber le grelot de mon chien dans le canal. Chaque fois qu’il le faisait tinter, on lui livrait pour douze dollars de poulet frit. Il vient de prendre mon trousseau de clefs sur la table. Laissez-le faire, je voudrais voir."
+    },
+    {
+      "voice": "Pepa",
+      "text": "Me llamo Pepa, por la de Mujeres al borde de un ataque de nervios. Ayer me devolvieron la sensibilidad en estos tres dedos. Ahora mismo noto el puño de goma de la moto del chico que te trajo el pollo, Séverine. Si vuelve, pregúntale qué nota él. Voy a meter la mano en el bolsillo y a darle cuerda a mi reloj."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Moi aussi, c’est Séverine, de Belle de jour. Pepa, vous voulez bien nous sortir tous les deux après le repas ? C’est ma laisse. Au milieu, pour que ça fasse moins mal à la main, j’ai enfilé une poignée de guidon en caoutchouc. Depuis qu’on a opéré le chien, c’est moi qui fais ses crottes. Il faut encore que ce soit lui qui choisisse l’endroit."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Je m’appelle Catherine, celle du film Jules et Jim. Séverine, laquelle de vous deux vient de dire ça ? Quand je parle à quelqu’un, c’est de sa bouche que sort ma voix. Si vous l’avez dit toutes les deux, je vais enfin pouvoir jouer à deux voix sur mon harmonica. Ça vous ennuie de vous mettre joue contre joue ?"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Celle de chez vous, Séverine. Je viens le prendre dans son panier tous les soirs et je vous le rapporte avant que vous vous réveilliez. Jusqu’ici il a toujours cru que c’était vous qui le sortiez la nuit. C’est elle qui a parlé, Catherine. Attendez, je vais mettre ma joue contre la sienne. Je voudrais voir à laquelle des deux il va rendre les clefs."
+    },
+    {
+      "voice": "Pepa",
+      "text": "Sí, os saco yo. Oye, Séverine, a lo mejor me he equivocado de persona. En todo este rato el chico no ha frenado ni una vez. En cuanto acabéis con la armónica, vete ahí detrás con la correa y agarra la empuñadura. Voy a darle cuerda a mi reloj o a ponerlo en hora. A ver si me sabes decir cuál de las dos cosas he hecho."
+    },
+    {
+      "voice": "Séverine",
+      "text": "D’accord, Pepa. Je passerai derrière avec la laisse. Allez-y, Catherine, j’ai ma joue contre la sienne. Dites donc, Séverine, ce serait vous, des fois, qui me dites « Bravo, ma grande » la nuit quand je suis aux cabinets ? Ça me fait tellement plaisir que j’avais un peu honte de me le dire toute seule."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Je vous mets les graves du côté de la laisse. Serrez un peu les lèvres, toutes les deux. Séverine. Un do. Bravo, ma grande ! Ah, là, j’ai entendu le do et le mi ensemble. Seulement, pour le « Bravo, ma grande », c’est à moi que je parlais. Ça fait six mois que j’essaie de sortir un do tout seul."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Oui, c’est moi. La nuit où je vous ai dit « Dépêchez-vous, ma grande », il avait choisi le milieu du passage à niveau. Tiens, il a posé les clefs entre nos deux pieds et il essaie d’ouvrir l’anneau avec ses dents. J’ai une question pour vous qui rendez tout. Le soir où je vous ai réclamé mon chien, est-ce que vous avez été obligés d’attendre qu’elle s’endorme ?"
+    },
+    {
+      "voice": "Pepa",
+      "text": "Ya está, Séverine. Catherine, asómate a mi bolsillo para que luego no pueda hacer trampa. Y tú, que me devolviste el tacto, ¿me puedes repetir lo que te pedí? Yo creía haberte dicho que quería volver a sentir la mano de mi marido en la nuca. Anoche, al quedarme dormida, noté en estos tres dedos lo cortito que llevo el pelo por detrás."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Vous l’avez mise à l’heure, Pepa. J’ai senti le petit coup sec quand vous avez tiré sur le remontoir. Tenez, reprenez la laisse, il a déjà fait deux fois le tour de l’arbre. Et vous, le jour où je vous ai demandé de prendre sa douleur à sa place, est-ce que j’ai demandé aussi le plaisir ou est-ce que ça allait ensemble ?"
+    },
+    {
+      "voice": "Catherine",
+      "text": "Pepa, j’ai vu. Je vous écris l’heure sur le poignet, sous le bracelet. Et vous, quand je suis venue vous réclamer ma voix, qui est-ce que vous avez vu entrer dans votre bureau ? Je commence à me demander si c’est bien moi qui prends des leçons d’harmonica. En six mois, le professeur ne m’a pas regardé une seule fois dans la bouche."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Il m’a rendu votre clef toute seule. Les autres, il les a poussées au fond de ma chaussure. C’est exactement ce que je fais tous les soirs sur votre palier pour ne pas vous réveiller. Dites donc, Séverine, le petit volet de la boîte aux lettres qui se soulève quand j’enlève ma chaussure, c’est à quelle hauteur de l’autre côté de la porte ?"
+    },
+    {
+      "voice": "Pepa",
+      "text": "Acertaste, Séverine. Lo he puesto en hora. Dame la correa, que nos vamos. Y tú, ¿me puedes dejar así hasta mañana? Esta noche, en cuanto me note el pelo en los dedos, voy a retirar la mano un poquito. Quiero ver si de verdad hago lo que decía mi marido que hacía yo dormida. Decía que le seguía la mano por toda la cama con la nuca."
+    },
+    {
+      "voice": "Séverine",
+      "text": "À huit centimètres du sol. Ça m’étonne tout de même qu’en six mois vous n’ayez pas fait la différence entre sa langue et la mienne. Tenez, Pepa. On s’arrête ici, il a choisi. Ah, ça y est ! Détachez-moi vite, j’ai envie de courir !"
+    },
+    {
+      "voice": "Catherine",
+      "text": "J’ai fermé les yeux. Pour le ré, il faut aspirer. Séverine ! Ah, j’ai le ré, tout près, et le mi vient de traverser la rue. Pepa, laissez-la courir encore un peu. Je voudrais m’entendre jouer de la pièce d’à côté. C’est pour ça que j’ai commencé à prendre des leçons."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,150\n[At the center of the room you see one being: the empire that can put back anything its people have lost, and its first citizen who has lost something on purpose.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Séverine, I can bring the bell back. I’m more interested in what he does with the keys. Which one of them would you rather he didn’t find?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Pepa, you asked for his hand on your neck. I heard you. I gave you back the part I knew how to return. Catherine, try another note without looking at which mouth it comes from. I wonder whether your teacher already knows how to tell."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Pepa, keep the hand till morning. Séverine, I haven’t brought the bell back. I want to hear what he does the next time he wants one of you to come."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "They were looking right at each other. I was still asking who got to choose the spot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "You knew the difference and went out with one bare foot anyway. I hadn’t guessed which part of it you wanted to keep."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pepa",
+      "text": "You didn’t follow the hand. You were the one who put it back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine",
+      "text": "You wanted to hear yourself from another room. You found somebody else instead, and didn’t have to ask them to speak."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Séverine",
+        "lang": "de",
+        "line": "Bei deiner Geburt hat sich der Hund erst nach neun Stunden für das kleine Stück Rasen vor der Wäscherei entschieden. Da war dein Kopf schon draußen. Die letzten zwanzig Meter ist die Hebamme auf den Knien rückwärts vor mir hergerutscht. Ihr habt euch dabei die ganze Zeit angesehen.",
+        "translation": "At your birth it took the dog nine hours to settle on the little patch of grass in front of the laundry. By then your head was already out. For the last twenty metres the midwife shuffled backwards on her knees in front of me. The two of you looked at each other the whole time."
+      },
+      {
+        "id": "P2",
+        "voice": "Catherine",
+        "lang": "ja",
+        "line": "おまえが家を出てから、ハーモニカは吹くばかりで、一度も吸わなかった。今朝、久しぶりにレを出したら、舌の上に小さな乳歯がひとつのった。おまえに子どもがいるとは知らなかった。",
+        "translation": "Since you left home, I had only blown into the harmonica, never once drawn breath through it. This morning, when I played D for the first time in ages, a little baby tooth came to rest on my tongue. I didn’t know you had a child."
+      },
+      {
+        "id": "P3",
+        "voice": "Séverine",
+        "lang": "de",
+        "line": "Ich konnte die beiden Zungen vom ersten Abend an auseinanderhalten. Was glaubt ihr denn, Kinder, warum ich mitten im Winter die rechte Socke in der Manteltasche trug?",
+        "translation": "I could tell the two tongues apart from the very first evening. Why do you think, children, I wore my right sock in my coat pocket in the middle of winter?"
+      },
+      {
+        "id": "P4",
+        "voice": "Pepa",
+        "lang": "de",
+        "line": "Euer Vater hat geflunkert. Mein Nacken lag am Morgen noch in derselben Kuhle. Dreimal hab ich die Hand so weit zurückgezogen, dass ich unter der Kuppe des Mittelfingers nur noch ein einziges Haar spürte. Kinder, ihr glaubt gar nicht, wie schnell man da wieder die ganze Hand hinlegt.",
+        "translation": "Your father fibbed. In the morning the nape of my neck was still in the same hollow. Three times I drew the hand back so far that I could feel only a single hair under the pad of the middle finger. Children, you wouldn’t believe how quickly you put the whole hand back down there."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Pepa",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Catherine",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "line": "Bei deiner Geburt hat sich der Hund erst nach neun Stunden für das kleine Stück Rasen vor der Wäscherei entschieden. Da war dein Kopf schon draußen. Die letzten zwanzig Meter ist die Hebamme auf den Knien rückwärts vor mir hergerutscht. Ihr habt euch dabei die ganze Zeit angesehen.",
+  "translation": "At your birth it took the dog nine hours to settle on the little patch of grass in front of the laundry. By then your head was already out. For the last twenty metres the midwife shuffled backwards on her knees in front of me. The two of you looked at each other the whole time.",
+  "lang": "de"
+}
