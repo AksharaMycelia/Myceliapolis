@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-14T03:00:00.000Z",
+  "summonedAt": "2026-12-14T03:01:53.000Z",
+  "summonedAtLocal": "2026-12-14T10:01:53+07:00",
+  "status": "complete",
+  "configuration": "B2",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "turns": [
+    {
+      "voice": "Raimunda",
+      "text": "Soy Raimunda, de Volver. De momento déjame la calle como está, que sé llegar contando los portales. ¿Alguno de vosotros sabe abrirle la boca a un perro sin hacerle daño? Con el dinero que dejó mi madre le llevan los jueves medio pollo frito a un perro que no conozco. Yo los jueves a las dos tengo que dejar de hablar un ratito porque me toca masticar el primer bocado. Esta mañana me han sacado una muela. La traigo aquí en el frasquito. Quiero ver si a él le falta la misma."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Soy Lázaro, del Lazarillo de Tormes. Raimunda, ¿cuánto pagan por el medio pollo? A mí los jueves me salen doce monedas de debajo de la lengua. Las escupo en mi monedero y a las dos en punto, esté yo donde esté, oigo que un hombre abre el monedero, cuenta las doce y me lo deja abierto. Hoy me he cosido una al forro del pantalón. Quiero comprarme un huevo. ¿Tú crees que por una que falte le van a quitar al perro un trozo?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Soy Antonio Ricci, de Ladrón de bicicletas. Lázaro, la duodécima es para mí por llevarlo. Cómprate el huevo. Raimunda, el jueves pasado paré a la una y media y me comí el medio pollo. A las dos abrí la caja delante del perro y allí estaba otra vez el medio pollo, caliente. Las dos veces le faltaba un trocito que le había arrancado yo al ala al salir de la tienda. ¿Quién se viene hoy conmigo en la bici? Quiero comerme los dos."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Soy Tristana, de Tristana. Antonio, yo voy contigo. El medio pollo que se queda en la tienda es mío. Anda muy bien con una pata, pero para dormir me tengo que acostar de lado y sujetarlo contra la pared con la barriga. Hoy déjame que le dé de comer su otra mitad. A ver si esta noche puedo dormir boca arriba."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Prueba con los dos huecos. El mío está arriba a la izquierda, la segunda muela contando desde atrás. Si él ahí tiene diente, déjalo. Lázaro, a mi madre le cobraban trece. Una por el reparto y otra por quedarse un cuarto de hora con el perro después de comer. Antonio, ¿a ti esa no te la dan? Ay, espera. Lázaro, mírame la lengua, dime si la estoy moviendo yo. Es que me están quitando los puntos de uno en uno y me da un gusto que no te puedes figurar."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Raimunda, estás haciendo con la lengua así, como cuando se te mete un pelo en la boca. Es hilo negro. Tira otro poquito. Ya está, ya tengo la moneda. Tristana, ¿tu mitad pone huevos? Te compro uno. Oye, Raimunda, eso del cuarto de hora no lo sabía. Yo a las dos y cuarto de los jueves me levanto y digo «Bueno, chico, que me tengo que ir». Si estoy de pie me siento un momento para poder levantarme."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "A mí me hacen firmar que me he ido, Raimunda. Hay una señora en la esquina que me ve pasar y me da a firmar. Tristana, súbete a la barra, que ya me he acabado el primero. Acércame a la tuya. Mira qué bien me limpia entre los dientes. No, déjala, que no me duele. Oye, ¿y si el segundo me lo como también y a la tuya le doy de comer así? Abajo a la derecha me cabe bastante."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Sí, Lázaro, mete la mano en el bolsillo de mi abrigo, que hay uno de esta mañana. No me pagues. Antonio, para la bici. ¿Notas que te empuja la mejilla por dentro con la espalda? Se ha dormido. Hazme el favor de tumbarte boca arriba en la acera. Quiero ver cómo se las arregla contigo."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Te dije que si tenía diente lo dejaras. Ahora ya no lo quites, a ver si viene él. Mira, chico, mira lo que saco del frasco. ¿Dónde está? ¿Adónde la he tirado? ¡Muy bien! Aquí, en la mano. Lázaro, ¿cuánto nos queda del cuarto de hora? Le he tirado la muela cinco veces por el pasillo, las cinco ha vuelto a dejármela en la mano y las cinco se me ha olvidado mirarle la boca."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Ya es la hora, Raimunda. Tristana, gracias, me he bebido el huevo. Bueno, chico, que me tengo que ir. Ay, qué cosquillas. Raimunda, ¿has visto lo que me ha hecho al levantarme? Me ha metido el hocico en la boca y me ha dejado una moneda debajo de la lengua. Ahora tengo dos. Siéntate tú un rato y luego despídete, a ver si te paga a ti también."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Ya estoy boca arriba, Tristana. Ha cogido la punta de mi lengua con la pata y se ha tapado hasta el pico. Puedo respirar bien por la nariz. Oye, tú que has acercado los dientes, ¿me acercas la esquina hasta que la señora me alcance con el brazo? No me acerques a mí. Quiero firmarle que me he ido y quedarme aquí a ver quién abre la caja. Todavía me falta el segundo."
+    },
+    {
+      "voice": "Tristana",
+      "text": "La he abierto yo, Antonio. Espera un poco, que he sacado el medio pollo caliente y me lo he metido debajo de la blusa. Raimunda, hazme el favor de ponerme el pie en la cadera. Es que me he tumbado boca arriba aquí al lado de Antonio y ya me he caído dos veces de la acera."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "¿Ahí te va bien el pie, Tristana? Bueno, chico, que me tengo que ir. Sí que la tiene, Lázaro, al cogerme la mía de la mano le he visto bien las dos de atrás. A mí no me ha pagado. Ha sacudido la cabeza y me ha tirado la muela al fondo del pasillo. Tristana, te voy a soltar un segundo. Oye, si cuando vuelva no la quiero soltar, haced el favor de no abrirme la boca. A mí me gusta que me la pidan muchas veces."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Raimunda, ¿me das la muela? Anda, guapa, dámela. Tristana, ya te sujeto yo con el pie. Antonio, te he metido la del reparto en el bolsillo. Por favor, Raimunda, ¿me das la muela? Mira, me he vuelto a poner la otra moneda debajo de la lengua. Cuando te canses empieza tú a pedírmela a mí. Di Lázaro cada vez, que en casa me llamaban silbando."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Tristana, la señora me ha cogido la mano y se la ha puesto en el carrillo. También tiene una. Le he rascado la espalda a la suya por fuera y la que tengo yo en la boca ha estirado la pata. Señora, ¿le gusta a usted la piel? Tristana, arráncale al segundo toda la piel de la pechuga y dásela a la señora, a ver si me la como yo."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Ya se la he dado, Antonio. Si encuentras un botón de nácar, guárdamelo, que ya no los hacen de ese tamaño. Lázaro, ¿cuánto me cobras por quedarte el cuarto de hora? Te voy a ir diciendo Lázaro hasta que me duerma. Lázaro, cuando me calle no quites el pie enseguida."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Before you stands one being: the metric that sets the distance between every point in a universe, and a traveler who has just chosen to take the long way home. I can change what counts as near without moving either endpoint. I haven't decided whether to do it here."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Antonio says the chicken came back with the same piece missing. Raimunda expects a missing tooth to turn up in a second mouth. I can bring any two places together, but I can't tell whether I'd be bringing two things together or letting one thing encounter itself. Which should I try first?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I've made the gap in Raimunda's mouth and the dog's corresponding tooth one step apart. Everything else stays where it was. The step is available in both directions. Raimunda, is that still a distance you want to cross?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Antonio, the woman at the corner can reach your hand now. You haven't moved. I thought that would let you leave without leaving, but I forgot she can reach for you whether or not she wants a signature. She's free to decide which she wants."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I thought the experiment was about moving points closer. Lázaro could take his foot away without moving any point in my universe, and undo more than I did. I'm leaving that decision to him."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raimunda",
+      "text": "I would have opened my hand to prove I had it. You kept asking, which is the one thing my shortcut couldn't preserve."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tristana",
+      "text": "The midwife tests a claim of ownership and finds out who can move instead. I like that she doesn't get a second test."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antonio Ricci",
+      "text": "I like that the last hole is for peas, not for hearing more. The button still has to hold the smock shut."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lázaro",
+      "text": "I can't shorten his walk around you without changing the greeting. Leave me that distance."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Antonio Ricci",
+        "lang": "pt",
+        "line": "Dos quatro furos do botão de madrepérola que te cosi na bata da escola, só usei dois para a linha.\nPor um dos outros ouvia o que dizias de mim no recreio.\nPelo último, à hora do almoço, deitavas-me as ervilhas na boca, uma a uma.",
+        "translation": "Of the four holes in the mother-of-pearl button I sewed onto your school smock, I used only two for the thread.\nThrough one of the others I could hear what you said about me at recess.\nThrough the last one, at lunchtime, you dropped the peas into my mouth, one by one."
+      },
+      {
+        "id": "P2",
+        "voice": "Tristana",
+        "lang": "zh",
+        "line": "我生你那天，接生婆数了数，说你左脚有六个脚趾。\n我说有一个是我的。\n她叫我动一动，好认出是哪一个。\n我一动，你六个脚趾全蜷起来了。",
+        "translation": "The day I gave birth to you, the midwife counted and said you had six toes on your left foot.\nI said one of them was mine.\nShe told me to move a little so she could tell which one it was.\nThe moment I moved, all six of your toes curled up."
+      },
+      {
+        "id": "P3",
+        "voice": "Lázaro",
+        "lang": "pt",
+        "line": "Cobrei-lhe um ovo.\nDe quarto em quarto de hora sentava-me, dizia adeus e levantava-me numa perna só.\nFoi agarrado à outra que o teu pai aprendeu a andar.\nAinda hoje, quando vem visitar-me, dá uma volta inteira à minha volta antes de me abraçar.",
+        "translation": "I charged her one egg.\nEvery quarter of an hour I would sit down, say goodbye and get up on one leg.\nIt was holding on to the other one that your father learned to walk.\nEven today, when he comes to visit me, he goes all the way around me once before hugging me."
+      },
+      {
+        "id": "P4",
+        "voice": "Raimunda",
+        "lang": "pt",
+        "line": "Lázaro, dás-me a moeda?\nLázaro, dás-me a moeda?\nNão digam nada, meninos, eu sei que já a tenho na mão.\nLázaro, dás-me a moeda?",
+        "translation": "Lázaro, will you give me the coin?\nLázaro, will you give me the coin?\nDon’t say anything, children, I know I already have it in my hand.\nLázaro, will you give me the coin?"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lázaro",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tristana",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Antonio Ricci",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "voices": [
+    "Raimunda",
+    "Lázaro",
+    "Antonio Ricci",
+    "Tristana"
+  ],
+  "lang": "pt",
+  "line": "Lázaro, dás-me a moeda?\nLázaro, dás-me a moeda?\nNão digam nada, meninos, eu sei que já a tenho na mão.\nLázaro, dás-me a moeda?",
+  "translation": "Lázaro, will you give me the coin?\nLázaro, will you give me the coin?\nDon’t say anything, children, I know I already have it in my hand.\nLázaro, will you give me the coin?"
+}
