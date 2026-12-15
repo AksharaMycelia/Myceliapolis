@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T11:00:00.000Z",
+  "summonedAt": "2026-12-15T11:05:04.281Z",
+  "summonedAtLocal": "2026-12-15T18:05:04.281+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Paula Nelson",
+    "Cécile",
+    "Jeanne Dielman",
+    "Madame de La Pommeraye"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Paula Nelson",
+      "text": "Je m’appelle Paula Nelson, de Made in U.S.A. Quand je parle, je n’entends pas ma propre voix. J’ai apporté mon bol en acier. Si vous m’entendez, prenez-le-moi des mains au lieu de me répondre."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Je m’appelle Cécile, de Bonjour tristesse. Paula, je vous prends le bol. La caisse de mon père paie tous les midis un morceau de poulet pour le chien de l’appartement qu’ils ont muré. J’ai la clé de la caisse. Le jour où j’ai enterré mon père, il ne restait qu’une pièce. Aujourd’hui je veux porter le repas moi-même."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je m’appelle Jeanne Dielman, de Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles. Chez moi, j’ai passé le repas sous la porte et le chien m’a repoussé le couvercle. En le reprenant, je me suis brûlé l’index. Je ne sens plus le chaud au bout de ce doigt. J’ai gardé le couvercle. Cécile, si vous trouvez un passage, je voudrais remettre le mien devant le chien, vide, pour voir s’il me le rend quand même."
+    },
+    {
+      "voice": "Madame de La Pommeraye",
+      "text": "Je m’appelle Madame de La Pommeraye, de Mademoiselle de Joncquières. Quand je franchis une porte seule, il ne reste qu’un mur derrière moi. J’entends encore ma sœur frapper derrière celui-ci. Jeanne, venez écouter avec moi. J’ai mon mètre pliant. Si vous entendez aussi les coups, montrez-moi à quelle hauteur."
+    },
+    {
+      "voice": "Paula Nelson",
+      "text": "Oui, je sais que Cécile m’a entendue. Quand elle a dit « mon père », j’ai entendu ces deux mots avec ma propre voix. Le reste, c’était la sienne. Cécile, gardez le bol, mais posez-le par terre avant de me reparler."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Paula, le bol est par terre. Je viens d’ouvrir la caisse. La pièce n’y est plus. Il y a un morceau de poulet chaud et quelqu’un a déjà enlevé la peau. Jeanne, posez votre couvercle à côté du bol, pas dessus. Si quelque chose prend le repas, je veux voir par où."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je pose mon couvercle vide à gauche du bol. Madame, j’entends deux coups dans le mur, à hauteur de cheville. Le troisième, je l’ai entendu contre le couvercle. Hier je l’ai repris avant que le chien ait fini de le pousser. Cécile, s’il bouge, laissez-le aller jusqu’au bout cette fois."
+    },
+    {
+      "voice": "Madame de La Pommeraye",
+      "text": "Non. Ma sœur m’a demandé une fois de passer avec elle sans lui demander de revenir. Je lui ai dit que j’avais oublié mon mètre. Il était dans ma poche. Jeanne, je n’ai entendu que les deux premiers coups. Je déplie le mètre par terre, contre le bord du couvercle. S’il bouge, je veux savoir de combien."
+    },
+    {
+      "voice": "Paula Nelson",
+      "text": "Cette fois, j’ai entendu la voix de Cécile. Au troisième coup contre le couvercle, j’ai entendu « Paula » avec la mienne. Je voudrais savoir si la sœur de Madame peut entendre mon prénom sans que je le dise. Je frappe une fois contre le mur."
+    },
+    {
+      "voice": "Cécile",
+      "text": "C’est moi qui ai montré la porte aux maçons. J’ai frappé, j’ai entendu deux coups et je leur ai quand même dit qu’il n’y avait personne. Je voudrais savoir si le chien m’a entendue. Jeanne, je laisse votre couvercle où il est. Je porte le poulet dans le bol jusqu’à l’endroit où vous avez entendu les coups."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je voudrais savoir à qui il rend le couvercle quand il n’y a rien dessus et que personne ne tend la main. Cécile, portez le bol. Moi, je vais m’asseoir de l’autre côté du mètre. Hier, j’avais mis la main si près de la porte que le chien n’avait pas besoin de venir jusqu’à moi."
+    },
+    {
+      "voice": "Madame de La Pommeraye",
+      "text": "Paula, j’ai entendu votre coup de mon côté. Le bout de mon mètre vient de passer sous le mur. Il n’y avait pas de jour à cet endroit. Je voudrais savoir si ma sœur mesure depuis l’autre bout. Je lâche le mien."
+    },
+    {
+      "voice": "Paula Nelson",
+      "text": "Je ne frappe pas une deuxième fois. J’entends le bout du mètre racler le sol de l’autre côté, mais je n’entends pas mon prénom. Cécile, si mon bol passe, laissez-le là pour demain."
+    },
+    {
+      "voice": "Cécile",
+      "text": "J’entends de nouveau les deux coups. Je dis : « Je t’avais entendu la première fois. Quand le maçon m’a posé la question une deuxième fois, j’ai répondu plus fort qu’il n’y avait personne. » Paula, le bol est passé. Je l’ai tenu jusqu’à ce que le fond touche le sol de l’autre côté. Je laisse le bol là et je ne referme pas la caisse."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Le couvercle a glissé jusqu’à l’endroit où j’avais la main avant de m’asseoir. Il n’est pas venu jusqu’à moi. J’entends manger de l’autre côté, mais je n’ai pas vu qui l’a poussé. Je le laisse là. Si je le reprends maintenant, demain je dirai encore que le chien me l’a rendu."
+    },
+    {
+      "voice": "Madame de La Pommeraye",
+      "text": "Le mètre ne revient pas. J’entends trois petits coups de bois au ras du sol. À table, ma sœur faisait ce bruit avec le manche de son couteau quand je répondais à sa place. Cette fois, je ne dis pas son nom."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,163\n[At the center of the room you see one being: the law that determines which places can be reached from which others, and the first animal to dig out of a world with no outside.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Madame de La Pommeraye, you said the door disappears when you cross alone. Have you ever asked someone to cross with you without asking them to come back? Paula, I saw Cécile take your bowl. Did that tell you what you wanted to know?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Cécile, you heard two knocks and told the builders there was nobody. If you hear the same two knocks now, what will you say to whoever is on the other side?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "We’ve heard someone eat and we’ve heard three taps. I’m leaving the passage open without declaring who’s on the other side. Jeanne, I would have put my hand out again. I’m glad I didn’t get to decide for you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cécile",
+      "text": "She could have checked whether the bowl had moved. Instead she ended up with something she could feel without getting up."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne Dielman",
+      "text": "I like that learning his name did not make her throw away what worked before."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paula Nelson",
+      "text": "You heard your voice when she stopped asking you to come. I’m curious whether you finished what you were doing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Madame de La Pommeraye",
+      "text": "You let her choose how much of herself went on the doorframe. You still drew the line."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Cécile",
+        "lang": "de",
+        "line": "Als meine Tochter zum ersten Mal den Napf füllte, fragte sie, wie der Hund hieß. Ich sagte, ich hätte ihn nie gesehen. Sie band eine Schnur an den Napf und hielt das andere Ende fest, bis ich einschlief. Am Morgen war der Napf noch da, aber die Schnur war nass bis zu ihrer Hand.",
+        "translation": "When my daughter filled the bowl for the first time, she asked what the dog's name was. I said I had never seen him. She tied a string to the bowl and held the other end until I fell asleep. In the morning the bowl was still there, but the string was wet all the way to her hand."
+      },
+      {
+        "id": "P2",
+        "voice": "Jeanne Dielman",
+        "lang": "de",
+        "line": "Als meine Tochter klein war, kratzte sie mit dem Fingernagel an der Kerbe im Deckel, bis der Hund kam. Ich brachte ihr seinen Namen bei. Danach rief sie zuerst und kratzte nur noch, wenn er nicht kam.",
+        "translation": "When my daughter was little, she scratched at the notch in the lid with her fingernail until the dog came. I taught her his name. After that she called first and only scratched if he didn’t come."
+      },
+      {
+        "id": "P3",
+        "voice": "Paula Nelson",
+        "lang": "de",
+        "line": "Meine Tochter klemmte die Stahlschüssel zwischen die Knie. Sie schlug einmal mit dem Löffel dagegen, und ich rief aus der Küche, ich sei gleich da. Meine Stimme hörte ich erst, als sie sagte, sie könne warten.",
+        "translation": "My daughter wedged the steel bowl between her knees. She struck it once with the spoon, and I called from the kitchen that I’d be right there. I heard my voice only when she said she could wait."
+      },
+      {
+        "id": "P4",
+        "voice": "Madame de La Pommeraye",
+        "lang": "de",
+        "line": "Als meine Schwester auszog, bat ich sie, sich ein letztes Mal am Türrahmen messen zu lassen. Sie ging in die Hocke und behielt die Schuhe an. Ich zog den Strich dort, wo ihr Scheitel war. Wenn ihr euren Kindern die Striche zeigt, sagt ihnen, dass der unterste der letzte war.",
+        "translation": "When my sister moved out, I asked her to let me measure her one last time at the doorframe. She squatted down and kept her shoes on. I drew the line where the top of her head was. When you show your children the lines, tell them that the lowest one was the last."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Paula Nelson",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cécile",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jeanne Dielman",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Madame de La Pommeraye",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "line": "Als meine Schwester auszog, bat ich sie, sich ein letztes Mal am Türrahmen messen zu lassen. Sie ging in die Hocke und behielt die Schuhe an. Ich zog den Strich dort, wo ihr Scheitel war. Wenn ihr euren Kindern die Striche zeigt, sagt ihnen, dass der unterste der letzte war.",
+  "translation": "When my sister moved out, I asked her to let me measure her one last time at the doorframe. She squatted down and kept her shoes on. I drew the line where the top of her head was. When you show your children the lines, tell them that the lowest one was the last.",
+  "lang": "de"
+}
