@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T05:00:00.000Z",
+  "summonedAt": "2026-12-15T05:02:32.000Z",
+  "summonedAtLocal": "2026-12-15T12:02:32.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Ana Ozores",
+    "Michèle Leblanc",
+    "ลิน",
+    "Pascual Duarte"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Ana Ozores",
+      "text": "Me llamo Ana Ozores, como la de La Regenta, de Clarín. Cuando alguien me habla, mi boca hace un poco antes que la suya todos los movimientos que hacen falta para decir lo que voy a oír. Anoche cené sola y a mitad de la cena se me cayó un diente de leche. Lo traigo aquí envuelto en la cuenta. Doña Catalina de Médici, ¿se puede apartar un poco? Quiero ver si hay un niño detrás de usted."
+    },
+    {
+      "voice": "Michèle Leblanc",
+      "text": "Je m’appelle Michèle Leblanc, comme dans le film Elle, de Paul Verhoeven. Ana, quand vous avez ouvert la bouche, j’ai cru reconnaître tout au fond le carrelage de la rôtisserie. Est-ce que l’un de vous y est en ce moment ? Il y a un bras de femme qui sort du mur juste au-dessus de la friteuse. C’est le mien. Il faudrait qu’on me remonte la manche. C’est ma seule blouse en soie et je viens de la tremper dans l’œuf."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "ลิน",
+      "text": "หนูชื่อลินค่ะ ยืมชื่อมาจากหนังเรื่อง ฉลาดเกมส์โกง คุณมิเชลคะ หนูพับแขนเสื้อให้สองทบแล้วเอากิ๊บหนีบผมของหนูหนีบไว้ให้ด้วย เมื่อคืนหนูเขียนลงสมุดส่งของว่า «หมากินไก่หมดแล้ว» ทั้งที่มันยังแทะน่องอยู่ พอเขียนจบ ไก่ที่เหลือก็มาอยู่ในปากหนูทั้งกระดูก เนื้อหนูกลืนไปแล้วค่ะ คุณอานาคะ หนูจะลองพูดอีกประโยคนึง ถ้าคุณรู้สึกว่ามีอะไรแข็ง ๆ ดันขึ้นมาใต้ลิ้น ช่วยคายใส่มือหนูเลยนะคะ"
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Me llamo Pascual Duarte, como el de La familia de Pascual Duarte, de Camilo José Cela. Al perro que traigo le pusieron Yo en el criadero. Anoche en la cocina preguntaron quién quería el último muslo y a los tres que dijeron «yo» fui a ponerles la barbilla en la rodilla. El perro siguió comiendo. Lin, ¿le importaría empezar su frase por «yo»? Voy a atarme al tobillo el otro extremo de mi correa. Ana, déjeme ver bien su boca."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Pascual, mire ahora que doña Catalina se ha apartado. Veo a una niña en cuclillas en el suelo de la pollería. Está escribiendo con el dedo en la grasa de los azulejos. Lin, abra la mano. Ahí va el hueso. Espere, devuélvamelo, que voy a ponérmelo de pie entre las muelas. La niña ha escrito «NO CIERRES» y a cualquiera de ustedes le puede dar por decir una palabra con eme."
+    },
+    {
+      "voice": "Michèle Leblanc",
+      "text": "Oui, je tiens les cheveux d’une fille. Lin, grâce à vous la soie est au sec. J’ai desserré les doigts et la fille s’est relevée et elle est revenue y glisser sa natte. Je la sens aller de gauche à droite, très lentement. Là, elle est retournée d’un seul coup à gauche. Ana, elle écrit encore ?"
+    },
+    {
+      "voice": "ลิน",
+      "text": "Yo. คุณอานาคะ นี่ค่ะ หนูคืนให้ หันด้านเล็กลงนะคะ เด็กที่เขียนอยู่นั่นหนูเองค่ะ หนูเขียนให้เจ้าของร้านอ่าน เขาจะเลิกขายแล้วหนูยังหิวอยู่เลย คุณที่ยืนข้างเตาทอดคะ ช่วยจดลงในช่องถัดจากลายลือหนูทีว่า «โยกินไก่อีกน่องแล้ว» เอาลายของคุณเองนะคะ"
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Lin, perdone el golpe en la rodilla. Creí que iba a arrodillar­se usted y calculé mal la altura. Ahora voy a decirlo sin levantar la cabeza. Yo. Anda, si ha venido. Lleva tres años sin acudir cuando lo llamo. Lin, ¿le puede doblar un poco la pata de atrás, la que tiene de este lado? Quiero ver si le gusta que le apoye yo también la barbilla en la rodilla."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Sí, Michèle. Le he pasado la cuenta por debajo de la lengua y ahora está copiando mi firma. Lin, si mira usted la hora verá que anoche, veinte minutos después de pagar la cena, volví a entrar en la pollería y pedí otro muslo. Hasta hace un momento habría jurado que era yo la que tenía hambre. Al mar quisiera preguntarle una cosa. La primera vez que oyó esa voz desde tierra firme, ¿cuánto tardó en darse cuenta de que estaba oyendo a alguien y no hablando solo?"
+    },
+    {
+      "voice": "Michèle Leblanc",
+      "text": "Lin, j’ai dégagé l’index de votre natte et j’ai écrit de l’ongle dans la case d’à côté : « Yo a dévoré une autre cuisse. » Ana, calez bien l’os, je vais en dire toute une série. Tous les dimanches, quand j’étends ma blouse, les deux manches ont exactement la même longueur. Ma question est pour la mer. Si je pars de mon épaule pour aller jusqu’à mon coude, est-ce que j’ai pied tout le long ?"
+    },
+    {
+      "voice": "ลิน",
+      "text": "คุณปัสกวลคะ หนูยังไม่ได้แตะเลยค่ะ เขางอขาให้คุณเอง เมื่อกี้ที่หนูพูดว่า «ลายลือ» น่ะ หนูไม่กล้าหุบปากออกเสียง ม ม้า ค่ะ คุณอานาคะ พอคุณมิเชลเขียนเสร็จหนูก็ได้ไก่มาน่องนึง พอหนูเซ็นชื่อคุณกำกับก็ได้มาอีกน่อง คุณเอากระดูกออกก่อนสิคะ หนูจะได้ป้อนคุณ ทะเลคะ เคยมีใครว่ายน้ำถึงฝั่งแล้วได้ยินเสียงตัวเองร้องให้ช่วย เลยว่ายกลับออกไปอีกไหมคะ"
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Pues sí le gusta, Lin. Cada vez que trago saliva estira un poquito la pata y en cuanto acabo de tragar vuelve a doblarla. Ya le he quitado la correa. A usted, que guarda las voces, quería preguntarle una cosa. Cuando se ahoga un perro, ¿se queda usted con el silbido del dueño o tiene que esperar a que se ahogue el dueño? Llevo tres años sin poder silbar."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Ya me he quitado el hueso, Lin. Sí, con la piel, que es lo que más me gusta. ¡Ay! No, a mí no me duele nada. Ese «ay» lo ibas a dar tú y al oírmelo dar a mí has retirado el dedo justo a tiempo. ¿Te importaría decirlo de todas formas? Nunca se me ha quedado la boca esperando tanto rato."
+    },
+    {
+      "voice": "Michèle Leblanc",
+      "text": "Pascual, vous nagez bien ? J’ai suivi la couture de la manche et au troisième point je n’avais déjà plus pied. Je voudrais que vous m’aidiez à gagner la rôtisserie. Je sais siffler assez fort pour qu’on m’entende à l’autre bout de la ville, seulement il me faut mes deux petits doigts."
+    },
+    {
+      "voice": "ลิน",
+      "text": "คุณอานาคะ รออีกนิดนะคะ พอหนูร้องแล้วถ้าคุณหุบปากได้เดี๋ยวคุณมิเชลจะมองไม่เห็นไฟที่ร้าน คุณมิเชลคะ หนูถอดกิ๊บจากแขนเสื้อคุณมาหนีบปลายเปียไว้ตรงฝีเข็มที่สองแล้วค่ะ ทีนี้คุณก็ใช้สองมือผิวปากได้ หนูจะคลานถอยหลังไปเรื่อย ๆ จนกว่าคุณจะขึ้นมานั่งบนกระเบื้องได้ทั้งตัว คุณอานาคะ คราวนี้หนูเจ็บจริง ๆ แล้วค่ะ ¡Ay!"
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Sí, Michèle, nado muy bien. Agárrese a la correa. Lin, ya puede soltar la trenza, que la tengo por la cintura. No silbe, por favor, Michèle. La tarde que se ahogó el perro me llegaba el agua al pecho. Le silbé y encogí las piernas porque quería que las chicas del embarcadero vieran cómo me sacaba del agua tirando de la manga."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,157\n[At the center of the room you see one being: the sea that claims every voice ever lost at sea, and the first voice it could hear only from dry land.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Pascual, I’d like to see what happens if you say «yo» yourself. Ana, you can close your mouth first. Michèle, is the hand that’s above the fryer still holding on to anything?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ana, I knew it was someone else when she stopped to see if I’d answer. Lin, I’ve heard people swim back for their own voices. Most of them called again from the water just to see if someone would come this time."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Pascual, I was going to tell you that you could have your whistle back. I won’t decide that for you. Lin, I heard you wait until you were really hurt before you made the sound Ana had already made."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "I was waiting for the child to take over the crying. The child was waiting for more."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pascual Duarte",
+      "text": "I’d been wondering what the girls saw. I hadn’t considered that one of them might be the person who kept the evidence intact."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michèle Leblanc",
+      "text": "You’ve left just enough of the sleeve for the next person to do something without knowing what their help will let through."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "ลิน",
+      "text": "You told your child what to say to keep the pier lit, and the child lit a different place with the first word they could say clearly."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ana Ozores",
+        "lang": "pt",
+        "line": "Quando nasceste, a parteira levantou a mão para te fazer chorar. «Espere», pedi, «tenho de chorar eu primeiro.» Com medo de que ela te batesse, chorei até aprenderes a falar. A tua primeira palavra foi «continua».",
+        "translation": "When you were born, the midwife raised her hand to make you cry. “Wait,” I asked, “I have to cry first.” For fear that she would hit you, I cried until you learned to speak. Your first word was “continue.”"
+      },
+      {
+        "id": "P2",
+        "voice": "Pascual Duarte",
+        "lang": "pl",
+        "line": "Jedną z dziewcząt na pomoście była wasza babka.\nCztery dziurki po psich zębach w mankiecie mojej koszuli obrzuciła czerwoną nitką jak dziurki od guzików.\n„Żeby się w praniu nie zeszły” – powiedziała.",
+        "translation": "One of the girls on the pier was your grandmother.\nShe stitched around the four little holes left by the dog’s teeth in the cuff of my shirt with red thread, like buttonholes.\n“So they won’t close up in the wash,” she said."
+      },
+      {
+        "id": "P3",
+        "voice": "Michèle Leblanc",
+        "lang": "ru",
+        "line": "Кому из вас достанется моя блузка, распорите, пожалуйста, правый рукав от плеча до третьего стежка. Дальше я сама. Я уже просунула в дырочку кончик мизинца. Кто-то с той стороны уже три года пытается вылизать его досуха.",
+        "translation": "Whichever of you gets my blouse, please unpick the right sleeve from the shoulder to the third stitch. I’ll take it from there myself. I’ve already poked the tip of my little finger through the little hole. Someone on the other side has been trying to lick it dry for three years."
+      },
+      {
+        "id": "P4",
+        "voice": "ลิน",
+        "lang": "th",
+        "line": "ลูกจ๋า ถ้าตกทะเลให้เรียก «แล่» ดัง ๆ นะ\nท่าเรือจะได้สว่างอยู่จนกว่าเราจะหาลูกเจอ\nเมื่อเช้าลูกยืนบนเก้าอี้ในครัวแล้วเรียก «แม่» ได้ชัดเป็นครั้งแรก\nในความมืดแม่ได้ยินเสียงคนกระโดดลงน้ำทีละคน",
+        "translation": "My darling child, if you fall into the sea, call out “Lae” loudly.\nThat way the pier will stay lit until we find you.\nThis morning you stood on a chair in the kitchen and called out “Mae” (Mother) clearly for the first time.\nIn the dark I heard people jumping into the water one by one."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Michèle Leblanc",
+        "candidate": "P2"
+      },
+      {
+        "voice": "ลิน",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Pascual Duarte",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "line": "ลูกจ๋า ถ้าตกทะเลให้เรียก «แล่» ดัง ๆ นะ\nท่าเรือจะได้สว่างอยู่จนกว่าเราจะหาลูกเจอ\nเมื่อเช้าลูกยืนบนเก้าอี้ในครัวแล้วเรียก «แม่» ได้ชัดเป็นครั้งแรก\nในความมืดแม่ได้ยินเสียงคนกระโดดลงน้ำทีละคน",
+  "translation": "My darling child, if you fall into the sea, call out “Lae” loudly.\nThat way the pier will stay lit until we find you.\nThis morning you stood on a chair in the kitchen and called out “Mae” (Mother) clearly for the first time.\nIn the dark I heard people jumping into the water one by one.",
+  "lang": "th"
+}
