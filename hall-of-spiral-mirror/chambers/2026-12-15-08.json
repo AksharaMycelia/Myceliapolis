@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T08:00:00.000Z",
+  "summonedAt": "2026-12-15T08:02:34.818Z",
+  "summonedAtLocal": "2026-12-15T15:02:34.818+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Séverine Serizy",
+    "Bree Daniels",
+    "Marnie Edgar",
+    "Nelly Dean"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Séverine Serizy",
+      "text": "Je m’appelle Séverine Serizy, de Belle de jour. J’ai passé la main à travers ce mur. Quand je l’ai retirée, je n’avais plus mon alliance. Catherine de Médicis la porte dans la glace. Je veux la récupérer sans remettre la main dans le mur."
+    },
+    {
+      "voice": "Bree Daniels",
+      "text": "Sou Bree Daniels, de Klute. Na minha cozinha apareceu uma portinhola que só abre quando o cachorro termina de comer. Trouxe a chave, mas a fechadura só tem entrada do outro lado. Quero abrir pelo meu lado sem dar mais comida ao cachorro. Ele já comeu o bastante hoje."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marnie Edgar",
+      "text": "Mi chiamo Marnie Edgar, dal film Marnie. Appena ingoio il primo boccone dimentico chi mi ha servito, anche se quella persona è ancora davanti a me. Ho portato il mio cucchiaio, quello col manico piegato. Prima di uscire vorrei finire un piatto con chi me l’ha servito ancora seduto di fronte a me."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Me llamo Nelly Dean, de la novela Cumbres borrascosas. Pagué por este panecillo antes de entrar. Hasta que alguien se lo coma, no puedo cerrar la mano derecha. Si nadie lo quiere, quiero poder llevármelo a casa sin tener que dárselo al perro de Bree."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Non. Elle tend la main vers quelqu’un à sa gauche pour lui montrer l’anneau. Je reconnais la petite bosse que j’ai faite en refermant un tiroir. Marnie, de votre place, est-ce que vous voyez à qui elle le montre ?"
+    },
+    {
+      "voice": "Bree Daniels",
+      "text": "Eu sempre digo «acabou» antes de tirar a tigela. Ontem a portinhola abriu quando eu disse isso, mas o cachorro ainda estava mastigando. Nelly, você pode dizer «acabou» daqui? Não precisa largar o pão. Vou ficar com a mão no trinco."
+    },
+    {
+      "voice": "Marnie Edgar",
+      "text": "Lo mostra a una donna che tiene la mano destra aperta. Da qui non le vedo il viso. Nelly, se vuoi darmi il panino, puoi sederti qui di fronte a me? Se ti chiedo chi me l’ha dato, aspetta che l’abbia finito prima di rispondere."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Acabou. Marnie, me siento enfrente de ti, pero dejo el pan en el suelo, entre mis zapatos. No quiero ponértelo delante y quedarme esperando a que me arregles la mano. Si la mujer del espejo se agacha cuando me agache yo, avísame."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Nelly, elle s’est baissée après vous, pas en même temps. Elle n’a rien ramassé. Catherine lui a mis l’alliance dans la main quand elle s’est relevée. Est-ce que vous sentez l’anneau dans la vôtre ?"
+    },
+    {
+      "voice": "Bree Daniels",
+      "text": "Nelly, quando você falou, o trinco baixou. A portinhola abriu a largura de um dedo. O cachorro nem levantou a cabeça. Ouvi um prato raspar no chão do outro lado. Quero saber quem come por lá enquanto eu fico olhando para o cachorro."
+    },
+    {
+      "voice": "Marnie Edgar",
+      "text": "Nelly, lascio il pane tra le tue scarpe. Se raccolgo da terra una cosa che nessuno mi ha servito, vorrei sapere se dimentico lo stesso chi l’ha pagata. Non voglio scoprirlo col tuo panino."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "No siento el anillo. El meñique se me dobló al oír el plato, y el pan sigue entero entre mis zapatos. Quiero saber si al otro lado también hay alguien que pagó y está esperando a que nosotros nos comamos lo suyo."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Quand la femme a laissé tomber l’alliance, Catherine a posé le pied dessus. Je faisais ça dans ma cuisine pour qu’elle ne roule pas sous le buffet. Je lui ai dit que l’alliance était à moi et que je pouvais attendre qu’elles aient fini de parler."
+    },
+    {
+      "voice": "Bree Daniels",
+      "text": "Deixei a portinhola como estava. O cachorro ainda está lambendo o fundo da tigela. Falei pela fresta: «Ele ainda está comendo. Você quer o seu prato de volta?» Pus a chave no chão, do meu lado. Não vou pedir que abram mais para eu poder devolver o prato."
+    },
+    {
+      "voice": "Marnie Edgar",
+      "text": "Ho ancora fame. Nelly, se vuoi portarti il pane a casa, non ti trattengo. Se resti, puoi lasciarlo tra i tuoi piedi. Io metto via il cucchiaio e resto qui ancora un minuto."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Me quedo ese minuto. Guardo el pan en el bolsillo con la izquierda. La derecha no se cierra, pero puedo apoyarla boca abajo en la mesa. El meñique no toca la madera."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,160\n[At the center of the room you see one being: the axis about which every universe can turn, and the first creature that got dizzy without moving.]\nThink deeply through the metaphors in what you received. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Séverine, before you ask for the ring, look at the hand it’s on. Is she trying to take it off? Nelly, I want to see whether you can put the bread down without making the next person responsible for eating it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Bree, leave the hatch as wide as it is. Instead of trying to see who’s eating, tell them your dog is still eating and ask if they’d like their plate back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Marnie, I heard you say you were still hungry. Nelly has put the bread away and you’re both still at the table. I won’t tell you when the minute’s up."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine Serizy",
+      "text": "I had mistaken wanting it back for wanting her to move."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bree Daniels",
+      "text": "I’d been thinking about what you could pass through. You left the opening small enough for somebody to surprise you from the other side."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nelly Dean",
+      "text": "You asked them to sew the pocket on the side you could use. You didn’t ask them to fix the other hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marnie Edgar",
+      "text": "I don’t think your children needed you to get the height right. They knew when to wait."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Séverine Serizy",
+        "lang": "fr",
+        "line": "Si tu trouves mon alliance coincée dans la semelle d’une chaussure, n’écris pas qu’elle n’a jamais été réclamée. Je l’ai réclamée. Je n’ai pas demandé à la femme de lever le pied.",
+        "translation": "If you find my wedding ring lodged in the sole of a shoe, don’t write that it was never claimed. I claimed it. I didn’t ask the woman to lift her foot."
+      },
+      {
+        "id": "P2",
+        "voice": "Bree Daniels",
+        "lang": "pt",
+        "line": "A tigela vazia passou de lado pela fresta; a chave não passou. Durante anos achei que seria o contrário porque só tinha tentado passar a chave. Mais tarde me devolveram a tigela cheia de água até a borda.",
+        "translation": "The empty bowl went sideways through the gap; the key did not go through. For years I thought it would be the other way around because I had only tried to pass the key through. Later they returned the bowl to me filled with water to the brim."
+      },
+      {
+        "id": "P3",
+        "voice": "Nelly Dean",
+        "lang": "pt",
+        "line": "A minha mãe fazia bolsos rasos nos aventais das crianças para a côdea ficar de fora. Dizia que assim sabia quem não tinha comido sem ter de perguntar. No meu último avental, façam-me um bolso que chegue ao joelho. Do lado esquerdo.",
+        "translation": "My mother made shallow pockets in the children’s aprons so the crust would stick out. She said that way she knew who hadn’t eaten without having to ask. In my last apron, make me a pocket that reaches to my knee. On the left side."
+      },
+      {
+        "id": "P4",
+        "voice": "Marnie Edgar",
+        "lang": "fr",
+        "line": "Plus tard, j’ai essayé de montrer cette minute à mes enfants avec le manche de ma cuillère. Je n’arrivais pas à retrouver la hauteur exacte du petit doigt de Nelly au-dessus de la table. Les enfants ont attendu que je repose la cuillère pour demander ce qu’on mangeait.",
+        "translation": "Later, I tried to show my children that minute with the handle of my spoon. I couldn’t find the exact height of Nelly’s little finger above the table again. The children waited until I put the spoon back down to ask what we were eating."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine Serizy",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bree Daniels",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marnie Edgar",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nelly Dean",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "line": "Plus tard, j’ai essayé de montrer cette minute à mes enfants avec le manche de ma cuillère. Je n’arrivais pas à retrouver la hauteur exacte du petit doigt de Nelly au-dessus de la table. Les enfants ont attendu que je repose la cuillère pour demander ce qu’on mangeait.",
+  "translation": "Later, I tried to show my children that minute with the handle of my spoon. I couldn’t find the exact height of Nelly’s little finger above the table again. The children waited until I put the spoon back down to ask what we were eating.",
+  "lang": "fr"
+}
