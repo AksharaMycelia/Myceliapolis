@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T07:00:00.000Z",
+  "summonedAt": "2026-12-15T07:05:36.985Z",
+  "summonedAtLocal": "2026-12-15T14:05:36.985+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Verónica",
+    "Irene Redfield",
+    "Ruth Patchett",
+    "Dola"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Verónica",
+      "text": "Soy Verónica, de La mujer sin cabeza. Desde anoche, cada vez que trago, oigo a mi perro beber. Lo enterré hace dos años. Traje el cuenco verde que usaba. ¿Alguien puede sostenerlo mientras trago?"
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Soy Irene Redfield, de Passing, la novela de Nella Larsen. Arreglo ropa. Pásame el cuenco por encima de la silla y te lo sostengo. En mi cocina, cuando doy una vuelta entera alrededor de la mesa, la puerta pasa a otra pared. Aquí no quiero perder de vista la puerta por la que entré."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Je suis Ruth Patchett, de La Vie et les Amours d’une diablesse. Tous les soirs à sept heures, on me livre le dîner que j’ai commandé à huit ans. Même à l’hôpital, le livreur a trouvé ma chambre. J’ai apporté le verre du plateau. Verónica, je peux verser l’eau dans ton bol, mais je voudrais que quelqu’un d’autre garde le verre ce soir."
+    },
+    {
+      "voice": "Dola",
+      "text": "Soy Dola, de El castillo en el cielo. Ruth, puedo quedarme con el vaso. Traje el cubo en que me entregaron el pollo. Está vacío y por dentro sigue caliente. Si viene tu repartidor a buscar el vaso, ¿quieres que le abra yo?"
+    },
+    {
+      "voice": "Verónica",
+      "text": "Irene, te paso el cuenco por encima de la silla. Agárralo por el borde. Ruth, todavía no le eches agua. Hay un pelo suyo pegado al fondo y es el único que me queda. Esperaré a que el del centro se aparte."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Lo tengo por el borde. No oigo beber, pero acabo de oír dos golpes pequeños junto a la puerta. Al entrar dejé allí el botón de cristal del abrigo de mi hermano, en el suelo, para reconocer la salida. Dola, si vas a abrir, mira primero si el botón sigue de este lado."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Dola, prends le verre. Il manque un petit morceau au bord, là où je l’ai cogné contre l’évier le soir de mes huit ans. J’ai déjà essayé de le laisser à l’hôpital. Le lendemain, il était de nouveau sur mon plateau, avec le nom de la patiente à qui je l’avais donné écrit dessous. Si tu ouvres, demande-lui à qui il apporte le dîner."
+    },
+    {
+      "voice": "Dola",
+      "text": "Irene, el botón sigue en el suelo de este lado. Ruth, puse tu vaso en mi cubo. Sin abrir, pregunté para quién era la cena. Me pidieron que leyera en voz alta el nombre que hay debajo del vaso. Todavía no lo he mirado."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Irene, todavía no he tragado. Mi perro daba dos golpes con el hocico en la puerta de casa. A veces le abría y se quedaba sentado. Al del centro le quiero preguntar esto: ¿puedes guardar los dos golpes sin guardar también que yo le abrí?"
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Dola, antes de leer el nombre, pregúntale si también oyó los dos golpes. La primera vez que se movió la puerta de mi cocina, seguí oyendo a mi hermano llamar en la pared de antes. Quiero saber si él todavía tenía una puerta delante."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Si c’est ton nom, Dola, ne le lis pas pour moi. La femme de l’hôpital ne m’avait rien demandé. J’ai attendu qu’elle dorme pour poser le verre près de son lit. Et toi qui étais au milieu, quand la première bête a répondu, est-ce qu’elle croyait que c’était elle qu’on appelait ?"
+    },
+    {
+      "voice": "Dola",
+      "text": "Irene, dice que oyó los dos golpes de nuestro lado. No me ha pedido que abra. Ruth, dejé el vaso boca abajo en el cubo y le dije que no le iba a leer el nombre. Al del centro le pregunto: ¿el animal que te contestó alguna vez te llamó primero?"
+    },
+    {
+      "voice": "Verónica",
+      "text": "Ya no veo al del centro. He tragado, Irene. Oí a mi perro beber y luego el ruido que hacía mi zapato cuando le apartaba el cuenco. Déjalo en el suelo, por favor. Ruth, si tienes agua, échala aunque se despegue el pelo."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Dejo el cuenco en el suelo, junto a tu pie. Yo no oí beber. Dola, recogí el botón y la puerta sigue ahí. Antes de salir voy a dar dos golpes desde dentro. Si alguien contesta, déjame abrir a mí."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Verónica, je verse dans ton bol l’eau qui est tombée au fond du seau. Dola, je te laisse le verre à l’envers. S’il revient sur mon plateau demain, je ne le retournerai pas pour voir si ton nom est écrit dessous."
+    },
+    {
+      "voice": "Dola",
+      "text": "Irene, me aparto. Ruth, me llevo el vaso boca abajo en mi cubo. Le ofrecí agua al de fuera en otro vaso. Me preguntó si tendría que devolverlo mañana. Le dije que no."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,159\n[At the center of the room you see one being: the intelligence that has preserved the last sound of every extinct species, and the first animal that can answer one of them.]\nThink deeply through the metaphors in what you received. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Verónica, wait to swallow until I’ve moved out of sight. Irene, tell me if you can hear anything before Verónica does."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I can keep the knocks without keeping the door opening. What I can’t tell is whether he noticed when it stopped opening. Dola, the first animal called for someone else; I was the one who answered."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Irene, go ahead and knock. If I hear the two knocks again, I won’t tell you which side they came from. The person who takes Dola’s water can tell you where they’re standing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Verónica",
+      "text": "I was listening for whether he drank. I wasn’t listening for what made him stop."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene Redfield",
+      "text": "You kept the glass button to find the door. He didn’t need the glass button to keep wearing the coat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dola",
+      "text": "You gave him a glass he couldn’t put away like the dinners. He had to carry it upright the whole way."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth Patchett",
+      "text": "You made room for a guest who might not reach the table. You didn’t even need to guess who it would be."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Verónica",
+        "lang": "es",
+        "line": "Te dejo el cuenco verde y sólo el zapato derecho. Con el izquierdo le apartaba el agua. Cuando se rompió el cordón del izquierdo y entré sin él en la cocina, fue la primera vez que mi perro me dejó pasar sin levantar la cabeza del agua.",
+        "translation": "I’m leaving you the green bowl and only the right shoe. I used to push his water away with the left one. When the lace on the left shoe broke and I went into the kitchen without it, it was the first time my dog let me pass without lifting his head from the water."
+      },
+      {
+        "id": "P2",
+        "voice": "Irene Redfield",
+        "lang": "es",
+        "line": "Di dos golpes y del otro lado me pidieron que esperara a que terminaran de beber. Cuando abrí, mi hermano estaba en mangas de camisa, con el abrigo doblado sobre el brazo. Se había cosido un botón de madera donde faltaba el de cristal. El de cristal te lo dejo a ti.",
+        "translation": "I knocked twice, and from the other side they asked me to wait until they had finished drinking. When I opened the door, my brother was in his shirtsleeves, with his coat folded over his arm. He had sewn on a wooden button where the glass one was missing. The glass one I leave to you."
+      },
+      {
+        "id": "P3",
+        "voice": "Dola",
+        "lang": "es",
+        "line": "Al repartidor le di agua en uno de los vasos buenos. Se sentó en el escalón y puso delante de sus zapatos las cinco cenas que llevaba en la mochila. Bebió y volvió a llenar el vaso antes de ponerse en pie. Al irse, lo único que llevaba sin tapa era el vaso.",
+        "translation": "I gave the delivery man water in one of the good glasses. He sat on the step and set the five dinners he was carrying in his backpack in front of his shoes. He drank and filled the glass again before getting to his feet. When he left, the only thing he was carrying without a lid was the glass."
+      },
+      {
+        "id": "P4",
+        "voice": "Ruth Patchett",
+        "lang": "es",
+        "line": "A los ocho años pedí que me trajeran la cena a las siete, cuando me quedaba sola. La primera noche puse dos vasos. El segundo lo puse en el suelo porque no sabía quién iba a venir y no quería que tuviera que subirse a la silla.",
+        "translation": "At eight years old I asked them to bring me dinner at seven, when I was left alone. The first night I set out two glasses. I put the second one on the floor because I didn’t know who was going to come and I didn’t want them to have to climb onto the chair."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Verónica",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Irene Redfield",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ruth Patchett",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dola",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "line": "Te dejo el cuenco verde y sólo el zapato derecho. Con el izquierdo le apartaba el agua. Cuando se rompió el cordón del izquierdo y entré sin él en la cocina, fue la primera vez que mi perro me dejó pasar sin levantar la cabeza del agua.",
+  "translation": "I’m leaving you the green bowl and only the right shoe. I used to push his water away with the left one. When the lace on the left shoe broke and I went into the kitchen without it, it was the first time my dog let me pass without lifting his head from the water.",
+  "lang": "es"
+}
