@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T19:00:00.000Z",
+  "summonedAt": "2026-12-15T19:04:07.943Z",
+  "summonedAtLocal": "2026-12-16T02:04:07.943+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Boudu",
+    "Catherine de Médicis",
+    "Jeanne Dielman",
+    "Célestine"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Boudu",
+      "text": "Je suis Boudu, de Boudu sauvé des eaux. Le chien a fini son poulet il y a trois jours. Le fond de mon seau est toujours chaud. Est-ce que quelqu’un peut le garder sur ses genoux le temps que je dorme ?"
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Je suis Catherine de Médicis, de La Reine Margot de Patrice Chéreau. Je peux garder votre seau. Avant de dormir, essayez ma pantoufle gauche. Elle m’allait avant que je fasse le tour de la pièce, et maintenant elle ne passe même plus sur mes orteils."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je suis Jeanne Dielman, de Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles. Ma caisse a payé le lait ce matin. Le laitier est mort mardi. La bouteille est chaude et je n’ai pas encore enlevé la capsule. Boudu, est-ce que votre seau refroidit quand vous le posez par terre ?"
+    },
+    {
+      "voice": "Célestine",
+      "text": "Je suis Célestine, du Journal d’une femme de chambre de Luis Buñuel. Quand mon chien avale du poulet, le tiroir-caisse de la boutique s’ouvre dans ma cuisine. Il s’ouvre sous mon dessous-de-plat, que j’ai apporté. Je voudrais lui donner à manger une fois sans que le tiroir s’ouvre."
+    },
+    {
+      "voice": "Boudu",
+      "text": "Non, Jeanne. C’est le carreau d’à côté qui chauffe, jamais celui sous le seau. Vous pouvez l’ouvrir, madame, mais ne me réveillez pas si vous trouvez quelque chose. Je veux bien essayer votre pantoufle. Je n’ai que le pied gauche de mouillé."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Posez d’abord votre pied mouillé sur le carreau froid. Si la pantoufle vous va, faites un tour de la pièce avec. Je veux voir si, au retour, votre pied tient encore dans la première trace. Quand vous dormirez, j’ouvrirai le seau."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "J’ai posé ma bouteille par terre. Le carreau reste froid, même tout autour. Célestine, la prochaine fois que votre tiroir s’ouvre, est-ce que vous me laisserez regarder dedans ? La pièce qui manque à ma caisse est percée. Mon fils la portait au cou avant que le fil casse."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Je ne veux pas qu’il sache que le chien mange dans ma main. Il a déjà mis sa gamelle en vitrine, avec un prix. Jeanne, si vous voyez votre pièce, dites-le-moi avant de la prendre. Je voudrais voir si elle est assez épaisse pour coincer le tiroir."
+    },
+    {
+      "voice": "Boudu",
+      "text": "La pantoufle me va. J’ai fait le tour et mon pied tient dans la trace. Seulement, je ne sens plus le froid du carreau. Si je m’endors ici, à quoi saurez-vous que j’ai besoin qu’on me réveille ?"
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Je ne le saurai pas, Boudu. Donnez-moi une heure si vous voulez que je vous réveille. Le carreau est encore froid sous ma main. Gardez la pantoufle. J’avais envie de la reprendre, mais pas tant que votre pied ne sent pas le froid."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Si vous voyez la pièce, Célestine, coincez le tiroir avec. Je voudrais savoir ce que le laitier fera demain s’il n’est pas payé. De son vivant, il me laissait la bouteille quand même. Il écrivait ce que je lui devais au crayon sur la capsule."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Le tiroir s’est ouvert dès que le chien a posé son menton dans ma main. Il n’avait pas encore avalé. Il y a deux pièces percées dedans. Jeanne, avant que j’en prenne une, comment reconnaîtriez-vous la vôtre ?"
+    },
+    {
+      "voice": "Boudu",
+      "text": "Pas d’heure, madame. Prenez le seau et réveillez-moi quand vous en aurez assez de le tenir. Appelez-moi avant de me toucher, s’il vous plaît. Je ne veux pas me réveiller avec quelqu’un qui me tient déjà par le pied."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Je vous appellerai, Boudu. J’ai soulevé le couvercle. Il y a de l’eau froide jusqu’au bord. Le seau penche sur mes genoux, mais l’eau ne coule pas. Je le garde encore un peu."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "J’ai enlevé la capsule. Il n’y a rien d’écrit dessus et le lait est froid. J’en ai bu au goulot. Célestine, l’ongle accroche dans le trou de ma pièce, mais si l’autre est plus épaisse, prenez l’autre. Ne laissez pas le chien attendre pendant qu’on regarde."
+    },
+    {
+      "voice": "Célestine",
+      "text": "J’ai coincé le tiroir avec la pièce la plus épaisse. Le chien a avalé et le tiroir n’a pas bougé. Par la fente, j’entends le commis qui compte tout bas pour ne pas le réveiller. Le chien a toujours le menton dans ma main. Je ne vais pas la retirer."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,171\n[At the center of the room you see one being: the architect who gives each universe room to expand forever, and the first creature she has ever had to ask to move over.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Célestine, what do you want the shopkeeper not to know? Boudu, you asked somebody to hold the bucket. Would you mind if Catherine opened it while you slept?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Célestine, there was nothing in his mouth yet. If the shopkeeper has decided he can charge for the time the dog spends with you, would you go on letting him put his chin there? Jeanne, I’d like to see what you do with the milk before we find out where the money went."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Catherine, keep it as long as you like. Célestine, I was wrong about what the shopkeeper might do. I didn’t expect anyone on that side to lower their voice."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne Dielman",
+      "text": "Your son didn’t put the coin back in the till. I wonder whether you felt it under your head before you saw the bottle."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Célestine",
+      "text": "I like the clerk pulling up his own chair. I thought you would be the one to offer it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Boudu",
+      "text": "I thought you meant to get the bucket out of her way. I hadn’t expected her to keep hold of your trousers."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine de Médicis",
+      "text": "You called before you needed him. That’s the part I would have got wrong."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Boudu",
+        "lang": "pl",
+        "line": "Jeśli znajdziecie ją śpiącą z wiadrem na kolanach, nie zdejmujcie go od razu. Kiedy ja je zdjąłem, obudziła się z zimna. Następnym razem podsunąłem jej pod dłoń własne kolano. Zdrętwiała mi cała noga, zanim puściła mi spodnie.",
+        "translation": "If you find her asleep with the bucket on her knees, don’t take it off right away. When I took it off, she woke up from the cold. The next time I slid my own knee under her palm. My whole leg went numb before she let go of my trousers."
+      },
+      {
+        "id": "P2",
+        "voice": "Jeanne Dielman",
+        "lang": "pl",
+        "line": "Przed snem wkładałam synowi monetę pod poduszkę, żeby mógł zapłacić za mleko, nie budząc mnie. W środę postawił pełną butelkę przy łóżku i wsunął mi monetę pod głowę. Jeszcze przez tydzień oboje udawaliśmy, że nie wiemy o śmierci mleczarza.",
+        "translation": "Before bed I would put a coin under my son’s pillow so he could pay for the milk without waking me. On Wednesday he set a full bottle by the bed and slipped the coin under my head. For another week we both pretended not to know that the milkman had died."
+      },
+      {
+        "id": "P3",
+        "voice": "Catherine de Médicis",
+        "lang": "ru",
+        "line": "Я позвала его, пока ещё могла держать ведро. Он не спал и протянул руки. Я попросила его только сесть поближе, чтобы, когда ведро станет тяжёлым, не пришлось повышать голос.",
+        "translation": "I called him while I could still hold the bucket. He was awake and held out his hands. I asked him only to sit a little closer, so that when the bucket got heavy I wouldn’t have to raise my voice."
+      },
+      {
+        "id": "P4",
+        "voice": "Célestine",
+        "lang": "ja",
+        "line": "犬が目を覚ますと、店員は奥から椅子を引いてきて、ようやく自分も座った。私が釣り銭を受け取ろうと手を出すと、その掌に指が二本のった。硬貨が落ちるまでそうしているつもりだったが、私のほうが先に眠ってしまった。",
+        "translation": "When the dog woke up, the clerk pulled up a chair from the back and at last sat down himself. When I put out my hand to take my change, two fingers came to rest in that palm. I meant to stay like that until the coins fell, but I was the one who fell asleep first."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jeanne Dielman",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Célestine",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Boudu",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Catherine de Médicis",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pl",
+  "line": "Przed snem wkładałam synowi monetę pod poduszkę, żeby mógł zapłacić za mleko, nie budząc mnie. W środę postawił pełną butelkę przy łóżku i wsunął mi monetę pod głowę. Jeszcze przez tydzień oboje udawaliśmy, że nie wiemy o śmierci mleczarza.",
+  "translation": "Before bed I would put a coin under my son’s pillow so he could pay for the milk without waking me. On Wednesday he set a full bottle by the bed and slipped the coin under my head. For another week we both pretended not to know that the milkman had died."
+}
