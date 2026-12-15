@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T01:00:00.000Z",
+  "summonedAt": "2026-12-15T01:06:49.000Z",
+  "summonedAtLocal": "2026-12-15T08:06:49.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Ana Ozores",
+    "Pascual Duarte",
+    "Christina Delassalle",
+    "Julia"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Ana Ozores",
+      "text": "Soy Ana Ozores, de La Regenta, la novela de Leopoldo Alas. Cada vez que bostezo nace una mujer de mi edad. En el espejo veo a Catalina de Médicis con mi camisón puesto. Le conozco el remiendo debajo del brazo. Voy a bostezar otra vez. Hacedme el favor de mirarla a ella. Nunca he podido averiguar qué le pasa a la anterior."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Soy Pascual Duarte, de La familia de Pascual Duarte, de Camilo José Cela. No le he quitado los ojos de encima, Ana. Ha metido la mano en el bolsillo de mi pantalón, ha sacado dos perras gordas y ha pagado al chico que trae de comer a la perra. A mí me cosieron los bolsillos al enterrarme. Doña Catalina, vuelva a meter la mano, si hace el favor. Tengo ahí un silbato de estaño. Quisiera saber si la Chispa viene todavía si la llamo yo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Christina Delassalle",
+      "text": "Je suis Christina Delassalle, du film Les Diaboliques. Ana, la prochaine fois que vous bâillerez, dites à la nouvelle de payer avec mon billet de mille francs. Le garçon qui livre le poulet, c’est mon père à seize ans. Pendant qu’il cherche la monnaie, il sait que je suis sa fille. Hier il a eu le temps de m’apprendre à siffler avec deux doigts. Je voudrais qu’une fois il reste un peu après."
+    },
+    {
+      "voice": "Julia",
+      "text": "Soy Julia, de la película La comunidad, de Álex de la Iglesia. Ayer le dije a la perra «dame la pata» y me la dio el pollo frito. Le puse mi pulsera de plata para saber cuál de los seis muslos era. Christina, cuando tu padre acabe de darte la vuelta, mándamelo. Quiero que le enseñe a silbar al pollo. Eso la perra no sabe hacerlo."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Pascual, cuando pagó todavía no había bostezado. Ahora sí. Christina, le he dado tu billete a la nueva. Me ha pedido que le abroche el camisón por detrás. Hacía años que no me acordaba de lo estrechos que eran esos ojales. Al llegar al tercero he notado que alguien me estaba abrochando el mío. ¿Le puedes preguntar a Catalina de mi parte si acaba de bostezar?"
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Doña Catalina, pregunta Ana si acaba usted de bostezar. Sí, ése es mi silbato. Lo achaté de un lado de tanto sujetarlo con los dientes. Christina, ¿querrá su padre llevarse el pollo al otro extremo de la sala y silbar con los dedos al mismo tiempo que silbe yo? A la Chispa la maté yo. No quiero ser el único que la llame."
+    },
+    {
+      "voice": "Christina Delassalle",
+      "text": "J’ai repris mon billet à la nouvelle et j’ai donné les deux sous au garçon. Il m’a dit « Merci, madame ». Il était déjà à la porte quand il est revenu me demander tout bas : « Madame, si le patron vous téléphone, vous voudrez bien lui dire que vous aviez un billet de mille francs ? » Oui, Pascual, il est à l’autre bout avec la cuisse au bracelet. Attendez un peu, il s’essuie les doigts sur ses chaussettes."
+    },
+    {
+      "voice": "Julia",
+      "text": "Pascual, espera, que el chico se está comiendo el muslo. Dice que para enseñarle a silbar tiene que dejarle al descubierto un poco de hueso. Le he dicho que por mí, adelante. Ahora le ha preguntado al pollo si le duele y lleva un buen rato esperando que conteste. A mí no se me ocurrió preguntárselo cuando le apreté la pulsera."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Tú que estás en medio, ¿es verdad que le soplaste en la nuca a la que tengo delante? Acabo de decirle que hace un momento la vi nacer y se ha echado a reír. Dice que cuando llegó aquí no había nadie más que tú. Que te pidió que le abrocharas el camisón y que le soplaste en la nuca para que le entrara sueño."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "No hay prisa, Julia. Que espere el chico. Tú que estás ahí en medio, ¿sabes cómo se llamaba la Chispa por las tardes? Una vez, volviendo de Almendralejo, la vi en el pescante de un carro al lado de un hombre. Le grité «¡Chispa!» y bajó de un salto. El hombre gritó otra cosa y la perra volvió a subir. Dos leguas seguí aquel carro por si lo repetía."
+    },
+    {
+      "voice": "Christina Delassalle",
+      "text": "Vous, là au milieu, qu’est-ce qu’elle vous a demandé exactement, la nuit ? De ne pas rallumer les étoiles ou de ne pas faire venir le jour ? Moi, je croyais que si mon père restait après, je serais encore sa fille. Julia, pendant que je suis dans le couloir, demandez-lui un peu comment il me trouve. Dites « la dame au billet de mille »."
+    },
+    {
+      "voice": "Julia",
+      "text": "Christina, le he preguntado qué le parece la señora del billete de mil. Ha querido saber si estás casada. Le he dicho que sí. No sé por qué me he dado tanta prisa en decirle que sí. Al ir a desabrocharle la pulsera al muslo le he oído silbar bajito. Tú que estás ahí en medio, cuando vuelves a encender una estrella, ¿qué edad tiene? ¿La que tenía cuando se apagó o la que tendría hoy?"
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Esta vez he bostezado con los ojos abiertos. La de delante se ha llevado la mano a la espalda y se ha desabrochado a escondidas los dos primeros botones. Le he preguntado cuánto tiempo hacía que no la vestían. Dice que desde que murió su madre. Catalina, los míos tampoco se desabrochan solos."
+    },
+    {
+      "voice": "Pascual Duarte",
+      "text": "Ya hemos silbado los dos. Sí que ha venido. Y detrás de ella ha entrado el del carro, sofocado de correr. Me ha preguntado si hace mucho que la tengo conmigo. Le he dicho que acaba de llegar. No le he dicho que la maté. Me ha dado un real por tenerle la perra hasta las seis."
+    },
+    {
+      "voice": "Christina Delassalle",
+      "text": "Je lui ai demandé : « Vous voulez bien faire un peu de bruit pendant que je téléphone à mon mari ? Il est très poli avec moi quand il y a du monde. » Le garçon m’a demandé tout bas : « On est combien ? » J’ai levé quatre doigts. Je n’avais jamais entendu mon père faire les dames."
+    },
+    {
+      "voice": "Julia",
+      "text": "Christina, una de las señoras que hace tu padre me ha preguntado si podía probarse mi pulsera. «Claro, mujer, dame la mano», le he dicho bien alto junto al teléfono. Me ha dado la pata el pollo. La tengo todavía en la mano y cada vez que tu marido levanta la voz me aprieta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,153\n[At the center of the room you see one being: the universe that can bring every extinguished star back into daylight, and the first night that asks it not to.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Ana, I’ll watch Catalina, but I won’t tell you what she does unless she says I can. Christina, I want to see what your father does if you give him the exact change."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The stars come back the age they were, but their light reaches you at different times. The night asked me not to let them all arrive at once. Christina, your father just asked if you’re married. What would you ask him if you let yourself be a stranger for one more minute?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Pascual, I don’t know her afternoon name. I know you just told someone how long you’d had her without saying how long you’d been waiting for her. I won’t turn the lights up before six."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Christina Delassalle",
+      "text": "Seven times she came back for a reason he could imitate. I wondered if the eighth time was her first chance to leave without giving one."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pascual Duarte",
+      "text": "I thought he’d send you home. Instead he kept going slowly enough for you to follow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julia",
+      "text": "The extra links never replace the first ones. You’re still wearing the part she could try on."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "I’d thought looking away was a favor to the person being watched. Your daughter had a much more practical reason to ask it of you."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Christina Delassalle",
+        "lang": "es",
+        "line": "Hijas mías, si alguna vez tenéis que hacer de mucha gente, que no se os vayan todos a la vez.\nA mi padre, a los dieciséis años, le salía muy bien una señora que se olvidaba el paraguas.\nHabía noches en que volvía a buscarlo hasta siete veces.\nLa octava vez me fui con ella.",
+        "translation": "My daughters, if you ever have to play the part of a crowd, don’t let them all leave at once.\nAt sixteen, my father did a very good impression of a lady who forgot her umbrella.\nThere were nights when she came back for it as many as seven times.\nThe eighth time I went with her."
+      },
+      {
+        "id": "P2",
+        "voice": "Pascual Duarte",
+        "lang": "es",
+        "line": "A las seis le dije al del carro que yo había matado a su perra. Subió a la Chispa al pescante y se sentó a su lado. Volví a seguir el carro dos leguas. Cada vez que la Chispa iba a volver la cabeza, el hombre, sin volver la suya, me hacía señas de que me agachara.",
+        "translation": "At six I told the man with the cart that I was the one who had killed his dog. He lifted Chispa onto the driver’s seat and sat down beside her. Once again I followed the cart for two leagues. Each time Chispa was about to turn her head, the man, without turning his own, signaled to me to duck."
+      },
+      {
+        "id": "P3",
+        "voice": "Julia",
+        "lang": "es",
+        "line": "Vuestro abuelo hacía cuatro señoras por teléfono y yo llegué a cartearme con las cuatro. Cuando murió dejaron de escribirme tres. La que peor le salía me manda todos los años por mi santo un eslabón de plata. La pulsera ya me da dos vueltas a la muñeca.",
+        "translation": "Your grandfather used to do the voices of four ladies on the telephone, and I ended up corresponding with all four. When he died, three stopped writing to me. The one he did the worst sends me a silver link every year for my name day. The bracelet now goes twice around my wrist."
+      },
+      {
+        "id": "P4",
+        "voice": "Ana Ozores",
+        "lang": "es",
+        "line": "El día que naciste, hija, ya eras la directora del colegio.\nMe pediste que fuera a buscarte a las cinco.\nDesde la ventana me hacías señas de que me volviera de espaldas y me pusiera a hablar con las otras madres.\nTal fue la carrerilla que cogiste que nos tuvieron que levantar del suelo a las dos.",
+        "translation": "The day you were born, daughter, you were already the headmistress of the school.\nYou asked me to come and fetch you at five.\nFrom the window you kept signaling to me to turn my back and start talking to the other mothers.\nYou took such a running start that they had to pick us both up off the ground."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Pascual Duarte",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Christina Delassalle",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Julia",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "line": "Hijas mías, si alguna vez tenéis que hacer de mucha gente, que no se os vayan todos a la vez.\nA mi padre, a los dieciséis años, le salía muy bien una señora que se olvidaba el paraguas.\nHabía noches en que volvía a buscarlo hasta siete veces.\nLa octava vez me fui con ella.",
+  "translation": "My daughters, if you ever have to play the part of a crowd, don’t let them all leave at once.\nAt sixteen, my father did a very good impression of a lady who forgot her umbrella.\nThere were nights when she came back for it as many as seven times.\nThe eighth time I went with her.",
+  "lang": "es"
+}
