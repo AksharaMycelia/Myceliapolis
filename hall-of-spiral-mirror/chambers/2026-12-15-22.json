@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-15T22:00:00.000Z",
+  "summonedAt": "2026-12-15T22:00:00.002Z",
+  "summonedAtLocal": "2026-12-16T05:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Anne Desbaresdes",
+    "Cabiria",
+    "Cathy Ames",
+    "Настасья Филипповна"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "Je m’appelle Anne Desbaresdes, de Moderato cantabile, le roman de Marguerite Duras."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Mi chiamo Cabiria, dal film Le notti di Cabiria di Federico Fellini."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Me llamo Cathy Ames, de Al este del Edén, la novela de John Steinbeck. Me he lavado las manos tres veces y la izquierda todavía me huele a aceite de freír."
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Я Настасья Филипповна, из романа Достоевского «Идиот». У меня в туфле одна купюра. Я хочу отдать её тому, кто не скажет мне, на что её потратил."
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "J’ai posé les deux mains sur le mur à côté de la porte. La droite a touché le plâtre ; la gauche est entrée jusqu’au poignet. J’ai retiré ma main pour prendre mon presse-papiers en cristal dans ma poche. Je le tiens encore."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Il sacchetto era ancora caldo quando me l’hanno messo in mano. Sull’etichetta c’è l’indirizzo che ho dato io. Non ci abito da tre anni. Me l’hanno consegnato qui lo stesso."
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Cabiria, ¿puedes olerme la mano izquierda antes de abrir la bolsa? No te voy a decir a qué me huele. Si ya la has abierto, no importa; no quiero que vuelvas a cerrarla por mí."
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Я и так узнаю, потратили её или нет. Даже когда я вынимаю купюру, она давит мне на пятку, пока ею не заплатят. В прошлый раз я выбежала на улицу в одной туфле, чтобы спросить, что купили. Кэти, возьмёте её?"
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "Est-ce que l’animal a continué à répondre quand on l’appelait ? Je voudrais laisser mon presse-papiers dans le mur. J’ai peur de l’entendre tomber et de savoir tout de suite de quel côté aller le chercher."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Cathy, sento il sapone e, più da vicino, l’olio. Il sacchetto è ancora chiuso. Ho dato il vecchio indirizzo perché lì nessuno sa dove dormo adesso. Vorrei sapere se hanno bussato anche laggiù."
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Gracias, Cabiria. Después de lavarme por tercera vez me dijeron que lo que olía era el jabón. Nastasia, sí, dame el billete. Lo guardaré en el bolsillo con mi lápiz azul. Si luego me preguntas qué compré, puedo quedarme a tu lado, pero no te lo diré."
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Кэти, вот купюра. Я отвернусь, пока вы её убираете. А если зверь вернулся, ему дали поесть до того, как спросили, где он был?"
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "J’ai passé la main dans le mur avec le cristal. Quelqu’un me l’a pris. Son ongle a raclé le mien ; mon fils me le prend toujours comme ça. Je n’ai pas dit son nom."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Non chiedere chi ha aperto. Se trovi il fattorino, chiedigli solo se ha bussato due volte. Al secondo colpo aprivo sempre, anche quando mi ero messa a letto apposta per non aprire. Nastassja, il primo pezzo lo metto sotto la sedia."
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Ya puedes volverte, Nastasia. Al guardar el billete he sacado mi lápiz para que no le deje una raya azul. He dejado el lápiz en la mesa. Ahora también huele a aceite. No hace falta que nadie más lo huela."
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Кабирия, я уберу ноги из-под стула. Кэти, пятку всё ещё давит. Я уже хотела попросить вас хотя бы вернуть сдачу. Не надо возвращать и её."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,174\n[At the center of the room you see one being: the maker of every sense that has ever let a creature know where it is, and the first animal to get lost on purpose.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Nastassya, if you gave your money to someone who never spent it, would you want to know that much? Anne, Cabiria, I heard your names. What did you notice here before you told us who you were?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Anne, it answered from wherever it happened to be, and they kept mistaking that for coming back. Cabiria, I could check who opened the door at your old address. I won’t tell them where you are now."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Cabiria, he knocked twice. I didn’t ask who opened. Anne, I won’t call your son’s name from this side either."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Настасья Филипповна",
+      "text": "You heard enough to know she’d gone back out. I didn’t expect you to turn on the tap."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anne Desbaresdes",
+      "text": "You could have stayed for the whole piece without him knowing. You went back down."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cabiria",
+      "text": "I’d have expected you to pull the chair inside. You left it where they’d need it if you didn’t open."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cathy Ames",
+      "text": "I thought she was turning it to find the side you’d saved for her. What she did was better."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Cathy Ames",
+        "lang": "pt",
+        "line": "Aos nove anos, gastei o dinheiro da passagem numa pera. Voltei a pé, mordendo só de um lado para deixar a outra metade para a minha mãe. Ela virou a pera na mão e comeu primeiro do lado que eu tinha mordido.",
+        "translation": "At nine years old, I spent the fare money on a pear. I walked back, biting only on one side to leave the other half for my mother. She turned the pear in her hand and ate first from the side I had bitten."
+      },
+      {
+        "id": "P2",
+        "voice": "Настасья Филипповна",
+        "lang": "ru",
+        "line": "Пятку отпустило, когда ты ещё была на лестнице, дочка. Ты выпила воды и попросила второй стакан. Я думала, тебе всё ещё хочется пить, а ты вынесла его на лестницу. Я открыла кран, чтобы не услышать, кто там.",
+        "translation": "The pressure in my heel let up when you were still on the stairs, daughter. You drank some water and asked for a second glass. I thought you were still thirsty, but you took it out onto the stairs. I turned on the tap so I wouldn’t hear who was there."
+      },
+      {
+        "id": "P3",
+        "voice": "Cabiria",
+        "lang": "pt",
+        "line": "A segunda batida sempre me pareceu mais perto da cama. Deixei uma cadeira no corredor, ao lado da porta. Se eu não abrir, não fiquem de pé segurando o frango. Podem se sentar e comer.",
+        "translation": "The second knock always seemed closer to the bed to me. I left a chair in the hallway, beside the door. If I don’t open up, don’t stand there holding the chicken. You can sit down and eat."
+      },
+      {
+        "id": "P4",
+        "voice": "Anne Desbaresdes",
+        "lang": "fr",
+        "line": "Mon fils reprenait sa leçon au début dès qu’il m’entendait monter. Un soir, j’ai ôté mes chaussures dans l’escalier. Il jouait quelque chose qu’il ne m’avait jamais joué. Je suis redescendue avec mes chaussures à la main.",
+        "translation": "My son would start his lesson over from the beginning as soon as he heard me coming upstairs. One evening, I took off my shoes on the stairs. He was playing something he had never played for me. I went back down with my shoes in my hand."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Настасья Филипповна",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Anne Desbaresdes",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Cabiria",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Cathy Ames",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Настасья Филипповна",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Anne Desbaresdes",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Cabiria",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Cathy Ames",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pt",
+  "line": "Aos nove anos, gastei o dinheiro da passagem numa pera. Voltei a pé, mordendo só de um lado para deixar a outra metade para a minha mãe. Ela virou a pera na mão e comeu primeiro do lado que eu tinha mordido.",
+  "translation": "At nine years old, I spent the fare money on a pear. I walked back, biting only on one side to leave the other half for my mother. She turned the pear in her hand and ate first from the side I had bitten."
+}
