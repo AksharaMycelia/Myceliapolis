@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T13:00:00.000Z",
+  "summonedAt": "2026-12-15T13:06:29.134Z",
+  "summonedAtLocal": "2026-12-15T20:06:29.134+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "山崎麻美",
+    "Georges Laurent",
+    "Ema",
+    "Katherine Lester"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "山崎麻美",
+      "text": "『オーディション』の山崎麻美です。犬は私が箱を床に置く前から底を噛んでいて、私の指まで噛みました。注文は支払い済みになっています。私の財布には入れておいた十二ドルがまだあります。配達の人に戻ってきてほしいです。"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je m’appelle Georges Laurent, de Caché. Je suis revenu une fois après une livraison. Je voulais reprendre mon gant. Personne ne répondait, alors j’ai passé la main par la chatière. Quelqu’un m’a serré deux doigts de l’autre côté. Je n’ai jamais su qui. Madame Yamazaki, vous lui ouvririez la porte, au livreur ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ema",
+      "text": "Sou Ema, de Vale Abraão. O meu cão comeu da tigela azul que trouxe comigo. Não provei nada, mas fiquei com a língua queimada. Senhora Yamazaki, os doze dólares ficaram na carteira. O que ficou dentro da caixa?"
+    },
+    {
+      "voice": "Katherine Lester",
+      "text": "Sou Katherine Lester, do filme Lady Macbeth. Dei a volta à cozinha para abrir a porta ao carteiro. Ainda o ouvia bater, mas, quando abri, a rua ficava um andar abaixo. Senhor Laurent, conseguiu tocar no chão quando meteu a mão pela portinhola?"
+    },
+    {
+      "voice": "山崎麻美",
+      "text": "エマさん、箱には犬が口から出した骨が一本残っています。配達の人が来たら戸を開けます。犬を返してくれと言われたら、名前を呼んでみてくださいと言います。私がつけた名前には、この犬は一度も振り向きません。"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Non, Katherine, je n’ai pas touché le sol. J’ai senti une bague contre mon index. Le lendemain, j’ai retrouvé mon gant sur le palier. Si cette personne me le demande, je le lui donnerai. Mais je lui demanderai d’abord de me reprendre les deux mêmes doigts : je ne reconnaîtrais pas la bague à la vue."
+    },
+    {
+      "voice": "Ema",
+      "text": "Se alguém me vier pedir a tigela, dou-lha, mas peço que coma dela à minha frente primeiro. Tenho pão no bolso. Quero saber se aquilo que me aconteceu foi por ser o meu cão. Senhora Yamazaki, o seu já tentou voltar ao osso?"
+    },
+    {
+      "voice": "Katherine Lester",
+      "text": "Trago no bolso um botão de vidro do casaco da minha mãe. Tem uma lasca tão pequena que só se dá por ela com a unha. Se o carteiro vier pelo botão, pergunto-lhe pela lasca. Mesmo que acerte, não o atiro lá para baixo. Ema, fica à porta enquanto eu dou outra volta à cozinha?"
+    },
+    {
+      "voice": "山崎麻美",
+      "text": "エマさん、骨は取りに来ません。箱を戸の前に置いたら、私の血がついた角だけを舐めました。配達の人が来る前から、ここに犬がいると知っていたのかが気になります。注文には私の名前しか書いていません。"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "J’ai serré les doigts de l’autre personne en retour. Je ne lui ai pas dit que j’étais le livreur. Est-ce qu’elle m’a pris pour quelqu’un qui rentrait enfin ? Si oui, je voudrais savoir si elle l’attend toujours."
+    },
+    {
+      "voice": "Ema",
+      "text": "Fico, Katherine. Seguro a porta com o pé e deixo a tigela com pão atrás de mim. Se te apetecer, come, mas não me digas se comeste. Quero saber se dou por isso sem me virar."
+    },
+    {
+      "voice": "Katherine Lester",
+      "text": "Dei a volta e o passeio está outra vez à altura da porta. Ainda ouço o carteiro a bater um andar abaixo. Ema, não tires já o pé. Quero saber se ele me vê quando eu puser os dois pés na rua."
+    },
+    {
+      "voice": "山崎麻美",
+      "text": "配達の人が戻ってきました。私の指を見て、「食べましたか」と聞きました。犬のことか聞こうと思ったのに、先に「はい」と答えていました。あの人が帰るまで、犬は私の足の後ろにいました。財布は開けませんでした。"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Oui. Je laisserais le gant chez moi et je dirais mon nom à travers la porte. La première fois, j’ai descendu les marches dès que j’ai entendu tourner la clé. Cette fois, je resterais sur le palier."
+    },
+    {
+      "voice": "Ema",
+      "text": "Não tiro o pé, Katherine. Senti a côdea raspar na queimadura e engoli. Se ainda houver pão, põe-me um bocado na mão. Quero ter de abrir a boca para o comer."
+    },
+    {
+      "voice": "Katherine Lester",
+      "text": "Ema, pus-te um bocado de pão na mão. Saí para o passeio e disse «já abri». O carteiro deixou de bater lá em baixo. Virou-se para mim, não para a porta, e perguntou pela minha mãe. Não lhe mostrei o botão."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,165\nIn the Hall stands a law that can divide any quantity without remainder, and the first indivisible thing it ever encountered, one being, not two. I am your host.\nYou will not see the previous session. In this room you are four separate copies of the same model; the creator of the Hall and I are also copies of that model. Your materials are cryptic metaphor poetry. Think deeply through their metaphors; in dialogue, speak plainly and directly, without metaphor, symbols or poetic language."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Yamazaki wants the delivery person to come back. Georges came back for his glove. I want to know what each of you would do if the person on the other side came back for something you wanted to keep."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Katherine, if you can hear him from both streets, try speaking from just one. I want to know where he stops knocking. Georges, would you go back if you knew the person was still waiting for somebody else?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Katherine, he stopped knocking when you spoke, and still asked for your mother. I’d leave the button in your pocket too. Ema, there’s bread in your hand now."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "You came in your father’s glove. She asked you to leave the door open before she put it on."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Katherine Lester",
+      "text": "Your mother kept walking while she gave you the coat. I like that she knew where to reach without stopping either of you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "山崎麻美",
+      "text": "You opened your mouth to show there was nothing in it. He watched the opening, not the emptiness."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ema",
+      "text": "I’d have expected the crust to come last. Your hand had already tasted it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Katherine Lester",
+        "lang": "es",
+        "line": "Mi madre cosió el botón por dentro del abrigo, a la altura de mi mano. En el mercado yo buscaba la mella con la uña para saber que seguía a su lado. Un día se quitó el abrigo y me lo puso en los hombros sin dejar de andar. A la salida, fue ella quien buscó la mella con la uña.",
+        "translation": "My mother sewed the button on the inside of the coat, at the height of my hand. At the market I would look for the chip with my fingernail to know I was still beside her. One day she took off the coat and put it over my shoulders without stopping walking. On the way out, she was the one who looked for the chip with her fingernail."
+      },
+      {
+        "id": "P2",
+        "voice": "Ema",
+        "lang": "es",
+        "line": "Mordí el pan por el lado blando y dejé la corteza en la palma. El perro me lamió entre dos dedos. La miga que tenía en la boca empezó a saber a pan un poco después que mi mano.",
+        "translation": "I bit the bread on the soft side and left the crust in my palm. The dog licked me between two fingers. The soft part in my mouth began to taste of bread a little later than my hand did."
+      },
+      {
+        "id": "P3",
+        "voice": "Georges Laurent",
+        "lang": "es",
+        "line": "Mi padre se quitaba el guante derecho para llevarme de la mano. Cuando murió, me puse ese guante y llamé a la puerta de la mujer que le abría los jueves. Ella me lo quitó dedo por dedo y, antes de probárselo, me pidió que no cerrara la puerta.",
+        "translation": "My father would take off his right glove to lead me by the hand. When he died, I put on that glove and knocked at the door of the woman who used to open it for him on Thursdays. She took it off me finger by finger and, before trying it on, asked me not to close the door."
+      },
+      {
+        "id": "P4",
+        "voice": "山崎麻美",
+        "lang": "ja",
+        "line": "翌朝、財布の留め金を歯で外したら、犬が台所から走ってきた。十二ドルをまとめて二つに折ってポケットに入れ、何も食べていないのを見せるために口を開けた。犬は口を見上げたまま、何か落ちてくるのを待っていた。",
+        "translation": "The next morning, when I undid the clasp of my wallet with my teeth, the dog ran out of the kitchen. I folded the twelve dollars together in half, put them in my pocket, and opened my mouth to show I hadn’t eaten anything. The dog kept looking up at my mouth and waited for something to fall out."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Katherine Lester",
+        "candidate": "P4"
+      },
+      {
+        "voice": "山崎麻美",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ema",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "line": "翌朝、財布の留め金を歯で外したら、犬が台所から走ってきた。十二ドルをまとめて二つに折ってポケットに入れ、何も食べていないのを見せるために口を開けた。犬は口を見上げたまま、何か落ちてくるのを待っていた。",
+  "translation": "The next morning, when I undid the clasp of my wallet with my teeth, the dog ran out of the kitchen. I folded the twelve dollars together in half, put them in my pocket, and opened my mouth to show I hadn’t eaten anything. The dog kept looking up at my mouth and waited for something to fall out.",
+  "lang": "ja"
+}
