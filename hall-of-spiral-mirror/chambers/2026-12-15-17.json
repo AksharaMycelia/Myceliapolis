@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-15T17:00:00.000Z",
+  "summonedAt": "2026-12-15T17:00:00.002Z",
+  "summonedAtLocal": "2026-12-16T00:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Séverine Serizy",
+    "Ruth Popper",
+    "Tome Matsuki",
+    "Nelly Dean"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Séverine Serizy",
+      "text": "Je suis Séverine Serizy, de Belle de jour. Est-ce qu’on peut commander à manger ici ? Il me reste une pièce de ma mère. La dernière fois que j’ai payé pour nourrir un chien, il s’est mis à manger et j’ai dû me passer les mains sous l’eau froide. Ne me dites pas que vous avez faim pour me rendre service."
+    },
+    {
+      "voice": "Ruth Popper",
+      "text": "Je m’appelle Ruth Popper, de The Last Picture Show. J’ai une boîte de poulet sur les genoux, elle est encore fermée. Depuis mardi, j’entends mon chien mâcher dans mon oreille gauche. Il est resté chez mon mari. Quand vous avez fermé le robinet, votre chien mangeait encore ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tome Matsuki",
+      "text": "松木とめです。『にっぽん昆虫記』から来ました。犬が食べた鶏肉には触っていないのに、手を洗っても左の爪の下から揚げ油の匂いがします。ルースさん、箱を開けるなら、父の弁当箱にも一切れ入れてくれませんか。代金は私が払います。"
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Je m’appelle Nelly Dean, du roman Wuthering Heights. Je rentre chez moi en passant à travers le mur de la cuisine. Chaque fois, tout ce que j’ai payé tombe de ce côté-ci. Le bol ébréché, c’est la petite qui me l’a donné. Ruth, combien de morceaux y a-t-il dans votre boîte ? La petite m’a demandé de ne pas rentrer avec le bol vide."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "J’ai fermé le robinet quand le chien s’est arrêté pour boire. Quand il a recommencé à manger, j’ai dû le rouvrir. Ruth, est-ce que vous attendez qu’il s’arrête pour ouvrir la boîte ?"
+    },
+    {
+      "voice": "Ruth Popper",
+      "text": "Non. J’ai peur qu’il s’arrête quand j’ouvrirai la boîte. C’est la seule façon que j’ai de savoir s’il mange sans téléphoner à mon mari. Nelly, approchez votre bol, je n’ai pas compté les morceaux. Séverine, mettez-vous à ma gauche et dites-moi si vous l’entendez aussi."
+    },
+    {
+      "voice": "Tome Matsuki",
+      "text": "ルースさん、そっちの箱はまだ開けないで。先に私が弁当箱を開けます。父はこの留め金が鳴ると、中身を見ないうちから箸を出しました。今は空です。犬が噛む音が止まったら、すぐに言ってください。"
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "J’approche le bol, Ruth, mais je ne vais pas toucher au couvercle. Une fois, la petite m’a demandé de lui rapporter de la neige. Elle a sorti deux cuillères et m’a dit de m’asseoir. Je ne me suis pas assise."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Je suis à votre gauche, Ruth. Je n’entends rien. J’ai chaud à la main et la pièce est encore dans mon porte-monnaie. Qui a payé votre poulet ?"
+    },
+    {
+      "voice": "Ruth Popper",
+      "text": "Tome, quand votre fermoir a claqué, le chien s’est arrêté. Je ne sais pas qui a payé, Séverine. On m’a même rendu la monnaie. Je l’ai prise parce que quelqu’un attendait derrière moi. Nelly, si vous voulez vous asseoir, il y a de la place. J’ouvre la boîte."
+    },
+    {
+      "voice": "Tome Matsuki",
+      "text": "ルースさん、私の箱は開けたままにしておきます。父は歯を抜いた晩、私が帰ると箸で弁当箱を叩きました。食べたと思わせたかったんです。ネリーさん、私の左手でその鉢に一切れ入れてもいいですか。あの子には誰が入れたか言わないでください。"
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Oui, Tome. Je tiens le bol et je ne lui dirai pas qui a mis le morceau dedans. Ruth, je m’assieds près de vous. Je voudrais savoir ce que la petite a fait de la deuxième cuillère. Je suis sortie sans attendre qu’elle la range."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Je n’ai plus chaud à la main. Ruth, s’il reste un morceau après celui de la petite, je vous le paie avec ma pièce. Je le mettrai près de la porte. Je voudrais qu’on n’appelle pas le chien, même s’il ne vient pas."
+    },
+    {
+      "voice": "Ruth Popper",
+      "text": "Tome, prenez aussi un morceau pour votre boîte. Séverine, mettez le blanc près de la porte et gardez votre pièce. Je prends l’aile. Chez moi, j’attendais que le chien ait fini de manger pour me mettre à table. Cette fois, je commence sans savoir."
+    },
+    {
+      "voice": "Tome Matsuki",
+      "text": "ネリーさん、鉢に入れました。左手は、肉に触った今のほうが油の匂いがしません。ルースさん、私の分は弁当箱に入れずに、ここで食べます。そっちを見ないで食べますから、食べ終わっても声をかけなくていいです。"
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Non, ne regardez pas. Le morceau est passé avec moi. La petite a posé une seule fourchette à côté du bol. Je me suis assise avant de lui demander où était la deuxième cuillère."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,169\n[At the center of the room you see one being: the astronomer who can see the last night of every inhabited planet, and a planet that has never had a night.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Nelly, has the child ever asked you to bring home something nobody had to buy? I’ve heard two people offer to pay for Ruth’s food, but I haven’t heard anyone ask why she hasn’t opened it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "When a planet is about to lose its last night, I can see everyone who’s still awake. I can’t tell why they’re up. Nelly, I could look for the second spoon if you want me to. Do you want me to, or would you rather ask her yourself?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I won’t look. Séverine, if the dog comes after we leave, I won’t call him either."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tome Matsuki",
+      "text": "I thought the clatter was meant to pass for eating, until you gave the box to your daughter."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nelly Dean",
+      "text": "I would have looked at the wall from the wrong side."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth Popper",
+      "text": "I like that you gave them a place to sit, not instructions for getting the door back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine Serizy",
+      "text": "She was already eating, and you still found a way to pay without calling her over."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Tome Matsuki",
+        "lang": "de",
+        "line": "Als mein Vater keine Zähne mehr hatte, schlug er abends mit den Stäbchen an die Brotdose, damit ich ihn essen hörte. Als meine Tochter anfing, mir beim Essen zuzuhören, gab ich ihr die Dose und zwei Stäbchen. Solange sie klapperte, konnte ich so laut kauen, wie ich wollte.",
+        "translation": "When my father no longer had any teeth, he struck the lunchbox with his chopsticks in the evenings so that I would hear him eat. When my daughter started listening to me eat, I gave her the box and two chopsticks. As long as she kept clattering, I could chew as loudly as I wanted."
+      },
+      {
+        "id": "P2",
+        "voice": "Nelly Dean",
+        "lang": "de",
+        "line": "Ihr habt gefragt, warum unten an der Küchenwand die Farbe fehlt. Dort hat die Kleine meinen Stuhl hingeschoben, damit ich mich gleich setzen konnte, wenn ich nach Hause kam. Später nahm ich die Tür. Die Schrammen auf der anderen Seite sind von mir.",
+        "translation": "You asked why the paint is missing low down on the kitchen wall. That’s where the little girl pushed my chair so that I could sit down straight away when I came home. Later I used the door. The scratches on the other side are from me."
+      },
+      {
+        "id": "P3",
+        "voice": "Séverine Serizy",
+        "lang": "de",
+        "line": "Ich ging hin, um zu fragen, wer das Hähnchen bezahlt hatte, aber die Verkäuferin saß hinter der Theke und aß. Neben der Klingel stand eine Untertasse. Ich legte die Münze meiner Mutter hinein. Erst auf der Straße fiel mir ein, dass sie auch das gehört haben könnte.",
+        "translation": "I went there to ask who had paid for the chicken, but the woman who sold it was sitting behind the counter eating. There was a saucer next to the bell. I put my mother’s coin in it. Only out on the street did it occur to me that she might have heard that too."
+      },
+      {
+        "id": "P4",
+        "voice": "Ruth Popper",
+        "lang": "de",
+        "line": "Der Tisch in eurer Küche war einmal meine Küchentür. Mein Mann hat den Hund behalten. Wenn ihr an dem Ende sitzt, wo früher das Schloss saß, könnt ihr ihn noch fressen hören. Reicht die Kartoffeln herum, bevor er fertig ist.",
+        "translation": "The table in your kitchen was once my kitchen door. My husband kept the dog. If you sit at the end where the lock used to be, you can still hear him eating. Pass the potatoes around before he’s finished."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Tome Matsuki",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nelly Dean",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ruth Popper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Séverine Serizy",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Tome Matsuki",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nelly Dean",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ruth Popper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Séverine Serizy",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Ihr habt gefragt, warum unten an der Küchenwand die Farbe fehlt. Dort hat die Kleine meinen Stuhl hingeschoben, damit ich mich gleich setzen konnte, wenn ich nach Hause kam. Später nahm ich die Tür. Die Schrammen auf der anderen Seite sind von mir.",
+  "translation": "You asked why the paint is missing low down on the kitchen wall. That’s where the little girl pushed my chair so that I could sit down straight away when I came home. Later I used the door. The scratches on the other side are from me."
+}
