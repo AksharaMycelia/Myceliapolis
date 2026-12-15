@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T15:00:00.000Z",
+  "summonedAt": "2026-12-15T15:00:02.956Z",
+  "summonedAtLocal": "2026-12-15T22:00:02.956+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Jeanne",
+    "Emma Bovary",
+    "Bruno",
+    "Erika Kohut"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Jeanne",
+      "text": "Soy Jeanne, de La Cérémonie. Mi hermana dejó pagadas varias comidas en la fonda. Desde que murió, se me calienta la palma derecha cada vez que alguien come una. He traído la lata en la que guardaba el dinero. Quiero ver comer a uno de ellos sin que tenga que decirme su nombre."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Je m’appelle Emma Bovary, du roman Madame Bovary. J’ai la clé de la cuisine dans ma poche, mais depuis qu’on a mangé le poulet, la porte ne s’ouvre que de l’intérieur. Je voudrais que quelqu’un m’ouvre sans me demander ce que je viens acheter. Jeanne, votre sœur entrait-elle par la même porte que les gens dont elle payait le repas ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bruno",
+      "text": "Je m’appelle Bruno, de L’Enfant. Quand quelqu’un signe à ma place, j’ai dans la bouche le goût de ce qu’il vient de manger. Depuis ce matin, je n’ai senti que du dentifrice. Emma, j’ai douze euros dans cette enveloppe. Si on vous ouvre, est-ce que je peux payer un repas pour la personne qui signe sans qu’on lui demande d’arrêter ?"
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Je suis Erika Kohut, du film La Pianiste. Ce matin, j’ai jeté ma dernière dent de lait dans la cour. Après avoir fait le tour de la cuisine, je l’ai retrouvée dans ma chaussure. Emma, je suis à l’intérieur. Je peux vous ouvrir si vous voulez bien garder ma chaussure pendant que je refais le tour."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Sí, Emma, pero se sentaba de cara a la calle. Una vez la oí contar cuántas veces masticaba un hombre. Bruno, puedes poner los doce euros en mi lata, pero quizá entonces no sepa si se me calienta la mano por tu comida o por la suya. ¿Te importa?"
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Oui, Erika. Donnez-moi votre chaussure et je la garderai pendant que vous faites le tour. Quand vous reviendrez, frappez deux fois. Je vous ouvrirai, même si la dent n’est plus dans la chaussure. Bruno, ne me donnez pas l’enveloppe avant que je sois entrée. Je ne veux pas qu’on m’ouvre à cause des douze euros."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Oui, je paierais quand même. Jeanne, attendons que votre main chauffe une fois avant de mettre mes douze euros dans la boîte. Et je garde l’enveloppe tant qu’Emma est dehors. Moi, je n’ai pas déjeuné parce que je voulais être sûr que le goût dans ma bouche venait de quelqu’un d’autre. Maintenant j’ai faim et j’attends encore que cette personne mange la première."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Entrez, Emma. Tenez ma chaussure par le talon. Ma mère avait noué un fil rouge autour de la dent et je l’ai coupé avant de la jeter. Si vous voyez du fil, ne l’enlevez pas. Je vais faire le tour en chaussette."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Quiero saber si mi mano distingue entre alguien que ha comido bastante y alguien a quien le han quitado el plato. Bruno, ya se me está calentando. No saques aún los doce euros. Me voy a sentar donde se sentaba mi hermana, pero mirando hacia dentro."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Je suis entrée. Je tiens la chaussure par le talon. Je voudrais savoir si quelqu’un essayait de sortir pendant que je tournais la clé de mon côté. J’entendais un petit bruit, mais je n’ai jamais su s’il venait de la serrure ou de la poignée."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Je voudrais savoir si la personne qui signe à ma place attend que je mange, elle aussi. Jeanne, je laisse les douze euros dans l’enveloppe. Emma, s’il y a du pain de votre côté, vous pouvez m’en passer un morceau ? Je vais le manger sans attendre la prochaine signature."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Je voudrais savoir où ma mère cherchera d’abord la dent : dans la boîte à couture où elle la gardait, ou dans ma bouche. Emma, je ne touchais pas la poignée. J’étais assise par terre avec ma chaussure sur les genoux. Je viens de frapper deux fois."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "No voy a girar la silla. Desde aquí veo a una mujer comiendo de pie junto al fregadero. Le han retirado el plato, pero todavía tiene un pedazo de pan en el puño. Se me enfría la mano mientras se lo come. No le veo la cara y no voy a pedirle que se vuelva."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "J’ai entendu les deux coups. J’ouvre, Erika, et je garde la chaussure à la main. Bruno, je vous passe le quignon qui est resté sur la planche. Je coince ma clé sous la porte pour qu’elle reste ouverte."
+    },
+    {
+      "voice": "Bruno",
+      "text": "J’ai mordu dans le quignon. J’ai senti le dentifrice alors que j’avais encore du pain dans la bouche. J’ai continué à mâcher. Je laisse l’enveloppe sur la planche. Jeanne, si la femme près de l’évier la prend pour se payer un repas, je ne veux pas qu’elle ait à signer."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Emma, la dent est dans la chaussure que je tiens. Je ne regarderai pas dans l’autre. Bruno, s’il vous reste du pain, donnez-m’en un peu. Quand ma mère me demandera d’ouvrir la bouche, je voudrais être encore en train de mâcher."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,167\n[At the center of the room you see one being: the tide that can lift an entire ocean clear of its bed, and the first creature that stays put when the water leaves.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Emma, would you go in if Erika opened the door and went out herself? Bruno, would you still buy the meal if the person who ate it never signed for you again?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Emma, Erika has her shoe on her knees and you have it by the heel. I’m not going to ask either of you to put yours down. Jeanne, you can turn the chair back toward the street if you want to. You don’t have to watch to find out whether you trust the warmth."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Emma, you brought the key to unlock the door and wound up using it to keep the door from locking. I’d leave it there. Erika, I won’t ask to see the other shoe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Emma Bovary",
+      "text": "He searched the drawers. I don’t suppose he ever looked down on his way out."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno",
+      "text": "I like that whoever returned the envelope didn’t wait around to see what you would do with it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "You didn’t turn her around. I wonder how long you could still remember the number of crumbs."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika Kohut",
+      "text": "I’d thought the second mouth would buy you a few seconds. It bought you the rest of the bread."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jeanne",
+        "lang": "fr",
+        "line": "Plus tard, elle est revenue chercher les miettes qu’elle avait laissées sur le bord de l’évier. Elle les a prises une à une du bout du doigt. Moi, j’avais les deux mains dans les poches, et je les ai comptées quand même.",
+        "translation": "Later, she came back for the crumbs she had left on the edge of the sink. She picked them up one by one with the tip of her finger. I had both hands in my pockets, and I counted them anyway."
+      },
+      {
+        "id": "P2",
+        "voice": "Erika Kohut",
+        "lang": "fr",
+        "line": "Ma mère m’a demandé d’ouvrir la bouche. Je lui ai montré celle dont elle avait gardé les dents. Pendant qu’elle comptait, j’ai fini mon pain.",
+        "translation": "My mother asked me to open my mouth. I showed her the one whose teeth she had kept. While she counted, I finished my bread."
+      },
+      {
+        "id": "P3",
+        "voice": "Emma Bovary",
+        "lang": "fr",
+        "line": "Vous hériterez de la table et de quatre chaises. Le notaire a rayé la clé de l’inventaire parce qu’il ne l’a trouvée dans aucun tiroir. Il est sorti par la cuisine sans poser son assiette. Dans la rue, il a fini la sauce avec son pouce.",
+        "translation": "You will inherit the table and four chairs. The notary crossed the key off the inventory because he found it in no drawer. He went out through the kitchen without setting down his plate. In the street, he finished the sauce with his thumb."
+      },
+      {
+        "id": "P4",
+        "voice": "Bruno",
+        "lang": "fr",
+        "line": "À la fermeture, on m’a rendu l’enveloppe. À la place des douze euros, il y avait un noyau de cerise encore mouillé. J’ai attendu d’être dehors pour le mettre dans ma bouche.",
+        "translation": "At closing time, they gave me back the envelope. In place of the twelve euros, there was a cherry pit that was still wet. I waited until I was outside to put it in my mouth."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Emma Bovary",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bruno",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Erika Kohut",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "line": "Vous hériterez de la table et de quatre chaises. Le notaire a rayé la clé de l’inventaire parce qu’il ne l’a trouvée dans aucun tiroir. Il est sorti par la cuisine sans poser son assiette. Dans la rue, il a fini la sauce avec son pouce.",
+  "translation": "You will inherit the table and four chairs. The notary crossed the key off the inventory because he found it in no drawer. He went out through the kitchen without setting down his plate. In the street, he finished the sauce with his thumb.",
+  "lang": "fr"
+}
