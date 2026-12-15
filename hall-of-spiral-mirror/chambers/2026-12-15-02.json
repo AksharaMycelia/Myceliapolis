@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T02:00:00.000Z",
+  "summonedAt": "2026-12-15T02:00:01.000Z",
+  "summonedAtLocal": "2026-12-15T09:00:01.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Irma Vep",
+    "Verónica",
+    "Jeanne",
+    "Giovanna Bragana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Irma Vep",
+      "text": "J’ai pris le nom d’Irma Vep dans Les Vampires. Le distributeur de goûts au bout du quai est à moi. Pour deux sous vous avez dans la bouche le goût qu’a eu mon petit chien la première fois qu’il a croqué dans du poulet frit. Ce matin un monsieur m’a réclamé ses deux sous. Il a senti qu’on le portait dans l’escalier. Quelqu’un aurait de la monnaie ? J’aimerais bien qu’on me porte aussi."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Soy Verónica, de La mujer sin cabeza. Subite a caballito, Irma, yo te llevo. En el bolsillo de atrás del pantalón tengo un monedero colorado. Sacá lo que te haga falta. Desde que te llevé el pollo en bicicleta, cada gracia que aprende tu perro la hago yo también. Ayer le enseñaron a hacerse el muerto y me tuvieron en la guardia hasta las cuatro de la mañana. ¿Vos le podrías enseñar a levantarse solo, sin que lo llamen?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "J’ai pris le nom de Jeanne, la postière de La Cérémonie. C’est moi qui ai tapé « Le chien a mangé » au bureau. Depuis, chaque fois que je tape un point, je trouve douze dollars pliés en quatre sous ma langue. Je viens d’écrire huit pages à ma mère avec des virgules partout. Verónica, tu veux bien mettre le point à la fin sur ma machine ? Attends que j’ouvre la bouche."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Ho preso il nome di Giovanna Bragana da Ossessione di Visconti. A sei anni ho infilato la destra in questo cane di pezza per raddrizzargli un orecchio. Ce l’ho ancora dentro, anche se nel frattempo me n’è cresciuta un’altra. Jeanne, prima del punto, accosta la macchina allo specchio. A Caterina de’ Medici spunta dalla manica una mano di bambina. Falle battere un tasto. Io mi volto e ti dico con che dito l’ha battuto."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Pose-moi là, Verónica, à hauteur de la fente. Je te prends deux sous. Pour le chien, j’ai essayé ce matin de faire la morte à côté de lui. Il s’est levé tout seul et il m’a léché l’intérieur d’une narine. Ah, ça y est, on me porte. Verónica, est-ce que tu as compté les marches tout bas en me montant ? J’entends une femme qui en est à six cent douze."
+    },
+    {
+      "voice": "Verónica",
+      "text": "No sé quién le enseñó a quién. Irma, te dejo sentada acá. Esa que cuenta soy yo, pero estoy en la guardia, contando los segundos entre una visita del médico y la otra. A los seiscientos trece sentí algo húmedo adentro de la nariz y me pude sentar. Le mandé un ramo de fresias a la enfermera. Jeanne, abrí grande. Ahí te puse el punto. Ahora mirá vos debajo de mi lengua."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "C’est toi qui les as, Verónica. Deux billets de cinq et deux d’un. Moi, rien. Oui, je vous lis la fin : « maman, quand tu viens au guichet me demander si tu as du courrier et que je te dis non, des fois il y en a, mais les jours où tu en as tu t’en vas tout de suite ». Giovanna, tourne-toi, j’ai poussé ma machine contre la glace. Chez moi c’est Hello Kitty Mahakali qui vient de taper un grand P à la ligne."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Col medio, Jeanne. Tornando su mi si è pizzicata la pelle fra la O e la P. Mi sono subito messa in bocca il medio della mano nuova. Non passa. Caterina, si tiri su la manica e mi porga la manina, per piacere. Voglio soffiarci sopra io."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Verónica, moi j’en suis toujours à six cent douze. J’ai fait mettre un cran à la poignée pour qu’on puisse faire durer le moment où ça craque sous la dent. Je l’ai enclenché parce que j’étais bien dans les bras de cette femme. Vous, au milieu, si je vais voir à l’hôpital maintenant, est-ce que je vais trouver Verónica couchée là-bas, en train d’attendre que je lâche la poignée ?"
+    },
+    {
+      "voice": "Verónica",
+      "text": "A mí me da curiosidad saber si al perro le salen las gracias que aprendo yo. Irma, dejá la manija trabada. Jeanne, guardame los billetes en el monedero y sentate en el piso conmigo, espalda contra espalda. Enganchame los brazos por los codos. Mis hijas se paran así sin apoyar las manos. Yo nunca probé. Usted que está ahí en el medio, ¿me puede decir contra la espalda de quién se va a apoyar el perro?"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Les billets sont dans la petite poche à fermeture éclair, Verónica. Ça va, je te tiens par les coudes. À trois on pousse. Un… Ah ben on est debout. J’ai même pas eu besoin de déplier les genoux. Vous, au milieu, à quel moment vous avez su que c’était la deuxième fois ? Est-ce qu’il restait encore le temps de dire oui au lieu de non ?"
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Grazie, Caterina. Le ho soffiato sul dito. Oh, ero io la signora del caffè. Da piccola tutte le mattine infilavo la mano nel cane e poi mi annusavo le dita per sapere se la signora aveva già fatto colazione. Voi lì in mezzo, mi sapete dire se basta che le abbia soffiato sul dito oggi o se domattina devo tornare?"
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Voilà, j’ai lâché. Le cran tient tout seul, Verónica. Le chien s’est assis dos au distributeur et ils se sont levés ensemble. Jeanne, tu saurais me dire à quelle hauteur était la fente quand on est arrivées ? Ça fait dix-sept ans que je remplis cet appareil tous les matins et j’aurais juré qu’il était debout."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Me llegaba a la oreja, Irma. Jeanne, no me sueltes todavía. Acabo de poner los pies descalzos en las baldosas de la guardia. La enfermera le está diciendo a tu perro que él sí puede pasar, que el aparato se tiene que quedar en el pasillo. Ya van tres veces que se asoma a ver si estoy despierta y vuelve a sentarse afuera con él."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "À moi la fente m’arrivait juste sous le nez, Irma. Je te lâche pas, Verónica. Pousse un peu la porte avec ton pied, je vois ma mère qui attend de l’autre côté. Oui, maman, tu as du courrier. T’as laissé la voiture où ? Parce que si t’es venue à pied, je vais te prêter le chariot du bureau."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Caterina, le richiuda il pugno, presto. Da piccola tutte le mattine portavo alla signora del caffè un biscotto da inzuppare. Credevo che se lo mangiasse. Jeanne, quando tua madre ha finito col carrello me lo presti?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,154\n[At the center of the room you see one being: the law that allows every event to happen only once, and the first event that happened a second time.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Jeanne, I’ll hear the letter without its last mark if you let me. Verónica, if Irma gets down without being asked, do you know who taught whom?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I knew it was the second time because I said yes before I’d even heard the question. Jeanne, you and Verónica got up before you finished counting. Irma, would you try letting go without counting down for her?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Giovanna, if you go back tomorrow, let it be because you want to see her, not because you owe her another biscuit. And Verónica, I thought you were teaching the dog to get up without being called. I didn’t expect him to learn to stay outside with someone who wasn’t allowed in."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Verónica",
+      "text": "I was watching the two of you get up. It hadn’t occurred to me that someone could stay on the floor and be the first to see."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irma Vep",
+      "text": "I thought the keys would qualify you. I like that neither of you seems obliged to pretend they did."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I can hear your mother turning around before she’s finished asking. I’d expected her to keep running just to make you come after her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna Bragana",
+      "text": "I was trying to work out what went on in the mirror. I hadn’t thought to check the other end of the biscuit."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Verónica",
+        "lang": "fr",
+        "line": "Mes filles, l’hôpital et moi, dos à dos, on a réussi à se lever du premier coup. Vous auriez dû voir tout ce qui avait roulé dessous. Votre père y était encore à plat ventre, une joue contre le carrelage, un bras tendu aussi loin que possible. « Éteins un peu, m’a-t-il dit, les petites brillent dans le noir. »",
+        "translation": "My daughters, the hospital and I, back to back, managed to get up on the first try. You should have seen everything that had rolled underneath. Your father was still there flat on his stomach, one cheek against the tiles, one arm stretched out as far as possible. “Turn the light off for a bit,” he said to me, “the little girls glow in the dark.”"
+      },
+      {
+        "id": "P2",
+        "voice": "Irma Vep",
+        "lang": "fr",
+        "line": "Le jour où on a enfin admis le distributeur à l’hôpital, l’infirmière lui a demandé qui prévenir. De la fente est sorti un petit papier. Il y avait écrit dessus : « Mon chien. » J’étais juste à côté, avec mes clés.",
+        "translation": "The day they finally admitted the vending machine to the hospital, the nurse asked it whom to notify. A little slip of paper came out of the slot. Written on it was: “My dog.” I was right beside it, with my keys."
+      },
+      {
+        "id": "P3",
+        "voice": "Jeanne",
+        "lang": "fr",
+        "line": "Ma mère a décacheté une lettre sur le trottoir et s’est mise à courir vers la gare. Je lui ai crié que ça faisait onze ans que ce train-là ne s’arrêtait plus chez nous. Elle a fait demi-tour. « Alors tu les lisais aussi ? »",
+        "translation": "My mother unsealed a letter on the pavement and started running towards the station. I shouted after her that it had been eleven years since that train had stopped in our town. She turned around. “So you used to read them too?”"
+      },
+      {
+        "id": "P4",
+        "voice": "Giovanna Bragana",
+        "lang": "fr",
+        "line": "J’ai mordu chaque biscuit par un bout à six ans, par l’autre à soixante-dix. Mes enfants, remettez-les dans l’ordre. Vous verrez ma dent de devant pousser d’un côté et tomber de l’autre. Onze matins de suite, j’ai sifflé à deux voix.",
+        "translation": "I bit each biscuit at one end at six years old, at the other at seventy. My children, put them back in order. You will see my front tooth grow in on one side and fall out on the other. Eleven mornings in a row, I whistled in two voices."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Irma Vep",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Verónica",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Giovanna Bragana",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "line": "Ma mère a décacheté une lettre sur le trottoir et s’est mise à courir vers la gare. Je lui ai crié que ça faisait onze ans que ce train-là ne s’arrêtait plus chez nous. Elle a fait demi-tour. « Alors tu les lisais aussi ? »",
+  "translation": "My mother unsealed a letter on the pavement and started running towards the station. I shouted after her that it had been eleven years since that train had stopped in our town. She turned around. “So you used to read them too?”",
+  "lang": "fr"
+}
