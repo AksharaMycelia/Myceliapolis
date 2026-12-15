@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T12:00:00.000Z",
+  "summonedAt": "2026-12-15T12:02:39.598Z",
+  "summonedAtLocal": "2026-12-15T19:02:39.598+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Séverine",
+    "Regina Giddens",
+    "Cleo Sims",
+    "Georgina Spica"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Séverine",
+      "text": "Soy Séverine, de Belle de jour. Mi caja paga dos cenas en cuanto pongo el segundo plato. Llevo meses guardando la segunda cena en la nevera. Hoy no voy a poner ese plato hasta que alguien se siente."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Je suis Regina Giddens, de The Little Foxes. J’ai vu le chien manger le poulet de cette boîte, mais la bande de papier sur mon couvercle est intacte. Je veux bien m’asseoir, Séverine. Ne posez pas encore le deuxième plat. Je voudrais ouvrir ma boîte avant que votre caisse ne paie."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Cleo Sims",
+      "text": "Sou Cleo Sims, de Set It Off. Regina, antes de se sentar, passe a mão pelo ar acima do encosto. Meu dente da frente ficou ali quando me levantei. É de cristal; minha mãe pagou por ele. Desta vez quero chegar à porta com ele na boca."
+    },
+    {
+      "voice": "Georgina Spica",
+      "text": "Soy Georgina Spica, de The Cook, the Thief, His Wife & Her Lover. Tengo la llave de mi restaurante en el bolsillo. Cuando alguien termina una cena que he pagado yo, oigo el último bocado aunque esté en la calle. Acabo de oírlo, Regina. Antes de abrir la caja, ¿puedes mirar si en la tira de papel está mi nombre?"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Si no quiere cenar, el segundo plato se queda en el armario. Regina, si quieres puedes abrir tu caja encima de mi plato. La mía no la he abierto desde que murió mi madre. Las cuentas de las cenas me las pasan por debajo de la puerta."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Cleo, j’ai senti quelque chose de dur bouger contre mon ongle au-dessus du dossier. Je n’ai pas refermé la main. Georgina, sur la bande il y a seulement le prix, douze dollars. Séverine, je pose la boîte sur votre assiette et je soulève le couvercle. Restez là, s’il vous plaît."
+    },
+    {
+      "voice": "Cleo Sims",
+      "text": "Na boca, Regina. Mas termine de abrir a caixa primeiro. Minha mãe pagou enquanto o dentista encaixava o dente. Toda vez que mastigo com ele, ouço as moedas caírem na mão do dentista."
+    },
+    {
+      "voice": "Georgina Spica",
+      "text": "Anoche dejé doce dólares en el restaurante para el taxi del muchacho que limpia. Llegó a casa a pie. Yo creía que no había querido tocar el dinero. Regina, antes de que tires la tira de papel, déjamela ver por el otro lado."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Regina, sigo aquí. Quiero saber qué plato ponía primero mi madre. Ya estaban los dos en la mesa cuando me llamaba. Si empezaba por el suyo, puede que lleve meses guardando mi propia cena en la nevera."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "La boîte est vide, Séverine. Le couvercle est encore chaud à l’intérieur. Georgina, je vous passe la bande sans la retourner. J’aimerais savoir si le chien aura de nouveau faim si je vous rends les douze dollars. Cleo, approchez la bouche de ma main ; je vais reprendre la dent."
+    },
+    {
+      "voice": "Cleo Sims",
+      "text": "Pode pôr, Regina. No consultório minha mãe pagou com uma mão e segurou a minha com a outra. O dentista tinha me dito para levantar a mão se doesse. Eu queria saber se ela chegou a sentir que eu estava tentando levantar a minha."
+    },
+    {
+      "voice": "Georgina Spica",
+      "text": "Por detrás está escrito Andrés. Es mi letra. Yo puse su nombre en un sobre, no en una caja. Regina, no me devuelvas los doce dólares. Quiero saber si Andrés cenó también o si se lo dio todo al perro."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Regina, cuando termines con Cleo, siéntate aunque no quieras cenar. He sacado de la nevera la cena de anoche. Me la voy a comer yo. Si te entra hambre, comemos del mismo plato."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Cleo, je tiens la dent juste devant votre bouche. De l’autre main je peux mettre le couvercle dessous, au cas où elle tombe. Georgina, j’ai vu les doigts qui tenaient le poulet. Je n’ai pas regardé plus haut. Séverine, vous pouvez commencer sans moi. Je reste."
+    },
+    {
+      "voice": "Cleo Sims",
+      "text": "Não separe os dois momentos. Regina, pode segurar a tampa embaixo. Vou deixar a minha mão à vista. Se eu levantar a mão, pare, mesmo se só faltar apertar um pouco."
+    },
+    {
+      "voice": "Georgina Spica",
+      "text": "Ayer Andrés me pidió cinco minutos más en la cocina. Le di los doce dólares y cerré sin esperar. Séverine, voy a dejar la llave en la mesa hasta que acabes. No hace falta que te des prisa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,164\n[At the center of the room you see one being: the empire that can bring any two events into the same instant, and the first creature to ask for a delay it cannot survive.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Cleo, if Regina finds the tooth, do you want her to put it in your hand or your mouth? Séverine, if someone sits down and doesn’t want dinner, will you leave the plate where it is?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Cleo, I can separate the moment your mother paid from the moment she held your hand. I won’t do it without asking you. What would you like Regina’s other hand to be doing when she puts the tooth back?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Cleo, I’ll leave the two moments together. Georgina, Andrés asked for five minutes and you gave him twelve dollars. You’ve left the key this time, and I don’t hear you telling anyone how long they can stay."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cleo Sims",
+      "text": "You got to the threshold with the tooth. I like that your daughter didn’t make you demonstrate it right then."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Regina Giddens",
+      "text": "His mouth was doing one thing and his hand was telling you another. You chose to listen to the hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georgina Spica",
+      "text": "He had already set you a place, and he still made you wait. I’m glad both things could be true."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "You thought she was asking for a share of your meal. I’d have made the same mistake."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Cleo Sims",
+        "lang": "it",
+        "line": "Arrivai alla soglia col dente in bocca. Mia figlia mi porse un pezzo di pane. Quando alzai la mano, lei addentò proprio la parte che mi aveva teso.",
+        "translation": "I reached the threshold with the tooth in my mouth. My daughter held out a piece of bread to me. When I raised my hand, she bit into the very part she had held out to me."
+      },
+      {
+        "id": "P2",
+        "voice": "Regina Giddens",
+        "lang": "it",
+        "line": "Da bambina trovavo sotto il piatto i soldi per il pranzo che mi lasciava mio padre. Anni dopo gli schiacciavo le patate e gli tenevo il cucchiaio davanti alla bocca. Un giorno mi mise una moneta nella mano libera e alzò appena la sua. Posai il cucchiaio mentre aveva ancora la bocca aperta.",
+        "translation": "As a child I would find under my plate the lunch money my father left me. Years later I would mash his potatoes and hold the spoon in front of his mouth. One day he put a coin in my free hand and raised his own just a little. I set the spoon down while his mouth was still open."
+      },
+      {
+        "id": "P3",
+        "voice": "Georgina Spica",
+        "lang": "it",
+        "line": "Quando la mia copia della chiave si è spezzata nella serratura, sono andata a bussare alla finestra della cucina. Andrés ha spostato il suo piatto per farmi vedere che ne aveva messo un altro. Mi ha fatto segno di aspettare che deglutisse.",
+        "translation": "When my copy of the key broke in the lock, I went to knock on the kitchen window. Andrés moved his plate to show me that he had set another one. He signaled to me to wait until he swallowed."
+      },
+      {
+        "id": "P4",
+        "voice": "Séverine",
+        "lang": "it",
+        "line": "Mia madre metteva in tavola tutti e due i piatti prima di chiamarmi. Anni dopo, una donna si sedette con me e non volle mangiare. Quando presi il mio piatto per portarlo via, lei ci appoggiò due dita. Pensai che avesse fame, ma non aveva ancora finito di dirmi perché era tornata a piedi.",
+        "translation": "My mother put both plates on the table before calling me. Years later, a woman sat down with me and did not want to eat. When I picked up my plate to take it away, she rested two fingers on it. I thought she was hungry, but she had not yet finished telling me why she had come back on foot."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Regina Giddens",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cleo Sims",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Georgina Spica",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "line": "Mia madre metteva in tavola tutti e due i piatti prima di chiamarmi. Anni dopo, una donna si sedette con me e non volle mangiare. Quando presi il mio piatto per portarlo via, lei ci appoggiò due dita. Pensai che avesse fame, ma non aveva ancora finito di dirmi perché era tornata a piedi.",
+  "translation": "My mother put both plates on the table before calling me. Years later, a woman sat down with me and did not want to eat. When I picked up my plate to take it away, she rested two fingers on it. I thought she was hungry, but she had not yet finished telling me why she had come back on foot.",
+  "lang": "it"
+}
