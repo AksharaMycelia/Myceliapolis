@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T00:00:00.000Z",
+  "summonedAt": "2026-12-15T00:02:44.000Z",
+  "summonedAtLocal": "2026-12-15T07:02:44.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Louise",
+    "Georges Laurent",
+    "Ugo",
+    "Séverine Serizy"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Louise",
+      "text": "Je m’appelle Louise, la nourrice de Chanson douce, de Leïla Slimani. Hier soir j’ai livré du poulet frit à un petit chien. J’ai téléphoné pour dire qu’il avait tout mangé et j’ai entendu téter à l’autre bout du fil. J’ai eu une montée de lait. Ça fait dix-neuf ans que j’ai sevré ma fille. Tenez, je vous prête mon téléphone. Qui veut bien rappeler et demander à parler à la mère ?"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je m’appelle Georges Laurent, du film Caché, de Michael Haneke. Louise, c’est mon numéro. Regardez la petite bouche qui s’est ouverte hier dans ma paume, là où le chien a pris le dernier morceau. Cette nuit, pour pouvoir dormir, j’ai dû lui donner mon pouce à téter. Rappelez, vous. Et si elle dit « maman », attendez un peu avant de répondre. J’aimerais essayer le premier."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ugo",
+      "text": "Mi chiamo Ugo, come il cuoco del film La grande abbuffata. Georges, ce l’ha già la lingua quella bocca? La mia è qui nel fazzoletto. Da quando è morto il mio cane me la tolgo la sera, altrimenti nel sonno ordino ancora due porzioni di pollo. Ti va di farle succhiare la punta invece del pollice? Louise, se senti la mia voce al telefono, chiedimi per chi è la seconda porzione. Da sveglio non lo so."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Je m’appelle Séverine Serizy, du film Belle de jour, de Luis Buñuel. Georges, gardez votre pouce dans la bouche et tournez un peu la main vers moi. Dans ma glace, chaque fois que Catherine de Médicis bâille, je vois ma chambre. Depuis hier votre pouce bouche la fenêtre. Il faut que je rentre mon canari avant la nuit. Sa cage est accrochée à votre ongle."
+    },
+    {
+      "voice": "Louise",
+      "text": "C’est entendu, Georges, je vous laisserai répondre le premier. Je compose. Allô, Ugo ? C’est pour qui, la deuxième portion ? Vous pouvez me passer la mère, s’il vous plaît ? … Séverine, vous voulez bien me dégrafer dans le dos ? J’ai éloigné le téléphone tant que j’ai pu et j’entends toujours la dame chercher ses lunettes dans le tiroir. C’est à gauche, dans mon sein. Georges, mettez l’oreille un peu plus bas."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Si Louise répond la première, je vais être tellement soulagé que je lui laisserai le petit. J’ai déjà fait ça avec mon fils. Séverine, voilà, je tourne la main. Ugo, elle a une langue, elle vient de me la glisser sous l’ongle. Là, Louise ? … Oui, mon grand, c’est maman. … Non, papa est sorti. … Non, je te jure qu’il ne peut pas nous entendre."
+    },
+    {
+      "voice": "Ugo",
+      "text": "«Per il signore che mi porta a spasso. Se per piacere glielo tagliate voi, che da solo non ci riesce più.» Louise, ha sentito anche lei? Ho dovuto accostare il fazzoletto all’orecchio per sentire l’ultima parte. Georges, come diavolo ha fatto ad accorgersene? Lo chiudevo in cucina prima di mettermi a tavola."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Voilà, Louise, c’est défait. Prêtez-moi votre combinaison une minute. Georges, c’est mon canari qui vient de faire ce bruit de pas dans l’escalier. J’ai décroché la cage et il m’a vue à la fenêtre. Quand il me voit là, il me fait toute l’arrivée de mon mari. Si vous voulez que je le couvre, dites-le vite. Au deuxième étage il s’arrête pour tousser."
+    },
+    {
+      "voice": "Louise",
+      "text": "Oui, Ugo, j’ai entendu. Vous savez, un couteau qui dérape dans une assiette, ça s’entend très bien de la cuisine. Tenez, Séverine, ma combinaison. Et vous qui nous posez la question, est-ce que vous remuez un peu les lèvres quand vous nous lisez ? Vous voulez bien relire ce que je viens de dire en gardant la bouche grande ouverte ? Je voudrais voir si le lait s’arrête."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Ne le couvrez pas, Séverine. Je voudrais voir si le petit s’arrête de parler quand il entend la toux. … Quoi, mon grand ? … Ah bon. … Il vient de me dire : « Papa, continue à faire maman mais avec ta voix normale, je comprends rien. » Et vous qui nous lisez, à quel mot exactement vous avez changé de voix ?"
+    },
+    {
+      "voice": "Ugo",
+      "text": "Quando lo lasciavo a mia sorella le scrivevo: «Cambiagli l’acqua anche se è pulita. Gli piace vedertelo fare». Louise, mi tenga aperto il fazzoletto, voglio sentire se ha altre raccomandazioni da fare sul mio conto. E lei che ci legge, le è mai capitato di sentir dare istruzioni su come si fa a occuparsi di lei? Mi dice la più piccola?"
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Je le laisse, Georges. Voilà, il a toussé. … Tiens, la deuxième toux, c’est la mienne. Je croyais qu’il faisait tous les soirs la même chose. Je sais quel jour il fait, maintenant. J’étais descendue en chemise de nuit à la rencontre de mon mari. Louise, reprenez votre combinaison, j’ai rentré la cage. Et vous qui nous lisez, chez vous, à quel bruit est-ce que quelqu’un a fini de rentrer ?"
+    },
+    {
+      "voice": "Louise",
+      "text": "Merci, ça s’est arrêté. C’est reparti quand vous m’avez dit que vous aviez essayé. Ugo, voilà, je tiens les quatre coins. … Ah, je sais pourquoi on ne vous a pas répondu. Écoutez, il le répète : « S’il vous demande ce qui vous ferait plaisir, attendez qu’il ait fini de manger pour le lui dire. Sinon il se lève tout de suite. »"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Il va falloir que j’emporte votre téléphone, Louise. Il voulait demander à sa mère à quelle heure je rentrais. Je lui ai dit tout de suite. Il voudrait qu’elle reste en ligne avec lui jusque-là. … Oui, mon grand, je suis là. Tu vas entendre un petit bruit. C’est maman qui passe dans la manche du manteau de papa."
+    },
+    {
+      "voice": "Ugo",
+      "text": "Ma allora quella sera aspettava che finissi di mangiare. Louise, gli ho strofinato il muso nella pipì. Aveva tredici anni e io gli ho strofinato il muso nella pipì. Lasci pure i quattro angoli, me la rimetto da solo. … Senti, per quella volta in corridoio io ti volevo chiedere … No, aspetta, non mi leccare la faccia, fammelo dire tutto."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Il pleurait dans l’escalier. C’est pour ça que j’ai toussé en descendant, pour qu’il ait le temps de s’essuyer les yeux. Il m’a fait asseoir à côté de lui et il a continué à pleurer. De temps en temps il me demandait si j’étais bien sûre d’avoir couvert l’oiseau. Je lui ai dit oui à chaque fois. … Georges, vous voulez bien me rendre la combinaison de Louise ? Vous avez passé le bras dedans en mettant votre manteau."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,152\n[At the center of the room you see one being: the law that requires every object to occupy a place, and the first place that refuses to be occupied.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Georges, four of you are already using the same hand for different things. Do you want Louise to wait because you want to say the word first, or because you don’t want her to hear who might answer you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Louise, I tried it with my mouth open. Georges, I only heard your ordinary voice when you said « papa est sorti ». Séverine, I know someone is all the way home when they start a sound they’d have been embarrassed to make in the stairwell."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Ugo, you asked for the smallest instruction anyone had given for looking after me. Here it is: if I stop in the middle of a word, don’t finish it for me. Wait until the next sound to find out if I was speaking."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine Serizy",
+      "text": "I can imagine the two birds in their separate houses, each waiting for the part of the sound it never learned."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ugo",
+      "text": "What gets me is that you ask them to ring while you’re eating. You want them to do the very thing he tried not to do."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "Your son left the room to give you privacy. I’d been so busy listening for which voice you’d use that it hadn’t occurred to me to leave, too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Louise",
+      "text": "You had me listening to the receiver. I didn’t expect the child to be clearer at the far end of the nail."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Séverine Serizy",
+        "lang": "it",
+        "line": "Dei due canarini nati in casa mia, uno imparò il singhiozzo di mio marito, l’altro il modo che aveva di riprendere fiato.\nLi regalai a due famiglie che non si conoscevano.\nCome facevo a sapere che voi due vi sareste sposati?",
+        "translation": "Of the two canaries born in my house, one learned my husband’s sob, the other the way he had of catching his breath.\nI gave them away to two families who didn’t know each other.\nHow was I to know that you two would marry each other?"
+      },
+      {
+        "id": "P2",
+        "voice": "Ugo",
+        "lang": "it",
+        "line": "L’ho messa troppo tardi, quella campanella a un palmo da terra.\nIl cane non ha fatto in tempo a suonarla neanche una volta.\nBambini, ogni tanto suonatela voi mentre ceno.\nAdesso ci metto un bel po’ ad arrivare alla porta.",
+        "translation": "I put it up too late, that little bell a handspan off the ground.\nThe dog didn’t have time to ring it even once.\nChildren, every now and then, ring it yourselves while I’m having supper.\nIt takes me quite a while to get to the door now."
+      },
+      {
+        "id": "P3",
+        "voice": "Georges Laurent",
+        "lang": "it",
+        "line": "Quando mio figlio mi aprì, gli stavo ancora dicendo di non aprire a nessuno.\n«È arrivato, mamma, te lo passo.»\nMi diede il telefono e andò in cucina per lasciarci soli.\n«Hai mangiato?» ci chiedemmo nello stesso momento.",
+        "translation": "When my son opened the door for me, I was still telling him not to open the door to anyone.\n“He’s here, Mum, I’ll put him on.”\nHe gave me the phone and went into the kitchen to leave us alone.\n“Have you eaten?” we asked each other at the same moment."
+      },
+      {
+        "id": "P4",
+        "voice": "Louise",
+        "lang": "it",
+        "line": "Per svezzarmi, mia figlia cominciò col saltare la telefonata delle tre di notte.\nAlle tre in punto squillò il telefono della vicina.\nLa sentii staccare il quadro e appoggiare la cornetta alla testa del chiodo.\nDalla mia parte, per sentire mia figlia, bisognava prendere la punta fra i denti.",
+        "translation": "To wean me, my daughter began by skipping the three-in-the-morning phone call.\nAt three on the dot the neighbor’s phone rang.\nI heard her take down the picture and rest the receiver against the head of the nail.\nOn my side, to hear my daughter, one had to take the point between one’s teeth."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Louise",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ugo",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Séverine Serizy",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1"
+  },
+  "line": "Dei due canarini nati in casa mia, uno imparò il singhiozzo di mio marito, l’altro il modo che aveva di riprendere fiato.\nLi regalai a due famiglie che non si conoscevano.\nCome facevo a sapere che voi due vi sareste sposati?",
+  "translation": "Of the two canaries born in my house, one learned my husband’s sob, the other the way he had of catching his breath.\nI gave them away to two families who didn’t know each other.\nHow was I to know that you two would marry each other?",
+  "lang": "it"
+}
