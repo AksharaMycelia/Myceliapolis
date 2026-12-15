@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T21:00:00.000Z",
+  "summonedAt": "2026-12-15T21:00:00.001Z",
+  "summonedAtLocal": "2026-12-16T04:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Gervaise Macquart",
+    "Adelina",
+    "Frédérique",
+    "Natàlia"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je suis Gervaise Macquart, de L’Assommoir. Quelqu’un a payé pour que ma main droite reste assez chaude pour faire cuire un œuf jusqu’à dimanche. J’en ai apporté un dans ma poche. Je voudrais savoir si je peux le faire cuire pour quelqu’un qui n’a rien commandé."
+    },
+    {
+      "voice": "Adelina",
+      "text": "Sono Adelina, da Ieri, oggi, domani. Mi sono lavata le mani tre volte e sanno ancora di fritto. La mia scatola invece non ha odore. Prima di aprirla voglio far sedere il ragazzo che me l’ha portata. Gervaise, l’uovo lo daresti a lui?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Je suis Frédérique, des Biches de Claude Chabrol. Quand je demande à quelqu’un de s’asseoir, c’est la voix de ma mère qui sort de ma bouche. J’ai encore sa clochette dans ma poche. Adelina, laisse-moi une chaise à côté de la mienne. Je voudrais voir si quelqu’un la prend sans que ma mère l’ait appelé."
+    },
+    {
+      "voice": "Natàlia",
+      "text": "Soy Natàlia, de La plaça del Diamant. Desde la primera vez que comí con esta cuchara puedo oírme tragar, pero no me oigo hablar. Frédérique, ¿tú oyes a tu madre al hablar o te lo tienen que decir los demás?"
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Oui, Adelina. Il peut aussi l’emporter s’il ne veut pas s’asseoir. La dernière fois que j’ai donné à manger à une femme qui travaillait chez moi, elle a repris le linge d’une main avant d’avoir fini sa tartine."
+    },
+    {
+      "voice": "Adelina",
+      "text": "Non gliel’ho chiesto. Gli ho detto «un momento» e ha tenuto la porta aperta col piede. Gervaise, dagli l’uovo prima che io gli chieda di sedersi. La scatola la tengo chiusa."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Je ne l’entends pas, Natàlia. C’est mon frère qui me l’a dit la première fois. Il s’était assis avec son manteau et tenait encore ses clés à la main. Je ne vais pas tirer la chaise. Je vais tenir la porte à la place du garçon."
+    },
+    {
+      "voice": "Natàlia",
+      "text": "Frédérique, cuando tengas la puerta, dime si me oyes sin mirarme la boca. En casa me contestaban hasta cuando yo sólo tragaba. Y al muchacho no le pidáis que escuche por mí."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "J’ai cassé l’œuf dans ma main. Le blanc commence à prendre le long du petit doigt. Si le garçon s’en va quand Frédérique prend la porte, je voudrais savoir si je peux le laisser partir sans lui crier qu’il y a à manger."
+    },
+    {
+      "voice": "Adelina",
+      "text": "Se va via, non chiamarlo. Mentre mi dava la scatola ha detto qualcosa. Gli ho risposto «grazie» senza aver capito. Vorrei sapere se me lo direbbe di nuovo quando non ha più niente da consegnarmi."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Je tiens la porte, Natàlia. J’ai entendu « por mí » sans regarder ta bouche. Je voudrais savoir où mon frère allait avec ses clés. Quand il m’a dit qu’il avait entendu notre mère, je lui ai demandé de répéter. Je ne lui ai pas demandé où il allait."
+    },
+    {
+      "voice": "Natàlia",
+      "text": "Gracias, Frédérique. Gervaise, si el muchacho se va, dame el huevo. Aquí tengo la cuchara. Quiero saber por qué me ha dado vergüenza decir que yo también tengo hambre."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Natàlia, tu peux le prendre maintenant. Pas besoin que le garçon s’en aille. Le blanc a collé au petit doigt ; ta cuillère peut passer dessous. Je garde la main ouverte."
+    },
+    {
+      "voice": "Adelina",
+      "text": "Dimmi soltanto se ha aspettato una risposta. Le parole lasciale a lui. Metto la scatola per terra. Se torna, non deve consegnarmela un’altra volta per potersi sedere."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Je cale la porte avec la clochette de ma mère. On peut sortir sans la toucher. Je retourne m’asseoir sans tirer l’autre chaise. Je laisserai la porte ouverte même si personne ne vient s’asseoir à côté de moi."
+    },
+    {
+      "voice": "Natàlia",
+      "text": "Me he oído tragar, pero no me he oído darte las gracias. Queda un poco de clara debajo del meñique. ¿Puedo cogerla también? La cuchara tiene el borde torcido; avísame si te raspa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,173\n[At the center of the room you see one being: the river that carries every voice ever uttered to the sea, and a mouth that has chosen to keep one of them.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Adelina, have you asked the boy whether he wants to sit, or were you planning to pull out the chair and see? Frédérique, I’m curious which way you’d do it if you could use your own voice."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Natàlia, I heard you ask for it. I won’t answer instead of Gervaise. Adelina, I could repeat what the boy said at the door. Would you rather hear it from me or give him a chance to say something different?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Adelina, yes. He waited until you’d put the box down. Natàlia, I heard the thanks too, but I won’t give it back to you in my voice."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Frédérique",
+      "text": "He showed you the marks, but not for counting. I would have made that mistake too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Natàlia",
+      "text": "I thought she wanted a quiet house. I don’t know why I never thought of her keeping the spoon close enough to hear."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gervaise Macquart",
+      "text": "I wonder whether the one knocking could tell this was the first time you’d let them wait."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Adelina",
+      "text": "Only the boy understood he didn’t have to sit. Then the baby arrived."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Adelina",
+        "lang": "fr",
+        "line": "Le garçon est revenu chercher ses gants. Je lui ai demandé s’il voulait s’asseoir ; il m’a dit qu’il pouvait se déchausser debout. Mes enfants, chaque fois que vous venez chez moi avec quelque chose dans les mains, je vous demande de le poser par terre. Un jour, l’un de vous a cru que je parlais du bébé.",
+        "translation": "The boy came back to get his gloves. I asked him if he wanted to sit down; he told me he could take off his shoes standing up. My children, every time you come to my place with something in your hands, I ask you to put it on the floor. One day, one of you thought I meant the baby."
+      },
+      {
+        "id": "P2",
+        "voice": "Gervaise Macquart",
+        "lang": "fr",
+        "line": "Le lundi matin, j’ai eu froid entre les doigts, mais pas dans la paume. Ma fille avait la joue dans ma main. Je n’ai pas bougé quand on a frappé à la porte pour le linge.",
+        "translation": "On Monday morning I felt cold between my fingers, but not in my palm. My daughter had her cheek in my hand. I didn’t move when someone knocked at the door for the laundry."
+      },
+      {
+        "id": "P3",
+        "voice": "Natàlia",
+        "lang": "ca",
+        "line": "La mare em va dir que havia llençat la meva cullera perquè picava el plat. Quan vaig treure la funda del seu coixí, la cullera va caure a terra amb la vora encara torta. Ara dormo amb la cullera sota l’orella.",
+        "translation": "Mother told me she had thrown away my spoon because I tapped the plate. When I took the case off her pillow, the spoon fell to the floor with its edge still bent. Now I sleep with the spoon under my ear."
+      },
+      {
+        "id": "P4",
+        "voice": "Frédérique",
+        "lang": "fr",
+        "line": "Mon frère m’a montré les marques que ses clés avaient laissées dans sa paume, mais il a refermé la main quand j’ai voulu les compter. Si vous retrouvez ses clés, essayez-les aussi dans des portes qui ne sont pas les nôtres.",
+        "translation": "My brother showed me the marks his keys had left in his palm, but he closed his hand again when I tried to count them. If you find his keys, try them also in doors that are not ours."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Frédérique",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Natàlia",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Gervaise Macquart",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Adelina",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "ca",
+  "line": "La mare em va dir que havia llençat la meva cullera perquè picava el plat. Quan vaig treure la funda del seu coixí, la cullera va caure a terra amb la vora encara torta. Ara dormo amb la cullera sota l’orella.",
+  "translation": "Mother told me she had thrown away my spoon because I tapped the plate. When I took the case off her pillow, the spoon fell to the floor with its edge still bent. Now I sleep with the spoon under my ear."
+}
