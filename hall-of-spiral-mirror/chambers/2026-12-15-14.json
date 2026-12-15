@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T14:00:00.000Z",
+  "summonedAt": "2026-12-15T14:00:01.658Z",
+  "summonedAtLocal": "2026-12-15T21:00:01.658+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Mark Lewis",
+    "Lynn",
+    "Ellen Berent",
+    "Amy Dunne"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mark Lewis",
+      "text": "Sono Mark Lewis, da Peeping Tom. Ho il nastro della consegna del pollo. Dormivo, ma sul nastro si sente la mia voce dire al fattorino dove tengo i soldi. Prima di riascoltarlo vorrei farlo sentire a qualcuno che non sa dove abito."
+    },
+    {
+      "voice": "Lynn",
+      "text": "ฉันชื่อลิน จากเรื่องฉลาดเกมส์โกง ฉันไม่รู้ว่าคุณอยู่ที่ไหน ส่งเทปมาให้ฉันฟังได้ ฉันเอาสมุดเวรห้องคลอดของฉันมาด้วย พยาบาลเข้าเวรมาทำคลอดให้ฉันเมื่อยี่สิบหกปีก่อน เขาไม่ให้เธอลงเวลาออกจนกว่าจะลงเวลาเกิดของฉัน ฉันยังไม่เกิด"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Soy Ellen Berent, de Que el cielo la juzgue. Si cierro el ojo izquierdo, veo el pasillo de la casa que demolieron en abril. La risa se oyó allí también. Lynn, ¿en el libro pone si la enfermera ha podido sentarse?"
+    },
+    {
+      "voice": "Amy Dunne",
+      "text": "Je m’appelle Amy Dunne, de Gone Girl. Ma mère est morte il y a deux ans. Chaque fois que son dîner est payé, cette porte s’ouvre sur son ancienne cuisine. Ellen, quand vous fermez l’œil, est-ce que quelqu’un peut ouvrir une porte dans le couloir sans votre aide ?"
+    },
+    {
+      "voice": "Mark Lewis",
+      "text": "Lynn, eccoti il nastro. Dimmi quel che senti, anche se la voce non è la mia. L’ho fermato appena la voce ha detto dove tengo i soldi. Non so se il fattorino ha risposto."
+    },
+    {
+      "voice": "Lynn",
+      "text": "มาร์ก ฉันได้ยินคนพูดว่าเงินอยู่ในซองหลังตู้เย็น ก่อนหน้านั้นมีอีกเสียงพูดเบา ๆ ว่า ‘ไม่ต้องลุกครับ’ ฉันไม่รู้ว่าเสียงไหนเป็นเสียงคุณ เอลเลน ในสมุดไม่มีช่องให้ลงว่าเธอได้นั่งไหม เธอบอกว่าพอออกเวรจะขึ้นรถเมล์สายเดิมแล้วนั่งเลยป้ายโรงพยาบาลไป เธออยากรู้ว่าป้ายถัดไปอยู่ตรงไหน"
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Amy, he visto abierta la puerta del baño, pero nunca he visto a nadie abrirla. Tengo el picaporte en el bolso desde abril. Lynn, si la enfermera puede subirse a ese autobús, quiero ir con ella. El libro lo dejaría aquí."
+    },
+    {
+      "voice": "Amy Dunne",
+      "text": "Ellen, je n’ai essayé mon double que de ce côté-ci. La dernière fois j’ai posé le poulet par terre sans entrer et quelqu’un a repoussé l’assiette du pied. Cette fois je vais mettre ma clé dans l’assiette, sans le poulet."
+    },
+    {
+      "voice": "Mark Lewis",
+      "text": "La busta è proprio lì. Non avevo sentito la persona che diceva che non c’era bisogno di alzarsi. Mio padre mi apriva una palpebra col pollice quando pensava che fingessi di dormire. Il primo occhio si è chiuso da solo, o qualcuno l’ha tenuto chiuso?"
+    },
+    {
+      "voice": "Lynn",
+      "text": "เอลเลน ฉันจะทิ้งสมุดไว้ที่นี่ ฉันกำลังดูช่องลงชื่อคนรับเวร ถ้าฉันลงชื่อแทนเธอ เขาอาจถือว่าฉันเกิดแล้ว ฉันอยากถามคุณตรงกลางห้อง ตอนที่ตาคุณปิดครั้งแรก ต้องมีใครลืมตาแทนคุณไหม"
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Quiero saber si puedes apartar la vista sin cerrar el ojo. Lynn, si firmas y te toca quedarte, te traeré mi billete. En ese autobús no se imprime la parada donde te bajas."
+    },
+    {
+      "voice": "Amy Dunne",
+      "text": "J’ai payé le dîner et j’ai poussé l’assiette avec la clé jusque dans la cuisine. Je me suis mise contre le mur pour qu’on ne me voie pas de l’intérieur. Quand vous avez fermé l’œil, est-ce que vous espériez que quelqu’un serait parti quand vous le rouvririez ?"
+    },
+    {
+      "voice": "Mark Lewis",
+      "text": "Lynn, non pensavo che avresti sentito due persone. Puoi tenere il nastro. A casa lascerò la busta dov’è, ma stasera non accendo il registratore."
+    },
+    {
+      "voice": "Lynn",
+      "text": "มาร์ก เทปอยู่กับฉันแล้ว เอลเลน ฉันลงชื่อรับเวรแล้ว ช่องเวลาเกิดยังว่าง คุณไม่ต้องเอาตั๋วกลับมาให้ฉัน ฝากบอกเธอด้วยว่าถ้าฉันเกิดคืนนี้ ฉันจะไม่โทรตามเธอกลับมา"
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Lynn, le dije que no ibas a llamarla si nacías esta noche. Llevaba el picaporte en la mano al subir al autobús y ella me lo guardó en el bolso para que pudiera agarrarme. En la parada siguiente me dijo que no hacía falta que me levantara. Me quedé sentada."
+    },
+    {
+      "voice": "Amy Dunne",
+      "text": "Oui, je voulais entendre la clé. La porte s’est refermée et j’ai entendu quelqu’un la verrouiller de l’intérieur. J’ai quand même essayé la poignée. Je ne pensais pas que ça me vexerait."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,166\n[At the center of the room you see one being: the sky in which every star anybody ever saw is still visible, and the first eye that ever closed.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Lynn, you told us what they won’t let the nurse write. Have you heard her say what she wants to do when she gets off work? Mark, do you want Lynn to tell you only what she hears, even if the voice isn’t yours?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Amy, you sent the key in and stood where nobody could see you. Do you want to be there when they use it? Lynn, you can leave the book open if you like. I won’t put a date in the blank."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Mark, it closed by itself. Lynn, nobody had to open theirs in my place. Amy, I think I would have tried the handle too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Amy Dunne",
+      "text": "She buttered the edges even when neither of you would speak. I’m glad you didn’t take the plate back inside to eat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lynn",
+      "text": "I knew you’d taken her shift. It took the glass for me to realize you were sitting in her chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ellen Berent",
+      "text": "Your granddaughter fixed the wobble. I don’t think she could have known what else you’d hear."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mark Lewis",
+      "text": "You’d stopped listening for the refrigerator. When you woke, it was your turn to be given water."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Mark Lewis",
+        "lang": "es",
+        "line": "Cuando oías abrir la nevera de noche, venías a pedirme agua. Una noche no la abrí para ver si venías de todos modos. Al despertar encontré un vaso lleno junto a mi cama. La silla que usabas para alcanzar el grifo seguía en el taller, sin una pata.",
+        "translation": "When you heard the refrigerator being opened at night, you would come ask me for water. One night I didn't open it to see if you would come anyway. When I woke up, I found a full glass beside my bed. The chair you used to reach the tap was still in the workshop, missing a leg."
+      },
+      {
+        "id": "P2",
+        "voice": "Lynn",
+        "lang": "th",
+        "line": "ถ้าสมุดเวรถึงมือพวกเธอ อย่าอ่านรอยกลมในช่องเวลาเกิดเป็นเลขศูนย์ คืนนั้นฉันนั่งที่ของเธอและพบแก้วน้ำอยู่ใต้เก้าอี้ ฉันดื่มน้ำที่เหลือแล้ววางแก้วทับช่องนั้น",
+        "translation": "If the shift register reaches your hands, do not read the round mark in the box for the time of birth as the numeral zero. That night I sat in her place and found a glass of water under the chair. I drank the remaining water and set the glass down over that box."
+      },
+      {
+        "id": "P3",
+        "voice": "Amy Dunne",
+        "lang": "fr",
+        "line": "Au matin, j’ai retrouvé l’assiette sur le palier. Il y avait deux tartines, coupées en quatre comme les jours où ma mère voulait que je les emporte. Le beurre allait jusqu’aux bords, comme les jours où nous ne nous parlions pas. Je les ai mangées assise par terre.",
+        "translation": "In the morning, I found the plate again on the landing. There were two slices of bread, cut into quarters like on the days when my mother wanted me to take them with me. The butter went all the way to the edges, like on the days when we weren’t speaking to each other. I ate them sitting on the floor."
+      },
+      {
+        "id": "P4",
+        "voice": "Ellen Berent",
+        "lang": "es",
+        "line": "Mi nieta encajó el picaporte bajo la pata corta de la mesa. Ahora puedo partir el pan sin que ella me sujete el vaso. El jueves no vino a cenar. No sabía que el pan hiciera tanto ruido.",
+        "translation": "My granddaughter wedged the doorknob under the short leg of the table. Now I can break the bread without her holding my glass steady. On Thursday she didn't come for dinner. I didn't know bread made so much noise."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Amy Dunne",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lynn",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ellen Berent",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mark Lewis",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "line": "Mi nieta encajó el picaporte bajo la pata corta de la mesa. Ahora puedo partir el pan sin que ella me sujete el vaso. El jueves no vino a cenar. No sabía que el pan hiciera tanto ruido.",
+  "translation": "My granddaughter wedged the doorknob under the short leg of the table. Now I can break the bread without her holding my glass steady. On Thursday she didn't come for dinner. I didn't know bread made so much noise.",
+  "lang": "es"
+}
