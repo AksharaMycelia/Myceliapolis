@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T09:00:00.000Z",
+  "summonedAt": "2026-12-15T09:00:06.601Z",
+  "summonedAtLocal": "2026-12-15T16:00:06.601+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Séverine",
+    "Ed Crane",
+    "Gino Costa",
+    "Jeanne"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Séverine",
+      "text": "Je m'appelle Séverine, de Belle de jour. Cette caisse était à mon père. Il est mort, mais chaque fois que mon chien finit sa gamelle, la caisse me rend le prix du repas. Ce soir, je voudrais payer une fois sans que l'argent me revienne."
+    },
+    {
+      "voice": "Ed Crane",
+      "text": "Je m'appelle Ed Crane, de The Man Who Wasn't There. Depuis la livraison, je sens encore la chaleur dans ma paume gauche, mais pas le poids. J'ai repris le couvercle de ma gamelle. La gamelle, je veux la laisser au chien. Séverine, votre caisse vous rend l'argent même si vous n'êtes pas là quand il finit ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Mi chiamo Gino Costa, da Ossessione. Da ieri un cane tiene in bocca il molare che mi è caduto. Ogni volta che apre la bocca per lasciarlo andare, me lo sento sulla lingua. Ho portato la mia tazzina da caffè. Vorrei che lo sputasse lì dentro e che ci restasse."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je m'appelle Jeanne, de La Cérémonie. Le mur de ma cuisine s'ouvre quand je pose ce carreau face blanche contre la table. Gino, si vous manquez de place, votre tasse peut rester dessus. Je veux rentrer chez moi par le mur ce soir et laisser le carreau ici."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Oui. Mardi, j'étais à la gare. C'est ma sœur qui a nourri le chien, et la caisse m'a rendu ce que ma sœur avait payé. Ed, si je vous paie le prochain repas avant de le lui servir, garderez-vous les pièces ?"
+    },
+    {
+      "voice": "Ed Crane",
+      "text": "Oui. Posez les pièces sur mon couvercle. Dans ma main gauche, je ne sentirais même pas si vous m'en aviez donné une. Quand la caisse s'ouvrira, ne prenez rien tout de suite. Je veux voir si elle vous donne d'autres pièces ou si elle vient reprendre celles-ci."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "No. Lo sento sulla lingua anche quando riesco a vederlo fra i denti del cane. Jeanne, metto la tazzina sulla tua piastrella e mi giro. Se senti il molare cadere, non dirmelo subito. Voglio vedere se smetto di sentirlo senza bisogno di guardare."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je pose le carreau face blanche en bas. Gino, je ne vous dirai rien tout de suite. Je veux voir ma mère finir son repas. Quand elle entend ma clé, elle retire son assiette de la table et commence à me servir."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Ed, je pose les deux pièces sur votre couvercle. J'en ai rayé une avec la clé de la caisse. Le chien commence à manger. Est-ce que vous avez déjà rendu quelque chose à un mort sans que personne d'autre s'en aperçoive ?"
+    },
+    {
+      "voice": "Ed Crane",
+      "text": "Oui. J'ai remis dans la poche de mon père la pièce que je lui avais volée. C'était le matin de son enterrement. Ce que je voudrais savoir, c'est à quel moment votre pièce rayée est devenue à moi. Quand elle a touché le couvercle, ou quand le chien a commencé à manger ?"
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Da quando il cane ha cominciato a mangiare non sento più il dente sulla lingua. Ho cercato il buco con la punta. È ancora lì. Non mi giro. Vorrei sapere se anche il cane cercherà il molare con la lingua dopo averlo lasciato andare."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je laisse la tasse où vous l'avez mise, Gino. Je voudrais savoir si ma mère peut refermer le mur depuis la cuisine. De ce côté-ci, il me suffit de retourner le carreau."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Quand vous avez dit oui, avant même que je sorte les pièces. Le chien a fini et j'ai vu une pièce rayée au fond de la caisse. J'ai refermé sans la prendre. Ed, si la vôtre est encore là, gardez-la même si je vous la redemande."
+    },
+    {
+      "voice": "Ed Crane",
+      "text": "Les deux pièces sont toujours là, y compris la rayée. Je les garde, même si vous me les redemandez. Demain, j'apporterai à manger au chien sans apporter de gamelle. Il en a une maintenant."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Mi sono girato. Il molare è nella tazzina, con un pezzetto di pollo tra le radici. Il cane si lecca una zampa. Stavo per pulire il dente con l’unghia. Lascio la tazzina dov’è."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Gino, je vous laisse le carreau sous la tasse. Je passe. Maman, tu peux fermer. Elle ramène le bord du mur de la main gauche. Elle tient toujours sa fourchette de la droite."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,161\n[In the middle of the room you see the intelligence that can return every lost thing to its owner, and the first lost thing that refuses to go back. They are one being.]\nThink deeply in metaphor, but speak plainly and directly. Speaking in metaphor or poetry is banned. Speak in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Gino, if the tooth lands on your tongue instead of in the cup, will you still count that as getting it back? Jeanne, what do you want to be able to do after you’ve left the tile here?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Jeanne, if your mother can close the wall, do you want her to know she can do it while you’re looking at her? Ed, if Séverine never answers your question, are you still willing to keep the coins?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I can see the scratched coin in two places. I’m leaving both of them where they are. Jeanne, I was watching for your mother to put her fork down. She didn’t."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gino Costa",
+      "text": "I’d have been listening for the boy too. I don’t think I’d have heard him."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "She got sauce on her hand rather than let you take the plate. I’d watch for what she does the next time you reach for it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "You both unpicked it. I hadn’t realized she might take the stitches out with you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ed Crane",
+      "text": "Your daughter didn’t ask you to identify the coin. I would have asked the wrong question."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Gino Costa",
+        "lang": "pt",
+        "line": "Meu neto perdeu um dente no meio do jantar. Deixou o dente na minha xícara e levou o prato para debaixo da mesa. Lá em cima, disse ele, todo mundo parava de mastigar para ouvir se ele ainda conseguia. O cachorro não parou.",
+        "translation": "My grandson lost a tooth in the middle of dinner. He left the tooth in my cup and took his plate under the table. Up there, he said, everyone stopped chewing to hear whether he still could. The dog did not stop."
+      },
+      {
+        "id": "P2",
+        "voice": "Jeanne",
+        "lang": "pt",
+        "line": "Quando minha mãe terminou de comer, estendi a mão para pegar o prato. Ela cobriu o prato com a palma da mão, bem em cima do molho frio. Esperou até que eu me sentasse para ir lavá-lo.",
+        "translation": "When my mother finished eating, I reached out to take the plate. She covered the plate with the palm of her hand, right on top of the cold sauce. She waited until I sat down before going to wash it."
+      },
+      {
+        "id": "P3",
+        "voice": "Séverine",
+        "lang": "pt",
+        "line": "A minha avó coseu uma moeda na bainha do vestido que me fez para dançar. Quando lhe pedi que a tirasse, ela perguntou se eu já ia vender o vestido. Descosemos a bainha e pus a moeda entre a palma da mão dela e a minha. Foi a primeira vez que consegui levar a minha avó para o meio da sala.",
+        "translation": "My grandmother sewed a coin into the hem of the dress she made me to dance in. When I asked her to take it out, she asked if I was going to sell the dress already. We unpicked the hem and I put the coin between her palm and mine. It was the first time I managed to get my grandmother to the middle of the room."
+      },
+      {
+        "id": "P4",
+        "voice": "Ed Crane",
+        "lang": "pt",
+        "line": "Dei duas moedas à minha filha. Ela aqueceu uma no bolso, pôs as duas na minha mão esquerda e depois tirou uma. Não me perguntou qual tinha tirado. Perguntou de qual eu sentia falta.",
+        "translation": "I gave my daughter two coins. She warmed one in her pocket, put both in my left hand, and then took one away. She didn’t ask me which one she had taken. She asked which one I missed."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ed Crane",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gino Costa",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "line": "Meu neto perdeu um dente no meio do jantar. Deixou o dente na minha xícara e levou o prato para debaixo da mesa. Lá em cima, disse ele, todo mundo parava de mastigar para ouvir se ele ainda conseguia. O cachorro não parou.",
+  "translation": "My grandson lost a tooth in the middle of dinner. He left the tooth in my cup and took his plate under the table. Up there, he said, everyone stopped chewing to hear whether he still could. The dog did not stop.",
+  "lang": "pt"
+}
