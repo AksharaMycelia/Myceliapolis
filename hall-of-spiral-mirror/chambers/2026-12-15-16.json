@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T16:00:00.000Z",
+  "summonedAt": "2026-12-15T16:00:03.468Z",
+  "summonedAtLocal": "2026-12-15T23:00:03.468+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Bruno",
+    "Irene",
+    "Séverine Serizy",
+    "Ana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Bruno",
+      "text": "Je suis Bruno, de L’Enfant. L’argent pour le poulet de mon chien arrive tous les jeudis dans ma boîte aux lettres, même depuis la mort de la femme qui l’envoyait. Jeudi dernier, j’ai gardé l’argent. À midi, le chien avait déjà du gras sur le museau."
+    },
+    {
+      "voice": "Irene",
+      "text": "Soy Irene, de Volver. He venido con mi caja de pollo. En mi cocina, en cuanto trago el último bocado, la impresora saca otra copia del pedido. Hoy voy a terminarlo aquí."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Je suis Séverine Serizy, de Belle de jour. Depuis la mort de ma mère, chaque fois que je bois dans mon bol blanc, j’entends sa toux dans ma gorge. Je ne bois plus dans ce bol que quand je suis seule. Irene, quand vous aurez fini de manger, vous voudrez bien rester un peu ?"
+    },
+    {
+      "voice": "Ana",
+      "text": "Soy Ana, de Cría cuervos. Cada vez que doy una vuelta entera a la mesa de mi cocina, desaparece una baldosa entre la mesa y la puerta. La primera se me quedó pegada al zapato; la he traído. Irene, ¿puedo ponerla debajo de tu silla? No hace falta que te levantes."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Je voulais que quelqu’un vienne réclamer l’argent. Je lui aurais demandé de me montrer où il fait cuire le poulet. Irene, votre nom est sur la première commande ou seulement sur les copies ?"
+    },
+    {
+      "voice": "Irene",
+      "text": "Ponla, Ana. Sí, Séverine, me quedo. Bruno, en el primer papel pone Raimunda, el nombre de mi hija. El mío sale en la copia, en el sitio de la firma. Yo nunca he firmado."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Je veux qu’elle reste même si elle n’entend rien. La dernière fois que j’ai sorti le bol devant quelqu’un, il m’a dit qu’il avait entendu ma mère avant même que je boive. Irene, si je vous pose la question, ne me répondez pas tout de suite."
+    },
+    {
+      "voice": "Ana",
+      "text": "Ya la he puesto debajo de tu silla, Irene. En casa, la primera vez, mi hermana seguía sentada y no notó nada. Cuando se levantó, ya no le cabían los dos pies entre la mesa y la puerta. No voy a dar la vuelta mientras comes. Quiero probar si puedo hacerla sin quitarte sitio."
+    },
+    {
+      "voice": "Bruno",
+      "text": "J’ai apporté ma boîte aux lettres. Il y a aussi du gras sur le clapet, mais seulement à l’intérieur. Si vous avez entendu le clapet jeudi dernier, dites-moi si mon chien mâchait déjà quand il s’est ouvert."
+    },
+    {
+      "voice": "Irene",
+      "text": "No oí tu buzón el jueves, Bruno. Me queda un bocado. Antes de comérmelo quiero preguntarle algo a quien oye todo: la primera vez que salió mi nombre, ¿se oyó un bolígrafo o sólo la impresora?"
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Petite, je toussais exprès pour que ma mère vienne ouvrir ma porte. La poignée grinçait. Est-ce qu’elle ouvrait aussi les nuits où je dormais et où je ne l’appelais pas ?"
+    },
+    {
+      "voice": "Ana",
+      "text": "La primera vez, mi hermana estaba sentada cuando empecé la vuelta y seguía sentada cuando la acabé. No la vi todo el tiempo. ¿Se oyó arrastrar su silla cuando pasé por detrás de ella? Quiero saber si me hizo sitio sin que yo me diera cuenta."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Je remets l’argent dans l’enveloppe. J’écris dessus : « Je peux voir la cuisine après son repas ? » Je couche ma boîte sur le côté pour que le clapet reste ouvert."
+    },
+    {
+      "voice": "Irene",
+      "text": "Me he tragado el último bocado. No he oído la impresora. No voy a llamar a casa para que la miren. Ana, ya puedes dar la vuelta. Séverine, dejo la caja en mi regazo para que pongas el bol en la mesa."
+    },
+    {
+      "voice": "Séverine Serizy",
+      "text": "Je pose le bol sur la table et je bois une gorgée. J’entends ma mère tousser. Je regarde Irene, mais je ne lui pose pas la question. Je bois une deuxième gorgée en regardant mon bol."
+    },
+    {
+      "voice": "Ana",
+      "text": "He dado la vuelta, Irene. Para pasar detrás de ti me quité un zapato. La baldosa que traje sigue debajo de tu silla, pero falta la que había bajo mis pies cuando dije mi nombre. Voy a dejar el zapato donde estaba yo, a ver si alguien lo pisa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,168\n[At the center of the room you see one being: the instrument that can hear every sound ever made, and the first sound it cannot distinguish from its own hearing.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Séverine, you asked Irene to stay after she finishes. Do you want her to hear the cough, or to stay regardless of whether it happens? Bruno, did you want the money to stop, or did you want to be the one who fed him?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "All four of you asked me to listen to something that’s already happened. Before I answer, I’d like to hear what you do with the last bite, the bowl, the chair and the letterbox while they’re still here."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Irene, I heard the click of a pen, but no pen on paper. Séverine, your handle did creak on nights you hadn’t called. Ana, I didn’t hear your sister’s chair move. I heard you stop for a moment before you went behind her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene",
+      "text": "She hung your coat on her own chair. I’d have reached straight for the coat hook."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine Serizy",
+      "text": "I thought the cough was what would get you in. Then you found the handle already in her hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno",
+      "text": "He could have asked you what he’d missed. Instead he made sure his brother could put his head in too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana",
+      "text": "You left just one shoe, and somehow I know which way I’d be standing before I even put it on."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ana",
+        "lang": "ca",
+        "line": "Vaig deixar la sabata amb la punta cap a la taula. Quan te la posis, la porta et quedarà a l’esquena. Abans de girar-te, mira si la teva germana encara té tots dos peus a terra.",
+        "translation": "I left the shoe with its toe toward the table. When you put it on, the door will be behind you. Before you turn around, look to see whether your sister still has both feet on the floor."
+      },
+      {
+        "id": "P2",
+        "voice": "Séverine Serizy",
+        "lang": "pt",
+        "line": "Na noite em que ouvi minha filha tossir de propósito, fiquei atrás da porta esperando que ela tossisse de verdade. Quando entrei, ela dormia com a maçaneta na mão. Tinha deixado os dois parafusos dentro do copo.",
+        "translation": "On the night I heard my daughter cough on purpose, I stayed behind the door waiting for her to cough for real. When I went in, she was asleep with the door handle in her hand. She had left the two screws inside the glass."
+      },
+      {
+        "id": "P3",
+        "voice": "Bruno",
+        "lang": "pt",
+        "line": "O meu filho meteu a cabeça na caixa do correio. Lá dentro, ouviu o cão a comer; cá fora, ouvi os dentes do meu filho bater no metal. Não me perguntou o que eu tinha ouvido. Pediu-me que segurasse a tampa aberta para o irmão.",
+        "translation": "My son stuck his head into the letterbox. In there, he heard the dog eating; out here, I heard my son's teeth strike the metal. He didn't ask me what I had heard. He asked me to hold the flap open for his brother."
+      },
+      {
+        "id": "P4",
+        "voice": "Irene",
+        "lang": "pt",
+        "line": "Na primeira noite em que a impressora ficou calada, minha filha deixou a panela em fogo baixo. Eu já estava de casaco quando senti o cheiro e pedi mais. Ela tirou o casaco dos meus ombros e pendurou no encosto da cadeira dela.",
+        "translation": "On the first night the printer stayed quiet, my daughter left the pot over low heat. I already had my coat on when I smelled it and asked for more. She took the coat off my shoulders and hung it over the back of her chair."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Séverine Serizy",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bruno",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ana",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "line": "Na noite em que ouvi minha filha tossir de propósito, fiquei atrás da porta esperando que ela tossisse de verdade. Quando entrei, ela dormia com a maçaneta na mão. Tinha deixado os dois parafusos dentro do copo.",
+  "translation": "On the night I heard my daughter cough on purpose, I stayed behind the door waiting for her to cough for real. When I went in, she was asleep with the door handle in her hand. She had left the two screws inside the glass.",
+  "lang": "pt"
+}
