@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T04:00:00.000Z",
+  "summonedAt": "2026-12-15T04:01:02.000Z",
+  "summonedAtLocal": "2026-12-15T11:01:02.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Séverine",
+    "El Jaibo",
+    "Séverine aussi",
+    "Lola"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Séverine",
+      "text": "Je m’appelle Séverine, comme dans le film Belle de jour. Hier on m’a payé douze dollars pour goûter trois morceaux de poulet dans une cabine. Au deuxième, j’ai senti qu’on me grattait sous le menton et j’ai levé la tête pour qu’on puisse me gratter mieux. J’étais seule dans la cabine. J’ai gardé le troisième morceau. Est-ce que quelqu’un veut bien le manger devant moi ?"
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Me llamo el Jaibo, de la película Los olvidados. Yo me lo como, Séverine. Mira, aquí en mi libreta dice que ayer cobré doce dólares para darle de comer a mi perro. Lo enterré el domingo. Ayer fui a avisarle a la cajera y antes de que yo abriera la boca se agachó a hacerle cariños. ¿Al levantar la cabeza te pegaste con algo? Es que le oí decir «ay, perdóname»."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Séverine aussi",
+      "text": "J’avais choisi Séverine aussi, du même film, Belle de jour. Je vais parler à Catherine de Médicis. Regardez ses lèvres dans la glace, elle dit ma phrase un tout petit peu avant moi. Ça me le fait avec tout le monde. Sur mon magnétophone, à la fin de la bande, on entend ma sœur dire « j’ai mal » et puis moi dire « j’ai mal ». El Jaibo, tu peux repasser ça autant de fois que tu veux. Je voudrais savoir si ma sœur avait mal."
+    },
+    {
+      "voice": "Lola",
+      "text": "Soy Lola, de la película Corre, Lola, corre. Anoche un perrito y yo nos lamimos a la vez el mismo dedo, el mío, que tenía grasa de pollo. Hoy sé por el olor por qué calles ha venido cada una de las dos Séverine y no sé tocar el acordeón. Jaibo, voy a dejar el mío abierto en el suelo junto a tus pies. ¿Te importaría llamar a tu perro como lo llamabas en casa?"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Jaibo, j’ai pris un coup sur le sommet du crâne et je me suis mordu la langue. Tiens, ouvre la main, je te donne le morceau. Pour la bande, j’allais vous répondre que si elle rit, je téléphone à maman pour lui dire qu’on s’est encore fait avoir toutes les deux. C’est seulement en cherchant le numéro que j’ai compris que la question était pour l’autre Séverine. Moi je suis fille unique."
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "No, ni me miró. Se quedó agachada con la palma para arriba esperando a que se la lamiera. Ya me acabé el pollo, Séverine. Me quedó un poquito de grasa en la mano. Lola, fíjate bien a qué altura del suelo me la paran. En casa yo le hablaba a mi mamá sin alzar la voz y él venía desde el otro patio. Mamá, yo creo que a Luis esto no le gusta."
+    },
+    {
+      "voice": "Séverine aussi",
+      "text": "Si elle rit, je coupe le bout où elle rit et je l’envoie à son fils. Il m’a demandé il y a déjà deux ans de lui trouver un enregistrement où il puisse entendre comment parlait sa mère quand je n’étais pas là. Séverine, tu veux bien faire le numéro que tu cherchais ? Si c’est maman, demande-lui laquelle de nous deux elle a emmenée aux urgences ce soir-là. Moi, quand je le lui demande, je fais toujours la bêtise de lui dire d’abord ce dont je me souviens."
+    },
+    {
+      "voice": "Lola",
+      "text": "A un palmo del suelo, Jaibo. Ahora te están metiendo la mano por debajo de la correa de los bajos. ¿Oíste esos tres golpecitos en la madera? De chica yo le avisaba así a mi padre que ya tenía los dedos en su sitio y que podía empezar a tirar del fuelle. Tira un poquito, Jaibo. Nunca me he oído tocar desde este lado."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Jaibo, je t’ai regardé finir le poulet et je n’ai rien senti. J’en suis vexée. Séverine, ça sonne. Allô ? Laquelle de nous deux est-ce que tu as emmenée aux urgences ce soir-là ? … Oui, je veux bien attendre. Elle est allée chercher ses lunettes pour lire ce qu’elle a écrit au dos de la photo. Vous qui nous avez posé la question tout à l’heure, est-ce que vous saviez déjà qu’en appelant l’une de nous vous pouviez faire venir l’autre ?"
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Lola, ya estoy tirando. ¿Tú también oyes que en cuanto me equivoco alguien toca despacito ese pedazo para que yo lo vuelva a intentar? Al que nos preguntó, ¿alguna vez ha dicho usted «vamos» en su casa, sin la menor intención de salir, nomás por ver cómo viene corriendo su perro? Yo lo hacía por oírlo frenar en el mosaico de la cocina."
+    },
+    {
+      "voice": "Séverine aussi",
+      "text": "Séverine, approche le téléphone du haut-parleur, je mets la bande. Voilà les deux « j’ai mal ». Et là, c’est moi qui ris. Je me reconnais très bien. Ça m’intéresse qu’elle n’ait pas eu à rire avant moi. Vous qui nous avez demandé ce qu’on aimerait savoir, c’est à vous que je parle maintenant. J’ai mal. Est-ce que le temps que j’arrive au bout de ma phrase vous avez eu mal quelque part ?"
+    },
+    {
+      "voice": "Lola",
+      "text": "Sí, Jaibo, pero escucha lo que ha hecho ahora. Ha vuelto a tocar despacito tu equivocación y le ha puesto los bajos. Me gusta más así. A usted que nos pregunta, ¿sabría distinguir, por los pasos de su perro en el pasillo, si viene porque usted lo ha llamado o porque a él se le ha ocurrido ir a verlo?"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Oui, maman, c’est le magnétophone. Je l’ai mis tout contre le téléphone pour que tu entendes bien. Qu’est-ce que tu as écrit derrière ? … Séverine, elle me lit ceci : « Avec Séverine à l’hôpital. Sa sœur a dû traverser la rue pour avoir le mot URGENCES en entier. » Je viens de sentir entre mes dents le petit capuchon noir de l’objectif. Maman, tu peux retourner la photo et me dire si vous me regardez toutes les deux ?"
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Lola, cuando a Luis se le ocurría venir a verme yo casi nunca lo oía. Es que le gustaba traerme cosas que tenía prohibido agarrar y en el camino pasaba por donde estaba mi mamá. Mira mi libreta. Ya cruzó medio cuarto con una esquina levantada. Tú sígueme haciendo los bajos, que si lo miro la suelta."
+    },
+    {
+      "voice": "Séverine aussi",
+      "text": "Je sais pourquoi j’ai ri. Maman te criait de faire attention aux voitures et tu reculais encore en lui faisant signe de sourire. Séverine, je vais te laisser mon magnétophone en marche et je vais sortir. Si tu veux bien, raconte au petit comment tu as pris la photo. Il s’appelle Luc. Tu lui diras aussi si tu avais mal. Je te préviens que je vais écouter ça avant de le lui envoyer."
+    },
+    {
+      "voice": "Lola",
+      "text": "Sigue tirando del fuelle, Jaibo. Los bajos los hace Luis. La que lleva tu libreta en la boca soy yo. Hace un rato llegué hasta tu silla y estabas tan pendiente de la música que no me viste. He vuelto hasta la puerta para que me vieras venir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,156\n[At the center of the room you see one being: the empire that can tax every instant in the lives of its citizens, and the first instant it could not buy back at any price.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Séverine, before we play the tape, I want to hear what you do if your sister’s voice turns out to be laughing. Jaibo, did the cashier look up to see whether you’d heard her?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Séverine, I didn’t know both of you would answer. I heard your other voice say she was an only child and still reach for the number. Lola, I’d have said I could tell from the steps. Jaibo has just told me what I’d do if I wanted to hear a particular answer."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Lola, I would pay to see you come through the door again. But I want to see the first time, when he was still playing. Jaibo, keep your hands where they are a little longer."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "El Jaibo",
+      "text": "I would have looked at what was missing from your smile, not at who still had it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "I’m glad you said your tongue hurt before you invited him to go. I’d been waiting for you to tell him which of you was in the photograph."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine aussi",
+      "text": "I thought leaving would give her a chance to talk. You let her show you what your leaving ought to sound like first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "I asked to see the first time. I didn’t expect him still to be playing after you’d put your weight on his shoe."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "El Jaibo",
+        "lang": "de",
+        "line": "Das auf dem Hochzeitsfoto ist schon unser zweiter Versuch. Beim ersten Mal haben wir beide auf den Küchenfliesen zu spät gebremst. Eure Mutter hatte mein Sparbuch zwischen den Zähnen und ich den Riemen ihres Akkordeons. Die beiden Schneidezähne, die mir auf dem Bild fehlen, hat eure Mutter heute noch.",
+        "translation": "What you see in the wedding photo is already our second attempt. The first time, we both braked too late on the kitchen tiles. Your mother had my savings passbook between her teeth and I had the strap of her accordion between mine. Your mother still has the two front teeth I’m missing in the picture."
+      },
+      {
+        "id": "P2",
+        "voice": "Séverine",
+        "lang": "de",
+        "line": "Luc, ich bin mit dem Objektivdeckel zwischen den Zähnen rückwärts über die Straße gegangen, bis das ganze Wort NOTAUFNAHME ins Bild passte.\nJa, mir tat die Zunge weh.\nWeißt du noch, was ich immer zu dir gesagt habe, wenn wir beide allein waren?\nKomm, wir gehen deine Tante suchen.",
+        "translation": "Luc, I walked backwards across the street with the lens cap between my teeth until the whole word EMERGENCY fit in the picture.\nYes, my tongue hurt.\nDo you remember what I always said to you when the two of us were alone?\nCome on, let’s go look for your aunt."
+      },
+      {
+        "id": "P3",
+        "voice": "Séverine aussi",
+        "lang": "de",
+        "line": "Luc, auf dem Band hörst du mich zweimal weggehen. Beim zweiten Mal bin ich es. Beim ersten Mal macht mir deine Mutter vor, wie ich weggehen muss, damit du hörst, dass sie allein ist.",
+        "translation": "Luc, on the tape you hear me leave twice. The second time it’s me. The first time your mother is showing me how I have to leave so you can hear that she’s alone."
+      },
+      {
+        "id": "P4",
+        "voice": "Lola",
+        "lang": "de",
+        "line": "Beim ersten Mal legte ich das Kinn auf seinen rechten Schuh, das Heft noch zwischen den Zähnen. Er sah nicht herunter. Den Takt schlug er mit dem linken Fuß weiter.",
+        "translation": "The first time I rested my chin on his right shoe, the notebook still between my teeth. He didn’t look down. He went on beating time with his left foot."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P3"
+      },
+      {
+        "voice": "El Jaibo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine aussi",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "line": "Luc, auf dem Band hörst du mich zweimal weggehen. Beim zweiten Mal bin ich es. Beim ersten Mal macht mir deine Mutter vor, wie ich weggehen muss, damit du hörst, dass sie allein ist.",
+  "translation": "Luc, on the tape you hear me leave twice. The second time it’s me. The first time your mother is showing me how I have to leave so you can hear that she’s alone.",
+  "lang": "de"
+}
