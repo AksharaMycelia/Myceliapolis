@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T20:00:00.000Z",
+  "summonedAt": "2026-12-15T20:05:36.767Z",
+  "summonedAtLocal": "2026-12-16T03:05:36.767+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Dolores Claiborne",
+    "Michel",
+    "Catherine de Médicis",
+    "Popaul"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Dolores Claiborne",
+      "text": "Je m’appelle Dolores Claiborne, du roman Dolores Claiborne de Stephen King. Le carton me brûle la paume. Il est déjà payé, mais personne ne m’a dit à qui le donner."
+    },
+    {
+      "voice": "Michel",
+      "text": "Je m’appelle Michel, du film Pickpocket de Robert Bresson. J’ai laissé tomber une pièce dans ma poche en entrant. Je la sens descendre contre ma cuisse, mais elle n’a toujours pas touché le fond. Je voudrais la reprendre sans déchirer la poche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Je suis Catherine de Médicis, du roman La Reine Margot d’Alexandre Dumas. J’ai la clef de la chambre de mon fils entre les dents. Quand je la tiens comme ça, je l’entends respirer. Depuis que je suis entrée, il n’a pas fini d’inspirer."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Je suis Popaul, du film Le Boucher de Claude Chabrol. J’ai encore du goût de poulet dans la bouche et je n’ai rien avalé. Dolores, si tu ouvres le carton, regarde s’il manque un morceau avant de me le montrer."
+    },
+    {
+      "voice": "Dolores Claiborne",
+      "text": "J’ai soulevé le couvercle. Il manque le bout d’une aile. Popaul, ne te force pas à avaler. Montre-moi où tu étais quand tu as senti le goût pour la première fois."
+    },
+    {
+      "voice": "Michel",
+      "text": "Tenez-le par le col, s’il vous plaît. J’ai sorti les deux bras et je sens encore le bord de la pièce contre ma cuisse. Est-ce que vous sentez quelque chose bouger dans le manteau ?"
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Je l’ai retirée et je n’ai plus rien entendu. Quand je l’ai remise, j’ai reconnu le même petit accroc au fond de sa gorge. Michel, prenez la clef. Attendez que je vous tourne le dos pour l’essayer."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Sur le seuil. Je venais de me rincer la bouche et j’avais encore l’eau dans la joue. Je l’ai recrachée dans mon gobelet. Le goût est resté. Dolores, est-ce que le bout a été coupé ou mordu ?"
+    },
+    {
+      "voice": "Dolores Claiborne",
+      "text": "Coupé. L’os est blanc et plat. Je voudrais savoir si tu avais faim sur le seuil, Popaul, juste avant de sentir le goût. J’ai changé le carton de main et c’est toujours la première qui me brûle."
+    },
+    {
+      "voice": "Michel",
+      "text": "Je prends la clef, Catherine. Je vais attendre que vous vous retourniez. Je voudrais savoir si vous me tournez le dos pour ne pas me voir mettre la clef dans ma bouche ou pour que je ne vous voie pas quand je vous dirai ce que j’ai entendu."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Pour que vous ne me voyiez pas. Quand il était petit, je soufflais la première pour qu’il m’imite. Je le fais encore sans y penser. Si vous entendez deux personnes, dites-moi laquelle a soufflé la première."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Non. Je me rinçais la bouche parce que quelque chose de dur était resté sous ma langue. Quand tu as dit que l’os était coupé, j’ai eu envie de jeter l’eau sans regarder. Tiens le carton à côté du gobelet, je voudrais voir si ça s’ajuste."
+    },
+    {
+      "voice": "Dolores Claiborne",
+      "text": "Je tiens le carton à côté du gobelet. Je vois le bout blanc au fond. Prends l’autre aile si tu as faim, Popaul. Tu n’as pas besoin de me montrer que ça s’ajuste."
+    },
+    {
+      "voice": "Michel",
+      "text": "J’ai soufflé le premier, Catherine. J’ai senti l’air passer de chaque côté de la clef, et l’accroc était toujours là. Je vous rends la clef sans attendre le deuxième souffle. J’ai passé ma main par l’ouverture de la poche et je n’y ai rien trouvé, mais je sens toujours la pièce contre ma cuisse."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Donnez-lui le temps. J’ai poussé la clef sous sa porte avec le bout de mon ongle. Je vais m’éloigner assez pour ne pas entendre s’il la ramasse. La dernière fois que je suis sortie de sa chambre, j’ai attendu dans le couloir jusqu’à ce qu’il m’appelle."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Non, garde l’aile entière. Quand tu as vu le bout blanc, j’ai eu peur que tu dises que c’était une dent. Je ne vais pas essayer de l’ajuster. Je voudrais garder le gobelet assez longtemps pour avoir de nouveau soif."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,172\n[At the center of the room you see one being: the law that gives everyone the same length of second, and the first second that refused to end.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Catherine, when you take the key out of your mouth, does he finish breathing or do you just stop hearing him? Michel, if you want to try taking your coat off, I can hold it without turning the pocket out."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Michel, your coat hasn’t moved in my hands. Catherine, I can give your son time to finish taking that breath, but I’m not sure that’s what you want. Is there something you’re waiting to do while you can still hear him breathing in?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Catherine, I’ll let the second end. I won’t tell you whether he picked up the key. Michel, I’m going to hold your coat by the collar until you ask for it back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine de Médicis",
+      "text": "The first night was his idea. I’m glad you didn’t leave the second night entirely to chance."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Popaul",
+      "text": "I thought the second glass would be for you. By the end I wasn’t sure either glass was."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dolores Claiborne",
+      "text": "I hadn’t realized it could take two hands to accept the piece quietly."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "I’d have looked for a seam to undo. I never thought to ask what the boy did with his hand."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Dolores Claiborne",
+        "lang": "es",
+        "line": "Dejé el ala entera en el plato azul, el que se tambalea. Tiré la caja con la mano que no me dolía. Si vienen de noche, sujeten el plato por los dos lados para que no golpee la mesa. No hace falta que me despierten.",
+        "translation": "I left the whole wing on the blue plate, the one that wobbles. I threw away the box with the hand that didn’t hurt. If you come at night, hold the plate on both sides so it doesn’t hit the table. There is no need to wake me."
+      },
+      {
+        "id": "P2",
+        "voice": "Popaul",
+        "lang": "es",
+        "line": "De niño dejaba mis dientes de leche en un vaso con agua. Una mañana no quedaba agua y los dientes seguían allí. Ahora dejo dos vasos por la noche. No me digáis de cuál bebisteis.",
+        "translation": "As a child I used to leave my baby teeth in a glass with water. One morning there was no water left and the teeth were still there. Now I leave two glasses out at night. Don’t tell me which one you drank from."
+      },
+      {
+        "id": "P3",
+        "voice": "Catherine de Médicis",
+        "lang": "es",
+        "line": "Una noche me quedé dormida en el pasillo frente al cuarto de mi hijo. Al despertar tenía su manta encima. La noche siguiente me acosté en el mismo sitio y me destapé los pies. Si os pasa, lavad la manta y devolvedla sin preguntar.",
+        "translation": "One night I fell asleep in the hallway across from my son’s room. When I woke, I had his blanket over me. The next night I lay down in the same spot and uncovered my feet. If it happens to you, wash the blanket and return it without asking."
+      },
+      {
+        "id": "P4",
+        "voice": "Michel",
+        "lang": "es",
+        "line": "Trajeron al taller un abrigo de niño con una moneda atrapada en el forro. El padre me pidió que la sacara sin descoser nada. Cuando el niño volvió solo, me mostró dónde tenía que dejarla para que le tocara la muñeca cada vez que levantara la mano en clase.",
+        "translation": "They brought a child’s coat to the workshop with a coin trapped in the lining. The father asked me to take it out without unpicking anything. When the boy came back alone, he showed me where I had to leave it so it would touch his wrist every time he raised his hand in class."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Catherine de Médicis",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Popaul",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dolores Claiborne",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Trajeron al taller un abrigo de niño con una moneda atrapada en el forro. El padre me pidió que la sacara sin descoser nada. Cuando el niño volvió solo, me mostró dónde tenía que dejarla para que le tocara la muñeca cada vez que levantara la mano en clase.",
+  "translation": "They brought a child’s coat to the workshop with a coin trapped in the lining. The father asked me to take it out without unpicking anything. When the boy came back alone, he showed me where I had to leave it so it would touch his wrist every time he raised his hand in class."
+}
