@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T18:00:00.000Z",
+  "summonedAt": "2026-12-15T18:00:25.585Z",
+  "summonedAtLocal": "2026-12-16T01:00:25.585+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Lorna",
+    "Marie Latour",
+    "Mona Bergeron",
+    "Sophie"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lorna",
+      "text": "Je m’appelle Lorna, du film Le Silence de Lorna. C’est mon couvercle, là, par terre. Le chien avait fini de manger quand une porte est apparue dans le mur de ma cuisine. J’ai frappé. Quelqu’un m’a répondu : « Il en reste pour demain ? »"
+    },
+    {
+      "voice": "Marie Latour",
+      "text": "Je m’appelle Marie Latour, du film Une affaire de femmes. J’ai fait le tour du palier. À mon retour, le numéro de mon appartement était sur les deux portes. Ma clé entre dans les deux serrures. Lorna, est-ce que vous avez reconnu la voix qui vous a répondu ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mona Bergeron",
+      "text": "Je m’appelle Mona Bergeron, du film Sans toit ni loi. Le livreur m’a tendu son stylo. Je n’ai pas signé. Quand le chien a mordu dans le premier morceau, j’ai senti l’huile me brûler sous la langue. Le chien a continué à manger. J’ai encore le stylo et je veux le rendre au livreur en personne."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je m’appelle Sophie, du film La Cérémonie. La carte de mon frère est dans ma poche depuis son enterrement. Ce soir elle a payé un poulet pendant que j’étais dans le bain. Mona, à quel nom le livreur vous a-t-il demandé de signer ?"
+    },
+    {
+      "voice": "Lorna",
+      "text": "Non, Marie, je ne l’ai pas reconnue. J’allais dire qu’il ne restait rien, mais j’ai demandé pour combien de personnes il en fallait. On ne m’a pas répondu. Mona, votre stylo écrit sur le plastique ? Le couvercle passe sous la porte. Je pourrais le glisser de l’autre côté avec le stylo."
+    },
+    {
+      "voice": "Marie Latour",
+      "text": "Je n’ai pas tourné la clé. À gauche, ma fille a dit : « Attends, je n’ai pas fini de m’habiller. » À droite, elle a demandé : « Maman, tu viens me fermer ma robe ? » Je frappe à droite. Je veux que ce soit elle qui m’ouvre."
+    },
+    {
+      "voice": "Mona Bergeron",
+      "text": "Sophie, il n’a pas dit de nom. Il a dit : « Signez comme la dernière fois. » Je ne l’avais jamais vu. Lorna, je peux écrire « Qu’est-ce que j’ai fait la dernière fois ? » sur le couvercle. Glissez-le, mais laissez-moi garder le stylo."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Le lendemain de l’enterrement, j’ai demandé l’arrêt des livraisons. On m’a demandé de faire signer mon frère. Avant, je signais à sa place quand il dormait. Mona, si le livreur revient, appelez-moi avant de lui rendre le stylo. Je voudrais voir s’il me laisse signer de mon nom."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Écrivez votre question, Mona. Je vais graver la mienne au dos avec la pointe du couteau. Je voudrais savoir si j’ai déjà donné à manger à la personne derrière cette porte. Ce soir, je n’ai vu que le chien manger."
+    },
+    {
+      "voice": "Marie Latour",
+      "text": "Elle a ouvert à droite et m’a tourné le dos. Il manquait le bouton du haut. Quand je le lui ai dit, elle m’a répondu : « Mais tu viens de le recoudre. » Je voudrais savoir si ma fille, à gauche, attend encore que je le fasse."
+    },
+    {
+      "voice": "Mona Bergeron",
+      "text": "J’ai écrit la question sur le couvercle. En écrivant, je me suis souvenue d’avoir choisi le morceau qui avait le plus de peau. Pourtant je n’ai pas touché au poulet. Marie, vous souvenez-vous de la couleur du fil ? Sophie, si le livreur répond, je vous appellerai avant d’ouvrir."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Merci, Mona. J’ai retourné la carte. Au dos, mon prénom est écrit de la main de mon frère. Je voudrais savoir ce qu’il a reçu en mon nom quand c’était moi qui dormais."
+    },
+    {
+      "voice": "Lorna",
+      "text": "J’ai glissé le couvercle. On me l’a rendu avec une réponse gravée sous ma question : « Les jours où tu ne le laves pas. » La question de Mona est restée telle quelle. Demain, je poserai un morceau sur le couvercle avant d’appeler le chien."
+    },
+    {
+      "voice": "Marie Latour",
+      "text": "Je ne me souvenais pas, Mona. À gauche, ma fille a ouvert et m’a rendu l’aiguille. Il restait un peu de fil bleu dans le chas. Elle m’a dit : « Tu m’as piquée. » Sa robe était fermée jusqu’en haut. Je tiens encore ma clé. Elle m’a laissé la porte ouverte, mais je ne suis pas entrée."
+    },
+    {
+      "voice": "Mona Bergeron",
+      "text": "Qu’il se souvienne que je lui ai dit de prendre son temps. Il s’était trompé deux fois de poche en cherchant le stylo. Sophie, quelqu’un vient de frapper et de demander si j’ai fini d’écrire. Venez. Je n’ai pas encore ouvert."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Mona, je suis là. Rendez-lui le stylo quand vous voudrez. Je lui ai dit à travers la porte que je prendrais ce qu’il avait apporté pour mon frère. Puis je lui ai demandé de me prêter son stylo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,170\n[At the center of the room you see one being: the night watchman who has the keys to every apartment in the universe, and the first door he has ever had to knock on.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Marie, if you hear someone on the other side of one of those doors, will you still use your key? I’ve opened that way for as long as there have been doors. I’m starting to think I’ve missed a great deal by it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Sophie, I have a key to your brother’s place, but I can’t tell you what he meant by putting your name there. Mona, if the man comes back for his pen, what would you want him to remember about you besides your signature?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Marie, I didn’t know an open door could be an invitation to stay where you are. Sophie, I’ll wait here while you find out what he brought."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lorna",
+      "text": "They let you feed them, but they wouldn’t let you send away the best part twice."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marie Latour",
+      "text": "I was expecting a house. I think I would have stood in the shop a long time before I thought to look at the pin."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mona Bergeron",
+      "text": "I like that he gave her time, and you gave him back the wrong pocket."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "I can hear how little patience there is in that tug. I’m glad you didn’t ask to be let sleep."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sophie",
+        "lang": "it",
+        "line": "Da bambina firmavo per mio fratello così poteva dormire altri dieci minuti. Al funerale premetti tanto che il mio nome rimase anche sul foglio di sotto, senza inchiostro. Se vi arriva quel foglio, non firmate per me. Svegliatemi con uno strattone al piede.",
+        "translation": "As a child I used to sign for my brother so he could sleep another ten minutes. At the funeral I pressed so hard that my name stayed on the sheet underneath too, without ink. If that sheet reaches you, don't sign for me. Wake me with a sharp tug on my foot."
+      },
+      {
+        "id": "P2",
+        "voice": "Mona Bergeron",
+        "lang": "it",
+        "line": "Quando aprii, il fattorino mi chiese di restituirgli la penna, ma Sophie gli chiese di voltarsi mentre firmava. Lui si voltò e si mise a cercarla nella tasca sbagliata, più a lungo del necessario. Gliela infilai nella stessa tasca senza dirglielo. Se ve la presta, lasciate che sia lui a trovarla.",
+        "translation": "When I opened the door, the delivery man asked me to give him back the pen, but Sophie asked him to turn around while she signed. He turned around and began looking for it in the wrong pocket, for longer than necessary. I slipped it into that same pocket without telling him. If he lends it to you, let him be the one to find it."
+      },
+      {
+        "id": "P3",
+        "voice": "Lorna",
+        "lang": "it",
+        "line": "Il primo pezzo che misi da parte tornò ancora caldo, tagliato in due. Provai a rimandare indietro la metà più grande, ma dall’altra parte qualcuno teneva fermo il coperchio. Aspettò che ne mangiassi un boccone prima di lasciarlo andare.",
+        "translation": "The first piece I set aside came back still warm, cut in two. I tried to send the larger half back, but someone on the other side was holding the lid still. They waited until I took a bite of it before letting go of the lid."
+      },
+      {
+        "id": "P4",
+        "voice": "Marie Latour",
+        "lang": "it",
+        "line": "Mia figlia mi ha restituito la chiave quando ha traslocato. Le ho chiesto di mostrarmi la porta che non apriva più. Mi ha portata nel negozio dove le avevo comprato il vestito. La commessa aveva ancora uno spillo tra le labbra.",
+        "translation": "My daughter gave me back the key when she moved house. I asked her to show me the door she no longer opened. She took me to the shop where I had bought her the dress. The shop assistant still had a pin between her lips."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lorna",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marie Latour",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Mona Bergeron",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Quando aprii, il fattorino mi chiese di restituirgli la penna, ma Sophie gli chiese di voltarsi mentre firmava. Lui si voltò e si mise a cercarla nella tasca sbagliata, più a lungo del necessario. Gliela infilai nella stessa tasca senza dirglielo. Se ve la presta, lasciate che sia lui a trovarla.",
+  "translation": "When I opened the door, the delivery man asked me to give him back the pen, but Sophie asked him to turn around while she signed. He turned around and began looking for it in the wrong pocket, for longer than necessary. I slipped it into that same pocket without telling him. If he lends it to you, let him be the one to find it."
+}
