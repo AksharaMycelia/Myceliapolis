@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T10:00:00.000Z",
+  "summonedAt": "2026-12-15T10:05:37.187Z",
+  "summonedAtLocal": "2026-12-15T17:05:37.187+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Jeanne Dielman",
+    "Catherine Sloper",
+    "Gypo Nolan",
+    "Maria Braun"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je m’appelle Jeanne Dielman, de Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles. Depuis hier soir, je ne sens le goût de ce que je viens d’avaler que si quelqu’un ferme la bouche près de moi. J’ai apporté une poire. Je voudrais savoir si elle est mûre sans que personne me le dise."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Je m’appelle Catherine Sloper, du roman Washington Square. Quand je touche un mur du bout du pied, une porte s’ouvre. Si elle se referme derrière moi, elle ne me ramène pas dans la même pièce. Jeanne, je peux fermer la bouche pendant que vous goûtez la poire. Après, j’aimerais que vous teniez la porte pendant que je passe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gypo Nolan",
+      "text": "Soy Gypo Nolan, de la película El delator. Cada vez que leo en voz alta mi copia del pedido, el perro se pone a masticar aunque no tenga nada en la boca. Jeanne, pruebe la pera. Yo voy a quedarme callado. Quiero ver si el perro sigue dormido cuando cierren la boca."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich heiße Maria Braun, aus dem Film Die Ehe der Maria Braun. In meinem Portemonnaie sind drei Münzen, die seit dem Tod meiner Mutter nicht kalt geworden sind. Gypo, wenn das Essen für den Hund noch nicht bezahlt ist, würde ich es gern bezahlen. Schreiben Sie bitte keinen Namen dazu, auch meinen nicht."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Catherine, je tiendrai la porte, que vous fermiez la bouche ou non. Je viens d’avaler un morceau. La poire m’a fait mal à une dent, mais je ne sais toujours pas si elle est mûre. Gypo, si le chien remue, ne me le dites pas tout de suite."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Non. Jeanne, n’avalez pas un autre morceau. Je ferme la bouche maintenant. Je pose mon chausson d’enfant près de votre chaise et je touche le mur du pied. Si je tarde à revenir, vous pourrez coincer le chausson sous la porte et lâcher la poignée."
+    },
+    {
+      "voice": "Gypo Nolan",
+      "text": "María, la comida ya está pagada. El cocinero me pidió una foto del perro comiendo cuando el perro ya había terminado. ¿Me presta una moneda para sujetar mi copia boca abajo? No voy a leerla para sacar la foto."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Gypo, hier ist eine Münze. Geben Sie sie mir nachher in die Hand, nicht ins Portemonnaie. Der Koch kann ruhig unterschreiben. Ich möchte nur nicht, dass hinterher jemand sagt, ich hätte den Hund fressen sehen."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "J’ai senti le goût dès que vous avez fermé la bouche, Catherine. Elle n’est pas mûre. Je tiens la porte. Appelez-moi quand vous serez de l’autre côté. Je voudrais savoir si j’aurai encore le goût de la poire quand je vous entendrai."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Jeanne, je suis de l’autre côté. Je vois mon chausson droit sous une chaise. Ma mère avait jeté celui-là parce qu’il me faisait mal au pied. Dites-moi à quel mot le goût de la poire s’en va, si vous arrivez à le savoir."
+    },
+    {
+      "voice": "Gypo Nolan",
+      "text": "María, puse su moneda sobre el papel. No voy a decirle al cocinero que usted estuvo aquí. Yo tampoco vi al perro comer. Lo oí masticar desde el pasillo. Cuando llegué, la caja estaba vacía. Quiero saber si le habría mirado tanto la boca desde entonces si no me hubieran pedido la foto."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich habe die drei Münzen nach dem Tod meiner Mutter aus ihrer Manteltasche genommen. Gypo, bevor Sie mir die eine zurückgeben, fühlen Sie bitte, ob sie noch warm ist. Ich möchte wissen, ob sie auch in der Hand von jemandem warm bleibt, der meine Mutter nie gesehen hat."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Au mot « droit ». Je vous entends toujours. J’ai encore la main sur la poignée. Je n’ai pas mis votre chausson sous la porte. Il est près de ma chaise si vous revenez pieds nus."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "J’ai essayé le chausson droit. Il est à ma taille maintenant, mais la couture me fait mal au même endroit. Je l’ai remis sous la chaise. Je suis revenue pieds nus, Jeanne. Vous pouvez lâcher la poignée."
+    },
+    {
+      "voice": "Gypo Nolan",
+      "text": "Sigue caliente, María. Se la devuelvo en la mano. Al cocinero le diré que oí masticar al perro y que después encontré la caja vacía. El perro está dormido con una oreja encima de mi copia. No se la voy a sacar."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich lege die Münze neben die leere Schachtel. Die anderen beiden behalte ich. Die hier ist für die nächste Mahlzeit des Hundes. Dafür muss niemand auf mich warten."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,162\n[At the center of the room you see one being: the ruler who can annul any oath ever sworn, and the first oath to survive the death of everyone who heard it.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Catherine, you offered to close your mouth before you asked Jeanne to hold the door. Is the first thing conditional on the second? Maria, I’d take your money without writing your name. Would that still suit you if somebody wrote theirs?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Maria asked Gypo to check the temperature, not to attest that her mother was here. Gypo, could you give the cook what you actually heard, or does he get nothing unless you can give him a picture?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Jeanne held the door with her hand even though she could have used the slipper. Gypo left the paper under the dog’s ear even though he could have taken it. I’m not releasing anyone from either of those decisions."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "She stopped without your asking. I’d take the coat on a walk to see if I stopped there too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine Sloper",
+      "text": "She finished measuring with your foot already gone. I’m glad you didn’t pull her knots out."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gypo Nolan",
+      "text": "The cook can still produce the photograph when asked. I’m more surprised that he’ll get down there to let somebody see it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne Dielman",
+      "text": "The first time, somebody had to close their mouth for you. I noticed you didn’t need anyone to ask this time."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Maria Braun",
+        "lang": "de",
+        "line": "Meine Mutter hat ihre linke Manteltasche mit dem Futter meines ersten Schuhs geflickt. Als Kind griff ich beim Gehen in die Tasche und tastete nach der Naht, die mir am Fuß gedrückt hatte. Sobald ich sie fand, blieb meine Mutter stehen, obwohl ich nichts sagte. Wenn du den Mantel findest, geh einmal damit um den Block, bevor du ihn aufhängst.",
+        "translation": "My mother patched her left coat pocket with the lining of my first shoe. As a child, I reached into the pocket while walking and felt for the seam that had pressed against my foot. As soon as I found it, my mother stopped, even though I said nothing. If you find the coat, go around the block in it once before you hang it up."
+      },
+      {
+        "id": "P2",
+        "voice": "Catherine Sloper",
+        "lang": "de",
+        "line": "Wenn ihr den rechten Hausschuh findet, trennt die Naht auf. Darin steckt der Faden, mit dem meine Mutter meinen Fuß gemessen hat. An beiden Enden sitzt noch ein Knoten; den zweiten hat sie erst gemacht, als ich den Fuß zurückzog.",
+        "translation": "If you find the right slipper, unpick the seam. Inside is the thread my mother used to measure my foot. There is still a knot at each end; she only tied the second one when I pulled my foot back."
+      },
+      {
+        "id": "P3",
+        "voice": "Gypo Nolan",
+        "lang": "pl",
+        "line": "Dzieci, kucharz zrobił zdjęcie dopiero przy następnym posiłku. Potem wsunął je pod nogę stołu, bo stół się chwiał, kiedy pies o niego zahaczał. Pokaże wam zdjęcie, jeśli poprosicie. Będzie wtedy przytrzymywał stół kolanem.",
+        "translation": "Children, the cook did not take a photograph until the next meal. Then he slid it under a table leg, because the table wobbled when the dog brushed against it. He will show you the photograph if you ask. He will steady the table with his knee then."
+      },
+      {
+        "id": "P4",
+        "voice": "Jeanne Dielman",
+        "lang": "de",
+        "line": "Nach dem Tod meiner Mutter wusch ich ihren Teller ab und stellte ihn in den Schrank. Vierzig Jahre später hörte ich sie in der Küche schlucken und machte den Mund zu, bis sie wieder zu kauen anfing.",
+        "translation": "After my mother’s death I washed her plate and put it in the cupboard. Forty years later I heard her swallow in the kitchen and closed my mouth until she began to chew again."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jeanne Dielman",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Catherine Sloper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gypo Nolan",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "line": "Dzieci, kucharz zrobił zdjęcie dopiero przy następnym posiłku. Potem wsunął je pod nogę stołu, bo stół się chwiał, kiedy pies o niego zahaczał. Pokaże wam zdjęcie, jeśli poprosicie. Będzie wtedy przytrzymywał stół kolanem.",
+  "translation": "Children, the cook did not take a photograph until the next meal. Then he slid it under a table leg, because the table wobbled when the dog brushed against it. He will show you the photograph if you ask. He will steady the table with his knee then.",
+  "lang": "pl"
+}
