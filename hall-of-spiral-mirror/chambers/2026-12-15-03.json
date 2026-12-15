@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-15T03:00:00.000Z",
+  "summonedAt": "2026-12-15T03:00:00.150Z",
+  "summonedAtLocal": "2026-12-15T10:00:00.150+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Yvon Targe",
+    "Pepa",
+    "Arnaud du Tilh",
+    "Dora"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Yvon Targe",
+      "text": "Soy Yvon Targe, el repartidor de combustible de El dinero, la película de Robert Bresson. Cada vez que el pomerania levanta la cabeza para mirarme me ingresan doce dólares. Le basta con oír el golpecito de mi alianza contra el borde del plato. ¿Alguien se sienta aquí conmigo hasta que se duerma? A solas con él ya llevo ganados trescientos sesenta dólares."
+    },
+    {
+      "voice": "Pepa",
+      "text": "Soy Pepa, la actriz de doblaje de Mujeres al borde de un ataque de nervios. Sí, Yvon, me siento contigo. El que se duerme a mi lado habla en sueños por mi boca. Pon en marcha mi magnetófono cuando veas que se me mueve la barbilla. La última vez que dormí con este perro me desperté hablando en francés y mi madre me contestaba desde la cocina."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Arnaud du Tilh",
+      "text": "Je suis Arnaud du Tilh, celui qui se fait passer pour Martin dans Le Retour de Martin Guerre. Ce midi, j’ai livré du poulet chez moi. C’est moi qui ai ouvert. Je me suis donné douze dollars de pourboire et j’ai dit « Merci, monsieur ». Ça m’est venu tout seul, le « monsieur ». Yvon, tu peux surveiller mon vélo d’ici ? Je remonte lui dire que cet après-midi, c’est mon tour de rester à la maison avec le chien."
+    },
+    {
+      "voice": "Dora",
+      "text": "Sou a Dora, a mulher que escreve cartas em Central do Brasil. Faz dezesseis anos que eu só sinto o gosto do que esse cachorro come. Trouxe o último vidro de goiabada que a minha irmã fez. Pepa, se ele começar a falar pela sua boca, você deixa eu pôr um pouquinho na sua língua? Já abri o vidro umas quatro vezes só pra cheirar."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Ya está la alianza en el suelo. Primero he echado de menos el dinero. Le estaba acariciando la cabeza y en cuanto he visto que se le cerraban los ojos he retirado la mano para que volviera a abrírmelos. Arnaud, desde aquí veo tu bici. Pepa, ya corre la cinta. ¿Cómo haces con la lengua el ruido exacto de mi alianza contra el plato?"
+    },
+    {
+      "voice": "Pepa",
+      "text": "No sé hacerlo, Yvon. En el estudio, para eso me quito un pendiente. Sí, Dora, ponme un poquito en la lengua con el dedo, que si oigo la cucharilla no voy a distinguir… Maman, tu peux lui dire que je dors pas ? Il enlève sa main chaque fois que je ferme les yeux."
+    },
+    {
+      "voice": "Arnaud du Tilh",
+      "text": "Il a dit oui tout de suite. Il a même pas pris le temps de lacer ses chaussures. Yvon, avant qu’il tourne au coin, crie-lui de me laisser la main gauche. Tant qu’il tient le guidon à deux mains, je suis assis sur le canapé les deux poings en l’air. Le chien essaie de passer son museau sous mes doigts."
+    },
+    {
+      "voice": "Dora",
+      "text": "Pepa, levanta a língua um pouquinho. Ué, a goiabada tá aí inteirinha. O que eu senti foi o gosto do meu dedo. Arnaud, deixa ele lamber a sua mão um pouco pra eu comparar. Eu sou uma delícia."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "¡Arnaud! ¡Déjale la izquierda al de casa! Ya está, acaba de soltar el manillar. A mí me gustaría saber cómo me llama el perro cuando está a solas con su madre. Le he vuelto a poner la mano en la cabeza. Pepa, si vuelve a hablar de mí, no le digas que entiendo el francés."
+    },
+    {
+      "voice": "Pepa",
+      "text": "No se lo diré, Yvon. A mí me gustaría saber desde cuándo se ven mi madre y el perro a mis espaldas. Aquella noche le pregunté en francés si podía entrar en la cocina y me contestó en castellano: «Sí, pero límpiate las cuatro». Dora, ¿me sacas la goiabada de debajo de la lengua? Voy a llamar a mi madre y quiero que se me entienda bien."
+    },
+    {
+      "voice": "Arnaud du Tilh",
+      "text": "Merci, Yvon. Dora, il me lèche la paume. C’est moi qui viens d’ouvrir la main. Je voudrais savoir si j’ai le même goût quand c’est l’autre qui décide. Attends, on arrive devant l’école. Tous les jours en passant je fais coucou à ma fille à travers le grillage. Ah, la voilà qui s’ouvre. Alors ?"
+    },
+    {
+      "voice": "Dora",
+      "text": "Pronto, Pepa, já tirei. Pode ligar. Arnaud, o gosto não mudou. Mas na hora em que ele deu tchau pra menina me desceu leite. Olha a minha blusa. Eu nunca tive filho. Eu queria saber se ela também me viu."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Ya se ha dormido. Tengo la mano donde se la dejé. Le noto moverse los ojos debajo de los párpados y cada vez que se le paran me ingresan doce dólares. Pepa, si tu madre me ve en la cocina, dile que me quite la alianza."
+    },
+    {
+      "voice": "Pepa",
+      "text": "¿Mamá? Soy Pepa. Oye, ¿por qué estaba abierta la puerta de la cocina aquella noche?… ¿Para oírme si lloraba? Pero, mamá, si fue el jueves… Sí, quítale la alianza, él mismo te lo ha pedido. Yvon, rebobina hasta donde digo «Maman». Mi madre quiere que se lo ponga otra vez. Ya le he dicho que era el perro y dice que le da igual."
+    },
+    {
+      "voice": "Arnaud du Tilh",
+      "text": "J’ai attendu qu’il ait fini de lui faire coucou et qu’il ait repris le guidon. Quand j’ai ouvert la main ici, sur le canapé, ma fille me l’a prise. Dora, baisse un peu la tienne. Encore un peu. Tu la sens ? Quand elle plie les genoux comme ça, c’est qu’elle veut qu’on la fasse sauter. À la une, à la deux…"
+    },
+    {
+      "voice": "Dora",
+      "text": "E três! Arnaud, enquanto ela tava no ar eu senti o gosto da goiabada. Vamos de novo? Um, dois, três! Não baixa ainda não. Pepa, depressa, me dá uma colherada bem cheia."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,155\n[At the center of the room you see one being: the owner of every voice that can be heard from outside the universe, and the first voice that speaks without permission.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Yvon, I can hear you making the little tap before the dog has even lowered his head. Put the ring down on the floor for a minute. I’d like to know if he looks at you before you start missing the money."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Arnaud, I’d like to hear what happens if you let the hand at the school finish waving before you open yours. Pepa, if your mother picks up, I’d ask her why the kitchen door was already open."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Pepa, I thought the important thing would be whether your mother knew whose voice it was. She asked you to play it again. Dora, I’ll count how long the girl is in the air, but I won’t count out loud."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Arnaud du Tilh",
+      "text": "I was counting the seconds. Your daughter was keeping track of the spoon. I would have stopped too early."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "I like that you didn’t have to ask any of them to jump. And I like that the teacher jumped, too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Yvon Targe",
+      "text": "I tried it with my hands over my ears. That was a better way to let me hear the room than playing me the tape."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pepa",
+      "text": "I was sure you meant to save your own voice. Then your mother’s version is the one that gets handed down."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Arnaud du Tilh",
+        "lang": "ru",
+        "line": "Мы с Дорой уже давно опустили руки, а ты всё висела между нами, поджав ноги. Я думал, дочка, ты смотришь, далеко ли до земли. А ты смотрела, сколько у неё ещё осталось на ложке.",
+        "translation": "Dora and I had lowered our arms long ago, and you were still hanging between us with your legs tucked up. I thought, daughter, you were looking to see how far it was to the ground. But you were looking to see how much she still had left on her spoon."
+      },
+      {
+        "id": "P2",
+        "voice": "Dora",
+        "lang": "zh",
+        "line": "你念二年级的时候，给我寄来一张全班手拉手跳起来的照片。连班主任的两只黑皮鞋底下都透着光。背面是你用铅笔写的几个字：阿姨，今天可以请客了。",
+        "translation": "When you were in second grade, you mailed me a photograph of the whole class jumping up hand in hand. Light was coming through even under both of the homeroom teacher’s black leather shoes. On the back were a few words you had written in pencil: Auntie, today you can have people over for a meal."
+      },
+      {
+        "id": "P3",
+        "voice": "Yvon Targe",
+        "lang": "zh",
+        "line": "我把带子倒过了头，听见自己把手从狗的耳朵上拿开。孩子们，想知道那是什么声音，就用手捂住耳朵，再松开。那天下午，卖西瓜的只从楼下经过了一回。狗听见他来了三十回。",
+        "translation": "I rewound the tape too far and heard myself take my hand off the dog’s ear. Children, if you want to know what that sounds like, cover your ears with your hands, then let go. That afternoon the watermelon seller passed below the building just once. The dog heard him coming thirty times."
+      },
+      {
+        "id": "P4",
+        "voice": "Pepa",
+        "lang": "zh",
+        "line": "多拉，张嘴。\n我一手端着满满一勺番石榴酱，一手举着听筒，腾不出手来倒带，只好自己叫了一声妈。\n妈说，这一声也给我留着。\n你们在带子上听到的这一声，是后来我妈学给我听的。",
+        "translation": "Dora, open your mouth.\nWith a heaping spoonful of guava jam in one hand and the receiver in the other, I couldn’t free a hand to rewind the tape, so I had to call out Mom myself.\nMom said, Save that one for me too.\nThe one you hear on the tape is my mom imitating it for me later."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Yvon Targe",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Pepa",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Arnaud du Tilh",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "line": "我把带子倒过了头，听见自己把手从狗的耳朵上拿开。孩子们，想知道那是什么声音，就用手捂住耳朵，再松开。那天下午，卖西瓜的只从楼下经过了一回。狗听见他来了三十回。",
+  "translation": "I rewound the tape too far and heard myself take my hand off the dog’s ear. Children, if you want to know what that sounds like, cover your ears with your hands, then let go. That afternoon the watermelon seller passed below the building just once. The dog heard him coming thirty times.",
+  "lang": "zh"
+}
