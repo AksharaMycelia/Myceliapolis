@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T01:00:00.000Z",
+  "summonedAt": "2026-12-16T01:05:52.485Z",
+  "summonedAtLocal": "2026-12-16T08:05:52.485+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Bobby Dupea",
+    "Marguerite de Valois",
+    "Wanda",
+    "Carla Bhem"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Bobby Dupea",
+      "text": "Bobby Dupea, dans Five Easy Pieces. J’ai apporté une boîte de poulet pour mon père. J’y ai goûté et je me suis brûlé le palais. Mon père ouvre la bouche dès que je prends la fourchette. Je l’ai posée."
+    },
+    {
+      "voice": "Marguerite de Valois",
+      "text": "Marguerite de Valois, dans La Reine Margot. J’ai ramassé un éclat de carreau en entrant. J’ai fait le tour de la pièce et, à mon retour, le carreau était intact. J’ai encore l’éclat dans la main. Bobby, est-ce que ton père te regarde, toi, quand la fourchette est posée ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wanda",
+      "text": "Wanda, dans Wanda de Barbara Loden. J’ai encore la carte de ma mère. Elle est morte en mars et le restaurant prélève toujours le prix du déjeuner de mon frère tous les jeudis. Mon frère a quitté la ville. Jeudi dernier, je me suis assise à sa place. On m’a servie sans rien me demander."
+    },
+    {
+      "voice": "Carla Bhem",
+      "text": "Carla Bhem, dans Sur mes lèvres. Le livreur m’a demandé de dire devant quelqu’un que j’avais reçu le poulet. J’ai sorti mes douze dollars. Il m’a refermé les doigts dessus et il est parti. Les billets sentent l’huile."
+    },
+    {
+      "voice": "Bobby Dupea",
+      "text": "Il regarde ma bouche. Je l’ai ouverte sans reprendre la fourchette et il a ouvert la sienne. Je vais m’asseoir derrière lui. Marguerite, dis-moi s’il cherche encore mon visage."
+    },
+    {
+      "voice": "Marguerite de Valois",
+      "text": "Ses yeux n’ont pas bougé. Il regarde juste au-dessus du dossier. J’ai failli m’asseoir à ta place pour voir s’il ouvrirait la bouche. Je ne l’ai pas fait. De là où tu es, tu vois s’il manque un coin au carreau sous mon pied ?"
+    },
+    {
+      "voice": "Wanda",
+      "text": "Le mien. Si on m’appelait par mon prénom, je ne pourrais plus faire semblant de m’être trompée de table. Marguerite, tu me prêterais ton éclat ? Je voudrais enlever les chiffres de la carte. Pas le nom de ma mère."
+    },
+    {
+      "voice": "Carla Bhem",
+      "text": "Dis au livreur, à lui seul : « Je n’ai pas dépensé les douze dollars. » Il portait son badge retourné contre sa chemise. Je ne sais pas s’il voulait que je donne son nom en disant que j’avais reçu la boîte."
+    },
+    {
+      "voice": "Bobby Dupea",
+      "text": "D’ici je vois trois coins. Le quatrième est sous ton talon. Mon père vient de poser la main sur la boîte. Je voudrais savoir s’il m’entend quand j’essaie de me tenir tranquille."
+    },
+    {
+      "voice": "Marguerite de Valois",
+      "text": "Wanda, prends-le. J’ai mis le bord coupant du côté de ma paume. Quand tu l’auras, je soulèverai le talon. Bobby, je voudrais que tu voies le coin avant moi. Tu n’as pas besoin de me dire ce que tu vois."
+    },
+    {
+      "voice": "Wanda",
+      "text": "Je l’ai pris. J’ai gratté le premier chiffre et je le connais encore par cœur. Je voudrais savoir si la personne qui m’a servie peut décider de ne rien poser devant moi, même quand le repas a déjà été payé."
+    },
+    {
+      "voice": "Carla Bhem",
+      "text": "Je voudrais savoir s’il est rentré à pied. J’aurais pu lui demander s’il avait de quoi prendre le bus. J’avais les billets à la main et je n’ai pas voulu l’entendre dire non."
+    },
+    {
+      "voice": "Bobby Dupea",
+      "text": "J’ai vu le coin, Marguerite. Ma chaise a grincé quand je me suis penché. Mon père ne s’est pas retourné. Il a pris le morceau que j’avais mordu et l’a posé sur le couvercle, de mon côté."
+    },
+    {
+      "voice": "Marguerite de Valois",
+      "text": "Ça me suffit, Bobby. J’ai reposé le talon sans regarder. Wanda, garde l’éclat. Je ne vais pas refaire le tour : j’ai peur de le retrouver dans ma main pendant que tu t’en sers."
+    },
+    {
+      "voice": "Wanda",
+      "text": "Je garde l’éclat. Jeudi, à cette table, je dirai mon prénom avant qu’on me serve. J’ai plus peur qu’on me serve quand même le même plat que de repartir sans manger."
+    },
+    {
+      "voice": "Carla Bhem",
+      "text": "Laisse-les finir. S’il t’a répondu, ne me dis pas ce qu’il a dit. Je vais à l’arrêt où je l’ai perdu de vue, avec les billets. S’il me dit non, je veux voir comment il le dit."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,177\n[At the center each of you sees one being: the wind that can pronounce a word in every atmosphere at once, and the first letter that will not leave its mouth.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Carla, I can get your words to any room with air in it. I’m willing to carry one thing you say, including a refusal. Wanda, if the restaurant started calling a name before it put the plate down, whose name would make you get up?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Carla, I carried your sentence to him. To keep anyone else from hearing it, I had to hold back the same sound in every other atmosphere. There are people who stopped midway through saying twelve, and they’re still waiting to finish. Do you want me to carry anything else before I let them?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "They’ve finished saying twelve. Most went on to thirteen. One person started counting over, much slower, and I stayed to hear them get that far again. Carla, there are things I can carry to the stop that I can’t bring back from it. How he looks when he says no is one of them."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Wanda",
+      "text": "She had an empty plate right there and didn’t have to use it. I liked that she sat beside you instead of across."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Carla Bhem",
+      "text": "I didn’t expect the driver to ask you that. The question could change both fares without either of you moving a hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marguerite de Valois",
+      "text": "She remembered the missing tile with both hands busy. You could have told her before she picked up the plate."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bobby Dupea",
+      "text": "You thought the request was in the music. I like that he could reach the cuff only once you stopped."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Wanda",
+        "lang": "it",
+        "line": "La cameriera mi portò un piatto vuoto e si sedette accanto a me. Aveva il pranzo in una busta di carta, preparato da sua figlia. Divise in due un uovo sodo senza usare il piatto. Se mi invitate a pranzo, sedetevi prima di servirmi.",
+        "translation": "The waitress brought me an empty plate and sat down beside me. She had her lunch in a paper bag, prepared by her daughter. She split a hard-boiled egg in two without using the plate. If you invite me to lunch, sit down before serving me."
+      },
+      {
+        "id": "P2",
+        "voice": "Bobby Dupea",
+        "lang": "it",
+        "line": "Da quando mio padre non parlava più, alzava la mano ogni volta che smettevo di suonare. Per un mese ripresi a suonare ogni volta. Una sera gli portai lo spartito perché mi mostrasse da dove riprendere. Mi abbottonò il polsino.",
+        "translation": "Once my father could no longer speak, he would raise his hand every time I stopped playing. For a month I started playing again every time. One evening I brought him the sheet music so he could show me where to start again. He buttoned my cuff."
+      },
+      {
+        "id": "P3",
+        "voice": "Marguerite de Valois",
+        "lang": "ja",
+        "line": "私が台所の割れたタイルを取り替えた日、母はいつもどおりそこをまたいだ。私が新しいタイルを指さすと、母は熱い皿を両手に持ったまま立ち止まった。あなたたちが次に床を直すときは、母が皿を置くまで待ってほしい。",
+        "translation": "On the day I replaced the broken kitchen tile, my mother stepped over that spot as usual. When I pointed at the new tile, my mother stopped, still holding the hot plate in both hands. The next time you fix the floor, I want you to wait until my mother sets down the plate."
+      },
+      {
+        "id": "P4",
+        "voice": "Carla Bhem",
+        "lang": "zh",
+        "line": "末班车停下时，他把手伸进口袋，我也把手伸进口袋。谁也没把手拿出来。司机等了一会儿，问我们是不是一起的。以后你们坐这班车，别替我点头。",
+        "translation": "When the last bus stopped, he put his hand in his pocket, and I put my hand in my pocket too. Neither of us took our hand out. The driver waited a little while and asked whether we were together. If you take this bus in the future, don't nod on my behalf."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Wanda",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Carla Bhem",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marguerite de Valois",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bobby Dupea",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Da quando mio padre non parlava più, alzava la mano ogni volta che smettevo di suonare. Per un mese ripresi a suonare ogni volta. Una sera gli portai lo spartito perché mi mostrasse da dove riprendere. Mi abbottonò il polsino.",
+  "translation": "Once my father could no longer speak, he would raise his hand every time I stopped playing. For a month I started playing again every time. One evening I brought him the sheet music so he could show me where to start again. He buttoned my cuff."
+}
