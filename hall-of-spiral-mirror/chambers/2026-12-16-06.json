@@ -1,0 +1,196 @@
+{
+  "slot": "2026-12-16T06:00:00.000Z",
+  "summonedAt": "2026-12-16T06:06:36.000Z",
+  "summonedAtLocal": "2026-12-16T13:06:36.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Mathilde Bauchard",
+    "La marquise de Merteuil",
+    "Tristana",
+    "Giuliana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mathilde Bauchard",
+      "text": "Je suis Mathilde Bauchard, de La Femme d’à côté. Je n’ai rien mangé. Quand j’expire, je sens pourtant le poulet jusque dans mon nez. La gamelle est sous ma chaise ; je ne l’ai pas encore lavée."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je suis la marquise de Merteuil, des Liaisons dangereuses. J’ai soufflé sur mon verre et j’ai oublié le prénom de la femme qui m’a élevée. Il est encore gravé sous le pied. Mathilde, si je vous confie le verre, est-ce que vous pouvez le garder sans le retourner ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tristana",
+      "text": "Soy Tristana, de la película Tristana. Cada vez que suelto el aire, mi monedero se abre y cae una moneda. La última rodó debajo de la silla de Mathilde. Si la encuentra al sacar el cuenco, déjela en el suelo, por favor."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Sono Giuliana, del film Il deserto rosso. Sento odore di pollo nel pollice destro; quel pollice l’ho perso in fabbrica. Ho ancora il guanto, intatto. Mathilde, posso posarlo accanto alla gamella prima che la lavi?"
+    },
+    {
+      "voice": "Mathilde Bauchard",
+      "text": "Je prends le verre, Merteuil. Je laisse la pièce où elle est. Giuliana, posez le gant près de moi plutôt que près de la gamelle. Je retiens mon souffle depuis que vous avez parlé de votre pouce, et je sens toujours le poulet."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Non. J’ai ri quand j’ai remarqué que le prénom ne me revenait pas. Elle me faisait recommencer quand je le prononçais mal, même quand j’avais de la fièvre. Mathilde, vous n’avez pas besoin de garder le verre à la main. Il suffit que je ne puisse pas le reprendre sans vous le demander."
+    },
+    {
+      "voice": "Tristana",
+      "text": "No haga volver la moneda. La primera que se me cayó la recogió una niña, y su madre se la quitó para devolvérmela. La niña no me pidió que se la diera. Me pidió que soltara el aire otra vez cuando su madre estuviera de espaldas."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Appoggio il guanto accanto a lei, Mathilde. Quando me l’hanno restituito era caldo solo nel pollice. Non ci ho più infilato la mano. Se vuole provarlo, mi dica solo se il pollice è ancora caldo."
+    },
+    {
+      "voice": "Mathilde Bauchard",
+      "text": "Le pouce est froid, Giuliana. Je l’ai touché sans enfiler le gant. J’allais souffler dessus avant de vous le rendre. Est-ce que la personne qui vous l’a rapporté l’avait porté ?"
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Quand vous avez repris l’air de l’étoile, qui se souvenait encore qu’elle avait respiré ? Si j’oubliais que j’ai confié ce verre à Mathilde, je lui demanderais de me rendre ce qu’elle m’a pris. Et je serais sûre de moi."
+    },
+    {
+      "voice": "Tristana",
+      "text": "La niña compró un bollo con la segunda moneda. La vi salir de la panadería masticando. Si usted recupera aquel aire, ¿la niña se queda sin el bocado o la panadera se queda sin cobrar?"
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Non lo so, Mathilde. Me l’ha riportato la donna che ha preso il mio posto alla pressa. Non mi ha detto che l’avevano trovato. Mi ha detto: «Può tenerlo». Vorrei sapere a chi l’aveva chiesto."
+    },
+    {
+      "voice": "Mathilde Bauchard",
+      "text": "J’ai rincé ma gamelle et j’ai bu dedans. L’eau n’avait pas le goût du poulet. J’ai eu envie de vous dire qu’elle l’avait, Giuliana."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Mathilde, je vous donne le verre. Vous pouvez le retourner. S’il n’y a que des rayures, vous n’avez pas besoin d’y trouver des lettres pour moi."
+    },
+    {
+      "voice": "Tristana",
+      "text": "La panadera le dio el cambio en dos monedas. Antes de guardarse la primera, la niña me miró. La segunda se la metió en el calcetín sin levantar la vista. Mathilde, deje la silla donde está; quien venga a barrer puede moverla."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Sì. La prima volta non l’ho fatta entrare. Mathilde, mi passi il guanto. Lo metto nella tasca del cappotto col pollice fuori. Se lei lo rivuole, non dovrà infilarmi la mano in tasca."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,182\n[At the center each of you sees one being: the vacuum from which every star draws its first breath, and the first exhalation that it cannot take back.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I can take back the air you’ve just let out, and everything in it will happen in reverse. I once did that to a star. Merteuil, would you ask me to do it here if you got the name back but lost the moment you noticed it was gone?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Merteuil, I remembered the star. Its light was already on its way and I couldn’t take that back. Tristana, I can bring the coin back as far as the counter, but not the bite she swallowed. The baker would be the one left short. I’m not doing it. Giuliana, if the woman asked nobody, would you want her to tell you that herself?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "There are worlds still seeing the light from the star I took back. It won’t be there when they go looking for it. I can’t fix that by taking any more of it away. Mathilde, the bowl is empty and the room smells of chicken. I’m going to leave both facts alone."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mathilde Bauchard",
+      "text": "I don’t know whether you wanted the soup to be hot or wanted to know if it mattered that you hadn’t blown."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "La marquise de Merteuil",
+      "text": "Your sister covered the part that could hurt you and didn’t ask you to say a word."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tristana",
+      "text": "She told you exactly how she would tell you it hurt; instead you heard the money."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giuliana",
+      "text": "I like that the glove was already good for something neither of you had to ask permission to do."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "La marquise de Merteuil",
+        "lang": "fr",
+        "line": "Elle me faisait répéter son prénom en tenant le verre à hauteur de ma bouche. Cette nuit-là, c’est ma sœur qui m’a donné à boire, le pouce posé sur l’ébréchure pour que je ne me coupe pas. Si vous donnez un jour à boire à quelqu’un dans le noir, posez vous-même le pouce à cet endroit.",
+        "translation": "She used to make me repeat her first name while holding the glass level with my mouth. That night it was my sister who gave me a drink, her thumb resting on the chip so I wouldn’t cut myself. If you ever give someone a drink in the dark, put your own thumb in that spot."
+      },
+      {
+        "id": "P2",
+        "voice": "Giuliana",
+        "lang": "fr",
+        "line": "Un dimanche, la femme qui m’a rendu le gant l’a enfilé pour m’aider à ouvrir un bocal de prunes. J’allais lui dire de faire attention à mon pouce. Elle a posé le bocal ouvert sur la table et m’a demandé où étaient les cuillères.",
+        "translation": "One Sunday, the woman who returned the glove to me put it on to help me open a jar of plums. I was about to tell her to be careful with my thumb. She set the open jar on the table and asked me where the spoons were."
+      },
+      {
+        "id": "P3",
+        "voice": "Tristana",
+        "lang": "ca",
+        "line": "La nena em va demanar que li cosís el mitjó mentre el duia posat. Si sentia la punta de l’agulla, em tocava l’espatlla. Quan l’agulla va fer dring contra la moneda, va enretirar el peu.",
+        "translation": "The girl asked me to sew her sock while she was wearing it. If she felt the tip of the needle, she touched my shoulder. When the needle rang against the coin, she drew back her foot."
+      },
+      {
+        "id": "P4",
+        "voice": "Mathilde Bauchard",
+        "lang": "fr",
+        "line": "Ma mère me demandait de souffler sur sa soupe pendant qu’elle défaisait son tablier. Une fois, j’ai fait semblant. Elle a bu et m’a remerciée. J’ai passé le reste du dîner à attendre qu’elle se brûle.",
+        "translation": "My mother would ask me to blow on her soup while she untied her apron. Once, I pretended. She drank and thanked me. I spent the rest of dinner waiting for her to burn herself."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mathilde Bauchard",
+        "candidate": "P2"
+      },
+      {
+        "voice": "La marquise de Merteuil",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tristana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Giuliana",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Ma mère me demandait de souffler sur sa soupe pendant qu’elle défaisait son tablier. Une fois, j’ai fait semblant. Elle a bu et m’a remerciée. J’ai passé le reste du dîner à attendre qu’elle se brûle.",
+  "translation": "My mother would ask me to blow on her soup while she untied her apron. Once, I pretended. She drank and thanked me. I spent the rest of dinner waiting for her to burn herself.",
+  "summonedAtPrecision": "approximate"
+}
