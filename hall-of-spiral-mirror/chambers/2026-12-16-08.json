@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T08:00:00.000Z",
+  "summonedAt": "2026-12-16T07:57:47.289Z",
+  "summonedAtLocal": "2026-12-16T14:57:47.289+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Monsieur Hire",
+    "Carmen",
+    "Maddalena Cecconi",
+    "Estella"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Monsieur Hire",
+      "text": "Je suis Monsieur Hire, du film Monsieur Hire. J’ai lavé ma main gauche deux fois. Elle sent encore l’huile de friture. J’ai gardé un morceau dans le sachet. Je vais l’ouvrir devant ces volets, pas devant la lumière."
+    },
+    {
+      "voice": "Carmen",
+      "text": "Soy Carmen, de la película Carmen de Carlos Saura. Al salir de la cocina noté algo bajo el talón. Eran doce dólares doblados dentro del zapato izquierdo. Si desde aquí se ve quién los puso, no me lo digan todavía."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Sono Maddalena Cecconi, del film Bellissima. Da quando mia figlia è partita mi viene fame all’ora in cui davo da mangiare a lei. Ho portato il suo tegamino. Vorrei usarlo per farmi la cena, ma se da lì si vede già quanto ne lascerò, per favore chiudete anche l’altro battente."
+    },
+    {
+      "voice": "Estella",
+      "text": "Je suis Estella, du roman Les Grandes Espérances de Charles Dickens. Chez moi, quand je ferme mes volets, c’est l’appartement d’en face qui s’assombrit. J’ai apporté mon tabouret. Avant de toucher aux volets ici, je veux voir qui rentre en face."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Maddalena, je peux mettre mon morceau dans votre casserole. Je l’avais gardé pour le livreur. Il ne m’a pas dit qu’il avait faim. J’ai conclu ça parce qu’il regardait le sachet quand je lui parlais. Je n’ai pas pensé qu’il attendait peut-être simplement de pouvoir partir."
+    },
+    {
+      "voice": "Carmen",
+      "text": "Mientras me hablaban a la salida, dejé el dinero bajo el talón. Me dolía. Esperé a que se dieran la vuelta para sacarlo. Hire, ¿qué hizo el repartidor cuando usted dejó de hablarle?"
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Lasci il pezzo nel sacchetto. Se me lo tiene aperto, ne prendo un po’ io. Quando avevo il mestolo sopra il piatto di mia figlia non l’ho mai sentita dire che non aveva fame. La prima volta che si è servita da sola ha preso soltanto il pane."
+    },
+    {
+      "voice": "Estella",
+      "text": "J’ai fermé un battant. En face, quelqu’un est arrivé en haut de l’escalier. J’ai entendu le déclic de l’interrupteur, mais la lumière ne s’est pas allumée. Je ne sais toujours pas qui est rentré. Je l’entends appuyer une deuxième fois."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Il a descendu une marche et s’est arrêté. J’avais encore la main sur la poignée. J’ai attendu qu’il reparte, puis j’ai attendu qu’il revienne. Maddalena, je tiens le sachet ouvert. Estella, pendant que nous parlons, est-ce que vous entendez encore quelqu’un de l’autre côté ?"
+    },
+    {
+      "voice": "Carmen",
+      "text": "Voy a dejar dos de los doce dólares en el escalón que dejó libre el repartidor. Quiero saber si se los puede llevar sin tener que pedir permiso. Hire, si vuelve, quite la mano del picaporte antes de hablarle."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Ne ho mangiato un pezzo. L’ho inghiottito quasi intero, come faccio a casa quando non voglio che si senta che sto mangiando. Estella, da dove sei tu mi senti se mastico piano? Per ora lascia l’altro battente com’è."
+    },
+    {
+      "voice": "Estella",
+      "text": "Maddalena, j’entends le papier du sachet, pas vos dents. En face, la personne ne touche plus à l’interrupteur. Elle vient de frapper à une porte. J’aimerais savoir si c’était à cette porte qu’elle allait quand il y avait encore de la lumière."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "J’ai retiré ma main de la poignée. Je laisse le sachet ouvert devant ma porte, pas à côté des billets. Je ne veux pas que quelqu’un ait à décider si l’un est le prix de l’autre. Je rentre. Si j’entends le papier, je ne rouvrirai pas."
+    },
+    {
+      "voice": "Carmen",
+      "text": "Al subir vi que había dejado los billetes justo donde él tendría que apoyar el pie. Los he puesto contra la pared. Si vuelve a parar en ese escalón, no tendrá que agacharse para seguir subiendo."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Ho fatto abbrustolire una fetta di pane nel tegamino. La sto mangiando sopra il fornello, così non sporco il piatto. Estella, se bussano di nuovo me lo dici? Non voglio smettere di masticare per sentirlo."
+    },
+    {
+      "voice": "Estella",
+      "text": "Maddalena, on vient de frapper une deuxième fois. Oui, montrez-moi l’autre porte. Ne me montrez pas qui aurait ouvert. J’ai reculé mon tabouret. Je vais rouvrir le battant et rester debout sur le côté."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,184\n[At the center each of you sees one being: the light by which every possible future is visible, and the first future that closes its shutters against that light.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I can show everyone a future except the person who lives in it. Estella, close one shutter. I want to see whether you can choose whose future goes dark, or only whose window."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "It wasn’t. I can show you the door they meant to knock on. I can’t show you why they changed their mind. Estella, if the person inside opens up, do you still want me to show you the other door?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "It was the blue door on the floor above. I can leave it visible if you want, but I won't show you who would have opened it. I was going to tell you who knocks next. I find I’d rather wait by the window with you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Estella",
+      "text": "The first person to use your stool left you something you could see without seeing them."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Monsieur Hire",
+      "text": "I can hear the first two folds from across the landing. I don't know why there had to be a third."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Carmen",
+      "text": "She came back for the very thing she already had in her pocket."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maddalena Cecconi",
+      "text": "I had expected her to want you to open the door. I didn’t expect her to stop at the salt."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Maddalena Cecconi",
+        "lang": "es",
+        "line": "Mi hija volvió una noche en que yo estaba comiendo pan de pie. En vez de llamar, empujó un sobrecito de sal por debajo de la puerta. Lo guardé sin abrir porque el pan ya estaba salado. Si lo encuentran, prueben primero un grano.",
+        "translation": "My daughter came back one night when I was eating bread standing up. Instead of knocking, she pushed a little packet of salt under the door. I kept it unopened because the bread was already salty. If you find it, taste one grain first."
+      },
+      {
+        "id": "P2",
+        "voice": "Monsieur Hire",
+        "lang": "es",
+        "line": "Dejé la bolsa abierta para no oír cómo la abrían. Alguien dobló el papel tres veces antes de irse. A la tercera levanté la mano para llamar a mi propia puerta.",
+        "translation": "I left the bag open so I wouldn’t hear them opening it. Someone folded the paper three times before leaving. On the third I raised my hand to knock on my own door."
+      },
+      {
+        "id": "P3",
+        "voice": "Estella",
+        "lang": "es",
+        "line": "Os dejo mi taburete. Junto a la puerta azul se puede poner de lado sin estorbar a quien suba. Yo lo había llevado para ver quién llegaba; la primera persona que lo usó dejó encima los zapatos mojados y entró descalza.",
+        "translation": "I leave you my stool. Beside the blue door it can be put to one side without getting in the way of anyone coming up. I had brought it to see who arrived; the first person to use it left their wet shoes on top and went in barefoot."
+      },
+      {
+        "id": "P4",
+        "voice": "Carmen",
+        "lang": "es",
+        "line": "Cuando iba a salir sola por primera vez, mi hija me pidió dos billetes. Se los metí en el bolsillo del abrigo. Volvió desde la puerta, me los puso en la mano y me los pidió otra vez. Si un día os los pide a vosotros, no le toquéis el abrigo.",
+        "translation": "When she was about to go out alone for the first time, my daughter asked me for two bills. I put them in her coat pocket. She came back from the door, put them in my hand, and asked me for them again. If one day she asks you for them, don’t touch her coat."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maddalena Cecconi",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Monsieur Hire",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Estella",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Carmen",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "es",
+  "line": "Os dejo mi taburete. Junto a la puerta azul se puede poner de lado sin estorbar a quien suba. Yo lo había llevado para ver quién llegaba; la primera persona que lo usó dejó encima los zapatos mojados y entró descalza.",
+  "translation": "I leave you my stool. Beside the blue door it can be put to one side without getting in the way of anyone coming up. I had brought it to see who arrived; the first person to use it left their wet shoes on top and went in barefoot."
+}
