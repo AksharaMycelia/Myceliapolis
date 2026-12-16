@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T02:00:00.000Z",
+  "summonedAt": "2026-12-16T02:00:00.002Z",
+  "summonedAtLocal": "2026-12-16T09:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Marguerite de Valois",
+    "J. J. Hunsecker",
+    "Celestina",
+    "Jean-Baptiste Grenouille"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Marguerite de Valois",
+      "text": "Je suis Marguerite de Valois, dans La Reine Margot. J’ai posé ma pièce de monnaie au pied de la porte avant de faire le tour. La pièce est toujours là, contre le même carreau cassé. La porte a disparu. Si la navigatrice sait où elle était, je voudrais qu’elle me le dise sans se retourner."
+    },
+    {
+      "voice": "J. J. Hunsecker",
+      "text": "Je suis J. J. Hunsecker, dans Sweet Smell of Success. Laissez votre pièce là une minute. Depuis que la porte a disparu, j’entends gratter sous le carreau cassé. J’ai la boîte de poulet contre moi. Je voudrais la faire passer avant de savoir qui a payé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Celestina",
+      "text": "Soy Celestina, de La Celestina. Traigo la llave de una caja que sigue pagando desde que enterré a su dueño. Anoche la cerré y el aceite se calentó igual. Haga pasar el pollo. Si después oye caer otra moneda, dígame de qué lado cayó."
+    },
+    {
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "Je suis Jean-Baptiste Grenouille, dans Le Parfum de Patrick Süskind. Je ne sens pas ma propre peau. J’ai gardé mon mouchoir sous ma chemise toute la journée. Si quelqu’un est de l’autre côté, passez-le avant la boîte. Après, on ne saura plus si c’est moi ou le poulet qu’il sent."
+    },
+    {
+      "voice": "Marguerite de Valois",
+      "text": "Cinq de vos doigts ou cinq des miens ? Quand j’étais petite, ma mère me faisait passer par une ouverture derrière son lit. Chaque année elle me demandait si je pouvais encore y passer. Je pensais qu’elle espérait que oui. La première fois que j’ai dit non, elle a fait remettre le lit contre le mur. Je vais mesurer avec ma main."
+    },
+    {
+      "voice": "J. J. Hunsecker",
+      "text": "Je lui laisserais prendre la boîte. Je garderais l’étiquette. Le livreur m’a appelé par le nom qui est dessus et j’ai répondu sans même le lire. Grenouille, passez votre mouchoir d’abord. Je garde le couvercle fermé jusque-là."
+    },
+    {
+      "voice": "Celestina",
+      "text": "Yo le puse esta llave en el bolsillo al hombre antes de enterrarlo. Cuando volvió a mi mesa, tenía un diente limado. Marguerite, cuando encuentre el sitio, déjeme ponerla ahí. No la empuje si nadie la pide."
+    },
+    {
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "Je lui laisserais le mouchoir. Je le pose près de votre pièce, le côté qui touchait ma peau au-dessus. Marguerite, ne dites pas à qui il est. La dernière personne à qui j’ai demandé quelle odeur j’avais m’a répondu que je ne sentais pas mauvais."
+    },
+    {
+      "voice": "Marguerite de Valois",
+      "text": "À cinq doigts, ma main rencontre le carreau cassé. Il est debout maintenant. Celestina, vous pouvez poser votre clé contre le bord. Je ne la pousserai pas. Navigatrice, je voudrais savoir si vous avez touché la porte ou si cinq doigts, c’est la dernière distance dont vous vous souvenez."
+    },
+    {
+      "voice": "J. J. Hunsecker",
+      "text": "Je décolle l’étiquette sans la lire. Le livreur m’avait déjà mis la boîte dans les mains quand il a dit le nom. Navigatrice, vous la lui auriez rendue si vous aviez déjà senti la chaleur à travers le carton ?"
+    },
+    {
+      "voice": "Celestina",
+      "text": "Apoyo la llave de costado en el borde, para que puedan agarrarla desde el otro lado. No quito el dedo todavía. Navegante, cuando se queda ciega, ¿suelta lo que tiene en la mano o lo aprieta más?"
+    },
+    {
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "Je sens de la sueur au bord du carreau depuis qu’il est debout. Navigatrice, si je me tais, est-ce que vous pouvez me dire combien de personnes respirent ici ? Ne me comptez pas à part."
+    },
+    {
+      "voice": "Marguerite de Valois",
+      "text": "Ne lâchez pas la poignée. Je fais rouler ma pièce sous le carreau, sans toucher à la clé. Si elle tombe à vos pieds, laissez-la là. Je veux aller la reprendre par la porte, sans que vous ayez à vous retourner."
+    },
+    {
+      "voice": "J. J. Hunsecker",
+      "text": "Je pousse la boîte jusqu’au carreau sans toucher au mouchoir. Une main se glisse sous le carton et le soulève juste assez pour qu’il ne frotte plus contre le bord. Je retire mes mains. Je ne demande pas qui c’est."
+    },
+    {
+      "voice": "Celestina",
+      "text": "Al levantarse el cartón, la llave rueda un poco. La paro con la uña para que no se vaya con el pollo. La dejo en el borde. Si alguien la quiere, que la pida aparte."
+    },
+    {
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "Je sens sur la main qui a pris la boîte le même savon que sur mon mouchoir. Je le pousse à portée de ses doigts. Si quelqu’un le prend, ne lui demandez rien à ma place. Je voudrais entendre ce qu’on dit quand on ne sait pas encore ce qu’on attend de vous."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,178\n[At the center each of you sees one being: a lighthouse whose light is visible from every world, and a navigator who goes blind whenever that light reaches her.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Marguerite, the door was five finger-widths beyond the coin. I’m not turning around. J. J. and Grenouille, if whatever is scratching reached through that spot now, what would each of you actually let it take?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Marguerite, I measured it with my own hand, but I was on the other side. J. J., no, I’d have kept it for the warmth. Celestina, I grip harder; I just found out I’ve been gripping the missing handle. Grenouille, I counted five breaths besides mine. For a moment I couldn't tell which side I was counting from."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Marguerite, the coin stopped against my foot. I’m going to turn the light so it comes through the door from this side. You’ll see the opening. I won’t see you come in."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "J. J. Hunsecker",
+      "text": "I thought he’d waited for someone to take the weight. He’d needed to feel their fingers."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Celestina",
+      "text": "You set two places the first time. When you went into the kitchen, you only took one chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "I’d been keeping track of who the coat smelled like. The boy gave it something to smell like next."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marguerite de Valois",
+      "text": "I’d thought she wanted to know whether you still fit. I hadn’t considered she was asking whether the two of you still fit."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Celestina",
+        "lang": "es",
+        "line": "Cuando murió mi madre, el cocinero me dijo que ella había dejado pagadas cien comidas. El primer jueves puse dos cucharas, pero él comió de pie en la cocina. El jueves siguiente llevé mi silla a la cocina. La otra se quedó en el comedor.",
+        "translation": "When my mother died, the cook told me that she had left a hundred meals paid for. The first Thursday I set out two spoons, but he ate standing up in the kitchen. The following Thursday I took my chair into the kitchen. The other one stayed in the dining room."
+      },
+      {
+        "id": "P2",
+        "voice": "J. J. Hunsecker",
+        "lang": "th",
+        "line": "คนส่งอาหารกลับมาเอาถุงมือข้างซ้ายที่ลืมไว้บนราวบันได พวกเธอถามเขาว่าถอดออกทำไม เขาบอกว่าคนรับกล่องไม่พูดอะไร เขาต้องรอจนรู้สึกว่านิ้วของอีกคนแตะนิ้วเขาก่อนถึงจะปล่อยมือ",
+        "translation": "The delivery man came back for the left glove he’d left on the stair railing. You asked him why he’d taken it off. He said the person taking the box didn’t say anything. He had to wait until he felt the other person’s fingers touch his before he could let go."
+      },
+      {
+        "id": "P3",
+        "voice": "Marguerite de Valois",
+        "lang": "es",
+        "line": "Mi madre mandó arrimar la cama a la pared el día que le dije que ya no cabía detrás. Yo todavía cabía si ella me soltaba la mano. Si apartan la cama, no se pongan enfrente del hueco. Desde ahí parece que el niño viene a buscarlos.",
+        "translation": "My mother had the bed moved against the wall the day I told her I no longer fit behind it. I still fit if she let go of my hand. If you move the bed away, don’t stand in front of the opening. From there it looks as though the child is coming to find you."
+      },
+      {
+        "id": "P4",
+        "voice": "Jean-Baptiste Grenouille",
+        "lang": "es",
+        "line": "Mi hija se durmió con mi abrigo puesto y al despertar dijo que ya olía a ella. Años después se lo puso a su hijo y le dijo que olía a su abuelo. El niño se guardó media mandarina en el bolsillo y salió a jugar.",
+        "translation": "My daughter fell asleep with my coat on and, when she woke up, said it now smelled like her. Years later she put it on her son and told him it smelled like his grandfather. The boy put half a mandarin in his pocket and went out to play."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "J. J. Hunsecker",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Celestina",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jean-Baptiste Grenouille",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marguerite de Valois",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Mi hija se durmió con mi abrigo puesto y al despertar dijo que ya olía a ella. Años después se lo puso a su hijo y le dijo que olía a su abuelo. El niño se guardó media mandarina en el bolsillo y salió a jugar.",
+  "translation": "My daughter fell asleep with my coat on and, when she woke up, said it now smelled like her. Years later she put it on her son and told him it smelled like his grandfather. The boy put half a mandarin in his pocket and went out to play."
+}
