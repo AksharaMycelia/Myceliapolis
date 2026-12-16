@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T09:00:00.000Z",
+  "summonedAt": "2026-12-16T09:02:23.423Z",
+  "summonedAtLocal": "2026-12-16T16:02:23.423+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Nelly Lenz",
+    "Marnie",
+    "Hélène",
+    "Pepa"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nelly Lenz",
+      "text": "Je suis Nelly Lenz, du film Phoenix. Je me suis lavé les mains deux fois et elles sentent encore le poulet. J’ai gardé le seau vide. Je voudrais rendre les douze dollars à la personne à qui ils manquent. Je ne sais pas s’il y en a une."
+    },
+    {
+      "voice": "Marnie",
+      "text": "Soy Marnie, de la película Marnie. Cuando alguien dice mi nombre, mi mandíbula se mueve aunque yo no quiera. Nelly, mira esta tarjeta y dime si la reconoces. Si tiene un nombre, no lo leas en voz alta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je suis Hélène, du film Les Dames du bois de Boulogne. Quand je ferme la bouche, j’entends quelqu’un respirer derrière ce mur. Marnie, je ne te demanderai pas de me montrer la carte. Je voudrais qu’on puisse ouvrir à la personne derrière le mur sans lui demander son nom."
+    },
+    {
+      "voice": "Pepa",
+      "text": "Soy Pepa, de la película Mujeres al borde de un ataque de nervios. Esta mañana le di a una mujer una moneda con una muesca en el canto. Acabo de encontrarla en mi bolsillo. Antes de volver a gastarla quiero saber si la mujer pudo comprar el pan."
+    },
+    {
+      "voice": "Nelly Lenz",
+      "text": "Je ne reconnais pas la carte, Marnie. Je te la rends par le coin, je ne veux pas y laisser de gras. Pepa, si tu revois la femme, demande-lui combien elle a payé son pain avant de lui montrer la pièce. À la caisse, on m’a dit que c’était payé. Je n’ai pas demandé par qui parce que j’avais peur que la caissière annule la commande."
+    },
+    {
+      "voice": "Marnie",
+      "text": "Pongo la tarjeta boca abajo en la silla de este lado. Cuando me la devolviste, Nelly, me mordí la mejilla. Hélène, ¿la persona que oyes dijo algo mientras Nelly tenía la tarjeta?"
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je n’ai pas entendu de mot. Quand Nelly t’a rendu la carte, j’ai entendu une inspiration, puis plus rien. Il y a un jour au ras du sol. J’y glisse mon morceau de cristal en laissant la moitié dépasser de ce côté."
+    },
+    {
+      "voice": "Pepa",
+      "text": "La mujer ya tenía el pan en la mano, Nelly. Le puse la moneda en la otra delante de toda la cola y me fui antes de que pudiera decirme nada. Hélène, si la persona de ahí te contesta, no le preguntes por el pan. No sé si es ella."
+    },
+    {
+      "voice": "Nelly Lenz",
+      "text": "Je voudrais savoir si quelqu’un a cherché les douze dollars sans savoir qu’ils avaient servi. J’ai pensé à poser le seau sur la chaise libre. Je le garde à mes pieds. Si quelqu’un vient, je ne veux pas qu’il pense qu’il doit prendre le seau pour s’asseoir."
+    },
+    {
+      "voice": "Marnie",
+      "text": "Me guardo la tarjeta para dejar libre la silla. Quiero saber si la persona de detrás del muro ya respiraba antes de que yo dijera mi nombre. Si nadie la oyó entonces, no voy a repetirlo para hacer la prueba."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je ne l’ai entendue qu’après. J’étais trop loin du mur quand tu t’es présentée. Je voudrais savoir si on peut ouvrir de l’autre côté. Je retire ma main du cristal. Il a bougé et je ne sais pas si c’était moi."
+    },
+    {
+      "voice": "Pepa",
+      "text": "Quiero saber si llegó a casa con el pan o si se comió un trozo por el camino. Al salir de la tienda oí que alguien me llamaba y apreté el paso. Creí que así le ahorraba tener que darme las gracias."
+    },
+    {
+      "voice": "Nelly Lenz",
+      "text": "Je recule avec le seau. Je ne veux pas qu’on entende « douze dollars » avant d’avoir choisi d’ouvrir. À la caisse, j’ai tendu la main dès que j’ai entendu « c’est payé ». Je n’ai pas attendu de voir à qui la caissière tendait le seau."
+    },
+    {
+      "voice": "Marnie",
+      "text": "Si abre, no voy a preguntarle si dijo mi nombre. La primera vez que se me movió la mandíbula, una mujer me acercó un vaso y dijo que yo le había pedido agua. Me la bebí toda. Tenía sed."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je retire le cristal avant que tu frappes. Le bout qui était sous le mur est mouillé. J’attendais une voix; je n’avais pas pensé que quelqu’un pourrait ramper jusqu’ici. Je recule pour dégager le sol devant le mur."
+    },
+    {
+      "voice": "Pepa",
+      "text": "Dejo la moneda en el bolsillo. Si no es ella, mañana vuelvo a la panadería y le pregunto a la panadera qué pasó después de que me fui. Puedo esperar a que salga el último cliente."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,185\n[At the center each of you sees one being: the sovereign who has the power to summon everyone who will ever live, and the first guest who decides whether to attend before being born.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "When I call an unborn guest by name, everyone they would ever meet gets a chair. I’ve put one chair on each side of the wall instead. Marnie, put the card on whichever chair you like, face up or face down. I won't read it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Hélène, it does open from the other side. I’ve never had to knock on a wall before: until now I could always make the person I wanted appear. I’m going to knock once. Pepa, if it’s the woman from the shop, let her say what she wanted before you show her the coin."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I knocked once. Someone knocked back from low down, just above the wet mark. I could call them in. Instead I’m moving my chair so that if they do come through, they won’t have to crawl under it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nelly Lenz",
+      "text": "She wanted to know the temperature at the instant you took it. Nothing you could pay her would answer that."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marnie",
+      "text": "Growing tall enough to reach the table didn’t make the floor the wrong place."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "She knew how low to wipe before she knew why you were knocking."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pepa",
+      "text": "You went back and measured the walk, but you didn’t put words in her mouth the second time."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hélène",
+        "lang": "ja",
+        "line": "私が初めて家の戸を叩いたとき、母は誰かと聞かず、ぞうきんを持ってきた。私はまだ立てなかったから、母は手をつくところだけ拭いてくれた。おまえたちには、ぞうきんの場所だけ教えておく。流しの下だ。",
+        "translation": "When I knocked on the door of our house for the first time, my mother did not ask who it was and brought a rag. Because I could not stand yet, she wiped only the place where I would put my hands. I will tell you only where the rag is. It is under the sink."
+      },
+      {
+        "id": "P2",
+        "voice": "Marnie",
+        "lang": "pl",
+        "line": "Babcia co wieczór stawiała mi szklankę wody na podłodze, bo nie sięgałam do stołu. Potem już sięgałam do stołu, a i tak klękałam przy tej szklance. Tylko tej wody nie kazała mi wypijać do końca.",
+        "translation": "Grandma put a glass of water on the floor for me every evening because I couldn’t reach the table. Later I could reach the table, but I still knelt beside that glass. That was the only water she didn’t tell me to finish."
+      },
+      {
+        "id": "P3",
+        "voice": "Nelly Lenz",
+        "lang": "zh",
+        "line": "我回店裡時，有個女人坐在收銀台旁邊。她沒問我錢的事，只伸手摸了摸空桶的底，問我拿走的時候是不是也這麼涼。你們要是遇見她，別替我說我忘了。",
+        "translation": "When I went back to the shop, a woman was sitting next to the cash register. She didn’t ask me about the money; she just reached out and felt the bottom of the empty bucket and asked whether it had been this cool when I took it. If you meet her, don’t say on my behalf that I forgot."
+      },
+      {
+        "id": "P4",
+        "voice": "Pepa",
+        "lang": "zh",
+        "line": "我走得很快，因为只要没听清，就能当那是她在谢我。后来我回去数过，从面包店到拐角不过十九步。你们若在那里听见有人喊，不必替我认出她。停下来的时候，把手从口袋里拿出来。",
+        "translation": "I walked very fast, because as long as I hadn’t heard clearly, I could take it to be her thanking me. Later I went back and counted: from the bakery to the corner was only nineteen steps. If you hear someone call there, you need not recognize her for me. When you stop, take your hands out of your pockets."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nelly Lenz",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marnie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Pepa",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pl",
+  "line": "Babcia co wieczór stawiała mi szklankę wody na podłodze, bo nie sięgałam do stołu. Potem już sięgałam do stołu, a i tak klękałam przy tej szklance. Tylko tej wody nie kazała mi wypijać do końca.",
+  "translation": "Grandma put a glass of water on the floor for me every evening because I couldn’t reach the table. Later I could reach the table, but I still knelt beside that glass. That was the only water she didn’t tell me to finish."
+}
