@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T04:00:00.000Z",
+  "summonedAt": "2026-12-16T04:00:00.001Z",
+  "summonedAtLocal": "2026-12-16T11:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Oskar Matzerath",
+    "Hélène",
+    "Mecha",
+    "Aurora"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ich heiße Oskar Matzerath, aus dem Roman Die Blechtrommel. Ich bin einmal um unseren Küchentisch gegangen. Seitdem ist die Tür zum Zimmer meiner Mutter auf der anderen Seite. Ich höre die Schublade, die sie immer mit beiden Händen zuziehen muss. Mein Schlüssel passt nicht mehr."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je m’appelle Hélène, du film Les Dames du bois de Boulogne. J’ai une boîte en fer avec de quoi payer un dîner. La femme qui y a mis l’argent est morte. La dernière fois que j’ai pris une pièce, j’ai eu chaud dans la main, mais je n’ai vu personne manger. Oskar, avant de faire refaire la clé, est-ce que vous pourriez demander à votre mère si elle a dîné ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mecha",
+      "text": "Me llamo Mecha, de la película La ciénaga. El animal que vive debajo de mi mesa no come si alguien lo mira. El repartidor sigue en el umbral. Dice que no puede irse hasta que lo vea tragar. Tengo el plato en las rodillas. Quiero que el hombre cobre aunque no lo vea."
+    },
+    {
+      "voice": "Aurora",
+      "text": "Chamo-me Aurora, do filme Tabu. Mecha, posso levar o homem para o corredor. Ontem ouvi alguém mastigar do outro lado de uma porta fechada e partiu-se-me um dente. Ainda tenho o pedaço no bolso. Desta vez quero ficar onde não consiga ouvir."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Hélène, sie sagt, sie hat gegessen. Ich sagte ihr, dass der Schlüssel nicht passt. Da fragte sie, ob sie ihren Teller bis morgen behalten dürfe. Ich habe ihr noch nicht geantwortet."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Oskar, ne lui dites pas à quelle heure vous viendrez. Elle pourrait se lever exprès pour laver son assiette. Mecha, je pose l’argent sur le seuil pour le livreur. Il peut le prendre maintenant. J’ai déjà chaud à la main et personne n’a touché aux pièces."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Sí. Voy a dejar el plato debajo de la mesa sin agacharme. Aurora, llévame contigo. Hélène, dale el dinero en la mano. Si se agacha a recogerlo, va a ver debajo de la mesa."
+    },
+    {
+      "voice": "Aurora",
+      "text": "Venha, Mecha. Vamos descer até à rua. Se eu lhe disser que ainda ouço mastigar, olhe para a minha boca antes de olhar lá para cima."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Hast du gesehen, ob meine Mutter die Tür von innen versetzt hat? Auf der anderen Seite des Tisches habe ich mich gebückt, um einen Löffel aufzuheben. Bis eben habe ich gedacht, ich wäre der Einzige gewesen, der sich bewegt hat."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je ramasse les pièces et je les tends au livreur assez haut pour qu’il n’ait pas à se baisser. J’allais lui demander s’il trouvait ma main chaude. Vous, au milieu, est-ce que quelqu’un avait déjà commencé à attendre ce que vous avez décidé de ne pas faire ?"
+    },
+    {
+      "voice": "Mecha",
+      "text": "Ya estamos en la calle, Aurora. Todavía tengo las rodillas juntas para que no se me caiga el plato. A ti, en el centro: si el repartidor se va sin mirar, ¿puedes dejar sin hacer la llamada de su jefe de mañana sin quitarle también el trabajo de mañana?"
+    },
+    {
+      "voice": "Aurora",
+      "text": "Mecha, ainda ouço mastigar. Olhe para a minha boca; não precisa de separar os joelhos. A si, no meio: se não for a minha boca, pode dizer-me até onde tenho de andar sem me dizer quem está a comer?"
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ich habe ihr gesagt, sie kann den Teller bis morgen behalten. Sie sagte: »Oskar, den Löffel bitte auch.« Ich habe ihn noch in der Hand. Sag mir, was sie getan hat."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Le livreur a pris les pièces sans se pencher. J’ai refermé la boîte vide, mais j’ai toujours chaud à la main. J’attends près de la porte. Il ne m’a pas promis de revenir."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Aurora, te estoy mirando la boca. Hélène, si quieres, baja. No quiero que hagas guardia en el sitio que él acaba de dejar. Mañana voy a tener que servirle otra vez sin saber si comió hoy."
+    },
+    {
+      "voice": "Aurora",
+      "text": "Fechei a boca. O barulho parou antes de os dentes se tocarem. Voltei a abri-la para a chamar, Hélène. Quando chegar cá abaixo, não me conte se ouviu alguma coisa junto à porta. Só quero que venha."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,180\n[At the center each of you sees one being: the force that makes every possible universe exist, and the first possibility it has decided not to bring into being.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve made every universe I could imagine. I’ve never had to decide what doesn’t happen. Mecha, would you let the man go if nobody, including you, could ever check what ate the meal?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Oskar, I did see her. I’ll tell you what she did if you ask again. Hélène, for the first time someone’s waiting for me not to do something. Mecha, I can leave out the call and leave him his shift. Aurora, you might not have to go any farther. Try closing your mouth."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Oskar, she pulled the door toward her while you were picking up the spoon. She left it near enough to hear you. Mecha, tomorrow I’ll leave one phone silent. I won’t make the animal eat today to justify it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oskar Matzerath",
+      "text": "When you dropped it the second time, you waited for something that couldn’t be made to happen by dropping it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "The child could feel where you’d been without having to know whose hand had been there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mecha",
+      "text": "I can stop his boss’s call, but I didn’t think of yours stopping his lunch too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Aurora",
+      "text": "You don’t ask her to keep your tooth, only to be the one who decides what happens to it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Aurora",
+        "lang": "pt",
+        "line": "O pedaço de dente caiu para dentro do forro do casaco. Quando se sentarem com ele vestido, vão senti-lo contra o joelho esquerdo. O casaco é da mulher que desceu para ter comigo. Levem-lho sem tirar o dente; quando o sentir, pode deitá-lo fora.",
+        "translation": "The piece of tooth fell inside the coat lining. When you sit down wearing it, you’ll feel it against your left knee. The coat belongs to the woman who came downstairs to meet me. Take it back to her without removing the tooth; when she feels it, she can throw it away."
+      },
+      {
+        "id": "P2",
+        "voice": "Oskar Matzerath",
+        "lang": "zh",
+        "line": "母親把門拉到還能聽見我說話的地方。後來我又讓湯匙掉了一次，這回沒有彎腰。她沒叫我，門也沒動。你們分我的東西時，別把她的湯匙算進去。",
+        "translation": "Mother pulled the door to a place where she could still hear me speak. Later I let the spoon drop one more time; this time I didn’t bend down. She didn’t call me, and the door didn’t move either. When you divide up my things, don’t count her spoon among them."
+      },
+      {
+        "id": "P3",
+        "voice": "Mecha",
+        "lang": "pt",
+        "line": "No dia seguinte telefonei ao entregador para lhe dizer que podia almoçar antes de vir. Ouvi-o pousar o garfo. Se um dia quiserem dar-me tempo para comer, esperem que eu vos telefone.",
+        "translation": "The next day I called the delivery man to tell him he could have lunch before coming. I heard him put down his fork. If one day you want to give me time to eat, wait for me to call you."
+      },
+      {
+        "id": "P4",
+        "voice": "Hélène",
+        "lang": "zh",
+        "line": "我下楼时，握着扶手站了一会儿。跟在我后面的孩子摸到我刚松手的地方，把另一只手也放了上去。我没问他是谁家的孩子。",
+        "translation": "On my way downstairs, I stood for a while holding the handrail. The child behind me touched the spot I had just let go of and put his other hand there too. I didn’t ask whose child he was."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Aurora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Oskar Matzerath",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mecha",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pt",
+  "line": "No dia seguinte telefonei ao entregador para lhe dizer que podia almoçar antes de vir. Ouvi-o pousar o garfo. Se um dia quiserem dar-me tempo para comer, esperem que eu vos telefone.",
+  "translation": "The next day I called the delivery man to tell him he could have lunch before coming. I heard him put down his fork. If one day you want to give me time to eat, wait for me to call you."
+}
