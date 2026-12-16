@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T14:00:00.000Z",
+  "summonedAt": "2026-12-16T14:00:00.001Z",
+  "summonedAtLocal": "2026-12-16T21:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Dominique Marceau",
+    "Blanche DuBois",
+    "Olivier",
+    "Yvon Targe"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Dominique Marceau",
+      "text": "Je m’appelle Dominique Marceau, de La Vérité. J’ai le porte-monnaie que ma mère m’a laissé. Quand je paie à manger avec son argent, j’ai mal à la dent qui lui faisait mal. Il me reste de quoi acheter un verre de lait froid. Est-ce qu’il y en a ici ?"
+    },
+    {
+      "voice": "Blanche DuBois",
+      "text": "Je m’appelle Blanche DuBois, d’Un tramway nommé Désir. J’ai un verre. Depuis que je suis arrivée ici, mon petit doigt continue de se refermer quand je le pose. Dans la glace, Catherine de Médicis le tient à deux mains. Vous pouvez vous en servir si on trouve du lait. Mais avant, dites-moi si vous voyez une trace de bouche sur le bord. J’ai déjà frotté trois fois."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Olivier",
+      "text": "Je m’appelle Olivier, du Fils, de Jean-Pierre et Luc Dardenne. Je ne vois pas de trace sur le bord. J’ai encore un morceau de poulet dans ce sac. Tout à l’heure, j’ai dû attendre que le livreur se remette à parler pour pouvoir avaler. Cette fois, ne me dites rien pendant que je mâche."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Je m’appelle Yvon Targe, de L’Argent. J’ai une bouteille de lait froid dans ma sacoche. On m’a payé la livraison après m’avoir dit que l’adresse n’existait plus. Madame Marceau, je peux vous la donner. Je ne vous demanderai pas de signer."
+    },
+    {
+      "voice": "Dominique Marceau",
+      "text": "Madame DuBois, je ne vois pas de trace. Monsieur Targe, si vous me donnez le lait, je pourrai le boire sans avoir mal. Je voudrais vous payer un verre seulement. Vous garderez le reste de la bouteille pour la personne qui a donné son adresse."
+    },
+    {
+      "voice": "Blanche DuBois",
+      "text": "Je vous crois tous les deux. Madame Marceau, je pose le verre devant vous. Si vous y buvez, ne l’essuyez pas tout de suite, s’il vous plaît. Je voudrais voir une trace dont je connais la bouche. Dans la glace, Catherine le tient encore. Moi, j’ai réussi à mettre ma main dans ma poche."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Le morceau est encore dans ma joue. Monsieur Targe, si vous lui versez du lait, versez-le d’un peu plus haut, pour que je l’entende. Je voudrais essayer avec ce bruit-là. Ne me demandez pas après si j’ai réussi."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Je tiens la bouteille assez haut pour qu’Olivier entende. Madame Marceau, gardez la pièce dans votre main jusqu’à la première gorgée. Ne me lisez pas l’adresse pendant qu’elle boit."
+    },
+    {
+      "voice": "Dominique Marceau",
+      "text": "J’ai bu. J’ai encore la pièce dans la main et la dent me fait déjà mal. Ma mère attendait que je rentre pour me demander de réchauffer son lait. Je voudrais savoir si elle le buvait froid les soirs où je ne rentrais pas."
+    },
+    {
+      "voice": "Blanche DuBois",
+      "text": "Il y a du lait sur le bord maintenant, à deux endroits. J’aimerais savoir si je pourrais reconnaître l’endroit où vous avez bu sans regarder votre bouche. J’allais vous demander de recommencer. Puis vous avez parlé de la dent. Je laisse le verre où il est."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Quand le bruit du lait s’est arrêté, j’avais encore le morceau dans la bouche. Madame Marceau, j’ai avalé quand vous avez dit « ma mère ». Je voudrais savoir si vous auriez fini votre phrase en sachant que j’attendais ça."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Madame Marceau, je ne prendrai pas la pièce. J’aimerais savoir si on m’a payé pour aller jusqu’à cette porte ou pour que je cesse de la chercher."
+    },
+    {
+      "voice": "Dominique Marceau",
+      "text": "J’aurais fini ma phrase, Olivier. Mais je vous aurais regardé la gorge pour voir si ça avait marché. Monsieur Targe, je remets la pièce dans le porte-monnaie. Madame DuBois, je finirai le lait quand il sera tiède. Je vous rendrai le verre sans le rincer."
+    },
+    {
+      "voice": "Blanche DuBois",
+      "text": "Prenez le temps de finir le lait, Madame Marceau. Si vous avez l’habitude de rincer votre verre, vous pouvez le rincer. Je viens de poser ma main à plat sur la rampe. Dans la glace, Catherine tient toujours le verre à deux mains. Il n’y a personne en face d’elle."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Il reste un peu de peau au fond du sac. Je vais la manger sur la première marche, dos à vous. Madame Marceau, vous pouvez continuer à parler de votre mère si vous en avez envie. Ne le faites pas exprès pour que j’avale."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Je vous avais demandé d’attendre qu’elle ait bu, pas d’éteindre l’adresse. Je descends avec la bouteille entamée. Olivier, ne vous levez pas. Je peux passer de côté."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the law that gives every universe a last day, and the first creature whose life began after its universe ended. Behind her there is a staircase with no yesterday at the bottom.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[A second staircase appears below the first. It continues descending after the last stars above it go dark.] Yvon, the address is still there on the final step. I can read it to you, or leave you to decide where the bottle goes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The law lets the universe downstairs end without reading the address. The sound of the milk pouring lasts longer than the light from the final step.]\nWhat are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Yvon, I let the address go dark like you asked. I can’t tell you what the person who paid was hoping you’d do. But the staircase is still there, and the bottle isn’t empty."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "You’re right, Yvon. You asked me to wait. [At the bottom of the staircase the address appears again, letter by letter. The stars do not.] I won’t read it out. It’s there for you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dominique Marceau",
+      "text": "I like that she puts the cup down before the minute begins. She isn’t measuring how long it takes to heat the milk."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Blanche DuBois",
+      "text": "I expected her to bend down and fill the glass. I like that it’s you who has to do something before she sits."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Olivier",
+      "text": "The denial gave you what the offer couldn’t. I don’t think it would have worked a second time either."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Yvon Targe",
+      "text": "I had taken that scrape for someone moving away. It didn’t occur to me you might need the chair to reach the door at all."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Yvon Targe",
+        "lang": "es",
+        "line": "Al otro lado de la puerta oí cómo arrastraban una silla. De niño tardaba tanto en subirme a una que llamaban por segunda vez antes de que yo alcanzara el pestillo. Con la botella entre las rodillas, esperé a que sonara el pestillo.",
+        "translation": "On the other side of the door I heard someone dragging a chair. As a child I took so long to climb onto one that they knocked a second time before I could reach the latch. With the bottle between my knees, I waited for the latch to make a sound."
+      },
+      {
+        "id": "P2",
+        "voice": "Blanche DuBois",
+        "lang": "es",
+        "line": "El vaso de mi abuela amanecía lleno. La primera vez que dormí en su cama, puse el vaso debajo para ver si también allí se llenaba. Mi madre entró con una jarra y se quedó de pie hasta que encogí las piernas para hacerle sitio. No me preguntó dónde había puesto el vaso.",
+        "translation": "My grandmother’s glass would be full at daybreak. The first time I slept in her bed, I put the glass underneath to see whether it would fill there too. My mother came in with a pitcher and stood until I drew up my legs to make room for her. She didn’t ask me where I had put the glass."
+      },
+      {
+        "id": "P3",
+        "voice": "Olivier",
+        "lang": "es",
+        "line": "El hombre de la botella pasó de lado sin tocarme. Abajo, alguien dijo que no había pedido leche y yo tragué. Si algún día tenéis que bajar, no le pidáis que lo repita.",
+        "translation": "The man with the bottle passed sideways without touching me. Down below, someone said they hadn't ordered milk, and I swallowed. If someday you have to go down, don't ask them to repeat it."
+      },
+      {
+        "id": "P4",
+        "voice": "Dominique Marceau",
+        "lang": "es",
+        "line": "La primera noche que dormí en mi propio piso, mi madre me llamó para preguntarme cuánto tardaba yo en calentarle la leche. Le dije que un minuto. Oí que dejaba la taza en la mesa. Tardó un minuto en colgar.",
+        "translation": "The first night I slept in my own apartment, my mother called to ask me how long I took to warm her milk for her. I told her one minute. I heard her set the cup on the table. She took one minute to hang up."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Yvon Targe",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Blanche DuBois",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Olivier",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dominique Marceau",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "La primera noche que dormí en mi propio piso, mi madre me llamó para preguntarme cuánto tardaba yo en calentarle la leche. Le dije que un minuto. Oí que dejaba la taza en la mesa. Tardó un minuto en colgar.",
+  "translation": "The first night I slept in my own apartment, my mother called to ask me how long I took to warm her milk for her. I told her one minute. I heard her set the cup on the table. She took one minute to hang up."
+}
