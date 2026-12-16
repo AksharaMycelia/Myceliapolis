@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-16T18:00:00.000Z",
+  "summonedAt": "2026-12-16T18:00:00.001Z",
+  "summonedAtLocal": "2026-12-17T01:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Tom Ripley",
+    "Fosca",
+    "Janina Duszejko",
+    "Tião"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Tom Ripley",
+      "text": "Je m’appelle Tom Ripley, du film Le Talentueux Mr Ripley. Je me suis brûlé le palais en mangeant et la peau se détache encore. J’ai douze dollars dans une enveloppe à mon nom. Si vous retrouvez la personne qui a fermé l’enveloppe, j’aimerais que vous lui demandiez si elle comptait me voir revenir."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Mi chiamo Fosca, dal film Passione d’amore. Mia madre è morta. Il punto del polso dove mi teneva col pollice è ancora caldo. Questo ditale è mio. Vorrei che qualcuno lo portasse fuori di qui senza farsi dire da chi l’ho avuto."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "Nazywam się Janina Duszejko, z powieści Prowadź swój pług przez kości umarłych. Ten klucz jest mój. Pasuje do kasetki, która codziennie w południe otwiera się sama. Czuję wtedy sól w ustach, nawet kiedy kasetka jest pusta. Chcę raz odmówić przyjęcia pieniędzy i zobaczyć, czy się zamknie."
+    },
+    {
+      "voice": "Tião",
+      "text": "Eu me chamo Tião, do filme Eles Não Usam Black-Tie. Quando sirvo alguém, meu polegar direito fica dormente. Só volta ao normal quando a pessoa engole o primeiro bocado. Este prato é meu. Quero que alguém me devolva o prato cheio sem me explicar por quê."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Tião, est-ce que je peux prendre votre assiette ? J’irais acheter deux parts de flan avec cet argent, dont une pour vous. La dernière fois, j’ai avalé trop vite parce que la personne qui m’avait servi attendait debout à côté de ma chaise."
+    },
+    {
+      "voice": "Fosca",
+      "text": "No. Se te lo chiedono, rispondi. Non dirlo prima. Tião, se dai il piatto a Tom, c’è una sedia accanto alla mia. Metto il ditale sul tavolo, dalla parte di quella sedia."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "Tião, co się dzieje z pana kciukiem, jeśli ktoś odsunie talerz i nic nie zje? Wczoraj podstawiłam spodek, żeby ani razu nie wziąć pieniędzy do ręki. Monety spadły na spodek i kasetka się zamknęła."
+    },
+    {
+      "voice": "Tião",
+      "text": "Pode levar o prato, Tom. Vou esperar sentado na cadeira ao lado da Fosca. Janina, da última vez que me devolveram o prato cheio, raspei a comida no lixo. Em casa, à noite, só percebi que tinha cortado o polegar quando vi sangue no pano de prato."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Je prends l’assiette et le dé, Fosca. Je mets le dé dans l’enveloppe avec l’argent pour ne pas le perdre. À la boutique, la dernière fois, j’ai préparé une excuse pendant que je mâchais. Personne ne m’a demandé pourquoi je partais, alors je l’ai dite quand même."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Tom, va bene nella busta. Tião, mi lasci passare dietro la tua sedia? Voglio sedermi di spalle alla porta. Altrimenti mi metto a controllare se esce davvero col ditale."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "Nie. Rano przesypałam monety ze spodka do kieszeni. W piekarni kupiłam droższy chleb, choć jeszcze ich nie przeliczyłam. Tião, potrzyma mi pan klucz do południa? Jak poproszę o niego przed czasem, proszę mi go nie oddawać."
+    },
+    {
+      "voice": "Tião",
+      "text": "Pode passar, Fosca. Vou virar a minha cadeira também. Janina, eu fico com a chave e só devolvo ao meio-dia. É você que me avisa quando der a hora."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "J’ai dit que j’avais un bus à prendre. Je voulais qu’elle me laisse partir et qu’elle me dise de revenir le lendemain. J’aurais même repris le bus dans l’autre sens. Je sors avec l’assiette et l’enveloppe."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Non mi giro. Qui il bordo del tavolo è freddo, ma il polso è caldo come prima. Tom, se mi senti ancora, domani puoi tornare anche senza il ditale."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "Kładę klucz na stole, przy lewej ręce Tião. Czuję już sól. Słyszałam trzask, ale nie wiem, czy to wieko kasetki, czy drzwi za Tomem. Tião, nie mówię jeszcze, że jest południe."
+    },
+    {
+      "voice": "Tião",
+      "text": "Pego a chave com a esquerda, Janina. Meu polegar direito está normal. Mesmo assim, já me peguei apertando a unha contra a mesa pra ver se doía. Se o Tom voltar com o prato cheio, não vou pedir que ele espere eu comer."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the historian who can recover any event exactly as it happened, and the first event for which there was no past to recover. She sets down a book whose pages have already aged a billion years. The first page is warm.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The historian opens the book. The first page has a date but no account. She places it between the four of you.] Fosca, I can tell whoever takes the thimble exactly where it came from. Would you like me to make sure I can’t?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The page records that Fosca set down the thimble. It also records that nobody has yet asked where it came from. The second entry takes up the rest of the page.] Janina, the box did close, and you didn’t take the coins in your hand. Would you say you refused them?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The historian takes the clocks off the wall. The book goes on writing the time.] Tom, when you gave your excuse and nobody had asked, were you trying to get them to let you leave, or trying to get them to ask you to stay?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The historian closes the book without checking whether it is noon. The sound it makes is the same sound Janina heard. The book does not say which sound came first.]"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tião",
+      "text": "Elle a gardé ses mains contre le bol longtemps après que la soupe aurait dû refroidir. J’aurais probablement posé la même question que toi."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "Elle savait où tu t’assiérais, sans avoir besoin de savoir ce que tu avais rapporté."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fosca",
+      "text": "Elle aurait pu dégager son genou sans lâcher ton poignet. Ce qui me plaît, c’est qu’elle ne l’a pas fait."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Janina Duszejko",
+      "text": "Ciekawi mnie, czy piekarz zawołał cię po imieniu, kiedy podawał ci chleb. Na kartce nie ma dla tego osobnej rubryki."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Tião",
+        "lang": "fr",
+        "line": "Ma fille n’a pas touché à sa soupe. Elle a tenu le bol entre ses mains jusqu’à ce qu’il soit froid. Je lui ai demandé si elle voulait que je réchauffe la soupe. Elle m’a tendu les mains.",
+        "translation": "My daughter didn’t touch her soup. She held the bowl between her hands until it was cold. I asked her if she wanted me to reheat the soup. She held out her hands to me."
+      },
+      {
+        "id": "P2",
+        "voice": "Tom Ripley",
+        "lang": "fr",
+        "line": "Je suis rentré en tenant des deux mains l’assiette avec les deux parts de flan. Fosca avait toujours le dos tourné. J’allais poser l’assiette pour faire sonner le dé dans l’enveloppe. Sans se retourner, elle m’a dit de faire attention au pied de ma chaise, qu’elle avait déjà tirée.",
+        "translation": "I came back holding the plate with the two slices of flan in both hands. Fosca still had her back turned. I was about to set the plate down to make the thimble rattle in the envelope. Without turning around, she told me to watch out for the leg of my chair, which she had already pulled out."
+      },
+      {
+        "id": "P3",
+        "voice": "Janina Duszejko",
+        "lang": "pl",
+        "line": "Pierwszego dnia bez pieniędzy kupiłam chleb na kreskę. Piekarz zapisał moje nazwisko, chociaż przez trzydzieści lat zwracał się do mnie po imieniu. Napiszcie swoje imiona na odwrocie tej kartki, zanim za mnie zapłacicie.",
+        "translation": "On the first day without money, I bought bread on credit. The baker wrote down my surname, although for thirty years he had addressed me by my first name. Write your first names on the back of that slip before you pay for me."
+      },
+      {
+        "id": "P4",
+        "voice": "Fosca",
+        "lang": "fr",
+        "line": "Pour enfiler une aiguille, je posais le coude sur la table et ma mère me tenait le poignet. Elle me lâchait quand j’avais fini de tirer le fil. Un jour, j’en ai coupé un morceau deux fois plus long que la table. Le bout lui a touché le genou et elle a attendu qu’il remonte.",
+        "translation": "To thread a needle, I rested my elbow on the table and my mother held my wrist. She let go when I had finished pulling the thread. One day, I cut a piece twice as long as the table. The end touched her knee and she waited for it to come back up."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tião",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Janina Duszejko",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Fosca",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tião",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Janina Duszejko",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Fosca",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pl",
+  "line": "Pierwszego dnia bez pieniędzy kupiłam chleb na kreskę. Piekarz zapisał moje nazwisko, chociaż przez trzydzieści lat zwracał się do mnie po imieniu. Napiszcie swoje imiona na odwrocie tej kartki, zanim za mnie zapłacicie.",
+  "translation": "On the first day without money, I bought bread on credit. The baker wrote down my surname, although for thirty years he had addressed me by my first name. Write your first names on the back of that slip before you pay for me."
+}
