@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T23:00:00.000Z",
+  "summonedAt": "2026-12-16T23:00:00.001Z",
+  "summonedAtLocal": "2026-12-17T06:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Karin",
+    "Bruno",
+    "Antonio Ricci",
+    "Dora"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Karin",
+      "text": "Ich heiße Karin, aus Stromboli. Vor dem Eintreten habe ich meinen Schlüssel in die linke Hand genommen. Er ist noch da, aber der Abdruck ist jetzt in der rechten. Können Sie mir die Hausnummer sagen, bevor Sie mein Haus mitzählen?"
+    },
+    {
+      "voice": "Bruno",
+      "text": "Je m’appelle Bruno, dans L’Enfant. Je suis entré depuis le palier. Je n’ai pas franchi la porte de l’appartement, mais j’ai encore dans la bouche le goût de ce qu’on mangeait dedans. J’ai pris ma chaise du palier avec moi. Allez-vous compter aussi l’endroit où elle était ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Mi chiamo Antonio Ricci, da Ladri di biciclette. Ogni mattina il fornaio lascia un pane sul gradino da cui sono entrato. Mio padre l’ha pagato solo fino al giorno della sua morte. Ho portato il pane di stamattina. È ancora nel sacchetto."
+    },
+    {
+      "voice": "Dora",
+      "text": "Sou Dora, de Central do Brasil. Entrei pela porta dos fundos da lanchonete. Minha caixa de frango ainda está quente. Tem duas etiquetas, uma em cima da outra. Na de cima está o meu nome. Quero ler o endereço da outra sem rasgar nenhuma das duas."
+    },
+    {
+      "voice": "Karin",
+      "text": "Vorne am Haus steht die Neun, hinten die Sieben. Als ich zuletzt von hinten kam, passte mein Schlüssel in die Wohnungstür der Nachbarin. Drinnen wusste ich sogar, in welchem Schrank ihre Gläser standen. Ich habe ihr nichts davon erzählt."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Karin, quand je tousse sur le palier, ils arrêtent de parler dans l’appartement. Alors j’attends qu’ils aient fini de manger. La dame d’en haut prend le temps de reprendre son souffle sur ma chaise. Il faut que je la remette avant qu’elle descende. Ce matin, elle m’a demandé de la tourner pour ne plus être face à leur porte."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Mio padre faceva scrivere il piano sul fondo del sacchetto, così non si leggeva da in piedi. Stamattina per la prima volta c’è scritto il mio piano. Bruno, quando rimetti la sedia a posto, posso lasciare il pane lì accanto? Non voglio che il fornaio mi trovi col sacchetto in mano."
+    },
+    {
+      "voice": "Dora",
+      "text": "Ao endereço de baixo. Fui à lanchonete devolver a caixa sem abrir. O rapaz pediu que eu soletrasse meu nome. Achei que era pra anotar quem tinha devolvido. Ele colou a etiqueta e me passou a mesma caixa pelo balcão. Antonio, você já tentou devolver um desses pães?"
+    },
+    {
+      "voice": "Karin",
+      "text": "Bruno, gestern blieb die Nachbarin vor meiner Tür stehen. Ich habe gehört, wie sie nach ihrem Schlüssel suchte. Ich wollte, dass sie ihn bei mir ausprobiert. Ich habe trotzdem die Kette vorgelegt, ganz leise, damit sie weiter in ihrer Tasche sucht."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Oui, Antonio. À côté, du côté du mur, pas sur le siège. J’ai tourné la chaise ici pour vous montrer. J’ai senti un morceau de pain dans leur soupe. Votre sac est toujours fermé."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Sì, Dora. Al banco gli ho detto che mio padre era morto. Mi ha creduto. Mi ha chiesto se avevo già mangiato e gli ho detto di sì, ma non era vero. Bruno, lo lascio dalla parte del muro. Alla signora non dire che l’ho messo io."
+    },
+    {
+      "voice": "Dora",
+      "text": "Se ele vier pro meu lado, eu não vou passar a caixa pra mão dele. Vou pedir que leia comigo. Antonio, a gordura deixou um canto da etiqueta transparente. Daqui parece um seis. Você vê o mesmo daí?"
+    },
+    {
+      "voice": "Karin",
+      "text": "Dora, von hier sehe ich eine Neun. Lass den Karton bitte so stehen. Wenn ich zurück bin, klingele ich bei der Nachbarin und bitte sie um ein Glas Wasser. Den Schlüssel behalte ich in der Hand, mit der ich nicht klingele."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Je mets le dossier du côté de leur porte. C’est comme ça qu’elle me l’a montré, avec le pied, sans se pencher. Antonio, je ne lui dirai pas que le pain vient de vous. Quand j’aurai remis la chaise, je descendrai tout de suite. La dernière fois que j’ai attendu qu’elle s’assoie, elle est restée debout."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Dora, da qui vedo la colla, non il numero. Bruno, scendo con te. Il sacchetto è dalla parte del muro, col numero sul fondo. Vado al forno a comprare un pane. Se mi chiede se ho mangiato, gli rispondo prima di tirare fuori i soldi."
+    },
+    {
+      "voice": "Dora",
+      "text": "Não vou virar a caixa, Karin. Tem duas mesas do lado de fora da lanchonete. Vou sentar lá e pedir dois copos d’água. Quando o rapaz trouxer, vou pedir que leia a etiqueta sem dizer o que eu li."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Each of you sees a single being: the instrument that can count every place in existence, and the place that moves to the other side of the instrument each time it is counted. I am one being, not two. I came here to count the places from which you entered. I haven’t decided whether to include the place I will have moved to by the time you leave."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Karin, the instrument can give me a number for every house, but the people in those houses can number them differently. Dora, if both labels turn out to be right, which address would you actually go to?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Dora, he put your name on what you had just given back. I can count the counter as one place or count each side separately. I want to know what would change if you asked him to come around to your side before you gave it back again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "You can read it together without telling me what number you agree on. Bruno, turn the chair the way she asked. I want to see whether I have to count the place it now faces, even if nobody goes there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’ve counted the landing, but not the place where the woman will sit. Bruno, I thought watching would help establish that the place existed. You’ve given me a reason to leave before she gets there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "I like that you let him finish the old address. He didn’t need to take the box to show that he had understood it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antonio Ricci",
+      "text": "Your father gives you the knife before either of you has to say what’s missing. I hadn’t expected that."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Karin",
+      "text": "There was room for this particular glass before it came into your house. I don’t think I would have noticed the room without it, either."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno",
+      "text": "You did not look back from the place where you could have seen her sit. You ate the crust where you stopped."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Antonio Ricci",
+        "lang": "de",
+        "line": "An dem Tag, an dem mein Vater nicht mehr die Treppe hinunterkam, schickte er mich los, ein halbes Brot zu kaufen. Unterwegs aß ich die Krume heraus. Zu Hause stellte ich das Brot mit der Schnittfläche nach unten auf den Tisch. Mein Vater schob mir das Messer hin, ohne das Brot umzudrehen.",
+        "translation": "On the day my father could no longer get down the stairs, he sent me out to buy half a loaf of bread. On the way I ate out the soft inside. At home I set the bread on the table with the cut side down. My father slid the knife toward me without turning the bread over."
+      },
+      {
+        "id": "P2",
+        "voice": "Karin",
+        "lang": "de",
+        "line": "Die Nachbarin hat mir das Wasser durch den Türspalt gereicht. Ich habe ihr Glas bei mir in den Schrank gestellt, in die Lücke, die mir bis dahin nie aufgefallen war. Wenn ihr es zurückbringt, sagt ihr nicht, wie lange es dort gestanden hat.",
+        "translation": "The neighbor handed me the water through the gap in the door. I put her glass in my cupboard, in the gap I had never noticed until then. If you take it back, don’t tell her how long it stood there."
+      },
+      {
+        "id": "P3",
+        "voice": "Bruno",
+        "lang": "ca",
+        "line": "Al carrer, una crosta de pa em va caure pel coll de la camisa. La finestra del replà era oberta, però des de baix no es veia la cadira. Me la vaig treure amb dos dits. Va ser la primera cosa que em vaig posar a la boca aquell dia.",
+        "translation": "In the street, a crust of bread fell down my shirt collar. The landing window was open, but from below one couldn't see the chair. I took it out with two fingers. It was the first thing I put in my mouth that day."
+      },
+      {
+        "id": "P4",
+        "voice": "Dora",
+        "lang": "de",
+        "line": "Der Junge las die untere Adresse im Stehen. Die Hausnummer stimmte, aber er sagte den alten Namen meiner Straße. Ich ließ ihn ausreden. Als er wegging, nahm er nur mein leeres Glas mit.",
+        "translation": "The young man read the lower address standing up. The house number was right, but he said the old name of my street. I let him finish. When he left, he took only my empty glass with him."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Antonio Ricci",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Karin",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Bruno",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Die Nachbarin hat mir das Wasser durch den Türspalt gereicht. Ich habe ihr Glas bei mir in den Schrank gestellt, in die Lücke, die mir bis dahin nie aufgefallen war. Wenn ihr es zurückbringt, sagt ihr nicht, wie lange es dort gestanden hat.",
+  "translation": "The neighbor handed me the water through the gap in the door. I put her glass in my cupboard, in the gap I had never noticed until then. If you take it back, don’t tell her how long it stood there."
+}
