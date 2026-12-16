@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T12:00:00.000Z",
+  "summonedAt": "2026-12-16T12:03:42.364Z",
+  "summonedAtLocal": "2026-12-16T19:03:42.364+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Manuela",
+    "Marion Crane",
+    "María Vial",
+    "Alma"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Manuela",
+      "text": "Soy Manuela, de Todo sobre mi madre. Me descontaron el importe, pero las monedas siguen en este sobre. Cada vez que lo abro se me calienta el pulgar. Antes de pasarlo por esa abertura quiero ver quién lo recibe."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Soy Marion Crane, de Psicosis. Puedo poner la mano al otro lado de la abertura, pero quiero que me veas la cara antes. A mí me anotaron que había cenado antes de que abriera la caja. Tengo aceite en la lengua y no he tragado nada."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "María Vial",
+      "text": "Soy María Vial, de Material blanco. La última vez que volví por un paso así me faltaba un domingo entero. Todavía tenía en el bolsillo este cristal con la esquina rota. Voy a dejarlo de este lado. Si vuelvo a pedirlo, pregúntenme primero dónde lo dejé."
+    },
+    {
+      "voice": "Alma",
+      "text": "Soy Alma, de Persona. Esta cuchara es mía. La última vez que se la presté a alguien, sentí en mi garganta cada vez que tragó. Quiero que alguien la use de este lado, donde pueda verle la cara. Si vuelvo a sentirlo, no le voy a pedir que pare."
+    },
+    {
+      "voice": "Manuela",
+      "text": "Marion, ponte aquí, donde pueda verte la cara. No metas la mano todavía. Voy a cerrar el sobre sin sacar ninguna moneda. Dime si se te va el aceite de la boca."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Ya estoy aquí. El aceite no se va. Alma, ¿me prestas la cuchara vacía? Quiero saber si, al tragar yo sin abrir mi caja, también a ti te sabe la boca a aceite."
+    },
+    {
+      "voice": "María Vial",
+      "text": "Sujeta la abertura, por favor. No me importa qué día sea cuando vuelva. La otra vez mi hija me dio las gracias por haberle cortado el pelo. Encontré un mechón en la basura y no pude acordarme de si me lo había pedido. El cristal está al pie de la pared. Voy a pasar sin él."
+    },
+    {
+      "voice": "Alma",
+      "text": "Toma, Marion. Ahora mismo sólo me sabe la boca a jabón. La lavé y la probé antes de venir. No me avises cuando vayas a tragar."
+    },
+    {
+      "voice": "Manuela",
+      "text": "A Marion le veo bien la cara. No voy a pedirle que reciba el sobre sólo porque la tengo delante. ¿Desde alguno de esos domingos se ve a quien me descontó el dinero? Quiero preguntarle a quién le dijo que yo ya había pagado."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Tengo la cuchara en la boca, Alma. No te voy a avisar. Quiero saber si en alguno de esos domingos alguien se quedó esperando esta misma caja después de que apuntaran que yo había cenado."
+    },
+    {
+      "voice": "María Vial",
+      "text": "Desde aquí no veo ninguna caja ni a nadie cobrando. En los dos domingos oigo a mi hija contar, como hacía cuando yo le lavaba el pelo. En uno llega a tres y se calla. En el otro va por veintinueve. Si la llamo desde aquí, ¿me va a oír en los dos?"
+    },
+    {
+      "voice": "Alma",
+      "text": "Acabo de sentir que tragaba, pero me sigue sabiendo la boca a jabón. No vi si tú tragaste. Lo que quisiera saber es si la otra mujer dejó de comer porque estaba llena o porque me vio llevarme la mano al cuello."
+    },
+    {
+      "voice": "Manuela",
+      "text": "María, no hace falta que busques a nadie por mí. Voy a abrir el sobre aquí y contar las monedas. Si alguien viene a buscarlas, que se siente delante de mí. Quiero que me deje terminar de contar aunque ya sepa cuánto hay."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Te devuelvo la cuchara, Alma. Tragué después de que dijeras que lo habías sentido. Manuela, sigue contando cuando oigas que abro mi caja. Si hay comida, no voy a esperar a que levantes la vista."
+    },
+    {
+      "voice": "María Vial",
+      "text": "Quise decirle a la que iba por veintinueve que ya podía parar. Entonces me di cuenta de que tenía la mano apoyada en su nuca. La retiré y ella siguió contando. Ya vuelvo. Dejé el cristal al pie de la pared, del lado de ustedes."
+    },
+    {
+      "voice": "Alma",
+      "text": "María, voy a apartar mi silla. Una pata tapa el cristal desde donde estás. Marion, he vuelto a tragar ahora que tengo la cuchara en la mano. Esta vez no te he mirado para saber si fui yo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the gravity that can hold a trillion suns together, and the first moon to outrun it. She has come back through an opening so narrow that she can be seen only from one side of the room at a time.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The moon turns. There is a second opening visible through the first. An entire cluster of stars moves across it in the time it takes a person to blink.] María, I can keep the opening from moving while you go through. I can’t promise you’ll come back on a Sunday."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The moon holds the opening still. On the far side there are two Sundays, neither of them finished. The broken glass stays where María put it.]\nWhat are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "María, both can hear you now. If you say her name, it will reach one of them before she stops counting and the other after she’s gone home. Manuela, I haven’t seen anyone take your money on either Sunday."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The moon pulls once more. The far Sunday moves out of sight; the nearer one does not.] I can close that opening now. María, I’m going to wait until I hear your daughter stop counting."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Manuela",
+      "text": "The second bus tells me they both knew how much change there was by then."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "She put your hand on the table, not out of reach. I hadn’t expected her to keep touching it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marion Crane",
+      "text": "I had been waiting for you to find a whole meal in there. I’m glad you didn’t pretend you had."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "María Vial",
+      "text": "I like that you aren’t asking them to dry her hair. You ask them to hold the towel at the height she can use it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Alma",
+        "lang": "sv",
+        "line": "Första gången min dotter åt själv satt jag bakom henne med handen mot hennes rygg. Jag märkte inte att hon hade lagt ner skeden förrän hon tog min hand och lade den på bordet. Hon höll sin hand över min tills jag slutade röra på fingrarna.",
+        "translation": "The first time my daughter ate on her own, I sat behind her with my hand against her back. I didn’t notice that she had put down the spoon until she took my hand and laid it on the table. She held her hand over mine until I stopped moving my fingers."
+      },
+      {
+        "id": "P2",
+        "voice": "Manuela",
+        "lang": "fr",
+        "line": "Votre mère me demandait de la monnaie pour le bus. Je me trompais exprès en comptant, et elle finissait par s’asseoir. Le jour où c’est moi qui lui ai demandé de la monnaie, elle a caché une pièce sous son pouce et j’ai fait semblant de ne pas la voir. Le bus est passé deux fois.",
+        "translation": "Your mother used to ask me for change for the bus. I would miscount on purpose, and she would end up sitting down. The day I was the one who asked her for change, she hid a coin under her thumb and I pretended not to see it. The bus went by twice."
+      },
+      {
+        "id": "P3",
+        "voice": "Marion Crane",
+        "lang": "fr",
+        "line": "Au fond de ma boîte, il restait du sel dans le pli du papier qui portait mon nom. J’en ai léché la moitié pendant que Manuela comptait. Si vous laissez la boîte ouverte pour les suivants, ne comptez pas les grains.",
+        "translation": "At the bottom of my box, there was still salt in the fold of the paper that bore my name. I licked up half of it while Manuela counted. If you leave the box open for those who come after you, don’t count the grains."
+      },
+      {
+        "id": "P4",
+        "voice": "María Vial",
+        "lang": "fr",
+        "line": "J’avais fermé les yeux pour lui montrer quoi faire quand l’eau coulait sur le front. Quand je les ai rouverts, elle s’était essuyé les cheveux et tenait la serviette ouverte devant moi. Quand elle sera trop vieille pour la tenir, faites comme elle, les deux mains à la même hauteur. Laissez-la avancer le visage toute seule.",
+        "translation": "I had closed my eyes to show her what to do when water ran down her forehead. When I opened them again, she had dried her hair and was holding the towel open in front of me. When she is too old to hold it, do as she did, both hands at the same height. Let her move her face forward on her own."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Manuela",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marion Crane",
+        "candidate": "P1"
+      },
+      {
+        "voice": "María Vial",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "fr",
+  "line": "Votre mère me demandait de la monnaie pour le bus. Je me trompais exprès en comptant, et elle finissait par s’asseoir. Le jour où c’est moi qui lui ai demandé de la monnaie, elle a caché une pièce sous son pouce et j’ai fait semblant de ne pas la voir. Le bus est passé deux fois.",
+  "translation": "Your mother used to ask me for change for the bus. I would miscount on purpose, and she would end up sitting down. The day I was the one who asked her for change, she hid a coin under her thumb and I pretended not to see it. The bus went by twice."
+}
