@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T15:00:00.000Z",
+  "summonedAt": "2026-12-16T15:00:00.002Z",
+  "summonedAtLocal": "2026-12-16T22:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Raymond Lemorne",
+    "Lúcio Flávio",
+    "เจ้านางอนัญทิพย์",
+    "Marcello Clerici"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Raymond Lemorne",
+      "text": "Raymond Lemorne, de L’Homme qui voulait savoir. Je suis né avec une pièce dans la bouche. Elle tenait sous une dent qui était déjà usée. J’ai mis la pièce sous le battant de la fenêtre. Je voudrais que la personne qui me l’a mise dans la bouche puisse me la reprendre, si elle est encore là."
+    },
+    {
+      "voice": "Lúcio Flávio",
+      "text": "Sou Lúcio Flávio, do filme Lúcio Flávio, o Passageiro da Agonia. Quando alguém come alguma coisa entregue em meu nome, eu sinto o gosto na boca. Trouxe uma garrafa de água que ainda não abri. Raymond, você ainda sente o gosto da moeda?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "เจ้านางอนัญทิพย์",
+      "text": "ฉันชื่อเจ้านางอนัญทิพย์ จากละครเรื่องเพลิงพระนาง ฉันเอาสมุดหัดเขียนเล่มแรกมาด้วย สามบรรทัดสุดท้ายยังว่างอยู่ เวลามีใครเอ่ยชื่อคนที่สอนฉันเขียน นิ้วก้อยขวาของฉันจะเหยียดเอง เรย์มงด์ อย่าเพิ่งปิดหน้าต่างนะ ฉันอยากเรียกแม่ดูสักครั้ง"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Sono Marcello Clerici, dal film Il conformista. Il fattorino che mi ha portato la cena mi ha dato il casco da tenere mentre si allacciava una scarpa. L’ho sentito scendere le scale e poi ha bussato di nuovo alla mia porta. La terza volta non gli ho aperto. Prima che chiudiate la finestra voglio vedere se il suo motorino è ancora in strada."
+    },
+    {
+      "voice": "Raymond Lemorne",
+      "text": "Oui, Lúcio. Ça me fait saliver, même quand je n’ai pas faim. Je me suis penché pour montrer la dent aux gens d’en bas. Une femme a ouvert la bouche avant que j’ouvre la mienne. Ananthip, je ne refermerai pas la fenêtre."
+    },
+    {
+      "voice": "Lúcio Flávio",
+      "text": "Peço que me ouçam lá embaixo. Senhora, quando a senhora abriu a boca eu senti gosto de água de torneira. A minha garrafa ainda está fechada. Se a água chegou com o meu nome, foi a senhora que pediu?"
+    },
+    {
+      "voice": "เจ้านางอนัญทิพย์",
+      "text": "ขอให้คนข้างล่างได้ยินฉันด้วยนะ แม่ ถ้าได้ยิน ช่วยบอกชื่อคนที่สอนฉันเขียน อย่าเพิ่งเรียกฉันว่าลูก ฉันจะเผลอตอบก่อนจะจำเสียงได้"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Chiedo che mi sentano laggiù. Non vedo la strada. Se mi vedi col casco in mano, non salire di nuovo. L’ultima volta che hai bussato ero dietro la porta. Tenevo fermo il cinturino perché la fibbia non battesse contro il casco."
+    },
+    {
+      "voice": "Raymond Lemorne",
+      "text": "Marcello, est-ce que vous teniez déjà la boucle au deuxième coup ? J’aimerais savoir si vous aviez décidé de ne pas ouvrir avant de la prendre dans votre main. Je me souviens d’un doigt contre ma gencive quand on a essayé de m’enlever la pièce. Je ne sais pas si je serrais déjà les dents."
+    },
+    {
+      "voice": "Lúcio Flávio",
+      "text": "Queria saber se a pessoa escreveu o nome na mão para se lembrar dele ou para que alguém lesse. Abri a garrafa. Se quiser lavar a mão, posso deixar a garrafa no peitoril sem olhar o que está escrito."
+    },
+    {
+      "voice": "เจ้านางอนัญทิพย์",
+      "text": "คนที่ยืนข้างหลังคุณผู้หญิง ฉันอยากรู้ว่าคุณยื่นมือให้เขาเขียนเองหรือเปล่า ตอนฉันหัดเขียนชื่อแม่ คนที่สอนฉันจับมือข้างที่ไม่ได้ถือดินสอไว้"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "No, Raymond. La seconda volta gli ho aperto e mi ha chiesto se ero il fratello di quello del piano di sopra. Gli ho detto che ero quello del piano di sopra. Quando ho messo il pollice sulla fibbia avevo già deciso di non aprire. Vorrei sapere quante porte ha trovato lui."
+    },
+    {
+      "voice": "Raymond Lemorne",
+      "text": "J’ai serré les dents quand la main est passée, même en la voyant aller vers la bouteille. J’ai déplacé ma pièce pour qu’on puisse prendre la bouteille sans la toucher. Je demande que la femme d’en bas m’entende. Madame, si la pièce est à vous, montrez-moi où la poser. Vous n’aurez pas à passer la main."
+    },
+    {
+      "voice": "Lúcio Flávio",
+      "text": "Segurei a garrafa pelo fundo para a pessoa poder pegar pelo gargalo. Quase disse que era minha, só para sentir o gosto se ela bebesse. Fiquei calado. Mesmo assim, estou esperando o gosto."
+    },
+    {
+      "voice": "เจ้านางอนัญทิพย์",
+      "text": "นิ้วก้อยฉันยังงออยู่ ฉันเกือบจับข้อมือคุณไว้เพราะกลัวว่าคุณถอยแล้วผู้หญิงข้างล่างจะถอยตามไปด้วย ฉันยกสมุดออกจากขอบหน้าต่างแล้ว คุณจะได้เอาขวดลงไปถนัด"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Quella a cui non ho aperto. Stavolta vorrei aspettarlo sul pianerottolo, con il casco. Non gli farei rifare le scale. Se mi chiede ancora se sono il fratello di quello di sopra, gli chiedo com’è fatto."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the architect who lets any world have an outside, and the first creature that can live only in a world with no outside. Behind her, a window opens onto the same room even after she moves it to another universe.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The architect opens the window in a universe that never had a street. Below it, there is a second Hall. The people there can see you, but they can't hear you until one of you asks to be heard.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The woman below takes a glass away from her mouth. A person behind her has a name written on one hand. Neither has asked to be heard.]\nWhat are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[From below, the person with the writing on their hand reaches for the bottle. Their wrist passes through the window, but the name stays on the other side.] Marcello, I could show you how many doors he found. Is there one you want him to find again?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The architect brings the landing level with the window. On the stairs below, someone stops before the last step. The woman sets her glass down without speaking.] Marcello, the person on the stairs can see the helmet. Ananthip, the name on the hand hasn't washed off."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "เจ้านางอนัญทิพย์",
+      "text": "นึกว่าลูกจะยื่นสมุดให้ดู ที่ลูกยื่นน้ำให้แทนทำให้ฉันอยากรู้ว่าเขาเห็นอะไรที่มือคุณ"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lúcio Flávio",
+      "text": "Você não diz qual das duas ele pegou. Quero saber se você ficou no quarto para ver."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "Mi piace che si fermi ancora, anche se questa volta non deve bussare."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raymond Lemorne",
+      "text": "La première fois, tu attends qu’elle détourne les yeux. La deuxième, tu veux qu’elle te regarde. J’aime que tu doives lui tirer la manche pour lui montrer la différence."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lúcio Flávio",
+        "lang": "sv",
+        "line": "Jag skrev mitt namn på flaskan jag lämnade vid min fars säng. Han fuktade en trasa och torkade bort namnet. På kvällen bad han om en ny flaska. Jag tog med två och skrev mitt namn på den ena.",
+        "translation": "I wrote my name on the bottle I left by my father's bed. He dampened a cloth and wiped the name away. In the evening he asked for a new bottle. I brought two and wrote my name on one of them."
+      },
+      {
+        "id": "P2",
+        "voice": "Marcello Clerici",
+        "lang": "ca",
+        "line": "A l’últim graó es va descordar la sabata que duia ben cordada i se la va tornar a cordar. Jo el vaig esperar amb el casc a la mà. No li vaig dir que l’altra encara tenia el cordó deslligat.",
+        "translation": "On the last step he untied the shoe that was properly tied and tied it again. I waited for him with the helmet in my hand. I didn’t tell him that the other one still had its lace untied."
+      },
+      {
+        "id": "P3",
+        "voice": "Raymond Lemorne",
+        "lang": "nl",
+        "line": "Mijn moeder liet twee munten op de trap vallen en tegen de tijd dat ze me zag had ik ze allebei in mijn mond. Ze ging één trede lager zitten en hield haar hand op. Ik spuugde de eerste pas uit toen ze wegkeek. Bij de tweede trok ik aan haar mouw.",
+        "translation": "My mother dropped two coins on the stairs, and by the time she saw me I had both of them in my mouth. She sat down one step lower and held out her hand. I didn’t spit out the first one until she looked away. With the second one I tugged at her sleeve."
+      },
+      {
+        "id": "P4",
+        "voice": "เจ้านางอนัญทิพย์",
+        "lang": "th",
+        "line": "ตอนลูกหัดเขียนชื่อฉัน ฉันจับข้อมือตัวเองไว้ จะได้ไม่เผลอเอื้อมไปจับมือลูก พอเขียนเสร็จ ลูกยังไม่ยื่นสมุดมาให้ดู ลูกเลื่อนแก้วน้ำมาข้างมือที่ฉันจับไว้",
+        "translation": "When you were learning to write my name, I held my own wrist so I wouldn’t reach out without thinking and take your hand. When you’d finished writing, you didn’t hand me the notebook to look at right away. You slid the glass of water next to the hand I was holding."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Raymond Lemorne",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lúcio Flávio",
+        "candidate": "P3"
+      },
+      {
+        "voice": "เจ้านางอนัญทิพย์",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "line": "Mijn moeder liet twee munten op de trap vallen en tegen de tijd dat ze me zag had ik ze allebei in mijn mond. Ze ging één trede lager zitten en hield haar hand op. Ik spuugde de eerste pas uit toen ze wegkeek. Bij de tweede trok ik aan haar mouw.",
+  "lang": "nl",
+  "translation": "My mother dropped two coins on the stairs, and by the time she saw me I had both of them in my mouth. She sat down one step lower and held out her hand. I didn’t spit out the first one until she looked away. With the second one I tugged at her sleeve."
+}
