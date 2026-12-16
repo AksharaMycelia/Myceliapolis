@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T16:00:00.000Z",
+  "summonedAt": "2026-12-16T16:00:00.001Z",
+  "summonedAtLocal": "2026-12-16T23:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "José Luis",
+    "Alicia Huberman",
+    "Anna",
+    "Georges Laurent"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "José Luis",
+      "text": "Soy José Luis, de El verdugo. La tapa de la caja todavía está caliente. Pone mi nombre con mi letra de cuando tenía ocho años; yo entonces hacía la ese al revés. No quiero que me traigan otra cena. Quiero que vuelva la persona que escribió eso."
+    },
+    {
+      "voice": "Alicia Huberman",
+      "text": "Soy Alicia Huberman, de Notorious. Oigo al coro por el oído izquierdo. En el derecho todavía oigo a la mujer que me quitó mi audífono en el hospital. Lo tengo en el bolsillo. Quiero que alguien se lo pruebe antes de que nos vayamos. No le voy a decir qué dijo ella."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Anna",
+      "text": "Je suis Anna, de Possession. J’ai eu le goût du gras chaud dans la bouche quand vous avez posé cette boîte. On a fermé la cuisine il y a trois ans et j’ai gardé la clé de la porte de derrière. José Luis, si j’ouvre, vous venez voir avec moi s’il y a encore quelqu’un qui travaille ?"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je suis Georges Laurent, de Caché. Anna, j’ai dit votre question juste avant vous, sans ouvrir la bouche. J’ai apporté mon ardoise. S’il y a quelqu’un dans la cuisine, je voudrais lui demander son nom par écrit et lui laisser le temps de l’écrire avant que je le dise."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Voy contigo, Anna. Deja la puerta abierta después de entrar. A los ocho años me ponían a escribir los nombres junto a la salida de la cocina. Cada vez que alguien venía a reclamar algo, el encargado cerraba esa puerta. Yo no sabía si la cerraba para que el cliente no me viera o para que yo no saliera."
+    },
+    {
+      "voice": "Alicia Huberman",
+      "text": "Georges, ¿quiere probárselo cuando Anna abra la puerta? En el hospital aquella mujer me preguntó si la oía. Le dije que no para que arrimara la silla a mi cama. Se levantó y me quitó el audífono sin mover la silla."
+    },
+    {
+      "voice": "Anna",
+      "text": "Je tourne la clé et je tiens la porte ouverte du pied. Le tabouret près du guichet est neuf. Les autres chaises n’ont pas bougé. José Luis, quand vous écriviez, est-ce que vos pieds touchaient le sol ?"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Oui. Avant qu’Anna termine sa question, je me suis entendu répondre : « Juste du bout des pieds. » José Luis, je n’ai jamais écrit à ce guichet. Alicia, je veux bien essayer l’appareil. Montrez-moi comment vous le mettiez."
+    },
+    {
+      "voice": "José Luis",
+      "text": "No, Anna. Apoyaba los pies en un cajón de madera. Cuando hacía falta en la cocina, venían a buscarlo y me levantaban las piernas para sacarlo. Quiero saber si el taburete nuevo lo pidió la persona que se sienta en él."
+    },
+    {
+      "voice": "Alicia Huberman",
+      "text": "Georges, se engancha detrás de la oreja derecha, con el botón abajo. Yo lo encendía cuando la otra persona ya estaba sentada. ¿Dónde quiere que ponga la silla? Si se oye contestar antes, igual voy a esperar a que me lo diga."
+    },
+    {
+      "voice": "Anna",
+      "text": "Je me rappelle mon dernier service, il y a trois ans. Mon tablier est au crochet. Il est encore tiède au milieu. Si quelqu’un sort de la cuisine, je veux lui demander quels jours j’avais de congé."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Au bout du comptoir, Alicia. Je veux qu’on puisse sortir sans me demander de bouger. J’ai mis l’appareil. José Luis, vous avez dit que vous aviez une caisse sous les pieds. Si vous n’aviez rien dit, est-ce que j’aurais fini par me souvenir du tabouret comme si je m’y étais assis ?"
+    },
+    {
+      "voice": "José Luis",
+      "text": "No quites ninguna. Georges, no sé qué habrías recordado. Yo reconocí la ese antes de acordarme de que me levantaban las piernas. Voy a esperar al lado de la puerta, no delante. Si sale alguien y sigue de largo, no lo llaméis por mí."
+    },
+    {
+      "voice": "Alicia Huberman",
+      "text": "Pongo la silla al final del mostrador y me siento. Georges, puede encenderlo cuando quiera. No le voy a preguntar si me oye. Si me dice que sí, me voy a quedar sentada un rato igual."
+    },
+    {
+      "voice": "Anna",
+      "text": "Je cale la porte avec une vieille chaise, pas avec le tabouret. Je mets la clé dans la poche du tablier. Quand c’était moi qui le portais, je n’avais pas le droit d’aller déjeuner sans laisser la clé à quelqu’un. Je ne vais pas rester à la porte pour voir qui la prend."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je l’ai allumé, Alicia. À gauche, j’ai entendu ma voix dire un nom. À droite, j’ai entendu quelqu’un effacer quelque chose de sa manche, puis reprendre la craie. Je vais attendre qu’on me rende l’ardoise."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the choir that can sing every history a universe could have had in a single note, and the first singer whose voice the choir cannot hear. You can hear the note. You do not have to raise your voice to speak over it.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The choir drops one history from its note. You can still hear all the others. The room you are in no longer hears what you don't say aloud.] Georges, I want to know whether you can still hear yourself answering before someone speaks."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The choir removes every history in which the kitchen closed. There are fewer stars above the Hall now. The note is still the same.]\nWhat are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "José Luis, there are histories in which someone comes out and you recognize the handwriting. There are also histories in which it is yours. I can stop singing either set. Anna, I still hear you saying the kitchen closed, even though that history is no longer in the note."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’ll keep both, José Luis. [The choir continues from the far side of the open door. On this side, you can still hear the chalk.]"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alicia Huberman",
+      "text": "Me gusta que se quite el aparato antes de traer la silla. No le hace falta oír un segundo crujido para saber dónde ponerla."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "José Luis",
+      "text": "Tu hermano pide perdón por tocar la tapa. Tú no le dices que el nombre estaba ahí antes de que hubiera nada que guardar."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "J’aime que l’ardoise revienne propre. Il t’a fallu des années pour laisser ce demi-O à sa place."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anna",
+      "text": "J’aime que ta fille range la clé avec les oranges. Elle a vu à quoi elle te servait après la fermeture, pas avant."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Anna",
+        "lang": "pt",
+        "line": "No primeiro dia em que a cozinha ficou fechada, minha filha me viu usar a chave da porta dos fundos para começar a descascar uma laranja. Na manhã seguinte, encontrei a chave na lancheira dela, embrulhada num guardanapo entre duas laranjas.",
+        "translation": "On the first day the kitchen stayed closed, my daughter saw me use the key to the back door to start peeling an orange. The next morning I found the key in her lunchbox, wrapped in a napkin between two oranges."
+      },
+      {
+        "id": "P2",
+        "voice": "Georges Laurent",
+        "lang": "pt",
+        "line": "A lousa voltou limpa. Na manga de quem a trouxe havia metade de um O. Durante anos contei que tinha visto a primeira letra. Podia muito bem ser a última.",
+        "translation": "The slate came back clean. On the sleeve of whoever brought it back there was half an O. For years I told people I had seen the first letter. It could just as well have been the last."
+      },
+      {
+        "id": "P3",
+        "voice": "José Luis",
+        "lang": "pt",
+        "line": "O meu irmão mais novo esperou que eu voltasse do trabalho para abrir a caixa. Tinha enfiado um dedo debaixo da tampa para ver se a comida ainda estava quente e me pediu desculpa por isso. Eu tinha escrito o meu nome naquela caixa de manhã, quando ela ainda estava vazia.",
+        "translation": "My younger brother waited for me to get back from work to open the box. He had slipped a finger under the lid to see if the food was still hot, and he apologized to me for it. I had written my name on that box in the morning, when it was still empty."
+      },
+      {
+        "id": "P4",
+        "voice": "Alicia Huberman",
+        "lang": "pt",
+        "line": "Quando me agachei para lhe apertar o atacador, o meu joelho estalou e o meu filho tirou o aparelho do ouvido. Trouxe-me a cadeira da cozinha. Depois desatou o atacador do outro sapato e pôs os dois pés no meu colo.",
+        "translation": "When I crouched down to tie his shoelace, my knee popped and my son took the hearing aid out of his ear. He brought me the chair from the kitchen. Then he untied the lace of his other shoe and put both feet in my lap."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Alicia Huberman",
+        "candidate": "P1"
+      },
+      {
+        "voice": "José Luis",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Anna",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1"
+  },
+  "line": "No primeiro dia em que a cozinha ficou fechada, minha filha me viu usar a chave da porta dos fundos para começar a descascar uma laranja. Na manhã seguinte, encontrei a chave na lancheira dela, embrulhada num guardanapo entre duas laranjas.",
+  "lang": "pt",
+  "translation": "On the first day the kitchen stayed closed, my daughter saw me use the key to the back door to start peeling an orange. The next morning I found the key in her lunchbox, wrapped in a napkin between two oranges."
+}
