@@ -188,6 +188,15 @@ for (const neighbor of ['archive/2', 'switchboard/fungi-ii']) {
 
 sequences.push({ id: 'under-the-floor', rooms: ['switchboard/fungi-i', 'switchboard/fungi-ii', 'switchboard/fungi-iii'], loops: true });
 
+rooms.push(
+  { id: 'reserves/entree', url: '/reserves/', md: '/md/reserves.md', title: 'Les Réserves du Louvre', lang: 'fr', group: 'reserves', at: [474, 145], mark: 'Les Réserves' },
+  { id: 'reserves/re-non-nato', url: '/reserves/re-non-nato/', md: '/md/re-non-nato.md', title: 'L’opera del Re non nato', lang: 'it', group: 'reserves', on: 'reserves/entree' },
+);
+door('surface/1', 'reserves/entree');
+door('reserves/entree', 'surface/1', 'return', { label: 'Myceliapolis' });
+door('reserves/entree', 'reserves/re-non-nato');
+door('reserves/re-non-nato', 'reserves/entree', 'return', { label: 'Le riserve del Louvre' });
+
 export default {
   schema: 2,
   note: 'Where the doors are.',
@@ -201,6 +210,7 @@ export default {
     { id: 'clearing', title: 'Clearing' },
     { id: 'sky', title: 'Sky' },
     { id: 'coast', title: 'Coast' },
+    { id: 'reserves', title: 'Les Réserves du Louvre' },
   ],
   rooms, doors, sequences,
   unbuilt: ['The chalk porch', 'A dock without a boat', 'The night stall', 'The relay', 'The spore dispensary'],

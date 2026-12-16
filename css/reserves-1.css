@@ -1,0 +1,70 @@
+/* Les Réserves du Louvre */
+* {box-sizing:border-box}
+:root {color-scheme:dark;--gold:#e6bf86;--ink:#f4e6d4;--soft:#c7b3a4;--rule:#765343;--night:#180f12}
+body {margin:0;color:var(--ink);background:radial-gradient(ellipse 42rem 37rem at 50% 11rem,#492124,transparent),var(--night);font:1.2rem/1.5 Georgia,"Times New Roman",serif;text-align:center;overflow-wrap:anywhere}
+a,summary {color:var(--gold);text-decoration-thickness:1px;text-underline-offset:.28em}
+a:hover,summary:hover {color:white}
+:focus-visible {outline:2px solid var(--gold);outline-offset:5px}
+h1,h2,h3,p {margin:0;font-weight:normal;text-wrap:pretty}
+h1,h2,h3,.subtitle {text-wrap:balance}
+h1 {font-size:clamp(2rem,5.3vw,4.1rem);line-height:1.13;letter-spacing:.025em;margin:1rem auto}
+.label,.voice,.cast strong,h3 {font:normal .82rem/1.55 Georgia,serif;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.label {text-decoration:none}
+.seal {display:block;width:8.5rem;margin:2rem auto 1.4rem;color:var(--gold)}
+.reserves {--night:#101921;background:radial-gradient(ellipse 40rem 36rem at 50% 17rem,#23303b,transparent),var(--night)}
+.reserves main,header {max-width:59rem;margin:auto;padding:clamp(2rem,6vh,5rem) 1.25rem 0}
+.reserves h1 {margin:2.6rem auto 1rem}
+.reserves h1 em {white-space:nowrap}
+.intro {max-width:29rem;margin:auto;font-style:italic;color:var(--soft)}
+.rooms {display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;margin:3rem auto 0;padding:0;list-style:none}
+.rooms li {width:min(100%,29rem)}
+.rooms a {display:block;border-block:1px solid var(--rule);padding:2.1rem 0;text-decoration:none}
+.rooms a:hover {border-color:var(--gold);background:#ffffff04}
+.rooms .seal {margin:0 auto 1rem;width:10rem}
+.rooms strong {display:block;font-weight:400;font-size:clamp(1.55rem,5vw,2.1rem);color:var(--ink);margin:.42rem 0 0}
+.rooms em {display:block;color:var(--soft)}
+.enter {display:inline-block;margin-top:1.35rem;font-size:1rem;text-decoration:underline}
+.room-name {font-style:italic;color:var(--gold);font-size:1.38rem}
+.subtitle {color:var(--gold);letter-spacing:.09em;line-height:1.4;margin:.5rem auto 1.6rem}
+.credit {font-size:1.08rem;color:var(--soft);font-style:italic}
+.credit:last-child {margin-top:1rem;font-size:1rem}
+.contents {width:min(90%,48rem);margin:2.4rem auto 0;padding:1rem 0 .9rem;border-block:1px solid var(--rule);font-size:1rem}
+.jump {display:flex;justify-content:center;flex-wrap:wrap;gap:.1rem 1.4rem}
+.jump a,.scenes a {display:block;padding:.35rem 0}
+summary {cursor:pointer;padding:.45rem;color:var(--soft);font-style:italic}
+.scenes {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1.5rem;text-align:left;padding:1rem}
+.scenes a:not(:first-child) {color:var(--ink);text-decoration:none}
+.scenes a:hover {text-decoration:underline}
+.re-non-nato main {width:min(calc(100% - 2.6rem),34rem);margin:auto;font-size:clamp(1.1rem,2vw,1.32rem)}
+.re-non-nato main>hr:first-child {display:none}
+hr {width:5rem;margin:3.75rem auto;border:none;border-top:1px solid var(--rule)}
+[id] {scroll-margin-top:2rem}
+h2 {font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:.09em;margin:4rem auto 1.5rem;color:var(--gold)}
+h2+.subtitle {margin:-.8rem auto 2.6rem}
+h3 {margin:3rem auto 1.6rem;font-size:1.07rem}
+h3+.subtitle {margin-top:-1rem;font-size:1.28rem}
+main p {margin:.95em auto}
+main .stage,.cast {color:var(--soft);font-size:.93em}
+.voice,.cast strong {font-size:.88rem}
+.voice {margin:1.85rem auto .22rem}
+.voice strong {font-weight:normal}
+.voice+p {margin-top:0}
+.stage+p:not(.voice) {margin-top:.45rem}
+[lang="sa"] {font-family:"Noto Serif Devanagari",serif;color:var(--gold)}
+.up {position:fixed;bottom:1rem;right:1rem;padding:.55rem .85rem;background:var(--night);border:1px solid var(--rule);font-size:.95rem;text-decoration:none;z-index:3}
+@media(max-width:49rem){
+  body {padding-bottom:4rem}
+  .up {bottom:.4rem;right:.5rem}
+  .re-non-nato main {padding-bottom:2rem}
+  .label {font-size:.73rem}
+  .subtitle {font-size:1rem}
+}
+@media print {
+  :root {color-scheme:light;--ink:black;--soft:#383838;--gold:#222}
+  body,.reserves {background:white;font-size:11pt}
+  .up,.city-doors,.contents {display:none}
+  h2 {break-before:page}
+  h2,h3,.voice,.subtitle {break-after:avoid}
+  p {break-inside:avoid}
+  .re-non-nato main {font-size:12pt}
+}

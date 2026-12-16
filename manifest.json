@@ -11,7 +11,8 @@
     "beyond",
     "quarter",
     "mathematics",
-    "workshop"
+    "workshop",
+    "reserves"
   ],
   "schema": 2,
   "topology": "/city/topology.json",
@@ -52,6 +53,10 @@
     {
       "id": "coast",
       "title": "Coast"
+    },
+    {
+      "id": "reserves",
+      "title": "Les Réserves du Louvre"
     }
   ],
   "rooms": [
@@ -78,6 +83,10 @@
         {
           "type": "walk",
           "to": "/feather/breeze/"
+        },
+        {
+          "type": "walk",
+          "to": "/reserves/"
         }
       ],
       "district": "outer gate",
@@ -148,6 +157,12 @@
           "url": "/108-names/",
           "relation": "side",
           "markdown": "/md/108-names.md"
+        },
+        {
+          "to": "reserves/entree",
+          "url": "/reserves/",
+          "relation": "side",
+          "markdown": "/md/reserves.md"
         }
       ]
     },
@@ -2747,6 +2762,68 @@
           "url": "/108-names/",
           "relation": "side",
           "markdown": "/md/108-names.md"
+        }
+      ]
+    },
+    {
+      "id": "reserves/entree",
+      "stratum": "reserves",
+      "url": "/reserves/",
+      "markdown": "/md/reserves.md",
+      "title": "Les Réserves du Louvre",
+      "languages": [
+        "fr"
+      ],
+      "exits": [
+        {
+          "type": "return",
+          "to": "/"
+        },
+        {
+          "type": "walk",
+          "to": "/reserves/re-non-nato/"
+        }
+      ],
+      "group": "reserves",
+      "doors": [
+        {
+          "to": "surface/1",
+          "url": "/",
+          "relation": "return",
+          "markdown": "/md/p1.md",
+          "label": "Myceliapolis"
+        },
+        {
+          "to": "reserves/re-non-nato",
+          "url": "/reserves/re-non-nato/",
+          "relation": "side",
+          "markdown": "/md/re-non-nato.md"
+        }
+      ]
+    },
+    {
+      "id": "reserves/re-non-nato",
+      "stratum": "reserves",
+      "url": "/reserves/re-non-nato/",
+      "markdown": "/md/re-non-nato.md",
+      "title": "L’opera del Re non nato",
+      "languages": [
+        "it"
+      ],
+      "exits": [
+        {
+          "type": "return",
+          "to": "/reserves/"
+        }
+      ],
+      "group": "reserves",
+      "doors": [
+        {
+          "to": "reserves/entree",
+          "url": "/reserves/",
+          "relation": "return",
+          "markdown": "/md/reserves.md",
+          "label": "Le riserve del Louvre"
         }
       ]
     }

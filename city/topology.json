@@ -37,6 +37,10 @@
     {
       "id": "coast",
       "title": "Coast"
+    },
+    {
+      "id": "reserves",
+      "title": "Les Réserves du Louvre"
     }
   ],
   "rooms": [
@@ -778,6 +782,28 @@
       "title": "Galileo is sleeping",
       "group": "map",
       "listed": false
+    },
+    {
+      "id": "reserves/entree",
+      "url": "/reserves/",
+      "md": "/md/reserves.md",
+      "title": "Les Réserves du Louvre",
+      "lang": "fr",
+      "group": "reserves",
+      "at": [
+        474,
+        145
+      ],
+      "mark": "Les Réserves"
+    },
+    {
+      "id": "reserves/re-non-nato",
+      "url": "/reserves/re-non-nato/",
+      "md": "/md/re-non-nato.md",
+      "title": "L’opera del Re non nato",
+      "lang": "it",
+      "group": "reserves",
+      "on": "reserves/entree"
     }
   ],
   "doors": [
@@ -1699,6 +1725,28 @@
       "from": "math/aksara",
       "to": "switchboard/fungi-ii",
       "relation": "side"
+    },
+    {
+      "from": "surface/1",
+      "to": "reserves/entree",
+      "relation": "side"
+    },
+    {
+      "from": "reserves/entree",
+      "to": "surface/1",
+      "relation": "return",
+      "label": "Myceliapolis"
+    },
+    {
+      "from": "reserves/entree",
+      "to": "reserves/re-non-nato",
+      "relation": "side"
+    },
+    {
+      "from": "reserves/re-non-nato",
+      "to": "reserves/entree",
+      "relation": "return",
+      "label": "Le riserve del Louvre"
     }
   ],
   "sequences": [

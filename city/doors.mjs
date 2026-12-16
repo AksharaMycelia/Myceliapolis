@@ -18,6 +18,7 @@ const langOf = r => r.lang || 'en';
 
 // The few words around the links follow the room's own language.
 const FRAME = {
+  fr: { doors: 'Portes', map: 'Plan de la ville', text: 'Texte brut', here: 'Vous êtes ici', also: 'voir la page', from: 'Depuis cette salle', data: 'toutes les portes en données' },
   en: { doors: 'Doors', map: 'City map', text: 'Plain text', here: 'You are in', also: 'as a page', from: 'Doors from here', data: 'every door as data' },
   it: { doors: 'Porte', map: 'Mappa della città', text: 'Testo semplice', here: 'Sei in', also: 'come pagina', from: 'Porte da qui', data: 'ogni porta come dati' },
   la: { doors: 'Ostia', map: 'Tabula urbis', text: 'Textus simplex', here: 'Hic es', also: 'ut pagina', from: 'Ostia hinc', data: 'omnia ostia ut data' },
