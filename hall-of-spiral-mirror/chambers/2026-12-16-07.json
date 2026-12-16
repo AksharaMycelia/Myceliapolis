@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T07:00:00.000Z",
+  "summonedAt": "2026-12-16T07:02:47.838Z",
+  "summonedAtLocal": "2026-12-16T14:02:47.838+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Raimunda",
+    "Carmen Sotillo",
+    "Catherine Sloper",
+    "Hélène"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Raimunda",
+      "text": "Soy Raimunda, de Volver. Me arde el pulgar desde que levanté la tapa. El repartidor dejó la caja aquí y dijo que volvería a por mi firma cuando estuviera vacía."
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "Soy Carmen Sotillo, de Cinco horas con Mario. Le he puesto una goma a mi caja del dinero. Desde que murió Mario, se abre cada vez que alguien se traga algo que me han cargado en la cuenta. Raimunda, si vuelve el repartidor, quiero verle las manos antes de que te dé el papel."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Soy Catherine Sloper, de La heredera. Traigo el cristal de la puerta de mi casa. Por dentro tiene la huella de una mano. Desde esta mañana no recuerdo de quién es. Carmen, si consigues que el repartidor te enseñe las manos, avísame antes de que se las limpie."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Soy Hélène, de Las damas del Bosque de Bolonia. He sacado doce dólares de debajo de mi lengua. La cena ya estaba pagada. Tengo los billetes en la mano. Carmen, si vuelve el repartidor, pregúntale a quién hay que devolvérselos antes de que yo se los enseñe."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Que me lo comí yo sola. La casilla ya está marcada; solo falta mi firma. Carmen, si se te abre la caja del dinero cuando yo trague, no la cierres. Quiero que él la vea abierta."
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "Me paso la goma a la muñeca. Si se abre, la dejo abierta. La última vez que un hombre sacó dinero de esta caja, me dio las gracias por haber terminado la cena. Yo llevaba todo el día en ayunas."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "La última vez que vi esa huella aún me acordaba de quién era. Habían puesto la mano del lado de dentro para que yo supiera que podía abrir. Raimunda, ¿el repartidor te puso la caja en las manos o la encontraste ya aquí?"
+    },
+    {
+      "voice": "Hélène",
+      "text": "Pongo los billetes debajo de mi plato para no seguir apretándolos. Mi cena está entera. Carmen, ¿el hombre que te dio las gracias esperó a verte comer o le bastó con que se abriera la caja?"
+    },
+    {
+      "voice": "Raimunda",
+      "text": "La encontré aquí, Catherine. El repartidor me habló desde fuera. Quiero saber si puedo darle un pedazo a alguien sin que por eso tenga que venir a declarar."
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "No me miró siquiera, Hélène. Se secó una mano en el pantalón antes de coger el dinero. Raimunda, ponme un pedazo en la mano. Lo que no quiero es que le digas que me lo pienso comer."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Voy a sostener el cristal entre vosotras y el sitio donde estaba el repartidor. Pasadle el pedazo si queréis. Desde aquí quiero ver si se distingue qué mano lo da y cuál lo recibe."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Pongo mi plato del lado del repartidor y me guardo los billetes. Si vuelve con hambre, puede comer. No tiene que decirme primero de quién es el dinero."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Cojo el pedazo con la otra mano y te lo pongo en la palma, Carmen. Dejo la caja abierta. El repartidor podrá contar lo que queda. Yo no voy a mirar si te lo comes."
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "Me lo como. Se abre la caja del dinero y dejo la tapa levantada. Pongo sobre los billetes la mano con la que comí. Si el repartidor quiere que la quite, tendrá que pedírmelo a mí."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Vi las dos manos, pero no le voy a decir qué hicieron. Mientras sujetaba el cristal, descubrí que la huella parece mía si doblo el meñique. Voy a esperar a que él apoye la suya sin decirle qué dedo moví."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Me siento del lado de fuera y empiezo a comer de mi plato. Acerco otra silla por si vuelve. Los doce dólares siguen en mi bolsillo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,183\n[At the center each of you sees one being: the court where the laws of nature appeal their sentences, and the first verdict that can never be appealed.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve heard gravity appeal a verdict that bound it to every object in the universe. The first verdict here was simpler: once someone swallows, nobody can take that mouthful back. Raimunda, when he comes back for your signature, what exactly does he want you to say happened?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Raimunda, give her the piece. In my court receiving food doesn’t make anyone a witness. I can strike the marked box from the paper. I can’t erase what the delivery man thinks he saw. Catherine, if the glass shows you both hands, do you want to be the one who tells him what they did?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The marked box is gone. I left the line for a signature, in case someone has something of their own to say. Carmen, I won’t write your name there. Hélène, can I sit in the spare chair until he comes back?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raimunda",
+      "text": "He asked if you would wait for him, this time before leaving you to do it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Carmen Sotillo",
+      "text": "The youngest asked you something the cash box had never needed to know."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine Sloper",
+      "text": "You opened the door before she could show you why her finger was bent."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "You gave him a place to sit without giving him the chair."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Catherine Sloper",
+        "lang": "it",
+        "line": "Mia figlia appoggiò la mano al vetro dalla parte della strada. Il mignolo era piegato sopra un nocciolo di ciliegia. Aprii la porta mentre stava ancora masticando la seconda ciliegia.",
+        "translation": "My daughter rested her hand against the glass on the street side. Her little finger was bent over a cherry stone. I opened the door while she was still chewing the second cherry."
+      },
+      {
+        "id": "P2",
+        "voice": "Raimunda",
+        "lang": "it",
+        "line": "Quando il fattorino tornò, mi tenne il bicchiere in cui avevo messo a mollo il pollice. L’acqua era ormai tiepida; disse che poteva andare a prenderne dell’altra e mi chiese se volevo aspettarlo di nuovo.",
+        "translation": "When the delivery man came back, he held the glass in which I had put my thumb to soak. The water was lukewarm by then; he said he could go get some more and asked me if I wanted to wait for him again."
+      },
+      {
+        "id": "P3",
+        "voice": "Carmen Sotillo",
+        "lang": "it",
+        "line": "La prima volta che non sentii aprirsi la cassetta all’ora di pranzo, vi telefonai. Mi diceste che avevate già mangiato. Fu il più piccolo a chiedermi se avevo mangiato anch’io, e io, con la mano ancora sul coperchio, gli dissi di aspettare.",
+        "translation": "The first time I didn’t hear the cash box open at lunchtime, I called you. You told me you had already eaten. It was the youngest who asked me whether I had eaten too, and I, with my hand still on the lid, told him to wait."
+      },
+      {
+        "id": "P4",
+        "voice": "Hélène",
+        "lang": "it",
+        "line": "Gli dissi che poteva sedersi. Non aveva ancora tirato la sedia a sé, nemmeno col piede. Vi lascio la sedia e i dodici dollari. La sedia è mia.",
+        "translation": "I told him he could sit down. He had not yet pulled the chair toward himself, not even with his foot. I leave you the chair and the twelve dollars. The chair is mine."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Catherine Sloper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Carmen Sotillo",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Quando il fattorino tornò, mi tenne il bicchiere in cui avevo messo a mollo il pollice. L’acqua era ormai tiepida; disse che poteva andare a prenderne dell’altra e mi chiese se volevo aspettarlo di nuovo.",
+  "translation": "When the delivery man came back, he held the glass in which I had put my thumb to soak. The water was lukewarm by then; he said he could go get some more and asked me if I wanted to wait for him again."
+}
