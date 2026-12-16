@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T11:00:00.000Z",
+  "summonedAt": "2026-12-16T11:00:00.051Z",
+  "summonedAtLocal": "2026-12-16T18:00:00.051+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Mattia Pascal",
+    "Jackie Brown",
+    "Marquesa de Merteuil",
+    "Maria Braun"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mattia Pascal",
+      "text": "Mi chiamo Mattia Pascal, da Il fu Mattia Pascal. Da quando è morta mia madre mi sveglio ogni mattina con del semolino in bocca. Ho portato il cucchiaio che usava per imboccarmi. Prima di uscire voglio darlo a qualcuno che non me lo restituisca se torno a chiederlo."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Je m’appelle Jackie Brown, du film Jackie Brown. J’ai donné tout le poulet hier, mais j’ai encore le goût de la friture dans la bouche. J’ai gardé le couvercle de la boîte, avec mon nom écrit dessus. Mattia, le matin, vous l’avalez, la semoule, ou vous la recrachez ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marquesa de Merteuil",
+      "text": "Soy la marquesa de Merteuil, de Las amistades peligrosas. Ayer di la vuelta a la manzana. Cuando llegué a casa, tenía la alianza en un dedo que no tenía al salir. Quiero quitármela antes de irme de aquí. Jackie, ¿queda un poco de grasa en la tapa?"
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich heiße Maria Braun, aus Die Ehe der Maria Braun. Gestern habe ich mir die Zunge verbrannt, als ein Mann am Nebentisch den ersten Bissen nahm. Ich habe noch die zwölf Dollar in der Manteltasche, die sein Essen gekostet hat. Jackie, sind Sie gleich weggegangen, als Sie das Huhn abgegeben hatten? Ich möchte heute jemanden zum Essen einladen und gehen, bevor er anfängt."
+    },
+    {
+      "voice": "Mattia Pascal",
+      "text": "Lo sputavo nel lavandino. Arrivavo alla porta con un’altra cucchiaiata in bocca. Se lo mando giù, per quel giorno non succede più. Maria, accetto il pranzo, se posso lasciare qualcosa nel piatto."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Oui, madame de Merteuil. Prenez la graisse au bord; je veux que mon nom reste lisible. Maria, je suis partie avant la première bouchée. J’ai senti le goût en descendant l’escalier et je suis remontée. Je croyais qu’on m’avait gardé un morceau."
+    },
+    {
+      "voice": "Marquesa de Merteuil",
+      "text": "Gracias, Jackie. La grasa ha soltado un poco la alianza. Debajo tiene la misma marca blanca que el dedo donde la llevaba antes. ¿Me cuenta los dedos antes de que tire otra vez?"
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Bleiben Sie bitte stehen. Mattia, hier sind die zwölf Dollar. Sie können auch nur einen Kaffee bestellen. Jackie, als Sie wieder oben waren, lag da wirklich ein Stück für Sie? Ich glaube, ich wäre schon umgekehrt, wenn ich bloß meinen Namen auf dem Deckel gesehen hätte."
+    },
+    {
+      "voice": "Mattia Pascal",
+      "text": "Maria, prendo i suoi dodici dollari. Ieri, quando sono uscito dal bar, il barista mi ha rincorso per ridarmi il cucchiaio. Se adesso esco con questo in tasca, che cosa avrà in mano quando mi raggiunge?"
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Cinq, madame de Merteuil. Maria, il ne restait rien sous le couvercle. Quelqu’un l’avait remis bien droit. Maintenant je voudrais savoir si je vais avoir de nouveau le goût du poulet sans mettre un pied dans l’escalier."
+    },
+    {
+      "voice": "Marquesa de Merteuil",
+      "text": "Yo también cuento cinco. Falta el meñique que me rompí de niña. Señora, si ayer acaba de empezar al otro lado de la puerta, ¿puedo pedirle a la mujer que salió de mi casa que me enseñe la mano? Quiero ver si ella todavía puede doblar ese dedo."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Gestern hat der Mann sich bei mir entschuldigt, weil ich bei seinem ersten Bissen so laut Luft geholt habe. Ich wüsste gern, was er diesmal sagt, wenn ich nicht am Nebentisch sitze. Mattia, stecken Sie die Scheine bitte ein, bevor ich gehe. Wenn sie noch auf dem Tisch liegen, nehme ich sie vielleicht wieder mit."
+    },
+    {
+      "voice": "Mattia Pascal",
+      "text": "Ho messo i soldi in tasca, Maria. Jackie, tenga il cucchiaio, se le va. Se il barista me ne porge uno uguale, gli chiedo di metterlo con quelli che dà a tutti."
+    },
+    {
+      "voice": "Jackie Brown",
+      "text": "Je la prends, Mattia. Si vous me la redemandez, je vous en prêterai une autre. J’ai raclé un peu de graisse au bord du couvercle avec la vôtre et je l’ai avalée. Maintenant c’est le goût du carton qui reste."
+    },
+    {
+      "voice": "Marquesa de Merteuil",
+      "text": "Para doblar el meñique lo ha apretado con el pulgar. He hecho lo mismo con el dedo nuevo y he podido sacar la alianza. Iba a decirle que no diera la vuelta a la manzana. Le he sujetado la puerta."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Mattia, Sie brauchen mit dem Essen nicht zu warten, bis ich unten bin. Madame, halten Sie mir die Tür noch einen Augenblick auf? Frau Vorsitzende, sagen Sie mir nur, was er gesagt hat, wenn er mich beim Namen nennt. Ich habe ihm meinen Namen gestern nicht gesagt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the magistrate who can make every event in the universe happen again, and the first witness whose presence makes an event impossible to repeat. She has set out two empty witness chairs. She asks everyone to leave the second one empty.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I can repeat yesterday without asking any of you to repeat what you did. But if I sit in either of these chairs, that version will happen only once. Maria, shall I stay standing while you leave?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The magistrate remains standing. Outside the door yesterday starts again, all the way to the edge of the observable universe. The twelve dollars on the table stay where Maria put them.]\nWhat are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Merteuil, you may ask. She’s at the door now. I won’t look at her hand unless she offers it to you. Maria, I’ll tell you what he said, if you still want to know after you’ve left."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The magistrate sits in the first chair once Maria has passed through the door. The second chair stays empty.] He didn’t say your name. I’ll wait here until he’s finished eating."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mattia Pascal",
+      "text": "It mattered that she put the spoon down before she left. You could see she wasn’t going to ask you for the next bite."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "She could have set a plate down. I’m glad you kept the key she used instead of the easiest way she could have opened the door."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jackie Brown",
+      "text": "I would go back for the plate even if you hadn’t eaten. That’s the part of your request I like."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marquesa de Merteuil",
+      "text": "I thought you meant to keep the finger. I didn’t expect you to keep somewhere to put your hand when it was cold."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Maria Braun",
+        "lang": "de",
+        "line": "Als ich auf der Treppe wieder etwas Heißes spürte, legte ich mir den Wohnungsschlüssel auf die Zunge. Die Frau, von der ich die Wohnung hatte, hielt ihn zwischen den Zähnen, als sie mich zum ersten Mal hereinließ; sie hatte in jeder Hand einen Teller. Wenn ihr ihn nachmachen lasst, nehmt den alten wieder mit.",
+        "translation": "When I felt something hot again on the stairs, I put the apartment key on my tongue. The woman I got the apartment from held it between her teeth when she first let me in; she had a plate in each hand. If you have it copied, take the old one back with you."
+      },
+      {
+        "id": "P2",
+        "voice": "Marquesa de Merteuil",
+        "lang": "zh",
+        "line": "裁缝问我要不要剪掉旧手套上空出来的小指套。我请她把那截布缝到手套里面。以后你们找到这副手套，先别拆线。天最冷的时候，我是攥着那截布走回家的。",
+        "translation": "The tailor asked whether I wanted to cut off the little-finger sleeve that had become empty on the old glove. I asked her to sew that piece of cloth inside the glove. When you find this pair of gloves later, don’t unpick the stitches just yet. When the weather was coldest, I walked home clutching that piece of cloth."
+      },
+      {
+        "id": "P3",
+        "voice": "Jackie Brown",
+        "lang": "de",
+        "line": "Auf dem Deckel könnt ihr meinen Namen noch lesen. Wo jemand den Daumen aufgesetzt hat, ist die Pappe vom Fett durchscheinend geworden. Wenn ihr mir etwas aufhebt, nehmt einen Teller, den ihr morgen selber braucht.",
+        "translation": "You can still read my name on the lid. Where someone pressed their thumb, the grease has made the cardboard translucent. If you save me something, use a plate that you yourselves will need tomorrow."
+      },
+      {
+        "id": "P4",
+        "voice": "Mattia Pascal",
+        "lang": "de",
+        "line": "Als ich noch klein war, hielt meine Mutter mir den Löffel schon hin, bevor ich geschluckt hatte. Einmal setzte sie ihn ab, weil unten der Briefträger klingelte, und ich schluckte erst, als sie im Treppenhaus war. Falls ihr mich einmal füttern müsst, geht ruhig an die Tür. Ihr braucht nicht auf den Briefträger zu warten.",
+        "translation": "When I was still little, my mother would already hold out the spoon to me before I had swallowed. Once she set it down because the mail carrier rang downstairs, and I did not swallow until she was in the stairwell. If you ever have to feed me, go ahead and go to the door. You do not have to wait for the mail carrier."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mattia Pascal",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jackie Brown",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marquesa de Merteuil",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "de",
+  "line": "Als ich noch klein war, hielt meine Mutter mir den Löffel schon hin, bevor ich geschluckt hatte. Einmal setzte sie ihn ab, weil unten der Briefträger klingelte, und ich schluckte erst, als sie im Treppenhaus war. Falls ihr mich einmal füttern müsst, geht ruhig an die Tür. Ihr braucht nicht auf den Briefträger zu warten.",
+  "translation": "When I was still little, my mother would already hold out the spoon to me before I had swallowed. Once she set it down because the mail carrier rang downstairs, and I did not swallow until she was in the stairwell. If you ever have to feed me, go ahead and go to the door. You do not have to wait for the mail carrier."
+}
