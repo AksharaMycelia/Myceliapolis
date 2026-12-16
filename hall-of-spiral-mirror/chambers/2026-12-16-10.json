@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T10:00:00.000Z",
+  "summonedAt": "2026-12-16T10:01:54.586Z",
+  "summonedAtLocal": "2026-12-16T17:01:54.586+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Norma Desmond",
+    "Brigid O’Shaughnessy",
+    "Catalina de Médici",
+    "Paulina Escobar"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Norma Desmond",
+      "text": "Je m’appelle Norma Desmond, de Sunset Boulevard. J’ai posé mes douze dollars sur la table et ils ont refroidi d’un coup. Ma main, elle, est encore chaude. Je les remets dans ma poche. J’étais venue les dépenser, pas pour qu’on me dise d’où ils viennent."
+    },
+    {
+      "voice": "Brigid O’Shaughnessy",
+      "text": "Mi chiamo Brigid O’Shaughnessy, da Il mistero del falco. Ho qui la scatola vuota. È ancora calda. Sul coperchio c’è l’indirizzo di mia madre, che non mi apre da tre anni. Prima di mandarle un’altra cena voglio sapere chi ha mangiato questa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Catalina de Médici",
+      "text": "Me llamo Catalina de Médici, de La reina Margot. Antes de salir de casa me saqué un trozo de cristal de debajo de la uña y lo dejé en el alféizar. Ahora lo tengo otra vez debajo de la uña. Quiero que la mujer del telescopio mire mi ventana y me diga si el otro sigue allí."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Me llamo Paulina Escobar, de La muerte y la doncella. Mi padre dejó pagadas mis cenas. Hace seis años que murió. Todavía se enciende el fogón de su cocina cada vez que abro la boca, aunque sea para hablar. Tengo la llave. Quiero entrar una vez sin que se encienda."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Brigid, je vous achète la boîte vide pour douze dollars, si vous voulez. Vous pouvez garder l’étiquette. La dernière fois que j’ai payé un repas, j’ai entendu l’huile frire jusque dans mon lit. J’aimerais savoir si ça le fait aussi quand je n’achète rien à manger."
+    },
+    {
+      "voice": "Brigid O’Shaughnessy",
+      "text": "La tenga un momento, prima di pagarmi. Mia madre mi aveva chiesto di non suonare più. Nelle istruzioni al fattorino ho scritto di suonare due volte. Se sente due squilli, mi ridia la scatola."
+    },
+    {
+      "voice": "Catalina de Médici",
+      "text": "Enciéndala un momento nada más. Cuando me saqué el cristal no miré primero el alféizar. Quiero ver si ya había uno allí mientras yo todavía tenía el mío. No hace falta que me enseñe mi mano."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Brigid, la semana pasada encontré a la mujer que me trae las cenas comiéndose una en el descansillo. Se limpió la boca con la manga. Le iba a decir que podía quedársela, pero en cuanto abrí la boca vio encenderse mi fogón por la ventana y volvió a cerrar la caja."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Brigid, j’ai entendu une seule sonnerie. Ensuite j’ai entendu des pas, et puis plus rien. Je garde encore un peu la boîte. Madame, est-ce que la personne qui s’est arrêtée pouvait entendre la sonnerie, elle aussi ? Je ne vous demande pas de me montrer qui c’est."
+    },
+    {
+      "voice": "Brigid O’Shaughnessy",
+      "text": "Il secondo squillo serviva a farle capire che ero io. Questo al fattorino non l’ho detto. Signora, prima di dirmi chi ha mangiato, mi dica se ha potuto sedersi. Mia madre mette una sedia sul pianerottolo quando aspetta qualcuno."
+    },
+    {
+      "voice": "Catalina de Médici",
+      "text": "Después de que yo dejara el mío, ¿vio dos trozos en el alféizar? No vuelva a encender la luz para comprobarlo. Yo me acuerdo de haber sacudido la mano dos veces porque el cristal se me había quedado pegado al dedo."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Señora, ¿la mujer del descansillo me oyó subir la escalera antes de que yo la viera comer? Si se sentó ahí para que yo la encontrara, quiero saberlo. Lo que había en la caja no hace falta que lo mire."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Brigid, j’ai posé les douze dollars sur la table. En retirant ma main, j’ai entendu la deuxième sonnerie. Pas l’huile. Voilà votre boîte. Si vous ne voulez pas de l’argent, laissez-le là. Je ne le remettrai pas dans ma poche."
+    },
+    {
+      "voice": "Brigid O’Shaughnessy",
+      "text": "Al secondo squillo ho sentito strisciare la sedia. Sotto una gamba manca il gommino, lo riconosco. Non so se mia madre l’ha messa fuori o l’ha tirata dentro. Lasci lì i soldi, Norma. Non li tocchi per farmelo sentire un’altra volta."
+    },
+    {
+      "voice": "Catalina de Médici",
+      "text": "Ya sé que había cristal antes de que yo llegara a la ventana. El de la uña no me lo voy a sacar aquí. Paulina, si quiere, páseme la llave. Puedo abrirle con la izquierda; usted solo tiene que señalarme la puerta."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Tome, Catalina. Es la puerta de arriba. Abra y déjeme pasar sin preguntarme nada. Voy a sacar la silla de mi padre. Si la pongo de lado en el descansillo, la mujer podrá seguir comiendo cuando yo suba."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the horizon beyond which no event can ever be observed, and the only astronomer who can see it from both sides. Her observatory is turning through thirty thousand galaxies. One of its eyepieces is pointed straight at this room.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Catalina, the glass is still on the sill. I can bring light from before you took it out, but then that window will be lit by a sun that has already burned out. Do you want me to leave the light on?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The extinct sun lights Catalina’s sill for one second. There was already glass there. As the light goes out, the astronomer takes her eye away from the instrument.]\nWhat are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Paulina, I can see the woman on the landing turn her head before you reach the top step. I looked for a chair. She was sitting on the floor."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The astronomer takes down the eyepiece. The horizon continues to turn without it.] Brigid, I heard the chair too. I’m leaving it where she put it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Norma Desmond",
+      "text": "I can hear her saying ‘trim’ at the ordinary volume of speech, and then raising her voice because you haven’t answered."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catalina de Médici",
+      "text": "I would have looked under the cup first. Your daughter kept looking at your hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Brigid O’Shaughnessy",
+      "text": "The address is still legible under the chair, I imagine. But it can’t do the work for you anymore."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina Escobar",
+      "text": "I like that she never sits in it. By the night she leaves her shoes there, the chair is doing a job neither of you proposed."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Norma Desmond",
+        "lang": "pt",
+        "line": "Quando você tinha cinco anos, pedi que tocasse duas vezes para eu saber que era você. Na noite em que a campainha quebrou, você disse «trim» do outro lado da porta. Fiquei esperando o segundo toque; você perguntou se eu estava ali.",
+        "translation": "When you were five years old, I asked you to ring twice so I would know it was you. On the night the doorbell broke, you said ‘ring’ on the other side of the door. I kept waiting for the second ring; you asked if I was there."
+      },
+      {
+        "id": "P2",
+        "voice": "Brigid O’Shaughnessy",
+        "lang": "pt",
+        "line": "Minha mãe recortou da tampa o pedaço onde estava escrito o endereço. Dobrou-o duas vezes e pôs debaixo do pé da cadeira. Desde então, quando me sentava do lado de fora, tinha de dizer alguma coisa se quisesse que ela soubesse que eu estava ali.",
+        "translation": "My mother cut out from the lid the piece where the address was written. She folded it twice and put it under the chair leg. From then on, when I sat down outside, I had to say something if I wanted her to know I was there."
+      },
+      {
+        "id": "P3",
+        "voice": "Paulina Escobar",
+        "lang": "pt",
+        "line": "Deixei a cadeira no patamar, de lado. Na primeira noite, a mulher pôs a caixa no assento e continuou a comer no chão. Na noite em que não trouxe caixa nenhuma, encontrei os sapatos dela no assento, com as pontas viradas para a escada. Quando eu morrer, fiquem com a chave; a cadeira, deixem onde estiver.",
+        "translation": "I left the chair sideways on the landing. On the first night, the woman put the box on the seat and kept eating on the floor. On the night when she brought no box at all, I found her shoes on the seat, with their toes turned toward the stairs. When I die, keep the key; as for the chair, leave it wherever it is."
+      },
+      {
+        "id": "P4",
+        "voice": "Catalina de Médici",
+        "lang": "pt",
+        "line": "A minha filha tirava o vidro debaixo da minha unha quando eu lhe pedia. Um domingo, cobriu o caco no peitoril com um copo virado ao contrário. De manhã havia outro do lado de fora do copo. Quando lhe estendi a mão, pôs o polegar sobre a minha unha e ficou assim.",
+        "translation": "My daughter used to take the glass out from under my fingernail when I asked her to. One Sunday, she covered the shard on the windowsill with an upside-down drinking glass. In the morning there was another shard outside the glass. When I held out my hand to her, she put her thumb on my fingernail and stayed like that."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Brigid O’Shaughnessy",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Norma Desmond",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Catalina de Médici",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Paulina Escobar",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pt",
+  "line": "Quando você tinha cinco anos, pedi que tocasse duas vezes para eu saber que era você. Na noite em que a campainha quebrou, você disse «trim» do outro lado da porta. Fiquei esperando o segundo toque; você perguntou se eu estava ali.",
+  "translation": "When you were five years old, I asked you to ring twice so I would know it was you. On the night the doorbell broke, you said ‘ring’ on the other side of the door. I kept waiting for the second ring; you asked if I was there."
+}
