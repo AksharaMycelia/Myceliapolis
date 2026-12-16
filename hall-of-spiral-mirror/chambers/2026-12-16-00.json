@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T00:00:00.000Z",
+  "summonedAt": "2026-12-16T00:05:27.049Z",
+  "summonedAtLocal": "2026-12-16T07:05:27.049+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Marion Crane",
+    "Livia Serpieri",
+    "Ugolin",
+    "Paola Molon"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Marion Crane",
+      "text": "Soy Marion Crane, de Psicosis. La caja llegó pagada y con mi nombre, pero yo no la pedí. Me quemé dos dedos al levantarla. Dentro faltaba un trozo de pollo."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Je suis Livia Serpieri, de Senso. J’ai sur moi la clé d’une caisse qui porte encore le nom d’un homme mort. Depuis sa mort, elle paie quelque chose chaque fois que j’ai faim, même quand je l’ai fermée à clé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ugolin",
+      "text": "Je suis Ugolin, de Jean de Florette. J’ai fait le tour de mon champ. En revenant, j’ai retrouvé le bouchon que j’avais mis dans la source, mais la borne était passée de l’autre côté. Je ne peux plus toucher au bouchon sans sortir de chez moi."
+    },
+    {
+      "voice": "Paola Molon",
+      "text": "Sono Paola Molon, di Cronaca di un amore. Mi sono bruciata il palato mentre qualcun altro mangiava. Marion, posso toccare il fondo della tua scatola col mio cucchiaino? Non voglio metterci le dita."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Sí, Paola. La pongo de lado para que no tengas que sujetarla. Si te vuelve a arder la boca aunque la cuchara esté fría, dímelo. No quiero que nadie coma otro trozo hasta saber qué te quemó."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Marion, j’ai déjà essayé de rendre une boîte sans y toucher. Le livreur m’a dit qu’il ne reprenait que les boîtes vides. Avant qu’on vide la tienne, j’aimerais qu’il vienne me dire en face pourquoi il ne peut pas la reprendre."
+    },
+    {
+      "voice": "Ugolin",
+      "text": "Je garde les pieds chez moi et je passe la main au-dessus de la borne. J’ai deux doigts sur le bouchon. Pour savoir si je suis passé, regardez dans quel champ l’eau va tomber. Pour l’instant je ne tire pas."
+    },
+    {
+      "voice": "Paola Molon",
+      "text": "Il cucchiaino è freddo. Non mi sono bruciata di nuovo. L’altra volta avevo la bocca chiusa. Marion, da cosa hai capito che mancava un pezzo, se non avevi fatto tu l’ordine?"
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Encontré un hueso limpio debajo del papel, Paola. Seguía caliente. Si vuelve el repartidor, quiero preguntarle si el hueso ya estaba allí cuando escribió mi nombre."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Marion, si le livreur revient, peux-tu cacher ton nom sous le papier ? Je voudrais voir s’il reconnaît la boîte sans le lire. La dernière fois, il m’a demandé à quelle heure rentrait l’homme dont le nom est sur ma caisse. Il était venu à son enterrement."
+    },
+    {
+      "voice": "Ugolin",
+      "text": "Il y a un trou carré à mes pieds, de la largeur de la borne. Vous qui venez de dégager l’autre côté, est-ce que vous en voyez un pareil là-bas ? Je voudrais savoir si le trou où j’ai mis la borne la première fois était déjà creusé."
+    },
+    {
+      "voice": "Paola Molon",
+      "text": "Ugolin, posso mettere il mio cucchiaino sotto il tappo, prima che tiri? Vorrei sciacquarmi il palato. Se arriva il fattorino, non gli apro la bocca per fargli vedere che non ho mangiato."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Doblo la etiqueta para tapar mi nombre. Paola, si consigues un poco de agua, déjame mojar estos dos dedos. Desde que dijiste que tenías la boca cerrada, no he querido metérmelos en la mía."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Marion, je peux tenir la boîte pendant que tu te mouilles les doigts. Quand le livreur m’a demandé à quelle heure le mort rentrait, j’ai répondu six heures. Si c’était lui qui revenait, je voudrais lui dire la vérité avant qu’il me demande le nom de quelqu’un d’autre."
+    },
+    {
+      "voice": "Ugolin",
+      "text": "Paola, mets ta cuillère du côté que tu veux. Je desserre le bouchon sans l’enlever. Si tu vois une goutte tomber par terre, montre-moi l’endroit. Ne me dis pas chez qui c’est."
+    },
+    {
+      "voice": "Paola Molon",
+      "text": "Lo tengo dalla parte di Marion, così non deve passare la mano sopra la pietra. Ugolin, la prima goccia è caduta qui, tra il buco e la punta della mia scarpa. Marion, tieni le dita sotto il cucchiaino. Per me lo riempio un’altra volta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,176\n[At the center each of you sees one being: the ocean that has dissolved every shore it has ever touched, and the first shore it could reach only by drying up.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve pulled back from a coast that’s older than every living thing. Nobody has ever stood on it. Ugolin, would you show me what you count as crossing when there’s no one on the other side to stop you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ugolin, there’s another square hole on the other side. There are thousands of them down where the water was, and yours is wider than all the ones I can see. Paola, if the spring starts running, does it matter to you which side of the marker the spoon is on?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’d meant to come back as soon as I’d reached this coast. That would put it under miles of salt again. I’m going to wait until Paola has filled her spoon twice."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ugolin",
+      "text": "I thought you’d tell them to rub the name out. You put it where no one will have to sit on the letters."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marion Crane",
+      "text": "You’d been waiting for Paola to tell you what hurt. Now you’ve given her something to tell you even if nothing hurts."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paola Molon",
+      "text": "The second spoon wasn’t for her brother when you brought it. I wouldn’t ask her why she gave it to him either."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "You taught her the answer about six o’clock. I didn’t expect her to look at you when he asked about the food."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Paola Molon",
+        "lang": "it",
+        "line": "Quando mia figlia si bruciò il palato, le portai due cucchiaini freddi e le chiesi chi le avesse dato da mangiare. Ne tenne uno in bocca finché non smisi di chiederglielo. L’altro lo diede a suo fratello, che non si era bruciato.",
+        "translation": "When my daughter burned the roof of her mouth, I brought her two cold teaspoons and asked her who had given her food. She kept one in her mouth until I stopped asking her. She gave the other to her brother, who hadn’t burned himself."
+      },
+      {
+        "id": "P2",
+        "voice": "Livia Serpieri",
+        "lang": "fr",
+        "line": "J’avais appris à la petite à dire au livreur : « Il rentre à six heures. » Quand il lui a demandé si elle avait mangé, elle a regardé ma bouche avant de répondre. Si elle vous regarde avant de répondre, sortez de la cuisine.",
+        "translation": "I had taught the little girl to say to the delivery man: “He comes home at six.” When he asked her if she had eaten, she looked at my mouth before answering. If she looks at you before answering, leave the kitchen."
+      },
+      {
+        "id": "P3",
+        "voice": "Marion Crane",
+        "lang": "fr",
+        "line": "Quand Paola a porté la deuxième cuillerée à sa bouche, j’ai regardé ses doigts. J’attendais de les voir rougir. Si je vous donne à boire et que je vous regarde comme ça, dites-moi de regarder ailleurs.",
+        "translation": "When Paola brought the second spoonful to her mouth, I looked at her fingers. I was waiting to see them turn red. If I give you something to drink and look at you like that, tell me to look away."
+      },
+      {
+        "id": "P4",
+        "voice": "Ugolin",
+        "lang": "fr",
+        "line": "J’ai gravé notre nom sur le bout de la borne que j’allais enfoncer dans la terre. Si le gel la fait sortir, couchez-la près de la source, le nom en dessous. Elle est assez longue pour que deux personnes s’y assoient sans que leurs genoux se touchent.",
+        "translation": "I carved our name on the end of the boundary stone that I was going to drive into the ground. If frost pushes it out, lay it beside the spring, with the name underneath. It is long enough for two people to sit on it without their knees touching."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ugolin",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marion Crane",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Paola Molon",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "J’ai gravé notre nom sur le bout de la borne que j’allais enfoncer dans la terre. Si le gel la fait sortir, couchez-la près de la source, le nom en dessous. Elle est assez longue pour que deux personnes s’y assoient sans que leurs genoux se touchent.",
+  "translation": "I carved our name on the end of the boundary stone that I was going to drive into the ground. If frost pushes it out, lay it beside the spring, with the name underneath. It is long enough for two people to sit on it without their knees touching."
+}
