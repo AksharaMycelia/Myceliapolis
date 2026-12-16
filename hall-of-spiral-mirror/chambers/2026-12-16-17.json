@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T17:00:00.000Z",
+  "summonedAt": "2026-12-16T17:04:19.808Z",
+  "summonedAtLocal": "2026-12-17T00:04:19.808+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Remo Erdosain",
+    "Jeanne",
+    "Peppino",
+    "Lisbeth Salander"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Remo Erdosain",
+      "text": "Soy Remo Erdosain, de Los siete locos. La caja que tengo debajo de la silla sigue pagando a pesar de que el hombre que la mandó hacer murió el martes. Yo tengo la llave. Antes de irme quiero que alguien cuente conmigo lo que queda dentro. Les pido que no lean en voz alta ninguno de los nombres escritos en la tapa."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je suis Jeanne, de La Cérémonie. Quand quelqu’un d’autre dit mon nom, j’ai une dent de plus. Dans ma poche, j’ai deux bouts de cire dans lesquels j’ai mordu, l’un avant, l’autre après. Je veux que quelqu’un compte les marques sans me demander d’ouvrir la bouche. Remo, je peux compter avec vous sans lire le couvercle."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Peppino",
+      "text": "Sono Peppino, da L’imbalsamatore. Ho consegnato il pollo e non ne ho assaggiato neanche un pezzo. Quando il destinatario ha cominciato a mangiare, mi si è infilata una scheggia d’osso tra due denti. Ho dodici dollari nella tasca del mio grembiule. Prima di andare voglio darli alla donna che ha pulito la friggitrice. Remo, se li appoggio accanto alla tua cassa, non contarli tra i tuoi."
+    },
+    {
+      "voice": "Lisbeth Salander",
+      "text": "Jag heter Lisbeth Salander, från Män som hatar kvinnor. Jag tog med mig ringklockans knapp från en dörr som inte fanns förrän någon hade ätit. När man trycker på knappen böjer sig mitt högra pekfinger, också när jag inte håller i den. Innan jag går vill jag att någon trycker medan jag har ryggen till. Säg inte till när ni gör det."
+    },
+    {
+      "voice": "Remo Erdosain",
+      "text": "Prefiero que cuente conmigo la señora que tiene la cera. Ayer el hombre de la funeraria contó doce monedas y cerró la caja. La abrí apenas se fue. Había trece. No se lo dije a mi hermana porque ella había pagado el entierro de su bolsillo. Peppino, puedes dejar tus doce junto a mi zapato. De ese lado no voy a contar nada."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Ouvrez la boîte de mon côté. Je vous montrerai chaque pièce du doigt sans la sortir. Si j’en compte treize, je ne saurai pas laquelle manquait hier. J’ai posé la cire sur mon genou. Vous pouvez prendre les deux bouts, mais dites-moi seulement s’ils ont le même nombre de marques."
+    },
+    {
+      "voice": "Peppino",
+      "text": "Non sono uguali. Ti rimetto la cera sul ginocchio. Remo, lascio i dodici dietro il tuo tallone. Una volta quella donna mi ha restituito una mancia. Le dicevo di tenerla e non aprivo la mano. Lei mi ha aperto un dito alla volta."
+    },
+    {
+      "voice": "Lisbeth Salander",
+      "text": "Peppino, här är knappen. Sladdarna är avklippta. Förra gången någon tryckte höll jag min systerdotter i handen. Hon bad mig släppa taget och jag sa att jag redan hade gjort det. Jag vänder mig om nu."
+    },
+    {
+      "voice": "Remo Erdosain",
+      "text": "Ya abrí la caja de su lado. Señálelas una por una; voy a contar con usted. Quiero saber si mi hermana pagó el entierro con su dinero para que nadie abriera esta caja. Cuando volví de la funeraria, no me preguntó cuánto quedaba. Me preguntó quién la había abierto."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je commence par la pièce près de la charnière, puis je vous montre les autres une à une. Quand votre sœur vous a demandé qui avait ouvert la boîte, avez-vous pensé à répondre que c’était l’homme des pompes funèbres ? Ça aurait été vrai. Peppino, je remets les deux bouts de cire dans ma poche. Je m’étais promis de jeter celui d’après si vous me disiez qu’ils étaient pareils."
+    },
+    {
+      "voice": "Peppino",
+      "text": "Rimetto il pulsante sul tavolo. Non ti dico quando ho premuto. Per farlo ho usato il pollice e ho tenuto gli occhi sulla cera che spuntava dalla tasca. Vorrei sapere perché quella donna mi ha restituito la mancia senza contare i soldi. Oggi, se viene, li lascio sul tavolo e mi volto anch’io."
+    },
+    {
+      "voice": "Lisbeth Salander",
+      "text": "Jag höll pekfingret mot stolens undersida. Det böjde sig två gånger. Säg inte hur många gånger du tryckte. Jag vill veta om min systerdotter har bett någon annan hålla henne i handen sedan dess. Jag har inte frågat henne."
+    },
+    {
+      "voice": "Remo Erdosain",
+      "text": "Conté trece. Sí, a mi hermana le dije que la había abierto el hombre de la funeraria. Me contestó que me preguntaba por la segunda vez. Cuando vuelva le voy a dar la llave antes de decirle cuánto queda."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Oui. Je voulais qu’il puisse répondre sans dire qu’il avait ouvert la boîte lui-même. À la poste, une femme m’a demandé si j’avais lu sa lettre. Je lui ai dit que l’enveloppe m’était arrivée ouverte. Remo, j’en compte treize aussi. Peppino, ne me dites pas lequel des deux bouts de cire porte le plus de marques."
+    },
+    {
+      "voice": "Peppino",
+      "text": "Non te lo dico. Ho raccolto i dodici da dietro la scarpa di Remo e li ho messi sul tavolo. Quando la donna è arrivata mi sono voltato. Mi ha chiesto se volevo che mi tenesse i soldi da parte. Ho detto di no, che erano suoi, e lei mi ha chiesto di spostarmi perché era venuta a mangiare."
+    },
+    {
+      "voice": "Lisbeth Salander",
+      "text": "Jag tar knappen från bordet. När min systerdotter bad mig släppa hade vi redan kommit över gatan. Hon ville gå tillbaka och hämta sin vante. Jag trodde att hon ville att jag skulle hämta den åt henne."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the sovereign who owns every object that can ever be made, and the first thief who can take only what nobody owns. Above her, the rings of an entire planet are turning. Each stone has a name. One has just gone missing.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The planet makes a full turn. The stones keep their distance from one another, except that the gap where the missing stone was is getting wider.] Remo, I can count with you without looking at the lid. I won't tell you what any of it is worth."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[A stone returns to the empty orbit. The space around it does not shrink.]\nWhat are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The sovereign gives the returned stone her own name. She reaches up to take it and cannot move it.] Jeanne, when you offered Remo a true answer to his sister’s question, was it the answer you wanted him to give?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The sovereign takes her name off the stone. When it reaches the place where she could take it, she lets it go past.] Peppino, I thought she came for your twelve dollars too. Move my chair out of her way."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Remo Erdosain",
+      "text": "Me interesa que oigas cómo se seca las manos, no cómo abre la caja. Ya tenía una llave y, aun así, esperó a que salieras."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "Je ne sais pas si elle ferme la porte pour que personne ne t’entende ou pour que tu lises encore. Je garderais les deux possibilités."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Peppino",
+      "text": "Pensavo che finalmente avresti avuto le mani libere per toglierlo. Avevi già trovato dove posare la sedia e hai inghiottito lo stesso."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lisbeth Salander",
+      "text": "Jag tycker om att du säger hur långt snöret inte får bli, utan att säga hur nära hon ska stå."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lisbeth Salander",
+        "lang": "sv",
+        "line": "Min systerdotter bad mig sätta ett snöre mellan vantarna och trä det genom jackärmarna. Hon drog i den ena tills hon fick på sig den; den andra låg kvar på köksbordet. Om ni byter snöret, gör det inte kortare.",
+        "translation": "My sister’s daughter asked me to put a cord between the mittens and thread it through the jacket sleeves. She pulled on one until she got it on; the other stayed on the kitchen table. If you replace the cord, don’t make it shorter."
+      },
+      {
+        "id": "P2",
+        "voice": "Peppino",
+        "lang": "de",
+        "line": "Als ich den Stuhl anhob, fing sie an zu essen. Der Knochensplitter löste sich, während ich den Stuhl noch in beiden Händen hielt. Im Flur war schon Platz, um den Stuhl abzusetzen. Ich schluckte den Splitter trotzdem.",
+        "translation": "When I lifted the chair, she began to eat. The bone splinter came loose while I was still holding the chair in both hands. There was already room in the hallway to set the chair down. I swallowed the splinter anyway."
+      },
+      {
+        "id": "P3",
+        "voice": "Remo Erdosain",
+        "lang": "de",
+        "line": "Ich steckte meiner Schwester den Schlüssel in die Schürzentasche, weil sie beide Hände im Spülwasser hatte. Darin stieß er gegen einen zweiten. Sie ließ die Hände im Wasser, bis ich aus der Küche ging. Im Flur blieb ich stehen und hörte, wie sie sich die Hände abtrocknete.",
+        "translation": "I put the key in my sister’s apron pocket because she had both hands in the dishwater. Inside it struck a second one. She left her hands in the water until I went out of the kitchen. In the hallway I stopped and listened as she dried her hands."
+      },
+      {
+        "id": "P4",
+        "voice": "Jeanne",
+        "lang": "de",
+        "line": "Meine Mutter bat mich, ihr den Brief vorzulesen, den sie mir geschrieben hatte. Meinen Namen hatte sie falsch geschrieben, und ich las ihn so vor, wie er dastand. Sie schloss die Küchentür und bat mich, den Satz noch einmal zu lesen. Wenn ihr den Brief findet, verbessert den Namen nicht.",
+        "translation": "My mother asked me to read aloud to her the letter she had written me. She had spelled my name wrong, and I read it aloud as it was written. She closed the kitchen door and asked me to read the sentence again. If you find the letter, do not correct the name."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Remo Erdosain",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Peppino",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lisbeth Salander",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "line": "Ich steckte meiner Schwester den Schlüssel in die Schürzentasche, weil sie beide Hände im Spülwasser hatte. Darin stieß er gegen einen zweiten. Sie ließ die Hände im Wasser, bis ich aus der Küche ging. Im Flur blieb ich stehen und hörte, wie sie sich die Hände abtrocknete.",
+  "lang": "de",
+  "translation": "I put the key in my sister’s apron pocket because she had both hands in the dishwater. Inside it struck a second one. She left her hands in the water until I went out of the kitchen. In the hallway I stopped and listened as she dried her hands."
+}
