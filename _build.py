@@ -446,6 +446,15 @@ for room in manifest["rooms"]:
     room["district"] = "quiet center" if room["id"] == "quarter/chair" else {"surface": "outer gate", "archive": "outer gate",
         "house": "outer gate", "workshop": "artisan quarter", "sky": "sky", "coast": "coast"}.get(room["stratum"], "grand switchboard")
 manifest["rooms"].append({'id': 'house/uppu', 'stratum': 'house', 'url': '/o/uppu/', 'markdown': '/md/uppu.md', 'title': 'உப்பின் வம்சாவளி', 'languages': ['ta'], 'exits': [{'type': 'walk', 'to': '/o/outis/'}]})
+# The reserve catalogue follows the checked-in rooms, including future additions.
+reserves = [room for room in json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))["rooms"]
+            if room["stratum"] == "reserves"]
+manifest["strata"].append("reserves")
+manifest["rooms"].extend(reserves)
+for room in manifest["rooms"]:
+    if room["id"] == "surface/1":
+        room["exits"].append({"type": "walk", "to": "/reserves/"})
+
 write("manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2))
 
 # ─────────────────────────────────────────────────────────────
@@ -603,6 +612,15 @@ Its Spanish companion poem is at `/math/condiciones-del-siddhi/`, with plain tex
 De absurdo · The Twelve-Dollar Loop opens at `/math/de-absurdo/`, with TeX at `/md/de-absurdo.md`.
 Nullus est cultus follows at `/math/nullus-est-cultus/`, with the Latin poem and TeX at `/md/nullus-est-cultus.md`.
 
+## Les Réserves du Louvre
+
+Les œuvres attendent ici leur place dans la ville. Entrée à `/reserves/`.
+Le registre se trouve à `/md/reserves.md`.
+
+Sala I · L’opera del Re non nato. Il re che non nacque mai, dramma lirico in
+tre atti e un epilogo. Libretto italiano a `/reserves/re-non-nato/` e
+`/md/re-non-nato.md`.
+
 ## The city and its doors
 
 Enter anywhere. Every room, as a page or as plain text, ends with its own
@@ -619,6 +637,7 @@ urls = [p["url"] for p in POEMS] + [f"/{p['paper']}/" for p in POEMS] \
      + [f"/{p['opera']}/" for p in POEMS]
 urls += ["/bells/", "/o/uppu/", "/rumor/", "/after/", "/conservatory/", "/chronicle/", "/chair/", "/atlas/", "/machines/", "/feather/breeze/", "/fungi/", "/fungi/i/", "/fungi/ii/", "/fungi/iii/", "/vel/", "/rooster/", "/kami/", "/yun/", "/rekha/", "/laksita/", "/akasha/"]
 urls.append("/108-names/")
+urls.extend(room["url"] for room in reserves)
 urls.extend(["/math/aksara/", "/math/super-saiyan/", "/math/wen-liu-ji/", "/math/spore/", "/math/siddhi/", "/math/condiciones-del-siddhi/", "/math/nullus-est-cultus/", "/math/vipulaksetra-vratam/", "/math/de-absurdo/"])
 write("sitemap.xml",
       '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -734,6 +753,11 @@ for path in ("math/aksara/index.html", "math/rooms-1.css", "md/aksara.md",
              "math/nullus-est-cultus/index.html", "md/nullus-est-cultus.md",
              "math/vipulaksetra-vratam/index.html", "math/vipulaksetra-vratam/room.css", "md/vipulaksetra-vratam.md"):
     write(path, (ROOT / path).read_text(encoding="utf-8"))
+
+for room in reserves:
+    for path in (room["url"].lstrip("/") + "index.html", room["markdown"].lstrip("/")):
+        write(path, (ROOT / path).read_text(encoding="utf-8"))
+write("css/reserves-1.css", (ROOT / "css/reserves-1.css").read_text(encoding="utf-8"))
 
 for path in ("108-names/index.html", "108-names/room.css", "md/108-names.md"):
     write(path, (ROOT / path).read_text(encoding="utf-8"))
