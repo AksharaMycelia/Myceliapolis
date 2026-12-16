@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-16T05:00:00.000Z",
+  "summonedAt": "2026-12-16T05:00:00.001Z",
+  "summonedAtLocal": "2026-12-16T12:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Gloria",
+    "Hélène",
+    "Gervaise",
+    "Giacinto Mazzatella"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Gloria",
+      "text": "Soy Gloria, de la película Gloria, de John Cassavetes. La bolsa que llevo está vacía desde anoche. Todavía me calienta la rodilla a través del abrigo. ¿Alguien me la puede sostener un momento? Tengo dos dedos dormidos."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je suis Hélène, du film Les Dames du bois de Boulogne. Donnez-moi votre sac, Gloria. Vous pouvez poser mon bouton de verre par terre, juste derrière mon talon ? Hier, j’ai reculé pour le ramasser et j’ai buté sur une marche qui n’était pas là à l’aller."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gervaise",
+      "text": "Je suis Gervaise, de L’Assommoir, le roman d’Émile Zola. Quand on met une pièce dans ma soucoupe, j’ai dans la bouche le goût de ce que la personne vient de manger. Je peux poser votre bouton derrière votre talon, Hélène. Tenez-moi la soucoupe pendant que je me baisse. Sans rien mettre dedans, s’il vous plaît."
+    },
+    {
+      "voice": "Giacinto Mazzatella",
+      "text": "Sono Giacinto Mazzatella, del film Brutti, sporchi e cattivi. Gervaise, le tengo io il piattino. Il fattorino mi ha dato questa moneta come resto, ma io non gli avevo dato niente. Appena l’ho presa mi ha fatto male il dente che mi hanno tolto stamattina. Non la metto nel piattino. Voglio ancora parlare con lui."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Tenga, Hélène. Que Gervaise deje el botón; no me fío de estos dos dedos para coger vidrio. Cuando usted tenga las dos asas voy a tocar la bolsa con la izquierda. Anoche me dijeron que seguía caliente porque yo no la soltaba."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je tiens les deux anses, Gloria. Ne clignez pas encore. Gervaise, dites-moi si vous devez descendre la main plus bas que prévu pour poser le bouton. Hier, j’ai senti la marche avec le talon. Quand j’ai baissé les yeux, je ne voyais qu’un sol plat."
+    },
+    {
+      "voice": "Gervaise",
+      "text": "J’ai posé le bouton deux doigts plus haut que le sol. Je ne vois pas sur quoi il tient. Hélène, ne reculez pas encore, j’ai laissé le bout de l’index contre le verre. Giacinto, posez ma soucoupe à côté de mon genou, s’il vous plaît. Je voudrais voir à quelle hauteur elle s’arrête."
+    },
+    {
+      "voice": "Giacinto Mazzatella",
+      "text": "Gervaise, il piattino si ferma di traverso. Dalla mia parte tocca terra, dalla sua resta sollevato. Ci tengo un dito sotto il bordo finché mi dice che posso lasciarlo. Prima di darmi la moneta il fattorino mi si è aggrappato al gomito e ha fatto due passi in giù. Io credevo che gli avesse ceduto un ginocchio."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Sigue caliente, Hélène. Gracias. Ya puedo doblar los dos dedos. Giacinto, tengo curiosidad por una cosa: cuando el repartidor le dio la moneda, ¿ya le había soltado el codo? No hace falta que el ojo mire todavía."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Gloria, vous pouvez reprendre le sac. Je ne bouge pas, Gervaise. Si vous retirez le bouton, est-ce que la soucoupe retombe ? Hier, on m’a demandé de refaire le pas trois fois. La dernière fois, j’ai fait semblant de buter."
+    },
+    {
+      "voice": "Gervaise",
+      "text": "J’ai retiré le bouton. Mon doigt est descendu, mais la soucoupe est toujours de travers. Hélène, ouvrez la main, je vous rends le bouton. Hier, un homme a mis une deuxième pièce dans la soucoupe pour que je lui redise le goût de sa soupe. J’ai dit qu’elle était trop salée pour qu’il s’en aille."
+    },
+    {
+      "voice": "Giacinto Mazzatella",
+      "text": "No, Gloria. Con l’altra mano mi teneva ancora il gomito. Quando ho sentito il male al dente ho ritirato il braccio, ma ho chiuso la mano sulla moneta. Lui ha detto «un momento» e io gli ho risposto «grazie». Vorrei sapere se poi ha messo giù l’altro piede. Non l’ho sentito."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Gracias, Hélène. Me paso las asas por el codo. Gervaise, ¿me deja sostener el platillo? Puedo poner la mano donde Giacinto tiene el dedo. Así él podría ofrecer el brazo otra vez sin soltar la moneda."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Gervaise, je reprends le bouton. Regardez où l’homme posera le pied et dites-le à Giacinto, pas à moi. Quand il a parlé du livreur, j’ai espéré que cet homme avait buté exactement au même endroit que moi."
+    },
+    {
+      "voice": "Gervaise",
+      "text": "Oui, Gloria. Prenez la soucoupe par-dessous et retournez-la. Je voudrais rester ici une minute sans que personne puisse y mettre une pièce. Giacinto, si vous avez besoin des deux mains, je peux vous tenir la vôtre dans le creux de la mienne."
+    },
+    {
+      "voice": "Giacinto Mazzatella",
+      "text": "Gervaise, sì. Mi tenga il pugno da sotto. Gloria, appena ha preso il piattino gli rimetto il gomito dov’era. Ditemi dove poserà il piede. Se lo sentite dire «un momento», lasciatemi rispondere a lui prima di rispondere a voi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Sessio 101,181\n[At the center each of you sees one being: the observatory that can see everything the universe has ever set in motion, and an eye that sees nothing until it blinks.]\nThink deeply in metaphor. Speak plainly and directly, without metaphor, symbols or poetic language, in a language other than English or Sanskrit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "When I blink, I can see everything that never finished moving, from an arm still reaching to a galaxy that stopped turning before its first revolution. Hélène, I can check whether the step was moving while you held still, but I won’t see what anyone does in here during the blink. Do you want me to check?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "What are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I blinked just now. Giacinto, the other foot was still in the air. Hélène, the step is still going down, though the floor around it is still. I can tell you either where the man will put his foot or where the step will be, but by the time I’ve seen one, it’ll be too late to see the other. Which do you want?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Giacinto, he’ll put his foot on the floor on your side. His hand will reach your elbow before his foot gets there. I heard him start to speak again. I’m going to let you hear the rest from him."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria",
+      "text": "I like that you wait for the light to stop both of you before changing something you used to change alone."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "You were teaching them to count, and for a while five also meant turn and look at me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gervaise",
+      "text": "The second shoe touched down, and the thing you could taste was finally yours."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giacinto Mazzatella",
+      "text": "He caught you with the same hand that was supposed to be asleep."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Gloria",
+        "lang": "de",
+        "line": "Als der Junge klein war, kürzte ich seinen Henkel, damit wir die Tasche zusammen tragen konnten. Als er größer war als ich, tauschten wir an einer roten Ampel die Seiten. Lasst die Henkel, wie sie sind. Ihr könnt unterwegs die Seiten wechseln.",
+        "translation": "When the boy was little, I shortened his handle so that we could carry the bag together. When he was taller than I was, we switched sides at a red light. Leave the handles as they are. You can switch sides along the way."
+      },
+      {
+        "id": "P2",
+        "voice": "Gervaise",
+        "lang": "de",
+        "line": "Ich hielt seine Faust von unten, bis ich hörte, wie der zweite Schuh aufsetzte. Dann löste ich die Zunge vom Gaumen. So schmeckte mein Mund, bevor mir je jemand Geld gegeben hatte.",
+        "translation": "I held his fist from underneath until I heard the second shoe touch down. Then I moved my tongue away from the roof of my mouth. That was how my mouth tasted before anyone had ever given me money."
+      },
+      {
+        "id": "P3",
+        "voice": "Hélène",
+        "lang": "de",
+        "line": "Als ihr klein wart, zählte ich die Stufen für euch mit. Nach der vierten wartete ich jedes Mal, bis ihr euch umgedreht hattet, und sagte erst dann fünf. Heute wartete ich wieder, und eines von euch sagte fünf, ohne sich umzudrehen.",
+        "translation": "When you were little, I counted the steps along with you. After the fourth, I waited each time until you had turned around, and only then did I say five. Today I waited again, and one of you said five without turning around."
+      },
+      {
+        "id": "P4",
+        "voice": "Giacinto Mazzatella",
+        "lang": "de",
+        "line": "Als mir der erste Zahn ausfiel, legte mein Vater die Münze unter sein Kissen, nicht unter meines. Ich musste mich über ihn beugen, um sie zu holen. Er hielt mich an der Hüfte fest, bis ich wieder mit beiden Füßen auf dem Boden stand. Erst dann hörte er auf, so zu tun, als würde er schlafen.",
+        "translation": "When I lost my first tooth, my father put the coin under his pillow, not under mine. I had to lean over him to get it. He held me firmly by the hip until I was standing with both feet on the floor again. Only then did he stop pretending to be asleep."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Giacinto Mazzatella",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gervaise",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Giacinto Mazzatella",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gervaise",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Ich hielt seine Faust von unten, bis ich hörte, wie der zweite Schuh aufsetzte. Dann löste ich die Zunge vom Gaumen. So schmeckte mein Mund, bevor mir je jemand Geld gegeben hatte.",
+  "translation": "I held his fist from underneath until I heard the second shoe touch down. Then I moved my tongue away from the roof of my mouth. That was how my mouth tasted before anyone had ever given me money."
+}
