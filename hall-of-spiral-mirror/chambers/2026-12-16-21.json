@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T21:00:00.000Z",
+  "summonedAt": "2026-12-16T21:02:19.896Z",
+  "summonedAtLocal": "2026-12-17T04:02:19.896+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Assunta Patanè",
+    "Lorna",
+    "Clara",
+    "Bentinho"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Assunta Patanè",
+      "text": "Sono Assunta Patanè, da La ragazza con la pistola. Quando mastico il pollo di questa scatola, sento bussare alla porta di casa. Appena ingoio non sento più niente. Ieri chi bussava ha aspettato e poi ha ricominciato. Prima di finire il pollo voglio riuscire a rispondere."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Je suis Lorna, du Silence de Lorna. Hier, j’ai donné douze dollars au livreur. Le billet de dix est de nouveau dans ma poche, avec la même déchirure. Assunta, si tu veux bien garder le morceau dans ta bouche un instant, je peux ouvrir. Je veux voir si c’est lui."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clara",
+      "text": "Soy Clara, de Carne trémula. Esta llave es de mi dormitorio. Si salgo y vuelvo por la misma puerta, entro en otro cuarto. Lorna, si abres y sales, déjame ver por dónde vuelves. Quiero saber si a ti también te pasa."
+    },
+    {
+      "voice": "Bentinho",
+      "text": "Sou Bentinho, de Dom Casmurro. Já tenho na mão a queimadura que a encomenda me vai fazer. Fiquei com a cópia do pedido e o espaço do nome está em branco. Lorna, se for o entregador, pergunta-lhe quem fez o pedido antes de lhe dizeres o teu nome."
+    },
+    {
+      "voice": "Assunta Patanè",
+      "text": "Lorna, prima di aprire lasciami bussare anch’io. Non voglio che chi è fuori pensi che sia stata io a farlo entrare. Prendo un altro pezzo e busso due volte mentre mastico. Clara, dimmi se da dove sei ne senti due o quattro."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Vas-y, Assunta. Je garde la porte fermée. Hier, le livreur a passé le pouce sur la déchirure avant de ranger le billet. Quand tu auras frappé, je veux lui demander s’il lui manque dix dollars, sans lui montrer que je les ai."
+    },
+    {
+      "voice": "Clara",
+      "text": "Dos, Assunta. En el segundo me vibró la llave en la mano. Sí, abriría. La última vez cerré mi dormitorio con llave sin mirar si quedaba alguien dentro. Lorna, voy a empujar la llave por debajo de la puerta. Dime si la ves antes de abrir."
+    },
+    {
+      "voice": "Bentinho",
+      "text": "À segunda pancada fechei a mão e a cópia ficou colada à queimadura. Vou deixá-la onde está. Lorna, se abrires, não lhe mostres a minha mão. Quero que ele diga o nome sem olhar para mim."
+    },
+    {
+      "voice": "Assunta Patanè",
+      "text": "Clara, io ne ho sentiti quattro. Dopo i miei due mi sono fermata; gli altri li ho sentiti solo quando ho ripreso a masticare. Non so se chi è fuori ha aspettato o se sono io che non l’ho sentito subito. Lorna, adesso sto ferma: se bussa ancora, dimmelo."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Je suis dans mon entrée, devant mes chaussures. Je ne vois pas de clé. Assunta, depuis que tu t’es arrêtée, je n’ai plus entendu frapper. J’ai demandé s’il lui manquait dix dollars. La personne derrière la porte m’a répondu : « Vous m’avez donné deux dollars. »"
+    },
+    {
+      "voice": "Clara",
+      "text": "Ya solté la llave. Ahora oigo girar una detrás de mí, en la puerta por la que entré. No es la puerta por la que la empujé. Lorna, no abras para buscarla. Si decides salir, dime si quieres que me quede aquí hasta que vuelvas."
+    },
+    {
+      "voice": "Bentinho",
+      "text": "Lorna, fica com a nota. Também vou tentar falar sem abrir a minha porta. Pus a mão atrás das costas, por via das dúvidas. Quem é que devia receber a encomenda?"
+    },
+    {
+      "voice": "Assunta Patanè",
+      "text": "Lorna, resti ancora un momento? Metto giù la scatola, ingoio e dico a chi ha bussato: «Ti ho sentito. Non apro». Non prendo un altro pezzo per vedere se mi risponde."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Je reste, Assunta. Clara, je ne sors pas. J’ai glissé le billet sous ma porte sans demander si c’était le livreur. J’ai entendu quelqu’un descendre l’escalier. Le coin du billet dépasse encore de mon côté."
+    },
+    {
+      "voice": "Clara",
+      "text": "Me quedo, Lorna. La llave que oí detrás de mí se ha atascado a media vuelta. Le he dicho a quien la tiene que levante un poco la puerta por el picaporte. Para salir de mi dormitorio había que hacerlo así. Ya me he apartado."
+    },
+    {
+      "voice": "Bentinho",
+      "text": "Não me disseram nome nenhum. Perguntaram se eu conseguia pegar na caixa com a outra mão. Ainda tenho a mão queimada escondida atrás das costas. Pedi que deixassem a caixa no chão."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Each of you sees one being: the intelligence that can translate any possible universe into any other without loss, and the first creature that refuses to be translated, one being, not two. I have left one universe entirely as it was. No one there has been informed that all the others can now be reached."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Clara, I can make the door open onto every room you have ever left. I want to know whether you’d still use it if one of those rooms could send somebody back without asking you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Assunta made two knocks to tell her visitor something. Clara heard two knocks and put a key under the door. Neither of you has established that there is only one door. Lorna, where are you standing?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I can put you all on the same side of one door. To do it I would have to decide which of you had actually been waiting there. I won’t. If somebody on your side asks you to stay, you can answer them before you know who’s at the other door."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I will not move the box. Bentinho, the person outside noticed what you were doing with your hand without seeing the burn. I had forgotten how much could pass through a closed door."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lorna",
+      "text": "I would have asked who said it. You tied the other lace before either of them had to say anything further."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Clara",
+      "text": "I can hear the little girl making the request, but the person who lets go of the knob is old enough to choose what that request means."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bentinho",
+      "text": "You didn’t ask them to keep the pan untouched. You gave them a way to use it without covering his name."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Assunta Patanè",
+      "text": "Your daughter doesn’t tell you what she has managed to do. You hear the chair, and that is enough."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Assunta Patanè",
+        "lang": "it",
+        "line": "La prima sera che mia figlia si chiuse dentro, aspettai sul pianerottolo con la cena. Quando mi disse che non avrebbe aperto, le chiesi dove lasciare il suo piatto. «A tavola», disse. Sentii trascinare la mia sedia, quella che non era mai riuscita a spostare da sola.",
+        "translation": "The first evening my daughter shut herself inside, I waited on the landing with dinner. When she told me she wouldn’t open the door, I asked her where to leave her plate. “On the table,” she said. I heard my chair being dragged, the one she had never managed to move on her own."
+      },
+      {
+        "id": "P2",
+        "voice": "Lorna",
+        "lang": "nl",
+        "line": "Mijn dochter zette haar voet op het hoekje van het biljet terwijl ze haar veter strikte. Aan de andere kant van de deur hoorde ik iemand zeggen: ‘Nog even niet.’ Ik heb haar andere veter gestrikt.",
+        "translation": "My daughter put her foot on the corner of the bill while she tied her shoelace. On the other side of the door I heard someone say, ‘Not just yet.’ I tied her other shoelace."
+      },
+      {
+        "id": "P3",
+        "voice": "Clara",
+        "lang": "ca",
+        "line": "A la porta de la meva cambra, la mare i jo vam aixecar el pom alhora, cadascuna pel seu costat. Vaig dir «deixa’l anar» i no el va deixar anar. Després ho vaig dir amb la veu que feia de petita quan volia que m’agafés a coll. Vaig ser jo qui el va deixar anar.",
+        "translation": "At the door to my room, my mother and I lifted the knob at the same time, each from her own side. I said ‘let go of it’ and she didn’t let go. Then I said it in the voice I used as a little girl when I wanted her to pick me up. I was the one who let go."
+      },
+      {
+        "id": "P4",
+        "voice": "Bentinho",
+        "lang": "nl",
+        "line": "Mijn vaders naam stond in spiegelschrift op de onderkant van zijn pan. Ik hield dat voor een fout, tot ik de naam in mijn handpalm kon lezen. Als je de pan nog hebt, zet er dan een nieuwe steel aan.",
+        "translation": "My father’s name was written in mirror script on the underside of his pan. I took that for a mistake, until I could read the name in the palm of my hand. If you still have the pan, put a new handle on it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lorna",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Clara",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Bentinho",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Assunta Patanè",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "it",
+  "line": "La prima sera che mia figlia si chiuse dentro, aspettai sul pianerottolo con la cena. Quando mi disse che non avrebbe aperto, le chiesi dove lasciare il suo piatto. «A tavola», disse. Sentii trascinare la mia sedia, quella che non era mai riuscita a spostare da sola.",
+  "translation": "The first evening my daughter shut herself inside, I waited on the landing with dinner. When she told me she wouldn’t open the door, I asked her where to leave her plate. “On the table,” she said. I heard my chair being dragged, the one she had never managed to move on her own."
+}
