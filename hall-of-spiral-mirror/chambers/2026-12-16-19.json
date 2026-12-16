@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T19:00:00.000Z",
+  "summonedAt": "2026-12-16T19:05:06.033Z",
+  "summonedAtLocal": "2026-12-17T02:05:06.033+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Lheureux",
+    "Adèle",
+    "Hugo Barrett",
+    "Florence Carala"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lheureux",
+      "text": "Je suis Lheureux, de Madame Bovary. Je n’ai pas pris le train, mais on vient de me rendre ma valise. Ma chemise est mouillée dans le dos et sèche devant. Je veux voir de quelle gare elle revient avant de signer."
+    },
+    {
+      "voice": "Adèle",
+      "text": "Je suis Adèle, de L’Histoire d’Adèle H. Quand je m’assieds dans une gare, je me retrouve dans la cuisine de ma mère. Sa chaise est toujours froide. Je ne vais pas m’asseoir cette fois. Monsieur Lheureux, la personne qui vous a rendu la valise, vous avez vu par quelle porte elle est entrée ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hugo Barrett",
+      "text": "Je suis Hugo Barrett, du film The Servant. Le livreur a mangé son morceau de poulet devant moi. C’est moi qui ai le petit os sous la langue. J’ai encore son bouton dans la poche de mon tablier. Je voudrais le lui rendre avant qu’il reparte, mais je ne sais pas à quel quai le chercher."
+    },
+    {
+      "voice": "Florence Carala",
+      "text": "Je suis Florence Carala, du film Ascenseur pour l’échafaud. Ma boîte de poulet est vide. Je me brûle le pouce chaque fois que je touche mon nom sur le couvercle. Je veux voir la personne qui l’a écrit. Hugo, votre livreur vous a appelé par votre nom ou il vous a demandé où aller ?"
+    },
+    {
+      "voice": "Lheureux",
+      "text": "Par la petite porte derrière vous, Adèle. Le porteur l’a poussée avec son dos. Je vais mettre la chemise et aller au quai. Je laisse la valise ouverte ici. Si le porteur revient, demandez-lui s’il m’a vu me changer."
+    },
+    {
+      "voice": "Adèle",
+      "text": "La petite porte se referme dès que je lâche la poignée. Je la cale avec mon dé à coudre. Ma mère me l’a donné quand j’étais assez grande pour reprendre mes propres manches. Si elle passe par cette porte, je voudrais qu’elle me voie debout avant de me demander de m’asseoir."
+    },
+    {
+      "voice": "Hugo Barrett",
+      "text": "Il ne m’a pas appelé par mon nom, Florence. Il m’a demandé où j’allais manger quand je ne voulais pas qu’on me voie en tablier. Je lui ai montré ma chaise et je suis resté debout. Adèle, je peux tenir la porte si vous voulez reprendre votre dé."
+    },
+    {
+      "voice": "Florence Carala",
+      "text": "Je coince ma boîte sous la porte, le nom contre le sol. Adèle, vous pouvez reprendre votre dé. Si le porteur vient la chercher, ne lui dites pas qu’elle est à moi. Je veux voir s’il la retourne avant de me la tendre."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "J’ai dépassé le quai. Le porteur est là. Il a coincé ma chemise dans la petite fenêtre de la salle d’attente, le dos contre la vitre. Je ne vois pas qui est à l’intérieur. Adèle, s’il revient, demandez-lui plutôt qui lui a dit de la décrocher."
+    },
+    {
+      "voice": "Adèle",
+      "text": "J’ai repris le dé sans déplacer la boîte. Je vais dépasser le quai, comme vous, monsieur Lheureux. Hugo, si ma mère vient par cette porte, dites-lui où vous m’avez vue pour la dernière fois, pas où vous pensez que je vais. D’habitude, on lui dit où je devrais être."
+    },
+    {
+      "voice": "Hugo Barrett",
+      "text": "Je reste à la porte. Adèle, si votre mère vient, je lui dirai que je vous ai vue debout, votre dé dans la main. Lheureux, le porteur a-t-il une manche roulée plus haut que l’autre ? Le livreur a roulé celle de droite avant de manger. Quand j’ai voulu l’aider, il m’a dit de ne pas y toucher."
+    },
+    {
+      "voice": "Florence Carala",
+      "text": "Je lui tendrai la main gauche. La femme qui m’a donné la boîte la première fois m’a serré le poignet droit avant même que je touche le couvercle. S’il me retient lui aussi, je lui demanderai qui lui a appris à me la donner."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "La gauche, Hugo. La droite est fermée par une épingle. Je suis descendu demander le nom de la gare au porteur. Il a répondu tout bas et il a commencé à décrocher la chemise. Je lui ai dit de la laisser. Je ne lui ai pas demandé de répéter."
+    },
+    {
+      "voice": "Adèle",
+      "text": "Oui, j’ai regardé avant de passer la vitre. Maintenant j’entends quelqu’un derrière la chemise soulever une chaise, la reposer, puis la soulever encore. Ma mère faisait ça quand elle ne savait pas si je venais pour manger. Je serre le dé dans la main. Je ne vais pas frapper tant que la chaise est en l’air."
+    },
+    {
+      "voice": "Hugo Barrett",
+      "text": "Il m’a demandé une épingle pendant que je cherchais le bouton par terre. Je lui en ai tendu une petite ; il a pris la grosse dans mon tablier. Je pose le bouton sur la marche. Je reste près de la porte, mais je me décale pour qu’il puisse le prendre sans me demander de bouger."
+    },
+    {
+      "voice": "Florence Carala",
+      "text": "Le porteur a tiré la boîte par un coin et me l’a tendue sans la retourner. J’ai avancé la main gauche. Il m’a retenue, mais c’était pour me montrer qu’une agrafe dépassait du carton. Je lui ai demandé de prendre mon crayon et de me montrer comment il ferme une boîte quand il ne sait pas encore à qui elle va."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the inventor of a direction that no universe has ever contained, and the first traveler who cannot turn in it. Around her an empire has laid its last railway. All the rails run the way they always did. The stations are beginning to arrive somewhere else.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The inventor brings one station to the middle of the room. You can read the destination board only from the platform where a train has just departed.] Lheureux, I can get you to the station your suitcase came from. It won’t be behind you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The inventor turns the destination board to face the small door. It now lists the stations where a passenger could get off without being seen. There is one platform on the list where a person waiting can be seen only by someone who has already passed it.] Florence, if the porter hands you the box without reading it, what will you do?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The inventor takes the station off the timetable. Trains still stop there. The board shows only where the last person to get off was seen standing.] Adèle, somebody waiting can now read where you were, but not where you were expected. Is that a board you would look at yourself?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[For the first time the inventor takes the new direction. Only the next stop follows her. The unmarked station stays where the four of you left it.] Florence, I thought the name would tell us who had packed it. I hadn’t thought to watch him close a box that didn’t have one."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Florence Carala",
+      "text": "Elle tend la main à temps. Tu ne dis pas si la dent lui échappe ensuite, et je ne voudrais pas le savoir avant de lui rendre la boîte."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hugo Barrett",
+      "text": "Tu avais laissé assez de place pour qu’il prenne le bouton. J’aime moins savoir ce que tu as fait de l’os que savoir quelle main tu as lavée en premier."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lheureux",
+      "text": "La compagnie a remplacé la vitre, et il a quand même fallu trouver du linge pour le jeudi. Je ne pensais pas que le porteur avait lui aussi une tournée à sauver."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Adèle",
+      "text": "Elle est sortie avec la chaise, tu n’as pas eu à t’asseoir pour la retrouver. J’aime que tu laisses à celui qui pose la question le soin de comprendre le reste."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Adèle",
+        "lang": "fr",
+        "line": "Ma mère a porté la chaise dehors et s’y est assise la première. Elle m’a tendu son sac pour se réchauffer les mains. Si l’on vous demande qui attendait qui, dites que j’ai tenu le sac jusqu’à ce qu’elle n’en ait plus besoin.",
+        "translation": "My mother carried the chair outside and was the first to sit in it. She handed me her bag so she could warm her hands. If anyone asks you who was waiting for whom, say that I held the bag until she no longer needed me to."
+      },
+      {
+        "id": "P2",
+        "voice": "Hugo Barrett",
+        "lang": "fr",
+        "line": "Je venais de cracher le petit os dans ma paume quand il est revenu. J’ai fermé la main et il a pris le bouton sur la marche sans rien me demander. Dans la cuisine, j’ai lavé d’abord la main qui ne tenait rien.",
+        "translation": "I had just spat the little bone into my palm when he came back. I closed my hand and he took the button from the step without asking me anything. In the kitchen, I washed the hand that was holding nothing first."
+      },
+      {
+        "id": "P3",
+        "voice": "Florence Carala",
+        "lang": "fr",
+        "line": "La femme du bout du quai nous rendait toujours les boîtes fermées. Un jour, j’ai ouvert la mienne devant elle et elle a tendu la main pour rattraper une dent de lait. Si elle vient vous voir, donnez-lui la boîte fermée, même si vous savez à qui était la dent.",
+        "translation": "The woman at the end of the platform always gave us back the boxes closed. One day, I opened mine in front of her and she reached out to catch a baby tooth. If she comes to see you, give her the box closed, even if you know whose tooth it was."
+      },
+      {
+        "id": "P4",
+        "voice": "Lheureux",
+        "lang": "fr",
+        "line": "Quand la compagnie a fait poser une vitre dépolie dans la salle d’attente, ma mère a dit que la chemise ne servirait plus. Le jeudi suivant, le porteur est venu chercher le linge comme d’habitude. Elle lui a donné son tablier. Ce soir-là, elle a fait frire les oignons dans sa robe du dimanche.",
+        "translation": "When the railway company had frosted glass installed in the waiting room, my mother said the shirt would no longer be needed. The following Thursday, the porter came to collect the laundry as usual. She gave him her apron. That evening, she fried the onions in her Sunday dress."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Florence Carala",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Adèle",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Hugo Barrett",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lheureux",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Quand la compagnie a fait poser une vitre dépolie dans la salle d’attente, ma mère a dit que la chemise ne servirait plus. Le jeudi suivant, le porteur est venu chercher le linge comme d’habitude. Elle lui a donné son tablier. Ce soir-là, elle a fait frire les oignons dans sa robe du dimanche.",
+  "translation": "When the railway company had frosted glass installed in the waiting room, my mother said the shirt would no longer be needed. The following Thursday, the porter came to collect the laundry as usual. She gave him her apron. That evening, she fried the onions in her Sunday dress."
+}
