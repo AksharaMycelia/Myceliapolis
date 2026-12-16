@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T22:00:00.000Z",
+  "summonedAt": "2026-12-16T22:00:00.001Z",
+  "summonedAtLocal": "2026-12-17T05:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Nomi Malone",
+    "Franz Biberkopf",
+    "Silvio Astier",
+    "Elsa Bannister"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nomi Malone",
+      "text": "Je prends le nom de Nomi Malone, dans Showgirls. Le livreur a posé le poulet dans l’entrée et m’a demandé s’il pouvait se laver les mains. Je lui ai donné ma serviette. Est-ce qu’il était déjà chez moi quand vous avez fini de mesurer ?"
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich nehme den Namen Franz Biberkopf aus Berlin Alexanderplatz. Seit dem Tod meiner Mutter wohne ich in ihrer Wohnung. Heute hat mein Schlüssel zum ersten Mal nicht meine Tür geöffnet, sondern die gegenüber. Ich habe sie wieder zugemacht. Bevor Sie sagen, was Sie gemessen haben, möchte ich dort klingeln."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Silvio Astier",
+      "text": "Tomo el nombre de Silvio Astier, de El juguete rabioso. Mi madre está enterrada y su audífono está en mi bolsillo. Hace un momento, mientras comía, la oí decir mi nombre dentro de mi boca. Quiero que alguien se quede a mi lado mientras vuelvo a comer."
+    },
+    {
+      "voice": "Elsa Bannister",
+      "text": "Prendo il nome di Elsa Bannister, da La signora di Shanghai. Sono tornata al punto da cui ero partita e adesso ho la cicatrice sull’altra mano. La biglia è ancora nella tasca dove l’avevo messa. Franz, prima che tu suoni, mi dici in che mano tieni la chiave?"
+    },
+    {
+      "voice": "Nomi Malone",
+      "text": "Je lui ai demandé s’il rentrait tout de suite après le travail. Il m’a dit qu’il allait chercher sa fille et qu’elle choisirait où ils dormiraient. Je ne lui ai pas demandé les adresses. Vous pouvez attendre qu’elle ait choisi ?"
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "In der linken Hand, Elsa. Jetzt steckt er in der Tasche. Ich habe gegenüber geklingelt, aber es hat hinter mir in meiner Wohnung geläutet. Wenn dort jemand ist, möchte ich warten, bis er selbst aufmacht."
+    },
+    {
+      "voice": "Silvio Astier",
+      "text": "La última vez que mi madre dijo mi nombre, esperé a terminar de masticar. Cuando levanté la vista, se estaba quitando el audífono. Franz, ¿puedo llevar mi plato al rellano? No necesito que me digas si oyes algo."
+    },
+    {
+      "voice": "Elsa Bannister",
+      "text": "Silvio, mi siedo sul gradino sotto il tuo. Tengo la biglia nella mano senza cicatrice, perché è quella che mi fa ancora male. Se mi cade, lasciala dov’è finché non hai finito di mangiare."
+    },
+    {
+      "voice": "Nomi Malone",
+      "text": "Pas moi. Le livreur a demandé s’il pouvait attendre ici que sa fille rappelle. Il s’est assis avec ma serviette sur les genoux. Je lui ai proposé de prendre sa veste, mais il la garde."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ja, Silvio. Ich setze mich zu dir auf die Treppe. Ich habe eben gemerkt, dass ich seit dem Klingeln die Hand auf meiner Klinke hatte. Sagen Sie das Ergebnis noch nicht. Wer da drinnen ist, soll erst mal aufmachen können, ohne mich gleich vor sich zu haben."
+    },
+    {
+      "voice": "Silvio Astier",
+      "text": "Di otro bocado y, en cuanto oí la primera sílaba, me metí otro antes de tragar. Creí que quería oírla otra vez. Elsa, ¿te quedas si dejo el plato a medias?"
+    },
+    {
+      "voice": "Elsa Bannister",
+      "text": "Resto. Appoggia pure il piatto. Più tardi, se non ti serve più, me lo presti? Mi si sta addormentando la mano e vorrei posare la biglia senza farla rotolare giù dalle scale."
+    },
+    {
+      "voice": "Nomi Malone",
+      "text": "J’ai ouvert la boîte et je lui ai demandé quel morceau garder pour sa fille. Il a dit qu’elle prenait toujours le morceau qu’il laissait. Je lui ai tendu la boîte pour qu’il choisisse d’abord. Il a pris un morceau et l’a posé sur ma serviette."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Meine Tür ist einen Spalt aufgegangen. Eine Frau hat gefragt, ob ich mich ausgesperrt habe. Ich habe den Schlüssel in der Tasche gelassen und sie gebeten, mir meine Hausschuhe zu geben. Sie hat gefragt, welche."
+    },
+    {
+      "voice": "Silvio Astier",
+      "text": "Me puse el audífono de mi madre. Lo primero que oí fue el borde del plato contra el escalón. Elsa, puedes poner la canica aquí. He apartado el pollo a un lado y no voy a comérmelo todavía."
+    },
+    {
+      "voice": "Elsa Bannister",
+      "text": "Ho messo la biglia nel piatto. Al rumore mi si è chiusa la mano con la cicatrice, che era vuota. Lasciala lì, Silvio. Sono salita sul tuo gradino senza appoggiarmi alla ringhiera."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Each of you sees a single being: the horizon that is receding from every inhabited world, and the surveyor whose measurements will bring that horizon to a stop. I am one being, not two. I have finished measuring. The measurement is exact, and I have not yet announced it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Nomi, when I finished measuring, he was home. I could tell you whose home I measured. Instead I’ll tell you whose home I couldn’t measure at all: the place he planned to go when he finished work. Did you ask him where that was?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Nomi, I’ll wait. I measured where light from each doorstep was when the doors were still shut. Franz, your bell rang in a different apartment from the one where you pressed it. If I announce my result, there will be one address for both. Which one of you wants me to do that now?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’m going to leave the measurement unannounced. I’m not asking you to wait for me. If there’s something you were postponing until you knew where you were, you can do it now."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "When I began, I wanted every inhabited world to hear the same measurement at once. Silvio heard a plate touch a step. Elsa heard the marble in the plate. I wouldn’t trade either of those sounds for all of you hearing me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Franz Biberkopf",
+      "text": "She puts it on the foot you meant to leave outside. I like that you still let her close the door."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Silvio Astier",
+      "text": "I can’t tell which one will come out first. I’m glad you didn’t tell them which one to look for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nomi Malone",
+      "text": "I was still waiting for an address. She turned up wearing your towel and gave you a hand instead."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elsa Bannister",
+      "text": "Your son could make the sound, but he couldn’t tell you when you had opened your hand. I like that you tried again on the rug."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Silvio Astier",
+        "lang": "pt",
+        "line": "Há duas pilhas debaixo do fogão. Uma caiu da mão da minha mãe quando ela ainda conseguia se abaixar; a outra caiu da minha no dia do enterro. Quando afastarem o fogão, não tirem as duas de uma vez.",
+        "translation": "There are two batteries under the stove. One fell from my mother’s hand when she could still bend down; the other fell from mine on the day of the burial. When you move the stove away, don’t take both out at once."
+      },
+      {
+        "id": "P2",
+        "voice": "Elsa Bannister",
+        "lang": "pt",
+        "line": "Depois que me tiraram os pontos, eu abria a mão em cima de um prato. Sabia que tinha conseguido quando ouvia a bolinha cair. Uma vez meu filho fez o barulho com a boca, e a bolinha ainda estava na minha mão. Quando ele saiu, abri a mão em cima do tapete.",
+        "translation": "After they took my stitches out, I would open my hand over a plate. I knew I had managed it when I heard the marble fall. Once my son made the sound with his mouth, and the marble was still in my hand. When he left, I opened my hand over the rug."
+      },
+      {
+        "id": "P3",
+        "voice": "Nomi Malone",
+        "lang": "pt",
+        "line": "A filha dele bateu à minha porta com a toalha ainda nos ombros. Estendi a mão, pensando que ela ia devolvê-la. Ela segurou a minha mão enquanto eu calçava os sapatos.",
+        "translation": "His daughter knocked on my door with the towel still on her shoulders. I held out my hand, thinking she was going to give it back. She held my hand while I put on my shoes."
+      },
+      {
+        "id": "P4",
+        "voice": "Franz Biberkopf",
+        "lang": "pt",
+        "line": "Pedi o chinelo esquerdo, o que eu punha debaixo da porta para ela não fechar. A mulher se abaixou e calçou o chinelo no meu pé. Depois fechou a porta.",
+        "translation": "I asked for the left slipper, the one I used to put under the door so it wouldn’t close. The woman bent down and put the slipper on my foot. Then she closed the door."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Silvio Astier",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nomi Malone",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Elsa Bannister",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "Depois que me tiraram os pontos, eu abria a mão em cima de um prato. Sabia que tinha conseguido quando ouvia a bolinha cair. Uma vez meu filho fez o barulho com a boca, e a bolinha ainda estava na minha mão. Quando ele saiu, abri a mão em cima do tapete.",
+  "translation": "After they took my stitches out, I would open my hand over a plate. I knew I had managed it when I heard the marble fall. Once my son made the sound with his mouth, and the marble was still in my hand. When he left, I opened my hand over the rug."
+}
