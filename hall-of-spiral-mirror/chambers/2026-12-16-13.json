@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T13:00:00.000Z",
+  "summonedAt": "2026-12-16T13:00:00.002Z",
+  "summonedAtLocal": "2026-12-16T20:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Olivier",
+    "Jeanne",
+    "Ferdinand",
+    "Thérèse"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Olivier",
+      "text": "Je m’appelle Olivier, comme dans Le Fils. Depuis hier, quand quelqu’un mange ce que j’ai payé, je le sens dans ma mâchoire. Le bruit du bateau me fait le même effet, mais je n’ai rien acheté aujourd’hui."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je m’appelle Jeanne, comme dans La Cérémonie. Depuis ce matin, je n’entends mon nom que quand quelqu’un s’apprête à le dire et se ravise. J’ai une lettre à remettre à bord. Tout à l’heure, j’ai entendu mon nom dans le bateau, mais personne n’est venu me chercher."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "Je m’appelle Ferdinand, comme dans Pierrot le Fou. Depuis la mort de mon père, je trouve tous les matins une pièce de plus dans sa boîte. Ce matin, il y avait aussi une dent. Jeanne, si vous montez à bord, je voudrais venir avec vous. Je veux trouver à qui rendre la dent."
+    },
+    {
+      "voice": "Thérèse",
+      "text": "Je m’appelle Thérèse, comme dans Thérèse Raquin. Ma boîte est vide depuis hier, mais elle chauffe tout ce sur quoi je la pose. La dernière fois que je l’ai laissée quelque part, on me l’a rapportée avant que j’arrive chez moi. Je vais la poser sous la coque. Cette fois, je veux voir qui vient la chercher."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Ferdinand, ne me montrez pas la dent tout de suite. J’ai encore la pièce qu’on m’a rendue hier. Si je vous la donne, est-ce que vous accepteriez de vous en servir pour payer quelque chose à manger sans me dire à qui ?"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je veux la remettre moi-même. Ferdinand, venez, mais ne dites pas mon nom à bord. Je voudrais savoir si la personne qui m’attend se ravise en me voyant ou seulement quand elle voit la lettre."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "D’accord, Olivier. Je garderai votre pièce à part. La dent était enveloppée dans un papier plié comme ceux où mon père me laissait de quoi dîner quand il ne rentrait pas. Jeanne, je vous suis. Je ne dirai pas votre nom."
+    },
+    {
+      "voice": "Thérèse",
+      "text": "J’ai posé la boîte sur une traverse, sous la coque. Quelqu’un a passé le bras par une ouverture et a posé sa paume sur le couvercle. Maintenant la main est tournée vers le haut. Olivier, restez ici un instant. Je ne sais pas si cette personne attend que je reprenne la boîte ou que je lui donne la main."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Je reste, Thérèse. Ferdinand, prenez la pièce. Je voudrais savoir si je reconnaîtrai quelqu’un à la façon dont ma mâchoire bouge. Si je dis un nom, ne me dites pas si j’ai raison."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Sur la passerelle, j’ai entendu mon nom avant même de sortir la lettre. J’ai posé l’enveloppe sur la dernière marche et je suis redescendue d’un pas. Je voudrais savoir si la personne viendra la prendre alors qu’elle peut encore me demander de remonter."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "J’ai payé une soupe avec la pièce d’Olivier, sans dire pour qui. La femme a posé deux cuillères à côté du bol. L’une était assez petite pour un enfant. J’ai commencé à déplier le papier de la dent, puis je l’ai remis dans ma poche avant qu’elle le voie."
+    },
+    {
+      "voice": "Thérèse",
+      "text": "J’ai posé deux doigts dans la main. La personne m’a fait toucher le bois juste à côté de la boîte. J’ai retiré ma main tout de suite. La première fois qu’on m’a rapporté la boîte, j’ai regardé si elle était abîmée. Maintenant, je voudrais savoir ce qu’on a fait de la table."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Deux petits coups de cuillère contre mes dents du bas. Quand je faisais ça, ma mère croyait que je voulais encore de la soupe. Je voulais qu’elle lâche la cuillère."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "J’ai remonté la marche. La personne a posé l’index sur le nom écrit et j’ai entendu le mien. J’ai failli lui dire qu’elle se trompait. Je lui ai tendu l’enveloppe par un coin pour qu’elle puisse la prendre sans me toucher."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "J’ai mis les pièces dans ma poche et laissé la boîte ouverte sur le comptoir, avec la dent dedans. J’ai dit à la femme que, si quelqu’un venait la chercher, il ne fallait pas lui demander d’ouvrir la bouche."
+    },
+    {
+      "voice": "Thérèse",
+      "text": "J’ai repris la boîte par les bords. La main est rentrée. Quand on m’a rapporté la boîte, j’ai dit merci. Je n’ai pas pensé qu’on avait peut-être seulement voulu s’en débarrasser. Olivier, vous n’avez plus besoin de rester. Moi, j’attends que le bois refroidisse."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the sea that carries every sound ever made, and the first creature born with nowhere in its body to hear. This evening the sea has emptied one bay. The vessel standing on its bed is still ringing.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The sea lifts the vessel just high enough for Thérèse to reach beneath it without having to crouch. The ringing stops on land and continues inside the vessel.] Jeanne, I can carry your letter aboard unopened. Would you rather find the person yourself?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The sea sets a gangway down. For seven seconds it carries every sound made in the bay except the ringing. Inside the vessel, someone draws a breath and lets it go without speaking.]\nWhat are you curious?\nBut i may or may not answer it"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Jeanne, someone walked up to the letter and turned it so the address faced them. They haven’t picked it up. Thérèse, put your hand back on the wood if you want to. I can keep the vessel here without keeping the hand there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The sea lowers the vessel back onto the bed of the bay. The ringing does not return.] Thérèse, I can keep the water off that piece of wood until it cools. The rest of the bay can fill."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Olivier",
+      "text": "I like that he takes the bowl with him instead of calling her out of the kitchen."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I can imagine the letter carrier never learning whose fingers those were, even after coming back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ferdinand",
+      "text": "I wonder if your father heard the coins not moving. He put down his spoon first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse",
+      "text": "In the bigger kitchen, she could have sat anywhere. I like that you don’t explain why she still wanted the corner."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Thérèse",
+        "lang": "it",
+        "line": "Non avevano buttato il tavolo. L’avevano girato con la bruciatura verso il muro, e la bambina che mangiava nell’angolo aveva imparato a tenere il pane con la sinistra. Anni dopo, quando ebbe una cucina grande abbastanza per quattro sedie, fu lei a spingere il tavolo contro il muro.",
+        "translation": "They had not thrown away the table. They had turned it with the burn mark toward the wall, and the little girl who ate in the corner had learned to hold the bread with her left hand. Years later, when she had a kitchen big enough for four chairs, she was the one who pushed the table against the wall."
+      },
+      {
+        "id": "P2",
+        "voice": "Ferdinand",
+        "lang": "it",
+        "line": "Quando voleva che cenassi fuori, mio padre lasciava i soldi sotto il mio piatto. Una sera tornai prima del solito e lo trovai che mangiava pane inzuppato nel latte. Posò il cucchiaio e mi chiese se avevo speso tutto. Dissi di sì, tenendo ferme le monete in tasca.",
+        "translation": "When he wanted me to eat dinner out, my father left the money under my plate. One evening I came home earlier than usual and found him eating bread soaked in milk. He put down his spoon and asked me whether I had spent it all. I said yes, holding the coins still in my pocket."
+      },
+      {
+        "id": "P3",
+        "voice": "Jeanne",
+        "lang": "it",
+        "line": "Quando facevo il giro della posta, lasciavo sporgere un angolo della busta dalla fessura. Una mattina sentii che qualcuno la teneva dall’altra parte, senza tirare. Rimasi lì finché non fui io ad aprire le dita. Il giorno dopo non avevo posta per quell’indirizzo, ma infilai lo stesso l’indice nella fessura.",
+        "translation": "When I made my mail rounds, I left a corner of the envelope sticking out of the slot. One morning I felt that someone was holding it on the other side, without pulling. I stayed there until I was the one to open my fingers. The next day I had no mail for that address, but I slipped my index finger into the slot anyway."
+      },
+      {
+        "id": "P4",
+        "voice": "Olivier",
+        "lang": "it",
+        "line": "Quando cominciai a mangiare da solo, mia madre prese a cenare in cucina. Una sera battei due volte il cucchiaio contro i denti e la sentii posare il suo. Non aspettai di sentire la sedia. Presi la scodella e andai in cucina.",
+        "translation": "When I began to eat by myself, my mother took to having dinner in the kitchen. One evening I tapped the spoon twice against my teeth and heard her set hers down. I did not wait to hear the chair. I picked up my bowl and went into the kitchen."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ferdinand",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Olivier",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "it",
+  "line": "Quando facevo il giro della posta, lasciavo sporgere un angolo della busta dalla fessura. Una mattina sentii che qualcuno la teneva dall’altra parte, senza tirare. Rimasi lì finché non fui io ad aprire le dita. Il giorno dopo non avevo posta per quell’indirizzo, ma infilai lo stesso l’indice nella fessura.",
+  "translation": "When I made my mail rounds, I left a corner of the envelope sticking out of the slot. One morning I felt that someone was holding it on the other side, without pulling. I stayed there until I was the one to open my fingers. The next day I had no mail for that address, but I slipped my index finger into the slot anyway."
+}
