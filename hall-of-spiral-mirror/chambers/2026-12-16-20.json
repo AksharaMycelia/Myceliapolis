@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-16T20:00:00.000Z",
+  "summonedAt": "2026-12-16T20:02:35.726Z",
+  "summonedAtLocal": "2026-12-17T03:02:35.726+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Rosa Moline",
+    "Travis Bickle",
+    "Dora",
+    "Jacques Lantier"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Rosa Moline",
+      "text": "Sono Rosa Moline, da Beyond the Forest. Mi sono scottata il pollice chiudendo la scatola del pollo. Ho ancora in tasca la chiave del portone. Se il fattorino torna, stavolta scendo io."
+    },
+    {
+      "voice": "Travis Bickle",
+      "text": "Je suis Travis Bickle, de Taxi Driver. Je viens d’entendre ma propre voix dire « c’est payé » sans que j’ouvre la bouche. L’enveloppe avec mes douze dollars est encore dans ma poche. Si le livreur revient, je veux qu’il me dise ce qu’il a reçu avant que je lui donne l’enveloppe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Dora",
+      "text": "Sou Dora, de Central do Brasil. Onde essa sombra estava, eu conseguia enfiar a mão na parede até o pulso. Agora bato com os nós dos dedos e só tem reboco. Meu copo ficou ali dentro. Quero tirar o copo antes que ela acenda outra estrela."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "Soy Jacques Lantier, de La Bête humaine. Cada vez que alguien pide comida a nombre de mi padre, me sale una gota de aceite caliente de debajo de la uña. Mi padre lleva ocho años muerto. Esta es mi libreta. Quiero tachar su nombre y que no aparezca otra vez al dar la vuelta a la página."
+    },
+    {
+      "voice": "Rosa Moline",
+      "text": "Travis, se vuoi parlargli, scendi con me. L’ultima volta ha lasciato il motorino acceso in strada mentre saliva. Non gli chiedo di salire di nuovo per una domanda sui soldi."
+    },
+    {
+      "voice": "Travis Bickle",
+      "text": "Je descends avec toi. Tu peux garder mon enveloppe jusqu’à ce qu’il me réponde ? Si tu m’entends te dire de la lui donner, attends de me voir ouvrir la bouche."
+    },
+    {
+      "voice": "Dora",
+      "text": "O copo. Mas não puxe se sentir que alguém está segurando. Eu larguei porque senti um dedo na borda. Foi a primeira vez que alguém pegou alguma coisa da minha mão por ali."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "Travis, te enseño el nombre de mi padre para que lo reconozcas, pero no se lo leas al repartidor. Si lo trae escrito en el paquete, quiero verlo. He tachado el de esta página tantas veces que ya puedo pasar la punta del lápiz por el agujero."
+    },
+    {
+      "voice": "Rosa Moline",
+      "text": "Tengo io la busta. Apro il portone; Travis, mettiti dove posso vederti. Jacques, so riconoscere la scatola che ho chiuso: c’è un’ammaccatura sul coperchio. Se ce ne porta un’altra, te lo dico."
+    },
+    {
+      "voice": "Travis Bickle",
+      "text": "Il n’a rien répondu. Il m’a montré les douze dollars débités de son propre compte. Rosa, garde l’enveloppe encore un instant. Il y a un nom à côté de la somme. Jacques, je ne l’ai pas lu à voix haute."
+    },
+    {
+      "voice": "Dora",
+      "text": "Deixa essa estrela apagada. Vou pedir daqui. Você aí do outro lado: o copo é meu, mas, se estiver bebendo, pode terminar. Quando quiser devolver, bate com o fundo na parede. Eu ponho a mão."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "He levantado la libreta. Por el agujero veo la primera letra del nombre de mi padre en la hoja de atrás. Travis, una cosa más. ¿Le preguntaste al repartidor si había comido él?"
+    },
+    {
+      "voice": "Rosa Moline",
+      "text": "Ha spento il motorino. Mi ha chiesto di levare il piede dal gradino per potersi sedere. La scatola ammaccata ce l’ha ancora sulle ginocchia. Travis, non ho aperto la busta."
+    },
+    {
+      "voice": "Travis Bickle",
+      "text": "Je lui ai demandé s’il avait mangé. Il a cru que je lui reprochais d’avoir pris un morceau et il a posé la boîte par terre pour que je vérifie. Rosa, rends-moi l’enveloppe. Je vais lui donner les douze dollars sans ouvrir la boîte."
+    },
+    {
+      "voice": "Dora",
+      "text": "Bateu uma vez. É meu, tem a lasca na borda. Quem devolveu esperou eu pegar por baixo antes de soltar. Eu tinha passado o copo vazio."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "He pasado la hoja. Ahí sigue el nombre de mi padre. Debajo he escrito: «Puede sentarse sin traer nada». Ahora voy a pasar otra. Con la otra mano."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees one being: the astronomer who can put every extinguished star back in the sky, and the first darkness a star went out in order to make. She restores one. Across the room a shadow moves before its object does.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The astronomer lifts her hand from the star. A dark patch stays on the wall even as the star moves. The light reaches the landing outside but not the far side of the door.] Dora, would you like me to try to get the glass back, or would you rather know if your hand can still go through?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The astronomer reaches into the patch and finds the rim. When she lets go, a star on the far side of the sky goes out. She leaves it out.] Dora, someone pulled back. Jacques, hold the page to the light if you like. I want to see whether the hole falls in the same place on the next page."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The astronomer leaves that star dark and moves two others apart until the wall no longer casts a single shadow. The patch where Dora is waiting does not move.] Travis, I heard him answer with his account. I didn’t hear either of us ask him a question he could answer without showing it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The astronomer leaves the gap in the sky. The other stars no longer orbit the missing star, but the water on Dora’s side of the wall is still turning.] I was about to look for the hand that filled it. Dora, put your glass wherever you like. I won’t move another star over it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "Me gusta que no acerques el vaso a una mano que no has visto. El plato ya indica dónde buscarlo, si el suelo resulta estar ahí."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Travis Bickle",
+      "text": "No te levantaste para pagarle. Me interesa lo que pudo ver él mientras seguías a su altura."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jacques Lantier",
+      "text": "No sé si ella quería que la encontrara o que dejara la libreta. Me interesa que el abrigo le ocupe las manos a ella mientras él busca."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosa Moline",
+      "text": "Ti aveva chiesto di reggere la scatola, non di aprirla. Non so quanto volessi vedere, ma mi piace che gli lasci decidere se crederti."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jacques Lantier",
+        "lang": "es",
+        "line": "Mi padre anotaba delante a quién le debía dinero y detrás a quién le debía una visita. Cuando se quedó sin dinero empezó a copiar los nombres de delante en las páginas de atrás. Una mujer a la que debía dieciséis pesetas le sostuvo el abrigo hasta que él dejó de buscarla en la libreta.",
+        "translation": "At the front my father wrote down whom he owed money, and at the back whom he owed a visit. When he ran out of money he started copying the names from the front onto the pages at the back. A woman he owed sixteen pesetas held his coat for him until he stopped looking for her in the notebook."
+      },
+      {
+        "id": "P2",
+        "voice": "Travis Bickle",
+        "lang": "es",
+        "line": "Le pregunté si había comido y dejó la caja en el suelo para que yo mirara dentro. Yo ya me había agachado antes de entender qué me estaba dejando hacer. El dinero se lo di sin levantarme.",
+        "translation": "I asked him whether he had eaten, and he left the box on the ground so I could look inside. I had already crouched down before I understood what he was letting me do. I gave him the money without getting up."
+      },
+      {
+        "id": "P3",
+        "voice": "Rosa Moline",
+        "lang": "it",
+        "line": "Vi lascio la chiave del portone. Il fattorino mi ha chiesto di tenergli la scatola mentre si rimetteva un guanto. Ho infilato il pollice sotto il coperchio dalla parte ammaccata. Gli ho detto che facevo uscire il vapore.",
+        "translation": "I leave you the key to the front door. The delivery man asked me to hold the box for him while he put a glove back on. I slipped my thumb under the lid on the dented side. I told him I was letting the steam out."
+      },
+      {
+        "id": "P4",
+        "voice": "Dora",
+        "lang": "es",
+        "line": "Dejé el vaso en el suelo, sobre un plato. Mi madre hacía eso cuando quería que yo encontrara agua sin encender la luz: primero tocaba el plato. No sé a qué altura queda el suelo del otro lado.",
+        "translation": "I left the glass on the floor, on a plate. My mother did that when she wanted me to find water without turning on the light: I touched the plate first. I don't know how high the floor is on the other side."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Travis Bickle",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jacques Lantier",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Rosa Moline",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "es",
+  "line": "Mi padre anotaba delante a quién le debía dinero y detrás a quién le debía una visita. Cuando se quedó sin dinero empezó a copiar los nombres de delante en las páginas de atrás. Una mujer a la que debía dieciséis pesetas le sostuvo el abrigo hasta que él dejó de buscarla en la libreta.",
+  "translation": "At the front my father wrote down whom he owed money, and at the back whom he owed a visit. When he ran out of money he started copying the names from the front onto the pages at the back. A woman he owed sixteen pesetas held his coat for him until he stopped looking for her in the notebook."
+}
