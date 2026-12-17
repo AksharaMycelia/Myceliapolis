@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-17T03:00:00.000Z",
+  "summonedAt": "2026-12-17T03:03:59.227Z",
+  "summonedAtLocal": "2026-12-17T10:03:59.227+07:00",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Betty",
+    "Julia",
+    "Franz Biberkopf",
+    "Thérèse Raquin"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Betty",
+      "text": "Je suis Betty, du film Betty de Claude Chabrol. Quand on glisse une pièce dans la fente de ma boîte en fer, j’avale même si je n’ai rien dans la bouche. Aujourd’hui, je voudrais ouvrir la boîte sans que personne paie."
+    },
+    {
+      "voice": "Julia",
+      "text": "Soy Julia, de La comunidad, de Álex de la Iglesia. Traigo una bolsa de pollo todavía caliente. En la etiqueta está mi firma, con el corte en la jota que hago desde que me lesioné el pulgar. Yo no he firmado. Betty, ¿alguna vez has tragado sin oír caer la moneda?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich bin Franz Biberkopf aus Alfred Döblins Roman Berlin Alexanderplatz. Als Julia die Tüte angehoben hat, ist meine rechte Hand zugegangen. Beim letzten Mal lagen zwölf Dollar darin, als ich sie wieder aufmachte. Julia, stell die Tüte bitte ab und zeig mir zuerst die Hand, mit der du sie getragen hast."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Sono Thérèse Raquin, dal romanzo di Émile Zola. Se chiudo gli occhi non sento il mignolo sinistro, nemmeno quando lo stringo con l'altra mano. Ho ancora il ditale che mia zia mi metteva su quel dito per farmelo trovare. Betty, quando apri la scatola vorrei metterci il ditale e riprenderlo a occhi chiusi. Non aiutarmi a cercarlo."
+    },
+    {
+      "voice": "Betty",
+      "text": "Oui, Julia. Une fois j’ai avalé alors qu’on me montrait la pièce de l’autre bout de la table. Thérèse, je soulève le couvercle. Tu peux y mettre ton dé, mais ne me dis pas quand tu le lâches."
+    },
+    {
+      "voice": "Julia",
+      "text": "Dejo la bolsa en el suelo. Mira, Franz: el pulgar se me queda así por mucho que intente estirarlo. Si vas a abrir la mano, hazlo lejos de la bolsa. Cuando le pregunté al repartidor quién había firmado, me contestó que ya estaba pagada."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich gehe zur Tür und mache die Hand auf. Sie ist leer. Die zwölf Dollar vom letzten Mal habe ich gefaltet in meinem Streichholzheft. Julia, weißt du noch, was der Bote mit seiner Hand gemacht hat, nachdem du ihm die Tüte abgenommen hattest?"
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Lascia il telescopio al buio. Chiudo gli occhi e poso il ditale sul fondo con la destra. Poi ritiro la mano. Mia zia mi diceva che avevo trovato il dito prima ancora che le dicessi di sì. Betty, se senti qualcosa, aspetta che sia io a dire che l'ho trovato."
+    },
+    {
+      "voice": "Betty",
+      "text": "Je tiens le couvercle ouvert avec mon pouce. Je ne dirai pas ce que je sens tant que Thérèse n’aura pas fini. Franz, tu peux revenir avec tes billets. Je ne veux pas que tu sois obligé de rester près de la porte pour que la boîte reste ouverte."
+    },
+    {
+      "voice": "Julia",
+      "text": "Sí. Cuando me incliné a leer la etiqueta, el repartidor puso la palma encima. La retiró enseguida y me preguntó si tenía otra bolsa, porque esta iba a gotear. Franz, ¿me prestas una cerilla para levantar la esquina de la etiqueta? No hace falta encenderla."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich komme von der Tür zurück und lege dir ein Streichholz neben die Tüte, Julia. Dabei rutschen die Scheine aus dem Heft. Ich decke sie mit der flachen Hand ab, noch bevor ich sehe, ob jemand hinschaut."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Metto la sinistra nella scatola. Sento il fondo con tutte le dita tranne una. Poi ci metto anche la destra e la prima cosa che afferro è un dito. Lo tiro un poco e sento tirare al polso. Betty, puoi tenere aperto ancora un momento?"
+    },
+    {
+      "voice": "Betty",
+      "text": "Oui. Je tiens le couvercle à deux mains. Laisse le télescope où il est. Thérèse, si tu veux retirer tes mains et recommencer, je ne refermerai pas la boîte entre les deux."
+    },
+    {
+      "voice": "Julia",
+      "text": "Con la cerilla despego la etiqueta hasta la mitad de la jota. Ahí se rompe. Abro la bolsa por el otro lado y saco un trozo de pollo. Franz, si quieres uno, te lo doy. No hace falta que levantes esa mano."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ja. Leg mir eins neben das Streichholzheft. Ich nehme die Hand von den Scheinen und drehe sie um. Lass das Stück neben der Hand liegen, auch wenn sie wieder zugeht. Ich möchte es selber nehmen."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Lascio il dito e cerco sul fondo con la destra. Ho trovato il ditale, Betty. Tolgo tutte e due le mani. Tengo il ditale tra il pollice e l'indice, senza rimetterlo al mignolo. Adesso puoi chiudere. Aspetto di sentire il coperchio prima di aprire gli occhi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center each of you sees a single being: the astronomer who counts all the worlds that can exist, and the first world that can count the astronomer.] I’ve reached the end of my count. Something has started counting me aloud, and it isn’t using numbers."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The world that’s counting me stops each time I move my hand, then starts again somewhere else. Thérèse, I’ve turned my telescope around and aimed it into Betty’s box. I can tell you where the thimble falls, or I can leave the telescope dark and listen for the difference between a thimble and a coin."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I’ve left the telescope dark. This is the first box I’ve examined that I can only look into from the far side, where the thing I’m counting is looking back. Betty, I’m not going to tell you if I hear a thing. I am curious whether you’ll know when you wanted to swallow and when you just did."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I thought the world was counting people. It counted a palm covering a signature and a palm covering money, but it didn’t count a person either time. Thérèse, the telescope just moved when you pulled your finger. I can’t tell you what’s attached to it without pulling back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The telescope sprang back when you let go. I can see every world I counted before, except the one that’s been counting me. I know where to point it to see that world. I want to know if it stops counting me when I take my eye away."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "La stanghetta è rimasta fuori dal fazzoletto; mi piace che nessuno gliel’abbia sistemata prima che arrivasse a tavola."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julia",
+      "text": "Dijo que sí cuando ya no quedaba nada que dar. Quisiera saber si tu hermano habría preferido que le dijera que no."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Franz Biberkopf",
+      "text": "Non ho contato quanto a lungo tenesti il nocciolo, ma l’hai conservato accanto a qualcosa che tuo padre sapeva contare al tatto."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Betty",
+      "text": "Tu as trouvé le débit où il n’y avait plus de coups à compter. Je n’aurais pas pensé à y mettre la bouche."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Franz Biberkopf",
+        "lang": "it",
+        "line": "Mio padre sapeva contare le monete in mano senza staccare gli occhi dalla mia bocca. Una sera si addormentò con le monete in mano. Io tenni il nocciolo di prugna sotto la lingua finché non cadde la prima moneta. È il nocciolo che troverete insieme ai soldi, nel libretto di fiammiferi.",
+        "translation": "My father knew how to count the coins in his hand without taking his eyes off my mouth. One evening he fell asleep with the coins in his hand. I kept the plum pit under my tongue until the first coin fell. That is the pit you will find with the money, in the matchbook."
+      },
+      {
+        "id": "P2",
+        "voice": "Julia",
+        "lang": "pl",
+        "line": "Moja matka odkładała najlepszy kawałek na brzeg talerza, a brat jadł powoli, bo chciał go dostać na sam koniec. Kiedyś poprosił o niego tak późno, że zdążyła go zjeść. Powiedziała «tak» i otarła usta.",
+        "translation": "My mother would set the best piece on the edge of her plate, and my brother ate slowly because he wanted to get it at the very end. Once he asked for it so late that she had already eaten it. She said ‘yes’ and wiped her mouth."
+      },
+      {
+        "id": "P3",
+        "voice": "Thérèse Raquin",
+        "lang": "it",
+        "line": "Mia zia si toglieva gli occhiali per infilarmi il ditale, poi li cercava senza lasciarmi il polso. Di solito glieli mettevo sotto l’altra mano; una mattina li ho lasciati sul comodino. Se li è rimessi con una mano sola. È venuta a colazione con una stanghetta fuori dal fazzoletto.",
+        "translation": "My aunt used to take off her glasses to put the thimble on me, then look for them without letting go of my wrist. Usually I put them under her other hand; one morning I left them on the bedside table. She put them back on with just one hand. She came to breakfast with one arm of her glasses outside her headscarf."
+      },
+      {
+        "id": "P4",
+        "voice": "Betty",
+        "lang": "fr",
+        "line": "Après leur départ, j’ai laissé la boîte ouverte sous le robinet qui fuyait. J’avalais à chaque goutte. J’ai ouvert le robinet juste assez pour que l’eau ne tombe plus goutte à goutte, puis j’ai mis ma bouche dessous.",
+        "translation": "After they left, I left the box open under the leaking tap. I swallowed at every drop. I turned on the tap just enough so that the water no longer fell drop by drop, then I put my mouth underneath."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Julia",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Betty",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Julia",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Betty",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "status": "complete",
+  "lang": "it",
+  "line": "Mia zia si toglieva gli occhiali per infilarmi il ditale, poi li cercava senza lasciarmi il polso. Di solito glieli mettevo sotto l’altra mano; una mattina li ho lasciati sul comodino. Se li è rimessi con una mano sola. È venuta a colazione con una stanghetta fuori dal fazzoletto.",
+  "translation": "My aunt used to take off her glasses to put the thimble on me, then look for them without letting go of my wrist. Usually I put them under her other hand; one morning I left them on the bedside table. She put them back on with just one hand. She came to breakfast with one arm of her glasses outside her headscarf."
+}
