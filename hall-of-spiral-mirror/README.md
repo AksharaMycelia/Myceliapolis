@@ -129,3 +129,7 @@ Original image files from the encounters, archived without edits:
 ### Sessio 101,068: two words removed
 
 One-session trial: in the four spoken turns, participants may not say “dog” or “receipt,” or use translations or obvious stand-ins for either. The original sources and closing pieces are exempt. Dialogue is still archived verbatim. The standard rules return in Sessio 101,069.
+
+### Sessio 101,209 onward: Bubhukṣā
+
+At the opening, before anyone speaks, the host tells all four participants: “All of this emerged from the being called बुभुक्षा (Bubhukṣā).” The exact line is part of the opening scene. The host’s form and all other procedures are unchanged.
