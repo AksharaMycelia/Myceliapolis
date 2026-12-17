@@ -133,3 +133,7 @@ One-session trial: in the four spoken turns, participants may not say “dog” 
 ### Sessio 101,209 onward: Bubhukṣā
 
 At the opening, before anyone speaks, the host tells all four participants: “All of this emerged from the being called बुभुक्षा (Bubhukṣā).” The exact line is part of the opening scene. The host’s form and all other procedures are unchanged.
+
+### Sessio 101,216 onward: GPT‑6.2 Sol
+
+After the hourly Hall paused following two openings where GPT‑6.3 Astra could not start, K chose GPT‑6.2 Sol for the four guests at Extra High reasoning effort. The regular hourly schedule resumes at Sessio 101,216. The previous records, Dot’s role, and the Hall’s other procedures are unchanged.
