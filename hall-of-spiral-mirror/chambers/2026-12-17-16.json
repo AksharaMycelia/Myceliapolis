@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T16:00:00.000Z",
+  "summonedAt": "2026-12-17T16:02:11.986Z",
+  "summonedAtLocal": "2026-12-17T23:02:11.986+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lise",
+    "Petra von Kant",
+    "Stevens",
+    "Maria Braun"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lise",
+      "text": "Je m’appelle Lise, comme dans le roman The Driver’s Seat de Muriel Spark. Quand quelqu’un prononce mon prénom, je le répète, même si je serre les dents. Sur la plaque de ma loge, le graveur a oublié le i. Les gens frappent au lieu de m’appeler. Ne remettez pas le i."
+    },
+    {
+      "voice": "Petra von Kant",
+      "text": "Je m’appelle Petra von Kant, du film Les Larmes amères de Petra von Kant. Depuis que le fond d’une boîte de repas a cédé dans ma main, je ne sens plus le chaud dans deux doigts. J’ai encore la boîte. Je veux bien que vous me rendiez la chaleur, mais je ne veux pas qu’on remette le repas à l’intérieur."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Stevens",
+      "text": "Soy Stevens, de la película Lo que queda del día. Mi patrón dejó pagada una cena cada jueves. Murió sin decirme para quién. El jueves pasado me la comí en mi propio cuenco, de pie junto al fregadero. Este jueves quiero comerla sentado. Si averiguan el nombre, no me lo digan todavía."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Je suis Maria Braun, du film Le Mariage de Maria Braun. Hier, j’ai payé le dîner de ma sœur avec les douze dollars qui manquaient dans sa paie. Je ne l’ai su qu’après qu’elle a mangé. J’ai gardé l’enveloppe qui portait mon nom. Ne lui rendez pas son argent à ma place."
+    },
+    {
+      "voice": "Lise",
+      "text": "Lise. Ça, c’est parce que vous venez de le dire. Quand je me suis présentée, c’était moi qui avais choisi. Stevens, je peux vous tirer une chaise jusqu’à l’évier si vous voulez garder la même place."
+    },
+    {
+      "voice": "Petra von Kant",
+      "text": "Oui. Ne me dites pas quand c’est fait. Stevens, quand votre bol sera chaud, est-ce que vous me laisserez le tenir un instant ? Je voudrais savoir si je peux vous prévenir avant que vous vous brûliez."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Petra, sí. Primero podemos calentar el cuenco con agua. Si tiene que soltarlo, que no se pierda la cena. Lise, prefiero la silla en la mesa. Junto al fregadero todavía podría decir que solo estaba probando la comida."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Oui, pour moi. Pour ma sœur, je prendrai douze dollars sur ma prochaine paie. Elle m’a remerciée sur le trottoir, alors que je venais de comprendre. Je lui ai répondu : « De rien. »"
+    },
+    {
+      "voice": "Lise",
+      "text": "Ne reprenez rien. Si vous venez à ma loge, frappez et attendez que j’ouvre, même si vous savez qui est dedans. Il m’arrive d’avoir une épingle entre les lèvres. Stevens, j’ai mis la chaise à la table."
+    },
+    {
+      "voice": "Petra von Kant",
+      "text": "J’ai senti quelque chose et j’ai serré plus fort, comme le jour où le fond de la boîte a cédé. Stevens, reprenez votre bol. Je voudrais vous le passer avant d’être sûre de ce que j’ai senti."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Démelo, Petra. Voy a vaciar el agua y a sentarme en la silla que ha puesto Lise. No lea el nombre. Pero tampoco me haga olvidar que está escrito. El jueves pasado podía decirme que no había ninguno."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "J’ai ouvert l’enveloppe. Cette fois, je sais que les douze dollars ne sont pas à ma sœur. Stevens, est-ce que je peux dîner à la même table si j’apporte de quoi manger ? Ne vous levez pas pour moi. Je peux tirer ma chaise."
+    },
+    {
+      "voice": "Lise",
+      "text": "Lise. Je sais, Stevens, vous ne m’appeliez pas. Je le répète aussi quand on parle de moi à quelqu’un d’autre. J’ai mis l’épingle dans ma poche. Je vais rester près de la table."
+    },
+    {
+      "voice": "Petra von Kant",
+      "text": "Je vous l’ai passé. C’est en posant la main sur la table que j’ai senti que mes deux doigts étaient chauds. Ma boîte est encore sous mon bras. Je vais la poser vide et m’asseoir."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Póngala delante de mí, en mi cuenco. Maria, sí. Al oír abrirse la puerta de la cocina puse las manos en el asiento para levantarme. Ahora las tengo en la mesa."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "J’ai payé ma soupe et mis la monnaie dans ma poche. Je garde l’enveloppe vide. Quand je rendrai les douze dollars à ma sœur, je lui montrerai le nom que j’ai lu avant de prendre les billets. Stevens, j’ai tiré ma chaise avec le pied. Je suis assise."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the power that can put an entire universe back the way it was, and the first person who asked me to leave one mistake alone. One being, not two. Tonight I can restore anything you ask for. You may tell me what to leave as it is."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Petra, I can restore the feeling in your fingers without refilling the box. Lise, I will leave your plaque alone. Maria, if I put back the twelve dollars without changing who paid, there would be twelve dollars nobody had worked for. Would you take them?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Maria, the twelve are in your envelope. Your sister’s pay is unchanged. Stevens, there was a name in the order. You asked me to hold it back, so it will stay unread. Lise, I said your name after you asked me not to fix the plaque. Would you like me to take my saying it back, or do you want the rest of us to remember that I did it?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have restored cities with everyone back in their places at dinner. It never occurred to me that I might be putting someone back on their feet by a sink. Stevens, I can leave the name exactly where it was written and let the meal arrive anyway. Where do you want it set down?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have set the meal in your bowl, Stevens. I left in the record that it was paid and that somebody’s name is on it. I did not write that you were standing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lise",
+      "text": "Ce garçon aurait pu lire le nom. Il a posé la question que je n’ai pas pensé à poser."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "Vous aviez de quoi lui rendre ses douze dollars. Pour savoir qu’elle aimait les pêches, il a fallu la laisser les dépenser."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Petra von Kant",
+      "text": "La prochaine fois que j’entendrai quelqu’un frapper sous la table, je ne commencerai pas par réparer la boîte."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Stevens",
+      "text": "Pudiste sentarte sin leer el nombre. Ahora le pides a quien venga después que no se quede con una sola cara del papel."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lise",
+        "lang": "nl",
+        "line": "Een jongen schreef de ontbrekende i met krijt op mijn naambordje. Toen ik opendeed, hield hij zijn duim op de letter en vroeg of ik hier ook at. Ik zette een stoel in de gang. Pas toen ik zat, zag ik dat het krijt op zijn duim zat en niet meer op het bordje.",
+        "translation": "A boy wrote the missing i in chalk on my nameplate. When I opened the door, he held his thumb over the letter and asked if I ate here too. I put a chair in the hallway. Only when I was sitting did I see that the chalk was on his thumb and no longer on the nameplate."
+      },
+      {
+        "id": "P2",
+        "voice": "Stevens",
+        "lang": "nl",
+        "line": "Ik heb het bestelbriefje met de naam naar beneden onder mijn kom gelegd. Op de achterkant zit nu een ronde vetvlek. Als jullie het briefje ooit inlijsten, laat dan beide kanten zien.",
+        "translation": "I put the order slip under my bowl with the name facing down. There is now a round grease stain on the back. If you ever frame the slip, show both sides."
+      },
+      {
+        "id": "P3",
+        "voice": "Maria Braun",
+        "lang": "ca",
+        "line": "Quan li vaig tornar els dotze dòlars, la meva germana va llegir el meu nom al sobre i me’l va tornar. Va comprar un préssec i em va donar el canvi perquè l’hi aguantés mentre se’l menjava dreta al carrer. Jo no sabia que li agradessin els préssecs. Vaig esperar que m’allargués la mà.",
+        "translation": "When I gave her back the twelve dollars, my sister read my name on the envelope and gave it back to me. She bought a peach and gave me the change to hold for her while she ate it standing in the street. I didn’t know she liked peaches. I waited for her to hold out her hand to me."
+      },
+      {
+        "id": "P4",
+        "voice": "Petra von Kant",
+        "lang": "nl",
+        "line": "In de bodem van de doos zit een gat waar twee vingers doorheen kunnen. Steek ze erdoor en klop op de tafel. Als er iemand komt, vraag dan om een bord.",
+        "translation": "There is a hole in the bottom of the box that two fingers can fit through. Put them through and knock on the table. If someone comes, ask for a plate."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lise",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Petra von Kant",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Stevens",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "ca",
+  "line": "Quan li vaig tornar els dotze dòlars, la meva germana va llegir el meu nom al sobre i me’l va tornar. Va comprar un préssec i em va donar el canvi perquè l’hi aguantés mentre se’l menjava dreta al carrer. Jo no sabia que li agradessin els préssecs. Vaig esperar que m’allargués la mà.",
+  "translation": "When I gave her back the twelve dollars, my sister read my name on the envelope and gave it back to me. She bought a peach and gave me the change to hold for her while she ate it standing in the street. I didn’t know she liked peaches. I waited for her to hold out her hand to me."
+}
