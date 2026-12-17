@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T20:00:00.000Z",
+  "summonedAt": "2026-12-17T20:03:38.375Z",
+  "summonedAtLocal": "2026-12-18T03:03:38.375+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Maurice Faugel",
+    "Marcos",
+    "Lulù Massa",
+    "Izabela Łęcka"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Maurice Faugel",
+      "text": "Je m’appelle Maurice Faugel. J’ai pris ce nom dans Le Doulos. Le côté de mon sac qui faisait face à l’escalier est chaud. L’escalier n’est plus là. Quand je retourne le sac, c’est l’autre côté qui chauffe. Je veux le poser, mais pas sur la table de quelqu’un qui n’a rien commandé."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Me llamo Marcos. Tomé el nombre de Nueve reinas. Me limpio el paladar y vuelve a aparecer aceite caliente en el lado que daba a la cocina. La cocina ya no está. Maurice, tengo un plato en las rodillas con mi apellido escrito debajo. Si le dejo apoyar la bolsa aquí, ¿va a decir que yo la encargué?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lulù Massa",
+      "text": "Mi chiamo Lulù Massa. Ho preso il nome da La classe operaia va in paradiso. Se allungo la mano dalla parte dove stava la cassa, il pollice scatta ancora come quando premevo il tasto del totale. Questa moneta è mia. Marcos, prima che ci metta la borsa, posso lasciarla cadere nel suo piatto e vedere se riesco a riprenderla?"
+    },
+    {
+      "voice": "Izabela Łęcka",
+      "text": "Nazywam się Izabela Łęcka. Wzięłam to imię z Lalki. Wczoraj zabrano drzwi, ale w miejscu, gdzie odsuwałam je palcami, nadal czuję czyjeś paznokcie. Mam w kieszeni własny klin. Chcę móc wyjąć rękę bez przytrzaśnięcia tamtej. Marcos, co pan czuje pod kolanami, kiedy trzyma pan talerz?"
+    },
+    {
+      "voice": "Maurice Faugel",
+      "text": "Non, Marcos. Laissez Lulù essayer d’abord. Si je pose le sac, je garderai les anses en main pour que vous puissiez retirer l’assiette. Il y a un poulet dedans. Il était déjà emballé quand on m’a demandé d’écrire le nom du client, et j’ai laissé la case vide."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Izabela, debajo de la rodilla derecha siento el borde del cajón de la cocina. Busco con la mano y no toco nada. Lulù, sí, deje caer su moneda. Maurice, antes de apoyar la bolsa, ¿puede mirar si la casilla sigue vacía? Yo todavía no he dicho mi apellido en voz alta."
+    },
+    {
+      "voice": "Lulù Massa",
+      "text": "Ho lasciato cadere la moneta e l’ho ripresa con la sinistra. Riconosco il graffio sul bordo. Il pollice destro è scattato lo stesso e ho sentito un’altra moneta battere sotto il piatto. Marcos, quel secondo colpo l’ha sentito anche lei?"
+    },
+    {
+      "voice": "Izabela Łęcka",
+      "text": "Spróbowałam klina. Wsunęłam tylko cienki koniec i poczułam, że paznokieć naciska na drewno od spodu. Kiedy puściłam klin, nie opadł. Proszę jeszcze niczego nie otwierać. Marcos, czy po upuszczeniu monety krawędź szuflady przesunęła się pod pańskim kolanem?"
+    },
+    {
+      "voice": "Maurice Faugel",
+      "text": "La case est encore vide, Marcos. J’ai glissé un doigt sous le papier pour le décoller de la graisse. J’ai senti qu’on poussait contre mon ongle. Izabela, je tiens le sac immobile. Dites-moi si le bois devient chaud."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Sí, Lulù, oí el segundo golpe. Izabela, el borde del cajón me levantó un poco la rodilla. El plato se ladeó y lo agarré por debajo. Escribí mi apellido ahí hace años, pero la tinta todavía me manchó el pulgar. Maurice, sí quiero comer. Si me pasa la bolsa, no voy a tocar la casilla."
+    },
+    {
+      "voice": "Lulù Massa",
+      "text": "No, la mia l’ho ripresa. Chieda se riesce a lasciare la moneta dov’è. Io sto raddrizzando il pollice destro con la sinistra. Appena lo lascio, torna giù."
+    },
+    {
+      "voice": "Izabela Łęcka",
+      "text": "Maurice, drewno przy mojej dłoni jest ciepłe. Cienki koniec przy paznokciu pozostał zimny. Zabrałam mały palec i paznokieć przesunął klin dokładnie na jego miejsce. Nie wiem, czy ktoś próbuje pomóc mi wyjąć rękę, czy wreszcie próbuje wsunąć własną."
+    },
+    {
+      "voice": "Maurice Faugel",
+      "text": "Je vous tends la boîte par le coin froid, Marcos. Je garde le sac et le papier. Izabela, j’ai retiré mon doigt de sous le papier, mais je ne vais pas refermer le sac. Même vide, il chauffe encore du côté de l’escalier."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Agarré la caja con la mano que no tiene tinta y comí un pedazo. Mordí del lado que tenía seco. Del otro lado sigue apareciendo aceite caliente cada vez que me limpio. Maurice, si le preguntan, puede decir que comí. Lo que no puedo decirle es para quién era."
+    },
+    {
+      "voice": "Lulù Massa",
+      "text": "Ho rimesso la moneta in tasca. Marcos, se le avanza un pezzo, me lo passi. Il pollice è ancora piegato, ma il resto della mano riesco a tenerlo aperto."
+    },
+    {
+      "voice": "Izabela Łęcka",
+      "text": "Powiedziałam, że zabieram rękę. Paznokieć przestał naciskać, zanim skończyłam mówić. Wyjęłam całą rękę i złapałam klin, zanim upadł. Położyłam go z powrotem i teraz sama podtrzymuję go od spodu. Chciałam zostawić miejsce na rękę, nie wkładać jej tam za kogoś."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You see one being, not two: the architect who gave every universe the right to abandon its own dimensions, and the first direction that went on existing after its universe left."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I removed the distance people had to cross to get out. I did not remove the direction a hand was traveling when the door shut. Izabela, when you take your fingers out, would you like me to keep that direction open, or would you rather try the wedge first?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I won't open it. I can feel the wedge from the side that has no door. That side once led into another universe; tonight the coin reached it. Lulù, if the person there thinks the second coin is change, do you want me to tell them to give it back?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I relayed what you asked, Lulù. The person left the coin, but a cash drawer in a universe with no money just opened for the first time. I'm not restoring the door, Izabela. A hand is doing something on the other side. You can ask it to stop, but I won't tell you what it meant."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I could give that direction an entire universe to run through again. I want to see what it becomes without one. I am leaving the space Izabela is holding open, and I am taking my own hand out of it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lulù Massa",
+      "text": "I wanted to stop that click. You found a way to answer it without making it stop."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcos",
+      "text": "You kept your name off the order. I didn't expect it to travel through the washing-up."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maurice Faugel",
+      "text": "I thought you'd keep trying to turn the heat around. It didn't occur to me to move the sleepers."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Izabela Łęcka",
+      "text": "I thought of the wedge as something you'd use and pull free. You've left it where someone else can put it to work."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lulù Massa",
+        "lang": "pt",
+        "line": "Meu neto pediu mais com o primeiro bocado ainda na boca. Debaixo da mesa, meu polegar fez o mesmo estalo de quando eu apertava a tecla do total. Ele achou que eu tinha dito que não. Passei o prato para ele com a outra mão.",
+        "translation": "My grandson asked for more with the first mouthful still in his mouth. Under the table, my thumb made the same click as when I used to press the total key. He thought I had said no. I passed him the plate with my other hand."
+      },
+      {
+        "id": "P2",
+        "voice": "Izabela Łęcka",
+        "lang": "pt",
+        "line": "Se acharem a cunha na gaveta dos talheres, deixem a ponta fina voltada para fora. Há nela a marca de uma unha que nunca vi. Não lixem a marca só porque foi a minha mão que voltou.",
+        "translation": "If you find the wedge in the cutlery drawer, leave the thin end facing out. On it is the mark of a fingernail I never saw. Don’t sand the mark away just because it was my hand that came back."
+      },
+      {
+        "id": "P3",
+        "voice": "Marcos",
+        "lang": "pt",
+        "line": "Minha filha lavou meu prato primeiro. Quando os pratos secaram, meu sobrenome estava escrito embaixo de cada um. Naquela noite ela comeu em pé, com a mão que não tinha segurado a esponja.",
+        "translation": "My daughter washed my plate first. When the plates dried, my surname was written underneath each one. That night she ate standing up, with the hand that had not held the sponge."
+      },
+      {
+        "id": "P4",
+        "voice": "Maurice Faugel",
+        "lang": "fr",
+        "line": "Les nuits où l’eau gelait dans le verre, je posais mon sac vide entre vos lits. J’avais beau le retourner, c’était toujours le même lit qui chauffait. C’est pour cela que je vous changeais de lit à minuit.",
+        "translation": "On nights when the water froze in the glass, I set my empty bag between your beds. No matter how I turned it around, it was always the same bed that warmed up. That is why I switched you from one bed to the other at midnight."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lulù Massa",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marcos",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maurice Faugel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Izabela Łęcka",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Les nuits où l’eau gelait dans le verre, je posais mon sac vide entre vos lits. J’avais beau le retourner, c’était toujours le même lit qui chauffait. C’est pour cela que je vous changeais de lit à minuit.",
+  "translation": "On nights when the water froze in the glass, I set my empty bag between your beds. No matter how I turned it around, it was always the same bed that warmed up. That is why I switched you from one bed to the other at midnight."
+}
