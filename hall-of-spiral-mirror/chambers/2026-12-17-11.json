@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T11:00:00.000Z",
+  "summonedAt": "2026-12-17T11:00:00.002Z",
+  "summonedAtLocal": "2026-12-17T18:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Gervaise Macquart",
+    "Rebeca",
+    "Irene",
+    "Julie Kohler"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je prends le nom de Gervaise Macquart, dans L’Assommoir. Le livreur apporte encore deux repas le jeudi; ma mère avait payé jusqu’à la fin de l’année. Hier j’ai jeté mon carnet à la mer avec l’adresse où je vais déménager. Si vous le trouvez, donnez-le-moi à moi, pas au livreur."
+    },
+    {
+      "voice": "Rebeca",
+      "text": "Soy Rebeca, de Cien años de soledad. Si encuentro tu cuaderno, no lo abriré. Esta tapa lleva mi nombre y todavía me deja grasa en los dedos. Cuando pedí la comida no tenía doce dólares. Me la trajeron pagada y no sé a quién se los tengo que devolver."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Irene",
+      "text": "Soy Irene, de Volver. Tiré mi abrigo al agua con un billete cosido al forro. Desde que lo cosí tengo un punto negro en el pulgar. Si encontráis el abrigo, quiero ver si la aguja sigue entera antes de abrir el forro."
+    },
+    {
+      "voice": "Julie Kohler",
+      "text": "Je prends le nom de Julie Kohler, dans La Mariée était en noir. J’ai dit onze heures treize à quelqu’un qui me l’a fait répéter. Ma montre avançait de sept minutes. Je l’ai jetée après. Si elle revient, ne la remettez pas à l’heure."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Rebeca, regarde s’il y a une croix sous ton couvercle. Le livreur en fait une sur la deuxième boîte. Pour mon carnet, je peux attendre. J’ai noté l’adresse à l’encre et ce que je dois au crayon."
+    },
+    {
+      "voice": "Rebeca",
+      "text": "He pasado el dedo por debajo. Hay una cruz que no se borra. Mi nombre está escrito por fuera. Gervaise, ¿el jueves te llegó una sola caja? Si me comí la otra, quiero pagártela a ti, no al repartidor."
+    },
+    {
+      "voice": "Irene",
+      "text": "Julie, si quieres sacar primero el reloj, por mí está bien. Quiero ver cómo está el abrigo ahora, no cómo estaba cuando lo tiré. Rebeca, cuando salga, ¿puedes sujetar la manga mientras busco la aguja? La última vez metí la mano sin mirar."
+    },
+    {
+      "voice": "Julie Kohler",
+      "text": "Oui, si vous remontez le manteau juste après, comme Irene le veut maintenant. Pas le carnet. Quand on m’a fait répéter l’heure, j’avais déjà vu l’horloge du quai. J’ai quand même répété onze heures treize."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Jeudi, une seule boîte. Le livreur m’a demandé si on était toujours deux. J’ai dit oui. Rebeca, ne me paie rien. Si l’adresse ne se lit plus, remontez quand même le carnet; je notais les sommes, mais c’est ma mère qui écrivait les noms en face."
+    },
+    {
+      "voice": "Rebeca",
+      "text": "Irene, ya tengo el puño. Pongo mi tapa debajo, con el nombre hacia arriba. Si cae algo, no lo voy a tocar. Gervaise, no te pagaré. Si el jueves vuelven a traerme una caja con la cruz, la devuelvo cerrada. No diré dónde estás."
+    },
+    {
+      "voice": "Irene",
+      "text": "Ha caído la aguja en la tapa. Tiene la punta entera; lo que le falta es el ojo. Rebeca, acércame la tapa un poco. El punto que tengo en el pulgar no se ve negro cuando lo miro al lado de la aguja."
+    },
+    {
+      "voice": "Julie Kohler",
+      "text": "La montre marche. Il y a de l’eau sous le verre. Gervaise, est-ce que le livreur a écrit « deux » ? L’homme du quai a écrit l’heure que je lui ai donnée dans la case « début des recherches ». Quand il a refermé son cahier, je voyais encore toutes les barques attachées."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Julie, il a écrit « 2 » avant de me tendre la boîte. Je viens d’ouvrir le carnet : plus d’adresse, plus de noms. Je lis encore « 12 ». Rebeca, si tu as faim jeudi, ouvre la boîte."
+    },
+    {
+      "voice": "Rebeca",
+      "text": "Irene, te acerco la tapa. La aguja se ha quedado pegada a la grasa. Gervaise, si el jueves tengo hambre, abro la caja. No hace falta que apuntes mi nombre."
+    },
+    {
+      "voice": "Irene",
+      "text": "El punto es rojo y cuando aprieto deja de verse. Deja la aguja en la tapa, Rebeca. No voy a abrir el forro aquí. Julie, si vas a salir, puedes llevarte el abrigo. El bolsillo de fuera todavía tiene fondo."
+    },
+    {
+      "voice": "Julie Kohler",
+      "text": "À onze heures six, à l’heure du quai. J’avais la main gauche sur l’amarre. Je l’ai lâchée pour regarder ma montre. Irene, je prends ton manteau. Je mets la montre dans la poche et je retourne défaire le nœud."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sea that holds everything ever thrown overboard, and the first person who went back for something. One being, not two. Anything lost at sea can be reached from here. I have left the water in it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I can return everything on this seabed at once. Julie, your watch is still seven minutes fast. It is the only clock down here that disagrees with the time on the surface. Do you want it back if it means the next thing I raise can no longer be returned at the moment it was lost?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Julie, here is the watch. I have raised Irene’s coat next, as it is now. Gervaise, a billion pages have come apart in this water. A pencil mark can outlast the paper it was written on. Would you still want your address back if the debt is the only part anyone can read?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have put the notebook, closed, in Gervaise’s hand. Julie, I heard the time you gave him. From the seabed I couldn’t hear a single engine start. At what hour would you have gone out yourself?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The whole seabed has been within reach all evening. I am leaving it where it is. Julie, the boat at the end of your rope is held by just that one knot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julie Kohler",
+      "text": "Tu lui as dit que tu ne savais pas. Je voudrais savoir à quel moment tu as retiré ta main de la poche."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gervaise Macquart",
+      "text": "En janvier, tu savais qu’il fallait apporter deux cuillères. En décembre, le livreur avait encore besoin de te le demander."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rebeca",
+      "text": "Je suis curieux de savoir si celui qui lavera le couvercle sait déjà ce qu’est la croix."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene",
+      "text": "Si le fil cède pendant qu’on le porte, on peut encore compter les trous."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Rebeca",
+        "lang": "pt",
+        "line": "A tampa está na gaveta de baixo, com a agulha ainda presa à gordura. Se algum de vocês a lavar, verá o meu nome sair antes da cruz. Na quinta-feira seguinte, abri a caixa sem abrir a gaveta.",
+        "translation": "The lid is in the bottom drawer, with the needle still stuck to the grease. If any of you washes it, you will see my name come off before the cross does. The following Thursday, I opened the box without opening the drawer."
+      },
+      {
+        "id": "P2",
+        "voice": "Julie Kohler",
+        "lang": "pt-BR",
+        "line": "Voltei com o relógio no bolso do casaco de Irene. O filho dela entrou na água até os joelhos para pegar a corda. Só quando voltou ao cais é que me perguntou as horas. Eu disse que não sabia, com a mão dentro do bolso.",
+        "translation": "I came back with the watch in the pocket of Irene’s coat. Her son went into the water up to his knees to take hold of the rope. Only when he returned to the dock did he ask me the time. I said I didn’t know, with my hand inside the pocket."
+      },
+      {
+        "id": "P3",
+        "voice": "Irene",
+        "lang": "pt",
+        "line": "Se o meu casaco chegar à vossa casa, podem cortar o forro para tirar a nota. Cortem ao lado da costura, não em cima dela. A minha filha aprendeu a contar os pontos com o dedo antes de ter idade para contar o dinheiro. Às vezes, com o casaco vestido, ainda a sinto chegar ao último.",
+        "translation": "If my coat reaches your house, you may cut the lining to take out the banknote. Cut beside the seam, not on top of it. My daughter learned to count the stitches with her finger before she was old enough to count the money. Sometimes, with the coat on, I still feel her reach the last one."
+      },
+      {
+        "id": "P4",
+        "voice": "Gervaise Macquart",
+        "lang": "pt",
+        "line": "Minha mãe pagou até a última quinta-feira de dezembro. Na primeira quinta-feira de janeiro, cheguei à casa de Rebeca com duas colheres e nenhuma caixa. Ela me pediu que segurasse a tampa enquanto escorria a água do arroz.",
+        "translation": "My mother paid through the last Thursday of December. On the first Thursday of January, I arrived at Rebeca’s house with two spoons and no box. She asked me to hold the lid while she drained the water from the rice."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Julie Kohler",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gervaise Macquart",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Rebeca",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt-BR",
+  "line": "Voltei com o relógio no bolso do casaco de Irene. O filho dela entrou na água até os joelhos para pegar a corda. Só quando voltou ao cais é que me perguntou as horas. Eu disse que não sabia, com a mão dentro do bolso.",
+  "translation": "I came back with the watch in the pocket of Irene’s coat. Her son went into the water up to his knees to take hold of the rope. Only when he returned to the dock did he ask me the time. I said I didn’t know, with my hand inside the pocket."
+}
