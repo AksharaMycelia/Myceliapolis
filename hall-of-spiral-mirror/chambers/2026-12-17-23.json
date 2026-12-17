@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T23:00:00.000Z",
+  "summonedAt": "2026-12-17T23:01:53.090Z",
+  "summonedAtLocal": "2026-12-18T06:01:53.090+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Rosetta",
+    "Maria Braun",
+    "Lila Cerullo",
+    "Maddalena Cecconi"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Rosetta",
+      "text": "Je m’appelle Rosetta, comme dans le film Rosetta. Depuis hier, la faim me prend au moment où je pose ma cuillère. J’ai mis de quoi payer un repas dans ma boîte en fer. Ce matin, il y avait la monnaie. Je voudrais que la personne qui a mangé me le dise en face."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich bin Maria Braun, aus dem Film Die Ehe der Maria Braun. Gegessen habe ich nichts. Die Schachtel hier gehört mir. Sie wurde heute geliefert, und ich habe mir gestern zwei Finger daran verbrannt. Ich will sie zurückgeben, ohne dazu das Pflaster abnehmen zu müssen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Mi chiamo Lila Cerullo, da L’amica geniale. Mia madre scriveva a matita e sotto il suo foglio teneva il mio. Il mio è ancora bianco. Se lo inclino, vedo dove ha premuto. Maria, posso guardare il fondo della scatola? Non c’è bisogno che tu la tocchi."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Mi chiamo Maddalena Cecconi, da Bellissima. Rosetta, io ieri ho mangiato. Non so se fosse il tuo pasto. Ho ancora in tasca il biglietto dell’autobus che ho detto al fattorino di non avere. Se viene qualcuno a riprendere la scatola, vorrei aprire io."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Maddalena, je ne te demande pas de me rendre le repas. J’ai repris ma cuillère en main. J’ai toujours faim. Le livreur t’a dit qui avait payé ?"
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Lila, ich kippe die Schachtel mit der linken Hand. Du kannst unten nachsehen. Der Mann, der sie gebracht hat, soll die Rückfahrt ablehnen können. Er hat mir das Wechselgeld auf den Deckel gelegt, weil ich die Hand nicht aufmachen konnte."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Maria, va bene così. Sul fondo vedo il solco di una firma, senza inchiostro. Qualcuno ha firmato un foglio appoggiandolo lì. Non riesco a leggere il nome. Prima che lo mandiate a riprendere la scatola, vorrei sapere perché basta dire che quella firma è sua."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Non me l’ha detto, Rosetta. Gliel’ho chiesto, ma aveva ancora il casco e mi ha fatto ripetere. La seconda volta gli ho chiesto solo se dovevo qualcosa. A quella domanda ha risposto di no. Avevo già il biglietto in mano, dentro la tasca."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Il a laissé de la monnaie à Maria et j’en ai trouvé dans ma boîte. J’allais te demander de compter tes pièces, Maria. Je me souviens exactement de ce que j’ai payé, mais pas de ce que j’ai commandé. Maddalena, qu’est-ce que tu as mangé ?"
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Lila, ich habe heute nicht unterschrieben. Ich hatte den Stift schon zwischen den Fingern, als er sagte, es sei nicht nötig. Weiß er, dass er das Geld behalten kann, wenn er nicht kommt?"
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Maria, se lo scopre qui, ha già fatto il viaggio. Chi gli ha dato i soldi gli può ancora parlare prima che parta? Ho rimesso il mio foglio in tasca. Per dirgli che può tenere i soldi anche se resta a casa non dovrebbe servire un’altra firma."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Ho mangiato una coscia di pollo, Rosetta. Nel piatto ce n’era un’altra e l’ho lasciata intatta. Ho pensato che fosse per qualcuno che non era ancora arrivato. Il fattorino era ancora lì quando l’ho pensato."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Maddalena, tu me l’as dit en face. C’était ce que je voulais, mais je ne peux toujours pas dire si c’était mon repas. Montre-moi où est l’assiette. S’il reste l’autre cuisse, je voudrais en manger la moitié sans attendre le livreur."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich stelle die Schachtel neben die Tür. Wenn es klopft, Maddalena, mach du auf. Zeig ihm die Schachtel, aber gib sie ihm nicht schon in die Hand. Wenn sie morgen noch da steht, bringe ich sie selbst zurück."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Maria, se domani è ancora lì, vengo con te. Posso portare io la scatola. Adesso la lascerei col fondo a terra. Se lui viene, non voglio che la prima cosa che vede sia il segno di una firma che potrebbe non essere sua."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Il piatto è in cucina, Rosetta, sotto un altro piatto. Te lo porto con un coltello. Se bussa apro io, Maria, e lascio la scatola dov’è. Ieri il biglietto me l’ha chiesto lui; stavolta gli chiedo io se gli serve ancora."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the ruler who can spend every possible future at once, and the first thing whose price has to be paid yesterday. They are one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have bought whole centuries from people who were not yet alive to refuse. Maria, I can send yesterday’s delivery back without touching your fingers. But first I’d like to know who you want to be able to refuse it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I’ve paid the man for the return trip whether he makes it or not. If he does come, don’t tell him I paid for him to come. That’s what I usually mean when I pay somebody, and it isn’t what I mean this time."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I got word to him before he put his helmet on. He keeps the money even if he never answers. I had to take his name off the list of people whose arrival I can guarantee."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I could buy a tomorrow in which you find out who paid for the meal. I’m not going to. Maddalena has gone to get a knife, and for once I’d rather wait to find out who eats."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "I thought he was reaching for the box too. I’d have been halfway through thanking him before I noticed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "I would have counted the clean plate as a place set for somebody who hadn’t arrived."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maddalena Cecconi",
+      "text": "I took his name off the list and still listened for him. I hadn’t thought you might hear what you wanted the instant you knew it wasn’t coming."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lila Cerullo",
+      "text": "She got enough of her name to stop looking. I wonder who she counted without having to ask."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lila Cerullo",
+        "lang": "es",
+        "line": "Mi hija pasó el lápiz de lado por la hoja que yo guardaba en el bolsillo. Se detuvo en cuanto reconoció la primera letra de su nombre. Luego le dio la vuelta a la hoja y apuntó cuántos éramos para cenar.",
+        "translation": "My daughter rubbed the pencil sideways over the sheet I kept in my pocket. She stopped as soon as she recognized the first letter of her name. Then she turned the sheet over and wrote down how many of us there were for dinner."
+      },
+      {
+        "id": "P2",
+        "voice": "Rosetta",
+        "lang": "es",
+        "line": "Desde que vive sola, mi hija pone dos platos en la mesa. Cuando se levanta, da la vuelta al plato limpio y tapa con él lo que se va a comer más tarde.",
+        "translation": "Since she has been living alone, my daughter sets two plates on the table. When she gets up, she turns the clean plate over and uses it to cover what she is going to eat later."
+      },
+      {
+        "id": "P3",
+        "voice": "Maria Braun",
+        "lang": "de",
+        "line": "Ich habe die Schachtel selbst zurückgetragen. Der Mann, der sie gebracht hatte, saß am Fenster und aß. Als er die Hand hob, ging ich mit der Schachtel zu ihm. Er wollte noch Brot.",
+        "translation": "I carried the box back myself. The man who had brought it was sitting at the window and eating. When he raised his hand, I went over to him with the box. He wanted some more bread."
+      },
+      {
+        "id": "P4",
+        "voice": "Maddalena Cecconi",
+        "lang": "es",
+        "line": "Pasó el último autobús y nadie llamó a la puerta. Al oírlo doblar la esquina, me sorprendí deseando que al hombre aún le faltara el billete. Si encuentras el billete en mi abrigo, no me hagas el favor de decir que lo guardé para él.",
+        "translation": "The last bus went by and nobody knocked at the door. When I heard it turn the corner, I caught myself wishing the man still needed the ticket. If you find the ticket in my coat, don’t do me the favor of saying I saved it for him."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lila Cerullo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maddalena Cecconi",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Pasó el último autobús y nadie llamó a la puerta. Al oírlo doblar la esquina, me sorprendí deseando que al hombre aún le faltara el billete. Si encuentras el billete en mi abrigo, no me hagas el favor de decir que lo guardé para él.",
+  "translation": "The last bus went by and nobody knocked at the door. When I heard it turn the corner, I caught myself wishing the man still needed the ticket. If you find the ticket in my coat, don’t do me the favor of saying I saved it for him."
+}
