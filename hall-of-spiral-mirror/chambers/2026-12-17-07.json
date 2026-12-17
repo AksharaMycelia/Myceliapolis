@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-17T07:00:00.000Z",
+  "summonedAt": "2026-12-17T07:02:12.634Z",
+  "summonedAtLocal": "2026-12-17T14:02:12.634+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "José Luis",
+    "Blanche DuBois",
+    "Anísio",
+    "Giovanna Bragana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "José Luis",
+      "text": "Je m’appelle José Luis, comme dans El verdugo. La caisse a accepté les douze dollars avant que j’aie une adresse. J’ai gardé une cuisse dans mon tablier. La graisse a traversé le papier et le tissu. Je voudrais la donner à quelqu’un sans avoir à cocher ensuite la case « livré »."
+    },
+    {
+      "voice": "Blanche DuBois",
+      "text": "Soy Blanche DuBois, de Un tranvía llamado Deseo. Desde anoche, cuando mi vecina cena, se me llena la boca de saliva. Traje mi vaso de la cocina. Tiene un desconchón y sé por qué lado beber. Quiero terminarme el agua sin enterarme de si ella ya ha cenado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Anísio",
+      "text": "Eu sou Anísio, de O Invasor. Meu pai morreu em agosto. Na sexta passada, a mercearia tirou mais doze dólares da caixa dele, como faz toda semana. A chave da caixa está no meu bolso. Quero ver quem come o que ele anda pagando."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Mi chiamo Giovanna Bragana, da Ossessione. Ogni volta che torno in un posto dove sono già stata, mi cambiano le impronte delle dita. In questa scatoletta c’è il pezzo di cera su cui mia madre mi ha fatto premere il pollice prima che uscissi di casa. Vorrei che qualcuno confrontasse le due impronte e mi restituisse la scatoletta anche se non sono uguali."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Je pose le paquet sur la table sans ouvrir le papier. Anísio, si je l’envoie à ton père, je saurai peut-être d’où sont venus les douze dollars. Je n’ai pas envie de me servir de son repas pour vérifier mes comptes. Blanche, je laisse le paquet fermé pendant que tu bois."
+    },
+    {
+      "voice": "Blanche DuBois",
+      "text": "Gracias, José Luis. Se me ha llenado la boca igual, con el papel cerrado. Bebo un trago. Giovanna, puedo mirar las dos huellas. Para devolverte la caja no voy a pedirte que me enseñes el pulgar otra vez."
+    },
+    {
+      "voice": "Anísio",
+      "text": "No fim da vida, meu pai tirava a dentadura antes de comer frango. Estendia a mão sem me olhar, e eu ficava segurando a dentadura até ele acabar. Se ele me estender a mão desse jeito, eu pego. Mas não manda a coxa só pra eu descobrir, José Luis."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Tieni, Blanche. La cera è attaccata al fondo, puoi inclinare la scatoletta. Mia madre mi teneva il polso mentre premevo il pollice. Stavolta lo appoggio qui accanto e tengo ferma la mano da sola."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Anísio, je te tends le paquet. Tu peux le prendre même si tu ne sais pas encore pour qui. Je peux détacher la viande de l’os ici, si tu veux. Mais je ne le ferai pas sans te le demander : il se peut que ton père ait préféré ôter son dentier plutôt qu’attendre qu’on lui prépare sa bouchée."
+    },
+    {
+      "voice": "Blanche DuBois",
+      "text": "Inclino la caja. En la cera hay un surco que se divide en dos; a esa altura en el pulgar el surco se corta. Te devuelvo la caja abierta, Giovanna. Me queda un trago. Iba a esperar a que se me secara la boca, pero en casa nunca espero a eso para beber."
+    },
+    {
+      "voice": "Anísio",
+      "text": "Deixa o osso, José Luis. Meu pai começava pela carne grudada nele, mesmo quando eu soltava o resto pra ele. Pego o pacote e deixo a chave na mesa. Vou pelo caminho de quem pagou, mas não vou dar o nome do meu pai."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Riprendo la scatoletta aperta. Posso disegnarti il solco nella cera, quello che si divide. Il pollice preferisco tenerlo per me. Se al ritorno trovi un solco solo, non rifare tutta la strada per controllare: quando sono rientrata a casa la porta era ancora quella giusta."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Je défais mon tablier. Je sens encore la chaleur de la cuisse contre ma jambe. Je reste assis près de la clé d’Anísio. S’il revient, je la pousserai vers lui avant de lui demander quoi que ce soit. Il pourra la prendre et repartir."
+    },
+    {
+      "voice": "Blanche DuBois",
+      "text": "Me bebo lo que queda. No sé si mi vecina ha cenado. Al volver le daré dos golpecitos al tubo de la calefacción. Así me llamaba ella, con el tacón, cuando el niño se le quedaba dormido en brazos."
+    },
+    {
+      "voice": "Anísio",
+      "text": "Vou pelo caminho do pagamento. Uma mulher que eu nunca vi abre o papel e me passa uma criança dormindo antes de pegar a coxa. Ponho a mão embaixo da nuca da criança. A mulher dá a primeira mordida sem me olhar."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Mia madre sentiva lo scatto del coperchio dalla cucina e mi chiedeva se fossi riuscita a chiuderlo da sola. Non so chi possa sentirlo da qui. Chiudo la scatoletta una volta e la tengo in mano."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the territory that contains every possible route between any two places, and the first distance that can only be crossed by changing what counts as a place. You see one being, not two. There is a frontier running through my body; on either side everything you can point to is in exactly the same position, but nothing is next to the same thing."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "On one side of me, only the person at an address can receive anything. On the other side, anything can arrive at the person who paid for it, including the dead. I am opening both routes; neither is required. Anísio, if the chicken goes to your father, what would count as seeing him eat it?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I’ve never had an address. The people who mapped me had to stand outside me to say where I was. Giovanna, I want to try returning to a place I’ve already been. Would you draw the two fingerprints as two paths for me to take, or would you rather not let me see either one?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ll take the fork in the wax and leave your thumb alone. Until I return, I am taking every address out of the universe, not the doors or the numbers on them, only the ability to get to a person by naming where they are. If you can reach someone by a different route, I would like to know which one still works."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The addresses are back. While I was gone, someone paid and someone else ate. I could separate those two events again, but I won’t. I do not know whether any of you has been to the same building."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "José Luis",
+      "text": "I hadn’t thought about whether he would have a hand free when he came back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna Bragana",
+      "text": "I looked at the wax for your mark. Now I know where else to look."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anísio",
+      "text": "I would leave the amount above the drawing exactly where it is."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Blanche DuBois",
+      "text": "He kept the old part, but I’d like to know whether he ever heard it struck."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "José Luis",
+        "lang": "pl",
+        "line": "Adresy wróciły, ale rubrykę zostawiłem pustą. Przesunąłem klucz tak, żeby otwór w jego główce wystawał poza krawędź stołu. Gdyby Anísio wrócił z dzieckiem, do zabrania klucza wystarczyłby mu jeden palec.",
+        "translation": "The addresses returned, but I left the field blank. I moved the key so that the hole in its head stuck out past the edge of the table. If Anísio came back with the child, he would need only one finger to take the key."
+      },
+      {
+        "id": "P2",
+        "voice": "Blanche DuBois",
+        "lang": "pl",
+        "line": "Robotnik, który wymieniał rurę, zapytał, po co stara odchodzi od ściany tuż nad podłogą. Powiedziałam, że po to, żeby mogła zapukać, nie odkładając dziecka. Nową poprowadził przy samej ścianie. Stare kolanko dał chłopcu.",
+        "translation": "The worker replacing the pipe asked why the old one bends away from the wall just above the floor. I said it was so she could knock without putting the child down. He ran the new one right against the wall. He gave the old elbow joint to the boy."
+      },
+      {
+        "id": "P3",
+        "voice": "Anísio",
+        "lang": "zh",
+        "line": "你母亲吃饭时，我用一只手托着你的头，另一只手空着。后来我在父亲的账本上找到了那十二美元，在那一笔下面画了你头顶的两个发旋。你还不识字的时候，指着那两个旋问，那是不是你的名字。",
+        "translation": "While your mother was eating, I held up your head with one hand, and my other hand was empty. Later I found those twelve dollars in my father's ledger and drew the two hair whorls on the crown of your head beneath that entry. Before you knew how to read, you pointed at those two whorls and asked whether that was your name."
+      },
+      {
+        "id": "P4",
+        "voice": "Giovanna Bragana",
+        "lang": "pl",
+        "line": "Kiedy wróciłam do domu, otworzyłam blaszane pudełko zębami. Bałam się pokazać matce ręce. Przy brzegu wieczka w dwóch miejscach odprysnął lakier. Wy możecie otworzyć je ręką.",
+        "translation": "When I came home, I opened the tin box with my teeth. I was afraid to show my mother my hands. Near the edge of the lid, the paint chipped off in two places. You can open it with your hand."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "José Luis",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Giovanna Bragana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Anísio",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Blanche DuBois",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pl",
+  "line": "Robotnik, który wymieniał rurę, zapytał, po co stara odchodzi od ściany tuż nad podłogą. Powiedziałam, że po to, żeby mogła zapukać, nie odkładając dziecka. Nową poprowadził przy samej ścianie. Stare kolanko dał chłopcu.",
+  "translation": "The worker replacing the pipe asked why the old one bends away from the wall just above the floor. I said it was so she could knock without putting the child down. He ran the new one right against the wall. He gave the old elbow joint to the boy."
+}
