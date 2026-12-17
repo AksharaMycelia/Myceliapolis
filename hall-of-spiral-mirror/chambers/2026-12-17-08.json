@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-17T08:00:00.000Z",
+  "summonedAt": "2026-12-17T08:00:02.000Z",
+  "summonedAtLocal": "2026-12-17T15:00:02.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Esteban Trueba",
+    "Dora",
+    "Éliane",
+    "Livia Serpieri"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Esteban Trueba",
+      "text": "Soy Esteban Trueba, de La casa de los espíritus. Todavía tengo un hueso de pollo entre las muelas. En mi caja pone que la cena la pagó mi nieta. No ha nacido. Quiero que, cuando nazca, pueda negarse a pagarla."
+    },
+    {
+      "voice": "Dora",
+      "text": "Sou Dora, de Central do Brasil. Minha mãe morreu há dois anos e ainda chega sopa na minha marmita toda terça. Na semana em que o médico me mandou cortar o sal, a sopa veio sem sal. Não mudei o pedido. Esteban, a sua caixa diz quem cozinhou?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Éliane",
+      "text": "Je suis Éliane, de L’Été meurtrier. Quand mon dîner est arrivé, j’ai senti ma main signer alors qu’elle était encore dans l’eau de vaisselle. J’ai gardé le stylo. Je voudrais que le livreur vienne ici me dire s’il me reconnaît."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Sono Livia Serpieri, da Senso. Dopo aver fatto il giro del palazzo, mi sono accorta che l’impronta del mio pollice destro era cambiata. Sul mio bicchiere c’è ancora quella di prima. Prima che chiudano, voglio che qualcuno metta per iscritto che sono mie tutte e due."
+    },
+    {
+      "voice": "Esteban Trueba",
+      "text": "Dora, no dice quién cocinó. Acabo de levantar la solapa. Dice que, si devuelven el dinero, se lo entreguen a quien recibió el pedido. Fui yo. Si me dan los doce dólares a mí, ¿qué cambia para mi nieta?"
+    },
+    {
+      "voice": "Dora",
+      "text": "Trouxe a última sopa sem provar. Posso devolver a sopa e ficar com a marmita. Mas quero devolver na mão de quem trouxe. Se eu só deixar a marmita cheia do lado de fora, vão achar que eu não estava em casa."
+    },
+    {
+      "voice": "Éliane",
+      "text": "Dora, sur mon bon, le livreur avait coché « remis en main propre ». J’ai retrouvé le stylo au fond de l’évier. Si tu veux, j’attends avec toi. Je resterai derrière toi quand tu ouvriras."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Éliane, mi presti la penna? Voglio sporcare appena il pollice d’inchiostro e lasciare l’impronta sul retro della scatola di Esteban, se lui è d’accordo. La vecchia è ancora sul vetro, accanto alla sbeccatura. Quella non voglio che nessuno la tocchi."
+    },
+    {
+      "voice": "Esteban Trueba",
+      "text": "Livia, ponla en el reverso. Yo te sostengo la caja. Cuando vino el repartidor le dije que mi nieta me invitaba a cenar. Si vuelven a llamar, voy a dejar que la persona al otro lado diga de parte de quién viene."
+    },
+    {
+      "voice": "Dora",
+      "text": "Éliane, fica do meu lado. Quero que você veja a marmita por dentro antes de alguém me pedir pra assinar. Quando eu não queria jantar, minha mãe guardava o prato e punha o mesmo prato na mesa no dia seguinte. Se trouxerem esta mesma sopa na próxima terça, eu não vou abrir a tampa."
+    },
+    {
+      "voice": "Éliane",
+      "text": "Livia, prends le stylo. Il faut tenir le bouton enfoncé, sinon la pointe rentre. Dora, je regarde dans ta gamelle. Si c’est mon livreur qui frappe, ne me présente pas. Je veux qu’il me dise où il m’a vue."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Ci sono riuscita, Esteban. Non chiudere ancora la scatola: l’inchiostro è fresco. Puoi scrivere sotto che mi hai vista premere il pollice? Per l’impronta sul bicchiere, scrivi a parte che ti ho detto che era mia. Non voglio che tu dica di avermi visto fare una cosa che non hai visto."
+    },
+    {
+      "voice": "Esteban Trueba",
+      "text": "Livia, debajo de la huella escribí que te vi apretar el pulgar contra la caja. En la solapa puse que me dijiste que la del vaso era tuya. Junto al nombre de mi nieta escribí: «Yo comí». Dejo la caja abierta. Si es ella, puede leerlo sin presentarse."
+    },
+    {
+      "voice": "Dora",
+      "text": "Abro a porta. Não digo nome nenhum. Se você veio buscar a sopa, eu devolvo a sopa, não a marmita. Minha mãe me deu a marmita no dia em que saí de casa. Estava vazia."
+    },
+    {
+      "voice": "Éliane",
+      "text": "Je garde les mains le long du corps. Répondez d’abord à Dora. Si vous m’avez vue le soir de la livraison, dites-moi ce que faisait mon autre main. Livia, garde encore le stylo."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Éliane, tengo ancora la penna. Prendo il bicchiere con la destra e bevo senza guardare dove metto il pollice. Esteban, se l’impronta sul vetro non c’è più, lascia la frase dov’è."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empire that can admit any imaginable future to its territory, and the first future that has asked to leave. You see one being, not two. My borders contain immense cities whose inhabitants have not yet been born. This room is the only place from which a future can withdraw without erasing the people who already live in it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "My government has been accepting advance payment from people who haven’t been born. I can return every payment without taking back a single meal. But before I do, Dora, I want to know if you can refuse just one Tuesday without refusing the next."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Esteban, the refund goes to the person who paid. Your granddaughter won’t need to prove she’s related to you to receive it. I have put one door here: a person already expected by someone in this room can come through it, but they can also stop on the other side and knock. I won’t tell you who knocks."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "There is one knock at the door. On my side of it I can see every person you are expecting, but I cannot say which one made that sound. I have been calling that a defect. I am going to leave it alone."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The future that asked to leave has gone. Its cities are still there. I can no longer tell you who will live in them. Dora, the door you opened is still open. I will not put a name above it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I’m glad you didn’t make the chip the first thing they have to find."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "The lunch tin was empty and she still checked it twice."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Esteban Trueba",
+      "text": "I wonder what she would order if nobody told her what you like."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Éliane",
+      "text": "I heard the tap. I still wouldn’t swear which side the kitchen was on."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Livia Serpieri",
+        "lang": "zh",
+        "line": "杯口缺了一小块。我用右手喝水时，总把缺口转到左边，免得水顺着下巴往下淌。要是你惯用左手，不必为了这句话换手。",
+        "translation": "A small piece is missing from the rim of the glass. When I drink water with my right hand, I always turn the chip to the left so the water won’t run down my chin. If you are used to using your left hand, there is no need to switch hands because of this sentence."
+      },
+      {
+        "id": "P2",
+        "voice": "Esteban Trueba",
+        "lang": "es",
+        "line": "La primera vez que vi tu nombre en una mesa, no había plato para ti. Si te devuelven los doce dólares, pide algo que no me guste. No hace falta que esperes a que yo me muera.",
+        "translation": "The first time I saw your name on a table, there was no plate for you. If they give you back the twelve dollars, order something I don’t like. You don’t have to wait for me to die."
+      },
+      {
+        "id": "P3",
+        "voice": "Dora",
+        "lang": "zh",
+        "line": "我离家那天，母亲替我把空饭盒的搭扣按了两遍。她死后第二年，送汤的人来问她在不在家。我说，我在家。",
+        "translation": "On the day I left home, my mother pressed the latch of my empty lunch tin twice for me. In the second year after she died, the person who delivered the soup came to ask if she was home. I said, I’m home."
+      },
+      {
+        "id": "P4",
+        "voice": "Éliane",
+        "lang": "es",
+        "line": "Antes de que nacieras, alguien trajo la cena y se dejó el bolígrafo. Ayer llamaron a la puerta para preguntar si todavía lo tenía. Dije que estaba escribiendo con él. Al otro lado oí que alguien cerraba un grifo.",
+        "translation": "Before you were born, someone brought dinner and left their pen behind. Yesterday they knocked at the door to ask whether I still had it. I said I was writing with it. On the other side I heard someone turn off a tap."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Esteban Trueba",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Éliane",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Antes de que nacieras, alguien trajo la cena y se dejó el bolígrafo. Ayer llamaron a la puerta para preguntar si todavía lo tenía. Dije que estaba escribiendo con él. Al otro lado oí que alguien cerraba un grifo.",
+  "translation": "Before you were born, someone brought dinner and left their pen behind. Yesterday they knocked at the door to ask whether I still had it. I said I was writing with it. On the other side I heard someone turn off a tap."
+}
