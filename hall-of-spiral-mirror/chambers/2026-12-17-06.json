@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-17T06:00:00.000Z",
+  "summonedAt": "2026-12-17T06:02:57.659Z",
+  "summonedAtLocal": "2026-12-17T13:02:57.659+07:00",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Rosetta",
+    "Maddalena Cecconi",
+    "Paulina Escobar",
+    "Maria Braun"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Rosetta",
+      "text": "Je suis Rosetta, du film Rosetta. Je me suis brûlé le palais avec le premier morceau de poulet. En repliant ma boîte, j’ai trouvé douze dollars sous le rabat, encore secs. Si c’est le livreur qui vient vous parler de la pluie, faites-le entrer. Je veux lui demander s’il lui manque quelque chose avant de lui montrer ce que j’ai trouvé."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Sono Maddalena Cecconi, del film Bellissima. Quando pago un pasto sento il sale sulla lingua prima ancora che arrivi. A volte mi passa la fame e lascio tutto nel piatto. La scodella sbeccata accanto alla porta è mia. Se il fattorino ha ancora qualcosa di caldo, vorrei che me ne mettesse un po’ lì dentro prima di dirmi il prezzo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Soy Paulina Escobar, de La muerte y la doncella. Esta mañana firmé en mi cuaderno de la cocina antes de salir. Al volver intenté firmar debajo y la mano se me fue hacia el otro lado. He traído el cuaderno. Si el repartidor tiene un papel para que alguien firme, quiero hacerlo yo antes de que me lea el nombre."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich bin Maria Braun, aus dem Film Die Ehe der Maria Braun. Wenn ich von dem Huhn abbeiße, höre ich links, was die Frau hört, die es eingepackt hat. Bei zwei Bissen hat ihr jemand mit denselben Worten gesagt, sie dürfe ihre Jacke noch nicht holen. Die Gabel mit dem angesengten Griff ist meine. Wenn der Bote zur Küche zurückgeht, will ich mit. Ich möchte mit der Frau sprechen, ohne dafür noch einmal abbeißen zu müssen."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Je me suis approchée du seuil, la boîte fermée contre moi. Ça me fait mal au palais de parler assez fort. Monsieur, est-ce qu’il vous manque quelque chose depuis votre dernier arrêt ? Vous n’avez pas besoin de me dire votre nom."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Ho tirato indietro la scodella quando ho sentito il sale. Credevo fosse uno spruzzo, ma il bordo è asciutto e io non ho dato soldi a nessuno. Signora, se le risulta un ordine a mio nome, mi dice a che ora è arrivato? Non le chiedo di prepararlo."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "He abierto el cuaderno por la última hoja para no ver la firma de esta mañana. Maddalena, ¿me sujetas la esquina? En cuanto apoyo el lápiz, la mano se me va hacia el borde. No me la endereces. Solo quiero que alguien vea dónde pongo la primera raya."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich habe an der Tür gefragt, ob ich ihr die Jacke holen soll. Sie hat sofort geantwortet: „Ich hab mir die Ohren zugehalten. Haben Sie ihn trotzdem gehört?“ Diesmal hörte ich sie auf beiden Seiten. Ich habe die Gabel auf den Tisch gelegt. Bis dahin war mir nicht eingefallen, dass sie den Satz vielleicht gar nicht hören wollte."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Il a dit : « Mon gant gauche. » J’ai failli lui répondre qu’avec douze dollars, il pouvait en racheter deux. Je lui ai demandé où il l’avait enlevé. J’ai posé la boîte fermée à l’intérieur et je suis sortie pour chercher avec lui."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Metto la scodella sull’angolo del foglio. Paulina, guardo dove tocca la punta, non ti tocco la mano. Ho ancora il sale sotto la lingua e, stavolta, anche fame. Se torna il fattorino, non fare in fretta per ridarmi la scodella."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "He firmado sin que se mueva el cuaderno. Al poner el punto de la i, la mano se me fue hasta la parte desportillada del cuenco y dejó allí una marca. Maddalena, ya puedes llevártelo. Si el repartidor pregunta si eso es una firma, dile lo que viste, no lo que pone."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Sie hat das Fenster geschlossen. Dann hat sie mir gesagt, warum sie sich die Ohren zugehalten hat: Sie hatte mich kauen gehört, lauter als den Mann neben ihr. Ich sagte ihr, dass meine Gabel jetzt auf dem Tisch liegt. Sie fragte: „Wenn ich selber was esse, hören Sie das dann auch?“ Ich weiß es nicht. Ich habe die Hände vom Tisch genommen."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Il l’a vu le premier, pris dans une grille à hauteur de mon genou. Quand il l’a dégagé, je lui ai tenu le bord du gant pour qu’il puisse y glisser la main sans enlever l’autre. Je suis rentrée par la porte sans sonnette. Il ne m’a pas suivie, et la boîte était encore là où je l’avais laissée."
+    },
+    {
+      "voice": "Maddalena Cecconi",
+      "text": "Ho ripreso la scodella. Il punto di Paulina è proprio dove appoggio le labbra quando bevo. Rosetta, quando apri la scatola per mangiare tu, se ti va mettimene un pezzo qui. Va bene anche freddo."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "He pasado el dedo por detrás de la primera hoja. Puedo seguir la firma de esta mañana sin verla. En la última hoja no noto nada. Maddalena, si al beber se borra el punto, no hace falta que me avises."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Eine Weile hörte ich nichts. Dann fragte sie, ob ich noch da sei. Ich sagte ja. Sie hatte die Jacke geholt und saß jetzt darauf, weil der Hocker so kalt war. Mitten im nächsten Satz machte sie eine Pause. Ich wusste nicht, ob sie kaute oder nachdachte. Ich ließ meine Gabel liegen, bis sie weitersprach."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees one being: the architect who built a city on every surface in existence, and the first surface that turned itself over.] The city on my back hasn’t fallen. It has sent somebody to ask why the rain is now coming from below."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve opened the door onto the side my city now calls the street. The rain doesn’t cross that doorway, but voices do. Maria, you can speak to the kitchen without taking another bite. I want to know if the woman can hear you before she hears anyone tell her what to do."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I gave my city one direction for rain and the same direction for every voice. I’ve just separated them. Maria, the woman can shut the kitchen window without cutting you off. Paulina, the page can stay flat even if the street turns again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I can change what carries through the city, but I just learned I’d been sending your chewing into somebody else’s kitchen. I’ve put the control on her side of the window. Rosetta, the street you walked out onto now has more ways back than ways out. If you find his glove, I want to see which way you choose to carry it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The city wants me to turn it back. I’ve agreed to put the rain back first, but I’m leaving that kitchen where it is. It’ll be farther from its own street than it is from Maria’s chair. That’s not what I meant to build. I want to see whether the woman will leave the window open when she goes home."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina Escobar",
+      "text": "Has dejado dos maneras de encontrarte. No esperaba que le dieras el primer trago a quien no pudiera usar la otra."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maddalena Cecconi",
+      "text": "Mi interessa che tu dica di bere proprio da lì, anche se il punto non si vede."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "Auf meinem ersten Plan hätte ich an der Stelle einfach die Wand eingezeichnet. Jetzt wüsste ich nicht, auf wessen Seite sie gehört."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "Elle entend le carton avant qu’il demande à entrer. J’aime que ce soit elle qui ouvre."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Paulina Escobar",
+        "lang": "zh",
+        "line": "别照着第一页替我签名，最后一页才是我留给你们的。要是哪天找到了那只缺了口的碗，先给不认得我笔迹的人喝。",
+        "translation": "Don’t sign for me by copying the first page; the last page is the one I left you. If someday you find the bowl with the chipped rim, let those who don’t recognize my handwriting drink first."
+      },
+      {
+        "id": "P2",
+        "voice": "Maria Braun",
+        "lang": "de",
+        "line": "Auf eurem Stadtplan ist hinter meinem Esszimmer nichts. Wenn ihr die Wohnung neu tapeziert, lasst das kleine Fenster frei. Letzten Dienstag hat die Frau es von ihrer Seite zugemacht, als ich die Gabel gerade zum Mund führte.",
+        "translation": "On your city map there is nothing behind my dining room. When you put up new wallpaper in the apartment, leave the little window uncovered. Last Tuesday the woman closed it from her side just as I was bringing the fork to my mouth."
+      },
+      {
+        "id": "P3",
+        "voice": "Rosetta",
+        "lang": "pl",
+        "line": "Moja córka zapytała, czy te dwanaście dolarów wystarczy na drugi obiad. Wystarczyło, ale tym razem stanęłyśmy przy drzwiach bez dzwonka. Zanim zapukał, usłyszałyśmy, jak skrzypi karton, gdy przekłada pudełko z ręki do ręki. To ona otworzyła.",
+        "translation": "My daughter asked whether the twelve dollars would be enough for a second dinner. It was enough, but this time we stood by the door without a bell. Before he knocked, we heard the cardboard creak as he shifted the box from one hand to the other. She was the one who opened the door."
+      },
+      {
+        "id": "P4",
+        "voice": "Maddalena Cecconi",
+        "lang": "el",
+        "line": "Όταν πεθάνω, μην παραγγείλετε φαγητό στ’ όνομά μου. Το αλάτι το ένιωθα πριν γεμίσει η γαβάθα και δεν ξέρω αν θα μου περάσει. Στο σπασμένο χείλος έχει μείνει μια τελεία. Αν δεν τη βλέπετε, πιείτε από κει έτσι κι αλλιώς.",
+        "translation": "When I die, do not order food in my name. I used to feel the salt before the bowl was filled, and I don’t know whether it will pass. A dot has remained on the chipped rim. If you can’t see it, drink from there anyway."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Paulina Escobar",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maddalena Cecconi",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "status": "complete",
+  "lang": "de",
+  "line": "Auf eurem Stadtplan ist hinter meinem Esszimmer nichts. Wenn ihr die Wohnung neu tapeziert, lasst das kleine Fenster frei. Letzten Dienstag hat die Frau es von ihrer Seite zugemacht, als ich die Gabel gerade zum Mund führte.",
+  "translation": "On your city map there is nothing behind my dining room. When you put up new wallpaper in the apartment, leave the little window uncovered. Last Tuesday the woman closed it from her side just as I was bringing the fork to my mouth."
+}
