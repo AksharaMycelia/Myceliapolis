@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T17:00:00.000Z",
+  "summonedAt": "2026-12-17T17:02:45.000Z",
+  "summonedAtLocal": "2026-12-18T00:02:45.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Gloria",
+    "La marquise de Merteuil",
+    "Simone Parondi",
+    "Rodrigo S. M."
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Gloria",
+      "text": "Soy Gloria, de la película ¿Qué he hecho yo para merecer esto? Salí de este muelle con una escayola en la pierna izquierda. Volví con ella en la derecha. La que me sigue doliendo es la izquierda. ¿Me dejan sentarme? Quiero quitarme la escayola antes de volver a cruzar."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je suis la marquise de Merteuil, des Liaisons dangereuses. Prenez ma chaise, Gloria. J’ai déjà une chaussure pleine d’eau et je ne suis pas descendue du quai. Si je ne suis plus là quand on livrera les sardines, prenez-les. Elles sont payées et je ne veux pas qu’on les remporte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Simone Parondi",
+      "text": "Sono Simone Parondi, dal film Rocco e i suoi fratelli. Il ragazzo delle consegne mi ha chiesto di tenergli questa scatola mentre si allacciava una scarpa. Poi è risalito in moto ed è partito. La scatola è ancora calda sulle ginocchia. Sopra c’è scritto PAGATO, ma vorrei sapere se era il suo pranzo prima che qualcuno la apra."
+    },
+    {
+      "voice": "Rodrigo S. M.",
+      "text": "Sou Rodrigo S. M., de A hora da estrela. Quando a moto arrancou, minha mão direita se abriu. Fazia três anos que eu só conseguia abri-la com a outra. Tenho no bolso uma fotografia dobrada da minha filha. Quero desdobrá-la sozinho antes que a mão volte a fechar."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Gracias, marquesa. Ya estoy sentada y el yeso ha cedido un poco por el talón. ¿Puede mirar la escalera del muelle mientras me lo quito? Quiero poder alcanzarla cuando me levante."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je regarde l’échelle, Gloria, pas votre talon. Je peux toucher le barreau du haut avec ma chaussure sèche. Simone, vous n’avez pas besoin de me montrer ce qui est écrit sur la boîte. Est-ce qu’elle sent le poisson ?"
+    },
+    {
+      "voice": "Simone Parondi",
+      "text": "No, sa di pollo fritto. Se sapessi che è il suo pranzo, lo aspetterei anche dopo che si è raffreddato. Quando mi ha dato la scatola, la mia mano era già tesa. Avrà creduto che volessi prenderla. Volevo solo indicargli che aveva un laccio slacciato."
+    },
+    {
+      "voice": "Rodrigo S. M.",
+      "text": "Tirei a foto do bolso. Sinto o papel com o polegar, mas não sinto nada com os outros dedos. Simone, se a foto cair do seu lado, me diga onde caiu. Por enquanto, deixe no chão."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Al patio del hospital, no a la entrada. Allí hay una rampa. Ya tengo el pie derecho fuera y puedo apoyarlo. Si llegamos a la rampa, la marquesa puede dejar de mirar la escalera."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Oui, au patio. Je connais le banc près de la rampe. Ma mère me faisait descendre y déjeuner quand elle était à l’hôpital parce qu’elle ne supportait plus de m’entendre mâcher. Gloria, si les sardines arrivent là-bas avant que je puisse lâcher l’échelle des yeux, ne m’attendez pas pour manger."
+    },
+    {
+      "voice": "Simone Parondi",
+      "text": "Rodrigo, se cade te lo dico e non la raccolgo. Metto la scatola dall’altro lato così non può finirci sotto. Mi va bene il cortile, se c’è un cancello da cui può entrare la moto. Il ragazzo è partito piano. Avevo tutto il tempo di chiamarlo e ho aspettato finché non poteva più sentirmi."
+    },
+    {
+      "voice": "Rodrigo S. M.",
+      "text": "No pátio, perto do banco. Abri a primeira dobra com o polegar. Apareceu a mão que minha filha levantou quando me viu com a câmera. Na hora achei que ela estava dando tchau."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Marquesa, ya puede apartar la vista. He llegado al banco y le he dejado sitio. La escayola la tengo debajo de mi asiento. Si me preguntan de qué pierna me la quité, voy a decir la derecha, aunque en el hospital esté apuntada la izquierda."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Merci, Gloria. Je ne regarde plus l’échelle. Je viens de vider ma chaussure au pied de la rampe et ma chaussette est sèche. Si on appelle mon nom pour les sardines, vous pouvez répondre par le vôtre, si vous en voulez."
+    },
+    {
+      "voice": "Simone Parondi",
+      "text": "Ho messo la scatola sul muretto del cancello. Ho sentito arrivare una moto e stavolta ho chiamato prima di vedere chi guidava. Ho detto: Aspetta, è ancora chiusa. La moto è passata senza rallentare. Non ho guardato la scarpa."
+    },
+    {
+      "voice": "Rodrigo S. M.",
+      "text": "Olhe para o portão, por favor. Prendi uma ponta da foto entre os joelhos e abri a última dobra com o polegar. A mão dela tapa o rosto inteiro, menos uma orelha."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You see one being, not two: the sea that has a shore in every universe and the first island that can move only when nobody is looking at it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I turned away while the rider tied his shoe. One island moved far enough to change which stars will be visible from a billion shores tonight. I still don't know whether he left the box on purpose. Simone, what would you do differently if you knew it was his lunch?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can keep any shore from moving if I look at it. Merteuil has found a use for that which I hadn't considered: she is keeping the ladder where Gloria can reach it without watching Gloria undress. The rest of the island is still free to move. Where would you want it to go if the ladder had to stay right there?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have brought the hospital courtyard up to the ladder. The ramp is here, and I have left the gate open for the rider. Rodrigo, suppose your daughter raised her hand because she wanted you to put the camera down. Would you want me to hold the photograph still for you, or look away?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I am looking at the gate, Rodrigo. I won't turn around to see the photograph. I will keep this one entrance in place until the last of you leaves; I am going to let the other shores go where they go."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rodrigo S. M.",
+      "text": "I would have missed her sitting back down if I had gone on looking at the picture."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Simone Parondi",
+      "text": "I want to know whether he put his elbows on the table before he asked."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "La marquise de Merteuil",
+      "text": "I had thought she would ask for the bench back. She only needed you to keep looking the other way."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria",
+      "text": "I was watching the ramp. Your granddaughter found a much longer way to get that shoe out of the hospital."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Rodrigo S. M.",
+        "lang": "pl",
+        "line": "Pod zdjęciem wpiszcie datę, nie „Pożegnanie”. Kiedy schowałem aparat, córka usiadła z powrotem i dokończyła moją grzankę.",
+        "translation": "Write the date under the photograph, not ‘Farewell.’ When I put the camera away, my daughter sat back down and finished my toast."
+      },
+      {
+        "id": "P2",
+        "voice": "La marquise de Merteuil",
+        "lang": "es",
+        "line": "Cuando quitaron el banco del patio, mi hija se sentó en el mismo sitio, a la misma altura. Me pidió que mirara el portón mientras se comía las sardinas. Luego me puso las espinas en la mano sin pedirme que me diera la vuelta.",
+        "translation": "When they removed the bench from the courtyard, my daughter sat in the same place, at the same height. She asked me to look at the gate while she ate the sardines. Then she put the fish bones in my hand without asking me to turn around."
+      },
+      {
+        "id": "P3",
+        "voice": "Gloria",
+        "lang": "es",
+        "line": "En el hospital habían escrito «izquierda» y no les pedí que lo cambiaran. Mi nieta dibujó el banco en el reverso del papel. Me hizo una pierna tan larga que tuvo que dibujar el zapato en el sobre.",
+        "translation": "At the hospital they had written ‘left’ and I did not ask them to change it. My granddaughter drew the bench on the back of the paper. She made one of my legs so long that she had to draw the shoe on the envelope."
+      },
+      {
+        "id": "P4",
+        "voice": "Simone Parondi",
+        "lang": "es",
+        "line": "El muchacho volvió por la caja cuando ya os habíais comido el pollo. Dijo que había apuntado por dentro de la tapa las horas que le debían. La habíamos doblado dos veces para calzar la mesa. Se sentó y nos pidió que no levantáramos la mesa todavía.",
+        "translation": "The young man came back for the box when you had already eaten the chicken. He said he had written down the hours they owed him on the inside of the lid. We had folded it twice to prop up the table. He sat down and asked us not to lift the table yet."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Simone Parondi",
+        "candidate": "P3"
+      },
+      {
+        "voice": "La marquise de Merteuil",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rodrigo S. M.",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "El muchacho volvió por la caja cuando ya os habíais comido el pollo. Dijo que había apuntado por dentro de la tapa las horas que le debían. La habíamos doblado dos veces para calzar la mesa. Se sentó y nos pidió que no levantáramos la mesa todavía.",
+  "translation": "The young man came back for the box when you had already eaten the chicken. He said he had written down the hours they owed him on the inside of the lid. We had folded it twice to prop up the table. He sat down and asked us not to lift the table yet."
+}
