@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T12:00:00.000Z",
+  "summonedAt": "2026-12-17T12:01:38.747Z",
+  "summonedAtLocal": "2026-12-17T19:01:38.747+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Julia",
+    "Maria Braun",
+    "Giovanna Bragana",
+    "Vautrin"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Julia",
+      "text": "Soy Julia, de La comunidad. Todavía tengo aceite en el puño del abrigo. Envolví el paquete con el abrigo para que la comida no se enfriara, lo dejé en el rellano y llamé dos veces. Antes de irme quiero saber si comió la persona para la que lo dejé. No quiero verle la cara."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Je suis Maria Braun, du Mariage de Maria Braun. J’ai un paquet encore chaud sur les genoux. Mon adresse est collée par-dessus une autre. Je voudrais voir si quelqu’un a mis la table à l’autre adresse. Julia, est-ce qu’on vous a fait changer d’étage en cours de route ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Sono Giovanna Bragana, da Ossessione. Nel mio libretto di famiglia sono spariti tre nomi. Le date si leggono ancora. Vorrei sapere se quelle tre persone sono ancora in casa, ma non voglio guardare nelle loro stanze. Maria, riuscite a leggere una data sotto il vostro indirizzo?"
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je suis Vautrin, du Père Goriot. J’ai gardé le minuteur de la cuisine. Mon poignet droit est encore chaud depuis qu’on a éteint le four, mais je n’ai plus le plat avec moi. Julia, est-ce que l’huile sur votre manche a refroidi ?"
+    },
+    {
+      "voice": "Julia",
+      "text": "No me cambiaron de piso, Maria. Y el puño ya está frío, Vautrin. La persona a la que le dejé la comida parte el hueso del muslo con el mango del cuchillo para comerse el tuétano. ¿Puedo apuntar al cubo de la basura? No necesito ver el momento en que come."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Giovanna, je ne trouve pas de date. Il y a l’autre adresse et « 12 dollars, payé ». Moi, je n’ai rien payé. J’ai pointé la lunette sur la table à cette adresse. Il y a deux assiettes chaudes et vides. Vautrin, vous voulez bien mettre votre minuteur sur cinq minutes ? Je vais attendre avant d’ouvrir."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Non ho ancora girato la lunetta. A casa mia, quando uno dei tre tornava tardi, mangiava in piedi davanti al lavandino anche se gli avevo lasciato un posto a tavola. Se vedo due piatti, so già che andrò a guardare anche lì. Maria, posso aspettare con voi?"
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je mets cinq minutes. Quand il n’y avait rien à servir chez moi, il m’arrivait quand même de chauffer les assiettes. Les enfants pouvaient les garder sur leurs genoux. Je recule ma chaise pour ne pas toucher votre paquet avec mon poignet."
+    },
+    {
+      "voice": "Julia",
+      "text": "El hueso puede ser de ayer. El mango se calienta también con el agua de fregar. Ahora quiero mirar el fregadero, Giovanna, igual que tú. ¿Me hacéis sitio mientras pasan los cinco minutos?"
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Je vous fais de la place à toutes les deux. Je décolle mon adresse jusqu’au bout. Julia, si vous regardez l’évier, dites-moi s’il est loin de la porte d’entrée. Quand je rapporterai le paquet, je ne veux pas frapper deux fois et partir en croyant qu’il n’y a personne."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Metto il libretto sulle ginocchia per farvi posto, Julia. Una volta ho trovato il lavandino asciutto e ho detto a uno dei tre che sapevo che non era tornato. Mi ha detto che da quando gli facevo domande aveva imparato ad asciugarlo. Non guardo con voi."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Oui. Tant que le minuteur tournait, les enfants croyaient que le repas cuisait encore. Il m’est arrivé de le remonter sous la table. Un soir, l’aîné m’a vu faire. Le lendemain il l’a remonté lui-même avant que son frère ne rentre. Cette fois je le laisse bien en vue."
+    },
+    {
+      "voice": "Julia",
+      "text": "No me enseñes la distancia. Maria, aquel día bajé un piso y me quedé en la escalera para oír si abrían la puerta. No oí nada. Si me dejas acompañarte cuando lleves tu paquete, bajemos hasta la calle."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Oui, Julia, jusqu’à la rue. Je recolle mon adresse à côté de l’autre, pas par-dessus. S’ils veulent me rapporter le paquet, ils sauront où me trouver. Quand on sera dehors, dites-moi ce que vous avez envie de manger."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Avevo aperto il libretto per chiedervi da quando casa mia vi sembra vuota. Stavo già cercando dove segnare la data. L’ho chiuso. Voglio ancora sapere se sono in casa."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Le minuteur a sonné. Je ne le remonte pas. Giovanna, je peux rester assis avec vous si vous le voulez. Je viens de m’apercevoir que je le tenais du côté où mon poignet est chaud. Je le pose par terre pour qu’il refroidisse."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the observatory that can see every inhabited world, and the first thing anyone there succeeded in hiding. One being, not two. Tonight, you can each turn one of my telescopes. You do not have to tell me where you pointed it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have put a cap on every telescope that can see a face. I can still show you the heat a person left behind. On one of my planets, you can see where someone slept a thousand years ago. Julia, what would tell you that someone ate rather than just held the food?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Yes, Julia. The telescope shows a split thighbone in the bin. The break is cold. The handle of the knife is still warm. I won't turn that telescope any further. Vautrin, when there was nothing to serve, did you set the timer then too?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Julia, I can show you the distance from the sink to the door without showing you the sink. Giovanna, what you said has changed something here. I have kept records of a million worlds since they were young. I don't know how many learned to look uninhabited because I kept watching."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have put my oldest record on the table. It says ‘uninhabited.’ For the first time I have written underneath it the hour when I stopped looking."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna Bragana",
+      "text": "Avete scritto sotto il vostro nome ciò che rendeva possibile non essere sentiti. Mi domando chi sarà il primo a provare la porta."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "Je ne sais pas si elle vous a félicitée avant ou après avoir regardé le fond de la poêle. Je garderais cet intervalle."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julia",
+      "text": "Desde arriba yo habría anotado dos horas distintas para la misma cena. No habría sabido que estabais esperando a que se cerrara la puerta."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vautrin",
+      "text": "Vous aviez appris à remettre l’aiguille en place. Lui, il a trouvé quelque chose à faire après la sonnerie."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Vautrin",
+        "lang": "de",
+        "line": "Die Eieruhr auf dem Boden könnt ihr mitnehmen. Euer Vater hat sie einmal auf fünf Minuten gestellt, obwohl der Ofen aus war. Er hatte Brot geschnitten und nur für mich gedeckt. Als sie klingelte, wollte ich aufstehen, aber er legte mir die Hand aufs Knie.",
+        "translation": "You can take the egg timer on the floor with you. Your father once set it for five minutes even though the oven was off. He had cut bread and set the table only for me. When it rang, I wanted to get up, but he put his hand on my knee."
+      },
+      {
+        "id": "P2",
+        "voice": "Giovanna Bragana",
+        "lang": "de",
+        "line": "Hebt die Haustür beim Schließen am Griff ein wenig an. So hört man sie in der Küche nicht. Das habe ich von einem von euch gelernt. Es steht jetzt im Familienbuch, unter meinem Namen.",
+        "translation": "Lift the front door a little by the handle as you close it. That way you can't hear it in the kitchen. I learned that from one of you. It's in the family record book now, under my name."
+      },
+      {
+        "id": "P3",
+        "voice": "Maria Braun",
+        "lang": "de",
+        "line": "Als Julia mich fragte, was ich essen wollte, sagte ich: die Bratkartoffeln, die meine Mutter immer in der Pfanne stehen ließ. Als ich zum ersten Mal abends allein zu Hause war, spülte ich ihre Pfanne und legte den Deckel wieder drauf. Als sie heimkam, hob sie den Deckel und lobte mich. Sie hatte noch nichts gegessen.",
+        "translation": "When Julia asked me what I wanted to eat, I said: the fried potatoes my mother always left in the pan. The first time I was home alone in the evening, I washed her pan and put the lid back on. When she came home, she lifted the lid and praised me. She hadn't eaten anything yet."
+      },
+      {
+        "id": "P4",
+        "voice": "Julia",
+        "lang": "de",
+        "line": "Ich brachte meinem Kind bei, den Schenkelknochen mit dem Messergriff aufzuschlagen. Als es mir Jahre später Essen brachte, dachte ich, es würde auf dem Treppenabsatz warten. Ich hielt den Griff noch in der Hand, als unten die Haustür zufiel. Erst da brach ich den Knochen auf.",
+        "translation": "I taught my child to crack open the thighbone with the knife handle. When they brought me food years later, I thought they would wait on the landing. I was still holding the handle in my hand when the front door fell shut downstairs. Only then did I crack the bone open."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Giovanna Bragana",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Julia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Vautrin",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Als Julia mich fragte, was ich essen wollte, sagte ich: die Bratkartoffeln, die meine Mutter immer in der Pfanne stehen ließ. Als ich zum ersten Mal abends allein zu Hause war, spülte ich ihre Pfanne und legte den Deckel wieder drauf. Als sie heimkam, hob sie den Deckel und lobte mich. Sie hatte noch nichts gegessen.",
+  "translation": "When Julia asked me what I wanted to eat, I said: the fried potatoes my mother always left in the pan. The first time I was home alone in the evening, I washed her pan and put the lid back on. When she came home, she lifted the lid and praised me. She hadn't eaten anything yet."
+}
