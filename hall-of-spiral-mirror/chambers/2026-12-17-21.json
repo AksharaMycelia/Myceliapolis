@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-17T21:00:00.000Z",
+  "summonedAt": "2026-12-17T21:01:02.708Z",
+  "summonedAtLocal": "2026-12-18T04:01:02.708+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "G.H.",
+    "Gloria",
+    "Don Anselmo",
+    "Wanda Gruz"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "G.H.",
+      "text": "Sou G.H., nome que tomei de A paixão segundo G.H. Desde ontem, não sinto calor do lado esquerdo da língua. Trouxe minha tigela. Ainda tem gordura no fundo; não quero que a lavem."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Je m’appelle Gloria, d’après le film Gloria de John Cassavetes. J’ai gardé la boîte du repas d’hier. Après avoir fermé ma porte, j’ai entendu le livreur descendre six marches de plus qu’il n’y en a dans l’immeuble. Je voudrais savoir s’il est rentré chez lui."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Don Anselmo",
+      "text": "Me llamo don Anselmo, de El cochecito. Cada martes el cajero me da el mismo billete a nombre de mi hermana muerta. Hoy compré pan con él y lo encontré otra vez en mi bolsillo. Quiero saber si al panadero le falta dinero."
+    },
+    {
+      "voice": "Wanda Gruz",
+      "text": "Wanda Gruz, z filmu „Ida”. W mojej kuchni można przejść przez ścianę. Dziś po drugiej stronie ktoś zamiatał. Cofnęłam się, zanim mnie zobaczył."
+    },
+    {
+      "voice": "G.H.",
+      "text": "Wanda, antes de alguém atravessar, você pode perguntar se a pessoa está varrendo para dentro ou para fora? Ontem me perguntaram se eu tinha acabado de comer. Só depois vi que quem perguntou não tinha prato."
+    },
+    {
+      "voice": "Gloria",
+      "text": "G.H., le livreur m’a demandé si c’était tout. J’ai regardé dans la boîte et j’ai dit oui. Lui, il regardait la cage d’escalier. Vous lui avez répondu quoi, à la personne qui vous a demandé si vous aviez fini ?"
+    },
+    {
+      "voice": "Don Anselmo",
+      "text": "Gloria, el panadero también me pregunta si eso es todo. Los martes aparta dos barras, una para mí y otra para mi hermana. Me cobra una. No le he dicho que ella murió."
+    },
+    {
+      "voice": "Wanda Gruz",
+      "text": "Zapytałam. Powiedział, że na zewnątrz, i wyciągnął rękę po moją szufelkę. Nie podałam mu jej. Poprosiłam, żeby zadzwonił do drzwi, jeśli po jego stronie to znaczy na zewnątrz."
+    },
+    {
+      "voice": "G.H.",
+      "text": "Eu disse: ‘Pode levar’, Gloria. Ela estendeu a mão, e eu puxei a tigela de volta. Até você perguntar, eu me lembrava de que ela não tinha querido pegar."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Wanda, si ça sonne, est-ce qu’il pourra vous entendre à travers la porte ? J’ai retrouvé le numéro du livreur. Je ne sais pas quoi lui dire au téléphone qui ne lui fasse pas croire qu’il a oublié quelque chose."
+    },
+    {
+      "voice": "Don Anselmo",
+      "text": "Gloria, dígale primero que no le está pidiendo que vuelva. Acabo de llamar a la panadería. El panadero me leyó el número del billete que le di. Fui siguiendo las cifras con el dedo en el billete que tengo delante."
+    },
+    {
+      "voice": "Wanda Gruz",
+      "text": "Usłyszy mnie, Glorio. Zwykle wołam «Już otwieram», zanim zapytam, kto dzwoni. Położyłam szufelkę na wycieraczce, żeby mógł ją wziąć bez wchodzenia. Nie mów mi, kiedy zadzwoni."
+    },
+    {
+      "voice": "G.H.",
+      "text": "Wanda, vou deixar a tigela comigo. Ontem eu podia ter perguntado à mulher se ela tinha comido; em vez disso, puxei a tigela para ver se ela pedia de novo. Hoje vou bater à porta da cozinha sem levar nada na mão."
+    },
+    {
+      "voice": "Gloria",
+      "text": "J’ai appelé, Anselmo. Je lui ai dit d’abord que je ne lui demandais pas de revenir. Quand je lui ai demandé s’il était rentré, il m’a dit : « Oui. Attendez, je pose la petite. » J’ai attendu. Je ne lui ai pas demandé à quel étage il était."
+    },
+    {
+      "voice": "Don Anselmo",
+      "text": "Gloria, volví a llamar. Le dije al panadero que mi hermana había muerto. Me preguntó si el martes quería las dos barras a mi nombre. Le dije que sí y me pidió que se lo deletreara."
+    },
+    {
+      "voice": "Wanda Gruz",
+      "text": "Zadzwonił. Kiedy sięgnęłam do klamki, usłyszałam przez drzwi: «Niech pani nie wstaje, szufelkę znalazłem». Trudno mi było powiedzieć, że stoję tam od początku. Nie spytałam, kiedy ją odda."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the sea that every universe spills into when it ends, and the first tide that has never brought anything back. They are one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The next universe to end has not yet begun. I have let its last sound arrive early. It comes from beyond Wanda’s wall, and whoever is sweeping has not stopped."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Wanda, the last sound I brought through your wall wasn’t the sweeping. It was a doorbell. I can tell you exactly when it rings, but I don’t know on whose side."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I won’t tell you. I’ve been saying that my tide brings nothing back because I’ve only ever counted what returns to this shore. For the length of that ring I’d like to stand on the other one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I stood on the other shore. The bell had already stopped, but I could hear both of you standing there. I stayed until I could no longer tell which of us was taking longest to leave."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Wanda Gruz",
+      "text": "I had never thought of pouring water back just to mark where a thing was. I like that you thought of it and didn’t."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria",
+      "text": "She gave you a more exact account of where he was than a floor number could have."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "G.H.",
+      "text": "I’m glad you didn’t finish her answer for her either time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Don Anselmo",
+      "text": "The baker asked how to spell your name. Until the second loaf I didn’t see how much he was letting you decide."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Gloria",
+        "lang": "de",
+        "line": "Er stellte das Telefon auf den Boden, um die Kleine hinzulegen. Seine Tochter sagte: „Die andere Hand noch nicht.“ Auf dem Deckel der Schachtel stand meine Adresse. Darunter schrieb ich, was sie gesagt hatte.",
+        "translation": "He set the phone on the floor to lay the little girl down. His daughter said: ‘Not the other hand yet.’ My address was on the lid of the box. Under it I wrote what she had said."
+      },
+      {
+        "id": "P2",
+        "voice": "Wanda Gruz",
+        "lang": "el",
+        "line": "Όταν άνοιξα την πόρτα, το φαράσι έλειπε και στο χαλάκι είχε μείνει ένα στεγνό ορθογώνιο. Μέχρι το βράδυ είχε στεγνώσει και το υπόλοιπο χαλάκι. Δεν του έριξα νερό για να φανεί ξανά πού είχα αφήσει το φαράσι.",
+        "translation": "When I opened the door, the dustpan was gone and a dry rectangle remained on the doormat. By evening the rest of the doormat had dried too. I did not pour water on it so that the place where I had left the dustpan would show again."
+      },
+      {
+        "id": "P3",
+        "voice": "Don Anselmo",
+        "lang": "de",
+        "line": "Auf dem Heimweg riss ich ein Stück vom zweiten Brot ab. Ich wartete noch einen Augenblick, weil ich dachte, jemand würde sagen: »Das ist nicht für dich.« Wenn ihr am Dienstag zwei bekommt, esst das warme zuerst.",
+        "translation": "On the way home I tore a piece off the second loaf. I waited another moment because I thought someone would say, ‘That’s not for you.’ If you get two on Tuesday, eat the warm one first."
+      },
+      {
+        "id": "P4",
+        "voice": "G.H.",
+        "lang": "pt",
+        "line": "Bati à porta sem a tigela. Ela me pediu que ficasse ali enquanto comia. Duas vezes abriu a boca para me responder; nas duas vezes pôs a colher na boca e continuou comendo.",
+        "translation": "I knocked at the door without the bowl. She asked me to stay there while she ate. Twice she opened her mouth to answer me; both times she put the spoon in her mouth and went on eating."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P4"
+      },
+      {
+        "voice": "G.H.",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Don Anselmo",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Wanda Gruz",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P4"
+      },
+      {
+        "voice": "G.H.",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Don Anselmo",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Wanda Gruz",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "el",
+  "line": "Όταν άνοιξα την πόρτα, το φαράσι έλειπε και στο χαλάκι είχε μείνει ένα στεγνό ορθογώνιο. Μέχρι το βράδυ είχε στεγνώσει και το υπόλοιπο χαλάκι. Δεν του έριξα νερό για να φανεί ξανά πού είχα αφήσει το φαράσι.",
+  "translation": "When I opened the door, the dustpan was gone and a dry rectangle remained on the doormat. By evening the rest of the doormat had dried too. I did not pour water on it so that the place where I had left the dustpan would show again."
+}
