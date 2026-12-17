@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-17T00:00:00.000Z",
+  "summonedAt": "2026-12-17T00:01:00.113Z",
+  "summonedAtLocal": "2026-12-17T07:01:00.113+07:00",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Vera",
+    "Marie Latour",
+    "Antonio Ricci",
+    "Lola"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Vera",
+      "text": "Me llamo Vera, de La piel que habito. Ayer me volvió a salir la muela de abajo, a la izquierda. La que me sacaron hace veinte años sigue en el papel en que me la dio la mujer que me la quitó. Antes de que volvamos a aquella mañana, quiero que alguien se quede con la del papel."
+    },
+    {
+      "voice": "Marie Latour",
+      "text": "Je m’appelle Marie Latour, d’Une affaire de femmes. Je peux prendre ta dent, mais pas dans ma bourse. Les douze francs que j’ai donnés hier à la bouchère y sont de nouveau. J’ai encore un bout de peau de poulet coincé entre deux dents. Je ne veux pas qu’on lui reprenne ses douze francs."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Mi chiamo Antonio Ricci, da Ladri di biciclette. Il mio cartone del pollo è ancora caldo. Dove ieri l’ho ritirato oggi c’è un muro senza porta. Dietro sento la donna che me l’ha dato dire che non ha ricevuto niente. Marie, aspetta a ridarle i soldi. Prima che riapra il negozio voglio che venga di qua a sedersi."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich heiße Lola, aus Lola rennt. Antonio, wo du die Wand siehst, ist bei mir noch die Tür. Ich bin heute Morgen schon einmal durchgegangen. Als ich zurückkam, war die Klinke auf der anderen Seite. Den Schlüssel habe ich noch. Bevor ich ihn umdrehe, will ich wissen, ob die Frau drüben von innen abschließen kann."
+    },
+    {
+      "voice": "Vera",
+      "text": "Marie, toma el papel. La muela que está dentro tiene un empaste gris. La que tengo en la boca no. Si sale la mujer que me la sacó, enséñale el empaste antes de que me pida que abra la boca."
+    },
+    {
+      "voice": "Marie Latour",
+      "text": "Je mets le papier dans ma poche de tablier, Vera. Je lui montrerai le plombage sans lui donner la dent. Antonio, si la bouchère vient s’asseoir, laisse le carton fermé. Je ne voudrais pas qu’elle voie le tien et qu’elle croie qu’il faut en cuire un autre pour toucher l’argent du mien."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Tengo chiuso il cartone, Marie. Ieri la donna mi ha dato il resto mentre mangiava in piedi. Dice di non aver ricevuto niente, ma ho ancora quelle monete in tasca. Lola, dalla tua porta si vede la sedia che ho messo qui? Vorrei che lei vedesse la sedia prima di vedere me."
+    },
+    {
+      "voice": "Lola",
+      "text": "Als ich heute früh geklopft habe, hatte sie beim Aufmachen noch den Löffel in der Hand. Während ich redete, lief ihr die Suppe über die Finger. Sie hat den Löffel erst abgestellt, als ich fertig war. Darum frage ich nach dem Schloss. Antonio, ich sehe nur die Lehne. Wenn du den Stuhl umdrehst, sieht sie den leeren Sitz."
+    },
+    {
+      "voice": "Vera",
+      "text": "No. Me preguntó cuando ya tenía las pinzas puestas. Hice que no con la cabeza porque me daba miedo que parara y me mandara a casa con la muela todavía puesta. Marie, enséñale el empaste. Lo demás se lo quiero decir yo."
+    },
+    {
+      "voice": "Marie Latour",
+      "text": "Je lui montrerai le plombage, Vera. Je ne dirai rien d’autre. Je viens d’avaler le bout de peau que j’avais gardé entre les dents. J’avais pensé le montrer à la bouchère, mais elle ne m’a jamais demandé de lui prouver que j’avais mangé."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Ho girato la sedia, Lola. Ho sentito scattare la serratura e mi sono alzato col cartone in mano, come ieri quando è toccato a me. Poi non ho più sentito niente. Se da lei in questo minuto passa un pomeriggio, e se bussa una volta sola, facciamo in tempo a sentirla?"
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich weiß es nicht, Antonio. Geh trotzdem nicht näher ran. Von drüben hört man, wenn jemand vorm Schlüsselloch atmet. Beim Klicken habe ich den Schlüssel schon angesetzt. Jetzt stecke ich ihn wieder in die Tasche."
+    },
+    {
+      "voice": "Vera",
+      "text": "Marie, quédate con el papel aunque la mujer no venga. Antonio, si luego abres el cartón, guárdame un trozo sin hueso. Hace veinte años que no mastico por la izquierda."
+    },
+    {
+      "voice": "Marie Latour",
+      "text": "Je garde le papier, Vera. J’ai noué les douze francs dans un coin de mon tablier. En les recomptant, je m’étais déjà mise à calculer combien de pain je pourrais acheter en plus demain."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Ti tengo il pezzo senza osso, Vera. Ho portato il cartone in fondo alla stanza e ho lasciato la sedia dov’era. Stavo per lasciare del pollo anche a lei. Ieri le ho chiesto se era buono e mi ha risposto che andava via tutto. Non lascio niente sulla sedia."
+    },
+    {
+      "voice": "Lola",
+      "text": "Im Spiegel steht Caterina an der offenen Tür. Ich war schon halb aufgestanden, dabei ist die Tür hier noch zu. Ich setze mich mit dem Rücken zum Spiegel. Der Schlüssel drückt mir in die Hüfte. Ich lasse ihn in der Tasche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center, each of you sees one being: the sovereign who can restore any century to its exact first morning, and the first person born in a century that was never permitted to begin.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have opened the first morning of the century that was never allowed to start. It will run alongside this one, not replace it. Lola, I can give the woman the same door you have. Before I do, tell me what made you ask about the lock instead of knocking."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I’ve given her the door, with the lock on her side. The two mornings will now run at different speeds. I can leave us here for a minute and give her an afternoon in which nobody is due at her shop. Vera, does the woman who took your tooth know it hurt, or only that she got it out?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Antonio, if she knocks even once, you’ll hear the whole knock. If she has a good afternoon and never knocks, I won’t tell you what she did instead. I’m going to see how far I can let that century go without asking it to send me anything back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The other century has had its first afternoon. I could restore it to morning now and see whether she comes next time. I won’t. I’m leaving the lock in her hands and letting the next morning be the second."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marie Latour",
+      "text": "Je n’avais pas compté qu’il resterait une famille qui saurait exactement ce qu’on peut faire d’un deuxième pain."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "Me sorprende que la primera vez quisieras que siguiera, y que ahora tengas que pedirles a los tuyos que tampoco se detengan."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "Du hast deiner Mutter zwei Schlüssel gegeben, ohne zu wissen, dass du auch lernen würdest, wie sich zwei Schlüssel von der anderen Seite anhören."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antonio Ricci",
+      "text": "Mi piace che gli abbia fatto reggere il catino seduta, come se lui fosse venuto proprio nel momento più comodo per lei."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Antonio Ricci",
+        "lang": "pl",
+        "line": "Przed sklepem babci stały dwa krzesła. Na jednym siadała, na drugim stawiała miednicę, kiedy myła nogi. Raz jakiś klient przysunął sobie to drugie krzesło, a babcia dała mu potrzymać miednicę. Nie pamiętam, po co przyszedł.",
+        "translation": "Two chairs stood in front of Grandmother’s shop. She sat on one and set the basin on the other when she washed her feet. Once a customer pulled the other chair up for himself, and Grandmother gave him the basin to hold for a while. I don’t remember what he came for."
+      },
+      {
+        "id": "P2",
+        "voice": "Lola",
+        "lang": "th",
+        "line": "ตอนแม่เปลี่ยนลูกบิดประตู ฉันบอกช่างให้ทำกุญแจสองดอกตามความเคยชิน\nแม่เก็บทั้งสองดอกไว้ในกระเป๋าผ้ากันเปื้อน\nพอได้ยินกุญแจกระทบกันหลังประตู ฉันก็ลุกขึ้นทุกครั้ง\nนานทีเดียวกว่าฉันจะฟังออกว่าแม่แค่เดินผ่านไป",
+        "translation": "When Mother changed the doorknob, I told the locksmith to make two keys out of habit.\nMother kept both in her apron pocket.\nWhenever I heard the keys strike each other behind the door, I stood up.\nIt took quite a while before I could tell by listening that Mother was only walking past."
+      },
+      {
+        "id": "P3",
+        "voice": "Marie Latour",
+        "lang": "el",
+        "line": "Το δεύτερο πρωί αγόρασα ένα καρβέλι αντί για δύο. Στο σπίτι έκοψα το ψωμί για τα παιδιά κι έφαγα την άκρη όρθια, πριν τα φωνάξω. Αν βρείτε δώδεκα φράγκα δεμένα σε μια γωνιά της ποδιάς μου, μην πείτε πως δεν μας έλειψαν.",
+        "translation": "On the second morning I bought one loaf instead of two. At home I cut the bread for the children and ate the end standing up, before I called them. If you find twelve francs tied in a corner of my apron, don’t say we didn’t miss them."
+      },
+      {
+        "id": "P4",
+        "voice": "Vera",
+        "lang": "zh",
+        "line": "那天她问我疼不疼，我摇了头，钳子还在我嘴里。二十年后，我把第一口肉送到左边，还没咬，头就先摇了一下。往后我在饭桌上摇头，你们别急着收盘子。",
+        "translation": "That day she asked me whether it hurt, and I shook my head, the forceps still in my mouth. Twenty years later I moved the first mouthful of meat to the left side, and before I bit down, my head shook once first. From now on, when I shake my head at the dinner table, don't hurry to take my plate away."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marie Latour",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Antonio Ricci",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "status": "complete",
+  "lang": "zh",
+  "line": "那天她问我疼不疼，我摇了头，钳子还在我嘴里。二十年后，我把第一口肉送到左边，还没咬，头就先摇了一下。往后我在饭桌上摇头，你们别急着收盘子。",
+  "translation": "That day she asked me whether it hurt, and I shook my head, the forceps still in my mouth. Twenty years later I moved the first mouthful of meat to the left side, and before I bit down, my head shook once first. From now on, when I shake my head at the dinner table, don't hurry to take my plate away."
+}
