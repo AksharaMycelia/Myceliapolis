@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T22:00:00.000Z",
+  "summonedAt": "2026-12-17T22:04:47.009Z",
+  "summonedAtLocal": "2026-12-18T05:04:47.009+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Rosetta",
+    "Gervaise Macquart",
+    "Eileen Dunlop",
+    "Barbara Covett"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Rosetta",
+      "text": "Je prends le nom de Rosetta, dans le film Rosetta. J’ai un bout d’os coincé derrière une dent. Est-ce que quelqu’un peut tenir le couvercle de ma boîte sous mon menton ? La dernière fois que j’ai craché une bouchée, on m’a retiré le reste."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je m’appelle Gervaise Macquart, de L’Assommoir. Garde la boîte sur tes genoux, je tiens le couvercle. Je pose mon bol ici. Depuis que ma mère est morte, on me le rapporte plein chaque jeudi. J’aimerais que la personne qui le pose devant ma porte attende que j’ouvre, une fois."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Eileen Dunlop",
+      "text": "Me llamo Eileen Dunlop, de la novela Eileen. Rosetta, desde aquí veo tu caja. Nadie la está tocando. Anoche mi hermana se tomó la sopa que le llevé y a mí se me hinchó la barriga. Tuve que desabrocharme el pantalón. Ella se levantó a freírse un huevo."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Je m’appelle Barbara Covett, du roman Chronique d’un scandale. Rosetta, je peux regarder la fenêtre pendant que tu craches. Quand je ferme l’œil gauche, je ne vois plus son coin en haut à droite. Ce n’est pas noir. L’ophtalmo a dessiné ce coin sur un carton qu’il m’a laissé. Je l’ai posé face contre la table. Si vous voulez le retourner, regardez d’abord la fenêtre."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Gervaise, un peu plus près. Voilà. L’os est tombé sur le couvercle. Ne le jette pas : si on me demande pourquoi j’ai arrêté de mâcher, je veux pouvoir le montrer sans rouvrir la bouche. Eileen, la boîte n’a pas bougé ?"
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je garde le couvercle à plat. C’est toi qui leur montreras l’os. Un jeudi, j’ai laissé trois haricots au fond de mon bol. La semaine suivante, il n’y avait plus de haricots du tout. Je les avais gardés pour la fin."
+    },
+    {
+      "voice": "Eileen Dunlop",
+      "text": "No se ha movido, Rosetta. Sigue en tus rodillas. Vi caer el hueso, por si te preguntan y no quieres enseñarlo. Yo he traído el plato de anoche, el de la mella. Quiero probar un bocado en él sin tener que decir primero si tengo hambre."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Eileen, mange si tu veux. Je ne te demanderai rien. Pour la galaxie, attendez. Pendant le test, l’ophtalmo m’a dit de parler dès que son doigt disparaîtrait. J’ai attendu assez longtemps pour le voir reparaître de l’autre côté. C’est là qu’il m’a demandé pourquoi je n’avais rien dit."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Eileen, prends le morceau près du bord si tu veux. L’autre, laisse-le dans la boîte. Je vais attendre que ma gencive cesse de saigner. Je sais qu’il sera froid quand je le mangerai."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Rosetta, je peux tenir le couvercle jusqu’à ce que tu aies fini. Le jeudi des haricots, j’ai sorti le bol quand j’ai entendu les pas. J’avais encore la cuillère dans la bouche. Ce soir, je garde le bol avec moi. Il faudra frapper."
+    },
+    {
+      "voice": "Eileen Dunlop",
+      "text": "Gracias, Rosetta. He mordido el trozo del borde. Al tragar he mirado el botón del pantalón y he tardado en darme cuenta de que todavía tenía sal en el labio. No voy a llamar a mi hermana para preguntarle qué ha notado."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Je viens de voir l’os en baissant le menton. Je n’avais pas décidé de baisser la tête. Je cale mon carton sous mon coude, toujours à l’envers. Si vous voyez quelque chose passer devant la fenêtre, ne me dites pas de quel côté."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Gervaise, tu peux poser l’os sur la table. Je reprends mon couvercle. Ma gencive ne saigne plus et je n’ai plus faim. Je veux quand même ouvrir ma boîte demain et y trouver l’autre morceau."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Voilà ton couvercle. J’ai posé l’os sur la table. On a frappé. J’ai ouvert avec mon bol à la main. La personne était encore là. Elle n’avait apporté qu’une cuillère."
+    },
+    {
+      "voice": "Eileen Dunlop",
+      "text": "Gervaise, puedo apartar mi plato si quieres que esa persona se siente. No voy a lavarlo todavía. Anoche lavé el de mi hermana sin mirar si quedaba sopa. Cuando se levantó a freírse un huevo le dije que acabábamos de cenar."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Quand la porte s’est ouverte, j’ai vu la cuillère dans la vitre avant de la voir dans la main. J’avais toujours l’œil gauche fermé. Si vous écrivez quelque chose, vous pouvez écrire que j’ai vu la cuillère. Je reprends mon carton sans le retourner."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the astronomer who can swap the positions of any two galaxies and the first patch of sky that refuses to have an opposite. They are one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I can swap two galaxies without leaving a gap. Barbara, what you describe isn’t a gap. I want to try moving a galaxy there, but not if it means making you see an edge that wasn’t there before."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I’ll wait. I’ve always entered a galaxy’s arrival in my records before anyone there has had a chance to look up. If something passes the window tonight, I won’t enter it unless you ask me to."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I won’t tell you the side. I usually watch the place I’m moving a galaxy from and the place it’s going at the same time. I’ve turned my chair so I can only see the window."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’ve written ‘Barbara saw the spoon.’ I haven’t written ‘nothing else passed.’ I used to think my catalogue had no room for a galaxy that hadn’t been entered."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eileen Dunlop",
+      "text": "She didn’t need you to tell her whether she’d finished. She did need your hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "I’ve changed dates in my records. It hadn’t occurred to me that you could simply take one off."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gervaise Macquart",
+      "text": "I can hear why she gave you the wooden one. I don’t know what I’d have heard if I stood outside her room that last time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barbara Covett",
+      "text": "It sounds as if she was waiting for you to open your mouth, not to give her the result of the test."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Barbara Covett",
+        "lang": "de",
+        "line": "Meine Enkelin drehte die Pappe nicht um. Sie bat mich, ihr zu sagen, wann ich ihren Löffel nicht mehr sehen würde. Als ich den Mund aufmachte, steckte sie ihn mir hinein. Er war warm.",
+        "translation": "My granddaughter did not turn the cardboard over. She asked me to tell her when I would no longer see her spoon. When I opened my mouth, she put it in. It was warm."
+      },
+      {
+        "id": "P2",
+        "voice": "Eileen Dunlop",
+        "lang": "pt",
+        "line": "A minha irmã trouxe o ovo para a mesa na frigideira. Quando se inclinou para comer, o cabelo caiu-lhe sobre a boca. Estendi a mão para a frigideira. Ela pegou-me na mão e levou-a à nuca.",
+        "translation": "My sister brought the egg to the table in the frying pan. When she leaned over to eat, her hair fell over her mouth. I reached for the frying pan. She took hold of my hand and brought it to the nape of her neck."
+      },
+      {
+        "id": "P3",
+        "voice": "Gervaise Macquart",
+        "lang": "pt",
+        "line": "Minha mãe me dava uma colher de pau quando eu queria comer depois que todo mundo dormia. Durante anos, pensei que o metal me fazia mal. Depois do enterro, levei o prato até o quarto dela e comi com a colher de metal.",
+        "translation": "My mother gave me a wooden spoon when I wanted to eat after everyone was asleep. For years, I thought metal was bad for me. After the burial, I took the plate to her room and ate with the metal spoon."
+      },
+      {
+        "id": "P4",
+        "voice": "Rosetta",
+        "lang": "de",
+        "line": "Meine Tochter hat auf den Deckel geschrieben, wann sie die Dose wieder öffnen will, nicht wann sie sie zugemacht hat. Heute hat sie den Mittwoch mit dem Daumen weggerieben. Sie hat nichts Neues hingeschrieben.",
+        "translation": "My daughter wrote on the lid when she wants to open the box again, not when she closed it. Today she rubbed Wednesday off with her thumb. She didn’t write anything new there."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Barbara Covett",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gervaise Macquart",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Eileen Dunlop",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "A minha irmã trouxe o ovo para a mesa na frigideira. Quando se inclinou para comer, o cabelo caiu-lhe sobre a boca. Estendi a mão para a frigideira. Ela pegou-me na mão e levou-a à nuca.",
+  "translation": "My sister brought the egg to the table in the frying pan. When she leaned over to eat, her hair fell over her mouth. I reached for the frying pan. She took hold of my hand and brought it to the nape of her neck."
+}
