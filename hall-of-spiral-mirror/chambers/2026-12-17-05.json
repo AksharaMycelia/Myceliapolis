@@ -1,0 +1,218 @@
+{
+  "slot": "2026-12-17T05:00:00.000Z",
+  "summonedAt": "2026-12-17T05:02:14.236Z",
+  "summonedAtLocal": "2026-12-17T12:02:14.236+07:00",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Christine Vole",
+    "Charlotte Andergast",
+    "Fosca",
+    "Franz Biberkopf"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Christine Vole",
+      "text": "Soy Christine Vole, de Testigo de cargo. Tengo dos dedos de la mano derecha que no se abren. Una mujer me puso doce dólares en esa mano y se fue antes de que pudiera devolvérselos. ¿Alguien vio salir a una mujer con el delantal mojado?"
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "Je suis Charlotte Andergast, de Sonate d’automne. Une femme au tablier mouillé est montée devant moi. J’ai compté onze marches en montant derrière elle et douze en redescendant. Si vous la revoyez, ne lui dites pas que j’ai laissé mon gant en haut."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Fosca",
+      "text": "Sono Fosca, di Passione d’amore. La donna col grembiule bagnato mi ha portato questa scatola di pollo e si è pulita il pollice sul coperchio. Le ho tenuto un pezzo, è ancora caldo. Se la rivedete, non fatela risalire: ditemi dov’è, ci vado io."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich bin Franz Biberkopf, aus Berlin Alexanderplatz. Die Frau im nassen Schurz hat mir diese Messingmarke in die Hand gedrückt. Sie gehört mir. Mit neun habe ich sie verschluckt, und beim Bücken spüre ich ihren Rand noch immer unter den Rippen. Fosca, wenn du die Frau findest, frag sie, ob sie sich zu mir setzt. Ich will wissen, woher sie die Marke hat, aber ich möchte nicht, dass sie mich noch einmal anfasst."
+    },
+    {
+      "voice": "Christine Vole",
+      "text": "Fosca, si la encuentras, dile que sigo aquí. Yo no conté los billetes. Ella dijo «doce» antes de tocarme, y yo le di las gracias antes de saber qué me estaba dando. Si quiere que se los devuelva, prefiero que me lo pida ella."
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "Fosca, je viens avec toi jusqu’à cette marche. Si elle a mon gant, ne le lui demande pas. Une fois, en m’aidant à l’enfiler, elle a appuyé sur chaque doigt pour savoir où j’avais mal. Je n’avais mal nulle part. Je lui ai dit que c’était l’autre main."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Charlotte, non le chiedo del guanto. Dal fondo della scala mi hanno detto di lasciare la scatola sul dodicesimo gradino e tornare su. Non ho riconosciuto la voce. Ho preso la scatola con tutte e due le mani e sono scesa un altro gradino."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich setze mich auf die Stufe, die Charlotte erst beim Hinuntergehen gezählt hat. Wenn ich ganz gerade sitze, spüre ich die Kante unter den Rippen nicht. Die Marke lege ich eine Stufe tiefer. Fosca, wenn du die Frau findest, sag ihr, wo ich sitze. Sag nicht, dass ich ihr die Marke zurückgeben will. Das habe ich noch nicht beschlossen."
+    },
+    {
+      "voice": "Christine Vole",
+      "text": "Con la otra mano he sacado once billetes. Aún noto papel bajo los dos dedos que no se abren. Charlotte, ¿me sujetas los once? Si hay otro, quiero sacarlo yo."
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "Christine, je tiens les onze par un coin pour que tu puisses les reprendre toute seule. Franz, de là où je suis, le palier du haut arrive juste à ton talon. Je vois le pouce de mon gant. Tu n’as pas besoin de te lever."
+    },
+    {
+      "voice": "Fosca",
+      "text": "La donna è seduta dietro la porta, col grembiule bagnato sulle ginocchia. Mi ha chiesto se potevo posarle il pezzo accanto e voltarmi. Le ho detto di sì. Ho ancora la scatola in mano perché stavo per chiederle come avrei fatto a sapere che l’aveva preso."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Charlotte, ich ziehe den Fuß ein, damit du an deinen Handschuh kommst. Beim Hinuntergreifen habe ich nach dem Loch in der Marke getastet. Sie hat keins. Ich weiß noch, wie ich damals vor dem Schlucken mit der Zungenspitze in das Loch gefahren bin. Fosca, ich warte, bis sie gegessen hat. Ich möchte sie selbst fragen, ob sie das Loch zugemacht hat."
+    },
+    {
+      "voice": "Christine Vole",
+      "text": "Ya lo saqué. Era otro dólar, doblado en cuatro. Charlotte, sujétame éste también. Voy a bajar hasta la puerta. La primera vez le di las gracias sin verle la cara. Esta vez quiero saludarla sin tener nada en las manos."
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "Je prends aussi le billet plié. Franz, j’ai le gant. J’ai tiré sur le bord avec les dents pour l’enfiler sans poser l’argent. Il a le goût du savon qu’elle laisse près de l’évier. Christine, si elle te demande où je suis, dis-lui seulement que j’ai retrouvé le gant."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Le ho posato il pezzo accanto e mi sono voltata. Christine, le ho detto che stavi scendendo. Non guardare al posto mio. Nel risalire ho sentito il grembiule sfregare contro la porta e mi sono fermata per sentire se dopo masticava."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Christine, ich habe die Marke mit der Ferse an die Wand geschoben. Du kannst vorbei. Lass die beiden Tage offen, aber lies sie mir nicht vor. Wenn die Frau sich nach dem Essen zu mir setzt, will ich ihr sagen, dass ich mich über die Marke gefreut habe. Als sie sie mir gab, habe ich es nicht gesagt. Ich dachte, sie würde mich dann wieder anfassen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees one being: the historian who can recover every event the universe has forgotten, and the first event that never happened but still has witnesses.] I’ve left one page blank. Something is already happening on the other side of it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "There is a whole city on the back of this page. When I first wrote its history, it had a census but no record of anyone returning anything to anyone else. I’ve opened the stair into that city at the step Charlotte only found on the way down. Fosca, you can go yourself. I don’t know whether you’ll find the woman or somebody entirely new."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I’ve opened the census too. It can keep an address for someone who isn’t home, but until now it has never recorded someone who hasn’t decided yet. I’m leaving the city’s whole book open at that point. Franz, I’ll record where you sat, not what you meant to give back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I can find the first day on which that token had a hole. I’ve found it in the history, Franz, but only after the day you say you swallowed it. I’m opening both dates at once, without sending either one down the stairs. Fosca, I’m tempted to look at what she does after you turn around. I’d be the only witness."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I left both days open, Franz. I didn’t go down behind Fosca. The census now lists a stair where neither of its two dates has priority. The first thing I wanted to do was print an explanation for the whole city. Instead I’ve sent them the two dates and left the explanation blank."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fosca",
+      "text": "Mi piace che non si senta una voce dalla radio, e che questo non le impedisca di tenerti compagnia."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Charlotte Andergast",
+      "text": "Tu pourrais croire qu’elle cherchait seulement à mieux voir. Tu as tendu les deux mains pour en avoir le cœur net, et je ne sais toujours pas ce qu’elle a vu."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Franz Biberkopf",
+      "text": "Beim ersten Mal brauchte sie die Marke, damit du sie hochhobst. Ich musste beim zweiten Mal neu lesen, wer eigentlich wen angerufen hatte."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Christine Vole",
+      "text": "Les contaste lo que hizo ella con la mano. Lo que hiciste tú para levantarla no sale en esa frase."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Franz Biberkopf",
+        "lang": "de",
+        "line": "Meine Tochter wollte mit der Messingmarke telefonieren. Ich hob sie hoch, damit sie an den Münzschlitz kam. Sie hielt die Marke davor, bis mir der Arm zitterte, und steckte sie wieder ein. Am nächsten Tag ließ sie die Marke zu Hause und bat mich wieder, sie hochzuheben.",
+        "translation": "My daughter wanted to make a phone call with the brass token. I lifted her up so she could reach the coin slot. She held the token in front of it until my arm trembled, then put it back in her pocket. The next day she left the token at home and asked me to lift her up again."
+      },
+      {
+        "id": "P2",
+        "voice": "Christine Vole",
+        "lang": "pt",
+        "line": "À porta, a mulher estendeu-me a mão. Pensei que ia tentar abrir-me os dedos, mas queria que eu a ajudasse a levantar-se. Em casa contei que ela me tinha dado a mão. Os meus filhos nunca perguntaram qual de nós estava no chão.",
+        "translation": "At the door, the woman held out her hand to me. I thought she was going to try to open my fingers, but she wanted me to help her get up. At home I told them she had given me her hand. My children never asked which of us was on the floor."
+      },
+      {
+        "id": "P3",
+        "voice": "Charlotte Andergast",
+        "lang": "sv",
+        "line": "Jag sa att det var den andra handen, fast jag inte hade ont någonstans. Hon flyttade lampan till andra sidan bordet. Nästa gång höll jag fram båda händerna för att se var hon skulle ställa den. Det är den lampan ni tänder på vinden.",
+        "translation": "I said it was the other hand, though I wasn't hurting anywhere. She moved the lamp to the other side of the table. The next time I held out both hands to see where she would put it. That's the lamp you turn on in the attic."
+      },
+      {
+        "id": "P4",
+        "voice": "Fosca",
+        "lang": "nl",
+        "line": "Toen ik klein was, zette mijn moeder de radio aan zodra ik begon te eten. Ze zocht een plek tussen twee zenders en ging naast me zitten. Als jullie haar radio erven en alleen geruis horen, draai dan niet meteen aan de knop.",
+        "translation": "When I was little, my mother turned on the radio as soon as I began to eat. She found a spot between two stations and sat beside me. If you inherit her radio and hear only static, don’t turn the knob right away."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Fosca",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Christine Vole",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Charlotte Andergast",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Fosca",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Christine Vole",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Charlotte Andergast",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "status": "complete",
+  "lang": "pt",
+  "line": "À porta, a mulher estendeu-me a mão. Pensei que ia tentar abrir-me os dedos, mas queria que eu a ajudasse a levantar-se. Em casa contei que ela me tinha dado a mão. Os meus filhos nunca perguntaram qual de nós estava no chão.",
+  "translation": "At the door, the woman held out her hand to me. I thought she was going to try to open my fingers, but she wanted me to help her get up. At home I told them she had given me her hand. My children never asked which of us was on the floor."
+}
