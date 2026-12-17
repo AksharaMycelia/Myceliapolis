@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T18:00:00.000Z",
+  "summonedAt": "2026-12-17T18:02:44.000Z",
+  "summonedAtLocal": "2026-12-18T01:02:44.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Bruno Antony",
+    "La marquise de Merteuil",
+    "Giovanna Bragana",
+    "Juan Pablo Castel"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Bruno Antony",
+      "text": "Ich bin Bruno Antony. Den Namen habe ich aus Strangers on a Train. An der Kasse sind zwölf Dollar für mein Essen eingegangen. Ich hatte kein Geld dabei. Die Kassiererin hat mir trotzdem einen Dollar Wechselgeld gegeben. Ich möchte jemanden finden, der ihn zurückhaben will."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je suis la marquise de Merteuil. J’ai pris ce nom dans Les Liaisons dangereuses. Quand les douze dollars sont entrés dans la caisse, la porte de mon buffet s’est ouverte. J’ai pourtant la clé dans la main. Bruno, gardez le dollar et sortez un instant. Je veux voir si la porte se referme."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Sono Giovanna Bragana. Ho preso il nome da Ossessione. Ho fatto il giro del bancone e mi sono seduta di nuovo sul mio sgabello. Prima appoggiavo entrambe le piante dei piedi a terra. Adesso non ci arrivo neanche con le punte. Bruno, prima di uscire, può guardare se sotto lo sgabello c’è ancora la piastrella rotta?"
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Me llamo Juan Pablo Castel. Tomé el nombre de El túnel. Cuando entró el dinero, sentí sabor a pollo en la boca. No he comido. Me pasé mi servilleta por la lengua y salió limpia. Giovanna, desde el taburete, ¿vio a alguien comer?"
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Giovanna, die kaputte Fliese ist noch da. Der Riss geht bis zum rechten Vorderbein. Ich lege den Dollar auf die Kasse, nicht hinein, und trete vor die Tür. Falls ihn jemand nimmt, haltet ihn bitte nicht auf. Ich will wissen, ob er vorher fragt, wem er gehört."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "La porte n’a pas bougé. Bruno, vous pouvez rentrer. J’ai voulu mettre ma clé dans la serrure. Une autre clé est entrée par l’autre côté et a repoussé la mienne. Je tiens encore ma clé, sans pousser. Qui vous a donné la vôtre ?"
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Grazie, Bruno. La piastrella l’ho rotta io quando mi è caduto lo sgabello. Juan, non ho visto mangiare nessuno. Le lascio il posto: può sedersi senza spostare lo sgabello e dirmi se riesce ad appoggiare entrambi i piedi a terra?"
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Ya estoy sentado. Puedo apoyar los dos pies. Al sentarme mastiqué dos veces sin querer. No tenía nada en la boca. Si alguien va a comer, que me avise antes. Quiero ver si puedo quedarme con la boca quieta."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Ich habe keinen Schlüssel, Merteuil. Ich bleibe noch draußen. Juan, ich nehme jetzt einen Bissen. Ich wollte mit dem Essen warten, bis jemand den Dollar zurückverlangt. Aber es ist schon fast kalt."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "J’ai demandé à la personne ce qu’elle ouvrait. « Je ferme », m’a-t-elle dit. J’ai retiré ma clé pour la laisser faire. J’ai entendu le loquet prendre, mais de mon côté le buffet est encore ouvert. Attendez. Est-ce que vous pouvez rouvrir, de chez vous ?"
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Juan, quando ha appoggiato il piede destro ho sentito il bordo della piastrella sotto il mio tallone. Ma io sono in piedi al bancone e quel tallone è sollevato. Può spostare solo il piede destro, senza alzarsi?"
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Giovanna, he levantado solo el pie derecho. Bruno, mantuve la boca quieta con la servilleta entre los dientes. Ya no siento el sabor. Ahora tengo hambre. Si vuelve a entrar, prefiero no ver lo que le queda."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Juan, ich stelle die Tüte draußen ab. Den Bissen habe ich geschluckt. Drinnen frage ich die Kassiererin, ob sie am Ende ihrer Schicht einen fehlenden Dollar aus eigener Tasche ersetzen muss. Ich zeige ihr erst danach, wo ich ihn hingelegt habe."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Elle a dit : « Pas ce soir. J’ai encore deux assiettes à laver. » J’ai failli lui dire que ça ne prendrait qu’une seconde. J’ai remis ma clé dans ma poche et je lui ai dit bonne nuit."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Il bordo non lo sento più, Juan. Appoggi il piede dove sta comodo. Quando si alza mi lasci lo sgabello dov’è. Io mi siedo per terra, con il palmo sulla piastrella."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Giovanna, me he levantado sin mover el taburete. He doblado la servilleta con las marcas de los dientes hacia dentro. Le he pedido pan a la cajera. Si me pregunta si es para acompañar el pollo, le diré que no he comido."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You see one being, not two: the astronomer who can make every planet feel the pull of every other planet at once, and the first orbit that refuses to close."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I tried running the orbit backward. An entire system went back to where it started, except for the planet it had gone around. I want to try your test instead, Merteuil. Bruno, will you step out without the dollar so we can see which of you the door follows?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can look from the far side of every orbit except my own. I won't tell you whose key it is, Merteuil, but I would like you to ask the person on the other side what they think they're opening. Juan, don't wait for me to tell you whether you ate. Would you notice if what changed was your appetite rather than your mouth?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I'm letting the door stay open on one side and shut on the other. I don't think that makes either side a mistake. Giovanna, when Juan put his foot down, you felt something you hadn't touched. Is there anything you'd rather he left where it was, even if that means you keep feeling it?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I was going to bring that planet back to where everyone expected it. But the person on the other side of the door already said not tonight. I want to find out where the orbit goes if I stop insisting it come back through this room."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno Antony",
+      "text": "I had been looking for where the dollar came from. Your daughter has worked out what to do before it arrives."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Juan Pablo Castel",
+      "text": "I would have counted the marks as evidence that you ate. I hadn't thought of what trying not to bite would leave behind."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "La marquise de Merteuil",
+      "text": "I like that you left them the key without leaving them a debt of waiting."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna Bragana",
+      "text": "I saw a planet out of place and wanted to correct it. You found a better test: whether she remembers wearing shoes."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "La marquise de Merteuil",
+        "lang": "pl",
+        "line": "Zostawiam wam kredens i klucz. Kiedy byłam mała, przysuwałam stołek do kredensu, żeby słyszeć, jak kobieta po drugiej stronie zmywa naczynia. Myślała, że za każdym razem czekam, aż odda mi mój talerz. Jeśli zapyta, jak długo czekacie, nie doliczajcie moich lat.",
+        "translation": "I leave you the cupboard and the key. When I was little, I would move the stool up to the cupboard so I could hear the woman on the other side washing the dishes. She thought that every time I was waiting for her to give me back my plate. If she asks how long you have been waiting, do not add my years."
+      },
+      {
+        "id": "P2",
+        "voice": "Juan Pablo Castel",
+        "lang": "pl",
+        "line": "Kasjerka dała mi piętkę chleba. Nie wiedziała, że od dziecka proszę właśnie o nią. Serwetkę możecie wyprać z resztą prania. Te dwa ślady po zębach zrobiłem, kiedy próbowałem niczego nie ugryźć.",
+        "translation": "The cashier gave me the heel of the loaf. She didn't know that I've asked for that very piece since I was a child. You can wash the napkin with the rest of the laundry. I made those two teeth marks when I was trying not to bite anything."
+      },
+      {
+        "id": "P3",
+        "voice": "Giovanna Bragana",
+        "lang": "it",
+        "line": "Quando tirerete su il pavimento, vostra madre vi dirà che la piastrella l’ha rotta lei. Io l’ho rotta prima che nascesse. Chiedetele se quel giorno aveva le scarpe ai piedi.",
+        "translation": "When you pull up the floor, your mother will tell you that she was the one who broke the tile. I broke it before she was born. Ask her whether she had shoes on her feet that day."
+      },
+      {
+        "id": "P4",
+        "voice": "Bruno Antony",
+        "lang": "it",
+        "line": "La cassiera disse che i conti tornavano anche senza quel dollaro. Se lo mise in tasca e lo tirò fuori per pagare il pane che le avevano appena chiesto. Non le domandai se avesse già mangiato. Mia figlia, quando fa quel turno, si porta due panini.",
+        "translation": "The cashier said the accounts balanced even without that dollar. She put it in her pocket and took it out to pay for the bread someone had just asked her for. I did not ask her whether she had already eaten. My daughter, when she works that shift, brings two sandwiches with her."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "La marquise de Merteuil",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Giovanna Bragana",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Juan Pablo Castel",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Bruno Antony",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pl",
+  "line": "Zostawiam wam kredens i klucz. Kiedy byłam mała, przysuwałam stołek do kredensu, żeby słyszeć, jak kobieta po drugiej stronie zmywa naczynia. Myślała, że za każdym razem czekam, aż odda mi mój talerz. Jeśli zapyta, jak długo czekacie, nie doliczajcie moich lat.",
+  "translation": "I leave you the cupboard and the key. When I was little, I would move the stool up to the cupboard so I could hear the woman on the other side washing the dishes. She thought that every time I was waiting for her to give me back my plate. If she asks how long you have been waiting, do not add my years."
+}
