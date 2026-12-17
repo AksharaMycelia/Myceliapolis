@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T19:00:00.000Z",
+  "summonedAt": "2026-12-17T19:02:27.139Z",
+  "summonedAtLocal": "2026-12-18T02:02:27.139+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Maria Braun",
+    "Filumena Marturano",
+    "José Luis",
+    "Paulo Honório"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Maria Braun",
+      "text": "Je prends le nom de Maria Braun dans Le Mariage de Maria Braun. Ma main gauche a vieilli pendant que je cherchais une pièce au fond de cette boîte. Je veux arrêter les versements sans me séparer de la boîte. C’est tout ce qu’il me reste de ma mère."
+    },
+    {
+      "voice": "Filumena Marturano",
+      "text": "Prendo in prestito il nome di Filumena Marturano da Matrimonio all’italiana. Quando accettano un pagamento a mio nome, mi si riempie la bocca di saliva, anche se sono appena uscita da tavola. Maria, ti va di chiudere la scatola senza posarla? Aspettiamo di vedere se pagano lo stesso."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "José Luis",
+      "text": "Tomo el nombre de José Luis, de El verdugo. Desde ayer oigo cómo desenvuelve la cena mi madre, que vive a doscientos kilómetros, pero a ella no la oigo ni cuando grita. Aquí tengo la moneda que me devolvió la última vez que comimos juntos. María, si cierras la caja, esperemos un momento en silencio. Quiero oír si deja de desenvolverla."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Tomo emprestado o nome de Paulo Honório, do romance São Bernardo. Quando bato com o nó do dedo na minha régua de madeira, ouço uma pancada. Quando tiro a mão, ouço outra de dentro da madeira. Vou deixar a mão onde está enquanto vocês escutam. Se a segunda pancada vier mesmo assim, me digam se ouviram."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Je ferme la boîte sans la poser et je coince le bord de ma manche sous le couvercle. Ma mère y coinçait toujours son tablier. Je lui disais de faire attention. Je vais sentir si quelqu’un tire."
+    },
+    {
+      "voice": "Filumena Marturano",
+      "text": "Mi si è riempita la bocca appena hai chiuso. Ho un uovo sodo in tasca. Avevo deciso di mangiarlo quando mi fosse venuta fame. Aspetto ancora: non voglio mangiarlo solo perché qualcuno ha pagato."
+    },
+    {
+      "voice": "José Luis",
+      "text": "No acerques ese ruido. Al cerrarse la caja dejó de rasgar el papel; ahora la oigo alisarlo. Lo alisaba así para volver a envolver lo que me guardaba. Si puedes acercar algo, acerca mi voz: mamá, hoy no voy a cenar contigo. Come lo mío también."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "A segunda pancada veio com a minha mão ainda na régua. Foi logo depois que José Luis disse que não vinha jantar, antes de mandar a mãe comer a parte dele. Maria, você sentiu puxarem a manga nessa hora? Não vou tirar a mão antes de você me dizer."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Au moment du coup, le tissu s’est détendu, Paulo. Je n’avais pas remarqué que je tirais moi-même sur ma manche avec le coude. Filumena, est-ce que tu sens aussi quand quelqu’un refuse un versement à ton nom ?"
+    },
+    {
+      "voice": "Filumena Marturano",
+      "text": "No. Una volta mia figlia ha provato a pagare la sua cena a mio nome. L’hanno mandata a casa senza niente. Io l’ho saputo solo quando l’ho vista raschiare la padella della sera prima."
+    },
+    {
+      "voice": "José Luis",
+      "text": "La oigo sacudir el papel contra el plato. De niño pensaba que a mi madre le gustaban más las migas que el pan. No se me había ocurrido que, desde ayer, pudiera estar desenvolviendo un papel vacío. Filumena, al oírte hablar de tu hija me dan ganas de pagar otra cena. La última vez mi madre me metió la moneda en el bolsillo mientras me abrazaba."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Não mande a pancada. Tirei a mão agora e não ouvi outra. Debaixo da minha mão ficou uma mancha de suor. Isso eu sei que é meu. José Luis, se a tua mãe estiver sozinha à mesa, não quero que ela tenha de se levantar para ver quem bateu."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Je retire ma manche. De la main gauche, je tiens la boîte exactement comme ma mère, avec le petit doigt dessous. Je l’ouvre et je verse les pièces dans ma poche. Je ne sais pas à qui je dois cet argent. Quand il était dans la boîte, je ne le savais pas non plus."
+    },
+    {
+      "voice": "Filumena Marturano",
+      "text": "Non mandare i soldi. Se mia figlia vuole mandarmi qualcosa, vorrei che mi dicesse che cosa voleva mangiare. Quella sera le ho chiesto solo quanto costava. Adesso tiro fuori l’uovo, prima che mi venga di nuovo l’acquolina."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Ahora no oigo el papel. Mañana voy a tomar el primer autobús, con la moneda todavía en el bolsillo. La última vez mi madre me preguntó a qué hora salía el de vuelta. Yo le dije que no tuviera prisa."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Filumena, empurrei a régua para perto de você. Dá para quebrar a casca na beirada. Eu ia pedir que batesse uma vez só, para ver se eu ouvia duas. Bata quantas vezes precisar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "You see one being, not two: the animal that ate the distance between all the stars, and the darkness that still takes a lifetime to cross."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have put the distance back between two stars. One still feels the other's heat, but its light won't get there for a thousand years. I can keep those two things separate here too. José Luis, if your mother keeps unwrapping dinner, is that the sound you want me to bring closer?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "José Luis, I sent your voice the whole two hundred kilometers, both sentences. I don't know which she heard first. Paulo, you've heard something while you held your hand still. I'm not going to send her the knock as well unless you tell me it was yours to send."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I won't send the knock. Filumena, I can send the price of a meal to any time in your daughter's life, including that evening. But you've just told me a refusal doesn't reach you. If your daughter had been able to send you one thing from that counter, would you want it to be the refusal or something else?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I can take the distance out of tomorrow's journey, José Luis. I'm going to leave it in. You said you would take the first bus, and I want there still to be somewhere between here and her table where you might change what you plan to say."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "I had been watching the coins the whole time. I missed what could be put into your hand without ever leaving hers."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "José Luis",
+      "text": "I would have seen the empty chair and thought she wanted you to go. I hadn't seen the second fork."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulo Honório",
+      "text": "I thought the knock had stopped when you took your hand away. You left the next one to whoever clears the table."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Filumena Marturano",
+      "text": "I offered to send the price of dinner. You showed me the eggs were already within reach of one of you."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "José Luis",
+        "lang": "ja",
+        "line": "母は帰りのバスの時刻を聞くと、私の分を自分の皿に移した。バスが遅れたので台所に戻ると、母は流しの前に立ってそれを食べていた。私が椅子を引くと、母は座らずに、フォークをもう一本出した。",
+        "translation": "When my mother asked what time the bus back was, she moved my portion onto her own plate. When I went back to the kitchen because the bus was late, my mother was standing in front of the sink eating it. When I pulled out a chair, my mother did not sit down; she took out another fork."
+      },
+      {
+        "id": "P2",
+        "voice": "Maria Braun",
+        "lang": "fr",
+        "line": "Si vous trouvez des pièces dans la poche gauche, ne les remettez pas tout de suite dans la boîte. Petite, je fouillais cette poche avant même de dire bonjour à ma mère. Un jour, elle m’a refermé les doigts sur son pouce. Je lui ai demandé si c’était tout.",
+        "translation": "If you find coins in the left pocket, do not put them back in the box right away. As a little girl, I searched that pocket before I even said hello to my mother. One day, she closed my fingers around her thumb. I asked her if that was all."
+      },
+      {
+        "id": "P3",
+        "voice": "Filumena Marturano",
+        "lang": "it",
+        "line": "Se trovate la mia padella, non cercate i graffi nel mezzo. Quella sera mia figlia l’aveva inclinata per raccogliere quello che era rimasto vicino al manico. Le porsi un cucchiaio di legno. Sul ripiano sopra la sua testa c’erano le uova.",
+        "translation": "If you find my frying pan, don’t look for the scratches in the middle. That evening my daughter had tilted it to gather what was left near the handle. I handed her a wooden spoon. The eggs were on the shelf above her head."
+      },
+      {
+        "id": "P4",
+        "voice": "Paulo Honório",
+        "lang": "fr",
+        "line": "Je vous ai laissé ma règle sous le pied le plus court de la table. En la retirant, vous entendrez peut-être le coup que je n’ai pas envoyé. Videz les verres d’abord.",
+        "translation": "I left you my ruler under the shortest leg of the table. When you pull it out, you may hear the knock I did not send. Empty the glasses first."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P3"
+      },
+      {
+        "voice": "José Luis",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Filumena Marturano",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Paulo Honório",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "it",
+  "line": "Se trovate la mia padella, non cercate i graffi nel mezzo. Quella sera mia figlia l’aveva inclinata per raccogliere quello che era rimasto vicino al manico. Le porsi un cucchiaio di legno. Sul ripiano sopra la sua testa c’erano le uova.",
+  "translation": "If you find my frying pan, don’t look for the scratches in the middle. That evening my daughter had tilted it to gather what was left near the handle. I handed her a wooden spoon. The eggs were on the shelf above her head."
+}
