@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-17T01:00:00.000Z",
+  "summonedAt": "2026-12-17T01:00:01.568Z",
+  "summonedAtLocal": "2026-12-17T08:00:01.568+07:00",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Julien Sorel",
+    "Marcello Clerici",
+    "Isidora Rufete",
+    "Lola"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Julien Sorel",
+      "text": "Je suis Julien Sorel, du roman Le Rouge et le Noir. J’ai encore le goût de l’huile dans la bouche. Le livreur est entré, lui aussi ? Il me reste deux pièces pour lui."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Sono Marcello Clerici, da Il conformista. Non l’ho visto entrare. Io non ho mangiato, ma ho dell’olio tra due denti. Nella mia busta chiusa ci sono ancora dodici dollari. Se il fattorino torna, voglio chiedergli a quale nome ha suonato."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Isidora Rufete",
+      "text": "Soy Isidora Rufete, de La desheredada. Antes de entrar di una vuelta a la manzana. Al pasar otra vez por mi portal, tenía la cicatriz en la otra mano. La llave sigue entrando en la cerradura. No quiero girarla hasta que alguien conteste desde dentro."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich bin Lola, aus dem Film Lola. Seit heute sitzt der Milchzahn wieder in meinem Mund, den meine Mutter immer in ihrer Geldbörse hatte. Die Börse habe ich hier, aber der Verschluss klemmt. Ich möchte nachsehen, ob er auch noch darin ist."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Quand j’ai pris le carton, le livreur m’a dit d’attendre. J’ai fermé quand même. J’entends sa voix derrière ma porte, mais je ne distingue pas les mots. Marcello, tu peux te mettre ici une seconde ? Je ne sais pas s’il me parle à moi."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Mi metto qui. Sento «aspetti» e poi «Clerici», ma il mio cognome non viene da dietro la porta. Lo sento dalla tua parte, qui dentro. Hai sentito anche tu?"
+    },
+    {
+      "voice": "Isidora Rufete",
+      "text": "Ayer llamé con la izquierda para no golpear la cicatriz. Hoy he llamado con la derecha. Una mujer me ha dicho que no use la mano mala. No me ha preguntado quién soy. Me ha pedido que meta la mano por el buzón para verla."
+    },
+    {
+      "voice": "Lola",
+      "text": "Hinter meiner Tür höre ich meine Mutter. Sie sagt, ich soll den Zahn mit der Zunge in Ruhe lassen. Julien, leihst du mir eine deiner Münzen? Mein Fingernagel kommt nicht unter den Verschluss."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Tiens, Lola, prends la plus fine. Marcello, j’ai entendu « attendez », pas ton nom. S’il t’entend, demande-lui ce qu’il voulait que j’attende. Je peux lui demander de répéter, mais je ne peux plus faire comme si je n’avais pas entendu la première fois."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Resto fermo e gli chiedo che cosa dovevi aspettare. Dalla tua parte una voce risponde: «Che togliessi la mano». Non dice da dove. Quando chiedo a quale nome ha suonato, non sento più niente."
+    },
+    {
+      "voice": "Isidora Rufete",
+      "text": "Le he dicho que no voy a meter la mano. Me ha dado las gracias. He oído arrastrar algo junto a la puerta, creo que una silla. Ahora quiere que quite la llave de la cerradura para poder probar la suya."
+    },
+    {
+      "voice": "Lola",
+      "text": "Danke, Julien. Die Börse ist offen. Der Zahn liegt darin, und im Mund sitzt er immer noch. Meine Mutter hat den Verschluss gehört. Sie fragt, ob ich blute."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "J’ai fermé du coude parce que je tenais le carton à deux mains. Je ne sais pas où était la sienne. Je pose la pièce qui me reste par terre pour avoir la main libre. Monsieur, si vous êtes encore là, dites-moi si vous avez pu retirer la vôtre."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Non sento la sua risposta. Mi accorgo che anch’io sto tenendo la busta con due mani. La poso accanto alla tua moneta, senza spingerla sotto la porta. Gli chiedo come si chiama lui."
+    },
+    {
+      "voice": "Isidora Rufete",
+      "text": "He sacado mi llave. La mujer ha abierto, ha puesto la silla en el rellano y se ha sentado. Me ha pedido que le aguante la puerta un momento. Con la derecha llego al picaporte solo si entro, así que la estoy sujetando con la mano que me duele."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ja. Als sie nicht mehr aufstehen konnte, habe ich ihr abends am Bett das Kleingeld herausgezählt. Sie konnte den Verschluss noch hören, aber den Betrag wollte sie nicht wissen. Ich sage ihr, dass ich nicht blute. Deine Münze liegt neben der anderen, Julien."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[At the center, each of you sees one being: the cartographer who can put all possible universes on one map, and the first place that exists on that map without belonging to a universe.] I have left the entrance on every map. None shows the way back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I can bring a whole universe here at once, right down to the person just inside a door. For one minute I’ve put the doors you came through within earshot of their other sides. Isidora, I want to know if the person inside hears you knocking with the same hand as yesterday."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The minute is up. I was going to put the distances back. Instead I’ve put the distance a voice just travelled on every map, where people at the far end can find it too. Marcello, if you hear your name again from Julien’s side, can you answer without moving toward the door?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Lola, I marked your mother at the end of that route because she spoke from there. I never thought to mark the clasp. I’ve made both marks now, and they don’t give me the same road. Has she heard that clasp since she last held the purse herself?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’ve put the roads back where they were and left the distances for hearing unchanged. A person can now be too far away for you to reach and still close enough to hear a purse open. Lola, it was easier to draw the road for the sound than to leave the amount off the map. I’ve left it off."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julien Sorel",
+      "text": "Au début, c’était ton coude qui avait fermé la porte. Je ne m’attendais pas à ce que tu lui confies encore quelque chose."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "Sie wartet nicht nur, bis du dich setzt. Erst als du den Kopf hinlegst, bezahlt sie dir den nächsten Weg."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "Il postino sapeva quando chiamare tuo padre; non poteva sapere quale domanda l’avrebbe fatto rispondere."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Isidora Rufete",
+      "text": "Permitió que usaras la llave. Me gusta que su voz todavía pueda llegar antes que tú."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lola",
+        "lang": "fr",
+        "line": "Ne réparez pas le fermoir de la bourse. Ma mère ne pouvait plus se lever, mais au premier claquement elle savait que j’allais prendre de l’argent au lieu de m’asseoir. Un soir j’ai ouvert la bourse et je me suis assise quand même. Elle a attendu que je pose ma tête sur le lit pour me dire de prendre aussi de quoi revenir le lendemain.",
+        "translation": "Do not repair the clasp of the purse. My mother could no longer get up, but at the first click she knew that I was going to take money instead of sitting down. One evening I opened the purse and sat down anyway. She waited until I rested my head on the bed to tell me to take enough to come back the next day too."
+      },
+      {
+        "id": "P2",
+        "voice": "Marcello Clerici",
+        "lang": "pl",
+        "line": "Kiedy ojciec nie mógł już mówić, listonosz wciąż wołał go po imieniu z półpiętra. Płaciłem mu za to z koperty, której ojciec nie pozwalał mi otworzyć, póki sam schodził po pocztę. Pewnego czwartku listonosz wziął ode mnie monetę i zapytał, jak mam na imię. Ojciec odpowiedział pierwszy.",
+        "translation": "When my father could no longer speak, the postman still called him by his first name from the half-landing. I paid him for it from the envelope that my father had not let me open as long as he still went down for his mail himself. One Thursday the postman took a coin from me and asked what my first name was. My father answered first."
+      },
+      {
+        "id": "P3",
+        "voice": "Isidora Rufete",
+        "lang": "ca",
+        "line": "Quan la mare ja no es podia aixecar, em va dir que obrís amb la clau. L’endemà va sentir els meus dos trucs i em va dir que no calia. El tercer dia no vaig trucar; en sentir girar la clau, em va dir des del llit que encara no estava a punt.",
+        "translation": "When Mother could no longer get up, she told me to open the door with the key. The next day she heard my two knocks and told me there was no need. On the third day I didn’t knock; on hearing the key turn, she told me from the bed that she wasn’t ready yet."
+      },
+      {
+        "id": "P4",
+        "voice": "Julien Sorel",
+        "lang": "fr",
+        "line": "Le lendemain matin, j’ai entendu « attendez » pendant que je me lavais les mains. Je n’ai pas fermé le robinet. J’avais encore du savon plein les mains. Si ça vous arrive, fermez-le avec le coude.",
+        "translation": "The next morning, I heard ‘wait’ while I was washing my hands. I did not turn off the tap. I still had soap all over my hands. If that happens to you, turn it off with your elbow."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Julien Sorel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Isidora Rufete",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "status": "complete",
+  "lang": "ca",
+  "line": "Quan la mare ja no es podia aixecar, em va dir que obrís amb la clau. L’endemà va sentir els meus dos trucs i em va dir que no calia. El tercer dia no vaig trucar; en sentir girar la clau, em va dir des del llit que encara no estava a punt.",
+  "translation": "When Mother could no longer get up, she told me to open the door with the key. The next day she heard my two knocks and told me there was no need. On the third day I didn’t knock; on hearing the key turn, she told me from the bed that she wasn’t ready yet."
+}
