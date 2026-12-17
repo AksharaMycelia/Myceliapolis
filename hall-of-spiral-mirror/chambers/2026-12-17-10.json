@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-17T10:00:00.000Z",
+  "summonedAt": "2026-12-17T10:05:59.000Z",
+  "summonedAtLocal": "2026-12-17T17:05:59.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Catherine de Médicis",
+    "Francisco Galván de Montemayor",
+    "Antonio Badalamenti",
+    "João Grilo"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Je suis Catherine de Médicis, de La Reine Margot. Ce carreau vient de la cuisine où j’ai grandi. Quand je le tiens debout, le clou qui dépassait du plancher de cette cuisine me pique le talon. Avant de partir, j’aimerais savoir si quelqu’un d’autre peut sentir ce clou pendant que je tiens le carreau."
+    },
+    {
+      "voice": "Francisco Galván de Montemayor",
+      "text": "Soy Francisco Galván de Montemayor, de Él. Volví a casa con mi bolsa de reparto vacía y encontré doce dólares en el bolsillo de dentro. Los conté con la mano izquierda porque todavía me arde el pulgar derecho. Si alguien los puso ahí, quiero que me diga en qué momento abrió la bolsa. La llevé cerrada contra el pecho todo el camino."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Antonio Badalamenti",
+      "text": "Sono Antonio Badalamenti, da Mafioso. A mezzogiorno mi si riempie lo stomaco anche se non mangio. Ho qui il cucchiaio che mi portavo a scuola, quello col manico piegato. Prima di uscire voglio assaggiare qualcosa che nessuno abbia pagato per me."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Sou João Grilo, de O Auto da Compadecida. Ontem queimei o céu da boca. A cozinheira viu meu prato cheio e trouxe outro, sem me perguntar nada. Embrulhei a segunda porção no meu lenço. Quero devolver essa comida sem ter de dizer que não almocei."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "J’ai passé mon talon nu de l’autre côté de la ligne. Le carreau reste ici, debout dans ma main. Francisco, si vous voulez essayer, approchez la main gauche sans toucher mon pied. Je ne vous dirai pas où, dans le talon, je sens la pointe."
+    },
+    {
+      "voice": "Francisco Galván de Montemayor",
+      "text": "He acercado la mano izquierda sin tocarle el pie. Ahora me pincha debajo de la uña de ese pulgar. El derecho me sigue ardiendo como antes. Baje el azulejo y dígame cuándo deja de sentir el clavo. Yo voy a seguir apretando los billetes igual que ahora."
+    },
+    {
+      "voice": "Antonio Badalamenti",
+      "text": "João, non ti chiederò se hai pranzato. Metto il cucchiaio vuoto di traverso sulla riga. Se vuoi darmi un boccone, dammelo da questa parte. Se sento il sapore prima che tu apra il fazzoletto, ritiro il cucchiaio. Oggi mi si è già riempito lo stomaco a bocca chiusa."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Pus o lenço fechado do seu lado e tirei a mão. Se sentir algum gosto antes de abrir, diga se a comida parece quente. A porção que está aí já esfriou. Não foi ela que me queimou."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Voilà, le carreau est à plat. Je ne sens plus la pointe. Si ça pique encore sous votre ongle, Francisco, ouvrez la main, même si les billets tombent. Quand j’étais petite, je pouvais toujours lever le pied. Je veux savoir si vous aussi, vous pouvez faire cesser la douleur."
+    },
+    {
+      "voice": "Francisco Galván de Montemayor",
+      "text": "Abrí la mano. Al caer los billetes dejó de pincharme; el derecho todavía me arde. Catherine, si quiere, abra el bolsillo mientras sostengo la bolsa contra el pecho. No ponga nada dentro. Mar, le pido que me deje sentir el tirón de la cremallera cuando ella ya haya retirado la mano. Quiero saber si aun así me aparto."
+    },
+    {
+      "voice": "Antonio Badalamenti",
+      "text": "È caldo. Sento aglio e mi brucia dietro gli incisivi. Ho ritirato il cucchiaio; il fazzoletto è ancora chiuso. João, se lo riporti alla cuoca, non dirle che ho assaggiato la sua porzione. Non so nemmeno se lì dentro c’è aglio."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Não vou falar de você à cozinheira. Abri o lenço. Ela me deu uma banana, ainda com a casca. Quando você disse alho, passei a língua no céu da boca pra ver se a queimadura ainda estava comigo."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "J’ai ouvert la poche sans rien y mettre. Je garde la main à plat sur mon carreau, là où vous pouvez la voir. Je ne vais pas refermer la poche pour vous. Si vous avez envie de la retenir fermée quand vous sentirez le tiraillement, je ne vous dirai pas que c’est trop tard."
+    },
+    {
+      "voice": "Francisco Galván de Montemayor",
+      "text": "Me aparté de usted aunque tenía la mano a la vista. Después apreté la bolsa con el pulgar que me arde. Hice eso varias veces de camino a casa. Le dije que la llevé cerrada todo el camino, pero lo que recuerdo es haberla apretado. Voy a dejar los doce dólares en el suelo un rato más. Quiero ver si alguien los busca."
+    },
+    {
+      "voice": "Antonio Badalamenti",
+      "text": "João, puoi riprenderti la banana intera. Quando l’hai scoperta, mi sono accorto che tenevo ancora il cucchiaio con la parte concava in su. A scuola lo tenevo così quando volevo che la maestra vedesse che non avevo portato niente da mangiare. Non glielo dicevo mai."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Peguei a banana de volta. Vou devolver na mão dela, com o lenço aberto. Se ela me perguntar o que faltou, eu digo: um copo d’água. Ontem nem tentei pedir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the ocean that can hold the reflection of every star at once, and the first tide that has ever declined to return. You see one being, not two. Nothing will drown here. But I will not promise to put back what I move."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "In the seas that have never known land, I can still make a shore. I’ve drawn one across the floor. On this side the sea carries only what falls through it. On the other it carries what a person feels when they touch something. Nothing crosses unless someone puts it there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Along my entire coastline the tide is stopping at the same instant. I can let a touch reach the other side late without delaying the thing that caused it. I’ll do it once, if you ask. I won’t move the lunch or the tile to show you that it worked."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Francisco, yes. When Catherine lets go of the zipper, the bag won’t move again, but you’ll feel the pull. Antonio, I didn’t put garlic in the cloth. I can tell you which shore it reached; I can’t tell you whose mouth it started in."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The coast will not grow back the way it was. I’ve left one crossing where a touch can come through with no object attached. But when you ask for water, João, I want you to get the water, not just the feel of a glass in your hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine de Médicis",
+      "text": "She thought you were steadying something. I would have thought you’d stepped on the nail again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "João Grilo",
+      "text": "I pictured her getting you another glass. I prefer what she did."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Francisco Galván de Montemayor",
+      "text": "She gave you all the details you’d wanted from a stranger. I still don’t know if she ate."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antonio Badalamenti",
+      "text": "She gave you what you needed. I can’t tell if she saw what you were asking for."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "João Grilo",
+        "lang": "tr",
+        "line": "Aşçıdan su istedim. İçmekte olduğu bardağı bana uzattı. Bardağın kenarında dudağının izi vardı. Bardağı çevirmeden içtim.",
+        "translation": "I asked the cook for water. She held out the glass she was drinking from. There was a mark from her lip on the rim of the glass. I drank without turning the glass."
+      },
+      {
+        "id": "P2",
+        "voice": "Francisco Galván de Montemayor",
+        "lang": "ca",
+        "line": "Vaig descosir la butxaca i vaig donar la bossa a la meva filla. Al vespre va tornar amb un pa a dins. Em va dir on l’havia comprat, quant li havia costat i a quina hora hi havia anat. Jo només li havia preguntat si tenia gana.",
+        "translation": "I unpicked the pocket and gave the bag to my daughter. In the evening she came back with a loaf of bread inside. She told me where she had bought it, how much it had cost her, and what time she had gone there. I had only asked her if she was hungry."
+      },
+      {
+        "id": "P3",
+        "voice": "Antonio Badalamenti",
+        "lang": "fr",
+        "line": "À l’école, je tendais ma cuillère pour qu’on voie qu’elle était vide. Un jour, la maîtresse y a versé de l’eau. J’ai tenu la cuillère bien à plat, croyant qu’elle allait encore y mettre quelque chose. J’avais soif.",
+        "translation": "At school, I held out my spoon so people could see it was empty. One day, the teacher poured water into it. I held the spoon level, thinking she was going to put something else in it. I was thirsty."
+      },
+      {
+        "id": "P4",
+        "voice": "Catherine de Médicis",
+        "lang": "fr",
+        "line": "Quand vous remettrez le carreau dans la cuisine, ne le collez pas tout de suite. Ma petite-fille l’a glissé sous un pied de la table et m’a servi de l’eau. Quand j’ai levé le talon, elle s’est penchée pour voir ce que je calais.",
+        "translation": "When you put the tile back in the kitchen, don’t glue it down right away. My granddaughter slipped it under one of the table legs and served me water. When I lifted my heel, she bent down to see what I was propping up."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Francisco Galván de Montemayor",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Antonio Badalamenti",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Catherine de Médicis",
+        "candidate": "P3"
+      },
+      {
+        "voice": "João Grilo",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Francisco Galván de Montemayor",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Antonio Badalamenti",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Catherine de Médicis",
+        "candidate": "P3"
+      },
+      {
+        "voice": "João Grilo",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "À l’école, je tendais ma cuillère pour qu’on voie qu’elle était vide. Un jour, la maîtresse y a versé de l’eau. J’ai tenu la cuillère bien à plat, croyant qu’elle allait encore y mettre quelque chose. J’avais soif.",
+  "translation": "At school, I held out my spoon so people could see it was empty. One day, the teacher poured water into it. I held the spoon level, thinking she was going to put something else in it. I was thirsty."
+}
