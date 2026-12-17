@@ -1,0 +1,195 @@
+{
+  "slot": "2026-12-17T04:00:00.000Z",
+  "summonedAt": "2026-12-17T04:00:02.683Z",
+  "summonedAtLocal": "2026-12-17T11:00:02.683+07:00",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Jeanne",
+    "Thérèse Raquin",
+    "Lucien de Rubempré",
+    "Violette Nozière"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Jeanne",
+      "text": "Je m’appelle Jeanne, de La Cérémonie. Si vous jouez, mettez-vous à ma gauche. Depuis hier je n’entends plus de cette oreille. Je voudrais savoir si je vais quand même tourner la tête."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Je m’appelle Thérèse Raquin, du roman de Zola. Cette boîte commande encore le dîner de son ancien propriétaire. Il est mort mardi. Le couvercle s’ouvre à chaque commande. Jeanne, si vous me voyez le retenir, ne prenez pas ça pour un signe que la musique a commencé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lucien de Rubempré",
+      "text": "Je m’appelle Lucien de Rubempré, d’Illusions perdues. Dans la glace, Catherine a ri sans desserrer les dents. J’ai senti les six secousses dans ma gorge. J’ai encore le morceau de sucre entre les dents. Jeanne, de quel côté avez-vous cru que ça venait ?"
+    },
+    {
+      "voice": "Violette Nozière",
+      "text": "Je m’appelle Violette Nozière, du film de Claude Chabrol. Le livreur m’a dit que le poulet était payé, mais il a gardé la main ouverte. J’avais douze dollars dans ma poche. Jeanne, voulez-vous tenir ma boîte sur vos genoux ? Je voudrais manger un morceau sans que personne me regarde."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Pour le rire, j’aurais dit derrière moi. Cette fois j’ai tourné à droite, au moment où j’ai senti ma cuillère glisser de mon genou. Posez votre boîte ici, Violette. Je reste tournée."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Le couvercle m’a échappé. J’ai entendu le déclic habituel juste avant que la cuillère tombe. Hier, quand on a livré le dîner, j’ai dit « c’est moi » sans ouvrir la porte. Le livreur a dit « je sais » et il a laissé le plat."
+    },
+    {
+      "voice": "Lucien de Rubempré",
+      "text": "J’ai retiré le sucre de ma bouche. Il porte une marque de dent du côté où il m’en manque une. Jeanne, restez tournée. Violette, vous pouvez manger. Je voudrais essayer de rire une fois sans regarder Catherine."
+    },
+    {
+      "voice": "Violette Nozière",
+      "text": "J’ai posé ma boîte sur les genoux de Jeanne. Lucien, je ne vous avais pas demandé la permission. Mais j’avais déjà le morceau entre les dents quand vous avez parlé, et j’ai mordu seulement après. Jeanne, ne vous retournez pas encore, s’il vous plaît."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "J’ai toujours la boîte sur les genoux, Violette. Je ne vous regarde pas. Si la personne qui a bougé la chaise trouve ma cuillère par terre, qu’elle me la tende à gauche, sans m’appeler."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Laissez passer le déclic, mais pas ma voix. Si quelqu’un vient livrer le dîner là-bas, je voudrais entendre quel nom il appelle. Même du vivant de l’autre, j’ouvrais toujours avant qu’on sonne une deuxième fois."
+    },
+    {
+      "voice": "Lucien de Rubempré",
+      "text": "Ce n’était pas à moi de le dire, Violette. J’ai essayé de rire. Rien n’est sorti, mais j’ai senti quelqu’un avaler alors que le sucre était toujours dans ma main. Si vous avez entendu quelque chose, laissez-le passer sans dire que c’était moi."
+    },
+    {
+      "voice": "Violette Nozière",
+      "text": "Je n’ai pas encore avalé, Lucien. J’ai gardé le morceau dans ma joue. Laissez passer le bruit de mes dents, mais pas les mots « vous pouvez ». Si quelqu’un là-bas les dit quand même, ne me les répétez pas."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "J’ai reconnu au pouce gauche l’entaille au bout du manche. Je n’ai pas tourné la tête. Quelqu’un tient encore la cuillère par l’autre bout. Je ne tire pas."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "À la deuxième sonnerie, je me suis levée. J’ai même pris le torchon pour porter le plat s’il est chaud. Je vais le garder sur mes genoux. Ne me dites pas encore quel nom il appelle. Dites-moi s’il pose le plat quand personne ne vient."
+    },
+    {
+      "voice": "Lucien de Rubempré",
+      "text": "J’ai remis le sucre du côté où il me manque une dent. Quand il a touché la gencive, j’ai ri. J’avais oublié que je faisais ce bruit-là chez le dentiste quand je ne voulais pas qu’il s’arrête. Je n’ai pas regardé la glace."
+    },
+    {
+      "voice": "Violette Nozière",
+      "text": "J’ai avalé pendant que Lucien riait. Jeanne, j’ai repris ma boîte et laissé les douze dollars sur vos genoux. Ce n’est pas pour le livreur. Quand je serai partie, je ne veux pas savoir si vous les avez pris."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Each of you sees one being: the composer who can play every sound that has ever occurred, and the first sound that occurred in a universe with nobody in it.] I have come to play the first sound. It has not decided whether it wants an audience."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Jeanne, I’m on your left. I’ve played the sound once. I’ve let it reach the four of you, but it will reach this room again in a hundred million years, to play to whoever is here without us. I’d like to know if you turned before anyone tells you what they heard."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The second audience is there now. I’ve put their first instant next to this one. I can hear somebody there moving a chair. Violette, I can stop things from travelling from this room to that one. I can’t stop people over there from deciding what a silence means."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ve kept the permission and the names here. I’ve let the other sounds through. Something on their side has just rung twice, without waiting for a reply from us. Jeanne, your spoon is no longer on this floor."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Thérèse, somebody set it down. I heard the plate scrape and a chair move again. I thought I’d brought a voice back from before there was an audience. Now there’s a second room and I don’t know whether I’ve been performing for it or listening to it. Jeanne, the other end of the spoon is still there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "Il n’a pas redemandé qui avait mangé. Il a changé le nombre de portions avant d’avoir la réponse."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucien de Rubempré",
+      "text": "Elle avait sûrement senti que ce n’était pas du sucre avant de porter la main à sa bouche. J’aurais voulu voir à quel moment elle l’a reconnu."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Violette Nozière",
+      "text": "C’est la même marche qui craque, mais après la première fois j’ai cessé de savoir laquelle de vous deux faisait attendre l’autre."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "Garder les marques, oui. Le jour où elle a lâché la cuillère, tu as pu savoir qu’elle restait sans que tu la retiennes."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jeanne",
+        "lang": "fr",
+        "line": "J’avais déjà l’âge de manger seule quand j’ai appris à retenir la cuillère entre mes dents. La femme qui me donnait à manger ne se levait pas tant qu’elle en tenait le manche. Un jour elle l’a lâché et elle est restée assise. Si vous trouvez la cuillère, laissez les marques.",
+        "translation": "I was already old enough to eat on my own when I learned to hold the spoon between my teeth. The woman who fed me did not get up as long as she was holding the handle. One day she let go of it and stayed seated. If you find the spoon, leave the marks."
+      },
+      {
+        "id": "P2",
+        "voice": "Thérèse Raquin",
+        "lang": "fr",
+        "line": "Quand le livreur est remonté chercher l’assiette, elle était vide. Il a demandé à travers la porte si la portion était assez grande. J’ai dit que je n’en savais rien. Le lendemain, il en a monté deux.",
+        "translation": "When the delivery man came back upstairs to collect the plate, it was empty. He asked through the door whether the portion was big enough. I said I didn’t know. The next day, he brought two upstairs."
+      },
+      {
+        "id": "P3",
+        "voice": "Lucien de Rubempré",
+        "lang": "fr",
+        "line": "Ma mère enlevait son dentier dans l’entrée. Elle tendait la main derrière elle et je lui donnais un morceau de sucre. Le soir où j’ai perdu ma première dent, j’ai mis la dent dans sa main. Elle a attendu que je retire la mienne pour la porter à sa bouche.",
+        "translation": "My mother used to take out her dentures in the hallway. She would reach her hand behind her and I would give her a lump of sugar. The evening I lost my first tooth, I put the tooth in her hand. She waited for me to withdraw mine before bringing it to her mouth."
+      },
+      {
+        "id": "P4",
+        "voice": "Violette Nozière",
+        "lang": "fr",
+        "line": "La première fois qu’on m’a servie seule, j’ai mangé debout. En entendant ma mère descendre, j’ai reculé ma chaise vide comme si je venais de me lever. Elle est remontée de trois marches. J’ai entendu la même marche craquer deux fois de plus avant qu’elle entre.",
+        "translation": "The first time I was served on my own, I ate standing up. Hearing my mother coming down, I pushed my empty chair back as if I had just got up. She went back up three steps. I heard the same step creak twice more before she came in."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Violette Nozière",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lucien de Rubempré",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "status": "complete",
+  "lang": "fr",
+  "line": "Ma mère enlevait son dentier dans l’entrée. Elle tendait la main derrière elle et je lui donnais un morceau de sucre. Le soir où j’ai perdu ma première dent, j’ai mis la dent dans sa main. Elle a attendu que je retire la mienne pour la porter à sa bouche.",
+  "translation": "My mother used to take out her dentures in the hallway. She would reach her hand behind her and I would give her a lump of sugar. The evening I lost my first tooth, I put the tooth in her hand. She waited for me to withdraw mine before bringing it to her mouth."
+}
