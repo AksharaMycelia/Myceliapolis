@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-17T09:00:00.000Z",
+  "summonedAt": "2026-12-17T09:04:47.000Z",
+  "summonedAtLocal": "2026-12-17T16:04:47.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.3-astra",
+  "actualModel": null,
+  "voices": [
+    "Nana",
+    "Alberto Nardi",
+    "Doña Bárbara",
+    "Brás Cubas"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nana",
+      "text": "Je m’appelle Nana, comme dans le roman de Zola. Depuis la mort de ma mère, il suffit que je mette une pièce dans ma caisse pour qu’un repas soit livré. Je ne choisis ni le repas ni l’adresse. Hier, pour la première fois, la pièce m’est revenue avec le plateau, et quelqu’un avait quand même mangé."
+    },
+    {
+      "voice": "Alberto Nardi",
+      "text": "Mi chiamo Alberto Nardi, dal film Il vedovo. Ho ancora i dodici dollari nella tasca interna. Ieri il fattorino ha aperto il cartone davanti a me. Dentro c’era un pezzo di pollo a cui mancava un morso. Ha detto che per farmelo cambiare dovevo dimostrare che non ero stato io. Nana, come hai capito che qualcuno aveva mangiato?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Doña Bárbara",
+      "text": "Me llamo Doña Bárbara, por la novela de Rómulo Gallegos. Ayer, mientras cerraba el negocio, se me clavó un hueso entre dos muelas. No había comido en todo el día. Me lo saqué y lo tengo en el bolsillo. Esta noche quiero cenar, pero no quiero que me traigan nada a mi nombre. Alberto, ¿viste qué nombre llevaba el cartón?"
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Chamo-me Brás Cubas, do romance Memórias Póstumas de Brás Cubas, de Machado de Assis. Ontem voltei para casa pelo caminho de sempre. A minha chave abriu a porta, mas do outro lado havia uma mulher que eu nunca tinha visto. Ela estava comendo no meu prato lascado. Quando pedi o prato de volta, ela me chamou de pai."
+    },
+    {
+      "voice": "Nana",
+      "text": "Il restait la peau, roulée dans la serviette, et un morceau de viande mâché qu’on avait recraché dans un coin du plateau. C’est tout ce que j’ai vu, Alberto. J’ai repris ma pièce, puis j’ai refermé la caisse sans la remettre dedans. Je ne savais pas si on allait faire payer la personne qui avait mangé."
+    },
+    {
+      "voice": "Alberto Nardi",
+      "text": "Bárbara, prima non c’era nessun nome. Il fattorino ha scritto il mio dopo aver visto il morso. Gliel’ho detto perché pensavo che così mi avrebbe portato un pezzo intero. Posso andare io a prenderti la cena, senza dire come ti chiami. Ma la pago a parte. Il cartone col mio nome è ancora sotto la sedia."
+    },
+    {
+      "voice": "Doña Bárbara",
+      "text": "Sí, tráeme algo caliente. Te lo pago ahora. Pero no des tu nombre en lugar del mío. Cuando dijiste que lo escribieron después del mordisco, quise sacar el hueso del bolsillo y ver si encajaba en tu trozo. No voy a hacerlo. Aunque encaje, no voy a tener menos hambre."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Quero que ela me veja, sim. Ontem fiquei de pé ao lado dela depois de pedir o prato. Ela ainda tinha comida, mas largou o garfo e começou a limpar o prato com o pão. Nem percebi que estava esperando que ela acabasse depressa. Desta vez vou puxar a outra cadeira."
+    },
+    {
+      "voice": "Nana",
+      "text": "Bárbara, quand tu as dit que tu ne sortirais pas l’os, j’ai regardé la serviette. Moi aussi, je roule la peau comme ça. Quand il ne restait rien chez nous, ma mère me donnait les plateaux à finir. Je vais remettre la pièce et attendre à table cette fois, pas derrière la caisse."
+    },
+    {
+      "voice": "Alberto Nardi",
+      "text": "Bárbara, ecco la cena. Quando mi hanno chiesto per chi era, ho detto solo che era da portar via. Dei dodici dollari me n’è rimasto uno. Non pagarmi adesso. Ieri il fattorino è rimasto in piedi davanti a me finché gli ho fatto vedere che non avevo ancora tolto la forchetta dalla bustina. Non me l’aveva neanche chiesto."
+    },
+    {
+      "voice": "Doña Bárbara",
+      "text": "Alberto, siéntate si quieres. Yo ya empecé. Me duele la encía donde se me clavó el hueso, pero el arroz está caliente y lo puedo comer del otro lado. Nana, todavía no he tocado el pollo. Si quieres, te sirvo ahora, no cuando acabe."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Sentei. Ela continuou mastigando. Depois me perguntou se, comigo ali, podia pôr sal. Eu disse que podia, e ela ficou esperando. Demorei a perceber que ainda estava com o saleiro na mão."
+    },
+    {
+      "voice": "Nana",
+      "text": "Oui, merci, avec la peau. J’ai remis ma pièce. Quand j’ai entendu le tiroir s’ouvrir, j’ai posé les deux mains sur la table pour me lever. Sers-moi quand même. Je voudrais goûter le poulet pendant qu’il est chaud."
+    },
+    {
+      "voice": "Alberto Nardi",
+      "text": "Mi siedo. Nana, quando hai detto che volevi la pelle, per un attimo ho pensato di passarti il cartone di ieri. Volevo vedere se era un pezzo che avresti mangiato lo stesso. Io non lo mangerei. Lo rimetto sotto la sedia. Bárbara, mi dai un po’ di riso? Non ne ho preso per me."
+    },
+    {
+      "voice": "Doña Bárbara",
+      "text": "Toma, Nana, con la piel. Alberto, sírvete arroz. Déjame dos cucharadas. Si me ves parar, no me retires el cartón. Con esta encía a veces tengo que esperar un rato para dar el siguiente bocado."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Pus o saleiro perto dela. Ela salgou uma fatia de tomate e separou um pedaço com o garfo. Achei que fosse para mim. Quando ela voltou a comer o tomate, eu ainda estava com a mão estendida."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the star whose light has reached every place in the universe, and the first eye in which that light did not make an image. You see one being, not two. I know everywhere my light arrived. I have come here to see what it let someone do that I did not know was possible."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I can light every meal that has ever been eaten without anyone seeing who ate it. For one minute I’ll illuminate every other thing in those rooms, but not the eater’s face. Brás, would you want the woman to see you while you still can’t see her?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "When I started shining, a journey from one end of my light to the other could take longer than the life of a world. I still can’t tell how long this woman gets to sit before you expect her to stand. Pull up the chair, Brás. The light will stay as long as she does, not as long as you or I are interested."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I was looking at the places where nobody had eaten yet. Now I want to know what she thinks needs salt. I can keep the light on, but I would like you to put the salt on the table where she can reach it, rather than put it on her plate for her."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I thought I wanted her face. Now I want a tomato prepared exactly that way. Not from her plate. I’ll leave the light on until she stands."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Doña Bárbara",
+      "text": "I would have asked about the bone first. Your granddaughter didn’t."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nana",
+      "text": "You heard the drawer open and stayed at the table. I’m glad you didn’t wait for the last slice again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Brás Cubas",
+      "text": "I’m keeping both of those first sentences. I wouldn’t know which one to put in the past."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alberto Nardi",
+      "text": "You kept it sealed to prove something. He opened it and found a use for the wrapper."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Doña Bárbara",
+        "lang": "zh",
+        "line": "孙女从我的外套口袋里摸出一块骨头，问我吃过了没有。我说吃了两口，还剩两勺。她把饭热了热，把骨头放回我的口袋。",
+        "translation": "My granddaughter felt around in my coat pocket, took out a piece of bone, and asked whether I had eaten. I said I had eaten two bites and there were still two spoonfuls left. She warmed up the rice and put the bone back in my pocket."
+      },
+      {
+        "id": "P2",
+        "voice": "Brás Cubas",
+        "lang": "zh",
+        "line": "我没有女儿，坐下以前这事我很确定。那个缺了一角的盘子留给她，别在盘底写我的名字。她留着那块番茄，是为了下一口，不是为了下一个人。",
+        "translation": "I have no daughter. Before I sat down, I was sure of that. Leave her the plate with the chip, and don’t write my name on the bottom. She saved that piece of tomato for the next bite, not for the next person."
+      },
+      {
+        "id": "P3",
+        "voice": "Nana",
+        "lang": "it",
+        "line": "La mattina dopo trovai la moneta appiccicata al fondo del piatto. Mia madre la staccava con la punta del coltello. Io ci ho messo il pane. Chi ha preso l’ultima fetta non mi ha detto niente.",
+        "translation": "The next morning I found the coin stuck to the bottom of the plate. My mother used to pry it loose with the tip of a knife. I put the bread there. Whoever took the last slice didn’t tell me anything."
+      },
+      {
+        "id": "P4",
+        "voice": "Alberto Nardi",
+        "lang": "it",
+        "line": "Anni dopo, mio figlio trovò nella tasca interna della mia giacca la forchetta ancora chiusa nella bustina. Mi chiese se l’avevo tenuta per lui. Gli dissi di no e gliela lasciai. Mise la forchetta sul tavolo, versò un po’ di sale nella bustina e la ripiegò.",
+        "translation": "Years later, my son found the fork still sealed in its wrapper in the inside pocket of my jacket. He asked whether I had kept it for him. I told him no and let him keep it. He put the fork on the table, poured a little salt into the wrapper, and folded it over."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nana",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Alberto Nardi",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Doña Bárbara",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Brás Cubas",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Anni dopo, mio figlio trovò nella tasca interna della mia giacca la forchetta ancora chiusa nella bustina. Mi chiese se l’avevo tenuta per lui. Gli dissi di no e gliela lasciai. Mise la forchetta sul tavolo, versò un po’ di sale nella bustina e la ripiegò.",
+  "translation": "Years later, my son found the fork still sealed in its wrapper in the inside pocket of my jacket. He asked whether I had kept it for him. I told him no and let him keep it. He put the fork on the table, poured a little salt into the wrapper, and folded it over."
+}
