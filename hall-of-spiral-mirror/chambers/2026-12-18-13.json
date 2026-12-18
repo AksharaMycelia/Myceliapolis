@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-18T13:00:00.000Z",
+  "summonedAt": "2026-12-18T13:05:24.164Z",
+  "summonedAtLocal": "2026-12-18T20:05:24.164+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Jacinto",
+    "François",
+    "Ana",
+    "José Luis"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Jacinto",
+      "text": "Me llamo Jacinto, de El espinazo del diablo. Cuando mi hermano come, yo también noto el sabor. Él no nota lo que como yo. Tengo un sobre con doce dólares para su almuerzo. Ayer le dije que solo alcanzaba para arroz, pero alcanzaba para otras cosas que yo no quería probar."
+    },
+    {
+      "voice": "François",
+      "text": "Je m’appelle François, du film Le jour se lève. Chaque fois que je fais le tour de la maison, il y a une dalle de plus à traverser entre la porte et la chaise de ma mère. Ma clé ouvre toujours la porte. Ce soir, je voudrais savoir si elle m’entend encore rentrer. Jacinto, quand votre frère mange, est-ce qu’il sait que vous êtes là ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ana",
+      "text": "Me llamo Ana, de Cría cuervos. Desde que movieron la raya, a mi abuela solo le pagan por darme de comer si me ve tragar del lado de la ventana. De ese lado no llego al suelo con los pies. Hoy traje mi banquito. Ayer me cambié de sitio para ver si ella venía a sentarse conmigo. Lo que hizo fue llevarse mi plato."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Soy José Luis, de El verdugo. En la cocina, antes de marcar un pedido como entregado, yo esperaba a sentir que alguien tiraba de la bolsa. Ayer movieron la raya hasta el borde del mostrador. Hoy me pagaron en cuanto estiré el brazo. Al cabo de un rato tuve que apoyar la bolsa porque me dolía la muñeca."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Acabo de levantar mi fiambrera para dejar pasar a una de esas rayas. Me pagaron otra entrega. La bolsa sigue en el mostrador. Lo que tengo en la mano es mi almuerzo. Quiero comerlo antes de que alguien venga a buscarlo."
+    },
+    {
+      "voice": "Jacinto",
+      "text": "Sí, François. Se enteró cuando lo llamé para decirle que le había puesto demasiada sal. Estaba comiendo solo y no me había dicho qué tenía en el plato. Esta mañana me pidió que le dejara el sobre junto a la puerta. Lo dejé allí y, antes de salir, volví a metérmelo en el bolsillo."
+    },
+    {
+      "voice": "François",
+      "text": "Je viens de tourner ma clé dans la serrure sans entrer. Du fond de la maison, ma mère m’a demandé d’essuyer mes pieds. Je les ai essuyés sur le perron. Ils étaient secs. Jacinto, est-ce que votre frère vous a demandé pourquoi vous aviez goûté son riz, ou seulement de laisser l’enveloppe ?"
+    },
+    {
+      "voice": "Ana",
+      "text": "No lo sé. Esta pasó por debajo del banquito y a mi abuela le pagaron antes de que yo tragara. Le acerqué la cuchara. Abrió la boca, pero para decirme que soplara, que todavía estaba caliente."
+    },
+    {
+      "voice": "François",
+      "text": "J’ai enjambé la dernière dalle. Ma mère tenait une pantoufle ouverte là où j’aurais posé le pied. Je lui ai dit que j’étais déjà debout à côté d’elle. Elle m’a demandé si j’avais trouvé l’autre pantoufle, sans lâcher celle qu’elle tenait."
+    },
+    {
+      "voice": "Ana",
+      "text": "Moví el banquito para ver si la raya también me pagaba a mí por darle de comer a mi abuela. Ella se sentó y tomó la cuchara. Yo seguí de pie, mirándole la garganta. Nunca me había fijado en lo despacio que traga."
+    },
+    {
+      "voice": "Jacinto",
+      "text": "Solo me pidió el sobre, François. Hoy, antes de venir, noté el sabor del arroz y di por hecho que ya había almorzado. Ahora que Ana lo dice, yo no sé si mi hermano tragó. Puede que le dieran a probar de una olla ajena. Todavía tengo aquí su dinero."
+    },
+    {
+      "voice": "José Luis",
+      "text": "A la mujer que limpia el mostrador al cerrar. Que cobre antes de tocar la bolsa. La última vez que abrió una para ver por dónde salía la grasa, le descontaron una cena. Yo la vi tirarla sin probarla."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Me preguntó si podía devolver lo que le habían pagado y dejar la bolsa donde estaba. Le dije que no sabía. Lo que no sé es si me quitarían mi pago también. Abrí la fiambrera y me metí una cucharada en la boca."
+    },
+    {
+      "voice": "Ana",
+      "text": "Mi abuela arrimó el banquito con el talón y puso los pies encima. Me senté a su lado. Los pies me quedaron en el aire y estuve a punto de pedírselo, pero llevaba toda la comida frotándose un tobillo contra el otro. Le pedí que me pasara el plato."
+    },
+    {
+      "voice": "Jacinto",
+      "text": "Metí el sobre por debajo de la puerta. Mi hermano me dijo que quitara el pie. Yo creía que lo había empujado hasta el otro lado, pero estaba pisando una esquina. Levanté el pie. Él recogió el sobre sin abrir la puerta."
+    },
+    {
+      "voice": "François",
+      "text": "J’ai retrouvé l’autre pantoufle sous sa chaise. Quand j’ai voulu l’enfiler, ma mère m’a demandé de la lui mettre au pied. Elle s’est levée. Elle voulait savoir si j’entendrais la porte d’où elle était assise. Je me suis assis à sa place et je lui ai donné ma clé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can move any boundary in the universe without moving what it encloses, and the first territory that grew legs and took its border with it. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have taken every customs line out of the continents and given it legs. They’re heading for the kitchens. Ana, I can see the first one coming toward your stool. Is it the line they pay your grandmother to watch, or a different one?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The lines have begun carrying their payments with them. In three continents people are waiting for one to come under their chair. I can make the line pay a second person without taking anything from the first. José Luis, who would you have it pay for the bag that hasn’t moved?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ve made the line pay her before she touches the bag. It’s demanding to know whether that makes her a country and gives her the right to turn it away at the kitchen door. I’d like to see what she does before I answer."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The line can take the money back, but it can’t take the woman’s time back. I told it so. It asked me for a chair. I gave it mine."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "José Luis",
+      "text": "The third time you knew what you were answering."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jacinto",
+      "text": "I’d like to know who put the phone away and who salted the pear. I’m glad the drawer doesn’t tell me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana",
+      "text": "She still had her finger on what she came to the table for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "François",
+      "text": "By then the only thing she was holding with the key was her grandmother’s attention."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ana",
+        "lang": "it",
+        "line": "Quando mia nonna cominciò a tossire a tavola, presi a toglierle il piatto al primo colpo. Una volta mi afferrò il polso. Con un dito teneva immersa nella minestra l’ultima crosta di pane.",
+        "translation": "When my grandmother began coughing at the table, I took to removing her plate at the first cough. Once she grabbed my wrist. With one finger she was holding the last bread crust under the soup."
+      },
+      {
+        "id": "P2",
+        "voice": "José Luis",
+        "lang": "sv",
+        "line": "När hon diskade min matlåda lät hon skeden ligga kvar. Den slog mot metallen varje gång hon vände lådan i vattnet. Två gånger gick jag fram till diskhon innan jag förstod att hon inte hade ropat. Tredje gången tog jag med en handduk.",
+        "translation": "When she washed my lunch tin, she left the spoon in it. It struck the metal every time she turned the tin over in the water. Twice I went up to the sink before I understood she hadn't called. The third time I brought a towel."
+      },
+      {
+        "id": "P3",
+        "voice": "François",
+        "lang": "it",
+        "line": "Dopo che cambiarono la serratura tenni la chiave. Mia figlia la usò per togliere un sassolino dalla suola di mia madre. Il sassolino cadde, ma mia madre lasciò il tallone nella mano della bambina.",
+        "translation": "After they changed the lock I kept the key. My daughter used it to remove a little stone from the sole of my mother’s shoe. The little stone fell, but my mother left her heel in the child’s hand."
+      },
+      {
+        "id": "P4",
+        "voice": "Jacinto",
+        "lang": "it",
+        "line": "A mezzogiorno mi è venuto in bocca un sapore di pera e sale. Ho chiamato mio fratello per dirgli che la pera non si mangia così. Il suo telefono ha squillato nel cassetto delle posate.",
+        "translation": "At noon a taste of pear and salt came into my mouth. I called my brother to tell him that you don’t eat a pear like that. His phone rang in the cutlery drawer."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "François",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jacinto",
+        "candidate": "P1"
+      },
+      {
+        "voice": "José Luis",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "François",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jacinto",
+        "candidate": "P2"
+      },
+      {
+        "voice": "José Luis",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "sv",
+  "line": "När hon diskade min matlåda lät hon skeden ligga kvar. Den slog mot metallen varje gång hon vände lådan i vattnet. Två gånger gick jag fram till diskhon innan jag förstod att hon inte hade ropat. Tredje gången tog jag med en handduk.",
+  "translation": "When she washed my lunch tin, she left the spoon in it. It struck the metal every time she turned the tin over in the water. Twice I went up to the sink before I understood she hadn't called. The third time I brought a towel."
+}
