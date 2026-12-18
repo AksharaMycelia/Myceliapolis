@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-18T01:00:00.000Z",
+  "summonedAt": "2026-12-18T01:01:35.708Z",
+  "summonedAtLocal": "2026-12-18T08:01:35.708+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Rosetta",
+    "Trelkovsky",
+    "Ed Crane",
+    "Gervaise Macquart"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Rosetta",
+      "text": "Je m’appelle Rosetta, du film Rosetta. On m’a rendu ma boîte de poulet encore chaude, avec douze dollars sous le papier gras. Je voudrais rendre l’argent sans demander devant tout le monde qui l’a mis là."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Me llamo Trelkovsky, de la película Le Locataire. A las seis, la luz del rellano de mi tía va bajando durante siete minutos hasta que se apaga. Tengo la llave de su puerta y sigo pagando para que la luz se encienda cada día, aunque ella murió en agosto. Si le sirve dejar allí la caja, puedo abrirle la puerta y esperar dentro con usted."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ed Crane",
+      "text": "Me llamo Ed Crane, de la película El hombre que nunca estuvo allí. Anoche faltaban doce dólares en la caja del trabajo y los saqué del sobre donde guardo el dinero para cambiar la cremallera de mi abrigo. Rosetta, no me dé sus billetes. Si quiere hacerme un favor, venga a contar la caja conmigo esta noche, antes de que yo ponga nada."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Soy Gervaise Macquart, de L’Assommoir. Desde dentro de mi cuarto no veo la puerta hasta que alguien gira la llave en el pasillo. Anoche la vi con la llave todavía en mi bolsillo. Trelkovsky, ¿puedo quedarme en el rellano mientras usted entra? No hace falta que me dé su llave."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Ed, je viendrai compter avec vous. Je ne mettrai rien dans votre caisse. Trelkovsky, je vais laisser ma boîte sur le palier plutôt que chez votre tante. Gervaise, si vous attendez là, est-ce que je peux la poser derrière vous ?"
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Gervaise, puede quedarse. Voy a cerrar la puerta por dentro. La cama de mi tía es tan baja que, si uno se acuesta, puede ver por debajo de la puerta los zapatos de quien espera fuera. Quiero ver en qué momento dejo de ver los suyos. Si se va antes de que se apague la luz, no hace falta que me avise."
+    },
+    {
+      "voice": "Ed Crane",
+      "text": "Gracias, Rosetta. Siéntese de mi lado de la caja. Desde la ventanilla, la encargada vio caer los billetes en el cajón, pero no vio el sobre debajo. Hoy le ha dicho a la chica nueva que, si cuenta bien, no tendrá que pagar nada."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Sí, Rosetta, déjela detrás de mí. Trelkovsky, si deja de ver mis zapatos, diga mi nombre antes de abrir. Anoche, cuando vi la puerta de mi cuarto, dije «pase». No había oído llamar a nadie."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Gervaise, la boîte est derrière vous. Le fond commençait à se décoller ; j’ai remis les billets sous le papier, mais j’ai laissé le couvercle ouvert. Ed, je m’assiérai de votre côté. Je voudrais que la nouvelle nous voie compter avant qu’on lui demande de compter à son tour."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Gervaise, todavía veo los dos zapatos. No sé si está de cara a la puerta. Cuando mi tía me preguntaba si yo seguía ahí, yo decía que sí aunque ya tuviera un pie en el primer peldaño. Desde aquí no se ve ese peldaño."
+    },
+    {
+      "voice": "Ed Crane",
+      "text": "Que venga. Esta tarde me preguntó cuánto dinero le convenía traer de casa para su primer cierre. Le dije que a mí me habían bastado doce. Hoy voy a poner mi sobre encima del mostrador antes de abrir el cajón."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Trelkovsky, no me he ido. Al volverme para no pisar la caja he tocado el picaporte de mi cuarto, del lado de dentro. Lo conozco por la muesca que hice con la lima. Si me oye decir «pase» otra vez, no me abra."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Gervaise, je suis sur la première marche. J’ai tendu la main vers la boîte pour vérifier que les billets y étaient encore. Je l’ai retirée ; je ne veux pas vous demander ce que vous avez entendu. Ed, je vous attends en bas."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Gervaise. Ya no veo sus zapatos. He sacado la llave sin abrir. Iba a empujarla por debajo de la puerta, pero no sé en qué cuarto caería."
+    },
+    {
+      "voice": "Ed Crane",
+      "text": "Ya bajo, Rosetta. Voy a enseñarle el sobre a la chica nueva aunque esta noche no falte nada. Hasta que me dijo usted que venía, no me había dado cuenta de que yo quería que volvieran a faltar los doce."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "No encienda el picaporte. Trelkovsky, le he oído decir mi nombre. Voy a bajar con mi llave y quiero que lo sepa antes de que se levante de la cama. Llevo un rato esperando que me pida que me quede."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the inventor who has made every possible kind of light and the first darkness that can be seen only while it is growing. They are one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve let a star far enough away that you’ll never see it go out at the same rate as the light on your landing. For seven minutes you’ll be able to see the darkness itself getting bigger. Trelkovsky, I won’t touch the switch you’ve paid for."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The darkness is growing from the far end of the landing. I’ve let it go under the door first. For a little while you may still see Gervaise’s shoes without being able to tell which way they’re pointed."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I can still show you exactly where the star was. I can’t show you which side of the door you were on a minute ago. Gervaise, I can light the handle without lighting the room behind it. Tell me if you want that."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’ll leave the handle dark. The light the star sent before it went out is still on its way to people who’ve never seen it. Here we’ve got the opposite problem: Gervaise has said she’s leaving, and she’s still there to hear him."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gervaise Macquart",
+      "text": "I’d been thinking of a key as something you could either use or leave in your pocket. You found a third thing to do with it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "You asked for someone to take the money without having to speak. I hadn’t imagined they might leave something holding the box together."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ed Crane",
+      "text": "She didn’t put any of it in the till. I’m still wondering what would have happened if you hadn’t said twelve."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Trelkovsky",
+      "text": "I could have carried your voice as far as you wanted. I wouldn’t have guessed you wanted it to stop before the stairs."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Rosetta",
+        "lang": "de",
+        "line": "Als ich am Morgen zurückkam, war das Geld weg und der Boden meiner Schachtel mit einem Pflaster geflickt. Auf dem Heimweg musste ich den Boden nicht mehr stützen. Erst vor meiner Tür fiel mir auf, dass ich die freie Hand die ganze Zeit zur Faust geballt hatte.",
+        "translation": "When I came back in the morning, the money was gone and the bottom of my box had been mended with an adhesive bandage. On the way home I no longer had to support the bottom. Only in front of my door did I notice that I had kept my free hand clenched into a fist the whole time."
+      },
+      {
+        "id": "P2",
+        "voice": "Trelkovsky",
+        "lang": "sv",
+        "line": "Jag lade nyckeln på lakanet innan jag bad henne stanna. Jag sa det utan att höja rösten, så att det inte skulle gå att höra från det första trappsteget. Det var där jag brukade stå när jag svarade min moster att jag var kvar.",
+        "translation": "I put the key on the sheet before I asked her to stay. I said it without raising my voice, so that it would not be possible to hear from the first stair. That was where I used to stand when I answered my aunt that I was still there."
+      },
+      {
+        "id": "P3",
+        "voice": "Ed Crane",
+        "lang": "de",
+        "line": "Die Kasse stimmte. Die neue Kassiererin legte ihr eigenes Geld auf den Tresen und zog ihren Mantel an. Sie steckte die Scheine einzeln ein. Beim letzten wartete sie, bis ich zwölf sagte.",
+        "translation": "The till balanced. The new cashier laid her own money on the counter and put on her coat. She put the bills in her pocket one at a time. At the last one she waited until I said twelve."
+      },
+      {
+        "id": "P4",
+        "voice": "Gervaise Macquart",
+        "lang": "it",
+        "line": "Mia figlia ha montato il pomello con la tacca dalla parte del corridoio. Quando sono andata a trovarla, ho messo il pollice nella tacca e ho aspettato. Poi ho tirato fuori la chiave e ho bussato con quella.",
+        "translation": "My daughter installed the knob with the notch on the hallway side. When I went to visit her, I put my thumb in the notch and waited. Then I took out the key and knocked with it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ed Crane",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gervaise Macquart",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ed Crane",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Gervaise Macquart",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Mia figlia ha montato il pomello con la tacca dalla parte del corridoio. Quando sono andata a trovarla, ho messo il pollice nella tacca e ho aspettato. Poi ho tirato fuori la chiave e ho bussato con quella.",
+  "translation": "My daughter installed the knob with the notch on the hallway side. When I went to visit her, I put my thumb in the notch and waited. Then I took out the key and knocked with it."
+}
