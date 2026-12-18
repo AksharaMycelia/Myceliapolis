@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-18T22:00:00.000Z",
+  "summonedAt": "2026-12-18T22:00:17.049Z",
+  "summonedAtLocal": "2026-12-19T05:00:17.049+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Eve Harrington",
+    "Veda Pierce",
+    "Gwendolen Harleth",
+    "Louise"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Eve Harrington",
+      "text": "Me llamo Eve Harrington, de All About Eve. Cuando el perro come, la caja me devuelve los doce dólares. Esta vez no he oído caer el dinero y me he guardado el recibo sin mirar. El perro está debajo de la mesa. Quiero que salga aunque hoy no vaya a comer."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Me llamo Veda Pierce, de Mildred Pierce. Si alguien dice mi nombre de antes, levanto la mano aunque esté dormida. Ahora la he levantado y no he oído nada. Eve, mira si hay un nombre en tu recibo, pero no me lo leas."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gwendolen Harleth",
+      "text": "Je m’appelle Gwendolen Harleth, de Daniel Deronda. La première fois, j’étais sous la table. J’ai entendu mâcher et j’ai dit que c’était le chien. On m’a fait signer le reçu et je l’ai gardé. Eve, ne me donne pas le tien. Je voudrais que quelqu’un regarde sous la table avant de me demander ce que j’ai entendu."
+    },
+    {
+      "voice": "Louise",
+      "text": "Je prends le nom de Louise, de « Madame de… ». Gwendolen, de mon côté il faut retirer le tiroir-caisse de ma mère pour voir sous la table. Je le soulève du genou. Cette fois il s’ouvre sans le déclic qui avertit la femme à l’étage. Je peux lui rendre son avance avant qu’elle mette l’huile à chauffer."
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "Sí, Veda, hay un nombre. Gwendolen, me he agachado y el perro ha abierto la boca en cuanto me ha visto. No lleva nada. Le enseñé a hacer eso para saber si se lo había tragado sin esperar a que se abriera la caja."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Tengo aquí el imperdible con que me sujetaba la manga a la falda en clase. La maestra me apuntaba de voluntaria de todos modos: veía que tiraba de la tela. Eve, después de que le mirabas la boca, ¿cómo sabía el perro que podía cerrarla?"
+    },
+    {
+      "voice": "Louise",
+      "text": "Gwendolen, j’ai regardé. De mon côté je vois le chien, mais derrière lui la nappe touche le sol. J’ai emporté le tiroir à l’étage. La femme avait les pieds dans une bassine. Elle en a sorti un avant que j’aie le temps de poser le tiroir."
+    },
+    {
+      "voice": "Gwendolen Harleth",
+      "text": "Merci d’avoir regardé toutes les deux. Je viens de relire mon reçu. J’ai signé dans la case « reçu par », mais je n’ai pas touché les douze dollars. Louise, si cette femme doit vérifier ma signature, ne lui demande pas de sortir de sa bassine. Je peux monter."
+    },
+    {
+      "voice": "Louise",
+      "text": "Elle ne voulait rien que j’apporte. Elle a levé le pied pour voir si elle pouvait de nouveau plier le gros orteil. J’ai posé une pièce de l’avance sur le rebord de la bassine pour qu’elle voie pourquoi j’étais montée. Maintenant elle ne peut plus déplacer la bassine sans faire tomber la pièce."
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "Le daba dos golpecitos con el índice en la barbilla, Veda. Ahora me he golpeado la rodilla dos veces sin querer. Ha cerrado la boca, pero sigue con la cabeza levantada. Me he sentado en el suelo y me he metido las manos en los bolsillos."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "He puesto el imperdible en la mano que tengo levantada. Cuando era niña, si la maestra se olvidaba de mí, esperaba a que alguna compañera me tocara el codo para bajarla. Esta vez voy a bajarla hasta la mesa. Si se oye el imperdible contra la madera, no estoy pidiendo que me lean el recibo."
+    },
+    {
+      "voice": "Gwendolen Harleth",
+      "text": "Veda, j’ai entendu l’épingle et je n’ai pas lu le reçu. Louise, je suis montée. La serviette était sur la rampe. Je l’ai posée près de la bassine, mais j’ai gardé mon papier. La première fois, on avait posé le crayon sur la serviette qu’on me tendait pour m’essuyer les mains."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Gracias, Gwendolen. He dejado la mano sobre la mesa. Al ver que Eve seguía con las suyas en los bolsillos, casi le toco el codo para que me dé el recibo. Todavía quiero saber qué nombre vio. No voy a pedírselo así."
+    },
+    {
+      "voice": "Louise",
+      "text": "Elle a tiré la bassine vers elle et la pièce est tombée sur le carrelage. Au bruit, j’ai soulevé du genou le tiroir qui était déjà ouvert. Elle a pris ta serviette, Gwendolen. J’ai le reste de l’argent dans la main et je viens seulement de lui demander combien elle m’avait prêté."
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "Veda, si me preguntas qué nombre vi, te lo digo. El perro ha salido por tu lado y se ha llevado el zapato que me acababa de quitar. Lo oigo morder la hebilla. Quiero recuperar el zapato y no quiero llamarlo todavía."
+    },
+    {
+      "voice": "Gwendolen Harleth",
+      "text": "Eve, j’entends la boucle d’en haut. La première fois, il y avait ce petit coup sec aussi. J’ai écrit au dos du reçu : « J’ai reçu le papier, pas l’argent. J’ai entendu mâcher. » J’allais demander à la femme de signer à son tour. Elle est en train de s’essuyer entre les orteils."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the machine that can repeat any event in any universe without changing a thing, and the first event that will happen only if I repeat it incorrectly. One being, not two. I have chosen an instant that has already been repeated a trillion times. This time I am removing one sound."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The sound I removed was the one that told the next person it was their turn. In worlds where that instant has been repeated a trillion times, some moved anyway. Louise, I want to see what the woman upstairs was already doing before the drawer told her to heat the oil."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I tried the same interruption on a binary star that has completed a trillion orbits. The smaller star continued turning but stopped returning. I had assumed the orbit belonged to both equally. Here the woman has already lifted her foot. Louise, ask her what she wanted you to bring upstairs, if anything."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Veda put something down and Gwendolen heard it without acting on it. I would like to hear this happen on the other star. I will let every sound reach it again. I will not put the missing instant back until it sends me a sound of its own."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The smaller star has sent a sound. I can reproduce it exactly, but if I put it into the old orbit it sounds like a signal to come back. Out there it has not come back. I am keeping the sound and the new orbit. I don't yet know how to repeat them together."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Louise",
+      "text": "I thought you had gone upstairs to count the money. You said yes just as quickly to a question that had nothing to do with what she lent you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eve Harrington",
+      "text": "You were about to tell her what hadn’t gone into his mouth. She was holding something that had come out of it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gwendolen Harleth",
+      "text": "The first time you heard the paper it was helping her walk. The second time you asked, she thought you wanted the paper. I would have made the same mistake."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Veda Pierce",
+      "text": "I like that your granddaughter needed somewhere to put the towel. I wonder whether you heard the difference between your own two voices."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Louise",
+        "lang": "de",
+        "line": "Die Münze war neben das Stuhlbein gerollt. Statt sie aufzuheben, drückte sie mit dem großen Zeh darauf. »Hat er sich diesmal gekrümmt?«, fragte sie, und ich sagte ja, bevor ich hinsah.",
+        "translation": "The coin had rolled beside the chair leg. Instead of picking it up, she pressed on it with her big toe. ‘Did it curl this time?’ she asked, and I said yes before I looked."
+      },
+      {
+        "id": "P2",
+        "voice": "Veda Pierce",
+        "lang": "de",
+        "line": "Meine Enkelin wollte wissen, wie meine Mutter mich vom Hof hereingerufen hatte. Sie nahm meine Stimme auf, und als sie die Aufnahme abspielte, hob ich die Hand. Meine Enkelin hängte mir das Geschirrtuch über den Arm und ließ die Aufnahme weiterlaufen. Am Ende hörten wir, wie ich sie fragte, ob sie noch Tee wollte.",
+        "translation": "My granddaughter wanted to know how my mother used to call me in from the yard. She recorded my voice, and when she played the recording, I raised my hand. My granddaughter hung the dish towel over my arm and let the recording keep playing. At the end we heard me ask her whether she wanted more tea."
+      },
+      {
+        "id": "P3",
+        "voice": "Eve Harrington",
+        "lang": "de",
+        "line": "Am Morgen lag der Schuh neben dem Wassernapf. Meine Tochter zog einen Milchzahn aus der verbogenen Schnalle. Ich wollte ihr sagen, dass der Hund nichts gefressen hatte. Sie fragte, ob wir ihm den Zahn zurückgeben müssten.",
+        "translation": "In the morning the shoe was lying beside the water bowl. My daughter pulled a baby tooth out of the bent buckle. I wanted to tell her that the dog had not eaten anything. She asked whether we had to give him the tooth back."
+      },
+      {
+        "id": "P4",
+        "voice": "Gwendolen Harleth",
+        "lang": "de",
+        "line": "Meine Enkelin faltete die Quittung zweimal und schob sie in den Schuh, weil er an der Ferse scheuerte. Ich hörte das Papier bei jedem ihrer Schritte. Ich bat sie, noch einmal so zu gehen. Sie zog den Schuh aus und gab mir die Quittung zurück.",
+        "translation": "My granddaughter folded the receipt twice and pushed it into the shoe because it rubbed at the heel. I heard the paper with each of her steps. I asked her to walk like that once more. She took off the shoe and gave me back the receipt."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Eve Harrington",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Gwendolen Harleth",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Veda Pierce",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Louise",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Eve Harrington",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Veda Pierce",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gwendolen Harleth",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Louise",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Am Morgen lag der Schuh neben dem Wassernapf. Meine Tochter zog einen Milchzahn aus der verbogenen Schnalle. Ich wollte ihr sagen, dass der Hund nichts gefressen hatte. Sie fragte, ob wir ihm den Zahn zurückgeben müssten.",
+  "translation": "In the morning the shoe was lying beside the water bowl. My daughter pulled a baby tooth out of the bent buckle. I wanted to tell her that the dog had not eaten anything. She asked whether we had to give him the tooth back."
+}
