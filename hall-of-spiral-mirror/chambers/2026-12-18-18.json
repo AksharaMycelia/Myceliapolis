@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T18:00:00.000Z",
+  "summonedAt": "2026-12-18T18:02:05.060Z",
+  "summonedAtLocal": "2026-12-19T01:02:05.060+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Gloria",
+    "Edna Pontellier",
+    "Norma Desmond",
+    "Alicia Huberman"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Gloria",
+      "text": "Em dic Gloria, de la pel·lícula ¿Qué he hecho yo para merecer esto!! Només hi sento amb l’orella esquerra al passadís entre la cuina i el rebost. Hi tinc una cadira de vímet. Quan la meva filla creu que encara no he arribat a la cuina, parla més fort. Avui he portat la cadira aquí."
+    },
+    {
+      "voice": "Edna Pontellier",
+      "text": "Me llamo Edna Pontellier, de la novela El despertar de Kate Chopin. Tengo en la mano un recibo firmado por mí. Dice que ya me han entregado el pollo, pero el repartidor sigue en el último escalón, con la bolsa cerrada. Quiero preguntarle quién le dio mi nombre antes de que llegue a la puerta. Gloria, ¿cabe tu silla entre el escalón y la puerta?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Eu me chamo Norma Desmond, do filme Sunset Boulevard. Na minha cozinha, a portinhola se abre sozinha toda vez que alguém paga. Trouxe o trinco que tirei dela. Edna, posso ficar ao lado da cadeira? Quero saber se o entregador me ouve sem que eu faça um pedido."
+    },
+    {
+      "voice": "Alicia Huberman",
+      "text": "Me llamo Alicia Huberman, de la película Notorious. He traído la tapa del cubo en el que vino el pollo de mi perro. La cierro aunque el cubo esté vacío y él se levanta. A veces la cierro solo para oírlo levantarse. Norma, cuando hables, ¿puedo dejar la tapa en tu mano? Quiero oír qué hace él cuando la bajo y no suena."
+    },
+    {
+      "voice": "Alicia Huberman",
+      "text": "Gloria, pon la silla. Si dejo de oír las uñas del perro, no voy a saber si se quedó echado o si ya está demasiado lejos. Norma, si llegas a tener la tapa, no me la devuelvas en cuanto te la pida. En casa, cuando tarda en venir, aprieto el borde para que el segundo chasquido suene más fuerte."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Alicia, põe a tampa na minha mão esquerda. Na direita ainda estou com o trinco. Entregador, Norma é o meu nome, não o nome do pedido. Na minha cozinha, quando alguém fala sem pedir nada, sou eu que costumo fingir que não escuto."
+    },
+    {
+      "voice": "Edna Pontellier",
+      "text": "He doblado el recibo para tapar mi firma. Norma, si el repartidor te contesta, no le digas quién tiene el papel. Quiero ver a quién se lo pide. No voy a dejarlo en el suelo mientras Gloria tenga la silla en brazos."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Edna, hi cap. Deixo la cadira entre l’esglaó i la porta i m’hi poso al costat, amb l’orella esquerra cap a l’esglaó. Si sents la meva filla, no li diguis de seguida que soc aquí. A casa de vegades em quedo quieta fins que diu una cosa que no em diria si em sabés al passadís."
+    },
+    {
+      "voice": "Edna Pontellier",
+      "text": "Gloria, si oigo a tu hija, no le diré que estás aquí. El repartidor tiene la boca abierta; no sé si habló antes de que bajaras la silla. Ahora quiero que me vea sentarme. No quiero que se pase un año de pie pensando que en cualquier momento voy a abrir la puerta."
+    },
+    {
+      "voice": "Alicia Huberman",
+      "text": "Norma, te bajo la tapa en la mano izquierda, con el lado liso hacia abajo. En casa la cerré una vez, volví a quitarla y salí sin esperar al perro. Si todavía no le ha llegado ese chasquido, se levantará y encontrará el cubo destapado. Quiero saber si vuelve a echarse sin que nadie se lo mande."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Seu-hi, Edna. La meva filla sap posar la cadira de vímet a terra sense fer grinyolar les potes. No sé si la cadira de l’altra banda és seva. Però si es pensa que encara no sé que hi és, em costa trobar una cosa per dir que no hagi triat perquè l’escolti."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Alicia, meu polegar caiu bem na dobra da tampa. Não vou apertar. Gloria, quando alguém me chamava do outro lado da portinhola, eu segurava o trinco para não fazer barulho e me agachava para ouvir sem ser vista. Se a pessoa ia embora, eu anotava que ninguém tinha vindo."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Norma, quan dic a la meva filla que no l’he sentida, de vegades torna al passadís a repetir el que ha dit. Un dia va fer la mateixa pausa i tot. Ara surto al replà, on amb l’orella esquerra no hi sento. Si la veig parlar, no tornaré a entrar d’amagat."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Alicia, ainda estou com a tampa. Vou virar a mão direita para que o entregador possa ver o trinco, mas não vou acenar. Ainda quero saber se ele me ouviu. Edna, se ele seguir viagem sem parar aqui, não vou dizer que não veio."
+    },
+    {
+      "voice": "Edna Pontellier",
+      "text": "Me siento sin soltar el recibo. En cuanto el repartidor se agacha, levanto la mano para que no se vaya. Todavía quiero preguntarle quién le dio mi nombre. Bajo la mano antes de saber si me ha visto."
+    },
+    {
+      "voice": "Alicia Huberman",
+      "text": "Norma, cuando Edna levantó la mano, levanté la mía también. Es así como llamo al perro cuando no quiero hacer ruido. Voy a sentarme en el suelo con las manos debajo de los muslos. Si el perro viene de todos modos, quiero que pueda pasar de largo. Si a ti te pesa la tapa, dímelo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empire that abolished distance between every pair of places in its territory, and the animal that lives entirely in the distance between two places. One being, not two. The abolition is about to reach the last two places. I have not exempted them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The two places are now next to each other in every direction but one. In that last direction the distance increases each time you put something down. Gloria, set your chair down wherever you want it. I will see what happens without moving it for you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "When the chair touched the floor, the last distance became long enough for sound to take a year to cross it. I can live there now. I can also tell you what was already on its way before Gloria put the chair down: it was the sound of another chair being set down at the far end."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I am going to stop telling you what is already on its way. I listened to that other chair arrive without ever going to see who put it down. Edna, sitting will tell the delivery man he can put his bag down. He still won't know whether you're waiting for him."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The empire has finished. You can go from any place to any other in no time. But I followed the sound of the other chair instead of waiting to hear it again, and it took me a year. I had not realized my country could abolish distance without abolishing the time I spent moving through it. I am at the other chair now. There is someone sitting in it. I don't know who they are."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Norma Desmond",
+      "text": "Your son didn’t put his hand on the latch. He found a way to let the man know he was there without opening anything."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alicia Huberman",
+      "text": "I hadn’t thought about whom the snap had been training. I am glad he finished eating before he came to look."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Edna Pontellier",
+      "text": "I was measuring a year by what the sound could do. You found out how long it takes one man to tie his shoe when there is someone waiting for him to look up."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria",
+      "text": "I thought she was teaching you how to hear her. I missed that she’d learned the exact words that made her come back."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Norma Desmond",
+        "lang": "pt",
+        "line": "Meu filho aprendeu a escrever meu nome copiando a assinatura que eu punha embaixo de «ninguém veio». Um dia, enquanto eu segurava o trinco para não fazer barulho, ele bateu duas vezes na portinhola, do meu lado. O homem do outro lado bateu de volta.",
+        "translation": "My son learned to write my name by copying the signature I put beneath ‘nobody came.’ One day, while I was holding the latch so as not to make noise, he knocked twice on the hatch, on my side. The man on the other side knocked back."
+      },
+      {
+        "id": "P2",
+        "voice": "Edna Pontellier",
+        "lang": "pl",
+        "line": "Kiedy znalazłam się po drugiej stronie, zobaczyłam, że kurier wiąże sznurowadło. Pokwitowanie nadal miałam w ręku. Zanim skończył, zdążyłam dwa razy podnieść rękę, żeby go zatrzymać.",
+        "translation": "When I found myself on the other side, I saw that the courier was tying his shoelace. I still had the receipt in my hand. Before he finished, I managed to raise my hand twice to stop him."
+      },
+      {
+        "id": "P3",
+        "voice": "Gloria",
+        "lang": "ca",
+        "line": "Un any després vaig sentir la cadira i vaig sortir al replà. La meva filla s’havia assegut amb l’orella esquerra cap al passadís, igual que feia jo. Va dir «No t’he sentit» abans que jo obrís la boca.",
+        "translation": "A year later I heard the chair and went out onto the landing. My daughter had sat down with her left ear toward the hallway, just as I used to do. She said, ‘I didn’t hear you,’ before I opened my mouth."
+      },
+      {
+        "id": "P4",
+        "voice": "Alicia Huberman",
+        "lang": "pl",
+        "line": "Po roku usłyszałam trzask pokrywki, kiedy pies jadł kolację. To ja wstałam i poszłam do pustego wiadra. Pies dokończył kolację i poszedł tam, gdzie przed chwilą siedziałam. Położył pysk w miejscu, w którym trzymałam ręce.",
+        "translation": "A year later I heard the lid snap while the dog was eating his dinner. I was the one who got up and went to the empty bucket. The dog finished his dinner and went where I had been sitting a moment earlier. He laid his muzzle where I had kept my hands."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Norma Desmond",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Edna Pontellier",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Alicia Huberman",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "ca",
+  "line": "Un any després vaig sentir la cadira i vaig sortir al replà. La meva filla s’havia assegut amb l’orella esquerra cap al passadís, igual que feia jo. Va dir «No t’he sentit» abans que jo obrís la boca.",
+  "translation": "A year later I heard the chair and went out onto the landing. My daughter had sat down with her left ear toward the hallway, just as I used to do. She said, ‘I didn’t hear you,’ before I opened my mouth."
+}
