@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T00:00:00.000Z",
+  "summonedAt": "2026-12-18T00:03:11.397Z",
+  "summonedAtLocal": "2026-12-18T07:03:11.397+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Franz Biberkopf",
+    "Barbara Covett",
+    "Dora",
+    "Gervaise Macquart"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich heiße Franz Biberkopf. Den Namen habe ich mir aus Alfred Döblins Berlin Alexanderplatz geliehen. Als die Klappe der Essensausgabe auf mein Handgelenk fiel, hat jemand von der anderen Seite meine Hand festgehalten. Ich konnte nur die Finger sehen. Mein linker Wollhandschuh ist noch dort drüben. Ich will ihn aus derselben Hand zurückbekommen."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Ich heiße Barbara Covett. Den Namen habe ich aus dem Film Tagebuch eines Skandals. Wenn ich meine Zimmertür mit meinem Messingschlüssel abschließe, wird mein Zimmer ein Stück länger. Heute früh hing der Hausschlüssel meines Sohnes bei mir an der Wand. Der Haken war gestern noch im Flur. Ich habe ihm gesagt, er soll in der Jackentasche nachsehen. Franz, haben die Finger Sie noch festgehalten, als Sie die Hand zurückziehen wollten?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Dora",
+      "text": "Sou Dora, de Central do Brasil. Toda vez que fecho a minha caixa de cartas, o fundo fica mais longe da tampa. A mulher que me ditou a carta de ontem voltou para buscá-la. Já enfiei o braço até o ombro e não consegui pegar a carta. Não quero pedir que ela dite tudo de novo."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je prends le nom de Gervaise Macquart, dans L’Assommoir. À la cantine où je travaille, mon assiette n’arrive que si je tire le rideau. J’ai apporté ma cuillère de chez moi ce soir. Je voudrais laisser le rideau ouvert et voir qui m’apporte à manger. Dora, la femme est-elle encore là pendant que vous cherchez ?"
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ja. Als ich aufgehört habe zu ziehen, gingen die Finger auf. Erst da habe ich gemerkt, dass die Klappe schon wieder oben war. Gervaise, ist Ihr Teller schon einmal gekommen, obwohl jemand auf der anderen Seite den Vorhang offen gehalten hat?"
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Franz, mein Sohn hat aufgehört, in seinen Taschen zu suchen, als er hörte, wie ich den Schlüssel vom Haken nahm. Ich wollte ihn unter der Tür durchschieben. Er hat aber nicht nach dem Schlüssel gefragt. Er hat gesagt: Mach auf. Da habe ich von innen den Fuß gegen die Tür gestellt, obwohl sie abgeschlossen ist."
+    },
+    {
+      "voice": "Dora",
+      "text": "Está aqui, Gervaise. Ela me ouve. Quando falei em levar a sala até o fundo, ela segurou a tampa aberta. Achei que fosse para me ajudar a alcançar a carta, mas ela me perguntou se eu tinha fechado a caixa antes ou depois de ela me pedir que não mandasse a carta."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Non, Franz. Mardi, quelqu’un a retenu le rideau ouvert avec deux doigts. J’avais faim et j’ai tiré plus fort. Il y avait trois pommes de terre dans l’assiette. Je ne sais plus si j’ai attendu que la main se retire."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Barbara, die Finger der Person waren schon offen, als ich den Teller nahm. Ich hielt ihren Daumen dabei noch fest. Jetzt stehe ich wieder vor der offenen Klappe. Den rechten Handschuh habe ich ausgezogen, aber noch nicht aufs Brett gelegt."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Franz, ich habe den Fuß weggenommen und aufgeschlossen. Mein Sohn hat die Tür nur einen Spalt geöffnet. Er hat nach dem Lichtschalter getastet, gleich neben dem Haken. Das Licht im Flur ging an. Den Schlüssel in meiner Hand hat er noch nicht gesehen."
+    },
+    {
+      "voice": "Dora",
+      "text": "Foi depois. Achei que fechar a caixa era guardar a carta para ela. Parei de procurar e ela me pediu que virasse a caixa para o lado dela. Quis ver até onde dava para enxergar sem pôr a mão. De onde ela está dá para ver o envelope, mas não o nome que escrevi nele."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je n’ai pas fermé le rideau. J’ai posé ma cuillère sur le bord de la table, le manche du côté du passage. Un homme s’est arrêté et m’a demandé s’il pouvait s’asseoir. J’allais lui dire d’attendre qu’on m’ait servie. Il est encore debout."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Gervaise, die Hand kam wieder. Die Person trug meinen linken Handschuh. Als sie ihn auszog, erkannte ich den eingerissenen Daumennagel. Sie reichte mir den Handschuh mit genau dieser Hand. Ich habe den Teller zur Seite gestellt, damit sie ihren Ellenbogen auf das Brett legen konnte."
+    },
+    {
+      "voice": "Barbara Covett",
+      "text": "Dora, ich habe meinem Sohn gesagt, dass ich seinen Schlüssel schon gesehen hatte, als ich ihn in der Jacke suchen ließ. Er hat ihn genommen und damit einen Strich in die Fußleiste geritzt, draußen, dicht am Türrahmen. Er hat den Strich noch einmal nachgezogen, als ich sagte, dass ich heute Nacht nicht abschließe."
+    },
+    {
+      "voice": "Dora",
+      "text": "Barbara, ela me pediu que dissesse o nome no envelope. Ia me abaixar para ver se conseguia ler, mas ela disse que queria ouvir o nome que eu lembrava de ter escrito. Eu disse o primeiro nome. Ela teve de me pedir o sobrenome."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je lui ai dit qu’il pouvait s’asseoir. Il a tiré votre chaise jusqu’à la table et posé le talon sur l’ourlet du rideau. Je ne lui ai pas demandé de bouger. Je lui ai demandé s’il connaissait la personne qui me sert."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the architect who has given every infinity room to grow, and the first boundary that grows by closing. They are one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Dora, I can move the whole room to the bottom of your box instead of bringing the letter up. But I don’t know whether the woman who asked for it wants to go there. Can she still hear you from where you are?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I won't move the room. I want to know what happens if the woman keeps the lid open and nobody reaches in. Gervaise, you don't have to wait for her answer before you eat."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Gervaise, I can double the size of the cantine without moving your table. I was about to do it. But he didn’t ask if there was space; he asked if he could sit with you. Still, if you want my chair, it’s yours."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I could draw every room that would ever be built, but I wouldn’t have put a chair there. Tell him he can leave it where it is. I’d rather find out whether the person who serves you sits down next to him."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "I was ready to bring the first envelope back. It wouldn’t have let her move your hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barbara Covett",
+      "text": "I would have put the notch at the same height in his new room. He was more exact about what he wanted to keep."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gervaise Macquart",
+      "text": "I heard the woman say ‘here.’ My first thought was to move the chair, not to take another spoon."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Franz Biberkopf",
+      "text": "I wonder if she can measure what she needs with you standing. I’m glad she didn’t have to find out."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Barbara Covett",
+        "lang": "de",
+        "line": "Als mein Sohn auszog, nahm er das Stück Fußleiste mit, in das er mit seinem Hausschlüssel eine Kerbe geritzt hatte. Ich dachte, er würde es in seiner neuen Wohnung an die Wand nageln. Bei meinem ersten Besuch lag es unter seiner offenen Tür. Man konnte es mit der Schuhspitze von beiden Seiten herausschieben.",
+        "translation": "When my son moved out, he took with him the piece of baseboard into which he had scratched a notch with his house key. I thought he would nail it to the wall in his new apartment. On my first visit it lay under his open door. You could push it out from either side with the toe of your shoe."
+      },
+      {
+        "id": "P2",
+        "voice": "Gervaise Macquart",
+        "lang": "de",
+        "line": "Meine Tochter fragte die Frau, die ihr das Abendessen brachte, ob sie schon gegessen habe. Die Frau sagte: »Ich setze mich hier nicht hin.« Meine Tochter nahm einen zweiten Löffel und ging ihr bis zur Bushaltestelle nach. Sie kam ohne ihn nach Hause.",
+        "translation": "My daughter asked the woman who brought her dinner whether she had already eaten. The woman said, ‘I don’t sit down here.’ My daughter took a second spoon and followed her as far as the bus stop. She came home without it."
+      },
+      {
+        "id": "P3",
+        "voice": "Dora",
+        "lang": "nl",
+        "line": "Ze vroeg me de achternaam op tafel te schrijven. Met mijn vinger, zei ze, zonder inkt. Bij de tweede letter schoof ze mijn hand een stukje naar links.",
+        "translation": "She asked me to write the surname on the table. With my finger, she said, without ink. At the second letter she moved my hand a little to the left."
+      },
+      {
+        "id": "P4",
+        "voice": "Franz Biberkopf",
+        "lang": "de",
+        "line": "Meine Tochter wollte das Brett an der Essensausgabe bündig mit der Wand absägen. Beim Anzeichnen stützte sie den Ellenbogen darauf. Dann ging sie mit dem Maßband auf die andere Seite und bat mich, sitzen zu bleiben.",
+        "translation": "My daughter wanted to saw the board at the serving hatch off flush with the wall. While marking it, she rested her elbow on it. Then she went to the other side with the tape measure and asked me to stay seated."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Barbara Covett",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gervaise Macquart",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "nl",
+  "line": "Ze vroeg me de achternaam op tafel te schrijven. Met mijn vinger, zei ze, zonder inkt. Bij de tweede letter schoof ze mijn hand een stukje naar links.",
+  "translation": "She asked me to write the surname on the table. With my finger, she said, without ink. At the second letter she moved my hand a little to the left."
+}
