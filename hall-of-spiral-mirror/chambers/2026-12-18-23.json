@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T23:00:00.000Z",
+  "summonedAt": "2026-12-18T23:02:24.383Z",
+  "summonedAtLocal": "2026-12-19T06:02:24.383+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Señora Danvers",
+    "Jeanne",
+    "Hélène Desvallées",
+    "Sarah Jane Johnson"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Señora Danvers",
+      "text": "Soy la señora Danvers, de Rebecca. Me siguen pagando por llevarle la cena a una mujer que murió. Uso mi propio plato de lata desde que enterraron el suyo con ella. Lo dejo al pie de la escalera y el perro se lo come todo. Hoy he traído el plato, pero todavía no he firmado el recibo."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je suis Jeanne, de La Cérémonie. Quand le chien avale le poulet que j’ai payé, le bout de ma langue me brûle. J’ai encore le reçu du premier repas dans ma poche. Madame Danvers, si vous lui donnez votre plat sans signer, est-ce que je peux rester près de lui ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hélène Desvallées",
+      "text": "Je suis Hélène Desvallées, de La Femme infidèle. Chez moi, quand je fais le tour de l’immeuble, ma lampe se retrouve dans l’autre pièce. Son fil reste sous les mêmes agrafes. Madame Danvers, si vous venez, je voudrais que vous entriez avant moi et me disiez où elle est allumée. Je n’ai rien à vous faire signer."
+    },
+    {
+      "voice": "Sarah Jane Johnson",
+      "text": "Soy Sarah Jane Johnson, de Imitation of Life. Desde que el perro se comió el pollo, me entra hambre cada vez que alguien dice que ya comió. Traje la cuchara con que le quité la carne del hueso. Señora Danvers, ¿me dejaría sentarme al pie de la escalera aunque el perro no venga?"
+    },
+    {
+      "voice": "Sarah Jane Johnson",
+      "text": "Dejé la cuchara en el escalón con el mango hacia el lado donde solía sentarse mi madre. Luego me acordé de que ella nunca estuvo en esta escalera. Señora Danvers, si levanta el plato, no me lo dé todavía. Quiero sentarme antes de saber de quién es la cena."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je me suis mordue en attendant. Ça brûle exactement au même endroit. Sarah Jane, si vous voyez le chien avaler, touchez-moi la manche. Vous n’aurez pas besoin de dire qu’il a mangé."
+    },
+    {
+      "voice": "Señora Danvers",
+      "text": "Lo he levantado. El recibo venía pegado debajo. Lo traía en el bolsillo. Sarah Jane, siéntese donde quiera. Jeanne, quédese también. Si viene quien me paga, le diré yo quién come aquí."
+    },
+    {
+      "voice": "Hélène Desvallées",
+      "text": "Je viens de faire le tour. La lumière passe sous la porte, mais je n’ouvre pas. La dernière fois que j’ai demandé où était la lampe, j’ai montré la pièce du doigt sans m’en apercevoir. Madame Danvers, si vous venez après le repas, cette fois je garderai les mains dans mes poches."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "J’ai mis mon reçu sous ma cuisse. La première fois, j’ai demandé si le chien avait fini et on lui a retiré l’assiette. Madame Danvers, si vous la posez pour quelqu’un, ne me demandez pas de vous dire quand la reprendre."
+    },
+    {
+      "voice": "Hélène Desvallées",
+      "text": "Jeanne, la dernière fois qu’on m’a dit où était la lampe, je suis entrée et je l’ai éteinte. Il n’y avait plus rien à vérifier. Quand j’ai refermé la porte, j’ai entendu la personne qui m’avait répondu tourner une page dans le noir."
+    },
+    {
+      "voice": "Sarah Jane Johnson",
+      "text": "Ya me senté. Jeanne, si veo que el perro traga, le tocaré la manga. Señora Danvers, dejé sitio para que usted se siente también. Cuando mi madre se quedaba de pie mientras yo cenaba, yo no sabía si me estaba esperando o si quería que le dejara algo."
+    },
+    {
+      "voice": "Señora Danvers",
+      "text": "Sarah Jane, he puesto el plato entre las dos y me he sentado. Si va a comer, déjeme un poco. Hasta hoy he esperado a que el perro se apartara para mirar si quedaba algo."
+    },
+    {
+      "voice": "Señora Danvers",
+      "text": "He puesto el recibo boca arriba. Dice «Recibí la cena». Eso es lo que he firmado todas las noches sin probarla. Si viene quien me paga, no voy a levantarme para explicárselo."
+    },
+    {
+      "voice": "Hélène Desvallées",
+      "text": "Madame Danvers, quand j’ai entendu la chaise frotter, j’ai sorti la main de ma poche. J’ai cru qu’on venait m’ouvrir. La personne qui lit a dit : « Je rapproche ma chaise de la lampe. » C’est la première fois qu’on me dit où elle est sans nommer la pièce."
+    },
+    {
+      "voice": "Sarah Jane Johnson",
+      "text": "Me comí la mitad de la piel y dejé la cuchara a su alcance, señora Danvers. La primera vez que le pregunté a mi madre si le gustaba la piel me dijo que ya había comido. Si a usted no le gusta, déjemela."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Ça n’a pas brûlé quand vous avez avalé, Sarah Jane. Je me suis surprise à vouloir vous regarder de plus près. J’ai retiré le reçu de sous ma cuisse et je me suis assise à côté de vous, dans le même sens."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the mountain range on which all the accumulated snow of a universe can lie without melting, and the first avalanche to travel upward. One being, not two. At the bottom of this valley something has just become heavier than the mountain above it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The meal has begun to pull the snow uphill. It is not pulling on the stairs. It is pulling on everything you have put down for a person who did not arrive. Danvers, your plate is one of those things. I want to see whether you can still lift it yourself."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The snow has passed the top of the mountains. It is carrying the light that escapes under every door nobody opened. I had thought the valley was drawing it up all at once. When Danvers lifted the plate, one part of it stopped. I want to see what happens when she puts it down for someone who is already here."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "It has become dark above the valley although none of the doors has closed. Some of the light has fallen back. It is falling into rooms whose lamps were left on for someone else. Hélène, I had only watched the strip under your door. I had not noticed there could be somebody reading by it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The last snow has reached a height from which it would be able to fall into a different universe. I am letting it go. I had wanted to see everything it took with it. I am leaving one lamp behind, where it is, while the person who sat down beside it finishes the page."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Señora Danvers",
+      "text": "I wanted to hear her ask again. You gave her a share, not an answer, and she was willing to take one without forgetting the other."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sarah Jane Johnson",
+      "text": "I keep thinking about that day before the purchase. You want a question while it can still change what comes to the table."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène Desvallées",
+      "text": "She could show you she was reading without showing you the room. I keep wondering what she did with the lamp after that."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "You knew where to look for the pain. I like that you set aside what you thought it meant and asked her first."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Señora Danvers",
+        "lang": "es",
+        "line": "Mi nieta encontró el recibo y me preguntó si había firmado por la mujer muerta. Le pedí que se sentara y que me acercara la cuchara. Partí la piel en dos. Ella se comió su parte y me lo volvió a preguntar.",
+        "translation": "My granddaughter found the receipt and asked me if I had signed for the dead woman. I asked her to sit down and move the spoon closer to me. I split the skin in two. She ate her share and asked me again."
+      },
+      {
+        "id": "P2",
+        "voice": "Jeanne",
+        "lang": "pl",
+        "line": "Wnuczka przyniosła dwa talerze, a mój stary paragon trzymała w zębach. Wzięłam od niej oba talerze i poczekałam, aż wyjmie papier z ust. Na dolnej wardze została jej mała czerwona kreska. Zapytałam, czy ją piecze, zanim zapytałam, czy jest głodna.",
+        "translation": "My granddaughter brought two plates, and she was holding my old receipt between her teeth. I took both plates from her and waited until she took the paper out of her mouth. A little red line was left on her lower lip. I asked if it burned before I asked if she was hungry."
+      },
+      {
+        "id": "P3",
+        "voice": "Hélène Desvallées",
+        "lang": "es",
+        "line": "Antes de llevarse la lámpara, mi nieta me preguntó quién estaba leyendo. Le dije que no había entrado. Puso el dedo en la página y dijo que era ella. Desde donde estaba, solo le veía el dedo.",
+        "translation": "Before taking the lamp away, my granddaughter asked me who was reading. I told her I hadn’t gone in. She put her finger on the page and said it was her. From where I was, I could see only her finger."
+      },
+      {
+        "id": "P4",
+        "voice": "Sarah Jane Johnson",
+        "lang": "es",
+        "line": "Si algún día te dejo toda la piel, no tienes que devolverme la mitad. Al día siguiente, pregúntame qué parte quiero antes de comprar el pollo. Si ya te he servido, es posible que te diga que ya comí.",
+        "translation": "If one day I leave you all the skin, you don't have to give me half back. The next day, ask me which part I want before buying the chicken. If I've already served you, I might tell you I've already eaten."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hélène Desvallées",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Señora Danvers",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Sarah Jane Johnson",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "es",
+  "line": "Mi nieta encontró el recibo y me preguntó si había firmado por la mujer muerta. Le pedí que se sentara y que me acercara la cuchara. Partí la piel en dos. Ella se comió su parte y me lo volvió a preguntar.",
+  "translation": "My granddaughter found the receipt and asked me if I had signed for the dead woman. I asked her to sit down and move the spoon closer to me. I split the skin in two. She ate her share and asked me again."
+}
