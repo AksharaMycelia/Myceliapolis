@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-18T12:00:00.000Z",
+  "summonedAt": "2026-12-18T12:03:39.703Z",
+  "summonedAtLocal": "2026-12-18T19:03:39.703+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Gloria",
+    "Mildred Pierce",
+    "Franz Biberkopf",
+    "Lorna"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Gloria",
+      "text": "Me llamo Gloria, de ¿Qué he hecho yo para merecer esto? Desde el martes oigo caer mi llave detrás de la pared un segundo antes de que caiga de verdad. Ayer cerré la mano a tiempo y del otro lado oí que la recogían. Es la llave de mi casa. La he traído para que alguien me diga de qué lado la oye cuando no la suelto."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Me llamo Mildred Pierce, de la película Mildred Pierce. Mi hermana dejó doce almuerzos pagados. Desde que murió los sube un hombre que no la conoció. Ayer dije su nombre por el telefonillo y él me preguntó si ya podía masticar. Le dije que sí. Todavía tengo los puntos. Gloria, puedo escuchar. No me avise cuando vaya a cerrar la mano."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich heiße Franz Biberkopf, aus dem Roman Berlin Alexanderplatz. Seit heute früh höre ich rechts nichts mehr. Als ich diese Blechdose zumachte, kam meine Tochter aus dem Flur. Sie sagte, ich hätte sie gerufen. Gloria, wenn Sie mit dem Schlüssel fertig sind, drücken Sie mir bitte den Deckel zu. Ich möchte wissen, was Sie hören, wenn ich den Mund geschlossen halte."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Soy Lorna, de Le Silence de Lorna. Traje el plato que dejaba fuera por las noches. El viernes me preguntaron si estaba segura de que alguien comía y acerqué el plato a la puerta para oír mejor. Desde entonces me lo devuelven lleno. Mildred, si oye a alguien comer después de cerrar la puerta, ¿la vuelve a abrir?"
+    },
+    {
+      "voice": "Lorna",
+      "text": "Voy a poner el plato en el suelo de este lado. La última vez creía que sólo estaba escuchando. No me di cuenta de que todavía tenía dos dedos sobre el borde hasta que alguien intentó llevárselo."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Mildred, tengo la mano cerrada encima del plato de Lorna. Si oye algo, dígale a Franz si fue contra el plato o contra el suelo. Ayer, después de oír que recogían la llave, fui a la entrada y encontré puesta la cadena. Yo estaba dentro de casa. No la había puesto."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich stelle meine Dose neben Lornas Teller und nehme beide Hände weg. Meine Tochter hat mich gebeten, ihren Namen noch einmal zu sagen. Als ich es tat, blieb sie im Flur. Sie sagte: Jetzt sagst du nur meinen Namen."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Franz, oí el golpe contra el suelo. No oí nada contra el plato. Lorna, si oyera comer, sí abriría. Ahora espero a que el hombre baje el primer tramo de la escalera antes de abrir. Cada día raspo con mi cuchara el plato de ayer sobre el cubo de la basura. Él se lo lleva limpio."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Mildred, la primera vez que me lo devolvieron lleno lo raspé delante de quien me lo trajo. Le pregunté si para el día siguiente prefería otra cosa. Me pidió la comida que acababa de tirar."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Lorna, el de ayer todavía está en la nevera. Voy a dejarlo lleno. Cuando venga el hombre le voy a pedir caldo y le voy a decir mi nombre. No sé si me conviene hacerlo en ese orden. Si le digo primero que no soy mi hermana, puede llevarse los dos platos sin oír lo demás."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Franz, le he cerrado la lata con el dorso de la mano. Sigo con la llave en el puño. Oí la tapa y después una silla arrastrándose de este lado. No he mirado quién se levantó. Ayer, camino de la entrada de mi casa, me oí decir «ya voy». No me había llamado nadie."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Die Dose habe ich nicht gehört, Gloria. Als Sie von dem Stuhl gesprochen haben, zog ich die Beine an, damit jemand vorbeikommt. Meine Tochter sagt, sie habe ihren Namen gehört. Sie fragte mich, ob sie mir einen Stuhl holen soll. Ich war erleichtert, dass sie fragte, und sagte nein."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Franz, no hace falta que se aparte si vuelve a oír «ya voy». Si quiero pasar, se lo pediré. Acabo de soltar la llave sobre la tapa de su lata. Esta vez la oí de este lado. Todavía no me he agachado a recogerla."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich lasse den Schlüssel auf meiner Dose liegen. Gloria, wenn Sie ihn aufgehoben haben, geben Sie mir bitte die Hand zum Aufstehen. Stellen Sie sich dabei links neben mich. Ich möchte es hören, wenn Sie nein sagen."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "He abierto antes de que llamara. Tenía mi plato de ayer en una mano y la cuchara en la otra. Le he dicho que me llamo Mildred y que no puedo masticar. Me ha dicho que hoy no trae caldo. Le he preguntado si lo puede traer mañana. No me he metido en casa mientras lo pensaba."
+    },
+    {
+      "voice": "Lorna",
+      "text": "He dejado la cuchara junto al plato. Hasta ahora la llevaba en el bolsillo para que tuvieran que llamar si la necesitaban. Me voy por la puerta del fondo, sin pasar junto al plato."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the being that can distribute a single sound among all the worlds that have never heard it, and the first echo that wants to know who made the sound. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve given the sound of Gloria’s key being picked up to every world that has never heard metal. Here the wall will only carry the sound in one direction. Gloria, I chose the direction you can’t hear from."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The first answer came from a world with no floor. They heard the key strike and began digging down from the roofs of their houses. Franz, did your daughter hear you say her name when you closed the tin, or did she hear you ask her to come?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ve kept the wall as it is, but I’ve put a door at each end of it. Both are open. Gloria, I can hear you say ‘I’m coming’ from the other side. No one has told me they were waiting for you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The people who started digging have stopped: somebody on a different roof heard them and knocked back. I’m leaving their sound alone. In here, Franz, I won’t repeat your question for Gloria. I wanted to hear whether you would ask it from the side where you can hear an answer."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "I was watching the jar. It was his hand that stayed open."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lorna",
+      "text": "She had already worked out what that pocket could hold without the spoon in it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria",
+      "text": "Until she took her finger away, there were still two ways through the wall."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Franz Biberkopf",
+      "text": "She came all the way down to show you which thing to steady."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Mildred Pierce",
+        "lang": "pt",
+        "line": "No dia em que me tiraram os pontos, o homem trouxe caldo num frasco. Quando lhe disse que já podia mastigar, ele estendeu a mão para levar o frasco. Pus-lhe a minha colher na mão e bebi o caldo do frasco.",
+        "translation": "On the day they took out my stitches, the man brought broth in a jar. When I told him I could chew again, he held out his hand to take the jar away. I put my spoon in his hand and drank the broth from the jar."
+      },
+      {
+        "id": "P2",
+        "voice": "Lorna",
+        "lang": "pt",
+        "line": "Quando voltei, minha filha estava no primeiro degrau, com a colher no colo. Tinha tomado o caldo e deixado a batata inteira. Eu me abaixei para pegar o prato, e ela pôs a batata ainda quente no bolso em que eu guardava a colher.",
+        "translation": "When I came back, my daughter was on the first step, with the spoon in her lap. She had drunk the broth and left the potato whole. I bent down to pick up the plate, and she put the still-warm potato in the pocket where I used to keep the spoon."
+      },
+      {
+        "id": "P3",
+        "voice": "Franz Biberkopf",
+        "lang": "pt",
+        "line": "Quando a minha filha era pequena, eu a levantava pelas axilas para que alcançasse o trinco da janela. Ontem ela aproximou uma cadeira da janela e pediu que eu segurasse. Pus a mão no tornozelo dela. Ela desceu e levou a minha mão até o encosto.",
+        "translation": "When my daughter was little, I used to lift her by the armpits so she could reach the window latch. Yesterday she moved a chair closer to the window and asked me to hold on. I put my hand on her ankle. She climbed down and guided my hand to the back of the chair."
+      },
+      {
+        "id": "P4",
+        "voice": "Gloria",
+        "lang": "nl",
+        "line": "Toen ik de laatste stoel naar buiten droeg, liet mijn dochter de sleutel door de brievenbus vallen. Ik vroeg of ze hem had horen neerkomen. Met één vinger hield ze de klep open. Pas toen er binnen een stoel verschoof, liet ze los.",
+        "translation": "When I carried the last chair outside, my daughter dropped the key through the letter slot. I asked whether she had heard it land. She held the flap open with one finger. Only when a chair moved inside did she let go."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lorna",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lorna",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "Quando voltei, minha filha estava no primeiro degrau, com a colher no colo. Tinha tomado o caldo e deixado a batata inteira. Eu me abaixei para pegar o prato, e ela pôs a batata ainda quente no bolso em que eu guardava a colher.",
+  "translation": "When I came back, my daughter was on the first step, with the spoon in her lap. She had drunk the broth and left the potato whole. I bent down to pick up the plate, and she put the still-warm potato in the pocket where I used to keep the spoon."
+}
