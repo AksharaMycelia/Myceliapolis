@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T03:00:00.000Z",
+  "summonedAt": "2026-12-18T03:04:30.832Z",
+  "summonedAtLocal": "2026-12-18T10:04:30.832+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Gervaise Macquart",
+    "Pierre Lachenay",
+    "Pépé le Moko",
+    "Nelly Dean"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je m’appelle Gervaise Macquart. J’ai pris ce nom dans L’Assommoir. Quand je fais le tour de chez moi et que je reviens devant ma porte, je dois desserrer d’un trou la bride de ma chaussure gauche. Je voudrais que quelqu’un fasse le tour avec moi et me dise à quel moment je commence à boiter. Je ne veux pas qu’on me raccourcisse le trajet."
+    },
+    {
+      "voice": "Pierre Lachenay",
+      "text": "Je m’appelle Pierre Lachenay, de La Peau douce. Je peux faire le tour avec vous si je peux laisser ma boîte ici sans qu’on l’ouvre. J’en ai tenu le fond avec le pouce gauche sans rien sentir. Quand je l’ai passée dans l’autre main, j’ai dû la poser tout de suite."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pépé le Moko",
+      "text": "Je m’appelle Pépé le Moko, du film Pépé le Moko. Je peux rester avec votre boîte et ne pas y toucher. Tous les soirs, je porte le dîner à mon frère sur mon plateau en fer. On me paie quand je rapporte l’assiette vide. Je voudrais qu’une fois on me paie pour l’aller, sans demander à voir l’assiette au retour."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Je m’appelle Nelly Dean. J’ai pris ce nom dans le roman Les Hauts de Hurlevent. À la cantine, on débite encore le compte de ma mère pour un repas tous les soirs à dix heures. Elle est morte en février. J’ai la clé du tiroir où tombe le papier, mais je préférerais être de l’autre côté du comptoir pour voir qui vient chercher le repas."
+    },
+    {
+      "voice": "Pépé le Moko",
+      "text": "Oui. La dernière fois qu’il a laissé la moitié, c’est moi qui l’ai mangée debout dans le couloir. Il m’a entendu racler l’assiette et m’a demandé à travers la porte si j’en avais assez. Ce soir, je lui porterai le dîner et je rentrerai sans reprendre mon plateau."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Pépé, si je vous avais vu rapporter l’assiette vide, j’aurais cru que votre frère avait tout mangé. L’autre soir, j’ai demandé à la serveuse de m’appeler quand on viendrait pour le repas. Elle a gardé l’assiette derrière elle jusqu’à ce que je descende. Ce soir, je vais m’asseoir dans la salle avant dix heures et je ne lui demanderai rien."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Pierre, on peut laisser votre boîte à Pépé si ça vous va. Venez me chercher dans la cuisine plutôt que devant la porte. La dernière fois, ma sœur m’a proposé son bras avant de sortir. J’ai refusé et elle est restée à table. Le soir, elle m’a dit que je boitais déjà en me levant de ma chaise."
+    },
+    {
+      "voice": "Pierre Lachenay",
+      "text": "Pépé, vous pouvez laisser la boîte où elle est quand vous partirez. Gervaise, je viens dans la cuisine. Ne vous levez pas pour m’accueillir. D’habitude, je me lève en même temps que la personne à côté de moi ; cette fois, je voudrais rester assis assez longtemps pour voir vos pieds."
+    },
+    {
+      "voice": "Pépé le Moko",
+      "text": "Pierre, je laisserai votre boîte où elle est. Je ne sais pas encore si je dirai à mon frère qu’on m’a payé avant de partir. L’autre soir, il m’avait laissé le pain entier. Il a attendu que j’aie fini de manger pour me demander si je pouvais revenir demain à la même heure."
+    },
+    {
+      "voice": "Pierre Lachenay",
+      "text": "Je suis assis dans la cuisine. Je viens de retirer mes mains du bord de la chaise : je m’appuyais déjà dessus pour me lever. Gervaise, n’attendez pas mon signe. Si je rate le premier pas, je vous dirai que je l’ai raté."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "Je viens de me lever et de faire un pas. Je regardais vos mains. J’ai tendu la mienne vers vous sans y penser, puis je l’ai posée sur la table. Quand j’ai refusé le bras de ma sœur, je croyais être partie sans avoir pris appui. Maintenant je ne sais plus."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "À dix heures, la serveuse a posé l’assiette sur une table du fond. Je regardais la porte pour voir qui allait entrer. Elle a ôté son tablier, s’est assise et a pris une bouchée. Puis elle m’a vue et s’est levée, la bouche encore pleine."
+    },
+    {
+      "voice": "Gervaise Macquart",
+      "text": "À la deuxième gouttière, j’ai entendu ma semelle frotter. J’ai levé le pied plus haut jusqu’à la porte pour que vous ne l’entendiez plus. Je viens de desserrer la bride. Pierre, je voudrais encore savoir ce que vous avez vu, même si c’était avant la gouttière."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Je voudrais qu’elle finisse sa bouchée. J’ai failli lui dire que le repas était à elle. Je ne sais pas à quel titre j’allais le lui dire. Je suis sortie avec la clé dans ma poche, sans ouvrir le tiroir."
+    },
+    {
+      "voice": "Pépé le Moko",
+      "text": "J’ai porté le dîner. Mon frère a pris le plateau par une poignée et j’ai gardé la main sur l’autre. Il m’a dit que je pouvais lâcher. J’ai lâché et j’ai reculé dans le couloir, puis il m’a demandé de fermer la porte de l’intérieur."
+    },
+    {
+      "voice": "Pierre Lachenay",
+      "text": "J’ai raté le premier pas. Je regardais la main que vous tendiez vers moi. Au coin, avant la deuxième gouttière, votre talon gauche ne touchait déjà plus le trottoir. Je ne sais pas depuis quand. Ma boîte a refroidi pendant le tour. Je viens de l’ouvrir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the surveyor who can make any two points in existence adjacent, and the first distance that refuses to be shortened. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Gervaise, you said not to shorten the walk. I’ll leave it alone. Pépé, will you still take your brother’s dinner if I pay you now and never ask whether he ate?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Pierre, if you see when she starts limping, tell her then. Gervaise, if you see him get up anyway, tell him when he stood."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Nelly, you came to find out who eats the meal. Now she’s standing with food in her mouth because she saw you. What do you want her to do when she sees you tomorrow?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Pierre, I wanted a witness who could see the whole walk. I hadn’t accounted for the moment you nearly took her hand. I’m not going to offer you a second first step."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pierre Lachenay",
+      "text": "You watched your daughter’s thumb. She watched where you put your hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pépé le Moko",
+      "text": "The woman didn’t have to ask you to turn. I wonder if she knew you had turned at all."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nelly Dean",
+      "text": "I was watching the waitress to see if she’d sit. Your daughter got up before I noticed she’d been watching, too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gervaise Macquart",
+      "text": "You asked Pierre when your heel lifted. You asked your daughter to leave her hand where it was. I hadn’t thought to ask for both."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nelly Dean",
+        "lang": "de",
+        "line": "Als das Guthaben meiner Mutter aufgebraucht war, brachte die Kellnerin ihr Abendessen in einem Schraubglas mit. Sie setzte sich an denselben Tisch. Meine Tochter nahm meinen Löffel und trug ihn hinüber.",
+        "translation": "When my mother’s balance was used up, the waitress brought her dinner in a screw-top jar. She sat down at the same table. My daughter took my spoon and carried it over."
+      },
+      {
+        "id": "P2",
+        "voice": "Pierre Lachenay",
+        "lang": "de",
+        "line": "Meine Tochter fasste mit dem linken Daumen unter die heiße Schüssel, wie sie es bei mir gesehen hatte. Ich streckte die Hand aus, um ihren Daumen wegzuschieben. Sie dachte, ich wollte ihr die Schüssel abnehmen, und drehte sich von mir weg.",
+        "translation": "My daughter put her left thumb under the hot bowl, as she had seen me do. I reached out my hand to push her thumb away. She thought I wanted to take the bowl from her and turned away from me."
+      },
+      {
+        "id": "P3",
+        "voice": "Pépé le Moko",
+        "lang": "de",
+        "line": "Ich ging ohne mein Tablett nach Hause. An der engen Stelle im Treppenhaus stellte ich mich wie immer seitlich hin, damit das Tablett nicht an die Wand stieß. Eine Frau kam mit einem Topf herauf und trug ihn an mir vorbei, ohne ihn zu kippen.",
+        "translation": "I went home without my tray. At the narrow spot in the stairwell I stood sideways as usual so the tray wouldn’t hit the wall. A woman came up with a pot and carried it past me without tilting it."
+      },
+      {
+        "id": "P4",
+        "voice": "Gervaise Macquart",
+        "lang": "de",
+        "line": "Meine Tochter kam mich abholen und wollte mir den linken Schuh anziehen. Ich legte den bloßen Fuß auf ihren Schoß. Als sie mit der freien Hand nach dem Riemen griff, bat ich sie, die andere noch eine Weile unter meiner Ferse zu lassen.",
+        "translation": "My daughter came to pick me up and wanted to put my left shoe on me. I laid my bare foot on her lap. When she reached for the strap with her free hand, I asked her to leave the other one under my heel a little longer."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nelly Dean",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gervaise Macquart",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Pierre Lachenay",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Pépé le Moko",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Ich ging ohne mein Tablett nach Hause. An der engen Stelle im Treppenhaus stellte ich mich wie immer seitlich hin, damit das Tablett nicht an die Wand stieß. Eine Frau kam mit einem Topf herauf und trug ihn an mir vorbei, ohne ihn zu kippen.",
+  "translation": "I went home without my tray. At the narrow spot in the stairwell I stood sideways as usual so the tray wouldn’t hit the wall. A woman came up with a pot and carried it past me without tilting it."
+}
