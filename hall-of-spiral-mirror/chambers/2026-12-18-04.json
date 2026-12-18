@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-18T04:00:00.000Z",
+  "summonedAt": "2026-12-18T04:04:38.811Z",
+  "summonedAtLocal": "2026-12-18T11:04:38.811+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Tom Ripley",
+    "Paul Javal",
+    "Marcello Clerici",
+    "Selma Ježková"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Tom Ripley",
+      "text": "Je suis Tom Ripley, du roman Monsieur Ripley. J’ai mangé le premier morceau debout. Le bout de ma langue est encore brûlé. J’ai gardé le sac en papier : mon prénom est écrit dessus, mais je n’avais rien commandé. Je voudrais entendre ce qui s’est dit au comptoir avant qu’on l’écrive."
+    },
+    {
+      "voice": "Paul Javal",
+      "text": "Je suis Paul Javal, du film Le Mépris. Il reste de l’eau dans mon verre. Prenez-le si vous voulez, mais dites-moi quand vous le tenez. Chaque fois que je soulève ce verre, j’entends quelqu’un le reposer à ma droite. La dernière fois que j’ai pris ce bruit pour une réponse, j’ai lâché trop tôt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Soy Marcello Clerici, de la novela El conformista. No suelte todavía el vaso, Paul. Tengo aquí el último sobre que le dieron a mi madre en la fábrica. Está cerrado, pero cada vez que lo sostengo se me marcan las monedas en la palma. Quiero que alguien que no la conoció lo abra y me diga cuánto hay."
+    },
+    {
+      "voice": "Selma Ježková",
+      "text": "Jag heter Selma Ježková, från Dancer in the Dark. Jag kan öppna kuvertet med fingrarna, Marcello. Min husnyckel slog mot stolsbenet nyss och då reste han sig under bordet, fast han redan hade ätit. Jag vill kunna gå härifrån utan att få honom att resa sig en gång till."
+    },
+    {
+      "voice": "Selma Ježková",
+      "text": "Tom, säg till innan de spelar upp något här. Han har lagt hakan på min sko nu. Jag kan hålla nyckeln stilla, men jag tänker inte hålla fast honom om han hör en påse öppnas."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Je veux les entendre se parler. Selma, je garde le sac fermé. Attendez son signe avant de passer le son. Quand la femme m’a tendu le sac, elle regardait derrière moi. J’ai dit merci avant que l’homme derrière moi ait le temps de répondre."
+    },
+    {
+      "voice": "Paul Javal",
+      "text": "Je le tiens encore, Marcello. À ma droite il n’y a personne. J’ai quand même tendu le verre de ce côté quand j’ai entendu le bruit. Si vous le prenez, pressez-moi le pouce. Vous n’aurez pas à parler."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Dejo el sobre en mi rodilla, Selma. Ya tengo el vaso, Paul; le aprieto el pulgar. Mi madre abría los sobres por donde estaban pegados para poder llevarlos de vuelta si faltaba dinero. Si éste se rompe, ábralo igual."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "El sobre puede esperar, Selma. De niño me mandaban a buscar la paga. El encargado me enseñó a copiar la firma de mi madre en su libro. Ella se enteró el día que le pregunté qué decía la cifra al lado de su nombre."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Marcello, votre mère vous a-t-elle encore envoyé chercher sa paie après ça ? Je croyais avoir lu mon prénom avant de prendre le sac. Mais quand je revois le T, je vois aussi la tache d’huile qui le traverse. Je ne sais pas si elle était déjà là."
+    },
+    {
+      "voice": "Paul Javal",
+      "text": "J’ai senti votre doigt, Marcello. Maintenant je vois le verre dans votre main. La dernière fois il est tombé sur les genoux de ma fille. Je lui ai dit qu’elle aurait dû serrer plus fort. Elle ne l’avait pas touché."
+    },
+    {
+      "voice": "Selma Ježková",
+      "text": "Jag vill inte slå med nyckeln. Jag försöker dra foten ur skon utan att lyfta hans huvud. När ni ser mig stå i dörren kan ni spela för Tom, om det duger som tecken. Han får ha kvar skon."
+    },
+    {
+      "voice": "Paul Javal",
+      "text": "Marcello, vous pouvez garder le verre. Quand j’ai apporté un torchon à ma fille, je regardais la chaise au lieu de la regarder, elle. Elle s’est levée et a essuyé la chaise avant de s’essuyer les jambes."
+    },
+    {
+      "voice": "Selma Ježková",
+      "text": "När kvinnan ropade låg han kvar. Han reste sig först när jag satte ner foten utan sko på andra sidan tröskeln. Jag höll upp dörren åt honom, men han stannade med en tass på min fot."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "C’est mon père. Quand il payait mon repas, il mettait la monnaie au fond du sac, avec la nourriture. J’avais horreur de ça. Selma, je ne vais pas regarder dedans ici."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "La semana siguiente fue conmigo, Tom. Se puso el abrigo encima del camisón y firmó ella. Ahora dejo el vaso en el suelo y abro el sobre. No hay monedas; sólo un papel doblado. Paul, ¿puede leerme la cifra antes de que yo mire la firma?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the composer who can bring all the extinct sounds of all the universes back at once, and the first ear that hears something no universe has made. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Tom, I can play you what happened at the counter. First tell me whether you want to hear what they said to each other, or whether you want someone there to say it to you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Selma, touch the key to the chair when you’re ready. Not now unless you want to. When I hear it, I’ll play the counter from just before Tom’s name, and stop before his thank-you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The door will do. At the counter a woman calls ‘Tom?’ A man behind you says ‘That’s my son,’ and she puts her pen to the bag. I stop there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I brought back a voice for Tom, and Selma’s companion stood for a foot on the floor instead. Marcello, leave the paper where Paul can read it. I won’t read it first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "I noticed she counted the coin with hers before she gave it to you. The foreman had never let you see that part."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paul Javal",
+      "text": "She stood where you expected someone to be. She made a point of keeping her hands out of it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Selma Ježková",
+      "text": "I was listening for a lost sound. You found a little heat that had no business being yours anymore."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "Your son saved the name but let the money fall. I don’t know which of you had been waiting to let go of it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marcello Clerici",
+        "lang": "pt",
+        "line": "Quando eu assinava no lugar da minha mãe, o encarregado separava uma moeda para mim. No dia em que ela assinou, ele fez o mesmo. Ela juntou a moeda às outras e contou o dinheiro todo. Só depois a pôs no meu bolso.",
+        "translation": "When I signed in my mother's place, the foreman set a coin aside for me. On the day she signed, he did the same. She put the coin with the others and counted all the money. Only then did she put it in my pocket."
+      },
+      {
+        "id": "P2",
+        "voice": "Paul Javal",
+        "lang": "pl",
+        "line": "Moja córka suszyła spodnie na oparciu krzesła. Następnego ranka, gdy podniosłem szklankę, obeszła stół i stanęła po mojej prawej stronie, z rękami za plecami. Patrzyła na mój kciuk, nie na szklankę.",
+        "translation": "My daughter dried her trousers on the back of the chair. The next morning, when I lifted the glass, she walked around the table and stood on my right, with her hands behind her back. She was looking at my thumb, not at the glass."
+      },
+      {
+        "id": "P3",
+        "voice": "Tom Ripley",
+        "lang": "pt",
+        "line": "Meu filho rasgou o saco pelo fundo para não rasgar o nome. A moeda caiu na minha mão. Ele comeu de pé, soprando cada pedaço, e depois fechou meus dedos, um de cada vez.",
+        "translation": "My son tore the bag open at the bottom so as not to tear the name. The coin fell into my hand. He ate standing up, blowing on each piece, and then closed my fingers, one at a time."
+      },
+      {
+        "id": "P4",
+        "voice": "Selma Ježková",
+        "lang": "sv",
+        "line": "Min son hittade skon under bordet och bar hem den under sin jacka. Det var varmt i den när jag stack in foten. För ett ögonblick trodde jag att jag nyss hade tagit av mig den.",
+        "translation": "My son found the shoe under the table and carried it home under his jacket. It was warm inside it when I put my foot in. For a moment I thought I had just taken it off."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Selma Ježková",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Paul Javal",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Selma Ježková",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Paul Javal",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "sv",
+  "line": "Min son hittade skon under bordet och bar hem den under sin jacka. Det var varmt i den när jag stack in foten. För ett ögonblick trodde jag att jag nyss hade tagit av mig den.",
+  "translation": "My son found the shoe under the table and carried it home under his jacket. It was warm inside it when I put my foot in. For a moment I thought I had just taken it off."
+}
