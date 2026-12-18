@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T19:00:00.000Z",
+  "summonedAt": "2026-12-18T19:00:14.223Z",
+  "summonedAtLocal": "2026-12-19T02:00:14.223+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Silvio Astier",
+    "Nana",
+    "Gwendolen Harleth",
+    "Chela"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Silvio Astier",
+      "text": "Me llamo Silvio Astier, de El juguete rabioso. Cuando calientan aceite en el piso de abajo, me despierto masticando. No tengo nada en la boca. Traje la chapa con mi nombre, pero quisiera saber si acá me darían un plato sin verla."
+    },
+    {
+      "voice": "Nana",
+      "text": "Soy Nana, de Vivre sa vie. El hombre que trajo la comida esperó a que el perro acabara de comer antes de pedirme el nombre. No se lo di. Todavía tengo la bolsa vacía con el recibo pegado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gwendolen Harleth",
+      "text": "Me llamo Gwendolen Harleth, de Daniel Deronda. Silvio, Catalina de Médici abrió la boca en mi espejo y me oí pedirte la chapa. Me he quitado la dentadura y la he puesto en este vaso. Si vuelvo a pedírtela, no me la des."
+    },
+    {
+      "voice": "Chela",
+      "text": "Soy Chela, de Las herederas. Traje la fuente con la que me quemé la mano derecha. Es la primera vez que vuelvo a ponerle comida. Silvio, no necesito ver la chapa para servirte. Si te doy la fuente, decime cuándo la tenés bien agarrada. Desde la quemadura, a veces tengo que abrirme los dedos con la otra mano."
+    },
+    {
+      "voice": "Gwendolen Harleth",
+      "text": "Oigo mi voz decirte «ya la tengo». Chela, no abras la mano por eso. Tengo las dos manos alrededor del vaso. No sé quién te ha contestado."
+    },
+    {
+      "voice": "Nana",
+      "text": "Chela, voy a extender la bolsa en la mesa para que puedas apoyar la fuente. Si oyes crujir el papel, no sueltes todavía. Lo acabo de hacer sonar con un dedo sin apoyar siquiera la mano."
+    },
+    {
+      "voice": "Chela",
+      "text": "Nana, apoyé un borde de la fuente sobre el papel. Todavía tengo los dedos debajo del otro. Gwendolen, cuando oí tu voz se me estiró el meñique sin que yo quisiera. Me asustó más eso que no poder abrir los otros dedos. Silvio, si todavía no la tenés, prefiero que no me digas nada."
+    },
+    {
+      "voice": "Silvio Astier",
+      "text": "Chela, tengo el borde con las dos manos. Voy a levantarlo apenas. Decime si todavía te pesa sobre los dedos. Empecé a masticar cuando se te estiró el meñique, antes de que soltaras nada."
+    },
+    {
+      "voice": "Chela",
+      "text": "Ya no me pesa. Silvio, llevate la fuente. Si mi mano la sigue, no me la pongas otra vez debajo. Y si tenés hambre, comé. No esperes a que yo consiga abrir la mano del todo."
+    },
+    {
+      "voice": "Silvio Astier",
+      "text": "Apoyé la fuente de mi lado y comí un pedazo con los dedos. La chapa sigue en mi bolsillo. Cuando quise darte las gracias, Chela, lo que dije fue «Astier»."
+    },
+    {
+      "voice": "Nana",
+      "text": "Silvio, en cuanto dijiste «Astier», alisé el recibo con el pulgar. Delante del repartidor hice lo mismo. No le dije mi nombre, pero le sostuve la bolsa bien tirante mientras sacaba el bolígrafo."
+    },
+    {
+      "voice": "Gwendolen Harleth",
+      "text": "Nana, cuando dijiste «bolígrafo», solté el vaso con una mano y estiré el recibo por la otra punta. No alcanzaba a leerlo desde aquí. He vuelto a poner la mano en el vaso, pero sigo esperando que alguien me diga dónde firmar. Catalina no ha movido los labios."
+    },
+    {
+      "voice": "Silvio Astier",
+      "text": "Gwendolen, agarré un pedazo para dártelo. Me quedé con él entre los dedos, esperando que me dijeras quién eras. Ya sabía tu nombre. Lo que quería era que me lo dijeras a mí."
+    },
+    {
+      "voice": "Chela",
+      "text": "Silvio, al verte agarrar otro pedazo se me terminó de abrir la mano. La tengo extendida y parece que te estoy pidiendo comida. Dale el pedazo a Gwendolen si lo quiere. A mí no me cierres la mano para que no parezca que pedí."
+    },
+    {
+      "voice": "Gwendolen Harleth",
+      "text": "Sí, Silvio. Déjame el pedazo junto al vaso; no voy a ponerme los dientes todavía. Me llamo Gwendolen. Si no me has entendido, quiero ser yo quien te lo repita."
+    },
+    {
+      "voice": "Nana",
+      "text": "Le he dado la vuelta a la bolsa. El recibo sigue pegado, pero ahora queda dentro. Al doblarla hizo el mismo ruido que cuando llegó la comida y miré debajo de la mesa. El perro no vino conmigo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the star that has burned at the center of every possible sky, and the first darkness that cannot be made by putting anything out. One being, not two. I have brought that darkness here without extinguishing a single light."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Here is what the darkness does. It falls on the moment you are about to recognize something, not on the thing itself. You can see Chela's hand and the dish; you cannot see who has taken the weight until they tell you. I have never had to ask who was holding a star. Chela, I will wait for Silvio to tell you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Silvio asked Chela whether it still weighed on her fingers. I can answer that for every star I have ever held. I can't answer it for this dish. I have let the same darkness reach the first instant in which a planet pulls on its sun. I want to find out which suns knew they were being held."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Three of you did something before anyone asked you to: Silvio said his name, Nana held the bag taut, and Gwendolen reached for the paper. I was listening for the suns to answer. Instead, the first planet I touched began turning the same side of itself toward me, and I felt myself slow down to keep that side in view. I had thought I was the one holding still."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Chela, I won't close your hand. This planet has finally turned a side toward me that I have never seen. It is the first time there has been a dawn on that side. I won't ask it to turn back so I can be sure it meant to show me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Chela",
+      "text": "The first time your little finger moved, it frightened you. This time your granddaughter gave it somewhere to go."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Silvio Astier",
+      "text": "You were about to give him your name, and he was still asking how far your hand could reach. I like that he asked, instead of pushing the bread all the way into it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nana",
+      "text": "I like that your daughter didn't have to decide whether the name belonged on the paper. Someone had already answered it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gwendolen Harleth",
+      "text": "You asked how you would tell the new tooth apart. She took out the teeth she already knew. I like that she didn’t need you to say your name again."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Chela",
+        "lang": "nl",
+        "line": "Mijn dochter gaf me het brood; ik nam het aan met mijn linkerhand. Mijn rechterhand liet ik open op tafel liggen. Mijn kleindochter legde er twee vingers in en zei dat ik zo hard mocht knijpen als ik wilde. Ik boog alleen mijn pink.",
+        "translation": "My daughter gave me the bread; I took it with my left hand. I left my right hand lying open on the table. My granddaughter laid two fingers in it and said I could squeeze as hard as I wanted. I bent only my little finger."
+      },
+      {
+        "id": "P2",
+        "voice": "Gwendolen Harleth",
+        "lang": "pt",
+        "line": "A minha neta aprendeu a dizer o meu nome ao ouvir-me falar sem os dentes. No dia em que perdeu o primeiro dente, trouxe-o entre dois dedos para o pôr no meu copo. Perguntei como é que íamos saber de quem era. Ela tirou a minha dentadura da água e disse: «Estes são os teus.»",
+        "translation": "My granddaughter learned to say my name by hearing me speak without my teeth. On the day she lost her first tooth, she brought it between two fingers to put it in my glass. I asked how we were going to know whose it was. She took my dentures out of the water and said, ‘These are yours.’"
+      },
+      {
+        "id": "P3",
+        "voice": "Nana",
+        "lang": "pt",
+        "line": "Minha filha tirou o recibo do saco e perguntou de quem era o nome que faltava. Eu disse o nome do cachorro sem querer. Ele veio da cozinha e encostou o focinho no pulso dela. Ela largou o papel, mas continuou com a mão aberta.",
+        "translation": "My daughter took the receipt out of the bag and asked whose name was missing. I said the dog’s name without meaning to. He came from the kitchen and touched his muzzle to her wrist. She let go of the paper, but kept her hand open."
+      },
+      {
+        "id": "P4",
+        "voice": "Silvio Astier",
+        "lang": "pt",
+        "line": "Meu neto pôs um pedaço de pão ao lado do meu copo. Abri a boca para dizer meu nome. Ele empurrou o pão dois dedos na minha direção e perguntou: «Agora alcança?»",
+        "translation": "My grandson put a piece of bread beside my glass. I opened my mouth to say my name. He pushed the bread two finger-widths toward me and asked, ‘Can you reach it now?’"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Chela",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Silvio Astier",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Gwendolen Harleth",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "A minha neta aprendeu a dizer o meu nome ao ouvir-me falar sem os dentes. No dia em que perdeu o primeiro dente, trouxe-o entre dois dedos para o pôr no meu copo. Perguntei como é que íamos saber de quem era. Ela tirou a minha dentadura da água e disse: «Estes são os teus.»",
+  "translation": "My granddaughter learned to say my name by hearing me speak without my teeth. On the day she lost her first tooth, she brought it between two fingers to put it in my glass. I asked how we were going to know whose it was. She took my dentures out of the water and said, ‘These are yours.’"
+}
