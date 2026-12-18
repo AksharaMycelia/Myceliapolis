@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T15:00:00.000Z",
+  "summonedAt": "2026-12-18T15:00:54.700Z",
+  "summonedAtLocal": "2026-12-18T22:00:54.700+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Irene",
+    "Robert Klein",
+    "Mecha",
+    "Tula"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Irene",
+      "text": "Soy Irene, de Volver. Mi padre dejó pagados los almuerzos de esta casa. Lleva once años muerto y el repartidor todavía entra con su llave si no le abro. Hoy le puse delante mi plato, el del borde roto, y me dijo que no podía usarlo."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Je m’appelle Robert Klein, du film Monsieur Klein. Quand quelqu’un me donne à manger, j’ai dans la bouche le goût de la dernière chose qu’il a avalée. Hier, ma sœur m’a donné une demi-pomme. J’ai eu le goût du café froid. Quand je lui ai demandé à quelle heure elle avait déjeuné, elle a repris la pomme. Irene, est-ce que le livreur a déjà mangé chez vous ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mecha",
+      "text": "Soy Mecha, de La ciénaga. Después de comer encontré otra vez en mi bolsillo los doce dólares que le había dado al repartidor. Los tengo todavía. La próxima vez que venga quiero que se siente antes de decirme de quién es el dinero."
+    },
+    {
+      "voice": "Tula",
+      "text": "Soy Tula, de la película La tía Tula. Para subir a mi piso hay diecisiete peldaños y para bajar hay dieciséis. Ayer oí al repartidor contar diecisiete al bajar. Quise salir a preguntarle cuál había pisado de más, pero no quería que supiera que lo escucho cada vez que se va."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Tula, después de comer oí a alguien en la escalera. Abrí lo justo para mirar y dejé la mano con el billete de diez detrás de la puerta. Si era él y me veía el billete, me daba miedo que me preguntara por qué no se lo había dado."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Mecha, si vous le faites asseoir, je peux lui prêter ma cuillère. J’en ai tordu le manche pour atteindre le fond des pots. J’aimerais qu’il me donne à goûter quelque chose qu’il a acheté pour lui. Je ne veux pas le lui demander tant qu’il y a un billet sur la table."
+    },
+    {
+      "voice": "Tula",
+      "text": "Ve por la de dieciséis. El peldaño que falta tiene una muesca que hice al subir una silla; guardé el trozo de baldosa en el monedero. Quiero saber adónde llega ese peldaño sin pedirle al repartidor que vuelva a bajar."
+    },
+    {
+      "voice": "Irene",
+      "text": "Sí, Robert, pero trajo lo suyo. Una vez comimos una mandarina del plato roto. Él se quedó con la mitad que tenía las semillas. Hoy casi se lo recordé; no quería que me dijera que aquella vez también estaba prevista."
+    },
+    {
+      "voice": "Tula",
+      "text": "La silla era para mi hermana. Se sentaba en el rellano antes de tocar el timbre y decía mi nombre en voz baja; yo hacía como si no la oyera. No necesito que ese peldaño vuelva a mi puerta. Quiero saber si adonde llega hay sitio para sentarse sin tener que llamar."
+    },
+    {
+      "voice": "Irene",
+      "text": "Tula, he dejado el plato roto en el rellano y he cerrado la puerta. La otra vez recogí las semillas mientras él todavía estaba comiendo. Ahora estoy sentada lejos de la puerta, pero sigo con el trapo en la mano."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Robert, guardé los billetes en el cajón. Puse una silla junto a la puerta y me senté para probarla. Tuve que pararme en seguida para dejar salir a mi hija. Saqué esa silla de ahí; si él viene le dejo la mía."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Irene, je peux m’asseoir avec vous ? Quand ma sœur a repris la pomme, j’ai essuyé mes doigts sur mon pantalon. Je me souviens très bien du goût du café, mais je ne sais pas si elle a mangé sa moitié. J’ai mis ma cuillère dans votre plat et je voudrais attendre ici, hors de vue."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Cuando volvió mi hija, se sentó en mi silla para desatarse los cordones. Le dije que se la estaba guardando a alguien. Se levantó con un zapato puesto y el otro en la mano. Todavía no había tocado el timbre nadie."
+    },
+    {
+      "voice": "Tula",
+      "text": "Mecha, yo esperaba a oír raspar la silla de mi hermana. Entonces abría y le decía que no hacía falta que se levantara. Ahora estoy sentada en el peldaño. Me he quitado un zapato y lo he dejado a mi lado, no en la mano."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Irene, je viens d’entendre la cuillère contre le plat. J’ai ouvert la bouche sans m’en rendre compte. Je n’irai pas la chercher tout de suite. Il y a des gens qui reposent leur cuillère entre deux bouchées."
+    },
+    {
+      "voice": "Irene",
+      "text": "Robert, quédate. He abierto el almuerzo que dejó en la mesa. Siempre espero a oírlo bajar para empezar a comer. Acabo de morder el pan y me he tapado la boca con el trapo para que no me oiga."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sea into which every river in every possible universe empties, and the first drop that can reassemble a river by moving upstream. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve started upstream from the sound of the seventeenth step. A river is forming behind me. There are seventeen steps on one bank and sixteen on the other. Tula, from where I am I can walk up either bank. Which way do you want me to go?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I took the sixteen. The missing step is not farther up. It’s moving downstream under my feet. The river has started collecting steps people took when they weren't expected anywhere. There are enough of them now to build a city. I’d like to see what it builds without streets."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The river has built a city where you can get from any chair to any other by standing up once. It hasn’t left anywhere to stand if you just want to stretch your legs. Tula, I’ve put your seventeenth step there. It doesn’t lead to a door."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The seventeenth step is dry. The rest of the city is going out to sea with nobody steering. I’m staying here for now. I want to see which shore it reaches without me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mecha",
+      "text": "I’d have thought she wanted the chair. I hadn’t seen the shoe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Robert Klein",
+      "text": "I’d have turned the radio down. I’m glad she got there first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene",
+      "text": "He said ‘wait’ without knowing you could already come in."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tula",
+      "text": "I can still find the step. I can no longer hear that chair from it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Tula",
+        "lang": "cs",
+        "line": "Střep z dlaždice se vešel pod kratší nohu židle. Už jsem přes dveře nepoznala, jestli si sestra sedla. Přesto jsem jí zevnitř řekla, že nemusí vstávat.",
+        "translation": "The shard of tile fit under the shorter leg of the chair. Through the door I could no longer tell whether my sister had sat down. Even so, from inside I told her she didn’t have to get up."
+      },
+      {
+        "id": "P2",
+        "voice": "Irene",
+        "lang": "fr",
+        "line": "Il avait laissé une clé dans l’assiette ébréchée. Elle n’ouvrait pas la porte de chez moi. Le lendemain, j’ai frappé à sa porte et j’ai entendu sa chaise reculer. Quand il m’a dit d’attendre, j’avais déjà la clé à la main.",
+        "translation": "He had left a key in the chipped plate. It did not open the door to my home. The next day, I knocked on his door and heard his chair move back. When he told me to wait, I already had the key in my hand."
+      },
+      {
+        "id": "P3",
+        "voice": "Robert Klein",
+        "lang": "fr",
+        "line": "Ma nièce a posé le pain sur la table au lieu de me le tendre. J’ai mordu dedans et, pour une fois, j’ai eu le goût du pain. Je ne sais pas quand elle a commencé à manger. C’est elle qui avait monté le son de la radio.",
+        "translation": "My niece put the bread on the table instead of handing it to me. I bit into it and, for once, I tasted bread. I don’t know when she started eating. She was the one who had turned up the radio."
+      },
+      {
+        "id": "P4",
+        "voice": "Mecha",
+        "lang": "fr",
+        "line": "Ma fille a posé les douze dollars sur ma chaise. Quand je les ai pris, elle s’est assise. Elle a levé vers moi le pied qui avait encore sa chaussure.",
+        "translation": "My daughter put the twelve dollars on my chair. When I took them, she sat down. She lifted toward me the foot that still had its shoe on."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mecha",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Robert Klein",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tula",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Ma fille a posé les douze dollars sur ma chaise. Quand je les ai pris, elle s’est assise. Elle a levé vers moi le pied qui avait encore sa chaussure.",
+  "translation": "My daughter put the twelve dollars on my chair. When I took them, she sat down. She lifted toward me the foot that still had its shoe on."
+}
