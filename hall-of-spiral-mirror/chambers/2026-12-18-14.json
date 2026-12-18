@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-18T14:00:00.000Z",
+  "summonedAt": "2026-12-18T14:00:30.982Z",
+  "summonedAtLocal": "2026-12-18T21:00:30.982+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Joaquín Monegro",
+    "Julien Sorel",
+    "Celestina",
+    "Bruno Antony"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Joaquín Monegro",
+      "text": "Me llamo Joaquín Monegro, de la novela Abel Sánchez. Si doy una vuelta completa a la mesa de mi casa, vuelvo a mi silla, pero ya no tengo el callo del dedo con que escribo. El anillo que llevaba antes de levantarme me sigue apretando. Lo que no le he dicho a mi hermana es que a veces doy la vuelta para poder decirle que no reconozco mi letra."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "J’ai emprunté le nom de Julien Sorel au Rouge et le Noir. À la cantine, on attendait de me voir avaler avant de remplir les autres bols. Je ne sens plus la chaleur au bout de la langue. J’ai gardé la cuillère qu’on me donnait pour goûter. Si on mange ici, je voudrais attendre mon tour comme tout le monde."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Celestina",
+      "text": "Soy Celestina, de la película La Celestina. El martes dejé la cena de un chico en el rellano y me fui en cuanto oí abrirse la bolsa. Su padre me ha dado hoy otros doce dólares. Quiere que esta vez no me vaya hasta que lo vea tragar. El chico no sabe que me lo ha pedido."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Tomo el nombre de Bruno Antony, de Strangers on a Train. La mujer del mostrador me puso doce dólares en la mano y me dio las gracias por pagar. Los tengo aquí, en mi monedero. Celestina, tú viste al padre sacar el dinero. Yo quiero saber quién tuvo doce dólares menos cuando cerré la mano."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Pongo el monedero cerrado al lado de mi plato. Dices que cocinaste tú. Si llevas menos de un minuto vivo, ¿viste quién trajo lo que echaste en la cazuela? No te pregunto cuánto te costó."
+    },
+    {
+      "voice": "Celestina",
+      "text": "El padre sacó el dinero del vaso donde el chico deja el cambio cuando baja a comprar. Lo vi contar, Bruno, pero no miré cuánto quedaba. Pongo mis doce al lado de tu monedero. Si viene el chico a por la cena, quiero que pueda llevarse las dos cosas sin que nadie le pida que abra la bolsa."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Celestina, un soir j’ai recraché la soupe dans ma manche. Personne ne l’a vu, et on a rempli les bols comme d’habitude. Je pose ma cuillère au bout de la table. Si le garçon en a besoin, il pourra la prendre avec le sac et manger ailleurs."
+    },
+    {
+      "voice": "Joaquín Monegro",
+      "text": "Julien, voy a apartar mi silla del paso. Cuando mi hermana vino a buscar sus cartas, se las dejé todas juntas y luego me senté junto a la puerta. Todavía me acuerdo de lo ofendido que me puse cuando me pidió que la dejara salir."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Cuando dijiste lo del vaso, Celestina, lo primero que pensé fue pedirte que volvieras a la casa a contar lo que queda. No te lo voy a pedir. Abro el monedero y pongo mis doce debajo de los tuyos. Si el chico no reconoce los míos, no quiero que por eso me los devuelva."
+    },
+    {
+      "voice": "Celestina",
+      "text": "El martes, después de oírlo abrir la bolsa, volví al rellano y la saqué del cubo para ver qué había dejado. No me lo había pedido nadie. El chico me vio con la bolsa abierta sobre las rodillas. Julien, voy a dejar el dinero junto a tu cuchara. No lo voy a meter en la bolsa."
+    },
+    {
+      "voice": "Joaquín Monegro",
+      "text": "Celestina, he dado la vuelta entera a la mesa para no pasar por donde dejaste la bolsa. Ya no tengo el callo. Con esta mano voy a escribirle a mi hermana que abrí sus cartas. Me da menos vergüenza escribirlo así, y eso no se lo voy a poner."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "C’était ma mère qui lavait mes manches. Le lendemain, elle m’a tendu un pot vide et m’a demandé de lui rapporter de cette soupe. Je lui ai dit qu’il n’en restait plus. J’avais peur qu’elle la trouve bonne."
+    },
+    {
+      "voice": "Joaquín Monegro",
+      "text": "Ya escribí «Abrí tus cartas». Debajo de la firma había puesto «Avísame cuando la leas». He cortado esa parte con el cuchillo de la mesa. Lo que queda se lo puedo dejar bajo la puerta sin llamar."
+    },
+    {
+      "voice": "Celestina",
+      "text": "Cuando el chico me vio con la bolsa abierta, le dije que buscaba una cuchara que se me había caído. Ahora hay una junto al dinero y, si la ve, puede pensar que por fin la encontré. Me han dado ganas de quitarla por eso, Julien. La dejo donde está y me siento en el otro extremo."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Je laisse la cuillère où elle est et je me sers avec la louche. En soulevant mon bol, j’ai attendu que tu lèves les yeux. Sers-toi ton deuxième bol si tu en veux encore. Le mien peut refroidir pendant que tu manges."
+    },
+    {
+      "voice": "Bruno Antony",
+      "text": "Recojo el monedero vacío y me levanto. Joaquín, cuando apartaste la silla pensé que podía esperar justo fuera. Desde ahí el chico no me vería mirar. Lo que quiero ver no es si coge el dinero. Es si coge el mío."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the judge who can make a billion contradictory laws take effect in one place, and the first animal that can cross that place without obeying the same law twice. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve put a billion laws about eating into effect at one table. Under some of them the first bite belongs to whoever cooked. Under others it belongs to whoever went longest without eating. I cooked the meal myself, and I’ve been alive for less than a minute."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "No, Bruno. I had the memory of chopping the onions before I had eyes. I’m making each law name the last person it depended on. The one that says Julien eats first has just named the person who washes his sleeves."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ve eaten a spoonful. A billion laws disagree about whether that paid a debt or incurred one. Julien, I liked the soup. I want a second bowl even if it makes the account worse. I’ve set the pot where you can reach it without coming around the table."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I’ve served my second bowl. Bruno, I’m coming outside with you. You can watch the money; I want to see which of those laws follows the bowl out of the room."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno Antony",
+      "text": "I hadn’t reckoned with needing both your hands for my bowl."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Joaquín Monegro",
+      "text": "I like that she moved your thumb instead of taking the envelope away."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julien Sorel",
+      "text": "I would have missed the dry sleeve. She did exactly the same thing to it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Celestina",
+      "text": "I want to know what you liked about hearing him ask twice."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Julien Sorel",
+        "lang": "fr",
+        "line": "Quand je lui ai enfin rapporté de la soupe, le couvercle fermait mal et j’en ai renversé sur ma manche. Ma mère m’a pris par le poignet. Elle m’a retroussé les deux manches, même celle qui était sèche.",
+        "translation": "When I finally brought her back some soup, the lid did not close properly and I spilled some on my sleeve. My mother took me by the wrist. She rolled up both my sleeves, even the one that was dry."
+      },
+      {
+        "id": "P2",
+        "voice": "Joaquín Monegro",
+        "lang": "it",
+        "line": "Mia nipote mi ha chiesto di tenerle ferma la busta mentre tirava fuori la lettera di sua madre. Ho premuto troppo e il foglio le si è strappato tra le dita. Mi ha spostato il pollice di un centimetro e ha continuato a tirare.",
+        "translation": "My niece asked me to hold the envelope still for her while she pulled out her mother's letter. I pressed too hard and the sheet tore between her fingers. She moved my thumb by a centimeter and kept pulling."
+      },
+      {
+        "id": "P3",
+        "voice": "Bruno Antony",
+        "lang": "it",
+        "line": "Il ragazzo è uscito col pugno chiuso. Mentre il giudice si metteva il cappotto, ho dovuto reggergli la scodella con tutte e due le mani. Il ragazzo mi ha tirato su una manica con la mano libera.",
+        "translation": "The boy came out with his fist closed. While the judge was putting on his coat, I had to hold his bowl for him with both hands. The boy pulled up one of my sleeves with his free hand."
+      },
+      {
+        "id": "P4",
+        "voice": "Celestina",
+        "lang": "it",
+        "line": "Il ragazzo si è seduto sulle scale con il cucchiaio. Mi ha chiesto di premere il pulsante della luce perché non voleva mangiare al buio. Dal piano di sopra potevo accenderla senza vederlo. Una volta ho aspettato apposta che me lo chiedesse di nuovo.",
+        "translation": "The boy sat on the stairs with the spoon. He asked me to press the light button because he didn't want to eat in the dark. From the floor above I could turn it on without seeing him. Once I waited on purpose for him to ask me again."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Julien Sorel",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bruno Antony",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Joaquín Monegro",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Celestina",
+        "candidate": "P1"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Julien Sorel",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bruno Antony",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Celestina",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Joaquín Monegro",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Mia nipote mi ha chiesto di tenerle ferma la busta mentre tirava fuori la lettera di sua madre. Ho premuto troppo e il foglio le si è strappato tra le dita. Mi ha spostato il pollice di un centimetro e ha continuato a tirare.",
+  "translation": "My niece asked me to hold the envelope still for her while she pulled out her mother's letter. I pressed too hard and the sheet tore between her fingers. She moved my thumb by a centimeter and kept pulling."
+}
