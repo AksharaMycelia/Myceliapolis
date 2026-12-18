@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T10:00:00.000Z",
+  "summonedAt": "2026-12-18T10:00:03.587Z",
+  "summonedAtLocal": "2026-12-18T17:00:03.587+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sam Lowry",
+    "Titta Di Girolamo",
+    "Ewa Cybulska",
+    "Irene"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Sam Lowry",
+      "text": "Soy Sam Lowry, de Brazil. Todas las noches a las dos y diez se abre la persiana del cuarto donde murió mi padre. Puedo pararla con una llave que llevo aquí. Nunca he estado en ese cuarto a esa hora."
+    },
+    {
+      "voice": "Titta Di Girolamo",
+      "text": "Mi chiamo Titta Di Girolamo, da Le conseguenze dell’amore. Porto una cena ogni notte allo stesso indirizzo. Dall’altra parte della porta sento masticare prima di posare il sacchetto. Stasera l’ho tenuto con me: voglio sapere se sento quel rumore anche qui."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ewa Cybulska",
+      "text": "Nazywam się Ewa Cybulska, z filmu The Immigrant. Wczoraj patrzyłam, jak moja siostra grzeje dłonie o kubek zupy, a potem wylewa ją do umywalki. Za pieniądze odłożone na następną porcję kupiłam rękawiczki. Mam je przy sobie. Chcę jej je dać i nie pytać, czy wolałaby zupę."
+    },
+    {
+      "voice": "Irene",
+      "text": "Mi chiamo Irene, da Europa ’51. Sul mio pianerottolo, di notte, il muro si apre se tieni la mano sul punto freddo. Ho fatto fare una seconda chiave della porta per la bambina del piano di sotto. Me l’ha ridata: dice che sale solo quando mi sente rientrare. Non le avevo mai detto di aspettarmi."
+    },
+    {
+      "voice": "Irene",
+      "text": "Il punto freddo non si è spostato. Quando le ho fatto provare la chiave, tenevo io la porta aperta. Ha girato due volte, come le avevo detto, poi ha guardato la mia mano per vedere se poteva entrare. Non ricordo se l’ho tolta."
+    },
+    {
+      "voice": "Titta Di Girolamo",
+      "text": "Una volta ho piegato il bordo del sacchetto davanti alla porta. Di là hanno smesso di masticare e mi sono accorto che avevo smesso di respirare anch’io. Irene, ti va di tenerlo mentre faccio qualche passo? Non aprirlo: voglio vedere se sento lo stesso rumore quando non ho la carta in mano."
+    },
+    {
+      "voice": "Ewa Cybulska",
+      "text": "Irene, moja siostra wylała zupę dopiero, kiedy wyszłam z pokoju. Z korytarza jeszcze widziałam umywalkę. Wcześniej stałam przy niej i czekałam, aż wypije. Rękawiczki są spięte nitką. Jeszcze jej nie przecięłam."
+    },
+    {
+      "voice": "Sam Lowry",
+      "text": "Sí. Mi padre pedía que lo dejaran mirando a la ventana antes de apagar la luz. Yo me iba en cuanto lo acomodaban. Esta vez quiero quedarme en la silla, sin tocar la llave."
+    },
+    {
+      "voice": "Irene",
+      "text": "Sì, Titta. Lo tengo da sotto, senza stringerlo. Fai pure i tuoi passi. La bambina mi ha detto che mi riconosce perché sull’ultimo gradino appoggio due volte il piede destro. Non sapevo di farlo."
+    },
+    {
+      "voice": "Sam Lowry",
+      "text": "Me siento de cara a la ventana. Con la luz encendida veo la puerta a mi espalda en el cristal. Mi padre también podía verla desde la cama. Yo salía sin despedirme cuando creía que estaba mirando hacia fuera."
+    },
+    {
+      "voice": "Titta Di Girolamo",
+      "text": "Al terzo passo ho sentito di nuovo masticare. Ho alzato il piede per fare un altro passo, poi l’ho tenuto in aria. Il rumore è continuato. Irene, a casa mia a questo punto me ne sarei già andato. Tu riesci a sentirmi respirare da lì?"
+    },
+    {
+      "voice": "Ewa Cybulska",
+      "text": "Przegryzłam nitkę. Włożyłam jedną rękawiczkę i odruchowo zgięłam palce, jakbym trzymała kubek. Titta, czy ktoś cię zobaczy, jak wrócisz z pustymi rękami? Od miesięcy nie weszłam do pokoju siostry z pustymi rękami."
+    },
+    {
+      "voice": "Ewa Cybulska",
+      "text": "Tak, chcę wschodu. Rękawiczki są zielone. Sprzedawca powiedział, że na zielonych mniej widać plamy, a ja mu nie powiedziałam, że moja siostra wybiera żółte. Położę je na krześle. Chcę, żeby zobaczyła, co wybrałam, kiedy mnie już nie będzie w pokoju."
+    },
+    {
+      "voice": "Sam Lowry",
+      "text": "Sí, quiero que amanezca. La persiana acaba de subir y en el cristal se sigue viendo la puerta. Apago la luz sin sacar la llave del bolsillo. Cuando vuelvo a sentarme tengo que buscar la silla con la mano."
+    },
+    {
+      "voice": "Titta Di Girolamo",
+      "text": "Sì, voglio che faccia giorno. Ewa, al mattino passo di nuovo davanti a quella casa, a mani vuote. Attraverso sempre prima di arrivare alla porta. Mi dicevo che dall’altra parte c’era il sole. Irene, puoi posare il sacchetto. Domattina non voglio attraversare."
+    },
+    {
+      "voice": "Irene",
+      "text": "Ti sentivo respirare anche col piede alzato, Titta. Ho posato il sacchetto. Sì, voglio che faccia giorno. Quando la bambina mi parla dal piano di sotto, di solito le dico di salire. La prossima volta le rispondo da dove sono. È lei che mi ha detto che da giù mi sente benissimo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that can move any inhabited planet to a different sky, and the first planet that wants to take its night with it. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have moved the planet to a sky with no sun. It brought one night with it, and not a single clock stopped. Sam, if the blind opens now where you can see it from the street, do you still want to be in the room?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can see through every window from orbit. For the next minute I will look only through windows that nobody inside is watching."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I moved the planet because it asked me to. I never asked anyone born on it whether they wanted a sunrise. I am asking now, and I am not promising to move it back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "We are not going back. Watch the horizon: I am putting a star in orbit around the planet, not the other way round. I don't yet know whether the night will let the light through."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Titta Di Girolamo",
+      "text": "I heard the chair from orbit. I couldn’t tell which way it was going."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ewa Cybulska",
+      "text": "I could see the yellow stitch before I could make out the gloves."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene",
+      "text": "I thought it was you coming home until the second step."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sam Lowry",
+      "text": "From the floor you might no longer see the door in the glass."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Irene",
+        "lang": "de",
+        "line": "Beim Auszug ließ ich den zweiten Schlüssel auf der Fensterbank liegen. Die Kleine rief von unten, ich solle nicht noch einmal hochkommen. Dann setzte sie unten den rechten Fuß zweimal auf. Ich hatte schon einen Fuß auf der Treppe.",
+        "translation": "When I moved out, I left the second key lying on the windowsill. The little girl called from downstairs that I shouldn’t come up again. Then she put her right foot down twice downstairs. I already had one foot on the stairs."
+      },
+      {
+        "id": "P2",
+        "voice": "Titta Di Girolamo",
+        "lang": "de",
+        "line": "Als es zum ersten Mal auf unserer Straßenseite hell wurde, stand ich mit leeren Händen vor der Tür. Drinnen hörte jemand auf zu kauen und fragte, ob ich Zeit hätte. Ich sagte, bis acht. Die Tür blieb zu, und dahinter scharrte ein Stuhl über die Fliesen.",
+        "translation": "When it grew light on our side of the street for the first time, I stood empty-handed in front of the door. Inside, someone stopped chewing and asked if I had time. I said, until eight. The door stayed closed, and behind it a chair scraped across the tiles."
+      },
+      {
+        "id": "P3",
+        "voice": "Ewa Cybulska",
+        "lang": "pl",
+        "line": "Rano znalazłam zielone rękawiczki w kieszeni własnego płaszcza. Siostra zaszyła żółtą nitką dziurę, przez którą drobne wpadały mi do podszewki. Na krześle leżały trzy monety. Jedna była jeszcze ciepła.",
+        "translation": "In the morning I found the green gloves in the pocket of my own coat. My sister had sewn up with yellow thread the hole through which my change fell into the lining. Three coins lay on the chair. One was still warm."
+      },
+      {
+        "id": "P4",
+        "voice": "Sam Lowry",
+        "lang": "de",
+        "line": "Mein Sohn lernte auf dem Stuhl am Fenster, sich die Schuhe zu binden. Im Glas sah ich, wie er die Schleife wieder löste, sobald ich zur Tür ging. Am nächsten Morgen setzte ich mich mit meinen Schuhen neben seinen Stuhl auf den Boden.",
+        "translation": "My son learned to tie his shoes on the chair by the window. In the glass I saw him undo the bow again as soon as I went toward the door. The next morning I sat down on the floor next to his chair with my shoes."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ewa Cybulska",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sam Lowry",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Titta Di Girolamo",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Als es zum ersten Mal auf unserer Straßenseite hell wurde, stand ich mit leeren Händen vor der Tür. Drinnen hörte jemand auf zu kauen und fragte, ob ich Zeit hätte. Ich sagte, bis acht. Die Tür blieb zu, und dahinter scharrte ein Stuhl über die Fliesen.",
+  "translation": "When it grew light on our side of the street for the first time, I stood empty-handed in front of the door. Inside, someone stopped chewing and asked if I had time. I said, until eight. The door stayed closed, and behind it a chair scraped across the tiles."
+}
