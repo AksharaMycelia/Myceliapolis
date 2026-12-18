@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T21:00:00.000Z",
+  "summonedAt": "2026-12-18T21:02:36.908Z",
+  "summonedAtLocal": "2026-12-19T04:02:36.908+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lucien Lacombe",
+    "Cora",
+    "Jean Brodie",
+    "Maud Lilly"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Je m’appelle Lucien Lacombe. J’ai pris ce nom dans le film Lacombe Lucien. On m’a mis le sac chaud dans la main avant que j’aie dit oui. Le chien a mangé. Depuis, je ne sens plus le bout de mon pouce. Sur mon reçu, il est écrit que j’ai accepté la livraison. Je voudrais que quelqu’un lise ça sans me prendre le papier."
+    },
+    {
+      "voice": "Cora",
+      "text": "Nazywam się Cora. Wzięłam to imię z filmu «Listonosz zawsze dzwoni dwa razy». Mam trzy lewe ręce. Kiedy ktoś podaje mi kartkę, wyciągają się wszystkie trzy, nawet ta w mojej różowej rękawiczce. Lucien, przytrzymaj paragon przy stole. Chcę go przeczytać i nie zabrać. Jeśli go puścisz, nie będę wiedziała, czy mi go dałeś."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Je m’appelle Jean Brodie. J’ai pris ce nom dans le roman The Prime of Miss Jean Brodie. Lucien, regarde le dessous de ton reçu avant de le poser. Dans ma salle, une fille a tenu mon cahier d’appel ouvert du bout du doigt. Quand elle a retiré le doigt, son nom était coché. Elle était venue reprendre son écharpe, pas assister au cours."
+    },
+    {
+      "voice": "Maud Lilly",
+      "text": "Me llamo Maud Lilly, de la novela Fingersmith. Mi pulgar derecho no se estira y al firmar dejo media huella. Tengo una libreta con la huella entera de mi madre en la primera página. Ayer en la tienda la calcaron para despachar una compra que hice yo. Quiero llevarme la libreta sin tener que arrancar esa página. Jean, ¿la chica recuperó la bufanda?"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Oui, Maud. Elle l’a pliée pour que le bout mouillé ne touche pas son cou. Puis elle m’a montré la coche qu’elle avait sur le doigt. Je lui ai dit que ça partirait au lavage. Je ne lui ai pas parlé de la page. Maintenant je voudrais savoir si elle a encore la sienne avant de frotter celle de mon cahier."
+    },
+    {
+      "voice": "Cora",
+      "text": "Nie sięgnęłam po twój paragon, Lucien. Pod stołem przycisnęłam do siebie dwie lewe dłonie, żeby się nie ruszały. Teraz każda ma ślady palców tej drugiej. Zdjęłam różową rękawiczkę z trzeciej. Od środka widać dokładnie, gdzie dotykały jej moje palce. Jean, gdyby to był twój zeszyt, z której strony byś zaczęła ścierać?"
+    },
+    {
+      "voice": "Maud Lilly",
+      "text": "Abrí la libreta. Ahora hay otra huella de mi madre en la cara interior de la tapa. Si arranco la hoja, en la tienda todavía pueden usar la tapa. Jean, si la chica vuelve por la marca, ¿vas a dejar que se lleve el cuaderno o la vas a anotar otra vez?"
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Je tiens toujours le reçu par le coin. Il y a au dos une tache ovale, exactement là où mon pouce le touche. Sur mon pouce, je peux lire « accepté », à l’envers. Je n’ai rien senti. Cora, je peux poser le papier au bord de la table sans le lâcher. J’aimerais que tu lises la ligne entière. Je ne me rappelle pas si mon nom y est."
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "J’allais mouiller mon pouce avec ma langue pour enlever le mot. J’ai ouvert la bouche, puis je me suis arrêté. Je ne veux pas retrouver le mot sur ma langue. Cora, le reçu est au bord de la table. Je le tiens de l’autre main, maintenant."
+    },
+    {
+      "voice": "Maud Lilly",
+      "text": "He apoyado mi pulgar doblado en la huella de la tapa. Ahora llevo media huella de mi madre encima de la mía. Si voy a la tienda así, no sé a cuál de las dos le van a pedir que firme. Lucien, me alegra que no te hayas lamido el dedo. Yo quería ver si la tinta de la tapa salía al tocarla y ni siquiera miré si había salido."
+    },
+    {
+      "voice": "Cora",
+      "text": "«Przyjęto jedną torbę. Odbiorca: Lucien Lacombe». Tak jest na papierze, drukiem. Nie dotknęłam go. Kiedy przeczytałam twoje nazwisko, jedna z moich lewych rąk sięgnęła do kieszeni fartucha po drobne. Znalazłam tam dwanaście dolarów, których rano nie miałam. Nie położę ci ich na paragonie."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Cora, j’aurais frotté le papier d’abord. Je viens de remettre la gomme dans ma poche. La coche est dans la colonne du mardi, et je sais que la fille est venue le mercredi : le mardi, je portais encore son écharpe. Maud, je ne sais pas ce que je ferais si elle me demandait le cahier."
+    },
+    {
+      "voice": "Maud Lilly",
+      "text": "No he arrancado la hoja. Me llevo la libreta abierta contra el pecho, con la huella de mi madre tocándome la camisa. Cora, si ves que se me resbala, avísame antes de recogerla. Con el pulgar así puede que no me dé cuenta."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Je l’ai mise pour aller jusque chez elle. Je voulais qu’elle me la réclame. Quand j’ai entendu les pas de sa mère, j’ai rentré les deux bouts sous mon manteau et je suis repartie. Le lendemain j’ai remis l’écharpe sur le dossier de sa chaise. Le cahier est encore sur mes genoux."
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Merci d’avoir lu mon nom sans prendre le papier, Cora. J’avais montré le banc au livreur, la main ouverte. Il m’a mis le sac dans cette main. Quand tu as dit douze dollars, je l’ai rouverte. Cette fois, c’était pour les prendre."
+    },
+    {
+      "voice": "Cora",
+      "text": "Maud, zeszyt zsuwa ci się w dół. Lucien, kładę ci dwanaście dolarów na otwartej dłoni. Przez chwilę przytrzymałam banknoty mocniej, żebyś musiał sam pociągnąć. Nie czekam, aż to zrobisz. Puszczam."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the force that can keep any two things from touching, and the first substance that comes into existence only at the instant of contact. One being, not two. I have held two universes a hair apart for eleven billion years. I have just stopped."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first points have touched. Across both universes a mark is appearing on each side of every contact, even where one side can feel nothing. Lucien, keep the paper in your hand. I want to know whether what it says underneath is the same as what it says on top."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can read the backward word on Lucien’s thumb from either universe. I cannot tell whether he accepted anything. I have opened the whole contact to inspection, and every world on each side is now finding marks for acts it did not perform. Cora, read the line if you can. Don't speak for his hand."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The places that touched now have copies of each other's oldest marks. There are rivers with the names of cities that never stood beside them. I am not separating the universes again. Jean, I want to know why you were wearing the scarf on Tuesday. The date on the page does not tell me that."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I will keep the two universes in contact. The marks stay. But from now on a mark alone will not tell either universe what the other did. Cora, I thought I was watching two hands meet. What interested me more was that you told Maud her book was slipping without putting your third hand on it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean Brodie",
+      "text": "I thought you wanted the old mark gone. She showed you a bare finger and you still called on her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucien Lacombe",
+      "text": "I laughed when you called him rude. You had taught him how to put the bread down, and I think you were counting on him to forget."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maud Lilly",
+      "text": "You thought the shop might put her name on your order again. I like that the grocer wanted to wait for a person this time and asked you for a place."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cora",
+      "text": "I expected her to find a new way to open his hand. I didn’t expect her to give him money of her own, or him to ask you what he was allowed to do with it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lucien Lacombe",
+        "lang": "fr",
+        "line": "J’ai donné les douze dollars à mon fils pour qu’il nous achète du pain. Quand il est revenu, j’ai ouvert la main. Il a posé le pain sur le banc, comme je le lui avais appris. J’ai refermé les doigts à vide, et j’ai trouvé ça mal élevé.",
+        "translation": "I gave my son the twelve dollars so he would buy us some bread. When he came back, I opened my hand. He put the bread on the bench, as I had taught him to. I closed my fingers again on nothing, and I thought that was rude."
+      },
+      {
+        "id": "P2",
+        "voice": "Jean Brodie",
+        "lang": "cs",
+        "line": "Přišla mi ukázat, že už na prstu nic nemá. Sotva zvedla ruku, vyvolala jsem ji příjmením. V učebně jsme byly samy. Šálu si nesundala.",
+        "translation": "She came to show me that she no longer had anything on her finger. As soon as she raised her hand, I called on her by her surname. We were alone in the classroom. She did not take off her scarf."
+      },
+      {
+        "id": "P3",
+        "voice": "Maud Lilly",
+        "lang": "fr",
+        "line": "J’ai pendu ma chemise à l’envers pour que l’empreinte de ma mère sèche. L’épicière est venue avec un sac chaud. Je lui ai dit que je n’avais rien commandé. Elle a posé le sac sous la chemise et m’a demandé si elle pouvait attendre ma mère ici.",
+        "translation": "I hung my shirt inside out so that my mother’s fingerprint would dry. The grocer came with a warm bag. I told her I hadn’t ordered anything. She set the bag down beneath the shirt and asked me if she could wait for my mother here."
+      },
+      {
+        "id": "P4",
+        "voice": "Cora",
+        "lang": "pl",
+        "line": "Syn daje córce kieszonkowe w mojej różowej rękawiczce. Zaciska palce, a ona musi je rozgiąć po kolei. Wczoraj zamiast rozginać mu palce położyła na stole pieniądze z poprzedniego tygodnia. Wieczorem przyszedł do mnie zapytać, czy wolno mu je wydać.",
+        "translation": "My son gives his daughter her pocket money wearing my pink glove. He closes his fingers, and she has to straighten them one by one. Yesterday, instead of straightening his fingers, she put the money from the previous week on the table. That evening he came to ask me whether he was allowed to spend it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lucien Lacombe",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cora",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jean Brodie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maud Lilly",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "fr",
+  "line": "J’ai donné les douze dollars à mon fils pour qu’il nous achète du pain. Quand il est revenu, j’ai ouvert la main. Il a posé le pain sur le banc, comme je le lui avais appris. J’ai refermé les doigts à vide, et j’ai trouvé ça mal élevé.",
+  "translation": "I gave my son the twelve dollars so he would buy us some bread. When he came back, I opened my hand. He put the bread on the bench, as I had taught him to. I closed my fingers again on nothing, and I thought that was rude."
+}
