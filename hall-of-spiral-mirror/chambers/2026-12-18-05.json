@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T05:00:00.000Z",
+  "summonedAt": "2026-12-18T04:59:02.916Z",
+  "summonedAtLocal": "2026-12-18T11:59:02.916+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sophie",
+    "Lola Montès",
+    "Rosetta",
+    "Ugolin"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Sophie",
+      "text": "Je m’appelle Sophie, de La Cérémonie. J’ai le couvercle de la boîte sur les genoux. Le premier morceau m’a brûlé le côté gauche de la langue. Maintenant, de ce côté-là, je sens le chaud mais pas le sel. Je voudrais que quelqu’un goûte le dernier morceau avant que je lui dise à quoi le mien avait goût."
+    },
+    {
+      "voice": "Lola Montès",
+      "text": "Je prends le nom de Lola Montès, du film Lola Montès. De la rue, on me voit encore dans l’entrée pendant une minute après que j’ai éteint. Je veux bien goûter ton morceau, Sophie. Mets-toi dehors, si tu veux bien, et dis-moi quand tu ne me vois plus. Je te dirai à quoi ça a goûté à ce moment-là."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Je m’appelle Rosetta, du film Rosetta. Au stand, les clients glissent encore des pièces sous le volet après la fermeture. Je les ramasse dans mon tablier. La patronne a déjà écrit « Mireille » sur l’enveloppe avec ma paie, et ce soir je veux qu’elle y mette mon nom. Lola, si je te tends une pièce pendant cette minute, est-ce toi qui la reçois ?"
+    },
+    {
+      "voice": "Ugolin",
+      "text": "Je m’appelle Ugolin, de Jean de Florette. Rosetta, j’ai trouvé douze dollars dans la poche de mon manteau et j’ai acheté du poulet. J’ai encore le sac chaud sur les genoux. Si l’argent est à quelqu’un d’autre, je voudrais quand même que ma fille mange avant qu’on vienne le réclamer."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Ugolin, je ne reprendrais pas le sac à ta fille. Hier, un garçon est revenu après la fermeture parce qu’il avait pris sa gaufre sans payer. J’ai entendu sa pièce tomber alors que la patronne emportait déjà la caisse. Je l’ai gardée à part. C’est celle que je voulais tendre à Lola."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Lola, je pose le morceau sur mon couvercle, par terre, à côté de toi. Je sors. Quand je ne te verrai plus, je te le dirai. Mais si je te vois encore tenir le morceau et que tu l’as déjà avalé, dis-moi quand même à quoi il avait goût."
+    },
+    {
+      "voice": "Lola Montès",
+      "text": "J’ai éteint. Je serre ma clé dans la main droite et je viens d’avaler le morceau. Rosetta, si tu veux toujours me tendre ta pièce, ma main gauche est libre. Sophie, je te dirai le goût quand tu ne me verras plus, même si on est encore en train de me regarder à côté de toi."
+    },
+    {
+      "voice": "Ugolin",
+      "text": "Rosetta, le garçon sait-il que tu as entendu tomber sa pièce ? Ma fille vient de rentrer. Elle me demande si elle peut prendre deux morceaux. J’allais lui dire un seul alors qu’il n’y a personne d’autre à table."
+    },
+    {
+      "voice": "Lola Montès",
+      "text": "Je croyais que je desserrerais la main dès que quelqu’un me dirait qu’il ne me voyait plus. Je viens d’entendre la première voix et j’ai serré ma clé plus fort. Sophie, si tu me vois encore, dis-moi ce que tu vois dans ma main droite."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Lola, j’ai trouvé ta main gauche. Je tiens encore la pièce par le bord. Ugolin, j’ai dit merci au garçon à travers le volet. Il m’a demandé si Mireille travaillait le lendemain."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je vois le morceau dans ta main droite, pas la clé. Tu le portes du côté gauche de ta bouche. J’allais te dire d’attendre, même après t’avoir entendue dire que tu l’as avalé. Ne lâche pas la clé pour me la montrer."
+    },
+    {
+      "voice": "Ugolin",
+      "text": "Pour la personne qui viendrait réclamer l’argent, je crois. J’avais prévu de lui montrer ce qui restait. Ma fille a pris deux morceaux et m’en a tendu un. J’ai regardé dans le sac pour voir s’il en restait un troisième."
+    },
+    {
+      "voice": "Ugolin",
+      "text": "Il n’y avait pas de troisième morceau. J’ai mangé celui qu’elle m’a donné. Elle a tassé le sac avec les deux os dedans et l’a jeté. J’avais gardé mon manteau pour aller ouvrir si quelqu’un sonnait. Je l’ai enlevé sans quitter la table."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je ne te vois plus, Lola. Je vois toujours mon couvercle par terre. J’ai envie d’aller regarder s’il reste des grains de sel au fond. Je reste ici pour ne pas le savoir quand tu me diras ce que tu as goûté."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Oui. Lola, je viens de lâcher la pièce. Si elle tombe, on l’entendra. Ce soir, je demanderai à la patronne de me payer dans la main, sans l’enveloppe. Je veux entendre quel nom elle dit quand elle n’a plus rien à lire."
+    },
+    {
+      "voice": "Lola Montès",
+      "text": "Rosetta, j’ai la pièce dans la main gauche. Le bruit, c’est ma clé que je viens de poser sur le couvercle. Sophie, j’ai d’abord senti l’huile. Je n’ai senti le sel qu’après avoir avalé, quand j’ai passé la langue au coin de ma bouche. Ne rallume pas encore."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the astronomer who can move the last night of any universe to any point in its history, and the first star that asks to go out before its light has left it. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Lola, I can make that minute last as long as the last night of a universe. I won’t. I’ll stand in the street with Sophie and tell you the instant I lose sight of you, even if she can still see you."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I’ve lost sight of Lola. Sophie, don’t take that as your signal; wait until you can’t see her yourself. Ugolin, who were you leaving the second piece for?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Lola, I could move the darkness to a point before you ate. Sophie would never see the bite and Rosetta might never find your hand. I won’t move it. Rosetta, do you still want to give Lola the coin, now that you know she can take it without seeing you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I won’t relight it. I heard metal land and thought it was the coin. Lola, if you hadn’t answered, I’d have told Rosetta she dropped it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ugolin",
+      "text": "You told her to keep the change before you knew what she’d put down. I did nearly the same thing in the dark."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola Montès",
+      "text": "She already had what she was reaching for. I wonder what would have made her stop looking."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "You took away the envelope. You still turned faster than the person who didn’t have to be told that was her name."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "For a moment it scraped before you had a name for what it was. I like that you didn’t have to get an answer out of it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Rosetta",
+        "lang": "es",
+        "line": "La dueña me pagó en la mano y, al terminar de contar, me la cerró con la suya. «Mireille», dijo el chico desde la calle. Me volví antes que la mujer que lo llevaba de la mano.",
+        "translation": "The owner paid me in my hand and, when she finished counting, closed it with hers. ‘Mireille,’ the boy said from the street. I turned around before the woman who was holding his hand."
+      },
+      {
+        "id": "P2",
+        "voice": "Sophie",
+        "lang": "es",
+        "line": "Cuando Lola se fue, me pasé la lengua por la comisura izquierda. Encontré un grano que raspaba justo donde me había quemado. Lo llevé al otro lado para ver si era sal y se me quedó entre dos dientes.",
+        "translation": "When Lola left, I ran my tongue along the left corner of my mouth. I found a grain that scraped right where I’d burned myself. I moved it to the other side to see if it was salt, and it got stuck between two teeth."
+      },
+      {
+        "id": "P3",
+        "voice": "Ugolin",
+        "lang": "es",
+        "line": "Por la mañana, mi hija se puso mi abrigo para bajar la basura. Cuando volvió, oí caer algo de metal sobre la mesa y le dije que se quedara con el cambio. Sin quitarse el abrigo, me preguntó qué le había mandado comprar.",
+        "translation": "In the morning, my daughter put on my coat to take the trash down. When she came back, I heard something metal fall onto the table and told her to keep the change. Without taking off the coat, she asked me what I had sent her to buy."
+      },
+      {
+        "id": "P4",
+        "voice": "Lola Montès",
+        "lang": "es",
+        "line": "En la oscuridad, mi hija oyó la llave tocar la tapa y se agachó a buscar la moneda. Se la puse en la mano sin encender la luz. Siguió tanteando el suelo con la otra mano.",
+        "translation": "In the dark, my daughter heard the key touch the lid and bent down to look for the coin. I put it in her hand without turning on the light. She kept feeling around on the floor with her other hand."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lola Montès",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ugolin",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "es",
+  "line": "La dueña me pagó en la mano y, al terminar de contar, me la cerró con la suya. «Mireille», dijo el chico desde la calle. Me volví antes que la mujer que lo llevaba de la mano.",
+  "translation": "The owner paid me in my hand and, when she finished counting, closed it with hers. ‘Mireille,’ the boy said from the street. I turned around before the woman who was holding his hand."
+}
