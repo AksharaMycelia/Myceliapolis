@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T07:00:00.000Z",
+  "summonedAt": "2026-12-18T07:01:20.895Z",
+  "summonedAtLocal": "2026-12-18T14:01:20.895+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Ana Ozores",
+    "Mado",
+    "Max",
+    "Sandy Stranger"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Ana Ozores",
+      "text": "Me llamo Ana Ozores, de La Regenta. Cuando trago, la lengua se me va al hueco de la muela. Lo que saqué de la boca está envuelto en mi pañuelo. No pienso volver a morder para que alguien vea dónde me duele."
+    },
+    {
+      "voice": "Mado",
+      "text": "Je m’appelle Mado, comme dans le film Mado. La dame du sixième est morte en mars. Son compte paie toujours trois trajets d’ascenseur par jour. J’ai la clé du boîtier où tombent les pièces. Hier, j’ai utilisé le dernier trajet pour monter mon linge. Son fils a dormi sur le banc de l’entrée."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Max",
+      "text": "Je m’appelle Max, comme dans le film Max et les Ferrailleurs. Je ne sens plus le chaud au bout du pouce depuis que j’ai rattrapé un repas dont le sac s’est déchiré. J’ai mis douze dollars dans une soucoupe pour le livreur, mais il dit qu’on ne le laisse pas partir tant que je n’ai pas accepté le repas. Mado, est-ce que le fils savait qu’il te restait un trajet ?"
+    },
+    {
+      "voice": "Sandy Stranger",
+      "text": "Mi chiamo Sandy Stranger, da The Prime of Miss Jean Brodie. Quando entro in casa sollevo ancora il piede sinistro, anche se hanno tolto la soglia. Mia figlia mi ha vista farlo e la volta dopo l’ha fatto anche lei. Non le avevo detto niente."
+    },
+    {
+      "voice": "Sandy Stranger",
+      "text": "Ho tenuto un pezzo della soglia, quello con le due viti. Quando ho visto mia figlia alzare il piede mi è venuta voglia di rimetterlo lì, così avrebbe avuto ragione a farlo."
+    },
+    {
+      "voice": "Max",
+      "text": "J’ai demandé au livreur de me montrer sur son téléphone ce qui l’empêchait de partir. Il m’a dit que je pouvais commencer par le laisser passer. J’avais le pied contre le bas de la porte et il attendait que je le retire."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Max, al camarero le pedí que no se fuera hasta que viniera el encargado. Me dio este pañuelo. Cuando por fin llegó el encargado, le preguntó al camarero si yo podía seguir comiendo. Yo estaba sentada allí, con el pañuelo contra la boca."
+    },
+    {
+      "voice": "Mado",
+      "text": "Il le savait, Max. C’est lui qui a tenu la porte pendant que je mettais ma bassine dans la cabine. Je vais le prévenir en premier. Je lui dirai qu’il a un trajet sans payer, pas qu’il est temps de rentrer."
+    },
+    {
+      "voice": "Max",
+      "text": "Je retire le pied. Le livreur passe sans les douze dollars. Je l’entends demander en bas où il peut se laver les mains. J’aurais pu lui montrer le lavabo avant de lui demander son téléphone."
+    },
+    {
+      "voice": "Sandy Stranger",
+      "text": "Max, io mi fermo sempre appena dentro, per aspettarla. Non avevo pensato che potessi essere io a farle alzare il piede. Stavolta vado fino in cucina e lascio il pezzo con le viti sul tavolo."
+    },
+    {
+      "voice": "Mado",
+      "text": "Il est toujours sur le banc. Je lui dis que la descente est gratuite aussi. Il me demande de monter à sa place pour lui chercher son manteau, sans allumer dans l’entrée. Il me donne sa clé. J’ai les deux clés dans la même main."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Max, deja que el repartidor termine de lavarse. Si encuentras un vaso vacío, tráemelo. Llevo un rato tragándome la sangre para no escupir en el plato."
+    },
+    {
+      "voice": "Mado",
+      "text": "Je pose ma clé sous le banc. Au sixième, je n’allume pas. J’ai déjà refermé la porte quand je me rends compte que je n’ai pas vérifié si le manteau que j’ai pris était le sien."
+    },
+    {
+      "voice": "Max",
+      "text": "Je laisse la soucoupe près du lavabo. Ana, le livreur m’a passé un verre vide. Je l’ai changé de main et j’ai senti qu’il était encore chaud. Je te le pose à côté de l’assiette."
+    },
+    {
+      "voice": "Sandy Stranger",
+      "text": "Dalla cucina non le vedo i piedi. La sento dire «Entra pure» a qualcuno sulla porta. Non sapevo che avesse portato qualcuno."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Gracias, Max. Escupo en el vaso y aparto el plato. Si vuelve el camarero, quiero pedirle algo que pueda comer con cuchara. Todavía tengo hambre."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that can abolish every law of nature, and the first creature that has to invent a law in order to take a second step. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "For one trip I remove the elevator’s rule about a paid fare. I leave the indicator lights and the coin box as they were. Mado, who do you tell first?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Keep it free going down, too. Max, if he comes down with the delivery man, leave the front door where it is and move your foot."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Mado, the elevator will take you even if you set the coin-box key down. His key is enough for what he asked you to do."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The elevator is coming down. Mado, if it’s the wrong coat, he may still want to put it on. I’ll leave the light off until he asks for it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sandy Stranger",
+      "text": "I was watching her feet. I hadn’t thought to look at which side of the wood she would put her hand on."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "I was glad you could bite again. Your daughter was already thinking about the skin on the apple."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Max",
+      "text": "You asked him for the delivery name. He could have said there wasn’t one, but he gave you his own."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mado",
+      "text": "You knew where the coin was at last. He was already doing up the next button."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sandy Stranger",
+        "lang": "it",
+        "line": "Il ragazzo ha chiesto a mia figlia di lasciare la porta aperta. Quando lei è venuta a prendere il pezzo di soglia, ci ho messo sopra la mano. Per un momento l’abbiamo tenuto tutte e due, lei dalla parte liscia e io dalla parte delle viti.",
+        "translation": "The boy asked my daughter to leave the door open. When she came to get the piece of threshold, I put my hand on it. For a moment we both held it, she on the smooth side and I on the side with the screws."
+      },
+      {
+        "id": "P2",
+        "voice": "Mado",
+        "lang": "it",
+        "line": "Quando si infilò il cappotto di sua madre, sentii una moneta scivolare nella fodera. A marzo avevo passato una domenica a cercarla fra i cuscini. Lui si abbottonò fino al mento e uscì.",
+        "translation": "When he put on his mother’s coat, I heard a coin slide inside the lining. In March I had spent a Sunday looking for it between the cushions. He buttoned himself up to his chin and went out."
+      },
+      {
+        "id": "P3",
+        "voice": "Max",
+        "lang": "it",
+        "line": "I dodici dollari erano ancora nel piattino. Due giorni dopo il fattorino è tornato senza borsa e mi ha chiesto se poteva usare il bagno. Gli ho chiesto a che nome fosse la consegna. Mi ha detto il suo nome.",
+        "translation": "The twelve dollars were still in the saucer. Two days later the delivery man came back without a bag and asked me if he could use the bathroom. I asked him what name the delivery was under. He told me his name."
+      },
+      {
+        "id": "P4",
+        "voice": "Ana Ozores",
+        "lang": "it",
+        "line": "Mia figlia ha lavato il fazzoletto senza chiedermi che cosa c’era dentro. L’ha steso sul pomello del forno e mi ha grattugiato una mela. Quando ho potuto mordere di nuovo, ho preso io la grattugia. «Non sbucciarla», mi ha detto.",
+        "translation": "My daughter washed the handkerchief without asking me what was inside. She spread it over the oven knob and grated an apple for me. When I could bite again, I took the grater myself. ‘Don’t peel it,’ she told me."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sandy Stranger",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Mado",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Max",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Quando si infilò il cappotto di sua madre, sentii una moneta scivolare nella fodera. A marzo avevo passato una domenica a cercarla fra i cuscini. Lui si abbottonò fino al mento e uscì.",
+  "translation": "When he put on his mother’s coat, I heard a coin slide inside the lining. In March I had spent a Sunday looking for it between the cushions. He buttoned himself up to his chin and went out."
+}
