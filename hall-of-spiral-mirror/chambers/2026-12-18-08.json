@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-18T08:00:00.000Z",
+  "summonedAt": "2026-12-18T08:01:30.210Z",
+  "summonedAtLocal": "2026-12-18T15:01:30.210+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Pepa Marcos",
+    "Gloria Swenson",
+    "César Soubeyran",
+    "Winnie Verloc"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Pepa Marcos",
+      "text": "Me llamo Pepa Marcos, de Mujeres al borde de un ataque de nervios. Cuando pago la cena de otra persona me devuelven una moneda. Se calienta en cuanto esa persona da el primer bocado. Ayer mi hijo me vio meter la mano en el bolsillo y se llevó el pan a la boca sin quitarse el abrigo."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Soy Gloria Swenson, de Gloria, la película de John Cassavetes. La mujer que me dio esta caja con mi nombre había fichado la salida seis minutos antes. Desde que cogí la caja por debajo no siento el calor en el pulgar izquierdo. Quiero que ella recupere esos minutos sin tener que esperar a que yo pruebe lo que hay dentro."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "César Soubeyran",
+      "text": "Je m’appelle César Soubeyran, de Jean de Florette. Il reste trois lignes vides dans mon registre. Tant qu’il en reste une, la porte de mon bureau reste entrouverte même quand je la ferme à clé. La femme qui nettoie l’escalier voulait y attendre son fils après son service. Je lui ai demandé son nom et elle est retournée s’asseoir sur une marche."
+    },
+    {
+      "voice": "Winnie Verloc",
+      "text": "Mi chiamo Winnie Verloc, da L’agente segreto di Joseph Conrad. Ho in tasca il mio cucchiaio. Ieri mi sono ustionata la lingua mentre mio fratello lo usava dall’altra parte della porta. Nostro zio mi ha chiesto se poteva entrare, e gli ho detto che mio fratello aveva finito. Non lo sapevo."
+    },
+    {
+      "voice": "Winnie Verloc",
+      "text": "Pepa, quando tuo figlio ha messo in bocca il pane, hai tolto la mano dalla tasca? Io non volevo che lo zio stesse a guardare mio fratello mangiare. Quando gli ho detto che aveva finito, è entrato a portargli via il piatto. La prossima volta non voglio essere io a dire quando si può aprire la porta."
+    },
+    {
+      "voice": "Pepa Marcos",
+      "text": "No. Esperé a sentir el calor. Después mi hijo me preguntó si podía llevarse la cena a su casa. Yo llevaba dos tenedores. Winnie, si le dices a tu tío que no sabes, ¿deja el plato donde está?"
+    },
+    {
+      "voice": "César Soubeyran",
+      "text": "J’ai porté ma chaise jusqu’à l’escalier. Quand elle a vu que j’allais la poser près d’elle, elle s’est levée pour balayer à cet endroit. J’ai remonté la chaise au bureau. Pepa, ton fils avait-il vu la deuxième fourchette avant de te demander s’il pouvait emporter le repas ?"
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "En la parada, en el banco que está de espaldas a la calle. El jueves un conductor la vio correr y volvió a abrir las puertas. Ella subió aunque ese autobús no iba a su casa. Si le llevas los minutos, no le pidas que se levante del banco."
+    },
+    {
+      "voice": "César Soubeyran",
+      "text": "Elle reconnaîtrait ma chaise. C’est elle qui a plié le carton sous le pied trop court. Si elle la trouvait sur le palier, elle la remonterait au bureau. Je pourrais sortir du bâtiment pendant qu’elle attend. Je ne sais pas si je pourrais m’empêcher de lui demander ensuite où elle s’est assise."
+    },
+    {
+      "voice": "Pepa Marcos",
+      "text": "No. Los dos iban en la misma servilleta. Se los ofrecí cuando se iba y me dijo que en su casa tenía. Pagué también la cena de hoy. Gloria, ¿me guardas la moneda hasta que salgamos? Si te pregunto si se ha calentado, no me contestes."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Sí. La pondré entre la caja y el pulgar izquierdo. Para saber si se calienta tendría que cambiar la caja de mano. Cuando salgamos, ¿te vienes conmigo por una calle que no pase por la parada?"
+    },
+    {
+      "voice": "Winnie Verloc",
+      "text": "No, Pepa. Quando gli dico che non lo so, lo zio mi passa lo strofinaccio e mi dice di andare a vedere senza scottarmi le mani. Mio fratello riconosce il mio modo di bussare e apre. Stasera gli do il cucchiaio prima che chiuda la porta. Poi scendo a buttare la spazzatura, anche se il sacco non è pieno."
+    },
+    {
+      "voice": "Winnie Verloc",
+      "text": "Ieri mio fratello mi ha rimesso il cucchiaio in tasca mentre avevo le mani nell’acqua dei piatti. Non mi ha detto niente della minestra. Io non gli ho chiesto se ne voleva ancora. Stasera, quando risalgo dalla strada, posso chiederglielo da fuori senza battere alla porta come faccio di solito."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Cuando dijiste que podía sentarse cualquiera, quise pedirte que escribieras el nombre de ella en el banco. No lo sé. En la tapa de la caja está el mío, escrito con su letra. No voy a volver a la cocina esta noche a preguntárselo."
+    },
+    {
+      "voice": "Pepa Marcos",
+      "text": "Sí, voy contigo. Toma la moneda. En esa calle hay un bar donde sirven tortilla. No he cenado. Ayer tampoco; pensaba comer lo que dejara él."
+    },
+    {
+      "voice": "César Soubeyran",
+      "text": "Son fils est arrivé pendant que je mettais mon manteau. Il m’a demandé si j’allais fermer. J’ai dit non. Il est remonté chercher le manteau de sa mère dans le placard à balais. Je ne savais pas qu’elle l’accrochait là. Je suis parti avec le mien sur le dos et les trois lignes sont restées vides."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can mint a new kind of time, and the first creature that can spend it only on something it cannot own. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve minted six minutes that no employer can put on a clock. Gloria, I can get them to the woman who handed you the box. Where should they reach her so she doesn’t have to spend them waiting for you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I put the six minutes on the bench, not on the bus schedule. The buses can leave without using them up. César, would the woman still get up if you put the chair there and walked away before she saw you?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Take the street that misses the stop. I already caught myself counting the minutes on the bench. Whoever sits there next, the six minutes won’t tell me what they did with them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "César, he went for her coat instead of finding her a chair. I’d like to see where they go, and I’m not going to follow them. The office stays open."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria Swenson",
+      "text": "You watched her eat the part people leave. Neither of you had to ask whether the coin was warm."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pepa Marcos",
+      "text": "I’d have watched for the coin. It hadn’t occurred to me that your mouth might be watching her hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Winnie Verloc",
+      "text": "He asked for two, not for you to come in. I hadn’t noticed how much he could do with the door still in his hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "César Soubeyran",
+      "text": "I wanted to give someone six minutes. Your son had been giving you evenings without showing you when they started."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Gloria Swenson",
+        "lang": "fr",
+        "line": "Au bar, j’ai retiré ma main de sous la boîte et la pièce a roulé sur le comptoir. Pepa l’a arrêtée avec le fond de son verre. Quand on lui a servi l’omelette, elle a mangé d’abord le bord trop cuit. Son manteau était encore boutonné.",
+        "translation": "At the bar, I took my hand out from under the box and the coin rolled across the counter. Pepa stopped it with the bottom of her glass. When they served her the omelet, she ate the overcooked edge first. Her coat was still buttoned."
+      },
+      {
+        "id": "P2",
+        "voice": "Pepa Marcos",
+        "lang": "fr",
+        "line": "La tortilla était encore trop chaude quand Gloria a mis la main dans sa poche. J’ai porté la fourchette à mes lèvres. Elle en a sorti ses lunettes, et j’ai reposé le morceau dans l’assiette.",
+        "translation": "The tortilla was still too hot when Gloria put her hand in her pocket. I brought the fork to my lips. She took out her glasses, and I put the piece back on the plate."
+      },
+      {
+        "id": "P3",
+        "voice": "Winnie Verloc",
+        "lang": "fr",
+        "line": "Du couloir, je lui ai demandé s’il voulait encore de la soupe. Il m’a demandé deux verres d’eau froide. Je lui ai passé les deux et il m’en a rendu un sans lâcher la porte. J’ai gardé une gorgée sur la langue jusqu’à ce qu’elle se réchauffe.",
+        "translation": "From the hallway, I asked him if he wanted more soup. He asked me for two glasses of cold water. I handed him both and he handed one back to me without letting go of the door. I kept a sip on my tongue until it warmed up."
+      },
+      {
+        "id": "P4",
+        "voice": "César Soubeyran",
+        "lang": "fr",
+        "line": "L’année où mon fils a pris son premier appartement, il m’a montré où il accrochait son manteau les soirs où il venait me chercher. C’était la patère du fond, dans le placard à balais. J’avais toujours cru qu’il arrivait au moment où je mettais le mien.",
+        "translation": "The year my son got his first apartment, he showed me where he used to hang his coat on the evenings when he came to pick me up. It was the hook at the back, in the broom cupboard. I had always thought he arrived just as I was putting mine on."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gloria Swenson",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Winnie Verloc",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Pepa Marcos",
+        "candidate": "P4"
+      },
+      {
+        "voice": "César Soubeyran",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gloria Swenson",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Winnie Verloc",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Pepa Marcos",
+        "candidate": "P4"
+      },
+      {
+        "voice": "César Soubeyran",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "fr",
+  "line": "La tortilla était encore trop chaude quand Gloria a mis la main dans sa poche. J’ai porté la fourchette à mes lèvres. Elle en a sorti ses lunettes, et j’ai reposé le morceau dans l’assiette.",
+  "translation": "The tortilla was still too hot when Gloria put her hand in her pocket. I brought the fork to my lips. She took out her glasses, and I put the piece back on the plate."
+}
