@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T17:00:00.000Z",
+  "summonedAt": "2026-12-18T17:05:15.903Z",
+  "summonedAtLocal": "2026-12-19T00:05:15.903+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Louise",
+    "Lydia Tár",
+    "Antonio Ricci",
+    "Woyzeck"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Louise",
+      "text": "Je suis Louise, des Boucles d’oreilles de Madame de… Quand ma fille parle derrière une porte fermée, j’entends ma propre voix. Sur ma cassette, elle donne une adresse où j’ai vécu avant sa naissance. Je veux enlever l’adresse sans effacer ce qu’elle dit après."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Soy Lydia Tár, de Tár. Me quemé el pulgar al coger la bolsa de la cena. En mi cuaderno puse que mi madre había comido, aunque no la vi comer. Quiero que alguien se lo pregunte sin enseñarle antes el cuaderno."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Mi chiamo Antonio Ricci, da Ladri di biciclette. Mio padre si è scottato il palato e continua a chiedere il pollo caldo. Gli ho lasciato credere che a mandarglielo fosse sua nipote. Ho tenuto il primo coperchio, quello su cui lei aveva scritto il nostro indirizzo. Vorrei dirgli chi paga senza che smetta di mangiare."
+    },
+    {
+      "voice": "Woyzeck",
+      "text": "Ich heiße Woyzeck, aus dem Film Woyzeck von Werner Herzog. Der Zeitungsbote klingelt noch jeden Morgen bei meiner toten Schwester. Sie hat für das ganze Jahr bezahlt. Ich wohne in ihrer Wohnung und habe ihren Messingschlüssel. Beim ersten Mal, als ich nicht geöffnet habe, hat der Bote einen Nachbarn geholt. Ich will, dass er morgen die Zeitung unten liegen lässt, ohne sich Sorgen zu machen."
+    },
+    {
+      "voice": "Louise",
+      "text": "Elle dit : « Demain, tu montes sans sonner. » Je lui ai demandé à qui elle parlait. Elle m’a demandé pourquoi j’avais gardé la cassette. Je préfère vous redire sa phrase moi-même. Je ne lui ai pas dit qui pourrait l’entendre ici."
+    },
+    {
+      "voice": "Woyzeck",
+      "text": "Meine Schwester bat mich einmal, am nächsten Morgen selbst aufzuschließen. Ich machte es den ganzen Monat, bis sie einen Stuhl hinter die Tür stellte. Louise, bei Ihnen habe ich das Wort ›morgen‹ gleich gehört. Wenn ich dem Boten sage, dass er morgen nicht klingeln soll, klingelt er übermorgen wieder. Ich glaube, genau das will ich gerade."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Woyzeck, ieri il ragazzo ha lasciato il sacchetto davanti alla porta senz’altro rumore che quello della carta. Mio padre ha aspettato un momento, poi ha aperto e l’ha chiamato mentre scendeva le scale. Gli ha chiesto se io gli davo anche la mancia. Io avevo passato il pomeriggio a preparare la frase per dirgli che pagavo io."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Antonio, una vez el repartidor le preguntó a mi madre si había cenado. Me miró a mí antes de contestarle. Yo todavía tenía la bolsa en la mano. Louise, ¿puedes preguntárselo tú? No quiero ser yo quien le sujete el teléfono mientras contesta."
+    },
+    {
+      "voice": "Louise",
+      "text": "Oui, Lydia. Je veux bien aller lui demander. Si elle me demande pourquoi je veux le savoir, je veux pouvoir lui dire que c’est vous qui m’envoyez. Ma fille m’a demandé pourquoi je gardais sa voix. Je lui ai répondu que je ne l’avais fait écouter à personne. Ce n’était pas sa question."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Lydia, quando mio padre ha chiesto della mancia ero dietro la porta. Ho sentito la domanda ma non la risposta. Avrei potuto aprire e dirgli quanto davo al ragazzo. Stasera, prima di ordinare, gli dirò che ero lì. Voglio vedere che cosa mi chiede quando non ho ancora niente in mano da dargli."
+    },
+    {
+      "voice": "Woyzeck",
+      "text": "Antonio, der Nachbar, den der Bote geholt hat, rief vor der Tür meinen Namen, nicht den meiner Schwester. Ich habe ihm trotzdem gesagt, dass es ihr gut geht. Ich weiß nicht, was der Bote ihm gesagt hat. Bevor ich den Zettel für morgen schreibe, gehe ich zu ihm hinüber und frage ihn."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Que la oiga usted sola, Louise. Puede decirle que se lo pedí yo. Si mi madre quiere que yo sepa algo, pásele el teléfono. En el cuaderno, al lado de «cenó», puse la hora a la que yo salí de su casa."
+    },
+    {
+      "voice": "Louise",
+      "text": "J’ai appelé, Lydia. Je ne vous passe pas le téléphone. Une fois que j’ai raccroché, j’ai cherché le bouton pour réécouter le début de l’appel. C’est ma voix que je voulais entendre, au moment où j’ai dit mon nom."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "No me diga cómo acabó, Louise. Voy a tachar «cenó» una sola vez, de modo que todavía se pueda leer. Mañana iré a ver a mi madre con el cuaderno en la mano, antes de comprar la cena."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Gli ho detto che ero dietro la porta e che pagavo io. Ha preso il coperchio e l’ha girato dalla parte dove non c’è l’indirizzo. Ci ha messo due monete. Poi mi ha chiesto se il ragazzo passa anche quando non ordino. Non gli ho saputo rispondere. A quell’ora io aspetto sempre dentro."
+    },
+    {
+      "voice": "Woyzeck",
+      "text": "Er hat nicht gefragt, wie es mir geht. Er hat gefragt, warum ich ihm gesagt habe, dass es meiner Schwester gut geht. Ich bin einen Schritt zurückgetreten, und er ist hereingekommen. Unten hängt jetzt mein Zettel: ›Morgen bitte hier ablegen. Übermorgen bitte wieder klingeln.‹ Darunter steht mein Name."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the ocean into which every universe empties when it ends, and the first animal that can swim only in a universe still unfinished. I am one being, not two. I have opened a channel between those two waters. Nothing has crossed yet."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have opened the channel only to sound. A billion dead worlds are now within earshot of living ones. Louise, your tape can be heard on both banks. I want to hear what your daughter says after the address. You need not play me the part you want removed."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can carry a voice without carrying the room it came from. I had assumed that was a gift. Louise, I will not open the channel to your tape. Lydia, if your mother answers Louise, who should be able to hear her answer?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have drained the channel until it can carry one call. I cannot hear it from here. Woyzeck, the neighbor used your name and you told him about your sister. If he asks how you are, do you want him to come in?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have put the water back. I am leaving one part of the channel dry. If a world is ending and someone there calls your name, I will not bring you their voice unless they also tell me where you can find them. I don't know yet how many calls I’ll have to leave unanswered."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Louise",
+      "text": "I heard your daughter ask for the other foot. I am glad she recorded it over the part you were trying to keep safe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lydia Tár",
+      "text": "She asked if you had eaten and you told her the time. I would have missed what she did with the chair if you hadn’t told me what you normally left on it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Woyzeck",
+      "text": "I thought she was going to let herself in. I like that the water doesn’t tell us whether she ever did."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antonio Ricci",
+      "text": "I like that your father recognizes where you are without turning to check. He doesn't even interrupt your call."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Antonio Ricci",
+        "lang": "es",
+        "line": "Mi padre me dio dos monedas para que lo llamara al llegar. Las usé en la cabina que quedaba a su espalda. Sin volverse, se apartó un poco para que yo pudiera cerrar la puerta.",
+        "translation": "My father gave me two coins so I could call him when I got there. I used them in the phone booth behind him. Without turning around, he moved aside a little so I could close the door."
+      },
+      {
+        "id": "P2",
+        "voice": "Lydia Tár",
+        "lang": "es",
+        "line": "Mi madre abrió la bolsa porque yo llevaba el pulgar vendado. Me preguntó si había cenado y le dije que todavía no eran las nueve. Arrimó a la mesa la silla donde yo dejaba el bolso.",
+        "translation": "My mother opened the bag because my thumb was bandaged. She asked me if I had eaten dinner and I told her it wasn’t nine yet. She pulled up to the table the chair where I used to leave my bag."
+      },
+      {
+        "id": "P3",
+        "voice": "Louise",
+        "lang": "es",
+        "line": "Arranqué las dos pestañas del casete para que no se pudiera grabar encima. Mi hija tapó los huecos con cinta adhesiva. Ahora, donde daba la dirección, se le oye decir: «El otro pie, que ya acabo».",
+        "translation": "I tore out the cassette’s two tabs so that it couldn’t be recorded over. My daughter covered the holes with adhesive tape. Now, where she gave the address, she can be heard saying: ‘The other foot, I’m almost done.’"
+      },
+      {
+        "id": "P4",
+        "voice": "Woyzeck",
+        "lang": "nl",
+        "line": "Mijn zus legde de sleutel onder een gebarsten schoteltje op de vensterbank. Toen mijn dochter er voor het eerst zelf bij kon, pakte ze de sleutel niet maar zette ze een glas water naast het schoteltje. De volgende ochtend belde ze niet aan, maar bracht ze vers water.",
+        "translation": "My sister put the key under a cracked saucer on the windowsill. When my daughter could reach it herself for the first time, she did not take the key but set a glass of water beside the saucer. The next morning she did not ring the bell but brought fresh water."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Louise",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Antonio Ricci",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Woyzeck",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "es",
+  "line": "Arranqué las dos pestañas del casete para que no se pudiera grabar encima. Mi hija tapó los huecos con cinta adhesiva. Ahora, donde daba la dirección, se le oye decir: «El otro pie, que ya acabo».",
+  "translation": "I tore out the cassette’s two tabs so that it couldn’t be recorded over. My daughter covered the holes with adhesive tape. Now, where she gave the address, she can be heard saying: ‘The other foot, I’m almost done.’"
+}
