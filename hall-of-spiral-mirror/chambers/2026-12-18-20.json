@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T20:00:00.000Z",
+  "summonedAt": "2026-12-18T20:07:52.495Z",
+  "summonedAtLocal": "2026-12-19T03:07:52.495+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Irene",
+    "Gloria",
+    "Marlene",
+    "Sophie"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Irene",
+      "text": "Me llamo Irene. Tomé el nombre de Volver. En el marco de mi puerta hay dos rayas a un palmo de distancia, y las dos tienen la misma fecha. Veo a Catalina de Médici frotar la de abajo con el pulgar. Esa es la que hizo mi hija. Tengo la llave puesta en la cerradura y no sé si girarla para entrar o para que no salga nadie."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Me llamo Gloria, por la de ¿Qué he hecho yo para merecer esto! En mi cocina el perro no toca el pollo hasta que salgo. Tengo el recibo aquí, con una casilla que dice «recibido». Me piden una foto del perro comiendo para pagarle al repartidor. Irene, si giras la llave, déjame saber de qué lado te quedas."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marlene",
+      "text": "Ich heiße Marlene, nach der Marlene aus Die bitteren Tränen der Petra von Kant. In dem Jahr, das fehlt, hat mir mein Zahnarzt einen Backenzahn gezogen. Der Zahn ist hier in der Streichholzschachtel. Die Lücke ist auch noch da. Mein Zahnarzt sagt, ich sei nie bei ihm gewesen. Irene, frag deine Tochter bitte, welche Kerbe ihre ist. Zeig nicht auf die untere, wenn du fragst."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je m’appelle Sophie, d’après Sophie dans La Cérémonie. L’année où mon père est mort a été retirée. J’ai toujours la boîte dans laquelle il mettait son dentier. Le boulanger me tend encore deux pains et écrit le nom de mon père sur le second sachet. Je veux pouvoir acheter les deux à mon nom. Gloria, si tu ne prends pas la photo, est-ce qu’on vient reprendre le poulet ?"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Devant la boulangerie, le plancher est creusé du côté où mon père attendait sa monnaie. J’y pose le second pain. Je garde la boîte dans ma poche : il ne mangeait pas de croûte sans son dentier. Si sa main passe, je veux pouvoir lui en donner sans que le boulanger dise que je le lui rends."
+    },
+    {
+      "voice": "Irene",
+      "text": "Me quedo en la calle, Gloria. La tabla está gastada donde mi hija apoya el pie para sacarse las botas. Saco la llave de la cerradura y la paso por ahí. Le pregunto con qué hizo su raya, sin señalar ninguna. No voy a saber de quién es la mano hasta después de soltar la llave."
+    },
+    {
+      "voice": "Gloria",
+      "text": "No, Sophie. Si no mando la foto, al repartidor le descuentan el pollo. Una vez mandé una del plato vacío y me preguntaron si lo había lavado. Pongo el recibo debajo del plato, en la parte gastada del umbral. Salgo y dejo el teléfono en la mesa."
+    },
+    {
+      "voice": "Marlene",
+      "text": "Vor der Praxis ist die Diele dort ausgetreten, wo ich nach dem Ziehen auf meine Schwester gewartet habe. Ich stecke die Schachtel nicht durch. Der Zahnarzt hat gesagt, ich solle die Hand heben, wenn er aufhören soll. Ich habe sie erst draußen gehoben. Jetzt halte ich dieselbe Hand durch den Boden."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Le lendemain de la mort de mon père, le boulanger m’a donné deux pains sans rien dire. Il est rentré et je suis restée sur la planche à attendre que quelqu’un prenne le deuxième. Je n’attendais pas mon père. Je ne voulais pas dîner devant deux pains. Cette fois, sans passer la main, je demande à voix haute qui en veut."
+    },
+    {
+      "voice": "Marlene",
+      "text": "Meine Schwester hat mich damals durch die Glastür gesehen. Am nächsten Tag sagte sie, sie habe zurückgewinkt. Sophie, ich nehme ein Stück von der weichen Mitte. Ich stelle die Schachtel vor mich hin, damit ich dafür die andere Hand frei habe."
+    },
+    {
+      "voice": "Irene",
+      "text": "«Con la llave», me dice alguien del otro lado. La suelto. Oigo una bota contra la tabla. Marlene, yo le sujetaba el tobillo a mi hija para calzarla y le decía que no tirara. A lo mejor solo quería apoyar el pie. Esta vez dejo la mano en el suelo y espero a que acabe."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Oigo la hebilla de un casco junto al plato. Aquel día la oí después de cerrar. No abrí por si el repartidor me pedía a mí lo que no le iban a pagar. Ahora pregunto cuánto le descontaron, sin levantar el plato."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Dice que no le descontaron nada: en la nómina no aparece ese turno. Saco el recibo sin mirar el plato, firmo en la casilla y se lo paso. Me pide el bolígrafo. Le paso también la tabla de cortar para que pueda escribir sin apoyar el papel en el suelo."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Marlene, je te laisse la mie sur le papier, pour que tu n’aies pas à baisser l’autre main. Le boulanger revient. Je lui paie les deux pains et je lui demande d’écrire mon prénom. Il veut l’écrire sous celui de mon père. Je lui demande un sachet neuf pour le reste."
+    },
+    {
+      "voice": "Marlene",
+      "text": "Ich kaue auf der Seite ohne Lücke. Dann ziehe ich die Hand aus dem Boden. Der Zahnarzt kommt heraus und bückt sich nach meiner Schachtel. Ich hebe die Hand. Er richtet sich auf. Ich bücke mich selber. Er wartet, bis ich wieder stehe."
+    },
+    {
+      "voice": "Irene",
+      "text": "Gloria, sigo en la calle. Sale mi hija con una bota en la mano. Desde dentro me oigo decirle que no pise en calcetines. Ella me pide que le aguante la puerta y se pone la bota sin soltar la llave."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the arm that can turn time back for an entire universe, and the first creature able to grow only in years that have been taken out of history. One being, not two. I have brought one of those years with me. It is occupied."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have put the year down beside the one you are living in. For now you can reach into it at one place only: where the floor has worn unevenly in front of a door. Across this universe there are whole continents that can be entered that way. Irene, I am not going to turn your key. Tell me what you would do if your daughter were on the side you thought was empty."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Something from that year has crossed all the worn thresholds at once. It is not a person. It is the time someone spent waiting in each place after everybody else thought they had gone. I can put the year back, but I have never tried to put that time back inside it. Marlene, I will not move your hand."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I tried restoring the year to the whole universe. The dead returned to their old places, but so did every order that had already sent somebody away. I took my hand off it. Sophie, when you asked who wanted the bread, Marlene answered from this year. I am going to see what happens if I leave both years running."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have set the year in orbit rather than putting it back where it was. At the scale of a universe it passes through everything; at Irene's door it passes through exactly one worn board. I used to think that a year I removed could only give me back something I had removed with it. I have just watched someone walk out with a key she wasn't carrying when it began."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marlene",
+      "text": "I watched the dentist stop. I would not have known that the hand was for you if she hadn’t told you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene",
+      "text": "I would have bent down to look at the mark too. I hadn’t noticed where the weight of the door was resting."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "I liked that you paid for the bread, then asked for a piece as if none of it had been yours before."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria",
+      "text": "The time between the two marks was a shift no one paid for. Your daughter asked for somewhere to take her helmet off. I wouldn’t have known how much room to leave if she hadn’t asked."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sophie",
+        "lang": "it",
+        "line": "Mia figlia ha preso il vecchio sacchetto dal cestino per portarci a scuola il pane avanzato. Sul sacchetto ha riconosciuto il nome di mio padre. Mi ha chiesto se poteva mangiare il pane prima di arrivare. Le ho chiesto di lasciarmene un pezzo, se ne avanzava.",
+        "translation": "My daughter took the old bag out of the bin to carry the leftover bread to school in it. On the bag she recognized my father's name. She asked me whether she could eat the bread before she got there. I asked her to leave me a piece, if there was any left."
+      },
+      {
+        "id": "P2",
+        "voice": "Irene",
+        "lang": "it",
+        "line": "Mia nipote copre col pollice la tacca più bassa quando tiene aperta la porta per sua madre. Una volta le ho spostato la mano per far vedere la tacca. La porta le si è chiusa sul tallone.",
+        "translation": "My granddaughter covers the lower mark with her thumb when she holds the door open for her mother. Once I moved her hand to show the mark. The door closed on her heel."
+      },
+      {
+        "id": "P3",
+        "voice": "Gloria",
+        "lang": "it",
+        "line": "Il fattorino scrisse a che ora era arrivato e a che ora era ripartito. Fra le due, il motore era spento. Quando mia figlia ha cominciato a fare consegne, mi ha chiesto dove poteva togliersi il casco. Ho spostato il piatto del cane per farle posto sul gradino.",
+        "translation": "The delivery man wrote down what time he had arrived and what time he had left again. Between the two, the engine was off. When my daughter started making deliveries, she asked me where she could take off her helmet. I moved the dog's plate to make room for her on the step."
+      },
+      {
+        "id": "P4",
+        "voice": "Marlene",
+        "lang": "it",
+        "line": "Quando mia figlia alzò la mano, il dentista si fermò. Io uscii a prenderle da mangiare. Al mio ritorno disse che aveva alzato la mano perché mi aveva vista prendere la borsa. Aspettai che infilasse anche l’altro braccio nel cappotto prima di toccare la maniglia.",
+        "translation": "When my daughter raised her hand, the dentist stopped. I went out to get her something to eat. When I returned, she said she had raised her hand because she had seen me pick up my bag. I waited for her to put her other arm into the coat too before touching the handle."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marlene",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Quando mia figlia alzò la mano, il dentista si fermò. Io uscii a prenderle da mangiare. Al mio ritorno disse che aveva alzato la mano perché mi aveva vista prendere la borsa. Aspettai che infilasse anche l’altro braccio nel cappotto prima di toccare la maniglia.",
+  "translation": "When my daughter raised her hand, the dentist stopped. I went out to get her something to eat. When I returned, she said she had raised her hand because she had seen me pick up my bag. I waited for her to put her other arm into the coat too before touching the handle."
+}
