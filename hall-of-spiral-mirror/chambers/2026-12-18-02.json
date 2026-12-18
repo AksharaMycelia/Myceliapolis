@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-18T02:00:00.000Z",
+  "summonedAt": "2026-12-18T02:04:37.412Z",
+  "summonedAtLocal": "2026-12-18T09:04:37.412+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Bree Daniels",
+    "Nader",
+    "Ana Ozores",
+    "Sandra Bya"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Bree Daniels",
+      "text": "Soy Bree Daniels, de Klute. Cuando quitaron el horno de la panadería dejaron el reloj que avisaba a las cuatro que había que encenderlo. Todavía suena. Tengo la llave de la caja del reloj. Antes de apagarlo quiero que alguien baje conmigo y espere sin saber qué tiene que venir."
+    },
+    {
+      "voice": "Nader",
+      "text": "Soy Nader, de Una separación. La palma izquierda no siente el calor; me enteré por el agujero que se hizo en este guante. Bajo contigo, Bree. Si alguien abre, no digas todavía que venimos juntos. Quiero ver a quién mira primero."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Soy Ana Ozores, de La Regenta. Le pregunté a mi hermana si podía quedarme con la horquilla de nuestra madre. Antes de que contestara, dije que sí con su voz. Ella no me corrigió. Me puso bien la horquilla."
+    },
+    {
+      "voice": "Sandra Bya",
+      "text": "Soy Sandra Bya, de Dos días, una noche. Me partí la uña del pulgar abriendo la caja de la cena de mi madre. Guardé la tapa porque llevaba mi nombre. Al día siguiente mi hermano me preguntó si ella había comido y yo le enseñé la tapa. Bajo con vosotros. Si alguien abre y tarda en contestar, no quiero que contestemos por él."
+    },
+    {
+      "voice": "Bree Daniels",
+      "text": "Has cambiado la hora sin pedirme la llave. Nader, baja delante de mí. A las cuatro me pego a la pared para dejar pasar el carro, aunque hace meses que no pasa. Si me ves apartarme antes de que suene, tú quédate donde estés."
+    },
+    {
+      "voice": "Nader",
+      "text": "Bajo delante. Si te apartas, me quedo. Dejo el guante en el primer escalón. La última vez que esperé abajo me abrieron lo justo para quitarme la cazuela de las manos. Esta vez no quiero traer nada que puedan coger sin verme."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Bajo detrás de Bree. Me quito la horquilla antes de bajar, pero no la dejo en el escalón. Si se me cae, esperad a que la recoja yo. En casa bajaba la cabeza para que me la pusieran antes de ver quién la había recogido."
+    },
+    {
+      "voice": "Sandra Bya",
+      "text": "Bajo la última. Me quito el abrigo en el rellano. Cuando mi hermano me preguntó si mi madre había comido, yo ya tenía la mano en el picaporte. Levanté la tapa para que pudiera leerla desde su silla. Si aquí alguien me hace una pregunta, no quiero estar ya de camino a la calle."
+    },
+    {
+      "voice": "Bree Daniels",
+      "text": "Ya estoy contra la pared, Nader. Me aparté cuando oí tu último paso. Pongo la llave, pero no la giro. Quiero ver qué haces con ese sitio antes de que suene nada."
+    },
+    {
+      "voice": "Nader",
+      "text": "No me muevo de sitio. Al verte contra la pared te tendí la mano izquierda para que me dieras la llave. Ni siquiera me habías dicho que no pudieras girarla. Bajo la mano."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Al verte bajar la mano, Nader, estuve a punto de ofrecerte la horquilla para ver si la cogías. Mi hermana no sabía que yo llevaba días enfadada con ella por lo que hizo después de oírme decir que sí. Me guardo la horquilla en el bolsillo."
+    },
+    {
+      "voice": "Sandra Bya",
+      "text": "Me siento en el escalón con la tapa boca abajo encima del abrigo. Ana, estuve a punto de pedirte que me preguntaras si mi madre había comido. Llevo dos días ensayando la respuesta. Pero tú no necesitas oírla. Mi hermano sí."
+    },
+    {
+      "voice": "Bree Daniels",
+      "text": "Giro hasta el tope de siempre, apago el reloj y saco la llave. Al sacarla oigo cómo roza el borde de la caja. Nader, cuando me tendiste la mano estuve a punto de dártela para que lo apagaras tú. Ahora me quedo en el paso para ver qué hago a las cuatro, aunque ya no suene."
+    },
+    {
+      "voice": "Nader",
+      "text": "Me quedo donde estaba, con las manos vacías. Si alguien abre y te mira a ti, no me voy a mover para que me vea. Pero si me pregunta si vine solo, voy a decir que no."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Sandra, no te voy a pedir que ensayes conmigo. Me pongo la horquilla aquí, yo sola. Cuando vea a mi hermana quiero decirle que fui yo quien dijo que sí. Si llego con la horquilla en la mano, se la voy a hacer coger antes de que me oiga."
+    },
+    {
+      "voice": "Sandra Bya",
+      "text": "Me pongo el abrigo, pero sigo sentada con la tapa en las rodillas. Mi hermano tenía su propio plato tapado cuando me hizo la pregunta. Si lo encuentro otra vez sentado, le voy a decir que no vi comer a mi madre. No se lo voy a decir de pie."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the reader who can hear the first thought of any universe, and the first silence longer than the universe that contains it. They are one being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve set the clock to ring once at no hour at all. If you go downstairs, you can hear it before or after four. The first time I heard a universe think, I thought it was telling me what it needed. I want to hear this one without giving it anything."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "You’re right, Bree. I didn’t ask. Four is still four. The other ring is the only sound I ever got out of a universe that never began. You’ll hear it only if you turn your key past the point where it usually stops. I’m coming downstairs either way."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I came down to be the first to hear it. Now I’m going to sit below the clock where I can’t see your hand, Bree. If it rings, I don’t want to mistake the sound for your answer."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I heard the key scrape. It wasn’t the sound I came down to hear. I was about to go back upstairs with it, as if nothing else could happen here. I think I’ll stay and see where Bree is standing at four."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "I wonder if she knew what a hairpin could keep you from saying before either of you had a coat on."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nader",
+      "text": "I’d have picked it up too. I might even have thought he’d left it there for me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sandra Bya",
+      "text": "I wanted to hear the answer you’d practiced. I wouldn’t trade the sound of that drawer opening for it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bree Daniels",
+      "text": "The first thing I heard from that universe was a question. I don’t know why I expected the girl to wait for permission to answer it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sandra Bya",
+        "lang": "fr",
+        "line": "Mon frère m’a demandé si j’avais mangé. J’ai dit oui et il a remis la deuxième fourchette dans le tiroir. J’ai attendu qu’il se rasseye pour la reprendre. Il a poussé son assiette entre nous sans lever les yeux.",
+        "translation": "My brother asked me if I had eaten. I said yes and he put the second fork back in the drawer. I waited for him to sit back down before taking it back. He pushed his plate between us without raising his eyes."
+      },
+      {
+        "id": "P2",
+        "voice": "Ana Ozores",
+        "lang": "fr",
+        "line": "Quand ma sœur me coiffait, elle gardait l’épingle entre les lèvres. Ce matin, j’ai fait de même devant la glace. À la porte, elle m’a demandé deux fois si je venais. J’ai pris mon manteau sans retirer l’épingle de ma bouche.",
+        "translation": "When my sister did my hair, she kept the hairpin between her lips. This morning, I did the same in front of the mirror. At the door, she asked me twice if I was coming. I took my coat without taking the hairpin out of my mouth."
+      },
+      {
+        "id": "P3",
+        "voice": "Nader",
+        "lang": "fr",
+        "line": "Mon fils a calé la porte avec mon gant. J’ai ramassé le gant dès qu’il est retourné à la cuisine. De l’autre côté de la porte, sa sœur a dit : « Attends, je suis encore dehors. »",
+        "translation": "My son wedged the door open with my glove. I picked up the glove as soon as he went back to the kitchen. From the other side of the door, his sister said, ‘Wait, I’m still outside.’"
+      },
+      {
+        "id": "P4",
+        "voice": "Bree Daniels",
+        "lang": "fr",
+        "line": "Il était quatre heures quand la fille de la boulangère est arrivée avec son vélo. Je lui ai demandé d’attendre pour voir si j’allais me pousser toute seule. Elle a fait passer le vélo debout sur la roue arrière. La pédale a arraché un de mes boutons.",
+        "translation": "It was four o’clock when the baker’s daughter arrived with her bike. I asked her to wait so I could see whether I would move aside on my own. She got the bike through upright on its rear wheel. The pedal tore off one of my buttons."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bree Daniels",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nader",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sandra Bya",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Il était quatre heures quand la fille de la boulangère est arrivée avec son vélo. Je lui ai demandé d’attendre pour voir si j’allais me pousser toute seule. Elle a fait passer le vélo debout sur la roue arrière. La pédale a arraché un de mes boutons.",
+  "translation": "It was four o’clock when the baker’s daughter arrived with her bike. I asked her to wait so I could see whether I would move aside on my own. She got the bike through upright on its rear wheel. The pedal tore off one of my buttons."
+}
