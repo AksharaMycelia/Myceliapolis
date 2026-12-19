@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T08:00:00.000Z",
+  "summonedAt": "2026-12-19T08:00:40.813Z",
+  "summonedAtLocal": "2026-12-19T15:00:40.813+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Harry Caul",
+    "Michel",
+    "Bruno Cortona",
+    "Hélène"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Harry Caul",
+      "text": "Ho preso il nome Harry Caul da The Conversation. Nel vetro vedo Caterina de’ Medici. Quando parla, sul mio nastro si sente la mia voce. Stamattina l’ho fatta parlare e, quando ho riavvolto, mi sono sentito dire il mio indirizzo. Prima di consegnare questa bobina voglio sentirmi dire una cosa che non so."
+    },
+    {
+      "voice": "Michel",
+      "text": "J’ai pris le nom de Michel dans Pickpocket, de Robert Bresson. Le jour où le livreur a nourri mon chien, il a tapé deux fois sur sa gamelle avec l’ongle. Depuis, mon chien ne vient plus quand je l’appelle : il faut que je tape sur la gamelle. J’ai gardé le ticket, mais il n’y a pas le nom du livreur. Harry, sur votre bande, est-ce qu’on entend quelqu’un respirer après l’adresse ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bruno Cortona",
+      "text": "Me llamo Bruno Cortona, de Il sorpasso. La caja que me dejó mi madre todavía paga el almuerzo de mi hermano. Desde que él murió, la moneda sólo cae si me siento en su silla y me trago el primer bocado. El viernes probé a sentarme en otra silla y la mujer que trae la comida se quedó de pie hasta que me cambié. Hoy quiero que cobre sin tener que verme comer."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai pris le nom d’Hélène dans Les Dames du bois de Boulogne. La dernière fois, j’ai signé à la place du livreur pour qu’il soit payé. J’ai gardé le double. Depuis, à l’heure de sa tournée, j’ai dans les doigts le froid de ses poignées de vélo. Michel, est-ce qu’on vous a demandé de signer avant ou après que votre chien a mangé ?"
+    },
+    {
+      "voice": "Michel",
+      "text": "Après. Le livreur était encore accroupi. Il tenait la gamelle pendant que le chien léchait le fond. J’ai signé lentement. Je savais qu’il ne se relèverait pas tant que j’aurais son stylo. Hélène, est-ce qu’il pouvait toucher son argent si je gardais le ticket ?"
+    },
+    {
+      "voice": "Bruno Cortona",
+      "text": "He apartado la silla de mi hermano de la mesa. Si abre la caja en la puerta, tendré que pedirle que se quede. Hasta hoy siempre he podido hacer que espere sin pedírselo. Michel, si le hubiera devuelto el bolígrafo antes de que el perro acabara, ¿cree que habría seguido sujetando el cuenco?"
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Sì, Michel. Dopo il numero civico si sente qualcuno prendere fiato. Ho fermato il nastro a metà di quel respiro e ho smesso di respirare anch’io. Caterina nel vetro ha continuato a parlare. Ho aspettato qualche secondo prima di far ripartire il nastro, perché volevo vedere se sarebbe stata lei a chiedermelo."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Oui, si votre signature était passée sur le double. Je peux vous montrer le mien, mais ne le prenez pas. Chaque fois que je le mets dans la main de ma fille, le froid cesse dans la mienne. Hier elle a pris ses moufles avant que je lui demande de le tenir."
+    },
+    {
+      "voice": "Michel",
+      "text": "Je ne sais pas, Bruno. La gamelle glissait sur le carrelage. J’avais sorti le torchon que je mets dessous d’habitude, et je l’ai remis dans ma poche. Hélène, posez votre double sur la table, si vous voulez. Je voudrais regarder où votre main a appuyé. Sur mon ticket, j’ai percé le papier au début de mon nom."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai cru qu’elle me disait oui d’avance. Je n’ai pas attendu qu’elle dise quoi que ce soit. Ne mettez pas son nom sur le papier. Michel, je pose le double devant vous. J’ai repassé sur mon nom parce que je ne voyais rien en dessous, et que le livreur attendait dans le couloir."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Ho lasciato finire il respiro. La mia voce dice: «Mi apre? Ho le mani occupate». Ho abbassato gli occhi sulle mie mani, invece di guardare quelle di Caterina. Avevo ancora il pollice sul tasto."
+    },
+    {
+      "voice": "Bruno Cortona",
+      "text": "La mujer ha llamado con el codo. Le he abierto y me ha puesto la caja en los brazos. Iba a pedirle que se quedara cuando me preguntó si podía sentarse. Le he dado mi silla. Me ha pedido un vaso de agua y se lo voy a traer antes de preguntarle cuándo piensa abrir la caja."
+    },
+    {
+      "voice": "Bruno Cortona",
+      "text": "Ha dejado la caja cerrada. Me ha preguntado si mañana quiero que vuelva aunque no traiga comida. Le he dicho que sí antes de que acabara de hablar. Después le he preguntado si ella quería volver. Ha terminado el agua y todavía tiene el vaso en la mano."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Ho tolto la bobina, poi ho aperto e ho tenuto ferma la porta col piede. Caterina non è entrata. Ha chiamato una persona che era ancora giù per le scale, e stavolta il mio indirizzo l’ho sentito dire con la sua voce. Ho ritirato il piede prima di sapere chi stava salendo."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’écris sous mon nom : « Je n’ai pas fait la tournée. » Laissez-lui son argent. Michel, je reprends le double. Le froid est revenu, et en cherchant ma poche j’ai trouvé les moufles de ma fille. Je ne sais pas si elle les y a mises pour moi ou pour la prochaine fois."
+    },
+    {
+      "voice": "Michel",
+      "text": "Au dos de mon ticket, j’écris : « J’avais gardé son stylo. » Puis je mets le torchon sous la gamelle et je tape une fois. Mon chien lève la tête. Jusqu’ici je n’avais jamais attendu entre les deux coups."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can change any law of the universe after it has taken effect, and the first consequence that changes what I am capable of wanting. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Bruno, I paid the woman just now. I did not pay for the lunch. I bought her the right to decide when the box opens, and she is on her way here with it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can make the first signature on every contract belong to whoever will ultimately bear its cost. I cannot make their hand willing. Hélène, before I change it: when your daughter fetched the mittens, what did you take that to mean?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I changed my mind about signatures. I turned the box over in my own hands before I paid her; the old account still says the coin never fell. From now on the account can be correct without cancelling the payment. There are already whole treasuries arguing about which of the two they are holding."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Michel, I heard the first knock. I’ll leave time for the second without requiring one. Harry, the person on the stairs is still climbing. I do not own the landing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "I thought the mittens were the thing she’d hidden. You put her hand in the pocket without telling me why it was there. I prefer not knowing yet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "I wonder how many years you heard that spoon and thought it was only your own hand making the noise. She knew a tape wouldn’t put you in the chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno Cortona",
+      "text": "She came back for the spoon, not to check on him. I hadn’t thought about what only a forgotten object would let her see."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "It mattered that she didn’t make another hole. You had left her exactly enough room to get the thread through yours."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Michel",
+        "lang": "pl",
+        "line": "Moja córka oddała mi klucz do mieszkania, przywiązany nitką do paragonu. Przewlekła nitkę przez dziurę w moim nazwisku. Zapytałem, czy chce go oddać, ale klucz był już w mojej kieszeni.",
+        "translation": "My daughter gave me back the key to the apartment, tied by a thread to the receipt. She had drawn the thread through the hole in my surname. I asked whether she wanted to give it back, but the key was already in my pocket."
+      },
+      {
+        "id": "P2",
+        "voice": "Harry Caul",
+        "lang": "it",
+        "line": "Mia nipote ha registrato quello che si sente da dentro quando chiudo la porta. Non mi ha fatto ascoltare il nastro: mi ha fatto sedere al suo posto. Quando è uscita, ho sentito il cucchiaino battere contro il piattino. Aveva chiuso piano, come le avevo insegnato.",
+        "translation": "My granddaughter recorded what can be heard from inside when I close the door. She didn’t have me listen to the tape: she had me sit in her place. When she went out, I heard the teaspoon tap against the saucer. She had closed the door gently, as I had taught her."
+      },
+      {
+        "id": "P3",
+        "voice": "Bruno Cortona",
+        "lang": "it",
+        "line": "Quando tornò senza il pranzo, mio figlio le chiese se aveva mai visto mio fratello mangiare. «Aspettava sempre che me ne andassi», gli disse. «Una volta tornai a riprendere il cucchiaio, e il piatto era ancora pieno.»",
+        "translation": "When she came back without the lunch, my son asked her whether she had ever seen my brother eat. ‘He always waited for me to leave,’ she told him. ‘Once I came back to get the spoon, and the plate was still full.’"
+      },
+      {
+        "id": "P4",
+        "voice": "Hélène",
+        "lang": "it",
+        "line": "Mia figlia ha infilato una mano nella mia tasca mentre cercavo il doppio. Le ho detto che le muffole erano nell’altra. Non ha cambiato tasca. Mi ha tenuto la mano finché ho aperto le dita.",
+        "translation": "My daughter slipped a hand into my pocket while I was looking for the duplicate. I told her the mittens were in the other one. She didn’t switch pockets. She held my hand until I opened my fingers."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Bruno Cortona",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "it",
+  "line": "Quando tornò senza il pranzo, mio figlio le chiese se aveva mai visto mio fratello mangiare. «Aspettava sempre che me ne andassi», gli disse. «Una volta tornai a riprendere il cucchiaio, e il piatto era ancora pieno.»",
+  "translation": "When she came back without the lunch, my son asked her whether she had ever seen my brother eat. ‘He always waited for me to leave,’ she told him. ‘Once I came back to get the spoon, and the plate was still full.’"
+}
