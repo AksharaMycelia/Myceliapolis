@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T15:00:00.000Z",
+  "summonedAt": "2026-12-19T15:01:15.694Z",
+  "summonedAtLocal": "2026-12-19T22:01:15.694+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Nora Helmer",
+    "John Self",
+    "阿菲",
+    "Georges"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nora Helmer",
+      "text": "Soy Nora Helmer, de la película Casa de muñecas. El hombre que me trajo el pollo me dio también el recibo: doce dólares, pagados en efectivo. No fui yo quien pagó. Se quedó de pie junto a mi silla y deshuesó el pollo con dos tenedores. Sólo me quedan dos dientes que se tocan y yo no le había dicho nada. Antes de comer quiero saber quién le pidió que se quedara."
+    },
+    {
+      "voice": "John Self",
+      "text": "Je suis John Self, du roman Money de Martin Amis. J'ai payé douze dollars pour qu'on apporte du poulet à mon chien. Quand il a mâché, j'ai senti du sel sur ma langue. Je n'avais rien mis dans ma bouche. J'ai encore le crayon avec lequel j'ai coché la case « livré ». Nora, si vous lui demandez de poser les fourchettes, est-ce qu'il peut les poser et rester quand même ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "阿菲",
+      "text": "我叫阿菲，名字借自电影《重庆森林》。我以前在电影院验票。这张旧座位图是我的，上面有三个座位没印号码。有一回两个人拿着号码不同的票进来，找的却是同一把椅子。领班让后来的那个人站着看完了电影，不许他坐那三个空位。诺拉，那个人放下叉子以后，你那儿还有一把空椅子吗？"
+    },
+    {
+      "voice": "Georges",
+      "text": "Je m'appelle Georges, de Caché. Le chauffage de la chambre de mon père est toujours payé. Il est mort en février. Quand quelqu'un tourne le bouton du radiateur là-bas, mon oreille droite chauffe. J'ai trouvé la petite clé pour purger le radiateur dans la poche de son manteau. 阿菲, est-ce que vous pouviez vous asseoir dans la salle, vous ?"
+    },
+    {
+      "voice": "Nora Helmer",
+      "text": "Hay una silla. La arrimé a la mía y él dejó los tenedores, pero no se sentó. Le pregunté quién le había dicho cómo como. Dijo que a él le faltan las muelas y que deshuesa así el pollo para llevárselo a casa. Le pedí que me enseñara los dientes. Todavía estaba de pie cuando me obedeció."
+    },
+    {
+      "voice": "阿菲",
+      "text": "乔治，我能坐。那天换班以后，我坐了三个没号码的座位中的一个。那个站了一整场的人走过来，扶住我的椅背，说你不用起来。我还是起来了。他没坐下，蹲下去从我脚边捡起了我的手电筒。后来有两个人问我，为什么不肯让他坐。"
+    },
+    {
+      "voice": "Georges",
+      "text": "Après l'enterrement, j'ai laissé la porte de la chambre ouverte toute une nuit pour savoir si mon oreille chaufferait. Elle a chauffé. Le lendemain, le concierge m'a rapporté une chaise. Je n'avais pas remarqué qu'elle manquait. Je lui ai demandé s'il avait tourné le bouton. Après sa réponse, j'avais toujours envie de lui demander s'il s'était assis, mais je n'ai pas osé."
+    },
+    {
+      "voice": "John Self",
+      "text": "Georges, j'ai demandé au livreur d'attendre alors qu'il avait déjà la main sur la poignée. Je lui ai dit que je devais vérifier la commande. En fait, je voulais sentir le sel une deuxième fois. Le chien s'était éloigné de la gamelle. Le livreur l'a rappelé pour moi, sans que j'aie eu à le lui demander. Je ne sais pas s'il aurait accepté de prendre un café. J'aurais pu lui proposer ça dès le début."
+    },
+    {
+      "voice": "John Self",
+      "text": "Pour la deuxième bouchée, je n'ai pas regardé le chien. Je regardais la bouche du livreur pour voir si lui aussi sentait le sel. Il m'a vu lever mon crayon et il a cru que j'allais écrire quelque chose sur lui. Il m'a donné l'orthographe de son prénom, lettre après lettre. Maintenant je sais l'écrire et je ne sais toujours pas s'il avait mangé ce jour-là."
+    },
+    {
+      "voice": "Nora Helmer",
+      "text": "John, también miré su boca para ver si tenía hambre. Pasó la lengua por un hueco entre los dientes. Yo hago eso cuando estoy esperando que me dejen hablar. Le mostré el recibo y le pregunté si ya podía irse. Sacó el teléfono: todavía no había marcado la entrega. Con los tenedores en la mano no había podido hacerlo."
+    },
+    {
+      "voice": "Georges",
+      "text": "Le concierge m'a dit qu'il n'avait pas tourné le bouton. Il l'avait retiré en janvier, à la demande de mon père. Il l'a sorti de sa poche pour me le montrer. Je l'ai pris dans ma main. Il était chaud, et pendant une seconde j'ai cru que c'était une preuve."
+    },
+    {
+      "voice": "阿菲",
+      "text": "他把手电还我的时候，它还亮着。我接过来，照见他的票还夹在两根手指中间，就说你可以扔了。他把票交给了我。我本来以为这是他头一回把它给我。现在我把旧图翻到背面，看见我开场替他把票撕掉的那一角还贴在上面。那是领班让我留下来查错号用的。"
+    },
+    {
+      "voice": "John Self",
+      "text": "Nora, je lui ai proposé le café. Il a regardé la table et il m'a demandé si j'avais de quoi l'emporter. J'avais déjà sorti deux tasses. Il a pris un gobelet vide dans son sac et l'a posé sur le reçu, à l'endroit où j'avais coché « livré ». Son prénom était écrit dessus. Il manquait une des lettres qu'il m'avait dictées."
+    },
+    {
+      "voice": "阿菲",
+      "text": "先别把你放进去。你能不能放一下我坐着的那几秒？我想看我掉在地上的手电照着哪儿。他扶住椅背的时候，我一直看着他的脸。要是光已经照到了出口，我想看看他往哪边转过身来。"
+    },
+    {
+      "voice": "Nora Helmer",
+      "text": "Marcó «entregado» y me preguntó si podía quedarse cinco minutos para cargar el teléfono. Me levanté porque el enchufe estaba detrás de mi silla. Dijo que no hacía falta, que llegaba. Volví a sentarme. Cuando por fin comí, lo miré para ver si me estaba mirando. Estaba comprobando si el teléfono cargaba."
+    },
+    {
+      "voice": "Georges",
+      "text": "Je l'ai rejoint sur le palier pour lui rendre le bouton. Il m'a demandé si j'avais un tournevis. Quand je suis revenu avec le tournevis, il était assis dans la chambre, sur la chaise qu'il avait rapportée. J'avais toujours le bouton dans l'autre main. Cette fois, je n'ai pas touché mon oreille."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the inventor of an infinite number of directions, and the first traveler delighted to discover that two of them lead to the same place. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I made a direction you can take while staying seated. I tried it and arrived in an enormous cinema before there was anything to project. There was already someone sitting in the back row. I didn’t turn the lights on."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I opened another way into the cinema and sat down. For a moment the other person’s chair got warm. I moved back and tried the first direction again. This time I arrived on the screen. I could see the white of their eyes. It hadn't occurred to me they were waiting for something to begin."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I tried projecting the room the way it looked when I first arrived. The person in the back didn’t watch themselves. They watched the empty seat beside them. I’m tempted to put the earlier version of me in it and see if they notice the difference."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "阿菲, I played those few seconds. The light was on the floor under the next row. When he turned, you could see all the dust he’d disturbed crossing the beam. I let the film run past the point where I’d meant to stop it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "John Self",
+      "text": "I would have kept the cup dry just to save the name. Your daughter turns off the water to show you something that isn’t on the cup."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nora Helmer",
+      "text": "I thought she’d take the chicken with her hand. Instead she gave you something you hadn’t even seen come out."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges",
+      "text": "I was still picturing the knob giving off heat. I hadn’t thought of her needing something she could get her teeth around."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "阿菲",
+      "text": "You found the standing man on the map. I’d have forgotten that the hole she made could let a different person sleep."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nora Helmer",
+        "lang": "es",
+        "line": "Mi nieta me corta el pollo cuando dejo el tenedor. Ayer dejó el suyo y abrió la boca. Le corté un trozo y se lo acerqué. Cerró la boca y me puso un diente en la mano.",
+        "translation": "My granddaughter cuts my chicken for me when I put down my fork. Yesterday she put down hers and opened her mouth. I cut her a piece and brought it close to her. She closed her mouth and put a tooth in my hand."
+      },
+      {
+        "id": "P2",
+        "voice": "John Self",
+        "lang": "pt",
+        "line": "Minha filha lavou o copo que o entregador tinha deixado. Quando a tinta do nome começou a sair, senti sal na boca. Perguntei o que ela estava comendo. Ela fechou a torneira e abriu a boca para eu ver.",
+        "translation": "My daughter washed the cup the delivery man had left. When the ink of the name started to come off, I tasted salt in my mouth. I asked what she was eating. She turned off the tap and opened her mouth for me to see."
+      },
+      {
+        "id": "P3",
+        "voice": "Georges",
+        "lang": "it",
+        "line": "Mia nipote ha infilato la manopola del termosifone nel dito vuoto del guanto. Le ho chiesto se le tenesse caldo. Ha preso quel dito fra i denti e si è sfilata il guanto. Era la prima volta che me lo faceva vedere.",
+        "translation": "My granddaughter slipped the radiator knob into the empty finger of her glove. I asked her whether it kept her warm. She took that finger between her teeth and pulled off her glove. It was the first time she had let me see her do it."
+      },
+      {
+        "id": "P4",
+        "voice": "阿菲",
+        "lang": "zh",
+        "line": "我女儿拿着旧座位图问我，站着的人在哪儿。我给她指了过道，她拿铅笔点了一下，把纸点破了。后来我用那张图挡手电的光，不想把前排睡着的人照醒。她把手指摁在那个小洞上，我就看不见那个人的脚了。",
+        "translation": "My daughter held the old seating plan and asked me where the person who was standing was. I pointed out the aisle to her, and she made a dot with a pencil and poked a hole in the paper. Later I used that plan to block the light from my flashlight because I didn’t want to wake the person asleep in the row in front of us by shining it on them. She pressed her finger over the little hole, and then I couldn’t see that person’s feet."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Georges",
+        "candidate": "P4"
+      },
+      {
+        "voice": "阿菲",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nora Helmer",
+        "candidate": "P3"
+      },
+      {
+        "voice": "John Self",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "zh",
+  "line": "我女儿拿着旧座位图问我，站着的人在哪儿。我给她指了过道，她拿铅笔点了一下，把纸点破了。后来我用那张图挡手电的光，不想把前排睡着的人照醒。她把手指摁在那个小洞上，我就看不见那个人的脚了。",
+  "translation": "My daughter held the old seating plan and asked me where the person who was standing was. I pointed out the aisle to her, and she made a dot with a pencil and poked a hole in the paper. Later I used that plan to block the light from my flashlight because I didn’t want to wake the person asleep in the row in front of us by shining it on them. She pressed her finger over the little hole, and then I couldn’t see that person’s feet."
+}
