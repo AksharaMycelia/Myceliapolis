@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T05:00:00.000Z",
+  "summonedAt": "2026-12-19T05:01:19.843Z",
+  "summonedAtLocal": "2026-12-19T12:01:19.843+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Vera Drake",
+    "Tom Ripley",
+    "Marcello Clerici",
+    "Bruno"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Vera Drake",
+      "text": "Je m’appelle Vera Drake, comme dans le film Vera Drake. On a rayé la cour de mon carnet de tournées, mais le jeudi suivant j’y ai encore porté un repas. Le portail m’a coincé le pouce et je n’en sens toujours pas le bout. Je voudrais que quelqu’un me voie déposer la boîte, sans rester pour voir qui la prend."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Sono Tom Ripley, dal romanzo Il talento di Mr. Ripley di Patricia Highsmith. Mio padre aveva pagato in anticipo le consegne del giovedì. Da quando abbiamo murato il cancello, il macellaio passa la busta al figlio, che entra dal retro. Posso guardarti, Vera. Dimmi dove devo mettermi perché tu possa vedermi andare via."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Mi chiamo Marcello Clerici, da Il conformista. Mia madre ha cucito il nostro vecchio indirizzo all’interno del mio colletto. La strada non è più sulle carte, ma a volte mi accorgo che ci sto andando senza aver deciso di andarci. Caterina de’ Medici ha fatto per leggere il colletto e io ho alzato il mento prima che me lo chiedesse. Vera, posso venire con te fino al cancello? Se svolto prima, non chiamarmi subito."
+    },
+    {
+      "voice": "Bruno",
+      "text": "J’ai pris le nom de Bruno dans le film L’Enfant. Quand on me remercie d’avoir payé un repas, je n’arrive plus à avaler tant que l’autre n’a pas fini de manger. J’ai le ticket de jeudi dans ma poche. Vera, je voudrais pouvoir t’attendre du côté de la rue un jour où je n’apporte rien."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Ho ancora in tasca il gancio del cancello. Il figlio del macellaio mi ha chiesto di metterlo sul muro per poter lasciare la busta dalla strada. Stavo per dirgli di no: da quando fa il giro viene a sedersi in cucina per due minuti. Bruno, non gli ho mai chiesto se verrebbe anche senza la busta."
+    },
+    {
+      "voice": "Vera Drake",
+      "text": "Qu’il me voie retirer les deux mains. Quand le portail m’a pris le pouce, quelqu’un de l’autre côté a tiré sur la boîte et j’ai serré plus fort. Je ne sais toujours pas si cette personne essayait de prendre le repas ou de me dégager. Tom, si tu remets le crochet, vérifie que la boîte tient dessus, puis pars sans m’attendre."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Vera, terrò le mani in tasca. Una volta una donna mi ha toccato il colletto e io le ho porto la borsa della spesa. Mia madre mi toccava lì prima di prenderla. La donna voleva solo staccare un filo, ma ha preso la borsa perché pensava che glielo stessi chiedendo. Abbiamo fatto un pezzo di strada insieme prima che mi venisse in mente di chiederle di ridarmela."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Tom, je peux venir jeudi sans boîte, mais je ne suis pas le fils du boucher. La dernière fois qu’on m’a proposé une chaise sans me demander ce que j’apportais, j’ai sorti mon ticket. La femme m’a laissé debout pendant qu’elle allait chercher ma commande. Si tu me proposes une chaise, je vais essayer de m’asseoir avant de mettre la main dans ma poche."
+    },
+    {
+      "voice": "Vera Drake",
+      "text": "Si Tom te donne une chaise, mets-la où je pourrai te voir, Bruno. Depuis que je me suis coincé le pouce, ma fille se lève dès qu’elle m’entend ouvrir le placard. Hier j’ai sorti les assiettes avant qu’elle arrive. Quand elle les a vues sur la table, elle m’a demandé qui était venu m’aider."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Dopo. Le ho detto che mi servivano le chiavi e mi ha ridato la borsa. In quel punto non c’era più una porta da anni. Bruno, il giorno dopo ho rifatto quel pezzo di strada con la borsa vuota. Quando l’ho vista, l’ho tenuta davanti a me con tutte e due le mani."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Vera, ho tolto le mani e ho aspettato che la scatola smettesse di oscillare. Il gancio regge. Bruno, ti ho lasciato la mia sedia sul marciapiede, dove Vera può vederti. Quella del ragazzo è ancora in cucina. Adesso vado. Se qualcuno bussa sul retro, oggi non sarò io ad aprire."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Je me suis assis avant de mettre la main dans ma poche. Un homme de l’autre côté de la rue m’a demandé si j’attendais la boîte. J’ai dit que j’attendais Vera. Il m’a demandé si je pouvais lui garder sa place. Je n’avais pas remarqué qu’il faisait la queue."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Vera, ho svoltato prima del cancello. La donna della borsa veniva dall’altra parte della strada. Non avevo la borsa, così mi sono sbottonato il colletto e le ho fatto vedere l’indirizzo. L’ha letto senza toccarmi e mi ha chiesto se ci abitavo ancora. Le ho detto di sì. Non abito lì da trent’anni."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Je lui ai dit que je garderais sa place, pas qu’il y aurait à manger. Il m’a remercié et j’ai pu avaler tout de suite. Il a voulu me laisser son sac pour marquer sa place. Je ne l’ai pas pris. Maintenant, si quelqu’un me demande où commence la queue, c’est moi qui devrai lui répondre."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Mi ero seduto sul gradino della farmacia. Quando è passato il figlio del macellaio, senza la busta, ho battuto il palmo sul gradino per fargli posto. Mi ha preso la mano e mi ha aiutato ad alzarmi. In piedi gli ho chiesto se potevamo sederci tutt’e due."
+    },
+    {
+      "voice": "Vera Drake",
+      "text": "Bruno, Tom a mis la boîte sur le crochet. J’ai voulu la reprendre pour que tu me voies la déposer moi-même. Quand j’ai levé la main, l’homme en tête de la queue a levé la sienne. Je me suis assise à même le trottoir, avec mon carnet fermé sur les genoux."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the atlas that can show every road that could ever be built, and the first road that opens only after it has been erased from every map. One being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[I erase a road connecting two continents on a planet without ships. It opens at both ends. At the first bend, travellers hear the surf from a coastline that is no longer on any map.] Vera, qu’est-ce que tu voudrais que Tom voie, au juste, avant de partir ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The first crossing brings two different tides to the same coast. One set of travellers asks me to put the road back on the map so they can tell their children how they arrived. A child is already walking to meet them from the other direction.] Marcello, quella donna ti ha restituito la borsa prima o dopo che gliel’hai chiesta?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The child reaches the crossing but does not see the travellers. She sees a line of people waiting for the tide to turn. It has not occurred to them that they might be standing on a road.] Bruno, tu peux lui garder sa place sans lui promettre que Vera apportera quelque chose."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[I put the high-water marks on the map, but not the road. The child makes the crossing without looking down. The next set of travellers are walking along the shore with her, waiting to see where she will turn.] Vera, est-ce que tu peux rester assise si le premier homme prend la boîte sans te regarder ?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "La prima volta non c’era niente nella sua mano. La seconda hai scoperto che cosa aspettava dalla tua."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "Non ti ha chiesto di arrivare dall’altra parte. Ti ha fatto spazio qui."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno",
+      "text": "J’avais envie qu’elle t’attende. Je ne sais pas ce que j’attendais d’elle en voulant ça."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera Drake",
+      "text": "Tu savais apporter le repas sans l’entendre. Cette fois elle a attendu que tu sois là pour faire le bruit."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marcello Clerici",
+        "lang": "es",
+        "line": "La mujer que leyó la dirección cosida en mi camisa vino el domingo con su nieta. La niña se sentó en el escalón de la puerta tapiada y me preguntó dónde me sentaba yo. Le dije que antes vivía al otro lado. La niña se hizo a un lado para dejarme pasar.",
+        "translation": "The woman who read the address sewn into my shirt came on Sunday with her granddaughter. The girl sat on the step of the bricked-up door and asked me where I sat. I told her I used to live on the other side. The girl moved aside to let me pass."
+      },
+      {
+        "id": "P2",
+        "voice": "Tom Ripley",
+        "lang": "es",
+        "line": "Le firmé el recibo al hijo del carnicero la primera vez que vino sin bolsa. El jueves siguiente tuve que pedirle que se sentara dos veces: la primera se quedó de pie mirando mi bolígrafo.",
+        "translation": "I signed the receipt for the butcher’s son the first time he came without a bag. The following Thursday I had to ask him to sit down twice: the first time he stayed standing, looking at my pen."
+      },
+      {
+        "id": "P3",
+        "voice": "Bruno",
+        "lang": "fr",
+        "line": "Quand j’ai appris à ma fille à traverser la rue, je lui ai dit de me lâcher la main une fois de l’autre côté. La première fois, elle a lâché ma main au milieu. J’ai cru qu’elle s’était trompée; c’était moi qui m’étais arrêté.",
+        "translation": "When I taught my daughter to cross the street, I told her to let go of my hand once she was on the other side. The first time, she let go of my hand in the middle. I thought she had made a mistake; I was the one who had stopped."
+      },
+      {
+        "id": "P4",
+        "voice": "Vera Drake",
+        "lang": "fr",
+        "line": "Dans le tiroir il y a deux boîtes : prends celle qui ferme mal si tu veux laisser à manger sans réveiller personne. Ma fille tapait deux fois sur le couvercle de l’autre quand elle ne savait pas encore parler. Une fois, j’ai mis le repas devant elle avant qu’elle tape. Elle a attendu que je me rassoie, puis elle a tapé deux fois.",
+        "translation": "There are two boxes in the drawer: take the one that doesn’t close properly if you want to leave food without waking anyone. My daughter used to knock twice on the lid of the other one when she couldn’t speak yet. Once, I put the meal in front of her before she knocked. She waited until I sat back down, then she knocked twice."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vera Drake",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Bruno",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Dans le tiroir il y a deux boîtes : prends celle qui ferme mal si tu veux laisser à manger sans réveiller personne. Ma fille tapait deux fois sur le couvercle de l’autre quand elle ne savait pas encore parler. Une fois, j’ai mis le repas devant elle avant qu’elle tape. Elle a attendu que je me rassoie, puis elle a tapé deux fois.",
+  "translation": "There are two boxes in the drawer: take the one that doesn’t close properly if you want to leave food without waking anyone. My daughter used to knock twice on the lid of the other one when she couldn’t speak yet. Once, I put the meal in front of her before she knocked. She waited until I sat back down, then she knocked twice."
+}
