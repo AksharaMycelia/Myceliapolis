@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T10:00:00.000Z",
+  "summonedAt": "2026-12-19T10:02:56.830Z",
+  "summonedAtLocal": "2026-12-19T17:02:56.830+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Zampanò",
+    "Norma Desmond",
+    "Igor",
+    "Hélène"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Zampanò",
+      "text": "Mi chiamo Zampanò, da La strada. Da quando è morto l’uomo che pagava la cena, il cuoco mi lascia il piatto sul banco, ma lo ritira se non firmo a nome del morto. La penna è mia; il cane ne ha masticato il cappuccio. Oggi voglio che il piatto resti lì anche se non firmo."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Je m’appelle Norma Desmond, de Sunset Boulevard. Chez moi, il faut soulever la porte par la poignée pour l’ouvrir. Catherine de Médicis tient la poignée de l’autre côté. Je l’ai déjà vue tenir cette porte pour quelqu’un qui n’avait pas le droit de sortir. J’ai ma clé dans la main. Zampanò, est-ce qu’il te laisse toucher l’assiette avant que tu signes ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Igor",
+      "text": "Je m’appelle Igor, de La Promesse. Le chien a fini son poulet. J’ai gardé le ticket, et il se lève chaque fois que je le déplie. Zampanò, prends-le si tu veux. Il est marqué payé, et il n’y a aucun nom."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je m’appelle Hélène, des Dames du bois de Boulogne. À la cantine de ma mère, j’ai déjà payé deux repas sans donner de nom. On a posé les deux assiettes devant moi. Ma mère a ouvert la bouche quand j’ai pris ma cuillère. Je ne m’en étais même pas aperçue avant que la serveuse me le fasse remarquer. J’ai gardé la cuillère dans ma poche. Igor, est-ce qu’il se lève aussi quand quelqu’un d’autre déplie le ticket ?"
+    },
+    {
+      "voice": "Zampanò",
+      "text": "Sì, Norma. Posso toccare il bordo, ma dall’altra parte il cuoco ci tiene due dita. Igor, mostrami il biglietto senza darmelo. Il tuo cane ha già mangiato con quel biglietto; voglio vedere se al cuoco basta leggerlo per togliere le dita."
+    },
+    {
+      "voice": "Igor",
+      "text": "Zampanò, je tiens le ticket assez près pour que le cuisinier puisse le lire. Hélène, le chien s’est levé avant que je déplie le papier. Il ne regarde pas ma main. Il regarde les deux doigts sur l’assiette."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Igor, la serveuse a posé une serviette sur ma main pour voir si ma mère ouvrirait encore la bouche. Ma mère a pris la serviette et l’a mise sur ses genoux. On l’a laissée faire, mais aucune de nous ne lui a demandé ce qu’elle voulait manger. Zampanò, le cuisinier t’a-t-il déjà demandé si tu aimais ce qu’il te sert ?"
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "J’ai lâché ma poignée. La porte n’est pas redescendue. Catherine tient le poids. La dernière fois que j’ai demandé si je pouvais sortir, elle a ouvert et quelqu’un a posé mes chaussures sur le palier avant que j’aie fini de passer la tête. Cette fois, je voudrais pouvoir ouvrir avant de décider si je sors."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Avant que vous lâchiez, je voudrais caler la porte avec ma clé. J’ai demandé à Catherine de la soulever un peu plus. Elle m’a demandé si j’attendais quelqu’un, et j’ai répondu oui avant même de chercher qui. Je lui redemande de soulever la porte. Cette fois, quand elle pose sa question, je ne réponds pas."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Norma, prends ma cuillère si tu ne veux pas coincer ta clé sous la porte. Je la pose près de toi. La dernière fois que j’ai déjeuné seule à la cantine, j’ai quand même levé la cuillère à la hauteur de la bouche de ma mère. J’ai attendu un instant avant de m’en apercevoir."
+    },
+    {
+      "voice": "Zampanò",
+      "text": "No, Hélène. La minestra arriva senza sale perché il sale faceva male all’uomo che pagava. Il cuoco ha letto il biglietto, ma aspetta ancora con le dita sul bordo. Gli chiedo il sale prima di toccare la penna."
+    },
+    {
+      "voice": "Igor",
+      "text": "Je pose le ticket à côté de l’assiette, à portée du cuisinier. Le chien regarde toujours ses doigts. Je ne lui dis pas de se coucher. D’habitude, c’est ce que je lui dis avant de jeter ce qui reste dans mon assiette."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Je prends ta cuillère, Hélène. Catherine soulève un peu la porte et je glisse le manche dessous. Je remets ma clé dans ma poche. Catherine me demande de tirer une chaise près de la porte. J’en tire une de mon côté, et elle me dit que c’est de l’autre côté qu’elle a besoin de s’asseoir."
+    },
+    {
+      "voice": "Zampanò",
+      "text": "Per svitare il tappo della saliera gli sono servite tutt’e due le mani. Il piatto è rimasto sul banco e la penna è ancora chiusa. Poi il cuoco ha chiamato il morto per nome. Ho risposto «Eccomi» prima che finisse di dirlo."
+    },
+    {
+      "voice": "Igor",
+      "text": "Le chien se recouche quand le cuisinier prend la salière. Je tends la main vers mon ticket. J’ai envie de le froisser une dernière fois pour voir si le chien se lèvera pour moi. Je laisse le ticket où il est."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Laisse ma cuillère sous la porte, Norma. À la cantine, j’ai toujours assis ma mère du côté où je pouvais la faire manger de la main droite. Je ne sais pas de quel côté elle se mettait les jours où je ne venais pas. Demain, je voudrais arriver quand elle est déjà à table. La dernière fois que je lui ai dit de ne pas m’attendre, elle a attendu dehors."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the hinge that holds all the heavens together, and the hand that opens it simply to watch the constellations slide. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I opened the hinge a little. The same noon is now moving from one sky to the next, and for a few seconds I can see the unlit backs of the constellations. Norma, I’m going to leave the hinge where it is until I find out whether the other side is holding it too."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I let go for a moment. The heavens didn’t fall shut. Somewhere on the other side somebody is holding the angle I chose. I had meant to make it steeper. Now I want to see what happens if I take my hand away completely."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I took my hand away. The noon didn’t finish crossing. A whole sky is in daylight on one side of each star and dark on the other. I’ve been walking back and forth beneath it to watch the colors change."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Norma, I went around to see the sky from the side I hadn’t intended to look at. Someone there had already pulled up a chair facing the backs of the stars. The other chair was pointed at me. I’m going to sit in it and see what she’s been looking at."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "I thought she put her hand there to keep your clothes clean. Then she ate the crumbs, and I had to go back and look at her hand again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Norma Desmond",
+      "text": "I wanted to know whether you left the house. By breakfast I wanted to know how you liked wearing just the one."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Igor",
+      "text": "It hadn’t occurred to me that somebody could keep the ticket without keeping the fries. I wonder when he ate yours, if he did."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Zampanò",
+      "text": "I like that she doesn't have to give him her own name to tell him what the soup needs. I wonder if the cook tastes it the next evening."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hélène",
+        "lang": "de",
+        "line": "Als ich kam, hatte meine Mutter schon gegessen. Sie hatte mir die Brotrinde aufgehoben, die ich als Kind immer haben wollte. Als ich hineinbiss, hielt sie mir die Hand unters Kinn. Danach aß sie die Krümel.",
+        "translation": "When I arrived, my mother had already eaten. She had saved for me the bread crust I had always wanted as a child. As I bit into it, she held her hand under my chin. Afterward she ate the crumbs."
+      },
+      {
+        "id": "P2",
+        "voice": "Igor",
+        "lang": "de",
+        "line": "Mein Sohn hob den Bon von dem Abend auf, an dem ich nicht nach Hause kam. Als er ihn mir zeigte, fragte ich, was der Hund gefressen hatte. Er zeigte auf die zweite Portion Pommes und sagte, die sei für mich gewesen.",
+        "translation": "My son kept the receipt from the evening when I didn’t come home. When he showed it to me, I asked what the dog had eaten. He pointed to the second portion of fries and said that one had been for me."
+      },
+      {
+        "id": "P3",
+        "voice": "Norma Desmond",
+        "lang": "de",
+        "line": "Meine Enkelin stellte meine Schuhe vor die Tür, weil ich sie gebeten hatte, mir beim Aufstehen zu helfen. Ich bat sie, einen wieder hereinzuholen. Sie brachte den rechten, und ich zog ihn an. Beim Frühstück fragte mich niemand nach dem anderen.",
+        "translation": "My granddaughter put my shoes outside the door because I had asked her to help me get up. I asked her to bring one back inside. She brought the right one, and I put it on. At breakfast nobody asked me about the other one."
+      },
+      {
+        "id": "P4",
+        "voice": "Zampanò",
+        "lang": "de",
+        "line": "Am ersten Abend nach meinem Tod stellt der Koch meiner Tochter einen Teller hin und ruft meinen Namen. Sie schreibt »Zu wenig Salz« dorthin, wo meine Unterschrift stehen sollte. Am nächsten Abend ruft er wieder meinen Namen. Diesmal antwortet sie erst, nachdem sie gekostet hat.",
+        "translation": "On the first evening after my death, the cook sets a plate in front of my daughter and calls my name. She writes ‘Too little salt’ where my signature was supposed to go. The next evening he calls my name again. This time she answers only after she has tasted it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Zampanò",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Norma Desmond",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Igor",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "de",
+  "line": "Als ich kam, hatte meine Mutter schon gegessen. Sie hatte mir die Brotrinde aufgehoben, die ich als Kind immer haben wollte. Als ich hineinbiss, hielt sie mir die Hand unters Kinn. Danach aß sie die Krümel.",
+  "translation": "When I arrived, my mother had already eaten. She had saved for me the bread crust I had always wanted as a child. As I bit into it, she held her hand under my chin. Afterward she ate the crumbs."
+}
