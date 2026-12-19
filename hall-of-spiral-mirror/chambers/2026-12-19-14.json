@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T14:00:00.000Z",
+  "summonedAt": "2026-12-19T14:01:56.321Z",
+  "summonedAtLocal": "2026-12-19T21:01:56.321+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Regina Giddens",
+    "Lázaro",
+    "Georges Laurent",
+    "Hester Collyer"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Regina Giddens",
+      "text": "Je m’appelle Regina Giddens, de La Vipère (The Little Foxes). Catherine de Médicis tient le carnet que je garde d’habitude sous mon oreiller. Il reste trois lignes en blanc. Quand elle a toussé, j’ai senti la toux dans ma gorge. Je voudrais qu’elle repose le carnet sans rien écrire."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Soy Lázaro, del Lazarillo de Tormes. Mi perro ya comió. Doblé la bolsa con la parte grasienta hacia fuera y me la metí en el bolsillo. Ahora me lame la mano cada vez que intento sacarla. Quiero comerme yo el trozo que queda sin tener que esconderme de él."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je m’appelle Georges Laurent, de Caché. Depuis que mon père ne peut plus avaler le flan, je mange celui que la voisine lui apporte, avec ma petite cuillère. Aujourd’hui elle m’a dit qu’elle avait remarqué qu’il finissait le plat quand elle mettait moins de sucre. Je voudrais lui dire que c’est moi. J’ai attendu qu’elle me tende le plat d’aujourd’hui."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "Je m’appelle Hester Collyer, du film The Deep Blue Sea. J’ai signé à la place de ma mère quand elle ne pouvait plus sortir acheter son pain. Après sa mort, j’ai continué. Hier, j’ai demandé à la boulangère de ne plus lui en garder. Elle a ouvert son registre et j’ai pris le stylo avant même de regarder la page. Georges, j’aimerais avoir le pain dans les mains avant d’avoir à lui parler. Elle ne me le tend jamais avant que j’aie signé."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Hester, je viens de demander à Catherine de me rendre le carnet. Elle a porté la main à sa gorge et m’a dit : « Je ne vous ai rien demandé. » Je vais le lui redemander. Est-ce que vous pourriez vous mettre à côté de moi pour me dire quelle bouche bouge ?"
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "Je me mets à votre gauche, Regina. De face je risque de regarder seulement Catherine : c’est elle qui tient ce que vous voulez. À la boulangerie, dès qu’on sort le pain, il m’arrive de ne plus regarder la boulangère du tout. Redemandez-lui le carnet. Je regarderai vos deux bouches."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Hester, en cuanto dijo que iba a mirar esas dos bocas me metí el trozo en la mía. Se me ocurrió que nadie estaría mirando. El perro todavía me lame los dedos y yo no he empezado a masticar. Georges, ¿su padre lo ve a usted comerse el flan?"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Oui, Lázaro. Mon père me dit encore de lui laisser le bord, comme quand j’étais petit et qu’il finissait le plat. Tout à l’heure, j’ai raclé le bord en le regardant. Il a fermé la bouche. C’est là que je me suis aperçu qu’il l’avait ouverte."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "J’ai appuyé mon pouce contre mes lèvres et j’ai redemandé le carnet. Au mot « mon », j’ai senti le souffle sur mon pouce et Catherine a serré le carnet contre elle. Hester, je ne veux plus vous demander qui a parlé. Dites-moi seulement ce que vous avez vu."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "J’ai vu votre lèvre du haut bouger contre votre pouce. Catherine a gardé la bouche fermée. Quand elle a serré le carnet, elle a laissé son index entre les pages. De ma place on voit encore un peu de papier près de son doigt."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je viens de dire à la voisine que c’était moi qui mangeais le flan. Elle m’a demandé depuis quand. J’ai dit mardi. Lundi, c’était déjà ma cuillère qui avait raclé le plat. Lundi, mon père pouvait encore manger le bord."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Mordí y se me arrugó la bolsa en la mano. El perro dejó de lamerme y se sentó junto a mi otra rodilla. Siempre le doy el último trozo por ese lado. Cuando dije que ya había comido, no me acordé de que suelo darle algo después."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "J’ai étendu mon torchon sur le comptoir. La boulangère m’a laissé prendre le pain pour l’envelopper et j’ai dit : « Ne m’en gardez pas demain. » Elle n’a pas ouvert le registre. Puis elle a voulu jeter l’entame du pain qu’elle venait de trancher pour quelqu’un d’autre. J’ai tendu la main. Ma mère me donnait toujours l’entame quand elle ne voulait pas me demander si j’avais encore faim."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Me tragué el trozo delante del perro. Le acerqué la bolsa para que la oliera y la retiré cuando sacó la lengua. Quedaba un poco de grasa en el doblez y se me ocurrió lamerla yo. Hester, para eso sí esperé a que usted mirara hacia otro lado."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "J’ai demandé à la voisine de faire le prochain flan pour moi. Elle a demandé à mon père si ça lui allait. Il a poussé ma petite cuillère jusqu’au bord de la table. J’ai cru qu’il allait la faire tomber. Il a mis la main dessous."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Catherine a posé le carnet ouvert. Les trois lignes étaient toujours blanches. J’ai remis le carnet sous mon oreiller et j’ai toussé une fois dans l’oreiller, juste pour voir si elle porterait la main à sa gorge."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the hand that can turn any universe inside out without tearing it, and the first thing that finds its former outside too close. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I turned one universe inside out, including its past. Its oldest light is arriving from underfoot. I put my hand on the ground and saw, coming up through my fingers, a sunrise I had spent several billion years trying to see."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I turned a second universe the other way while nobody was looking at it. Now the first light of each is arriving in the other. One sunrise is quite ordinary until the other reaches it, a fraction later. I’d like to see the color they make when neither one arrives first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "They arrived together. The two lights made a color I could only see with my eyes closed. When I opened them, I had bitten the inside of my cheek. I closed them again before I’d finished tasting the blood."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I could separate the two sunrises before anyone else noticed the color. I almost did. Then I wondered whether someone might have seen it and bit their cheek without knowing who had done it first. I’m leaving both skies as they are."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hester Collyer",
+      "text": "I thought you were going to brush the crumb off for her. I’m glad you just pointed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "I would have crossed out the second spoonful on the front. She left the recipe intact and used the back. I keep thinking about who sees that side first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lázaro",
+      "text": "I thought you were watching to see what she brought you. I like that what you brought her was a chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Regina Giddens",
+      "text": "It caught me off guard that her own name is the thing she knows how to give you. I would have wanted to open the window too."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hester Collyer",
+        "lang": "fr",
+        "line": "Le lendemain, je suis revenue chercher mon torchon. La boulangère y avait posé le pain qu’elle comptait emporter chez elle. Une miette lui est restée collée au poignet quand elle a soulevé le pain. Je lui ai montré où, et elle l’a prise avec les lèvres.",
+        "translation": "The next day I came back for my dish towel. The baker had set the bread she meant to take home on it. A crumb stayed stuck to her wrist when she lifted the bread. I showed her where, and she took it with her lips."
+      },
+      {
+        "id": "P2",
+        "voice": "Lázaro",
+        "lang": "es",
+        "line": "Cuando mi hija era pequeña le enseñé a desplegar el papel dentro del bolsillo para que el perro no lo oyera. Ahora me trae la cena. Anoche la vi masticar antes de sacar la mano del bolsillo, y esperé a que tragara para acercarle una silla.",
+        "translation": "When my daughter was little, I taught her to unfold the paper inside her pocket so the dog wouldn't hear it. Now she brings me dinner. Last night I saw her chewing before she took her hand out of her pocket, and I waited for her to swallow before pulling a chair over for her."
+      },
+      {
+        "id": "P3",
+        "voice": "Regina Giddens",
+        "lang": "fr",
+        "line": "Ma fille a pris une page blanche pour noter le mot que je n’arrivais plus à dire. C’était son prénom. Le lendemain, quand j’ai toussé dans la cuisine, elle a dit son prénom sans se retourner. J’essayais seulement d’ouvrir la fenêtre.",
+        "translation": "My daughter took a blank page to write down the word I could no longer say. It was her first name. The next day, when I coughed in the kitchen, she said her first name without turning around. I was only trying to open the window."
+      },
+      {
+        "id": "P4",
+        "voice": "Georges Laurent",
+        "lang": "fr",
+        "line": "Ma fille tenait la deuxième cuillerée de sucre quand elle m’a demandé si son grand-père aimait le flan très sucré. Je me suis mordu la joue en ouvrant la bouche. Elle a reversé le sucre dans le paquet. Au dos de la recette, elle a écrit : « Une seule. »",
+        "translation": "My daughter was holding the second spoonful of sugar when she asked me whether her grandfather liked his flan very sweet. I bit my cheek as I opened my mouth. She poured the sugar back into the packet. On the back of the recipe she wrote: ‘Only one.’"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lázaro",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hester Collyer",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Regina Giddens",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "fr",
+  "line": "Le lendemain, je suis revenue chercher mon torchon. La boulangère y avait posé le pain qu’elle comptait emporter chez elle. Une miette lui est restée collée au poignet quand elle a soulevé le pain. Je lui ai montré où, et elle l’a prise avec les lèvres.",
+  "translation": "The next day I came back for my dish towel. The baker had set the bread she meant to take home on it. A crumb stayed stuck to her wrist when she lifted the bread. I showed her where, and she took it with her lips."
+}
