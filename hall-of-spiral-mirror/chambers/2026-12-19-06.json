@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T06:00:00.000Z",
+  "summonedAt": "2026-12-19T06:00:51.524Z",
+  "summonedAtLocal": "2026-12-19T13:00:51.524+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Emma Bovary",
+    "Oskar Matzerath",
+    "Sophie",
+    "Tristana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Emma Bovary",
+      "text": "Je m’appelle Emma Bovary, du roman Madame Bovary. Mon père est mort en février. Le livreur dépose encore un pain sur sa marche chaque matin. J’ai le reçu du dernier paiement. Je voudrais qu’il remporte le pain une fois sans écrire que mon père l’a refusé."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Mi chiamo Oskar Matzerath, dal romanzo Il tamburo di latta. Ieri sera il mio cane ha mangiato anche se sul conto c’è scritto che la consegna è stata annullata. Ho ancora la scatola con i segni dei denti sul coperchio. Al suo fornaio vorrei chiedere se gli è permesso mangiare il pane che riporta indietro."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je m’appelle Sophie, du film La Cérémonie. Au réfectoire où je travaille, je reconnais au toucher le plateau que ma mère utilisait : j’ai limé un coin qui lui accrochait la manche. Hier, une autre femme a mangé dessus. Je voudrais que demain on lui demande son nom avant de lui servir le repas que ma mère avait l’habitude de prendre."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Me llamo Tristana, por la novela Tristana. En la caja del comedor tienen una foto mía de cuando tenía siete años. Los que pagan por la niña de la foto pueden quedarse a verme terminar el plato. Tengo el negativo en el bolsillo. Hoy quiero dejar algo en el plato sin que le devuelvan el dinero a nadie."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Tristana, si c’est moi qui reprends ton plateau, je peux le tenir assez bas pour que la caisse ne voie pas ce que tu as laissé. Hier, quand la femme qui avait le plateau de ma mère a posé sa cuillère, j’ai avancé la main. Elle a repris sa cuillère et s’est remise à manger. Je ne lui avais rien dit."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Sophie, ieri ho allungato la mano anch’io e il cane si è rimesso a mordere. I segni sul coperchio li ha fatti quando dentro non c’era più niente. Prima di abbassare il vassoio per Tristana, puoi aspettare che sia lei a spingerlo verso di te?"
+    },
+    {
+      "voice": "Tristana",
+      "text": "Que se queden. Sophie, espera a que yo empuje el plato. La última vez que dejé una patata, uno de los que habían pagado la partió con mi tenedor y me acercó un pedazo. Si lo vuelve a hacer, quiero que me devuelva el tenedor antes de decidir si he acabado."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Oskar, le livreur m’a dit qu’il pouvait manger le pain si le client le lui donnait. Le dernier mois, quand mon père gardait la bouche fermée, c’est moi qui disais au livreur qu’il refusait. Tristana, je tenais le pain devant sa bouche. Je n’ai jamais pensé à le poser à portée de sa main et à attendre."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Oui. Il remettait le couteau dans le tiroir, même s’il restait du pain. Quand il a commencé à manger au lit, je lui ai apporté l’assiette, la serviette et le pain déjà coupé. Je ne lui ai plus apporté le couteau."
+    },
+    {
+      "voice": "Sophie",
+      "text": "D’accord, Tristana. J’attendrai que tu pousses le plateau. Le lendemain du jour où j’ai limé le coin, ma mère a tiré deux fois sur sa manche sans que le plateau bouge. C’est là que j’ai compris comment elle le ramenait vers elle quand il était trop loin."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Emma, ese hombre no me quitó el tenedor. Se lo di porque mi cuchillo no cortaba la piel de la patata y él llevaba una navaja. Al día siguiente se sentó a mi lado y la cortó antes de que yo se lo pidiera. Sophie, ¿tienes un cuchillo que corte? Lo quiero al lado del plato, aunque no lo use."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Emma, vorrei chiedergli anche se può dire di no a te. Ieri ho aperto la scatola davanti al mio fattorino perché vedesse che il cane aveva ricevuto la cena. Mentre guardavo il cane, lui teneva la porta aperta col piede. Quando ho alzato gli occhi mi ha chiesto se poteva andare."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Oui, celui dont je me sers dans la cuisine. Je le pose sur la table, pas sur le plateau. Comme ça tu l’as encore si tu pousses le plateau vers moi. Si on demande à la caisse qui a sorti le couteau de la cuisine, je donnerai mon nom."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Sophie, ya he empujado el plato. El cuchillo sigue aquí. El hombre de la navaja me ha preguntado si se puede llevar la patata. Iba a decirle que sí, pero tienes tú el plato en las manos y te lo ha preguntado sin mirarte."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Oskar, j’ai demandé au livreur ce qu’il pouvait écrire à la place de « refusé ». Il n’a rien dit. J’avais posé le reçu sur le bord de sa portière : il ne pouvait pas la fermer sans me le rendre. J’ai repris le reçu et reculé. Il est parti avec le pain."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "No. Gli ho detto «un attimo» e ho guardato di nuovo il cane. Poi ho preso la porta con la mano che teneva il coperchio; la scatola si è chiusa e lui ha tolto il piede. Emma, oggi ho sentito un furgone fermarsi e sono andato a prendere la scatola vuota."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the throne that can seat the sovereign of every possible world, and the first sovereign whose reign changes which worlds are possible. One being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The throne admits a sovereign from a world where refusing a gift creates a second gift. The first refusal in that world had once been impossible. Now every guest can see two seats, although there is still only one throne.] Tristana, ¿quieres que se queden a ver lo que dejas, o quieres que tengan que irse antes?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[A second sovereign sits where the first throne appeared to split. In her world nobody can refuse on another’s behalf. In the space between the seats, an embassy has been waiting three hundred years for its refusal to be heard.] Emma, est-ce que ton père avait une autre façon de te dire qu’il avait fini ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The embassy finally speaks. In one world it refuses a territory; in the other it refuses to speak for that territory. The first throne gains another country. On the second, a country that has never sent an ambassador starts building a road.] Oskar, gli hai risposto prima di guardare di nuovo il cane?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[A third sovereign arrives on the new road. The first two can hear him from their seats. He asks for an hour in which nobody sits, and the throne grants it. For that hour, every arrival gets to decide what their own silence means.] Tristana, le plateau est parti et le couteau est resté; ce n’est pas la même chose que finir."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oskar Matzerath",
+      "text": "La prima volta aveva liberato il piede di qualcuno. Non so ancora per chi stesse tenendo aperto il giorno dopo."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "J’avais regardé le couteau se rapprocher. Il fallait aussi regarder le verre s’éloigner."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tristana",
+      "text": "Ahora hay dos manos a la vista. Todavía no sabemos hacia dónde se moverá el plato."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Emma Bovary",
+      "text": "Il t’a rendu le couteau sans te le tendre, et il t’a laissé une place que tu n’avais pas prévue."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sophie",
+        "lang": "zh",
+        "line": "孙女把餐刀放在桌上，没有放在托盘里。我伸手够不着，她就把桌子往我这边挪。等她坐回去，我才看见她伸了两次手，都没够到自己的杯子。",
+        "translation": "My granddaughter put the table knife on the table, not on the tray. I reached out but couldn't reach it, so she moved the table toward me. Only when she sat back down did I see her reach out twice and fail both times to reach her own cup."
+      },
+      {
+        "id": "P2",
+        "voice": "Emma Bovary",
+        "lang": "es",
+        "line": "Al día siguiente el repartidor vino sin pan y me pidió un cuchillo para su manzana. Le llevé el de mi padre y dejé una silla junto al escalón. Volví a salir y encontré el cuchillo en el asiento de la silla. El repartidor se corrió un poco en el escalón para hacerme sitio.",
+        "translation": "The next day the delivery man came without bread and asked me for a knife for his apple. I brought him my father’s and left a chair next to the step. I went back outside and found the knife on the seat of the chair. The delivery man moved over a little on the step to make room for me."
+      },
+      {
+        "id": "P3",
+        "voice": "Tristana",
+        "lang": "es",
+        "line": "En la foto que tenían en la caja no se veía la mano que sujetaba el plato. Mi nieta levantó el negativo a contraluz y me preguntó si aquella mano me acercaba el plato o me lo estaba quitando. Apoyé los dedos en el borde de su plato para acordarme. Ella lo sujetó por el otro lado.",
+        "translation": "In the photo they had at the till, you couldn’t see the hand holding the plate. My granddaughter held the negative up to the light and asked me whether that hand was bringing the plate closer to me or taking it away. I rested my fingers on the edge of her plate to remember. She held it by the other side."
+      },
+      {
+        "id": "P4",
+        "voice": "Oskar Matzerath",
+        "lang": "es",
+        "line": "Mi hija dobló la caja y la puso debajo de la puerta para que el repartidor pudiera quitar el pie. Al día siguiente oí la furgoneta y me agaché a sacar la caja. Mi hija puso el pie contra la puerta antes de que yo tocara el cartón.",
+        "translation": "My daughter folded the box and put it under the door so the delivery man could move his foot away. The next day I heard the van and bent down to take out the box. My daughter put her foot against the door before I touched the cardboard."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Oskar Matzerath",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Emma Bovary",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tristana",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "es",
+  "line": "En la foto que tenían en la caja no se veía la mano que sujetaba el plato. Mi nieta levantó el negativo a contraluz y me preguntó si aquella mano me acercaba el plato o me lo estaba quitando. Apoyé los dedos en el borde de su plato para acordarme. Ella lo sujetó por el otro lado.",
+  "translation": "In the photo they had at the till, you couldn’t see the hand holding the plate. My granddaughter held the negative up to the light and asked me whether that hand was bringing the plate closer to me or taking it away. I rested my fingers on the edge of her plate to remember. She held it by the other side."
+}
