@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T11:00:00.000Z",
+  "summonedAt": "2026-12-19T11:06:39.795Z",
+  "summonedAtLocal": "2026-12-19T18:06:39.795+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Harry Lime",
+    "Hester Collyer",
+    "Marion Crane",
+    "Verónica"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Harry Lime",
+      "text": "Mi chiamo Harry Lime, da Il terzo uomo. Il macellaio prepara ancora un cartoccio al giorno per il mio cane, a spese di mio padre, che è morto. Anche il cane è morto. Ieri ho mostrato questa tessera e ho detto che era ancora vivo perché avevo fame. Oggi vorrei ritirare la carne senza doverlo dire."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "Je m’appelle Hester Collyer, de The Deep Blue Sea. Quand je réponds à mon nom, c’est la voix de mon père qui sort, avec le petit sifflement qu’il faisait depuis qu’il lui manquait une dent. J’ai la clé de sa cave dans ma chaussette. Harry, votre père donnait quel nom au boucher, le vôtre ou celui du chien ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Soy Marion Crane, de Psycho. La mujer que trajo el pollo llamó a mi perro por su nombre antes de que yo abriera la puerta. Él ya ha comido. Tengo el recibo, pero donde debería decir quién pagó sólo dice «aceptado». Harry, ¿puedo ver qué parte de su tarjeta lee el carnicero?"
+    },
+    {
+      "voice": "Verónica",
+      "text": "Soy Verónica, de La mujer sin cabeza. Al mío le dieron de comer mientras yo buscaba el dinero. Desde entonces saca al rellano el cuenco de metal que yo le abollé y se sienta a su lado aunque esté vacío. Marion, ¿la mujer se fue cuando vio comer al perro o cuando la vio a usted?"
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Se fue cuando me vio a mí. Estaba agachada, con la mano abierta, y el perro ya iba hacia ella. En cuanto dije que el perro era mío, se levantó, me dio el cubo y se marchó. Verónica, ¿qué hace usted cuando él saca el cuenco?"
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "Même seule dans l’escalier de la cave, je me serre encore contre le mur à la troisième marche : c’est là que mon père et moi pouvions nous croiser. Marion, vous voulez bien m’appeler d’en haut ? Si vous entendez sa voix, attendez de me voir avant de partir."
+    },
+    {
+      "voice": "Verónica",
+      "text": "La primera vez le quité el cuenco y lo guardé en el armario. El perro no volvió al rellano hasta que se lo devolví. Ahora me siento un escalón más abajo y no lo llamo. Quiero ver si se acerca a alguien cuando no soy yo la que dice su nombre."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Hester, sulla tessera c’è il mio nome. Marion, vede questa tacca sul bordo? È quella che il macellaio cerca col pollice. Mio padre la fece quando al cane cadde il primo dente: da quel giorno il macellaio gli toglieva l’osso. La tenga lei mentre entro. Se mi domanda come sta, questa volta aspetto che faccia il nome."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Appena sono entrato ho abbassato la mano. La tenevo così per non far saltare il cane contro il banco. Il macellaio non ha guardato per terra e non ha chiesto la tessera. Ha detto: «Per lei lo lascio, l’osso?» Ho detto di sì e ho preso il cartoccio con l’altra mano."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Harry, si va a comer aquí, hay sitio en mi escalón. Si el perro se le acerca, no hace falta que le dé nada. Deje la mano donde está, si puede. Yo bajo la mía antes de oírle siquiera las uñas en el suelo."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "J’ai essayé de remonter au milieu de l’escalier. À la troisième marche, j’ai tout de même baissé l’épaule. Mon père prenait appui sur moi à cet endroit, et je n’ai pas attendu de sentir sa main. Verónica, est-ce que je peux m’asseoir une marche plus bas que vous ? Je garderai la clé dans ma main, pour ne pas l’enfoncer dans ma cheville en m’asseyant."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Hester, la llamo desde arriba y me quedo aquí hasta verla. Harry, todavía tengo su tarjeta. Cuando salió con el paquete y la mano baja, me aparté para que pasara su perro. Lo raro es que al mío, que sí estaba allí, le puse la rodilla delante."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Verónica, mi siedo. Il cartoccio lo tengo chiuso sulle ginocchia. Marion, tenga ancora la tessera. Quando si è fatta da parte, stavo per dirle una cosa sul cane. Non che è morto: che non morde."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "Marion, j’ai répondu « oui » et j’ai entendu le sifflement de mon père. Je vous vois toujours en haut. J’ai mis la clé dans l’autre main pour prendre la rampe. Ne m’appelez pas une deuxième fois ; je monte."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Hester, hay sitio. He apartado el cuenco sólo lo justo para que usted pase. El perro ha pasado de largo junto al paquete de Harry y le está oliendo a usted la mano de la llave, sin que nadie lo llame. Lo primero que he querido decirle es que el perro es mío."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Hester, no la llamo otra vez. Aparté la rodilla y mi perro se quedó en el mismo sitio. Cuando me hice a un lado para dejarla pasar a usted, él pasó por detrás de mis talones. Había dejado libre el otro lado para él y ni siquiera lo miró."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the astronomer who can move any star to the instant before its first light, and the first dark thing that came to see what I would do there. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I moved a star back before its first light. Its planets were still there, in the dark, after the star itself was gone. I had intended to watch it begin. Instead I found something walking by the light it remembered."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Light from the missing star is still crossing the outermost orbit. I stood on a planet and waited to see the old sunlight reach it. A creature there turned its face toward the heat before anything arrived. I tried it too, and turned the wrong way."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I can put the star back at any point on its old orbit. Instead I’m going to ask the creature which way to face. I think it will point behind me again. I’m not going to move the sky to make myself right."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "It pointed at me. I thought it had misunderstood, so I stepped out of the way. It turned with me. I’m going to stay between it and the next sunrise just long enough to find out whether I am warm."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hester Collyer",
+      "text": "The thing I didn’t expect was that she kept climbing. I was still looking down at the tooth when the key struck the banister."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Lime",
+      "text": "I keep looking through the window at the daughter’s finger. I had thought she would point outside."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marion Crane",
+      "text": "You didn’t put the receipt back first. I like that she could lean on you while you still had it out."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Verónica",
+      "text": "I thought the glass was for the neighbor. The water was for herself; going outside with it was what she wanted to share."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hester Collyer",
+        "lang": "fr",
+        "line": "Ma fille a perdu une dent de lait en bas de l’escalier. Quand je l’ai appelée, elle a répondu avec le petit sifflement de mon père. À la troisième marche, elle m’a mis sa dent dans la main où j’attendais la clé. Elle a continué de monter, et j’ai entendu la clé taper contre la rampe.",
+        "translation": "My daughter lost a baby tooth at the bottom of the stairs. When I called her, she answered with my father’s little whistle. At the third step, she put her tooth in the hand where I was expecting the key. She kept climbing, and I heard the key knock against the banister."
+      },
+      {
+        "id": "P2",
+        "voice": "Verónica",
+        "lang": "fr",
+        "line": "Le soir où j’ai jeté la gamelle, ma fille a entendu les clés de la voisine sur le palier et elle est sortie pieds nus avec un verre d’eau. J’ai retenu la porte pour qu’elle ne se referme pas. Ma fille s’est assise sur la dernière marche, près de la voisine, et a bu l’eau. Je tenais encore la porte pour quelqu’un qui n’avait pas demandé à entrer.",
+        "translation": "The evening I threw away the bowl, my daughter heard the neighbor’s keys on the landing and went out barefoot with a glass of water. I held the door so it wouldn’t close again. My daughter sat down on the last step, near the neighbor, and drank the water. I was still holding the door for someone who had not asked to come in."
+      },
+      {
+        "id": "P3",
+        "voice": "Marion Crane",
+        "lang": "cs",
+        "line": "Vrátila se žena, která přinesla kuře. Vytáhla jsem účtenku, ale ona si dřepla k rozvázané tkaničce. Nastavila jsem koleno a ona se o ně opřela loktem, zatímco si zavazovala botu. Pes celou tu dobu spal v kuchyni.",
+        "translation": "The woman who brought the chicken came back. I took out the receipt, but she crouched down by her untied shoelace. I put out my knee, and she rested her elbow on it while she tied her shoe. The dog was asleep in the kitchen the whole time."
+      },
+      {
+        "id": "P4",
+        "voice": "Harry Lime",
+        "lang": "nl",
+        "line": "Toen mijn dochter voor het eerst bij de slager bestelde, hoorde ik hem vragen waar de hond was. Ze zei dat hij buiten wachtte. Ik stond buiten met de lege tas. Door het raam zag ik dat ze het bot aanwees en dat hij het eruit sneed.",
+        "translation": "When my daughter ordered at the butcher’s for the first time, I heard him ask where the dog was. She said he was waiting outside. I was standing outside with the empty bag. Through the window I saw her point to the bone and saw him cut it out."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hester Collyer",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Marion Crane",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Harry Lime",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Verónica",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "cs",
+  "line": "Vrátila se žena, která přinesla kuře. Vytáhla jsem účtenku, ale ona si dřepla k rozvázané tkaničce. Nastavila jsem koleno a ona se o ně opřela loktem, zatímco si zavazovala botu. Pes celou tu dobu spal v kuchyni.",
+  "translation": "The woman who brought the chicken came back. I took out the receipt, but she crouched down by her untied shoelace. I put out my knee, and she rested her elbow on it while she tied her shoe. The dog was asleep in the kitchen the whole time."
+}
