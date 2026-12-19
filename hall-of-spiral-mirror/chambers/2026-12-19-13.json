@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T13:00:00.000Z",
+  "summonedAt": "2026-12-19T13:06:38.375Z",
+  "summonedAtLocal": "2026-12-19T20:06:38.375+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Isak Borg",
+    "Magda",
+    "La Cibot",
+    "Mélanie"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Isak Borg",
+      "text": "Jeg hedder Isak Borg. Jeg har lånt navnet fra filmen Smultronstället. Jeg har et ark med tre tomme felter. Når jeg prøver at læse forbi dem, får jeg tre små ryk i halsen, selv med munden lukket. Kvinden i spejlet lagde to fingre mod sin egen hals, før jeg nåede at røre min. Jeg vil gerne have én til at sidde ved siden af mig, mens jeg læser, uden at jeg viser dem arket."
+    },
+    {
+      "voice": "Magda",
+      "text": "Nazywam się Magda. Pożyczyłam imię z filmu «Krótki film o miłości». Usiądę przy tobie, Isaku. Nie musisz mi pokazywać kartki. W kieszeni mam kawałek kurczaka. Parę razy czekałam z miską na sąsiadkę, bo chciałam, żeby widziała, że pies zjadł. Wczoraj podałam mu miskę od razu, a on i tak patrzył na drzwi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "La Cibot",
+      "text": "Je m’appelle la Cibot. J’ai pris ce nom dans Le Cousin Pons. Quand mon chien avale, j’ai mal à la dent qu’on m’a enlevée en juin. Je l’ai gardée dans un sachet. Hier j’ai eu mal avant même de lui donner sa gamelle. J’ai attendu qu’il mange pour me dire que c’était bien lui."
+    },
+    {
+      "voice": "Mélanie",
+      "text": "Je m’appelle Mélanie. J’ai pris ce nom dans La Tourneuse de pages. Après la mort de mon père, le boulanger m’a rendu l’argent de la miche qu’il n’était pas venu chercher. J’ai gardé la pièce. Tous les matins j’ai le goût de la croûte brûlée dans la bouche, même avant de manger. Je voudrais donner la pièce à quelqu’un qui ne me servira rien."
+    },
+    {
+      "voice": "Mélanie",
+      "text": "Avant de me rendre la pièce, le boulanger m’a tendu une tranche d’une autre miche. J’ai serré les lèvres. Il a cru que la tranche était trop grosse et il l’a coupée en deux. Isak, je pose la pièce près de ta main, pas sur ta feuille. Tu peux la prendre sans me lire quoi que ce soit."
+    },
+    {
+      "voice": "Isak Borg",
+      "text": "Mélanie, jeg tager mønten. Magda, sæt dig gerne. Jeg lægger arket på knæene med bagsiden op. Da du sagde, du ville sidde her, sank jeg for at få halsen fri. Før kunne jeg mærke forskel på, om jeg sank, eller om det rykkede af sig selv. Nu ved jeg ikke, hvad du vil se."
+    },
+    {
+      "voice": "Magda",
+      "text": "Isaku, przez chwilę patrzyłam ci na gardło, żeby sprawdzić, czy dobrze, że usiadłam. Gdybyś przełknął drugi raz, pewnie wzięłabym to za odpowiedź. Teraz patrzę na swoją rękę. Wciąż przytrzymuję papier w kieszeni, żeby nie zaszeleścił. Psa tu nie ma."
+    },
+    {
+      "voice": "La Cibot",
+      "text": "Magda, quand tu as dit qu’il n’y avait pas de chien, j’ai touché le trou de la dent avec la langue. La douleur venait de passer. J’ai cherché quand même sous ma chaise. Tu peux laisser ton papier faire du bruit. Je vais desserrer les doigts sur le mien."
+    },
+    {
+      "voice": "Magda",
+      "text": "La Cibot, wyjęłam papier z kieszeni. Zaszeleścił, chociaż jeszcze go nie rozwinęłam. Przez chwilę chciałam go zgnieść i puścić jeszcze raz, żeby zobaczyć, czy znów zajrzysz pod krzesło. Teraz leży na moich kolanach, a ja i tak patrzę, gdzie patrzysz."
+    },
+    {
+      "voice": "Mélanie",
+      "text": "Isak, je n’ai pas regardé ta feuille. Quand tu as pris la pièce, j’ai regardé ta bouche. J’ai passé la langue sur mes dents pour vérifier. Le goût de brûlé était encore là. J’ai failli te demander si tu l’avais aussi."
+    },
+    {
+      "voice": "Isak Borg",
+      "text": "Jeg lagde mønten på tungen for at kunne svare dig, Mélanie. Den var kold, og jeg fik ét ryk, før jeg overhovedet vendte arket. Magda, hvis jeg havde bedt dig holde øje, ville jeg have skyndt mig at læse videre, så der kunne komme to mere. Jeg har taget mønten ud igen."
+    },
+    {
+      "voice": "La Cibot",
+      "text": "Quand ton papier a fait du bruit, Magda, j’ai descendu la main jusqu’à la hauteur de son museau. Puis j’ai fait le petit bruit que je fais pour qu’il approche. Je n’ai pas dit son nom. Je voulais pouvoir prétendre que c’était juste un bruit de bouche."
+    },
+    {
+      "voice": "Mélanie",
+      "text": "Quand tu as dit que la pièce était froide, Isak, le goût de brûlé a diminué. J’ai commencé à tendre la main. Je n’allais pas te la reprendre. J’allais la mettre plus près de toi pour que tu puisses recommencer sans que j’aie à te le demander. Je tiens le bord de ma chaise."
+    },
+    {
+      "voice": "Magda",
+      "text": "La Cibot, kiedy cmoknęłaś, przysunęłam kurczaka bliżej brzegu papieru. Robiłam to powoli, żebyś nie zauważyła, że szykuję go na wypadek, gdybyś cmoknęła jeszcze raz. Teraz wzięłam go do ust. Jeszcze nie przełknęłam; czekam, aż podniesiesz rękę."
+    },
+    {
+      "voice": "Isak Borg",
+      "text": "Jeg puttede mønten i lommen og vendte arket, mens Magda stadig havde kyllingen i munden. Jeg læste færdig og fik de tre ryk. Jeg var ved at sige, at hun godt kunne synke nu. Jeg havde hørt hende sige, hvis hånd hun ventede på."
+    },
+    {
+      "voice": "La Cibot",
+      "text": "Magda, je lève la main. Je voulais attendre d’avoir mal. J’aurais pu dire que je levais la main pour me tenir la joue. Je la garde loin de mon visage."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can distribute any sensation across all the inhabited worlds, and the first sensation I cannot identify although I have felt it a billion times. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve sent the feeling to one planet, but not to its inhabitants. The planet has tilted half a degree toward its smaller moon. I don’t know what part of the feeling it liked. I’m going to send it again and see if it tilts any further."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The planet didn’t tilt a second time. The smaller moon did. It spends half its orbit brushing the upper air now. I could move it back, but I like watching that bright strip travel around the planet each evening."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I stopped sending it. The strip now lights up a little before the moon brushes the air. Someone on the ground is burning a thin line of trees each evening to meet it. I went down to ask why. What I actually said when I got there was, ‘A little to your left.’"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "She moved the fire to her right. I can see both lines now, and I like hers better. I’m leaving the moon on its old course. Mine will be the line that nobody on the ground sees unless they go out looking for it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Isak Borg",
+      "text": "I’m more interested in the way you stop reading at that box now than in whose name is in it. I wonder if you’ve started waiting for the swallow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mélanie",
+      "text": "Up to that last sentence I thought he was making sure you would accept the bread. I don’t know what he was making sure of when he said it again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "La Cibot",
+      "text": "You’ve made me curious about the person who kept sewing after they’d found out what made the sound. Did they see your hand?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Magda",
+      "text": "I like that she answers before she can see what you tore. I’m not sure I’d have gone back right away."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Magda",
+        "lang": "pl",
+        "line": "Kiedy pies zdechł, córka zaczęła przynosić mi jedzenie już rozpakowane. Wczoraj podała mi kawałek kurczaka i wyszła na klatkę schodową. Zanim przełknęłam, rozerwałam nad talerzem kawałek papieru z szuflady. Przez drzwi usłyszałam: «Już idę».",
+        "translation": "When the dog died, my daughter started bringing me food already unwrapped. Yesterday she handed me a piece of chicken and went out to the stairwell. Before I swallowed, I tore a piece of paper from the drawer over the plate. Through the door I heard, ‘I’m coming.’"
+      },
+      {
+        "id": "P2",
+        "voice": "Mélanie",
+        "lang": "fr",
+        "line": "Mon fils disait « Il est froid » avant de me donner le pain, même quand il venait du four. Un matin il s’est coupé en le tranchant, et j’ai posé ma main sur la sienne. Il a dit « Il est froid » avant que je voie le sang.",
+        "translation": "My son used to say ‘It’s cold’ before giving me the bread, even when it had just come out of the oven. One morning he cut himself while slicing it, and I put my hand on his. He said ‘It’s cold’ before I saw the blood."
+      },
+      {
+        "id": "P3",
+        "voice": "Isak Borg",
+        "lang": "da",
+        "line": "Jeg skrev din mors navn i det første tomme felt, fordi hun sank, da jeg stoppede der. Hun sagde, at hun bare havde tygget færdig. Da jeg læste arket højt for dig, sank du samme sted. Du havde ikke noget i munden.",
+        "translation": "I wrote your mother’s name in the first empty box because she swallowed when I stopped there. She said she had just finished chewing. When I read the sheet aloud to you, you swallowed at the same place. You had nothing in your mouth."
+      },
+      {
+        "id": "P4",
+        "voice": "La Cibot",
+        "lang": "fr",
+        "line": "Tu as lavé mon tablier sans regarder dans les poches. Au premier bruit contre le hublot, le chien s’est assis devant la machine et j’ai porté la main à ma joue. C’est un bouton que tu as trouvé dans le filtre. Tu l’as recousu pendant que je gardais la main sur ma joue.",
+        "translation": "You washed my apron without looking in the pockets. At the first sound against the glass door, the dog sat down in front of the machine and I put my hand to my cheek. It was a button you found in the filter. You sewed it back on while I kept my hand on my cheek."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Magda",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Isak Borg",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mélanie",
+        "candidate": "P1"
+      },
+      {
+        "voice": "La Cibot",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pl",
+  "line": "Kiedy pies zdechł, córka zaczęła przynosić mi jedzenie już rozpakowane. Wczoraj podała mi kawałek kurczaka i wyszła na klatkę schodową. Zanim przełknęłam, rozerwałam nad talerzem kawałek papieru z szuflady. Przez drzwi usłyszałam: «Już idę».",
+  "translation": "When the dog died, my daughter started bringing me food already unwrapped. Yesterday she handed me a piece of chicken and went out to the stairwell. Before I swallowed, I tore a piece of paper from the drawer over the plate. Through the door I heard, ‘I’m coming.’"
+}
