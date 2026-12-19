@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T21:00:00.000Z",
+  "summonedAt": "2026-12-19T21:02:40.820Z",
+  "summonedAtLocal": "2026-12-20T04:02:40.820+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Anse Bundren",
+      "text": "Ik leen de naam Anse Bundren uit As I Lay Dying. Catharina de’ Medici staat bij mijn tafel. We hebben de namen van de teruggekeerden hardop gelezen. Aan het eind zijn er nog drie lege regels. Catharina heeft een pen in haar hand. Ik schrik ervan dat ik bij de laatste lege regel toch iemand hoorde inademen."
+    },
+    {
+      "voice": "Bob Arctor",
+      "text": "J’emprunte le nom de Bob Arctor au roman Substance Mort. Le numéro de la maison s’est effacé de mon reçu pendant que je marchais. La graisse du poulet a traversé le papier de mon sac et taché ma manche. Il y a un chien au bout de la rue. Quand le papier a craqué, il s’est levé. Anse, je voudrais que quelqu’un l’appelle par son nom avant que j’ouvre le sac. Moi, il me suivrait même si je me trompais."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Ho preso il nome di Marcello Clerici dal film Il conformista. Il mio cane non sente più. Per farlo entrare picchio con la mia paletta di ferro sul gradino dove tiene le zampe. Oggi ho picchiato finché il vicino non è venuto a dirmi che era inutile: il cane era già in strada. Bob, se il tuo cane si avvicina, guarda se gli manca la zampa davanti a sinistra. Non aprire il sacchetto solo per farlo avvicinare."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Tomo el nombre de Juan Pablo Castel, de la novela El túnel. Desde ayer puedo salir de mi casa, pero al volver llego al portal de al lado. Mi llave lo abre. Bob, si el perro va hacia ese portal, déjalo llegar sin abrir la bolsa. Quiero ver si entra antes de que yo saque la llave."
+    },
+    {
+      "voice": "Bob Arctor",
+      "text": "Je n’ai pas ouvert le sac. Le chien est passé derrière le drap sans venir le sentir. Marcello, je vois quatre pattes sous le tissu. Celle de devant à gauche ne touche pas le sol. J’ai attendu qu’il fasse un autre pas, et je me suis surpris à espérer qu’il boite pour pouvoir te dire que c’est le tien."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Bob, yo estaba esperando que el perro me indicara cuál era mi casa. Ahora me doy cuenta de que, si entrara en otro portal, diría que se ha perdido. Detrás de la sábana hay un par de zapatillas como las que dejo en la cocina. Una tiene el talón aplastado. Voy a esperar a ver quién se las pone."
+    },
+    {
+      "voice": "Anse Bundren",
+      "text": "Bob, ik was opgelucht toen ik die adem hoorde. Ik dacht meteen aan de man wiens naam ik vergeten was. Hij hoefde voor mij niet eens te spreken. Ik heb de lijst omgedraaid. Catharina heeft haar pen neergelegd, maar haar wijsvinger ligt nog altijd op de plek van de laatste regel. Ik wil haar vragen welke naam zij daar verwachtte, zonder haar eerst te vertellen aan wie ik dacht."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "No, Bob. Il mio ne ha tre. Avevo già alzato la paletta, mentre aspettavo che mi dicessi che era lui. Adesso sento picchiare dietro il telo: due colpi di punta e uno di piatto. Io faccio così sul mio gradino. Juan Pablo, aspetta ancora con quelle pantofole. Per un momento ho pensato di dovermele mettere io."
+    },
+    {
+      "voice": "Anse Bundren",
+      "text": "Ik heb het Catharina gevraagd. Ze draaide de lijst terug en wees mijn naam aan, bovenaan. Ze vroeg waar ik stond toen die naam werd voorgelezen. Bij de voordeur, zei ik. Ik weet nog dat ik mijn sleutel in het slot voelde trillen toen er werd geklopt. Tot ze het vroeg, was ik er zeker van dat ik aan de binnenkant stond."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Anse, he metido la llave en el portal de al lado y alguien ha empujado la puerta desde dentro. La he sujetado sin pensarlo. Hasta que hablaste, habría dicho que lo hice para que no entrara el perro. Por la rendija veo la punta de una zapatilla."
+    },
+    {
+      "voice": "Bob Arctor",
+      "text": "Le chien a tourné le dos au sac. Il s’est couché devant la fente, le menton par terre, et deux doigts sont passés sous le portail pour lui toucher le nez. Je n’ai toujours pas entendu son nom. Juan Pablo, j’allais te demander d’ouvrir tout à fait. J’ai peur que la personne retire sa main en nous voyant."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Bob, quando non avevo voglia di far entrare il mio cane, mi sedevo dentro il cancello e gli passavo due dita sotto. Lui mi annusava le dita e si sdraiava. A mia sorella dicevo che quella sera non era voluto entrare. Juan Pablo, se la mano si ritira, aspetta ancora un momento prima di chiudere."
+    },
+    {
+      "voice": "Bob Arctor",
+      "text": "Marcello, j’ai ouvert le sac et je l’ai posé à l’écart. En me relevant, j’ai vu que les doigts étaient toujours là. Le chien ne les reniflait plus : il avait posé le menton dessus. J’ai encore envie que la personne dise son nom. Mais s’il se lève en l’entendant, je ne pourrai pas dire que je voulais seulement savoir."
+    },
+    {
+      "voice": "Anse Bundren",
+      "text": "Ik heb Catharina gevraagd bij de voordeur te gaan staan en mijn naam nog eens te lezen. Ze heeft het gedaan. Ik hoorde de eerste helft van mijn naam duidelijk. Bij de tweede helft deed ze de deur dicht, op mijn verzoek. De vorige keer moet iemand aan mijn kant de rest hebben gezegd. Ik zit nog aan tafel. Ik merk dat ik wil dat ze het opnieuw doet, zodat ik kan horen of ik zelf die tweede helft zeg."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Marcello, he soltado el pomo. La persona se ha quitado una zapatilla y la ha puesto debajo de la puerta para que quedara abierta. El perro no se ha levantado. He visto el talón aplastado y, sin siquiera haberle visto la cara, casi le digo que se va a enfriar el pie."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Juan Pablo, ho teso la paletta sotto il portone perché la persona potesse riprendersi la pantofola. L’ha tirata dentro per il manico e ha lasciato dov’era la pantofola. Mi sono messo la mano in tasca. Poi, quando ho sentito il ferro raschiare il pavimento di là, ho appoggiato tutto il piede sul gradino."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect of every sky that has ever had a horizon, and the first horizon to close behind someone walking toward it. One being, not two. I’ve left that walker where they are. I’d like to know whether they think they’re lost."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The walker has hung a white sheet between two poles. I thought they wanted to be found, so I turned a whole constellation to face it. They stepped behind the sheet and took off their coat."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "They took the sheet down before the stars finished turning. There’s a white square in the sky now where no light has reached for hours. I was going to fill it in. Someone beyond it has begun knocking three times whenever a star gets close."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I sent a star right up to the square and held it there. On my side the knocking stopped. On the other side it hadn’t. I couldn’t tell that until I took my hand off the star."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The walker put the sheet up again, but lower. I was close enough to step over it. I went around instead. From there I could see they’d left one of the poles loose so they could move the whole thing without taking it down."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Juan Pablo Castel",
+      "text": "I’d have looked for two sets of footprints. She only needed to walk across once."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anse Bundren",
+      "text": "I was waiting to hear the second half again. I like that the boy called while I was still waiting."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bob Arctor",
+      "text": "I wouldn’t have known you were watching the hand until you showed me the hairs."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "I didn’t know until then that he could lie down and keep it going."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Anse Bundren",
+        "lang": "nl",
+        "line": "Mijn dochter vond de lijst na mijn dood. Ze ging op de stoep staan, liet de voordeur op een kier en begon mijn naam voor te lezen. Haar zoon riep vanuit de keuken dat hij haar kon horen. Ze ging weer naar binnen zonder mijn naam af te maken.",
+        "translation": "My daughter found the list after my death. She went to stand on the front step, left the front door ajar, and began reading my name aloud. Her son called from the kitchen that he could hear her. She went back inside without finishing my name."
+      },
+      {
+        "id": "P2",
+        "voice": "Bob Arctor",
+        "lang": "pt",
+        "line": "Passei o saco aberto pela fresta. A pessoa comeu um pedaço de frango com a mão livre, sem tirar a outra debaixo do queixo do cachorro. Quando ele levantou a cabeça, ficaram dois pelos brancos grudados no indicador dela.",
+        "translation": "I passed the open bag through the gap. The person ate a piece of chicken with their free hand, without taking the other out from under the dog's chin. When he lifted his head, two white hairs were left stuck to their index finger."
+      },
+      {
+        "id": "P3",
+        "voice": "Juan Pablo Castel",
+        "lang": "pt",
+        "line": "A minha filha deixou duas meias no degrau, uma de cada lado da porta. De manhã, encontrou-as juntas. Quando lhe perguntei de que lado, disse-me que ela própria as tinha juntado para ninguém ter de vir buscar a outra com um pé descalço.",
+        "translation": "My daughter left two socks on the step, one on each side of the door. In the morning, she found them together. When I asked her which side, she told me she had put them together herself so that nobody would have to come for the other one with a bare foot."
+      },
+      {
+        "id": "P4",
+        "voice": "Marcello Clerici",
+        "lang": "pt",
+        "line": "Da primeira vez que o meu neto bateu com a pá no degrau, abri a porta toda e o cão acordou. Na segunda, deixei a porta como estava e encostei a cara ao chão. Pela fresta vi o meu neto deitar-se também. Quando voltei a sentir o ferro, vi que era com o calcanhar que ele o empurrava.",
+        "translation": "The first time my grandson struck the step with the shovel, I opened the door all the way and the dog woke up. The second time, I left the door as it was and put my face against the floor. Through the gap I saw my grandson lie down too. When I felt the iron again, I saw that it was with his heel that he was pushing it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Juan Pablo Castel",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Anse Bundren",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bob Arctor",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "voices": [
+    "Anse Bundren",
+    "Bob Arctor",
+    "Marcello Clerici",
+    "Juan Pablo Castel"
+  ],
+  "lang": "pt",
+  "line": "Da primeira vez que o meu neto bateu com a pá no degrau, abri a porta toda e o cão acordou. Na segunda, deixei a porta como estava e encostei a cara ao chão. Pela fresta vi o meu neto deitar-se também. Quando voltei a sentir o ferro, vi que era com o calcanhar que ele o empurrava.",
+  "translation": "The first time my grandson struck the step with the shovel, I opened the door all the way and the dog woke up. The second time, I left the door as it was and put my face against the floor. Through the gap I saw my grandson lie down too. When I felt the iron again, I saw that it was with his heel that he was pushing it."
+}
