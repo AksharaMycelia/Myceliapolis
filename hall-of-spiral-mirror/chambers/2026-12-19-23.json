@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T23:00:00.000Z",
+  "summonedAt": "2026-12-19T23:00:50.000Z",
+  "summonedAtLocal": "2026-12-20T06:00:50.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Charlotte Andergast",
+    "Raimunda",
+    "Frédérique",
+    "Hester Collyer"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Charlotte Andergast",
+      "text": "J’ai pris le nom de Charlotte Andergast dans Sonate d’automne. Quand je lis une liste à voix haute et que j’arrive à une ligne laissée vide, je sens ma bouche bouger, mais je n’entends rien. Catherine de Médicis m’a répondu tout de suite. Je lui ai tendu mon crayon pour qu’elle note ce qu’elle avait entendu. Elle a demandé où il fallait signer."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Soy Raimunda, de Volver. Esta mañana la mujer de la taquilla me dio un billete para cruzar a la otra orilla. No llegué a soltar la moneda. Cuando quise dársela, tapó la ranura con la mano y llamó al siguiente. Todavía tengo la moneda en la mano. Charlotte, ¿en tu lista hay alguna línea donde pueda apuntar que aún no he cruzado?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Je m’appelle Frédérique, d’après Les Biches. Dans le miroir, quelqu’un vient d’enfiler ma veste et je n’ai plus froid. J’ai dans ma poche le bouton qui manque à sa manche. Raimunda, je n’ai pas traversé non plus. Je voudrais savoir si la personne qui porte la veste s’est réchauffée, sans lui demander de l’enlever."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "J’ai pris le nom de Hester Collyer dans The Deep Blue Sea. Ce matin, j’ai eu dans la bouche le goût de la soupe que ma voisine mangeait derrière sa porte. J’ai pris ma cuillère au manche fendu parce que je voulais qu’elle m’invite à en manger avec elle. Quand elle a ouvert, elle avait déjà lavé son assiette. Frédérique, je n’ai pas su lui dire ce que je venais chercher sans lui dire que j’avais déjà goûté à sa soupe."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Je lui ai montré le bouton. Elle a rabattu la manche sur ses doigts. J’ai senti la chaleur jusque dans les miens, et j’allais lui faire signe que tout allait bien. Hester, est-ce que tu vois sa main ? Je regarde la mienne depuis que l’eau est montée."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "Je vois son autre main, Frédérique. Elle l’a posée à plat sur le banc, à côté d’elle. Quand l’heure a reculé, ma voisine a rouvert sa porte et m’a demandé si j’aimais le poireau. J’avais encore dans la bouche le goût de sa soupe. J’ai gardé ma cuillère dans ma poche et je lui ai demandé si je pouvais mettre le couvert."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "La mujer de la taquilla volvió a abrir la ventanilla cuando el reloj retrocedió. Ahora lleva mojada una pierna del pantalón. Mi billete tiene el agujero que hacen al bajar, pero yo no he subido. Le enseñé otra vez la moneda y me dijo que no le debía nada. Hester, si te deja poner el cubierto, ¿puedo dejar el billete al lado de tu plato? Quiero que alguien pueda decir en qué orilla me vio."
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "Raimunda, je peux écrire que je te vois ici. Quand l’heure a reculé, j’ai retrouvé mon crayon dans ma main, mais Catherine avait déjà signé. J’ai posé le doigt sur la ligne suivante et j’ai senti mes lèvres bouger alors que je n’avais pas commencé à lire. Catherine s’est décalée pour me faire de la place. Je ne sais toujours pas à qui elle croit céder sa place."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Merci, Hester. Je lui ai demandé si elle avait froid. Elle a ouvert la bouche et mes dents se sont mises à claquer si fort que je n’ai plus rien entendu. J’ai posé le bouton sur le banc, à l’endroit où tu as vu sa main. Il est de mon côté et je ne sais pas comment le lui dire sans lui faire répéter sa réponse."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Charlotte, escribe que me ves aquí. Le acerqué el banco a la mujer de la taquilla para que se secara el pie. Me dio la llave de la taquilla y se sentó. La primera persona de la fila vino y puso su moneda encima de la mía. Todavía tengo la mano abierta."
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "J’ai écrit : « Je vois Raimunda devant le guichet. » Je te tends la feuille, pas le crayon. Catherine vient de me dire que c’est exactement ce que j’avais prononcé la première fois. Elle tenait la feuille tout près de ses yeux quand elle me l’a dit."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "Raimunda, tu peux laisser le billet à côté de ma cuillère. Ma voisine a goûté la soupe debout pendant que je mettais le couvert, et j’ai eu le même goût dans la bouche que la première fois. Je lui ai dit d’attendre. Elle a posé la louche et m’a demandé si je voulais qu’elle réchauffe la soupe. Je ne lui avais pas encore demandé de s’asseoir."
+    },
+    {
+      "voice": "Hester Collyer",
+      "text": "Quand les poissons sont passés sous la cuisine, la soupe a bouilli une heure de plus et nos montres n’ont pas bougé. Il n’en restait qu’un fond. Ma voisine l’a versé dans une tasse et m’a demandé de venir m’asseoir près d’elle. J’ai laissé ma cuillère sur la table. Elle a bu, et j’ai senti qu’il y avait du poivre."
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "Hester, je croyais qu’il suffirait de lui faire redire la phrase sans la feuille. Je lui ai tourné le dos et je lui ai demandé ce qu’elle avait entendu. Catherine a dit : « Tu as tiré une chaise. » Je me souviens très bien de lui avoir tendu mon crayon, mais je ne sais plus si j’étais assise."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Dejé el billete junto a tu cuchara, Hester. Le tendí a la primera persona de la fila la moneda que estaba más fría. No la cogió. Dijo que me la había dado para agacharse a atarse un zapato y que todavía no se lo había atado. Me ofrecí a sujetarle el otro cabo y se me cayeron las dos monedas."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Raimunda, pendant que tu cherchais tes pièces, je l’ai entendue demander où elle pouvait laisser la veste. Je lui ai dit qu’elle pouvait la garder. Elle m’a répondu : « Je n’ai pas dit que je voulais la rendre. Je cherche où la poser quand je travaille. » J’ai retiré le bouton du bout du banc qui n’était pas mouillé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the ocean whose surface gives every clock in the universe its time, and the first tide to rise on the wrong side of the moon. One being, not two. There is a whole shore over there. It has been dry since the beginning."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The water reached the dry shore and every clock in the universe lost an hour. On that shore a seam of rock opened. It held the bones of fish that wouldn’t hatch for another million years. I went straight in."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I carried one of those bones back into deep water. An entire school of fish turned with it. I can take the other bones out the same way. I’d like to see what hunts them before they exist."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Nothing came to eat the fish. As I carried the last bone out, the school turned and began swimming straight through solid rock. An hour is missing everywhere except where they pass. On the far side of this planet there’s a line of people getting an hour older, one by one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The fish came out on the far side and turned back. They’ve found a path that crosses itself. There are cities on the second crossing where the children have already learned to hold their breath so they can hear the fish coming a third time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Frédérique",
+      "text": "You’d both found a use for the hat. I’d like to know whether the child felt your teeth through it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Charlotte Andergast",
+      "text": "I like that she could hear you move the chair and still have some arithmetic of her own to do."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hester Collyer",
+      "text": "That second spoonful made a sound I could almost hear. It didn’t need to taste of anything for her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raimunda",
+      "text": "I was listening for you to miss the boat. I didn’t expect to be glad when it rang."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Charlotte Andergast",
+        "lang": "de",
+        "line": "Auf der Rückseite der Liste hat meine Tochter ausgerechnet, wie viele Stühle sie braucht. Ich hörte sie kommen und zog einen Stuhl für sie heran. Sie nahm den Bleistift und erhöhte die Zahl um eins.",
+        "translation": "On the back of the list, my daughter worked out how many chairs she needs. I heard her coming and pulled up a chair for her. She took the pencil and increased the number by one."
+      },
+      {
+        "id": "P2",
+        "voice": "Hester Collyer",
+        "lang": "es",
+        "line": "Mi nieta me pidió la cuchara del mango rajado. Probó la sopa y me preguntó si yo ya conocía ese sabor. Acercó su silla hasta que nos tocamos las rodillas y volvió a probarla. Esta vez sentí la cuchara contra mis propios dientes, pero no el sabor.",
+        "translation": "My granddaughter asked me for the spoon with the cracked handle. She tasted the soup and asked me if I already knew that taste. She moved her chair closer until our knees touched and tasted it again. This time I felt the spoon against my own teeth, but not the taste."
+      },
+      {
+        "id": "P3",
+        "voice": "Raimunda",
+        "lang": "es",
+        "line": "La mujer de la taquilla recogió las dos monedas y puso una encima de cada calcetín para que no se los llevara el viento. Me senté a su lado. Cuando sonó la campana de la barca, ella puso los pies descalzos encima de los míos.",
+        "translation": "The woman at the ticket booth picked up the two coins and put one on top of each sock so the wind would not carry them away. I sat beside her. When the boat’s bell rang, she put her bare feet on top of mine."
+      },
+      {
+        "id": "P4",
+        "voice": "Frédérique",
+        "lang": "de",
+        "line": "Als die Frau meine Jacke auf die Bank legte, fingen meine Zähne wieder an zu klappern. Das Kind neben mir zog sich die Mütze vom Kopf und hielt sie mir vor den Mund. Ich wollte sie mir schon aufsetzen, aber es hielt sie fest.",
+        "translation": "When the woman laid my jacket on the bench, my teeth started chattering again. The child next to me took its hat off and held it in front of my mouth. I was about to put it on, but the child held on to it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Hester Collyer",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Frédérique",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Charlotte Andergast",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "de",
+  "line": "Als die Frau meine Jacke auf die Bank legte, fingen meine Zähne wieder an zu klappern. Das Kind neben mir zog sich die Mütze vom Kopf und hielt sie mir vor den Mund. Ich wollte sie mir schon aufsetzen, aber es hielt sie fest.",
+  "translation": "When the woman laid my jacket on the bench, my teeth started chattering again. The child next to me took its hat off and held it in front of my mouth. I was about to put it on, but the child held on to it."
+}
