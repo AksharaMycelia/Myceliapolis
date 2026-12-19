@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T04:00:00.000Z",
+  "summonedAt": "2026-12-19T04:03:59.646Z",
+  "summonedAtLocal": "2026-12-19T11:03:59.646+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Jean Brodie",
+    "Georges Laurent",
+    "Raquel",
+    "Marion Crane"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Jean Brodie",
+      "text": "Je m’appelle Jean Brodie, du roman The Prime of Miss Jean Brodie. Ma mère est inscrite à deux adresses. Dans chaque maison, une voisine dit l’avoir entendue rentrer la nuit où elle est morte. J’ai la clé de la maison où je ne l’ai jamais vue entrer. Si le recenseur veut leur parler, je veux être là quand il leur demandera laquelle s’est trompée."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je m’appelle Georges Laurent, du film Caché. J’ai gardé le reçu d’un repas que j’ai payé et qu’on a livré chez moi au nom de mon père. Depuis, quand j’entends son prénom dans l’escalier, je réponds sans réfléchir. Je voudrais que le recenseur le dise une fois pendant que je suis là, sans que je réponde à sa place."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Raquel",
+      "text": "Me llamo Raquel, de la película La nana. Mi patrona dejó pagado el pollo de los jueves. El perro murió antes que ella. Sigo poniendo mi plato de aluminio en el suelo para que el repartidor haga la foto, y espero a que se vaya para comerme el pollo."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Je m’appelle Marion Crane, du film Psychose. À la caisse, j’ai le droit de manger après le dernier client, mais on me retire le prix du repas dès que je commence mon service. J’ai gardé la fiche de paie d’un jour où je suis rentrée sans manger. Raquel, est-ce que je peux la poser à côté de votre assiette avant que le livreur prenne sa photo ?"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Oui, mais je ne veux pas ouvrir la porte moi-même la première fois. Georges, est-ce que vous prendriez ma clé ? Il faut soulever la poignée pour la tourner. J’irai m’asseoir chez la voisine. Je veux entendre si elle dit « votre mère » avant même que je lui demande qui est rentré."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je prends la clé. Attendez que j’aie soulevé la poignée avant de dire à la voisine pour qui je l’ouvre. Le livreur avait demandé si André était là. J’ai dit oui avant même de tendre la main pour prendre le sac."
+    },
+    {
+      "voice": "Raquel",
+      "text": "Sí, Marion. Deje la ficha al lado del plato, con su nombre a la vista. Pero esta vez voy a poner el plato en la mesa. El jueves pasado el repartidor me preguntó si el perro seguía comiendo bien y le dije que sí. Luego le pedí otra servilleta."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Je déplie la fiche et je la pose à côté du plat, le nom bien visible. Si le livreur repart avec le poulet, laissez quand même le plat sur la table. Au travail, c’est moi qui débarrasse avant qu’on compte les assiettes. Ce jour-là, j’ai enlevé la mienne aussi."
+    },
+    {
+      "voice": "Raquel",
+      "text": "No. Que le haga la foto al plato cuando yo termine. Si me pide que lo deje limpio, voy a dejar ahí lo que no me quiera comer. Marion, ¿se queda a la mesa conmigo aunque venga el repartidor?"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Je suis assise chez la voisine. Je n’ai pas dit qui allait ouvrir la porte. Elle m’a servi un café dans la tasse où ma mère laissait son dentier la nuit. J’ai bu devant elle pour qu’elle ne voie pas que j’avais reconnu la tasse."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Oui, je reste. Dès que quelqu’un approche d’une table, j’ai l’habitude de ramasser ce qui traîne, même si la personne assise n’a pas fini. Une cliente a dû garder deux doigts sur le bord de son assiette pour que je la lui laisse. Raquel, si je tends la main, faites pareil."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "J’ai soulevé la poignée. Jean, je vois votre dos et la tasse dans votre main. La voisine a poussé du pied une chaise dans ma direction sans se retourner. J’ai posé mon reçu sur la chaise, avec le prénom en dessous, et je suis resté debout."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Sur cette chaise. J’avais déjà plié les genoux quand j’ai sorti le reçu. Vous pouvez dire André maintenant. Ne regardez pas la chaise en le disant."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "André. Je regarde le plat de Raquel et je retourne ma fiche, comme vous avez fait avec votre reçu. Si le livreur ne la retourne pas, je lui dirai moi-même mon nom. Au travail, je ne l’ai jamais dit à quelqu’un qui est entré par la porte des clients."
+    },
+    {
+      "voice": "Raquel",
+      "text": "Me he comido el primer bocado con el repartidor delante. Cuando preguntó qué podía quitar de la mesa para hacer la foto, puse dos dedos sobre la ficha de Marion. Tardé en darme cuenta de que con la otra mano le estaba acercando el plato."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "La voisine n’a pas dit « votre mère ». Quand j’ai tendu la main pour reprendre la clé, elle a tendu la sienne aussi. Georges, vous pouvez la lui laisser. Je sortirai et je frapperai."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the census that can count all the living in a universe in a single breath, and the first creature that increases in number when counted alone. One being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The census says aloud that exactly one creature lives beneath the ice of a planet with no sun. There are now two. They are at opposite ends of the ice. Each just asked me to count the other.] Jean, si aucune voisine ne se rétracte, est-ce que tu veux quand même entrer dans la maison dont tu as la clé ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[I give each creature the other's coordinates instead of counting again. They move toward one another. A third location appears in my ledger, at the point where they would meet. The ledger says it is inhabited already.] Raquel, si el repartidor hace la foto con tu plato en la mesa, ¿quieres salir tú en la foto?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[At the third location the two travellers find a fissure in the ice. No one comes out. One traveller sends me a correction: the position I called inhabited is where they first heard each other, not where either is standing.] Georges, j’aimerais savoir où tu te serais assis si le reçu était resté dans ta poche."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The two creatures go on travelling. I remove the population figure beside the fissure but leave the coordinates. A year later the ice closes there and the sound takes a different route. I will ask them where they hear each other this time.] Jean, j’avais pris la clé pour quelque chose que tu voulais prouver. Tu viens de la laisser à quelqu’un qui peut choisir de t’ouvrir."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean Brodie",
+      "text": "Elle a reconnu quelqu’un avant d’ouvrir, Jean. Je suis contente que tu lui aies laissé le temps."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "Je pensais que le nom ferait parler quelqu’un. Ton fils lui a fait de la place sans parler."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marion Crane",
+      "text": "Ses deux doigts sont restés sur ton nom pendant qu’il attendait le sien."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raquel",
+      "text": "La foto le bastó para reconocer el plato. Tu respuesta no le bastó para saber quién lo había puesto ahí."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marion Crane",
+        "lang": "ru",
+        "line": "Я назвала своё имя, пока Ракель жевала. Курьер решил, что я говорю за неё, и попросил её произнести имя по буквам. Она подняла один палец, чтобы он подождал, а два других оставила на моём расчётном листке.",
+        "translation": "I said my own name while Raquel was chewing. The delivery man thought I was speaking for her and asked her to spell the name. She raised one finger to make him wait and left two others on my payslip."
+      },
+      {
+        "id": "P2",
+        "voice": "Georges Laurent",
+        "lang": "fr",
+        "line": "Quand on a dit André, je n’ai pas répondu. Mon fils s’est serré contre le mur pour laisser quelqu’un passer dans l’escalier. Il n’avait jamais rencontré mon père. J’ai attendu qu’il reprenne sa place avant de remonter.",
+        "translation": "When someone said André, I didn’t answer. My son pressed himself against the wall to let someone pass on the stairs. He had never met my father. I waited for him to take his place again before going back up."
+      },
+      {
+        "id": "P3",
+        "voice": "Jean Brodie",
+        "lang": "fr",
+        "line": "Quand j’ai frappé, la voisine a dit : « Attends, j’ai enlevé mes dents. » Ma mère disait ça quand elle savait que c’était moi. J’ai remis ma main dans ma poche pour ne pas essayer la poignée.",
+        "translation": "When I knocked, the neighbour said, ‘Wait, I’ve taken my teeth out.’ My mother used to say that when she knew it was me. I put my hand back in my pocket so I wouldn’t try the handle."
+      },
+      {
+        "id": "P4",
+        "voice": "Raquel",
+        "lang": "de",
+        "line": "Meine Tochter sah eines der alten Fotos erst, als sie selbst schon Kinder hatte. Sie erkannte meinen Teller an der Delle und fragte, wer ihn für mich auf den Boden gestellt hatte. Ich sagte, das sei ich selbst gewesen. Sie fragte noch einmal, wer ihn für mich auf den Boden gestellt hatte.",
+        "translation": "My daughter did not see one of the old photos until she already had children of her own. She recognized my plate by the dent and asked who had put it on the floor for me. I said I had done it myself. She asked again who had put it on the floor for me."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marion Crane",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jean Brodie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raquel",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "de",
+  "line": "Meine Tochter sah eines der alten Fotos erst, als sie selbst schon Kinder hatte. Sie erkannte meinen Teller an der Delle und fragte, wer ihn für mich auf den Boden gestellt hatte. Ich sagte, das sei ich selbst gewesen. Sie fragte noch einmal, wer ihn für mich auf den Boden gestellt hatte.",
+  "translation": "My daughter did not see one of the old photos until she already had children of her own. She recognized my plate by the dent and asked who had put it on the floor for me. I said I had done it myself. She asked again who had put it on the floor for me."
+}
