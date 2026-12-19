@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T12:00:00.000Z",
+  "summonedAt": "2026-12-19T12:02:27.761Z",
+  "summonedAtLocal": "2026-12-19T19:02:27.761+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lila Cerullo",
+    "Faye",
+    "Georges Gerfaut",
+    "Hanna Schmitz"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lila Cerullo",
+      "text": "Sono Lila Cerullo, da L’amica geniale. Ieri, quando il fattorino ha sollevato il coperchio, la scatola era vuota e il mio cane stava già masticando. Ho ancora lo scontrino. Vorrei che il fattorino tornasse, ma senza portarmi un’altra cena."
+    },
+    {
+      "voice": "Faye",
+      "text": "Je prends le nom de Faye, dans Chungking Express. Quand quelqu’un s’arrête au milieu d’un mot, je le termine avec sa voix. Je viens de le faire à Catherine de Médicis alors qu’elle lisait un nom. Elle a refermé le registre sans vérifier ce que j’avais dit."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Georges Gerfaut",
+      "text": "Je suis Georges Gerfaut, du roman Le Petit Bleu de la côte ouest. Mon chien est mort en février et la caisse paie encore son repas tous les jeudis. J’ai gardé la gamelle. La semaine dernière, le marchand a appelé le chien en tendant le paquet et j’ai dit « oui ». Je voudrais que quelqu’un mange le prochain repas sans avoir à répondre à son nom."
+    },
+    {
+      "voice": "Hanna Schmitz",
+      "text": "Ich heiße Hanna Schmitz; den Namen habe ich aus dem Roman Der Vorleser. Als der Hund hinter der Tür kaute, bewegte sich mein Kiefer mit. Ich hatte nichts im Mund. Ich habe meinen Plastiklöffel zwischen die Zähne geschoben; der Abdruck ist noch da. Ich möchte wissen, ob der Hund auch etwas spürt, wenn ich esse."
+    },
+    {
+      "voice": "Faye",
+      "text": "Georges, j’ai pris mon magnétophone en vous écoutant. J’allais vous demander de commencer le nom du chien pour que je puisse le finir avec votre voix. J’ai reposé l’appareil. Depuis, j’attends que vous commenciez sans que je vous le demande."
+    },
+    {
+      "voice": "Hanna Schmitz",
+      "text": "Faye, als Sie aufgehört haben zu reden, habe ich den Löffel an die Lippen genommen. Ich dachte, ich wäre dran. Georges, darf ich Ihren Napf auf den Tisch stellen? Ich will nicht ausprobieren, ob ich auch auf dem Boden daraus essen würde."
+    },
+    {
+      "voice": "Georges Gerfaut",
+      "text": "Oui, Hanna, prenez-la. Je viens de taper deux fois sur le bord avec l’ongle avant de la lâcher. C’est ainsi que je l’appelais de la cuisine quand il dormait. Faye, j’avais oublié que je pouvais l’appeler sans parler."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Georges, anche il fattorino ha dato due colpi con l’unghia, sul coperchio. Gli ho detto «avanti». Era già in cucina e il cane non si è voltato."
+    },
+    {
+      "voice": "Hanna Schmitz",
+      "text": "Ich stelle den Napf auf den Tisch. Beim zweiten Klopfen habe ich mir auf die Zunge gebissen. Lila, Ihr Hund hat den Kopf nicht gedreht. Hat er weitergekaut? Ich möchte nicht, dass der Mann noch einmal klopft, nur damit ich es herausfinde."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Sì, Hanna. Il fattorino ha richiuso la scatola mentre il cane masticava ancora. Poi mi ha chiesto se avevo mangiato anch’io e gli ho fatto vedere lo scontrino."
+    },
+    {
+      "voice": "Faye",
+      "text": "Georges, j’ai appuyé trop tard. Je n’ai enregistré que le deuxième coup sur la gamelle et, juste avant, le bruit de ma respiration. Je croyais avoir renoncé à vous demander le nom. En réécoutant, je m’entends prendre juste assez d’air pour le dire."
+    },
+    {
+      "voice": "Georges Gerfaut",
+      "text": "Faye, j’allais vous demander de me faire écouter la respiration toute seule. J’avais déjà tendu la main. Chez le marchand aussi, j’avais tendu les mains avant qu’il prononce le nom. J’ai dit « oui » pour ne pas avoir à les retirer devant lui."
+    },
+    {
+      "voice": "Georges Gerfaut",
+      "text": "La gamelle peut rester sur la table, Hanna. Jeudi je garderai les mains dans mes poches. Si je dis au marchand que depuis février c’est moi qui mange, je veux qu’il ait déjà posé le paquet."
+    },
+    {
+      "voice": "Faye",
+      "text": "Je pose le magnétophone à côté de la gamelle, Georges. Vous pouvez l’arrêter avant le coup. Je vais me tourner. Si je vous regarde, je vais encore attendre de voir ce que fera votre bouche."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Il fattorino è passato di nuovo, senza scatola. Ho scritto «no» sul retro dello scontrino, ma lui l’ha girato per vedere il prezzo. Gli ho detto che stavo rispondendo alla domanda di ieri. Mi ha chiesto: «E oggi?»"
+    },
+    {
+      "voice": "Hanna Schmitz",
+      "text": "Lila, ich habe noch ein Stück Brot in der Tasche. Ich wollte Sie bitten, auf das Maul Ihres Hundes zu achten, wenn ich abbeiße. Sehen Sie lieber mich an, wenn Sie mögen. Den Löffel lege ich neben das Aufnahmegerät; das Brot kann ich in der Hand halten."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the composer who can put a billion universes in unison, and the voice that likes the half second when they come apart. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I’ve held a note until a billion universes took the same breath. This time I held my mouth shut for the next one. A few thousand went on anyway. I’ve moved closer to listen to the ones whose timing I can’t follow."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "One of those universes has a second beat that falls so late I mistook it for the first beat of another universe. I put those two side by side. I wanted to hear what the late one would do with a neighbor."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The late universe made no sound when I put it beside the other one. Then the other one skipped its first beat. I could have fixed that. I liked the gap so much I moved the rest of the orchestra further away to hear it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "From where I stand the two universes are still silent. Far away, the rest of the orchestra has started imitating the gap. I’ve stopped conducting. I want to hear whether they leave it the same length."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lila Cerullo",
+      "text": "I was ready to hear her ask you to swallow. It startled me that she wanted to keep listening without getting there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Faye",
+      "text": "I tried to picture doing what she asks. I could get the breath right, but I couldn’t get her out of my head."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hanna Schmitz",
+      "text": "I wonder whether she tries to hold your end steady now. It hadn’t occurred to me that the trembling might be what you asked her for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Gerfaut",
+      "text": "I expected him to open the parcel he’d set down. I’d stop at the counter tomorrow just to see what he puts in his own sandwich."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lila Cerullo",
+        "lang": "es",
+        "line": "Mi madre me llamaba los jueves a la hora de cenar. Nunca me preguntaba qué comía; se quedaba callada hasta que me oía tragar. Este jueves le he dicho a mi hija que podía colgar antes. Me ha pedido que no trague todavía.",
+        "translation": "My mother used to call me on Thursdays at dinnertime. She never asked me what I was eating; she stayed quiet until she heard me swallow. This Thursday I told my daughter she could hang up earlier. She asked me not to swallow yet."
+      },
+      {
+        "id": "P2",
+        "voice": "Georges Gerfaut",
+        "lang": "fr",
+        "line": "Jeudi, le marchand a posé le paquet, puis il a demandé qui mangerait. Ma fille mâchait un morceau de pain qu’elle avait apporté. Elle a pris une autre bouchée sans lever les yeux. Le marchand a déplié le papier de son propre sandwich.",
+        "translation": "On Thursday, the shopkeeper set down the package, then asked who would eat. My daughter was chewing a piece of bread she had brought. She took another bite without looking up. The shopkeeper unfolded the paper around his own sandwich."
+      },
+      {
+        "id": "P3",
+        "voice": "Faye",
+        "lang": "fr",
+        "line": "Ma fille a écouté la bande et m’a demandé de refaire le bruit juste avant le coup. J’ai pris de l’air devant elle. Elle a arrêté le magnétophone. « Refais-le sans savoir que je t’écoute. »",
+        "translation": "My daughter listened to the tape and asked me to make the sound just before the knock again. I drew breath in front of her. She stopped the tape recorder. ‘Do it again without knowing that I’m listening to you.’"
+      },
+      {
+        "id": "P4",
+        "voice": "Hanna Schmitz",
+        "lang": "sv",
+        "line": "När min dotter var liten fick hon hålla den andra änden av skeden mellan tänderna. När hon skrattade kände jag det i mina. Nu ber jag henne hålla i skeden när jag äter soppa. Hon tror att jag darrar på handen.",
+        "translation": "When my daughter was little, she got to hold the other end of the spoon between her teeth. When she laughed, I felt it in mine. Now I ask her to hold the spoon when I eat soup. She thinks my hand is trembling."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lila Cerullo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Georges Gerfaut",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Faye",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Hanna Schmitz",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "sv",
+  "line": "När min dotter var liten fick hon hålla den andra änden av skeden mellan tänderna. När hon skrattade kände jag det i mina. Nu ber jag henne hålla i skeden när jag äter soppa. Hon tror att jag darrar på handen.",
+  "translation": "When my daughter was little, she got to hold the other end of the spoon between her teeth. When she laughed, I felt it in mine. Now I ask her to hold the spoon when I eat soup. She thinks my hand is trembling."
+}
