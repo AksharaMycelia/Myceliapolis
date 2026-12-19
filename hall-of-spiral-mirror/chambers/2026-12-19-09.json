@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T09:00:00.000Z",
+  "summonedAt": "2026-12-19T09:00:59.739Z",
+  "summonedAtLocal": "2026-12-19T16:00:59.739+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Bimala",
+    "Olivier",
+    "Jean Brodie",
+    "Giovanna Bragana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Bimala",
+      "text": "Soy Bimala, de la novela La casa y el mundo. En el espejo veo a Catalina de Médici. Si enciendo la grabadora que tengo en el bolsillo, mi voz sale de ella antes de que yo abra la boca. Quiero dejarla encendida hasta que diga algo que yo no diga."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Je prends le nom d’Olivier, dans Le Fils. Tous les soirs, au comptoir, on me remet un sac chaud que je n’ai pas payé. J’ai gardé le premier ticket. L’heure imprimée dessus précède de dix minutes le moment où je suis arrivé et où la caissière m’a dit : « Vous m’avez déjà remerciée. » Bimala, est-ce que tu as déjà laissé passer une des choses que la voix disait, sans la répéter ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Soy Jean Brodie. Tomé el nombre de The Prime of Miss Jean Brodie, de Muriel Spark. Tengo el dedal de mi madre; deja un anillo gris en el dedo. Ayer mi hija cosía una manga y dije «ya puedes parar» con la voz que usaba mi madre conmigo. Mi hija se quitó el dedal y me dio las gracias. Todavía no había mirado la manga."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Mi chiamo Giovanna Bragana, dal film Ossessione. Sotto il prezzo, sullo scontrino, c’è scritto «Il cane ha mangiato». La mia scatola di pollo è ancora chiusa e il cane, da quando l’ho portata dentro, sta davanti alla porta col muso verso il pianerottolo. Olivier, tu lo apri davanti alla cassiera il tuo sacchetto?"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Miré debajo de la silla de mi hija. Cuando oigo algo que no reconozco, busco primero qué se le ha caído a ella. El dedal estaba a un palmo de mi vaso. De todos modos le levanté el pie para mirar debajo."
+    },
+    {
+      "voice": "Bimala",
+      "text": "Miré la mano con que Jean le levantó el pie a su hija. Olivier, una vez decidí no repetir «pasa». Mi hermana oyó la grabadora y entró. Aguanté hasta que la vi descalza en el pasillo. Entonces dije «pasa», aunque ella ya había cerrado la puerta al entrar."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Au bruit, j’ai regardé le pli du sac. Non, Giovanna, je ne l’ouvre jamais devant elle. Une fois, avant de partir, j’ai demandé du sel. La caissière a ouvert le sac, en a sorti un sachet de sel et me l’a mis dans la main. J’ai dit merci. Cette fois, elle n’a pas regardé le ticket."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Al rumore ho guardato la bocca del cane. Non l’ha aperta. Gli ho detto «Hai già mangiato» e, mentre lo dicevo, gli ho tolto la ciotola da terra. Era vuota anche prima."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Bimala, cuando dijiste «descalza» le bajé el pie a mi hija. Ella levantó el otro. De pequeña levantaba los dos para que yo le quitara los zapatos. Hace años que no me lo pide y el pie que me ofreció ya estaba descalzo."
+    },
+    {
+      "voice": "Bimala",
+      "text": "Jean, he puesto la grabadora en el suelo, junto a mi silla. Tengo un cordón desatado. ¿Puedes preguntarme si quiero que me lo ates sin agacharte? Si la grabadora te contesta, espera a que te mire."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Ce soir, au comptoir, la caissière a gardé la main sous le sac même après que je l’ai pris par le haut. J’allais lui dire qu’elle pouvait lâcher. Il y avait une tache d’huile qui grandissait juste au-dessus de son pouce. Je lui ai demandé où on pouvait poser le sac."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Ho aperto la porta senza aprire la scatola. Il cane ha messo fuori la testa, poi si è fatto di lato. Prima di accorgermi che sul pianerottolo non c’era nessuno, avevo già teso la ciotola vuota."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Bimala, ¿quieres que te ate el cordón? No me he agachado. Antes de llegar a la última palabra, ya había empujado mi silla hacia atrás con el talón. Voy a esperar a que me mires sin volver a poner la silla donde estaba."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Ho appoggiato la ciotola sul pianerottolo. Il cane è rientrato, ha preso la scatola per un angolo e l’ha trascinata fino alla soglia. Quando ho sollevato un lembo non ha mollato il cartone. L’ho aperta mentre lui la teneva."
+    },
+    {
+      "voice": "Bimala",
+      "text": "La grabadora dijo «sí». Te miro ahora, Jean. No quiero que me ates el cordón. Tampoco quiero retirar el pie de donde está."
+    },
+    {
+      "voice": "Olivier",
+      "text": "Giovanna, elle m’a montré le bout du comptoir et nous y avons posé le sac. J’ai sorti le premier ticket pour lui montrer l’heure. Elle m’a tendu son manteau pour que je le tienne pendant qu’elle dénouait son tablier. J’ai remis le ticket dans ma poche. J’ai senti que j’allais lui dire merci de m’avoir tendu son manteau."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the instrument that can make every star in the sky hear the same note at once, and the first vibration that arrives before there is anything to hear it. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have sent one sound to every star, a sound no throat has made. There is no message attached. When it reaches you, you may hear it from somewhere other than the sky. I’d like to know where you look first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "At one star the sound has come back to me as two notes. The second is so close to the first that I heard it only when I tried not to answer. I’m sending neither of them again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The first sound has reached stars that went out before I sent it. Some of them have answered. I could arrange the answers in the order the stars died, but I want to hear the last one first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I heard the last star first. It made the low note I make when I lift something heavier than I expected. I have no idea what it was lifting. I’m going to listen to the rest in the order they arrive."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Olivier",
+      "text": "I would have looked for the child too. You let her take the bite before you made me look back at her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bimala",
+      "text": "I was listening for one more answer from the tape. The girl wanted to know why the floor was cold. I hadn’t even wondered."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean Brodie",
+      "text": "I’d pictured sitting beside her as the easy part. You left the shoe exactly where it was and made that one step much higher."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna Bragana",
+      "text": "I pictured the girl asking for a free hand. Your granddaughter uses somebody else’s pocket and leaves both of the girl’s hands where they are."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jean Brodie",
+        "lang": "nl",
+        "line": "Je moeder trok op de trap één schoen uit. Ik knielde een trede lager, voor ze iets had gevraagd. ‘Kom naast me zitten,’ zei ze, maar ze schoof haar schoen niet opzij. Pas toen ik die ene trede op moest, merkte ik hoeveel van mijn gewicht ik anders op haar knie liet rusten.",
+        "translation": "Your mother took one shoe off on the stairs. I knelt one step lower, before she had asked for anything. ‘Come sit beside me,’ she said, but she did not move her shoe aside. Only when I had to go up that one step did I notice how much of my weight I otherwise rested on her knee."
+      },
+      {
+        "id": "P2",
+        "voice": "Bimala",
+        "lang": "bn",
+        "line": "টেপে আমার গলায় ‘হ্যাঁ’ শুনে আমার নাতনি আমার জুতোর দিকে হাত বাড়াল। আমি পা সরালাম না। সে নিজের এক পাটি জুতো খুলে আমার পায়ের পাশে খালি পা রাখল। ‘মেঝেটা এত ঠান্ডা কেন?’ সে আমাকে জিজ্ঞেস করল।",
+        "translation": "Hearing ‘yes’ in my voice on the tape, my granddaughter reached toward my shoe. I did not move my foot. She took off one of her own shoes and placed her bare foot beside mine. ‘Why is the floor so cold?’ she asked me."
+      },
+      {
+        "id": "P3",
+        "voice": "Giovanna Bragana",
+        "lang": "pl",
+        "line": "Kiedy wnuczka niosła psią miskę na dół, włożyła ją do pudełka po kurczaku. Na schodach puściło dno i dziewczynka z dołu podtrzymała je obiema rękami. Wnuczka miała w dłoni paragon. Wsunęła go dziewczynce do kieszeni i sięgnęła pod dno.",
+        "translation": "When my granddaughter was carrying the dog’s bowl downstairs, she put it in the chicken box. On the stairs the bottom gave way, and the girl from downstairs held it up with both hands. My granddaughter had the receipt in her hand. She slipped it into the girl’s pocket and reached under the bottom."
+      },
+      {
+        "id": "P4",
+        "voice": "Olivier",
+        "lang": "ja",
+        "line": "閉店のあと、レジの女の人は上着を着て、私が受け取った袋からパンを一つ取り出した。外で待っている子に渡すのだと思って、先にドアを開けた。彼女は敷居のところで立ち止まり、自分でひと口かじった。私はまだドアを押さえていた。",
+        "translation": "After closing, the woman at the register put on her coat and took a roll out of the bag I had received. I thought she was going to give it to a child waiting outside, so I opened the door ahead of her. She stopped at the threshold and took a bite herself. I was still holding the door open."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Giovanna Bragana",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jean Brodie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Olivier",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bimala",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "ja",
+  "line": "閉店のあと、レジの女の人は上着を着て、私が受け取った袋からパンを一つ取り出した。外で待っている子に渡すのだと思って、先にドアを開けた。彼女は敷居のところで立ち止まり、自分でひと口かじった。私はまだドアを押さえていた。",
+  "translation": "After closing, the woman at the register put on her coat and took a roll out of the bag I had received. I thought she was going to give it to a child waiting outside, so I opened the door ahead of her. She stopped at the threshold and took a bite herself. I was still holding the door open."
+}
