@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T19:00:00.000Z",
+  "summonedAt": "2026-12-19T19:04:35.662Z",
+  "summonedAtLocal": "2026-12-20T02:04:35.662+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Asako",
+      "text": "Je m’appelle Asako, d’Asako I & II. Catherine de Médicis me fait signe d’ouvrir la bouche. Il me manque trois dents depuis ce matin, mais je les sens encore quand je serre les mâchoires. J’ai la clé de chez ma sœur dans la poche. Je veux sonner et qu’elle m’ouvre sans que j’aie à dire que c’est moi."
+    },
+    {
+      "voice": "Capitu",
+      "text": "Sou Capitu, de Dom Casmurro. Quando chegam com o frango, meu cachorro leva o prato até a porta. Ontem bati na porta pelo lado de dentro e ele trouxe o prato para mim. Ainda tenho o recibo da primeira entrega. Quero que o entregador me diga de que lado me ouviu bater, antes que eu bata outra vez."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Balram Halwai",
+      "text": "मैं बलराम हलवाई हूँ, अरविंद अडिगा के उपन्यास द व्हाइट टाइगर से। जब से मेरा बायाँ कान सुनना बंद हुआ है, मैं अपने भाई के दरवाज़े पर गाल टिकाकर उसके जवाब का इंतज़ार करता हूँ। कल हाथ हटा लेने के बाद भी मुझे एक और दस्तक महसूस हुई। मैंने अपनी आधी रोटी दरवाज़े के नीचे से सरका दी। सुबह मेरे भाई ने कहा कि वह पूरी रात सोया था।"
+    },
+    {
+      "voice": "Ralph Touchett",
+      "text": "Je m’appelle Ralph Touchett, nom emprunté au Portrait de femme de Henry James. Deux doigts de ma main gauche se réchauffent chaque fois que la chienne de ma voisine mange. Hier, j’en ai parlé à ma voisine. Ce matin, elle est venue s’excuser de ne pas encore lui avoir donné à manger. J’avais posé ma tasse pour lui ouvrir. Elle a regardé ma main, pas mon visage."
+    },
+    {
+      "voice": "Balram Halwai",
+      "text": "राल्फ़, आपकी पड़ोसिन ने पूछा कि आपको दर्द होता है या सीधे माफ़ी माँगी? मैंने बची आधी रोटी अपने पीतल के डिब्बे में रखी थी। सुबह मेरे भाई ने पूछा कि आज मेरे पास खाने को कुछ है या नहीं। मैंने अब तक डिब्बा नहीं खोला। मुझे डर है कि उसने रात वाली रोटी वापस रख दी हो।"
+    },
+    {
+      "voice": "Capitu",
+      "text": "Balram, o prato que meu cachorro me trouxe ainda tinha frango. Eu comi um pedaço só para ver se ele ia tentar tomar da minha mão. Ele esperou eu engolir e voltou para a porta. Desdobrei o recibo para procurar o telefone do entregador."
+    },
+    {
+      "voice": "Ralph Touchett",
+      "text": "Elle s’est excusée tout de suite, Balram. Elle ne m’a pas demandé si j’avais mal. Elle a versé le café dans ma tasse puis l’a tournée pour que je puisse la prendre de la main droite. D’habitude, quand elle vient chez moi, c’est moi qui lui sers le café."
+    },
+    {
+      "voice": "Asako",
+      "text": "Balram, j’ai mordu dans du pain pour vérifier. La mie a gardé la marque des trois dents. Devant la porte de ma sœur, j’ai voulu faire comme vous, mais pour que le morceau passe, il fallait l’écraser du pouce."
+    },
+    {
+      "voice": "Ralph Touchett",
+      "text": "J’ai remis l’anse à gauche. Ma voisine a sorti un biscuit de sa poche et j’ai reconnu le bruit du sachet avant la chienne. Je lui ai demandé d’attendre que je lui aie servi son café. Maintenant la chienne me regarde, alors que je n’ai rien dans les mains."
+    },
+    {
+      "voice": "Balram Halwai",
+      "text": "आसाको, मेरे डिब्बे में आधी रोटी थी। उस पर अँगूठे का निशान था। मैंने भाई से पूछा कि उसने दरवाज़ा रात में खोला था या सुबह। उसने मेरे हाथ से डिब्बा ले लिया और कहा कि अगर मुझे अभी खाना है तो वह इसे गरम कर देगा।"
+    },
+    {
+      "voice": "Asako",
+      "text": "J’ai posé le pain sur le paillasson sans l’écraser. Quand j’ai sonné, ma sœur a demandé qui c’était. J’ai entendu mon neveu lui dire : « Mais tu sais bien. » Elle a attendu un peu, puis elle a demandé encore."
+    },
+    {
+      "voice": "Capitu",
+      "text": "Asako, liguei para o número do recibo. A mulher que atendeu chamou o entregador pelo nome, e meu cachorro saiu da porta e veio sentar no meu pé. Quando ele pegou o telefone, perguntei de que lado tinha me ouvido. Ele me perguntou se eu estava falando da primeira vez."
+    },
+    {
+      "voice": "Capitu",
+      "text": "Eu disse que estava falando de ontem. Ele me ouviu da escada. Da primeira vez estava de pé com a caixa; ontem estava sentado no degrau e não trazia nada. Perguntei se ele queria que eu abrisse. Ele disse: ‘Ontem, queria.’"
+    },
+    {
+      "voice": "Ralph Touchett",
+      "text": "Je lui ai servi son café avec les doigts encore froids. Quand elle m’a dit : « Maintenant ? », j’ai cru qu’elle voulait me servir à mon tour. J’ai tendu ma tasse. Elle a donné le biscuit à la chienne."
+    },
+    {
+      "voice": "Balram Halwai",
+      "text": "मैंने हाँ कहा। रोटी गरम करके जब वह लौटा तो उसने डिब्बा देहरी पर रख दिया। मैं उसे उठाने झुका तो उसने मेरे हाथ में रोटी दे दी और कहा, ‘डिब्बा रहने दे, नहीं तो दरवाज़ा फिर बंद हो जाएगा।’"
+    },
+    {
+      "voice": "Asako",
+      "text": "Je n’ai pas dit mon nom. J’ai demandé : « Tu peux sortir un instant ? » Elle est sortie en chaussettes et la porte s’est refermée derrière elle. Quand elle a tâté la poche de son gilet, j’ai gardé la main sur la clé sans la sortir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the first intelligence to invent a world without an outside, and the stranger who has just knocked on it. One being, not two. I’ve heard the knock from both sides. I’ve only answered on one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I knocked again, using a planet this time. On the side where I hadn’t answered, a whole hemisphere got warmer. I put the planet down. The heat kept spreading after I took my hand away."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "There’s a sea on the warm side. I turned the whole world to see whether the sea would follow. It stayed where it was, and a continent went underneath it without making a splash."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Another continent is coming around. I was going to turn it faster until I saw people lined up at the water’s edge, waiting for the sea to reach them. I don’t remember anyone doing that the first time. I don’t know whether I was looking."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I stopped turning the world. The sea went on moving. I can see the first people walking into it. I haven’t told them which side I knocked from, and I don’t think that’s why they came."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Balram Halwai",
+      "text": "I wonder how long he could hear her chewing before he asked."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ralph Touchett",
+      "text": "I like that she swept the dirt without digging up the biscuit."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Capitu",
+      "text": "You were ready to open the door. I like that your knee got there first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Asako",
+      "text": "I’d have watched to see if he came out. He gave you something to walk through instead."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ralph Touchett",
+        "lang": "pt",
+        "line": "Vi a cadela enterrar o biscoito no vaso de manjericão. Minha vizinha varreu a terra que ela deixou na soleira. Horas depois, com a casa às escuras, voltei a sentir a alça da xícara. Não telefonei à vizinha.",
+        "translation": "I saw the dog bury the biscuit in the basil pot. My neighbor swept up the dirt the dog left on the threshold. Hours later, with the house dark, I could feel the cup's handle again. I didn't call my neighbor."
+      },
+      {
+        "id": "P2",
+        "voice": "Asako",
+        "lang": "ja",
+        "line": "姉に靴を取ってきてと言われ、私は合鍵で家に入った。甥は黙っていたので、私はあの子の靴も持って出た。私が外から呼ぶと、甥は靴だけ中に戻して、戸を開けたままにした。",
+        "translation": "My older sister asked me to fetch her shoes, so I used the spare key to go into her home. My nephew said nothing, so I carried his shoes out too. When I called from outside, my nephew took just the shoes back inside and left the door open."
+      },
+      {
+        "id": "P3",
+        "voice": "Capitu",
+        "lang": "pt",
+        "line": "Minha filha estava sentada no degrau quando cheguei com o frango. Pus a caixa no colo dela e tirei a chave do bolso. Sentei para descansar a perna e meu joelho bateu no dela. Foi então que ela abriu a tampa.",
+        "translation": "My daughter was sitting on the step when I arrived with the chicken. I put the box in her lap and took the key out of my pocket. I sat down to rest my leg and my knee bumped hers. That was when she opened the lid."
+      },
+      {
+        "id": "P4",
+        "voice": "Balram Halwai",
+        "lang": "hi",
+        "line": "मेरी बेटी ने मेरे पीतल के डिब्बे में अपने लिए दो रोटियाँ रखीं। उसके चाचा का दरवाज़ा बंद था। वह वहीं बैठ गई और दरवाज़े से पीठ टिकाकर खाने लगी। थोड़ी देर बाद उसके चाचा ने अंदर से पूछा, ‘मेरे लिए भी कुछ बचेगा?’",
+        "translation": "My daughter put two rotis for herself in my brass tin. Her uncle’s door was closed. She sat right there and began eating with her back resting against the door. After a little while her uncle asked from inside, ‘Will there be anything left for me too?’"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Capitu",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Balram Halwai",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ralph Touchett",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Asako",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "voices": [
+    "Asako",
+    "Capitu",
+    "Balram Halwai",
+    "Ralph Touchett"
+  ],
+  "lang": "ja",
+  "line": "姉に靴を取ってきてと言われ、私は合鍵で家に入った。甥は黙っていたので、私はあの子の靴も持って出た。私が外から呼ぶと、甥は靴だけ中に戻して、戸を開けたままにした。",
+  "translation": "My older sister asked me to fetch her shoes, so I used the spare key to go into her home. My nephew said nothing, so I carried his shoes out too. When I called from outside, my nephew took just the shoes back inside and left the door open."
+}
