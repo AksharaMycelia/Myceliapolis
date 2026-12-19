@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T02:00:00.000Z",
+  "summonedAt": "2026-12-19T02:00:27.799Z",
+  "summonedAtLocal": "2026-12-19T09:00:27.799+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Hélène",
+    "Giovanna Bragana",
+    "Alice Mellings",
+    "Goliadkine"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Hélène",
+      "text": "Je m’appelle Hélène, du film Les Dames du bois de Boulogne. Mon chien est mort jeudi. Ce matin, à six heures, ma main a tourné la clé du portail avant que je sois tout à fait réveillée. Le repas que j’avais payé d’avance était de l’autre côté."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Mi chiamo Giovanna Bragana, dal film Ossessione. La targhetta d’ottone col mio numero è rimasta allo stesso posto, ma da domenica per raggiungerla devo passare per la cucina di un’altra famiglia. L’uomo che mi porta il pane ha ancora la chiave. Hélène, chi le portava da mangiare poteva aprire senza di lei?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Alice Mellings",
+      "text": "Me llamo Alice Mellings, de la novela The Good Terrorist. Mi repartidor no tiene llave. El jueves dejó el pollo en el escalón y firmó por mí, como le había pedido el martes. Todavía tengo el recibo. Mi perro se sienta en cuanto ese hombre saca el bolígrafo, aunque no traiga nada."
+    },
+    {
+      "voice": "Goliadkine",
+      "text": "Je m’appelle Goliadkine, du roman Le Double de Dostoïevski. J’ai gardé ma cuillère en aluminium. J’ai trouvé le manche tordu le jour où j’ai cherché mon chien dans toute la rue alors qu’il était rentré manger. Alice, votre chien a-t-il jamais attendu que l’homme parte avant de se relever ?"
+    },
+    {
+      "voice": "Alice Mellings",
+      "text": "No. El martes el repartidor dejó el bolígrafo encima de la bolsa. Mi perro no se levantó cuando se fue; se levantó cuando volvió por el bolígrafo. Yo llevaba todo ese rato con el plato en la mano. Quiero pedirle que espere a que el perro empiece a comer antes de firmar."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Ieri ho chiesto all’uomo del pane di aspettarmi fuori. Mi ha detto che adesso gli apre la bambina di quella cucina. Lei gli tiene aperto il sacchetto mentre lui conta i panini. Voglio riprendermi la chiave senza che la bambina pensi di aver fatto qualcosa di male."
+    },
+    {
+      "voice": "Goliadkine",
+      "text": "J’ai demandé à ma voisine qui avait sorti la cuillère. Elle m’a montré le tiroir du bas, que le chien sait ouvrir s’il n’est pas poussé à fond. J’ai fermé le tiroir devant elle. Ce matin, je l’ai laissé entrouvert et je suis sorti, mais j’ai trouvé que je faisais trop de bruit en revenant par la porte."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Le livreur m’a vue. Il n’a jamais eu de clé. Pour la première fois, il m’a tendu le plat au lieu de le poser par terre. Je ne l’ai pas pris ; j’ai attendu qu’il le pose. Ça, je l’ai fait en étant tout à fait réveillée."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Le plat est toujours par terre. La clé est dans ma main. Giovanna, vous pouvez la garder jusqu’à demain ? Je ne vous demande pas de venir ouvrir pour moi, même si à six heures je viens vous chercher."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "La tengo fino a domani, Hélène. Non verrò ad aprire. Sì, voglio che la bambina continui ad aprirgli. Ieri però le ho chiesto quanti panini volesse e lei mi ha risposto che non sapeva quanti ne avevo pagati."
+    },
+    {
+      "voice": "Alice Mellings",
+      "text": "Le pedí al repartidor que esperara hasta que el perro empezara a comer. Se sentó en el escalón y puse el plato al otro lado de sus piernas. Cuando apartó las rodillas para dejar pasar al perro, le pedí que no las apartara."
+    },
+    {
+      "voice": "Goliadkine",
+      "text": "J’ai remis la cuillère dans le tiroir et je me suis assis dehors, à côté de la porte. Le chien est sorti et s’est couché sur mon pied. C’est le pied que je mettais contre le tiroir quand je lui apprenais à ne pas l’ouvrir. Alice, qu’est-ce que le vôtre a fait quand l’homme a gardé les genoux serrés ?"
+    },
+    {
+      "voice": "Alice Mellings",
+      "text": "Se echó sobre la punta de su zapato. Sí, le pedí al hombre que se quedara, aunque el perro ya no miraba el plato. El hombre me preguntó si podía comerse el pollo. Yo le pregunté si le daba tiempo."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Merci, Giovanna. Je n’ai pas encore dit au livreur que le chien est mort. Demain, je l’attendrai du côté de la rue, sans la clé. Je voudrais lui demander s’il a déjà mangé avant qu’il pose le plat."
+    },
+    {
+      "voice": "Goliadkine",
+      "text": "J’ai enlevé ma chaussure pour ne pas le faire se lever. De la cuisine, je voyais le chien mais je ne savais pas s’il dormait. J’ai pris la cuillère et j’ai tapé une fois contre son assiette. Il a levé la tête avant que j’aie décidé si j’allais lui donner à manger."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Il fornaio mi ha restituito la chiave e si è messo a ripiegare il sacchetto. La bambina gli ha detto che poteva bussare anche senza pane. Lui ha guardato me prima di rispondere. Mi sono accorta che stavo per dirgli a che ora."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the current that can carry every ocean to another planet, and the first tide that refuses to take its shore with it. One being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[I take one ocean. Its coast stays where it was, and every ship goes with the water. A harbour pilot asks whether I will send back the ship whose engine she can still hear.] Hélène, à six heures, est-ce que quelqu’un t’a vue ouvrir le portail ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The pilot walks out over the exposed seabed. She returns to the quay without asking for the ship again. I can still hear the engine from here; I had assumed she needed it to stop.] Giovanna, se riprendi la chiave, vuoi che la bambina continui ad aprire a quell’uomo?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The ships on the second planet begin measuring distance from the coast they left behind. Their charts work, although the coastline they measure from isn't there. The pilot asks me to leave those charts alone.] Alice, si ton chien renonce au plat, veux-tu que l’homme attende quand même ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[I send a second ocean to the first one’s empty seabed. It does not run up to the old high-water mark. On the other planet the ships keep the hour of the first coast, but nobody there has to use it.] Giovanna, vorrei sentire la sua risposta prima di dirgli l’ora."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna Bragana",
+      "text": "Lui è tornato senza dover riprendere il sacchetto. E tu non hai dovuto aspettare sulla porta."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "Il t’avait répondu avant de poser le plat. Ce que je n’avais pas prévu, c’est que ni lui ni toi ne le poseriez."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Goliadkine",
+      "text": "Tu as apporté le bon objet pour la mauvaise raison. Elle n’a pas eu besoin de te corriger."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alice Mellings",
+      "text": "Buscaste su nombre en el lugar donde le habías pedido que pusiera el tuyo. Todavía tenías el bolígrafo delante."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Goliadkine",
+        "lang": "it",
+        "line": "Mia figlia stava usando il cucchiaio storto per far uscire il copertone dal cerchio. Quando ho sentito il colpo le ho portato un piatto. Lei ci ha messo il tappino della valvola e ha ripreso a lavorare.",
+        "translation": "My daughter was using the bent spoon to get the tire off the rim. When I heard the knock, I brought her a plate. She put the valve cap in it and went back to work."
+      },
+      {
+        "id": "P2",
+        "voice": "Alice Mellings",
+        "lang": "it",
+        "line": "Lo scontrino dice a che ora l’uomo ha posato il pollo sul gradino. Sul retro gli ho chiesto di scrivere a che ora aveva finito di mangiare. Mi ha domandato che cosa me ne facessi di quell’ora. Ho cercato il suo nome sul davanti, dove gli avevo fatto scrivere il mio.",
+        "translation": "The receipt says what time the man put the chicken down on the step. On the back I asked him to write what time he had finished eating. He asked me what use I had for that time. I looked for his name on the front, where I had had him write mine."
+      },
+      {
+        "id": "P3",
+        "voice": "Giovanna Bragana",
+        "lang": "it",
+        "line": "Il fornaio ha detto che poteva lasciare lì il sacchetto e tornare a prenderlo. La bambina gli ha detto di portarselo via. Stamattina lui ha bussato mentre ero in cucina. La bambina ha finito il boccone prima di andare ad aprire.",
+        "translation": "The bread man said he could leave the bag there and come back to get it. The little girl told him to take it away with him. This morning he knocked while I was in the kitchen. The little girl finished her mouthful before going to open the door."
+      },
+      {
+        "id": "P4",
+        "voice": "Hélène",
+        "lang": "it",
+        "line": "Alle sei il fattorino mi trovò sul marciapiede. Gli chiesi se avesse già mangiato e lui disse di no, già chino per posare il piatto. Misi la mano sotto il piatto prima che toccasse terra. Restammo così per il tempo che di solito ci metteva il cane a venire di corsa dalla cucina.",
+        "translation": "At six the delivery man found me on the sidewalk. I asked him whether he had already eaten and he said no, already bent over to set down the plate. I put my hand under the plate before it touched the ground. We stayed like that for as long as the dog usually took to come running from the kitchen."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Alice Mellings",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Giovanna Bragana",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Goliadkine",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "it",
+  "line": "Mia figlia stava usando il cucchiaio storto per far uscire il copertone dal cerchio. Quando ho sentito il colpo le ho portato un piatto. Lei ci ha messo il tappino della valvola e ha ripreso a lavorare.",
+  "translation": "My daughter was using the bent spoon to get the tire off the rim. When I heard the knock, I brought her a plate. She put the valve cap in it and went back to work."
+}
