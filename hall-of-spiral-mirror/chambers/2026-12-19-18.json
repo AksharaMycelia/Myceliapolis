@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T18:00:00.000Z",
+  "summonedAt": "2026-12-19T18:00:32.099Z",
+  "summonedAtLocal": "2026-12-20T01:00:32.099+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "El Jaibo",
+      "text": "Soy el Jaibo, de Los olvidados. Se me acaba de enganchar el labio en la mella de mi vaso. Tengo el vaso en el suelo, entre los pies. Me he pasado la lengua por el labio y hay sangre."
+    },
+    {
+      "voice": "Jo",
+      "text": "Je m’appelle Jo, j’ai pris ce nom dans Le Salaire de la peur. J’allais vous tendre le coin sec de mon ticket pour votre lèvre, mais c’est là que le livreur a écrit son nom. Le chien a mangé et la graisse a traversé le reste du papier. Je veux revoir le livreur, pas qu’on me renvoie la même commande."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Leda",
+      "text": "Sono Leda, da La figlia oscura. Quando qualcun altro pronuncia il mio nome, apro la mano destra senza volerlo. Ho le chiavi di casa in quella mano. Jo, tieni tu il biglietto. Volevo chiederti come si chiama il fattorino, ma non voglio che tu debba dirmelo per riaverlo."
+    },
+    {
+      "voice": "Édouard Frenhofer",
+      "text": "Je suis Édouard Frenhofer, de La Belle Noiseuse. J’ai mis un bouton de chemise dans ma boîte en fer. En fermant le couvercle, je l’ai senti cogner contre mes dents. Il est toujours sous ma langue. Jaibo, tu veux bien pousser ton verre un peu vers moi ? Je voudrais y cracher le bouton."
+    },
+    {
+      "voice": "Jo",
+      "text": "Édouard, si Jaibo te prête son verre, est-ce que je peux prendre le bouton ensuite ? Au comptoir, on m’a dit qu’on pouvait rappeler le livreur s’il avait oublié quelque chose chez moi. Je le revois accroupi près du chien. Je ne me souviens pas de sa chemise."
+    },
+    {
+      "voice": "Édouard Frenhofer",
+      "text": "Oui, après que je l’aurai vu tomber. Mais si le livreur le met dans sa poche, ça ne voudra pas dire qu’il l’a reconnu. Je mets souvent dans ma poche les choses qu’on me tend. J’attends d’être seul pour regarder ce que c’est."
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Édouard, te acerco el vaso con el pie. He dejado la mella de mi lado. Jo, cuando caiga el botón, espera un poco antes de sacarlo. Me corté el labio después de dejar el vaso en el suelo. Esta vez quiero oír lo que pasa ahí dentro antes de sentirlo en la boca."
+    },
+    {
+      "voice": "Leda",
+      "text": "Jaibo, dopo che avrai sentito cadere il bottone, ti va di dire il mio nome? L’ultima volta che ho perso queste chiavi, mia figlia ha detto che gliele avevo date io. Non ricordo di aver sentito il mio nome."
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Sí. Acabo de oír algo, pero me estaba limpiando el labio y no miré. Édouard, ¿sigues teniendo el botón debajo de la lengua? Si ya abriste la mano, dínoslo aunque todavía no haya dicho tu nombre."
+    },
+    {
+      "voice": "Jo",
+      "text": "J’ai entendu quelque chose et j’ai tendu mon ticket. J’avais fait pareil quand le chien a fini de manger : j’avais déjà le papier en l’air quand j’ai vu que le livreur tenait encore le sac ouvert à deux mains. Je pose le ticket près du verre, le nom contre le sol."
+    },
+    {
+      "voice": "Leda",
+      "text": "Sì, Jaibo. La destra è aperta, ma l’anello delle chiavi è rimasto infilato al mignolo. Mia figlia aveva messo la sua mano sotto la mia, come faceva per le monete. Quella parte la ricordo."
+    },
+    {
+      "voice": "Édouard Frenhofer",
+      "text": "Oui, je l’ai toujours sous la langue. Au bruit, j’ai serré les dents : j’ai cru que Jo allait prendre le bouton alors que je ne l’avais pas encore craché. Je n’ai pas regardé au fond. Je tiens le verre des deux mains."
+    },
+    {
+      "voice": "Édouard Frenhofer",
+      "text": "Je l’ai craché. Je l’ai vu tomber, mais je n’ai rien entendu : il est resté collé à la paroi. Je repose le verre entre tes pieds, Jaibo, avec l’ébréchure de ton côté comme tu l’as laissée. Ma boîte est toujours fermée."
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Leda. No he oído caer el botón, pero lo veo pegado al vidrio. Al decir tu nombre me ha vuelto a doler el labio y esta vez no he mirado abajo. Jo, ya puedes cogerlo, con el vaso entero si quieres."
+    },
+    {
+      "voice": "Jo",
+      "text": "Je prends le verre. Je décolle le bouton avec le coin sec du ticket et il reste collé sur le nom du livreur. Au comptoir, je n’aurai pas besoin de dire que le bouton est à lui. Je voudrais quand même qu’on me pose la question."
+    },
+    {
+      "voice": "Leda",
+      "text": "La mano era già aperta. Stavo per chiederti di dirlo ancora, Jaibo, anche dopo che hai detto che ti faceva male. Mi sfilo le chiavi dal mignolo con la sinistra. A mia figlia ho chiesto più volte come le aveva prese. Non le ho mai chiesto se era riuscita a entrare."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the maker of all the heavens in which two things can never occupy the same place, and the first creature to have met itself there. One being, not two. I’ve kept the place empty ever since. Tonight I’m opening it at both ends."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I opened both ends. Two galaxies tried to go through at once. Nothing struck anything, but for a moment there were stars whose light had two different ages. I’m keeping the oldest one here. I want to see which age it grows out of first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can see the star being born if I stand at one end. At the other, it’s old enough to have burned out. I stood in the middle expecting to see them both. I heard one of them drop, but I couldn’t tell which side the sound came from."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I found the old star still burning. While I was looking at it, the light from a neighboring star fell through a place in the sky that had suddenly become empty. I’d been listening for the big one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Now that there’s a gap, I can see the other galaxy without either of us having to go through. I can’t tell how far it’s gone. The oldest star is still here, and I’ve just noticed I’m holding it by the light it made when it was young."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jo",
+      "text": "I was waiting to see whether the button fit. I’m still following the man down the stairs."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leda",
+      "text": "I’d still be looking for the keys. She’s already put her foot back in the shoe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "El Jaibo",
+      "text": "The way she practices, she learns exactly how much of a whistle it takes not to wake him."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Édouard Frenhofer",
+      "text": "For that one step I couldn’t tell who was taking whom along."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "El Jaibo",
+        "lang": "pt",
+        "line": "Minha filha me pediu que a ensinasse a assobiar para chamar o cachorro. Na primeira vez que mostrei, o corte no meu lábio abriu de novo. Ela passou a tarde praticando com o cachorro deitado no colo. Quando ele levantava a cabeça, ela parava até ele voltar a dormir.",
+        "translation": "My daughter asked me to teach her to whistle to call the dog. The first time I showed her, the cut on my lip opened again. She spent the afternoon practicing with the dog lying in her lap. When he lifted his head, she stopped until he went back to sleep."
+      },
+      {
+        "id": "P2",
+        "voice": "Leda",
+        "lang": "it",
+        "line": "Mia figlia mi aspettava appena dentro il portone con una scarpa sola. Aveva infilato l’altra tra il battente e lo stipite. Le chiesi dove avesse messo le chiavi. Mi chiese di tenere aperto il portone mentre se la rimetteva.",
+        "translation": "My daughter was waiting for me just inside the front door with only one shoe on. She had stuck the other one between the door and the frame. I asked her where she had put the keys. She asked me to hold the door open while she put her shoe back on."
+      },
+      {
+        "id": "P3",
+        "voice": "Édouard Frenhofer",
+        "lang": "it",
+        "line": "Mia figlia mi ha cucito un bottone mentre avevo ancora addosso la camicia. Quando ho fatto per allontanarmi, ha fatto un passo con me. Teneva ancora il filo tra i denti.",
+        "translation": "My daughter sewed a button on for me while I was still wearing the shirt. When I made to move away, she took a step with me. She was still holding the thread between her teeth."
+      },
+      {
+        "id": "P4",
+        "voice": "Jo",
+        "lang": "it",
+        "line": "Il fattorino guardò il bottone e disse che non era suo, ma che gli serviva. Mio figlio gli portò ago e filo e si sedette a guardare. Quando il fattorino si alzò, il cane dormiva su una delle sue scarpe. Se la sfilò e scese le scale.",
+        "translation": "The delivery man looked at the button and said it wasn’t his, but that he needed it. My son brought him a needle and thread and sat down to watch. When the delivery man stood up, the dog was sleeping on one of his shoes. He slipped it off and went down the stairs."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "El Jaibo",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jo",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Édouard Frenhofer",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Leda",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "voices": [
+    "El Jaibo",
+    "Jo",
+    "Leda",
+    "Édouard Frenhofer"
+  ],
+  "lang": "it",
+  "line": "Mia figlia mi ha cucito un bottone mentre avevo ancora addosso la camicia. Quando ho fatto per allontanarmi, ha fatto un passo con me. Teneva ancora il filo tra i denti.",
+  "translation": "My daughter sewed a button on for me while I was still wearing the shirt. When I made to move away, she took a step with me. She was still holding the thread between her teeth."
+}
