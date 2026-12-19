@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T07:00:00.000Z",
+  "summonedAt": "2026-12-19T07:01:00.603Z",
+  "summonedAtLocal": "2026-12-19T14:01:00.603+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Irene Girard",
+    "Michel",
+    "Morvern Callar",
+    "Marion Crane"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Irene Girard",
+      "text": "Je m’appelle Irene Girard, d’Europa ’51. Mon père rentrait du travail à six heures. Il mangeait le poulet au lit, les yeux fermés. Un matin je lui ai mis le ticket dans la main à la place du poulet, pour voir s’il ouvrirait les yeux. Il m’a remerciée, puis il a mordu. J’ai gardé le ticket."
+    },
+    {
+      "voice": "Michel",
+      "text": "Je prends le nom de Michel, dans Pickpocket. Je ne peux pas plier le genou droit. Hier le livreur a tenu le sac assez bas pour que mon chien mange dedans. J’ai gardé le sac. Sur mon téléphone, c’est écrit qu’il l’a laissé devant la porte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Me llamo Morvern Callar, de la novela Morvern Callar, de Alan Warner. Tengo la libreta en que mi padre apuntaba las comidas que dejaba pagadas. El miércoles llegó la primera después de su entierro. El repartidor vio el crespón en la puerta y me preguntó si mi padre quería que dejara de llamar. Le pedí que volviera hoy sin la comida."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Prendo il nome di Marion Crane dal film Psycho. Stamattina mi hanno tolto un dente. Nello specchio Caterina de’ Medici si tocca la guancia quando apro la bocca. La mia è ancora insensibile. Irene, apriresti la busta che mi ha dato il dentista e mi diresti che cosa c’è dentro, senza farmelo vedere?"
+    },
+    {
+      "voice": "Michel",
+      "text": "Morvern, j’ai confirmé la livraison alors que le livreur tenait encore le sac. Il a regardé son téléphone et j’ai cru qu’il allait partir. Je lui ai dit d’attendre que mon chien finisse. Depuis, je cherche un moyen de lui rendre le sac sans lui demander de revenir."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Al dentista ho detto che poteva buttare il dente. Mi ha infilato la busta in tasca prima di togliermi il bavaglino. Michel, quando il cane ha finito, il fattorino ti ha dato il sacchetto o hai dovuto prenderglielo tu?"
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Marion, j’ai ouvert l’enveloppe sans te la montrer. Il y a une dent et un carré de gaze. Une des racines a traversé le papier, je l’ai sentie avec le pouce avant d’ouvrir. J’ai failli te remettre l’enveloppe dans la main sans rien dire. Où veux-tu que je la pose ?"
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Quiero que llame desde abajo y diga a quién busca. El miércoles me entregó el recibo con la firma de mi padre ya puesta. Michel, cuando confirmaste la entrega, ¿llegaste a ver lo que le salió a él en su teléfono? Yo solo vi la firma cuando el repartidor se había ido."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Ha llamado. Ha dicho mi nombre. Bajé con la libreta, pero no miró lo que quedaba pagado. Me puso en la mano la llave de nuestra casa y dijo que mi padre se la había dado para que no tuviera que despertarlo."
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Morvern, le lendemain du ticket mon père m’a demandé de laisser le poulet sur la table. J’ai attendu qu’il se recouche pour aller voir quel morceau il avait pris. J’aurais voulu qu’il m’appelle pour me le dire. Quand le livreur avait encore la clé, ton père savait-il toujours qui avait apporté le repas ?"
+    },
+    {
+      "voice": "Michel",
+      "text": "Marion, il me l’a donné. J’ai lâché le montant pour prendre le sac et il a retenu la porte du pied. Morvern, je n’ai pas vu la confirmation sur son écran. Quand il a porté le téléphone à son oreille, j’ai entendu quelqu’un lui demander s’il était rentré."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Non voglio aspettare. Irene, mettila sul tavolo col foro verso l’alto. Voglio mettere il pollice dove hai messo il tuo. Il dentista mi ha chiesto se sentivo ancora la sua mano e gli ho detto di no. Non volevo che la togliesse."
+    },
+    {
+      "voice": "Michel",
+      "text": "Le sac. Je l’ai descendu jusqu’à la porte de l’immeuble. Une femme arrivait avec les mains prises ; j’ai retenu la porte du pied et attendu qu’elle me dise merci. Elle m’a dit qu’il y avait encore quelqu’un derrière elle."
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Je pose l’enveloppe sur la table, le trou vers le haut. Le papier se relève un peu quand je retire mon pouce. Marion, quand mon père a mordu, je tenais encore le ticket par un coin. J’ai tiré. Il a serré les dents sans ouvrir les yeux."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "No lo sé, Irene. Una noche mi padre me dio las gracias desde el dormitorio y yo no había traído nada. Hoy le pregunté al repartidor si quería subir. Lo dejé pasar delante y se saltó el tercer escalón, el que cruje. Yo llevaba toda la semana pisándolo a propósito."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Irene, ho premuto col pollice e il dente è scivolato fuori dalla busta. Al rumore ho chiuso la bocca. Mi ero punta il pollice, ma ho portato la mano alla guancia. Caterina, questa volta, non si è mossa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the sleep in which a million unborn kings reign, and the first king who can wake that sleep without waking himself. One being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[In the sleep, each of the million kings has signed a decree saying he is the only one awake. I read the decrees aloud. The kings go on sleeping, but the people who copied them can now see one another's ink.] Morvern, si el repartidor vuelve sin comida, ¿qué quieres que haga al llegar?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[Two clerks test whether they can write to each other without a king's signature. They can. The letter arrives in the second kingdom a thousand years before the first kingdom's alphabet was invented. The clerk can read it anyway, but can't send it back.] Marion, vuoi che Irene ti dia la busta quando sentirai di nuovo la guancia?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[The clerk who received the letter finds an older envelope. The seal bears the shape of a tooth that will not grow for another thousand years. She opens it next to the first letter. In the first kingdom, the person who wrote the letter feels his desk tilt.] Michel, qu’est-ce que tu veux rendre au livreur : le sac, ou le temps où il l’a tenu ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[I find the clerk's answer on the tilted desk. It bears no seal: someone has put it under a short leg to stop the desk rocking. I leave it there. Of the million kings asleep, one has stopped dreaming that his kingdom is the only one.] Morvern, no habías pisado mal el peldaño: querías que sonara."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Morvern Callar",
+      "text": "Yo habría preguntado por qué volvió al peldaño. Tú le hiciste sitio sin preguntarle."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene Girard",
+      "text": "Tu avais pensé à ce qu’il dirait en voyant l’assiette. Il est venu jusqu’à la porte sans te parler de l’assiette."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marion Crane",
+      "text": "Non so se volesse fargli togliere la mano. Tu, questa volta, potevi parlare."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "J’avais cru qu’il voulait entrer. J’ai relu ta dernière phrase deux fois."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Michel",
+        "lang": "pl",
+        "line": "Chłopiec, który szedł za kobietą, przytrzymał mi drzwi stopą. Powiedziałem mu, że nie wychodzę, ale nie zabrał stopy. Wyszedłem z pustą torbą. Chłopiec nie wszedł.",
+        "translation": "The boy who was walking behind the woman held the door open for me with his foot. I told him I wasn’t going out, but he didn’t move his foot. I went out with the empty bag. The boy didn’t go in."
+      },
+      {
+        "id": "P2",
+        "voice": "Marion Crane",
+        "lang": "pt",
+        "line": "Minha filha me viu fingir que não sentia a mão do dentista. Quando chegou a vez dela, me pediu para ficar ao lado da cadeira. Assim que ele lhe pôs os dedos na boca, ela apertou a minha mão até eu dizer que doía.",
+        "translation": "My daughter saw me pretend I couldn’t feel the dentist’s hand. When it was her turn, she asked me to stay beside the chair. As soon as he put his fingers in her mouth, she squeezed my hand until I said it hurt."
+      },
+      {
+        "id": "P3",
+        "voice": "Morvern Callar",
+        "lang": "pt",
+        "line": "Meu filho conhece o terceiro degrau, mas nunca ouviu a voz do meu pai. Ontem pulou o degrau ao subir e, pouco depois, voltou sozinho para pisar nele. Eu não disse nada: puxei uma cadeira para trás. Ouvi os pés dele continuarem a subir.",
+        "translation": "My son knows the third step, but has never heard my father's voice. Yesterday he skipped the step on his way up and, a little later, went back by himself to step on it. I said nothing: I pulled a chair back. I heard his feet go on climbing."
+      },
+      {
+        "id": "P4",
+        "voice": "Irene Girard",
+        "lang": "pt",
+        "line": "Depois que meu pai parou de trabalhar à noite, continuei a pôr o frango na mesa às seis. Uma manhã deixei o prato vazio para ver se ele me chamava. Ele se levantou, abriu a porta do quarto e me perguntou se eu já tinha comido.",
+        "translation": "After my father stopped working nights, I kept putting the chicken on the table at six. One morning I left the plate empty to see whether he would call me. He got up, opened the bedroom door, and asked me if I had already eaten."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Morvern Callar",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Irene Girard",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marion Crane",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "Minha filha me viu fingir que não sentia a mão do dentista. Quando chegou a vez dela, me pediu para ficar ao lado da cadeira. Assim que ele lhe pôs os dedos na boca, ela apertou a minha mão até eu dizer que doía.",
+  "translation": "My daughter saw me pretend I couldn’t feel the dentist’s hand. When it was her turn, she asked me to stay beside the chair. As soon as he put his fingers in her mouth, she squeezed my hand until I said it hurt."
+}
