@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-19T00:00:00.000Z",
+  "summonedAt": "2026-12-19T00:04:30.893Z",
+  "summonedAtLocal": "2026-12-19T07:04:30.893+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "François",
+    "Alma",
+    "Harry Caul",
+    "Eve Harrington"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "François",
+      "text": "Je m’appelle François, du film Le Jour se lève. J’ai encore le ticket du repas que j’ai fait porter au garçon du quatrième. Il m’a demandé de ne pas attendre devant sa porte. Je suis descendu, mais je suis resté au pied de l’escalier pour écouter s’il ouvrait. Ce soir, j’ai apporté le paquet moi-même. Est-ce que quelqu’un peut le monter et revenir sans me dire s’il a ouvert ?"
+    },
+    {
+      "voice": "Alma",
+      "text": "Mi chiamo Alma, dal film Il filo nascosto. Posso portarlo su. Se mi dice di riprendere il pacco, però, te lo riporto. Una volta mi hanno dato dodici dollari per portare una cena. La donna mi ha detto di riportarla indietro e chi mi aveva pagata mi ha detto di lasciarla davanti alla porta lo stesso. L’ho lasciata lì. Ho ancora quei dodici dollari."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Je m’appelle Harry Caul, du film Conversation secrète. On livre encore une soupe à ma voisine morte. Je la mange avec la cuillère qu’elle m’a donnée. Demain je voudrais que le livreur me la tende à moi, au lieu de la poser devant chez elle. Alma, si le garçon refuse le paquet et que tu me le donnes, est-ce que François t’aura payé pour me nourrir ?"
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "Je suis Eve Harrington, du film All About Eve. Depuis mon retour, je lève le pied pour une marche qui n’est plus là. Si je regarde mes pieds, je passe normalement. J’ai encore la clé que j’avais en partant. Alma, si tu montes, est-ce que je peux venir derrière toi jusqu’au palier ? Ne me dis pas quand tu y arrives."
+    },
+    {
+      "voice": "Alma",
+      "text": "François non mi ha offerto soldi, Harry. Se il ragazzo mi chiede di darti il pacco, te lo do. Da quella donna non sono più tornata: mi vergognavo di chiederle se aveva mangiato, soprattutto perché speravo che mi dicesse di sì. Vieni pure dietro di me, Eve. Non ti avverto quando arrivo."
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "Merci. Je mets ma clé dans ma poche pour qu’elle ne tape pas contre la rampe. Je croyais vouloir que tu montes sans rien remarquer. Maintenant, j’espère entendre le bout de ta chaussure accrocher. Je ne veux pas que tu tombes."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Quand j’ai rendu le bol vide pour la première fois, le livreur a dit : « Elle a tout mangé aujourd’hui. » J’ai dit oui. Il a souri, et le lendemain j’ai raclé le fond avec ma cuillère avant de lui rendre le bol. Demain, je voudrais lui dire qui mange la soupe avant de lui demander de m’en donner."
+    },
+    {
+      "voice": "François",
+      "text": "Oui. L’autre soir, j’ai écrit « livré » au dos du ticket dès que j’ai entendu le verrou. Il aurait aussi bien pu fermer à double tour. Alma, prends le paquet. Harry, viens avec moi jusque dans la rue pendant qu’elles montent."
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "Oui, mais je ne veux pas lui dire : « C’était là. » Je voulais qu’elle me le dise sans le savoir. Alma, je suis deux marches derrière toi. Je te le dis maintenant. Tu peux me répondre sans te retourner."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Je viens, François. On va jusqu’au coin, pas sous la fenêtre. Le jour où j’ai dit oui au livreur, je tenais encore ma cuillère. Il m’a tendu une serviette en papier pour que je l’essuie. Je ne suis plus sûr de ce que je vais lui apprendre demain."
+    },
+    {
+      "voice": "François",
+      "text": "Il t’a tendu la serviette à toi. Moi, je croyais qu’en arrivant au coin je ne verrais plus sa fenêtre. Je la vois dans la vitre de la boulangerie. J’allais te demander si tu voyais de la lumière."
+    },
+    {
+      "voice": "Alma",
+      "text": "Ti sento, Eve. Ho bussato e il ragazzo mi ha chiesto di lasciare il pacco sul primo gradino, non davanti alla porta. Per appoggiarlo devo fare un passo indietro. Sei ancora lì?"
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Je vois le pain derrière la vitre. Je vais en acheter pour demain. Si le livreur me tend le bol, je ne lui demanderai pas depuis quand il sait que c’est moi. S’il ne me le tend pas, je mangerai le pain. Tu viens le choisir avec moi, François ?"
+    },
+    {
+      "voice": "Eve Harrington",
+      "text": "Oui, je suis là. Je me suis rangée contre le mur avec les deux pieds sur la même marche. C’est la première fois que je m’arrête ici. Tu as de la place à ta droite. Si tu veux me donner le paquet pendant que tu recules, j’ai les mains libres."
+    },
+    {
+      "voice": "Alma",
+      "text": "Tieni il pacco, per favore. Passo alla tua destra. Se vuoi, posalo tu sul gradino. Ti stavo per dire che ti aspetto due scalini più giù, ma so già che mi fermerò ad ascoltare se apre. Ti aspetto in strada."
+    },
+    {
+      "voice": "François",
+      "text": "Oui, viens. Je vais en prendre un aussi. Je n’ai pas mangé : je me disais que s’il rendait le paquet, ce serait mon dîner. J’aimerais que la boulangère m’en coupe une tranche avant qu’Alma redescende."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the observatory that can chart the motions of stars in every possible universe, and the first star that moves only when it is not being observed. One being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The observatory turns every telescope away from a star for one minute. In that minute the star leaves its galaxy. The observatory can now chart the paths of all the other stars, but to put this one back it would have to look at it.] François, si Alma revient sans te dire ce qui s’est passé, vas-tu quand même écouter ses pas ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[The observatory stops pointing at the missing star and opens an aperture in the opposite direction. There is now one place in the sky from which even the observatory cannot be seen.] Eve, si tu entends Alma trébucher, est-ce que tu veux qu’elle sache que tu es derrière elle ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[Nine galaxies begin to turn around the place the observatory cannot see. Their outer stars move first. I can measure the turn but cannot tell whether one star or a million are there.] Alma, as-tu besoin qu’Eve te réponde ou qu’elle te tienne ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The observatory issues a new chart. It gives the nine galaxies their new courses and leaves the centre without a name. It sends the chart before it learns whether anyone there has seen it.] François, je n’avais pas compris que tu avais faim aussi."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "J’avais pris ton bol vide pour une réponse. Je ne sais toujours pas à quelle question."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eve Harrington",
+      "text": "Tu avais mis la clé dans ta poche pour que personne ne l’entende. Ta fille n’a pas eu besoin de l’entendre."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "François",
+      "text": "Ton fils a pesé le pain après que tu as mangé. La première pesée t’avait suffi jusque-là."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "Ta fille ne te dit pas combien elle a mangé, et les deux tranches sont quand même pour toi si tu les veux."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Alma",
+        "lang": "ro",
+        "line": "Fiica mea a luat cei doisprezece dolari din buzunarul hainei mele și a cumpărat pâine. Când am ajuns acasă, am întrebat-o câtă pâine mâncase. Pe masă erau două felii. M-a întrebat câte vreau.",
+        "translation": "My daughter took the twelve dollars from my coat pocket and bought bread. When I got home, I asked her how much bread she had eaten. There were two slices on the table. She asked me how many I wanted."
+      },
+      {
+        "id": "P2",
+        "voice": "François",
+        "lang": "ca",
+        "line": "La fornera va pesar el pa i després me’n va tallar una llesca, que em vaig menjar al taulell. A casa, el meu fill va tornar a pesar el pa i em va preguntar on era el que faltava. Abans de respondre, em vaig treure amb la llengua un tros de crosta que tenia entre dues dents.",
+        "translation": "The baker weighed the bread and then cut me a slice of it, which I ate at the counter. At home, my son weighed the bread again and asked me where the missing part was. Before answering, I used my tongue to dislodge a piece of crust I had between two teeth."
+      },
+      {
+        "id": "P3",
+        "voice": "Eve Harrington",
+        "lang": "nl",
+        "line": "Mijn dochter bleef staan op de plek waar ik altijd mijn voet te hoog optil. Ik wilde vragen of ze gestruikeld was, maar ze vroeg of ik het brood even wilde vasthouden. Toen ik het teruggaf, stond de afdruk van mijn sleutel in de korst. Ze brak dat stuk af en gaf het aan mij.",
+        "translation": "My daughter stopped at the spot where I always lift my foot too high. I wanted to ask whether she had tripped, but she asked whether I would hold the bread for a moment. When I gave it back, the imprint of my key was in the crust. She broke off that piece and gave it to me."
+      },
+      {
+        "id": "P4",
+        "voice": "Harry Caul",
+        "lang": "nl",
+        "line": "De bezorger gaf mij de kom met twee handen, zoals hij hem vroeger op haar vensterbank zette. Ik liet voor het eerst wat soep over. Toen hij vroeg of hij de kom mocht meenemen, zei ik: nog niet. Ik was al klaar met eten.",
+        "translation": "The delivery man gave me the bowl with both hands, the way he used to set it on her windowsill. For the first time I left some soup. When he asked if he could take the bowl away, I said: not yet. I had already finished eating."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Eve Harrington",
+        "candidate": "P4"
+      },
+      {
+        "voice": "François",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "nl",
+  "line": "De bezorger gaf mij de kom met twee handen, zoals hij hem vroeger op haar vensterbank zette. Ik liet voor het eerst wat soep over. Toen hij vroeg of hij de kom mocht meenemen, zei ik: nog niet. Ik was al klaar met eten.",
+  "translation": "The delivery man gave me the bowl with both hands, the way he used to set it on her windowsill. For the first time I left some soup. When he asked if he could take the bowl away, I said: not yet. I had already finished eating."
+}
