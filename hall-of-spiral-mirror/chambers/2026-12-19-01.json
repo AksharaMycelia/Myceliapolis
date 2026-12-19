@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-19T01:00:00.000Z",
+  "summonedAt": "2026-12-19T01:00:54.990Z",
+  "summonedAtLocal": "2026-12-19T08:00:54.990+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Abel Davos",
+    "Alicia",
+    "Irene",
+    "Martha"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Abel Davos",
+      "text": "Je prends le nom d’Abel Davos, de Classe tous risques. J’ai apporté une dent de mon chien, pliée dans le ticket du repas qui la lui a cassée. Depuis, il me laisse tenir sa nourriture le temps qu’il la reprenne de l’autre côté de la gueule. Je veux poser la dent sur la balance et regarder l’aiguille moi-même. Ne me dites pas le chiffre."
+    },
+    {
+      "voice": "Alicia",
+      "text": "Tomo el nombre de Alicia, de La historia oficial. Mi padre pagó con esta ficha de latón para que me dieran de comer en el taller. Cuando murió siguieron apartándome un plato, incluso los días en que no fui. Quiero que alguien me acepte la ficha sin prometerme comida. Abel, ¿usted le pediría otro plato a la persona que le dio ese ticket?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Irene",
+      "text": "Prendo il nome di Irene, da Europa ’51. Questa busta è mia. L’ora stampata accanto a CONSEGNATO è un’ora in cui ero fuori. Quando sono tornata, il nastro era già tagliato e il cane non si è alzato per chiedermi la sua parte. Vorrei sapere chi è entrato. Alicia, quando lei non andava al laboratorio, il piatto restava pieno?"
+    },
+    {
+      "voice": "Martha",
+      "text": "Je prends le nom de Martha, du film Qui a peur de Virginia Woolf ? Quand ma fille demande quelque chose, les premiers mots sortent avec ma voix. J’ai apporté sa petite cuillère ; je la garde dans ma poche depuis qu’elle a commencé à s’en servir toute seule. Je voudrais qu’elle me dise de la lui rendre sans me la demander. Irene, si votre chien avait réclamé sa part, auriez-vous regardé l’heure imprimée ?"
+    },
+    {
+      "voice": "Abel Davos",
+      "text": "Alicia, je demanderais à cette personne de tenir le morceau la prochaine fois. Je ne sais pas si je veux qu’elle apprenne à le faire ou juste qu’elle voie combien de temps ça prend. J’ai posé la dent seule sur le plateau. Avant même que l’aiguille s’arrête, je cherche un chiffre assez petit pour me dire que je n’ai rien fait de mal."
+    },
+    {
+      "voice": "Irene",
+      "text": "No, Martha. Gli avrei dato il suo pezzo e avrei buttato la busta. Quella sera l’ho chiamato e lui è andato alla porta d’ingresso. L’ho aperta per vedere se voleva uscire. È rimasto di lato. È quello che fa quando mi lascia entrare con le borse."
+    },
+    {
+      "voice": "Martha",
+      "text": "Irene, j’aurais pris un sac et je serais ressortie. J’aurais voulu voir s’il me laissait entrer une deuxième fois. Hier, quand j’ai sorti la cuillère de ma poche, ma fille a poussé son bol pour me faire de la place. J’ai entendu « s’il te plaît » avec ma voix et j’ai attendu la suite. Elle a mangé avec les doigts."
+    },
+    {
+      "voice": "Alicia",
+      "text": "Irene, una tarde volví por el abrigo y encontré al mozo comiendo de mi plato, de pie. Cuando me vio no se excusó. Me preguntó si podía sentarse. Abel, dejo la ficha junto al ticket. No hace falta que la pese ni que me diga qué piensa hacer con ella."
+    },
+    {
+      "voice": "Irene",
+      "text": "Ho preso la busta e sono uscita, come dice Martha. Quando ho bussato, il cane non si è mosso. Al campanello si è messo di lato. Prima di girare la chiave gli ho detto che la busta era vuota. Gliel’ho detto da fuori, con la porta ancora chiusa."
+    },
+    {
+      "voice": "Abel Davos",
+      "text": "Alicia, je prends le jeton. Je l’ai mis dans la poche où je garde les choses que je dois rendre. Je le passe dans l’autre. En reprenant la dent, j’ai approché la main par le côté, comme quand je tiens un morceau pour mon chien. Je n’avais encore jamais fait ce geste sans lui."
+    },
+    {
+      "voice": "Martha",
+      "text": "Oui. Il m’est arrivé de dire « bien sûr » assez vite pour qu’elle me remercie avant d’avoir fini. Je lui avais apporté de l’eau ; elle voulait que j’ouvre la fenêtre. Abel, je viens de poser la cuillère au bord de la table. Je la tiens encore par le manche."
+    },
+    {
+      "voice": "Alicia",
+      "text": "Gracias, Abel. Al mozo le dije que se sentara donde quisiera. Mientras se lo decía ya le estaba señalando mi silla. Había otra más cerca de él. Martha, tengo la mano abierta porque esperaba que Abel me devolviera la ficha. No es por la cuchara."
+    },
+    {
+      "voice": "Abel Davos",
+      "text": "Alicia, je laisse le jeton dans ma poche. Martha, j’avais déjà tendu la main pour la cuillère quand vous avez dit que vous la teniez encore. Hier, le chien a posé un morceau à moitié mâché sur ma chaussure. Je l’ai remis dans sa gamelle, et il l’a rapporté sur l’autre chaussure."
+    },
+    {
+      "voice": "Martha",
+      "text": "Abel, je vous ai vu tendre la main et j’ai tourné le manche vers moi. Je viens de lâcher la cuillère. J’allais dire qu’elle est à qui la veut. C’est ce que je dis des affaires de ma fille quand elle n’est pas là."
+    },
+    {
+      "voice": "Irene",
+      "text": "Martha, lascio il cucchiaio dov’è. Sotto il mio nome, sulla busta, c’è scritto LASCIARE ALLA PORTA. L’avevo chiesto io. Finora non mi era venuto in mente di dire da quale parte."
+    },
+    {
+      "voice": "Alicia",
+      "text": "Que abriera una lata de pintura con ella y la dejara sucia. Por un lado todavía se lee el número del plato. Se me acaba de ocurrir preguntarle de qué color sería la pintura. Abel, no se lo estoy preguntando."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "[Before you stands the instrument that can weigh every universe without touching it, and the first mass that changes whenever a result is announced. One being, not two.]"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "[The instrument weighs a universe as it passes through the room. I announce the result. Six moons drop out of alignment, and the inhabitants of the innermost one ask me for the original reading.] Abel, tu peux regarder l’aiguille. Je ne dirai pas le chiffre, même si tu me le demandes après."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "[I send the innermost moon the reading without its unit. It moves back into alignment. The other five move farther apart. I had assumed all six would hear the same number.] Martha, quand ta fille dit « s’il te plaît » avec ta voix, est-ce que tu peux lui répondre avant qu’elle ait fini de demander ?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "[I ask the five moons where they were when I spoke. Four give their present positions. The last sends me the position of the instrument. It is not where I believed I was.] Alicia, ¿qué quisieras que hiciera Abel con la ficha si supieras que nunca te vas a enterar?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "[The last moon gives me its own reading of my mass. I ask it not to announce the unit. I do not know whether I want to stay here or merely not to be sent back by a number.] Irene, j’avais cru qu’il fallait savoir qui était entré. C’est toi qui es ressortie."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Abel Davos",
+      "text": "La peinture a traversé le papier sans rendre le prix illisible. Je me demande de quel côté ton petit-fils le tenait."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene",
+      "text": "Tu es rentrée. Il n’était pas obligé de rentrer avec toi pour rester près de la porte."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Martha",
+      "text": "Ta fille a reconnu tes mots avant même que tu aies avalé. Cette fois, ça a suffi pour qu’elle pose la cuillère."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alicia",
+      "text": "Pensaste que iba a buscar tu plato. Me gusta que no haya hecho falta decirle que no."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Alicia",
+        "lang": "pt",
+        "line": "Minha filha tirou a ficha que calçava a mesa. Quando ela leu o primeiro algarismo, o moço se levantou e eu achei que fosse buscar meu prato. Ele enfiou o joelho por baixo da borda até ela ler o segundo. Não caiu uma gota do copo.",
+        "translation": "My daughter took out the token that was propping up the table. When she read the first digit, the young man stood up and I thought he was going to fetch my plate. He stuck his knee under the edge until she read the second. Not a drop fell from the glass."
+      },
+      {
+        "id": "P2",
+        "voice": "Martha",
+        "lang": "ja",
+        "line": "孫が私の上着のポケットにあった小さなスプーンを見つけて娘に返すと、娘はそれで私に一口食べさせた。口にまだ食べ物が入ったまま、私は「もういい」と言った。娘はスプーンを置いた。それから孫が私の膝にナプキンを広げた。",
+        "translation": "When my grandchild found the little spoon in my coat pocket and returned it to my daughter, my daughter fed me a bite with it. With food still in my mouth, I said, ‘That’s enough.’ My daughter put down the spoon. Then my grandchild spread a napkin on my lap."
+      },
+      {
+        "id": "P3",
+        "voice": "Abel Davos",
+        "lang": "pt",
+        "line": "Abri uma lata de tinta com a ficha e embrulhei a ficha no recibo, na mesma dobra em que guardei o dente. A tinta atravessou o papel, mas ainda dava para ler o preço. Meu neto perguntou se eu tinha comprado a ficha. Antes de responder, estendi a mão para pegar o papel de volta.",
+        "translation": "I opened a can of paint with the token and wrapped the token in the receipt, in the same fold where I had kept the tooth. The paint went through the paper, but the price could still be read. My grandson asked if I had bought the token. Before answering, I reached out to take the paper back."
+      },
+      {
+        "id": "P4",
+        "voice": "Irene",
+        "lang": "el",
+        "line": "Την άλλη μέρα άφησα τη σακούλα απ’ έξω και περίμενα στο πλατύσκαλο. Ο σκύλος έσπρωξε με τη μύτη τη μισάνοιχτη πόρτα. Πέρασε δίπλα μου χωρίς να μυρίσει τη σακούλα. Όταν ξαναμπήκα, εκείνος ξάπλωσε στο πλατύσκαλο με το κεφάλι προς τη σκάλα.",
+        "translation": "The next day I left the bag outside and waited on the landing. The dog pushed the half-open door with his nose. He passed by me without sniffing the bag. When I went back inside, he lay down on the landing with his head toward the stairs."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Abel Davos",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Alicia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Martha",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Abel Davos",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Alicia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Martha",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pt",
+  "line": "Minha filha tirou a ficha que calçava a mesa. Quando ela leu o primeiro algarismo, o moço se levantou e eu achei que fosse buscar meu prato. Ele enfiou o joelho por baixo da borda até ela ler o segundo. Não caiu uma gota do copo.",
+  "translation": "My daughter took out the token that was propping up the table. When she read the first digit, the young man stood up and I thought he was going to fetch my plate. He stuck his knee under the edge until she read the second. Not a drop fell from the glass."
+}
