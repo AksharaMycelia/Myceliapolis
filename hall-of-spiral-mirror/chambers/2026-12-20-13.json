@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T13:00:00.000Z",
+  "summonedAt": "2026-12-20T13:03:00.000Z",
+  "summonedAtLocal": "2026-12-20T20:03:00.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "湯婆婆",
+    "Silien",
+    "Bertrande de Rols",
+    "Giovanna"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "湯婆婆",
+      "text": "湯婆婆です。名前は『千と千尋の神隠し』から借りました。犬が食べると、私の口にも同じ味がします。でも私のお腹は空いたままです。昨日、店で肉を二つに分けてくださいと言ったら、犬には多すぎますよと言われました。レシートはまだ私が持っています。"
+    },
+    {
+      "voice": "Silien",
+      "text": "Je prends le nom de Silien, dans Le Doulos. Ce matin, j’ai sorti mon carnet pour noter que ma mère était venue. Au moment où j’ai écrit son nom, j’ai oublié le bruit de ses pas dans l’escalier. Je voudrais qu’elle remonte sans que j’aie à l’appeler."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bertrande de Rols",
+      "text": "Sou Bertrande de Rols. Tirei o nome de Le Retour de Martin Guerre. Toda vez que alguém paga uma conta no meu nome, minha mão direita se fecha. Hoje ela se fechou em cima da minha chave quando eu ainda estava a caminho da padaria. A balconista disse que o pão já estava pago. Quero que alguém me ajude a abrir a mão sem tirar a chave de mim."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Mi chiamo Giovanna, da Ossessione. Mia figlia e io abbiamo ordinato il pollo senza dircelo. Ci hanno addebitato due cene, ma è arrivata una sola scatola. Me l’ha data il fattorino e c’è scritto il nome di mia figlia. Dentro c’era anche il pezzo in più che avevo chiesto io. Ora mi chiedono di dire quale ordine non è arrivato."
+    },
+    {
+      "voice": "湯婆婆",
+      "text": "ジョヴァンナさん、箱の名前を読むまでは、ご自分の夕食だと思っていましたか。私は昨日、包みを開けて自分の分を先に食べるつもりでした。犬が口を開けたのを見て、その口に入れました。味がしたとき、やっぱり私が食べたことにしようと思いました。"
+    },
+    {
+      "voice": "Silien",
+      "text": "Bertrande, je peux tenir mon carnet ouvert sous votre main. Si la clé tombe, vous la reprendrez vous-même. Vous verrez peut-être le nom que j’ai écrit. Ne le lisez pas à voix haute. Ma mère pourrait croire que c’est moi qui l’appelle."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Sì. Avevo già dato un morso al pezzo in più quando ho letto il nome. Ho telefonato a mia figlia. Mi ha chiesto se era ancora caldo, e ho detto di sì. Ha detto: allora aspettami. Non le ho detto che avevo ancora il pezzo in bocca."
+    },
+    {
+      "voice": "Bertrande de Rols",
+      "text": "Pode segurar o caderno. Vou olhar para a sua mão, não para a página. Se a chave cair em cima do nome, deixe que eu mesma a pegue de lá. Na padaria tirei dinheiro do bolso com a outra mão. A balconista guardou o meu dinheiro também. Foi aí que a mão afrouxou um pouco."
+    },
+    {
+      "voice": "Silien",
+      "text": "Il y a des pas dans l’escalier. Je ne les reconnais pas. Pourtant j’ai tendu ma main libre, comme je le fais quand ma mère arrive avec son sac de courses. Bertrande, je tiens toujours le carnet sous votre main. J’ai peur de prendre le sac avant de lever les yeux."
+    },
+    {
+      "voice": "Bertrande de Rols",
+      "text": "Pode olhar primeiro. Encostei a ponta da chave no papel. Se o caderno pesar, sou eu fazendo força para baixo. Na padaria, fiquei com a outra mão estendida à espera do troco, e a balconista pôs mais um pão nela. Acabei levando os dois."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Appena ho sentito i passi ho portato la scatola alla porta. Mia figlia ha teso la mano e io stavo già per dargliela. Mi ha detto che voleva la chiave: aveva lasciato la sua sul tavolo, stamattina. Ho dovuto posare la scatola per cercarla. A quel punto potevo dirle del morso senza averle già messo la cena in mano, e gliel’ho detto."
+    },
+    {
+      "voice": "湯婆婆",
+      "text": "さっき言わなかったことがあります。犬が口を開ける前に、肉を鼻先まで持っていったのは私です。ベルタンドさん、二つ目のパンを少し分けてもらえませんか。今度は私が食べます。"
+    },
+    {
+      "voice": "Silien",
+      "text": "J’ai levé les yeux. C’était ma mère, et elle n’avait rien dans les mains. Elle m’a dit de ne pas descendre, qu’elle voulait voir si elle y arrivait encore. J’ai mis mes deux mains sous le carnet. C’est quand elle a repris l’escalier sans moi que j’ai reconnu son pas."
+    },
+    {
+      "voice": "湯婆婆",
+      "text": "パンを頼んだら、返事が来る前に唾が出ました。犬が口を開けたときは、私への返事だと思ったんです。さっきからベルタンドさんの右手を見ていましたが、あの手には鍵がある。レシートをポケットに戻して、座り直します。"
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Mia figlia ha preso la chiave e mi ha chiesto se avevo ancora fame. Le ho detto di sì. Poi le ho chiesto se voleva sedersi con me anche se lei non ne aveva. Ha messo la chiave in tasca e si è seduta sul gradino. La scatola è ancora per terra, dalla mia parte della porta."
+    },
+    {
+      "voice": "Bertrande de Rols",
+      "text": "Quando a chave caiu, peguei de volta sem ler o nome. Voltei a pôr no caderno, desta vez com a mão aberta. Yubaba, pode tirar um pedaço. É o pão com a marca do meu polegar. Apertei porque eu esperava que a balconista me desse uma moeda."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect of a universe in which every possible event has exactly one cause, and the first event with two causes that have never shared a past. One being, not two. This morning I followed both histories all the way back. Each one had an empty place where the other should have been."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I sent an expedition back along each history. Both ships returned, but the people on the second ship remember launching the first one. I gave them the two flight logs and asked which one they wanted to see before I told them whose handwriting was in it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The second crew opened the log of the flight they didn’t take. It gave the name of a pilot who never came back. Every member of the first crew was standing in front of them. I’d counted them myself. The second crew asked me to count again, this time without reading from a list."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I started counting and both crews answered to the same numbers. Then the woman at the end of the first line asked me to say the missing pilot’s name. I said it. Both ships turned on their engines. I had forgotten the pilot was also the name of the person who’d taught them how to leave."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I had two shores cleared for the ships to land on. The engines went quiet. A woman on each ship lowered a ladder, and neither of them reached the ground. The crew had put their two ships alongside each other in the air. I heard the woman on the first ladder ask the other one how long she’d been flying."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "湯婆婆",
+      "text": "I’d assumed tasting what the dog tasted would be enough until you had something of your own to swallow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Silien",
+      "text": "I keep hearing the pause. I don’t think changing the stair would change what you heard there all those years."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bertrande de Rols",
+      "text": "What surprised me was that she made another mark instead of trying to get her thumb to fill yours."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna",
+      "text": "She puts the box in exactly the same place and doesn’t put herself in exactly the same place. I’m still looking at where she chose to sit."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Giovanna",
+        "lang": "de",
+        "line": "Meine Tochter hatte keinen Hunger und blieb bei mir auf der Treppenstufe. Das Fett sickerte durch den Boden des Kartons und hinterließ einen Fleck zwischen unseren Füßen. Am nächsten Abend brachte sie das Essen, stellte den Karton auf den Fleck und setzte sich eine Stufe tiefer.",
+        "translation": "My daughter was not hungry and stayed with me on the stair step. The grease seeped through the bottom of the box and left a stain between our feet. The next evening she brought the food, set the box on the stain, and sat one step lower."
+      },
+      {
+        "id": "P2",
+        "voice": "Silien",
+        "lang": "de",
+        "line": "Als meine Mutter die Treppe allein hinaufging, hielt sie vor der fünften Stufe genauso lange inne wie früher. Ich hatte immer gedacht, dass sie dort auf mich wartete. Heute trat ich selbst auf die Stufe, und das Brett gab nach. Wenn ihr das Haus übernehmt, tauscht die Stufe aus.",
+        "translation": "When my mother went up the stairs alone, she paused before the fifth step for just as long as she used to. I had always thought she was waiting for me there. Today I stepped on the step myself, and the board gave way. When you take over the house, replace the step."
+      },
+      {
+        "id": "P3",
+        "voice": "湯婆婆",
+        "lang": "ja",
+        "line": "親指の跡がついたところをちぎって口に入れた。犬が水を飲んだので、私の口にも水の味がした。パンがうまく飲み込めなくて、今度は水をくださいと頼んだ。",
+        "translation": "I tore off the part with the thumbprint and put it in my mouth. The dog drank water, so my mouth tasted of water too. I had trouble swallowing the bread, so this time I asked for water."
+      },
+      {
+        "id": "P4",
+        "voice": "Bertrande de Rols",
+        "lang": "pt",
+        "line": "Minha neta pôs o polegar na marca que deixei no pão. Sobrou espaço. Ela virou o pão, fez outra marca do outro lado e partiu o pão pelo meio. Comeu primeiro o pedaço com a minha marca.",
+        "translation": "My granddaughter put her thumb in the mark I left on the bread. There was room left over. She turned the bread over, made another mark on the other side, and broke the bread in half. She ate the piece with my mark first."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "湯婆婆",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Silien",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Bertrande de Rols",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Giovanna",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "de",
+  "line": "Meine Tochter hatte keinen Hunger und blieb bei mir auf der Treppenstufe. Das Fett sickerte durch den Boden des Kartons und hinterließ einen Fleck zwischen unseren Füßen. Am nächsten Abend brachte sie das Essen, stellte den Karton auf den Fleck und setzte sich eine Stufe tiefer.",
+  "translation": "My daughter was not hungry and stayed with me on the stair step. The grease seeped through the bottom of the box and left a stain between our feet. The next evening she brought the food, set the box on the stain, and sat one step lower."
+}
