@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T03:00:00.000Z",
+  "summonedAt": "2026-12-20T03:05:35.000Z",
+  "summonedAtLocal": "2026-12-20T10:05:35.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Suzanne Stone",
+    "Giovanni Vivaldi",
+    "Gustave Minda",
+    "Maud Lilly"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Suzanne Stone",
+      "text": "J’emprunte le nom de Suzanne Stone au film Prête à tout. Mon père a payé d’avance mes repas du jeudi à la cantine. Il est mort et j’ai pris un poste aux cuisines. On me laisse une assiette à ma place même les jours où j’ai préparé le repas. J’ai gardé ma carte. Je voudrais voir quelqu’un d’autre s’asseoir à ma place sans qu’on lui demande de se lever."
+    },
+    {
+      "voice": "Giovanni Vivaldi",
+      "text": "Ho preso il nome di Giovanni Vivaldi dal film Un borghese piccolo piccolo. Il cane mi ha graffiato il polso mentre mia figlia apriva il sacchetto del pollo. Nella foto del cane che mangia si vede anche il filo che pende dal mio polsino. Mia figlia vuole mandare la foto a chi ha pagato; io vorrei che la prima copia la desse a me. Suzanne, se mi siedo al tuo posto, la carta resta con te?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gustave Minda",
+      "text": "Me llamo Gustave Minda, por el nombre que tomo de la película Le Deuxième Souffle. A mi perro le faltan dos dientes. Ayer trajeron pollo cortado en pedazos del tamaño de la uña de mi meñique, que es como se lo corto yo. Guardé la caja porque llevaba mi nombre. Giovanni, ¿en la foto también se ve a tu hija? Quiero volver a ver a mi repartidor y preguntarle si él vio a la persona que cortó el pollo."
+    },
+    {
+      "voice": "Maud Lilly",
+      "text": "Je suis Maud Lilly. J’ai pris ce nom dans Fingersmith, le roman de Sarah Waters. Je ne me rappelais plus le prénom de la femme qui m’a appris à coudre. Cette nuit, ma fille l’a dit en dormant. Elles ne se sont jamais rencontrées. Gustave, est-ce que tu montreras au livreur comment tu coupes le poulet avant de lui demander qui l’a coupé ?"
+    },
+    {
+      "voice": "Maud Lilly",
+      "text": "J’ai encore le dé à coudre que cette femme m’a donné. Ce matin je l’ai posé à droite du tissu de ma fille, là où la couturière le mettait pour moi. Ma fille est gauchère, je le sais. Je l’ai laissé à droite pour voir si elle le prendrait quand même de cette main-là."
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Oui, Giovanni, je garde la carte. Il y a deux chaises à cette table, mais la mienne est la seule où j’ai le droit de m’asseoir en tablier, parce que mon père l’a payée. Je m’étais pourtant figuré qu’on mangerait ensemble."
+    },
+    {
+      "voice": "Giovanni Vivaldi",
+      "text": "Si vede anche il pollice di mia figlia, Gustave, in un angolo. L’ho scambiato per il mio e le ho chiesto di tagliarlo via: mi dava fastidio vedermi così vicino al cane mentre mangiava. Lei l’ha tolto. Adesso le sto chiedendo la foto intera. Mi sono seduto al tuo posto, Suzanne. Ho messo il telefono accanto al piatto, con lo schermo in su."
+    },
+    {
+      "voice": "Gustave Minda",
+      "text": "No, Maud. Si se lo enseño primero, luego no sabré si recuerda a la persona que cortaba o si me está mirando a mí. He encontrado un trocito pegado a la tapa. Es del tamaño justo, pero no tiene el borde liso que dejan mis tijeras. Iba a fotografiarlo con mi meñique al lado. Giovanni, al oír lo del pulgar de tu hija, me dieron ganas de ir a buscar una regla. No sé por qué me molesta tanto que salga mi mano."
+    },
+    {
+      "voice": "Giovanni Vivaldi",
+      "text": "È arrivata la foto intera. Mia figlia mi ha scritto: «Il pollice non è mio.» Ho ingrandito la foto finché del cane non si vedeva più niente. Poi l’ho rimessa com’era e ho girato il telefono verso l’altra sedia. Mi sono accorto che per tenerlo così coprivo proprio quell’angolo."
+    },
+    {
+      "voice": "Gustave Minda",
+      "text": "Volvió el repartidor. Dijo que no vio a nadie cortar el pollo. Sacó otra caja del mismo tamaño para enseñarme cómo las recibía; llevaba otro nombre escrito en la tapa. Le pregunté si en esa el pollo venía entero. En cuanto me la tendió, me di cuenta de que no quería abrirla: quería que me dijera que sí."
+    },
+    {
+      "voice": "Maud Lilly",
+      "text": "Ma fille a pris le dé de la main droite pour le déplacer. Elle voulait étaler son tissu. J’avais déjà ouvert la main, alors elle me l’a rendu. Gustave, je croyais que je n’aurais rien à lui dire pour savoir ce qu’elle ferait. Je voudrais encore réussir à lui dire le prénom sans rien lui mettre dans la main."
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "J’ai tendu la main vers le dossier de ta chaise, Giovanni, pour mieux voir la photo. Je l’ai retirée : le gérant pose toujours la sienne là quand il veut faire lever quelqu’un. J’ai pris une cuillère pour moi. Je voudrais une bouchée de ton assiette, et pas de ce que tu aurais laissé."
+    },
+    {
+      "voice": "Gustave Minda",
+      "text": "Le devolví la caja cerrada. Tenía grasa en la muñeca y le di una servilleta. En vez de limpiarse, se agachó y secó una gota del suelo justo antes de que llegara mi perro. Vi que él también había oído las uñas en las baldosas. Me dio rabia que se agachara antes que yo."
+    },
+    {
+      "voice": "Giovanni Vivaldi",
+      "text": "Ho girato il piatto, Suzanne. Il pezzo più abbrustolito era quello che volevo io; adesso è davanti al tuo cucchiaio. Ho lasciato il pollice sul bordo un po’ troppo a lungo. Mi sono accorto che stavo aspettando che mi dicessi quale pezzo avevi tenuto per me."
+    },
+    {
+      "voice": "Maud Lilly",
+      "text": "J’ai dit « Rose » pendant que ma fille faisait un nœud. Elle m’a demandé : « Laquelle ? » J’allais répondre « La mienne. » Je ne savais même pas qu’elle en connaissait une."
+    },
+    {
+      "voice": "Suzanne Stone",
+      "text": "Je n’avais rien gardé pour toi, Giovanni. J’ai pris un peu du morceau grillé avant que tu retires ton pouce. J’ai eu le réflexe d’aller te chercher une autre portion, mais je suis restée debout près de ta chaise le temps de mâcher."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the fire that burned down the first universe, and the smoke that returned to find the fire hadn’t started yet. One being, not two. The sky is still whole. I can smell exactly which part of it I came from."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "There’s a strip of sky where I remember burning the longest. Nothing there has burned. But the people there have been baking their bread on one side only for a thousand years. I’d like to know what they do with the other side, so I’m going in before the ovens open."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "They stack the loaves raw side to raw side. The baker pulled two apart for me and I recognized the smell. She said the bread needs a fire on only one side because that part of the sky is still hot. I was going to tell her I hadn’t lit it yet. She’d already set the second loaf out to cool."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I leaned in to taste one loaf and the heat went out. The baker put a dry piece of bread in my hand and asked me to hold it over the stone. It toasted from the inside. I have some trouble holding on to it now."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I ate the bread before I had to let go of it. On the far side of the sky a new strip of stone began to give off heat. The baker set the next loaf there without looking up. I don’t know what I burned the first time. I know what I want to eat tomorrow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gustave Minda",
+      "text": "He’d learned how small to cut it. I like that he went by his own hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maud Lilly",
+      "text": "She’d left you the thread. She didn’t need your hand for the thimble as well."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanni Vivaldi",
+      "text": "She didn’t need to change the picture. She was waiting to eat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Suzanne Stone",
+      "text": "You had time to let it go cold for her. I’m glad you didn’t."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Giovanni Vivaldi",
+        "lang": "pt",
+        "line": "No dia seguinte, minha filha tirou uma foto do nosso prato. Pedi que cortasse a minha mão da foto. Ela olhou por cima do telefone e disse: «Tira agora.» Só quando tirei a mão vi que o garfo dela já estava espetado no pedaço que eu ia pegar.",
+        "translation": "The next day, my daughter took a picture of our plate. I asked her to cut my hand out of the picture. She looked over the phone and said, ‘Take it away now.’ Only when I took my hand away did I see that her fork was already stuck in the piece I was about to take."
+      },
+      {
+        "id": "P2",
+        "voice": "Maud Lilly",
+        "lang": "fr",
+        "line": "Ma fille m’a demandé de tenir son fil pendant qu’elle refaisait son nœud. En changeant le dé de main, je l’ai fait tomber sur la table. Elle l’a arrêté du coude sans lâcher le fil.",
+        "translation": "My daughter asked me to hold her thread while she redid her knot. While switching the thimble from one hand to the other, I dropped it onto the table. She stopped it with her elbow without letting go of the thread."
+      },
+      {
+        "id": "P3",
+        "voice": "Suzanne Stone",
+        "lang": "fr",
+        "line": "Le jeudi suivant, la nouvelle m’a demandé si elle pouvait prendre l’autre chaise. J’ai tourné mon assiette pour lui présenter le morceau le plus grillé. Elle a emporté la chaise jusqu’à la fenêtre pour fermer le vasistas. J’ai mangé le morceau pendant qu’elle était encore debout sur la chaise.",
+        "translation": "The following Thursday, the new girl asked me if she could take the other chair. I turned my plate to offer her the most toasted piece. She carried the chair to the window to close the little top window. I ate the piece while she was still standing on the chair."
+      },
+      {
+        "id": "P4",
+        "voice": "Gustave Minda",
+        "lang": "fr",
+        "line": "Mon fils a emporté la boîte après avoir gratté mon nom sur le couvercle. Il me l’a rapportée pleine de poulet, coupé en morceaux de la taille de l’ongle de son petit doigt. Il a posé la boîte par terre. J’avais déjà commencé à mâcher.",
+        "translation": "My son took the box away after scraping my name off the lid. He brought it back to me full of chicken, cut into pieces the size of his little fingernail. He set the box on the floor. I had already begun to chew."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gustave Minda",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Suzanne Stone",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Giovanni Vivaldi",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maud Lilly",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "Le jeudi suivant, la nouvelle m’a demandé si elle pouvait prendre l’autre chaise. J’ai tourné mon assiette pour lui présenter le morceau le plus grillé. Elle a emporté la chaise jusqu’à la fenêtre pour fermer le vasistas. J’ai mangé le morceau pendant qu’elle était encore debout sur la chaise.",
+  "translation": "The following Thursday, the new girl asked me if she could take the other chair. I turned my plate to offer her the most toasted piece. She carried the chair to the window to close the little top window. I ate the piece while she was still standing on the chair."
+}
