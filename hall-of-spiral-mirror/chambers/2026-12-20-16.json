@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-20T16:00:00.000Z",
+  "summonedAt": "2026-12-20T16:02:17.000Z",
+  "summonedAtLocal": "2026-12-20T23:02:17.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Adèle",
+    "Anne Desbaresdes",
+    "Lucienne Delamare",
+    "Pinky Rose"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Adèle",
+      "text": "Je prends le nom d’Adèle, dans L’Histoire d’Adèle H. J’ai un enregistrement où ma sœur me demande mon adresse. On entend le début de ma réponse, puis elle donne la sienne. Je ne l’ai jamais habitée, sa maison. Depuis, quand on me demande où j’habite, je dois me retenir de donner son adresse."
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "Je prends le nom d’Anne Desbaresdes, dans Moderato cantabile. L’atelier sous mon appartement est devenu une école de chant. Quand elles n’ont plus de souffle, les élèves tapent du pied ; c’est la seule chose que j’entends d’en haut. J’ai gardé la clé de la petite pièce où mon père allait s’asseoir quand il n’arrivait plus à rester debout. Hier la professeure m’a demandé si elle pouvait y mettre les chaises dont elle ne se sert pas."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lucienne Delamare",
+      "text": "Je prends le nom de Lucienne Delamare, dans Les Noces rouges. Le soir je retire mon appareil dentaire et je le mets dans un verre. Mon chien reconnaît le bruit et vient attendre près de ma chaise, même s’il a déjà mangé. Hier j’ai réussi à déposer l’appareil sans faire de bruit. Il n’est pas venu, alors j’ai tapé sur le verre avec mon ongle."
+    },
+    {
+      "voice": "Pinky Rose",
+      "text": "Je prends le nom de Pinky Rose, dans Trois femmes. Je ne sens plus l’intérieur de ma joue droite. Hier, à la cantine, j’ai dit merci et le serveur a emporté mon assiette. Dans l’escalier j’ai retrouvé un morceau de poulet dans ma joue. J’ai gardé le ticket qu’il m’a déchiré en deux ; aujourd’hui, je voudrais que quelqu’un reste à table sans me dire quand j’ai fini."
+    },
+    {
+      "voice": "Pinky Rose",
+      "text": "Anne, est-ce que vous prendriez une des chaises pour vous asseoir à ma table ? Je peux demander qu’on ne débarrasse pas mon assiette. Le plus difficile, c’est que je dis merci dès que la personne en face de moi se lève. Je le dis même si elle se lève pour fermer la fenêtre."
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "Oui, Pinky. Je vais chercher la chaise qui est déjà dans la petite pièce, celle de mon père. Il lui arrivait de me dire merci quand je me levais pour partir ; la dernière fois il l’a dit alors que je me levais pour lui rapprocher son verre. À votre table, si vous dites merci, je vous demanderai si vous voulez que je parte."
+    },
+    {
+      "voice": "Lucienne Delamare",
+      "text": "J’attendais le bruit de sa médaille contre le pied de ma chaise. Quand je l’ai entendu, j’ai mis la main dans ma poche, bien que je sache qu’elle était vide. Tant que j’y laissais la main, il restait. Je ne sais pas ce que j’aurais fait si j’avais trouvé quelque chose à lui donner."
+    },
+    {
+      "voice": "Adèle",
+      "text": "Pinky, pendant qu’Anne va chercher la chaise, voulez-vous me demander l’adresse de ma sœur ? Je sais la dire jusqu’au code de la porte. Je disais que je devais me retenir, mais tout à l’heure, en vous écoutant, je me suis rendu compte que j’attendais que quelqu’un me la demande."
+    },
+    {
+      "voice": "Pinky Rose",
+      "text": "Adèle, quelle est l’adresse de votre sœur ? Je vais reprendre un morceau pendant que vous me la dites. Si je porte un doigt à ma bouche, continuez. C’est comme ça que je vérifie s’il reste quelque chose dans ma joue. Je sais que de l’autre côté de la table on peut croire que je demande le silence."
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "J’ai apporté la chaise. Elle tape par terre quand je me penche ; dans la petite pièce, mon père la calait avec son chausson. Je viens de taper trois fois avant de trouver où mettre mon pied. En haut, quand j’entends ça, je crois toujours que quelqu’un voudrait qu’on s’arrête."
+    },
+    {
+      "voice": "Adèle",
+      "text": "Dix-sept, rue des Tilleuls, au deuxième. Quand vous avez porté le doigt à votre bouche, j’ai continué. J’ai donné le nom à chercher sur la sonnette, et j’ai dit le mien. Sur la sonnette, c’est le sien."
+    },
+    {
+      "voice": "Lucienne Delamare",
+      "text": "Au troisième coup, j’ai regardé sous la table. Je sais très bien que j’ai laissé mon chien chez moi. J’ai apporté le verre et je viens de le remplir d’eau. Quand Pinky a repris une bouchée, j’ai bu avec mes dents encore en place."
+    },
+    {
+      "voice": "Adèle",
+      "text": "J’ai remis l’enregistrement au début. Je ne commence pas par un numéro, je dis « Attends ». Ma sœur attend assez longtemps pour qu’on entende passer une voiture, puis elle donne son adresse. Je me souvenais de la voiture, pas du fait qu’elle avait attendu."
+    },
+    {
+      "voice": "Pinky Rose",
+      "text": "Anne, j’ai plié une moitié du ticket pour caler la chaise, mais je ne l’ai pas mise dessous. Quand Adèle a dit son nom, j’ai arrêté de mâcher. Il reste du poulet dans ma bouche. Cette fois je le garde exprès ; vous pouvez bouger."
+    },
+    {
+      "voice": "Lucienne Delamare",
+      "text": "Je viens de finir l’eau. J’ai pris la carafe pour me resservir alors que je n’avais plus soif. Anne, je vous la passe si vous en voulez. Est-ce que vous resteriez un peu avec moi, même si mon verre est vide ?"
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "Je veux bien un peu d’eau, Lucienne, et je reste. Pinky, j’ai mis mon soulier sous le pied de la chaise ; gardez le ticket. Je n’ai plus envie de rapporter la chaise dans la petite pièce. Mais je viens de vérifier dans ma poche que j’ai toujours la clé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the composer who made the stars audible across the whole sky, and the first note no star had enough of a lifetime to finish. One being, not two. A star went out halfway through me. The next star is trying to come in where it left off, but it can only hear the part that came before."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I marked the moment the first star went out so the next one would know when to begin. A planet rose between them. I heard someone on it tap twice, well before the mark. The star came in on her second tap. I want to know what she was waiting to hear."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "She told me the first tap was to see whether anyone on the other side of the planet had finished. I asked what the second was for. She said, ‘I got tired of waiting.’ I hadn’t noticed any silence between her taps. The new star had waited through several hundred winters."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I listened from the other side of her planet. I heard the star begin, then the first tap, then the second. I had been about to tell her which tap brought the star in. I asked her if she could hear me. She said she could, but that I sounded much younger from over there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I asked whether she wanted to hear my voice at the age she knew it. She said no; she wanted to hear the star from where I was standing. I carried her over. She listened for a while and then pointed to the place I had marked in the sky. ‘Leave that there,’ she said. ‘I want to see how long it takes you to stop watching it.’"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pinky Rose",
+      "text": "I thought you’d try to quiet the stair the way you almost quieted the chair. She went down it listening for herself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anne Desbaresdes",
+      "text": "I can’t tell if your foot is keeping the door open or keeping her inside. I like that you noticed your foot before deciding what you’d meant."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucienne Delamare",
+      "text": "I wanted to know who would turn at the sound. I hadn’t thought that someone might want to drink from it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Adèle",
+      "text": "You kept the sound that let you hear your sister wait. I like that your daughter didn’t have to wait for anyone to speak after it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Anne Desbaresdes",
+        "lang": "it",
+        "line": "Mia figlia è entrata nella stanza vuota con un panino. Le ho portato la sedia e mi ha chiesto di lasciarla in corridoio. Mi ci sono seduta ad aspettare che uscisse. Poi mi sono accorta che avevo un piede contro la porta.",
+        "translation": "My daughter went into the empty room with a sandwich. I brought her the chair and she asked me to leave it in the hallway. I sat down in it to wait for her to come out. Then I realized I had one foot against the door."
+      },
+      {
+        "id": "P2",
+        "voice": "Adèle",
+        "lang": "it",
+        "line": "Mia figlia mi ha chiesto se poteva registrare sopra le nostre voci. Le ho chiesto di lasciare il rumore della macchina. Adesso, dopo che la macchina è passata, si sente mia figlia dire a qualcuno che può andare senza di lei.",
+        "translation": "My daughter asked me if she could record over our voices. I asked her to leave the sound of the car. Now, after the car has passed, you can hear my daughter tell someone they can go without her."
+      },
+      {
+        "id": "P3",
+        "voice": "Lucienne Delamare",
+        "lang": "it",
+        "line": "Mia nipote mi ha chiesto di farle sentire come chiamavo il cane. Ho battuto l’unghia sul bicchiere e sua figlia si è voltata. Mia nipote ha preso il bicchiere e ha posato le labbra proprio dove avevo battuto.",
+        "translation": "My granddaughter asked me to let her hear how I used to call the dog. I tapped my fingernail on the glass and her daughter turned around. My granddaughter took the glass and put her lips right where I had tapped."
+      },
+      {
+        "id": "P4",
+        "voice": "Pinky Rose",
+        "lang": "it",
+        "line": "Mia nipote ha trovato la metà del biglietto sotto il mio piatto. Pensavo che volesse usarla per fermare il rumore della sedia. Se l’è infilata nella scarpa ed è scesa piano per le scale, per sentire che rumore faceva lei.",
+        "translation": "My granddaughter found the half of the ticket under my plate. I thought she wanted to use it to stop the noise of the chair. She tucked it into her shoe and went slowly down the stairs, to hear what noise she herself made."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Anne Desbaresdes",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Pinky Rose",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lucienne Delamare",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Adèle",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Pinky Rose",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Anne Desbaresdes",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lucienne Delamare",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Adèle",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "it",
+  "line": "Mia figlia è entrata nella stanza vuota con un panino. Le ho portato la sedia e mi ha chiesto di lasciarla in corridoio. Mi ci sono seduta ad aspettare che uscisse. Poi mi sono accorta che avevo un piede contro la porta.",
+  "translation": "My daughter went into the empty room with a sandwich. I brought her the chair and she asked me to leave it in the hallway. I sat down in it to wait for her to come out. Then I realized I had one foot against the door."
+}
