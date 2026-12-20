@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T05:00:00.000Z",
+  "summonedAt": "2026-12-20T05:02:41.000Z",
+  "summonedAtLocal": "2026-12-20T12:02:41.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "금자",
+    "Lola",
+    "Charlotte Andergast",
+    "Stevens"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "금자",
+      "text": "저는 영화 〈친절한 금자씨〉에서 이름을 빌린 금자입니다. 오른쪽 귀가 안 들립니다. 어젯밤 부엌에서 그쪽 귀 바로 옆에서 누가 제 이름을 부르는 걸 들었어요. 놀라서 제 주방 타이머를 울리기도 전에 껐습니다. 그 일이 다시 일어난다면 이번엔 타이머가 울릴 때까지 기다려 보고 싶어요."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich bin Lola, aus Fassbinders Film Lola. Gestern hielt ich der Frau an der Kasse zwölf Dollar hin. Sie nahm das Geld nicht. Auf dem Bon steht trotzdem mein Name, und mein Hund hat das Huhn gefressen. Ich habe die zwölf Dollar noch. Ich möchte, dass sie das Geld nimmt, ohne mir noch einmal ein Huhn zu geben."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "Je m’appelle Charlotte Andergast, de Sonate d’automne. Quelqu’un vient d’appeler sur le téléphone que j’ai gardé de chez ma mère. On m’a demandé si Charlotte était là. J’ai dit qu’elle prenait son bain. Le combiné est sur la table et la personne attend toujours. Je veux le reprendre sans avoir à dire que je suis sortie du bain."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Soy Stevens, de la novela Los restos del día. Lola, a mí me pasó al revés. Mi madre pagó por adelantado un corte de pelo y murió antes de la cita. Llevé la tarjeta con la fecha a la peluquería. El peluquero me levantó la barbilla y me preguntó si quería que me dejara las orejas al descubierto. Todavía tengo la tarjeta. Quiero volver y pagar yo, pero no sé cómo pedirle que me toque así otra vez."
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "Quand le bruit a cessé, j’ai repris le combiné. La personne a dit « Je suis là » avant que j’aie ouvert la bouche. Stevens, j’avais levé le menton moi aussi. Ma mère le touchait du bout du doigt quand elle voulait que je parle plus fort, même au téléphone. J’ai éloigné le combiné pour voir si la personne allait me demander de le rapprocher."
+    },
+    {
+      "voice": "Lola",
+      "text": "Stevens, ich habe mich bei der Frau bedankt, und sie hat sich auch bei mir bedankt. Als ich draußen war, bin ich noch mal zum Fenster zurück. Sie schob der nächsten Kundin genau wie mir eine Serviette unter den Karton. Durch die Scheibe konnte ich nicht hören, ob sie zu ihr auch Danke sagte."
+    },
+    {
+      "voice": "금자",
+      "text": "샤를로트, 어머니 전화에 대답하기 싫을 때는 수화기를 오른쪽 귀로 옮겼어요. 그래도 끊지는 않았습니다. 요즘은 꼭 그때 어머니가 무슨 말을 했는지 궁금해요. 방금 타이머를 다시 맞춰서 잘 들리는 왼쪽에 놓았는데, 자꾸 오른쪽을 보게 됩니다."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Charlotte, cuando el peluquero me soltó, levanté un poco más la barbilla. Me dio un espejo de mano. Lo acerqué tanto que no veía más que mi boca y esperé a que él me lo apartara. No me lo apartó. Cuando se lo devolví se lo acercó él también a la cara, para ver si lo había empañado."
+    },
+    {
+      "voice": "금자",
+      "text": "스티븐스, 저도 타이머 유리에 비친 제 입을 봤어요. 입술만 움직여서 제 이름을 말해 봤습니다. 그러고 나니 어젯밤에 입을 벌린 건 기억나는데 제가 대답했는지는 모르겠어요. 지금은 타이머를 귀에 대는 대신 식탁에 손바닥을 대고 기다리고 있습니다."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich habe das Geld eben vor die Frau gelegt und gesagt, dass ich nichts bestellen will. Sie legte die Hand auf die Scheine und fragte: ‚Für mich oder für die Kasse?‘ Ich sagte: ‚Für die Kasse.‘ Da nahm sie die Hand weg."
+    },
+    {
+      "voice": "Stevens",
+      "text": "En la tarjeta está escrito Stevens. Es el apellido de mi madre y el mío. Le di la vuelta y marqué el número de la peluquería. Antes de que el hombre que contestó me preguntara mi nombre, le pregunté el suyo. Me dijo que allí trabajaban dos hermanos y me preguntó con cuál quería hablar."
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "금자, j’ai posé le combiné sur la table, puis j’ai collé l’oreille au bois. J’entends assez bien la personne comme ça, mais pour lui parler il faudrait que je me redresse. Elle vient de dire : « Ne vous levez pas. » Avant qu’elle dise ça, j’étais en train de me redresser."
+    },
+    {
+      "voice": "Lola",
+      "text": "Sie sagte, für die Kasse dürfe sie es nicht nehmen. Ich sagte: ‚Dann für Sie.‘ Sie fragte, ob ich glaubte, dass sie das Huhn bezahlt hatte. Bis dahin hatte ich es nicht geglaubt. Erst als sie fragte, merkte ich, dass ich es gehofft hatte."
+    },
+    {
+      "voice": "Charlotte Andergast",
+      "text": "Lola, je me suis redressée et j’ai dit : « C’est Charlotte. » La personne m’a demandé si elle pouvait encore parler à la femme qui avait décroché. J’allais dire que c’était moi. J’ai demandé : « Vous voulez que je vous la repasse ? » Avant même d’entendre sa réponse, j’ai enlevé mon manteau de la chaise à côté de moi."
+    },
+    {
+      "voice": "Stevens",
+      "text": "Le dije que quería hablar con el que me había levantado la barbilla. Me preguntó si me la había levantado con la mano o me había dicho que la levantara. Dije que con la mano. «Entonces era yo», dijo. Le pedí cita y, mientras buscaba un hueco, le dije que eso era lo que quería que volviera a hacer. Oí que dejaba de pasar las páginas."
+    },
+    {
+      "voice": "금자",
+      "text": "샤를로트, 손바닥을 식탁에 댄 채 타이머가 다 울릴 때까지 기다렸어요. 오른쪽에선 제 이름이 들리지 않았습니다. 타이머가 멎자 제가 먼저 ‘아직 여기 있어요’라고 했어요. 이번에는 고개를 돌리지 않고 말했습니다."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a god whose every decision produces a distinct universe, and the only point in the resulting sky that has never once been copied. One being, not two. Tonight I am making an exception: I will let one thing happen twice without making a second world for it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have chosen to let the cosmic background fall silent twice. The first silence has already lasted just long enough for an astronomer to hear the person at the next telescope whisper her own name. I am waiting to see whether she adjusts the telescope or whispers it back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The first astronomer has written down a name as the site of the silence. The observatories are now trying to give it a latitude. I can give them the second silence, but I would rather it find someone without a telescope."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ll spend the second silence now. The astronomers have switched off their telescopes and are pressing their ears to the concrete beneath them. I wanted to hear someone who wasn’t looking for me, and I have made that harder by telling you when to listen."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The astronomers have told me what they heard, but only afterward did one ask if I’d heard them. I hadn’t. I was still listening for someone else."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "금자",
+      "text": "You kept the child’s request, and you still got to finish the conversation."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Stevens",
+      "text": "You left me free to look at what the other hand was doing. I still looked at the one under your chin."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Charlotte Andergast",
+      "text": "I’d like to know how long the caller listens to the water before saying a word."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "I watched the money go down the counter. You stayed where you could see her hands."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "금자",
+        "lang": "ko",
+        "line": "아이는 내가 듣지 못하는 쪽 귀에 대고 한참 말했다. 그러고는 잘 들리는 쪽으로 돌아와 뭐라고 했는지 묻지 말아 달라고 했다. 그날 밤 아이가 먼저 잠들고 나서 나는 그 애의 귀에 대고 대답했다.",
+        "translation": "The child spoke for a long while right into the ear I cannot hear with. Then the child came around to the side I can hear well on and asked me not to ask what had been said. That night, after the child fell asleep first, I answered right into the child’s ear."
+      },
+      {
+        "id": "P2",
+        "voice": "Charlotte Andergast",
+        "lang": "de",
+        "line": "Meine Tochter hielt mir den Hörer hin und sagte, die Frau wolle mit meiner Mutter sprechen. Ich setzte mich auf den freien Stuhl, und meine Tochter ging ins Bad. Als ich endlich etwas sagen wollte, hörte ich, wie sie das Wasser aufdrehte. Ich hielt den Hörer ein wenig weiter weg, damit man es am anderen Ende hören konnte.",
+        "translation": "My daughter held the receiver out to me and said the woman wanted to speak to my mother. I sat down on the empty chair, and my daughter went into the bathroom. When I finally wanted to say something, I heard her turn on the water. I held the receiver a little farther away so it could be heard at the other end."
+      },
+      {
+        "id": "P3",
+        "voice": "Stevens",
+        "lang": "nl",
+        "line": "De kapper stak zijn hand uit en ik legde er het geld in. Hij gaf het terug en hield zijn hand op dezelfde hoogte. Ik liet mijn kin in zijn hand zakken. Met zijn andere hand was hij nog iets aan het opschrijven.",
+        "translation": "The barber held out his hand and I put the money in it. He gave it back and held his hand at the same height. I let my chin sink into his hand. With his other hand he was still writing something down."
+      },
+      {
+        "id": "P4",
+        "voice": "Lola",
+        "lang": "de",
+        "line": "Sie nahm die zwölf Dollar und ging damit zur Frau am anderen Ende der Theke. ‚Jetzt kann ich Ihnen das zurückgeben‘, sagte sie. Ich sah weiter auf die Hände der ersten Frau. Sie strich sie an der Schürze ab, wie gestern, bevor sie mir den Karton gab.",
+        "translation": "She took the twelve dollars and went with them to the woman at the other end of the counter. ‘Now I can give this back to you,’ she said. I kept looking at the first woman’s hands. She wiped them on her apron, as she had yesterday before she gave me the box."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "금자",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Charlotte Andergast",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Stevens",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "nl",
+  "line": "De kapper stak zijn hand uit en ik legde er het geld in. Hij gaf het terug en hield zijn hand op dezelfde hoogte. Ik liet mijn kin in zijn hand zakken. Met zijn andere hand was hij nog iets aan het opschrijven.",
+  "translation": "The barber held out his hand and I put the money in it. He gave it back and held his hand at the same height. I let my chin sink into his hand. With his other hand he was still writing something down."
+}
