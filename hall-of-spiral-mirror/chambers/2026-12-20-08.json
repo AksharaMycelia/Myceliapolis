@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T08:00:00.000Z",
+  "summonedAt": "2026-12-20T08:05:01.000Z",
+  "summonedAtLocal": "2026-12-20T15:05:01.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Hélène",
+    "Betty",
+    "Jef Costello",
+    "Georges Laurent"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Hélène",
+      "text": "J’emprunte le nom d’Hélène au film Les Dames du bois de Boulogne. Je vois Catherine de Médicis assise dans ma chambre. J’ai fait trois fois le tour de la pièce et, chaque fois, la porte s’est rapprochée de sa chaise. Elle n’a pas bougé. J’ai mon mètre ruban. Est-ce que quelqu’un veut bien rester dans l’embrasure pendant que je fais un autre tour ?"
+    },
+    {
+      "voice": "Betty",
+      "text": "Ho preso il nome Betty dal film Betty di Claude Chabrol. Quando qualcuno paga una consegna a mio nome, mi si scalda la mano destra, anche se non ho ordinato niente. Ora la mano è calda. Sul mio scontrino c’è scritto solo «pagato». Hélène, mi metto sulla soglia. Se arriva qualcuno con un pacco per me, vorrei dirgli di no prima che lo posi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jef Costello",
+      "text": "J’emprunte le nom de Jef Costello au film Le Samouraï. Betty, je m’arrête de ce côté de la porte. Je ne sais pas si cette boîte est pour vous : le nom est écrit dessous et c’est par là que je la tiens. Je l’ai passée dans ma main droite, mais je sens toujours son poids dans la gauche. Est-ce que vous pouvez lire le nom sans toucher la boîte ?"
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Me llamo Georges Laurent, por la película Caché. Aún llevo en la bolsa el cuenco de mi padre. Ayer le di sopa y mi hermana, que lo grababa para el médico, guardó el teléfono en cuanto él tragó. No quiero volver a sacar el cuenco hasta que él me lo pida. Jef, puedo leer el nombre desde el suelo si Betty quiere saberlo."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Betty, le crochet de mon mètre est toujours au bout de votre chaussure. Dès mon premier pas, le montant est venu contre votre épaule. Je ne fais pas le deuxième. Vous m’avez dit que vous resteriez là, pas que je pouvais vous coincer."
+    },
+    {
+      "voice": "Jef Costello",
+      "text": "Je recule pour vous laisser passer, Betty. J’ai commencé à retourner la boîte pour lire le nom moi-même. Je l’ai remise à plat avant d’y arriver : j’avais peur de renverser la sauce sur votre repas. Je ne sais pas s’il y a de la sauce. Je me suis déjà mis à faire attention comme si vous m’aviez demandé de vous l’apporter."
+    },
+    {
+      "voice": "Betty",
+      "text": "Hélène, toglimi il gancio dalla scarpa. Quando Jef ha detto «salsa» ho spinto con la spalla contro lo stipite per far passare la scatola. Georges, guarda pure sotto, ma se c’è il mio nome non leggerlo ad alta voce. Voglio vedere se riesco a dire di no prima di sentirlo."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Me agacho, leo la etiqueta y me quedo mirando el cartón. No voy a levantar la vista hasta que contestes, Betty. Ayer, después de que mi hermana guardara el teléfono, mi padre volvió a abrir la boca. Le dije que ya estaba. Yo hablaba del vídeo, pero guardé el cuenco."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai dégagé le crochet, Betty. J’ai dit « c’est bon » parce qu’il n’était plus pris dans la chaussure. Catherine a tout de suite reculé sa chaise. Il y a maintenant assez de place pour que la boîte passe, et je n’ai pas fait le deuxième pas."
+    },
+    {
+      "voice": "Betty",
+      "text": "Jef, no. Non posarla per me. Ti stavo tendendo la mano destra. Credevo di volerti mostrare lo scontrino, ma ce l’ho nell’altra mano."
+    },
+    {
+      "voice": "Jef Costello",
+      "text": "Je ne la pose pas pour vous. Quand vous avez dit non, j’ai ouvert ma main gauche et le poids a diminué de ce côté-là. De la droite, j’ai soulevé la boîte un peu plus haut pour que vous puissiez encore la prendre. Je m’en suis aperçu parce que j’ai dû la redescendre pour la ramener contre moi."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Cuando dijiste que no, Betty, levanté la vista y me puse de pie. Tenía el cuenco en la mano; lo había sacado de la bolsa sin dejar de mirar la etiqueta. Lo tenía a la altura de tu mano derecha. Voy a bajarlo, pero no quiero volver a guardarlo."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je me suis mise à votre place dans l’embrasure, Betty. J’ai demandé à Catherine de faire le tour. Elle m’a demandé de lui tenir la chaise pour qu’elle se lève. J’ai gardé les deux mains sur mon mètre et je lui ai dit que je viendrais dès qu’elle serait debout."
+    },
+    {
+      "voice": "Betty",
+      "text": "Jef, sul retro dello scontrino scrivo che ti ho visto arrivare, non che ho ricevuto la scatola. Te lo porgo con la destra. Ho ancora la mano calda. Non prenderlo solo perché te lo sto porgendo."
+    },
+    {
+      "voice": "Jef Costello",
+      "text": "Je prends le reçu de la main gauche. En le pliant, je sens l’ongle de mon pouce à travers le papier et je ne sens plus le poids de la boîte dans cette main. Je vais poser la boîte de mon côté. Je ne sais toujours pas à qui elle est. C’est la première fois depuis que je la tiens que j’ai envie de savoir ce qu’il y a dedans."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Pongo el cuenco en el suelo, de mi lado. Ayer quedaba sopa cuando lo guardé. Mi padre me preguntó si había comido yo y le dije que sí. No había comido. Jef, si abres la caja, yo también tengo ganas de mirar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sky from which nothing has ever fallen, and a stone in the act of falling through it. One being, not two. I have arranged for the stone to pass every inhabited planet in this sky before it hits anything. I want to see who moves first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first planet has turned sideways to get a better look at the stone. Everyone on it who was sitting down is now holding the underside of their chair. I thought the first movement would be away from me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The next planet has raised one side of its ocean to catch the stone. From my side it looks like a mouth held open. I don’t know whether it wants the stone or whether it wants me to see it can do that."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The ocean has dropped away. I had already slowed the stone so much that it could have stayed there a thousand years. It is falling again now. I was surprised by how much I wanted to make it easy for them to change their minds."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have changed where the stone will land. It will come down on a planet with no living thing on it, but I will stand at the place where it lands. I want to hear the noise without having to watch anyone decide what to do about it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Betty",
+      "text": "I like that she could use what you left her without having to face your door."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "I’m glad your father didn’t ask you to bring him the soup. He asked you to keep eating it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jef Costello",
+      "text": "I’d have watched your mother’s face while she read. I’d have missed the sauce entirely."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "Catherine offered her a place to sit while you were still waiting for her to see something else."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jef Costello",
+        "lang": "it",
+        "line": "Quando tua madre ha capovolto la scatola per leggere il nome, ho tenuto fermo il coperchio con tutt’e due le mani. Ha letto in silenzio e ha aspettato, pensando che volessi vedere anch’io. Il sugo mi colava già tra le dita. Volevo sapere fin dove sarebbe arrivato.",
+        "translation": "When your mother turned the box upside down to read the name, I held the lid in place with both hands. She read in silence and waited, thinking I wanted to see too. The sauce was already running between my fingers. I wanted to know how far it would go."
+      },
+      {
+        "id": "P2",
+        "voice": "Georges Laurent",
+        "lang": "es",
+        "line": "Mi padre oyó la cuchara desde su cuarto. Le grité que no se levantara, que ya me había acabado la sopa. Me dijo que siguiera haciendo ese ruido. Me senté en el suelo del pasillo y me la acabé.",
+        "translation": "My father heard the spoon from his room. I shouted to him not to get up, that I had already finished the soup. He told me to keep making that noise. I sat down on the hallway floor and finished it."
+      },
+      {
+        "id": "P3",
+        "voice": "Betty",
+        "lang": "it",
+        "line": "Mia figlia consegna i pacchi. Quando un pacco viene rifiutato, mi dice dove l’ha posato per far riposare il braccio, non a chi era destinato. Ieri le ho lasciato una sedia fuori dalla porta. Stamattina l’ho trovata girata verso la strada.",
+        "translation": "My daughter delivers packages. When a package is refused, she tells me where she set it down to rest her arm, not whom it was meant for. Yesterday I left a chair for her outside the door. This morning I found it turned toward the street."
+      },
+      {
+        "id": "P4",
+        "voice": "Hélène",
+        "lang": "es",
+        "line": "Mi hija me sujetó la silla con un pie para que pudiera levantarme. No me levanté enseguida: quería ver si se fijaba en la puerta. Catalina le preguntó si quería sentarse. Mi hija soltó la silla antes de contestar.",
+        "translation": "My daughter held my chair in place with one foot so I could get up. I didn’t get up right away: I wanted to see whether she noticed the door. Catherine asked her whether she wanted to sit down. My daughter let go of the chair before answering."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Betty",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jef Costello",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "it",
+  "line": "Quando tua madre ha capovolto la scatola per leggere il nome, ho tenuto fermo il coperchio con tutt’e due le mani. Ha letto in silenzio e ha aspettato, pensando che volessi vedere anch’io. Il sugo mi colava già tra le dita. Volevo sapere fin dove sarebbe arrivato.",
+  "translation": "When your mother turned the box upside down to read the name, I held the lid in place with both hands. She read in silence and waited, thinking I wanted to see too. The sauce was already running between my fingers. I wanted to know how far it would go."
+}
