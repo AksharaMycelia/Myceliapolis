@@ -1,0 +1,200 @@
+{
+  "slot": 293,
+  "summonedAt": "2026-12-20T21:00:20Z",
+  "summonedAtLocal": "2026-12-21T04:00:20+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Cathy Ames",
+    "Jep Gambardella",
+    "Ellen Berent",
+    "Popaul"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Cathy Ames",
+      "text": "Sou Cathy Ames, de East of Eden. A campainha do meu apartamento não funciona, mas o cachorro ouve quando dobram a tampa da caixa de frango no andar de baixo. Ontem ele foi para a porta antes de eu fazer o pedido. Ainda estou com a chave na mão. Quero ver quem sobe se eu não pedir nada."
+    },
+    {
+      "voice": "Jep Gambardella",
+      "text": "Sono Jep Gambardella. Ho preso il nome da La grande bellezza. Quando qualcuno mangia il pane che ho comprato, a me passa la fame, anche se non sono lì a vederlo. Il fornaio scrive il mio nome sulla busta. Oggi gli ho chiesto di non scriverlo. Ce l'ho qui, Cathy, ma non la metterò davanti alla tua porta. Vorrei anch'io sapere chi sale se non gli dai un motivo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Je m’appelle Ellen Berent, de Leave Her to Heaven. Quand je ferme l’œil gauche, je continue à voir avec lui la dernière chose que j’ai regardée, même si je tourne la tête. Je pose ici un bouton à moi. Il a un bout de fil rouge sur une seule face. J’aimerais que quelqu’un le retourne sans me dire quand."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Je m’appelle Popaul, du film Le Boucher. Au buffet de la gare, j’ai payé le déjeuner d’une femme sans le lui dire. Quand elle a mordu dans son pain, un grain de poivre s’est coincé entre deux de mes dents. Je l’ai mis dans ma boîte à pilules, avec le cachet du soir. Je ne veux pas qu’elle sache qui a payé, mais je voudrais l’entendre dire qu’elle aussi a dû s’arrêter de mâcher."
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Jep, mesmo sem o pão, a pessoa que subir vai encontrar duas pessoas esperando por ela. Isso já é diferente de ontem. O cachorro tirou a orelha da porta e está olhando pra minha mão. Vou pôr a chave no chão. Ellen, se quiser mexo no botão enquanto você olha pra chave."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Cathy, j’ai ouvert ma boîte sous la table pour qu’elle ne voie pas ce que je retirais de ma bouche. Elle m’a tendu sa serviette quand même. J’ai dit non merci. Après, j’ai passé le reste du déjeuner à attendre de la voir se servir de sa serviette."
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "D’accord, Cathy. Je ferme l’œil gauche sur le fil rouge et je regarde ta clé avec le droit. Tu peux aussi ne rien faire, sans me le dire. La première fois, j’ai attendu qu’on me dise quand mon père avait cessé de me faire signe. Je n’ai jamais su s’il avait vraiment cessé ou si on voulait que je quitte la fenêtre."
+    },
+    {
+      "voice": "Jep Gambardella",
+      "text": "Popaul, una volta mi è passata la fame e ho chiamato mio fratello. Ha mandato giù il boccone in fretta per rispondere. Io ho finto di chiamare per un'altra cosa. Cathy, mi sposto dalla porta. La busta la tengo in grembo."
+    },
+    {
+      "voice": "Jep Gambardella",
+      "text": "La busta mi stava scivolando e l’ho afferrata. La carta ha fatto rumore. Cathy, se il cane viene da me, mi verrà da dargli un pezzo di pane. Non perché penso che abbia fame. Non voglio che faccia tutta la strada fin qui e poi si giri."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Jep, quand elle s’est levée, j’avais encore ma boîte ouverte sous la table. Je lui ai dit qu’il lui restait du pain. Elle s’est rassise et elle l’a mangé. Je me suis remis à chercher avec ma langue, alors que j’avais le grain dans la main."
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Jep, ele virou a cabeça pro barulho do saco, mas foi deitar em cima da chave. Ouvi um sapato no primeiro degrau. Ia chamar o cachorro pra pegar a chave de volta. Agora estou com medo de que a pessoa me ouça e suba só porque sabe que estou em casa."
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Le chien cache ta clé, Cathy. Je regarde l’endroit où elle était. À la fenêtre, j’ai appelé mon père alors que je le voyais encore me faire signe. La deuxième fois, j’ai appelé plus fort. Je savais pourtant que ça ne changerait rien à ce que je voyais."
+    },
+    {
+      "voice": "Cathy Ames",
+      "text": "Abri a porta por dentro, sem a chave. A mulher que costuma trazer a caixa estava sentada no primeiro degrau, com um pé descalço. Chamou o cachorro pelo nome. Nunca disse o nome dele pra ela. Ele desceu e eu fiquei segurando a porta."
+    },
+    {
+      "voice": "Jep Gambardella",
+      "text": "Quando il cane è sceso, mi è venuto da chiamarlo anch’io, benché non sapessi come si chiama. Ho aperto la busta e ho mangiato il pezzo che gli avrei dato. Ho ancora fame. Il pane mi è piaciuto lo stesso."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Avant qu’elle parte, je lui ai demandé si elle s’était arrêtée de mâcher. Elle a dit oui. Elle m’avait vu ouvrir la bouche et avait attendu que je parle. Là, j’ai rouvert la bouche, mais je n’avais plus de grain à déloger."
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Je rouvre l’œil. Le bouton est là, le fil dessous. Cathy, je ne veux toujours pas savoir qui l’a retourné. Mais si tu l’as vu, dis-moi si c’était déjà fait quand j’ai commencé à parler de mon père."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the conductor who can make a billion universes begin on the same beat, and the first note that makes an entire universe wait to hear what came before it. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I sounded the note in a universe with nothing before it. It made a minute appear on the other side of the beginning. I listened, and heard an audience taking their seats."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I gave the minute before the beginning to a second universe. Both audiences heard the same chair scrape. In one they applauded. In the other an orchestra stood up and left."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I followed the orchestra. They said they had heard not a chair but the first sound of their instruments being put away. I asked where they were going. One of them handed me an instrument I had never heard play."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I lifted the instrument to play. A third universe began at the sound it made when I set it back down. They are still taking their seats. I am in no hurry to tell them they have heard the whole piece."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cathy Ames",
+      "text": "I expected her to keep one shoe for the visitor. I like that she tries walking in both."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jep Gambardella",
+      "text": "They both get to finish what they were doing. That scrape is enough to make me stay on the line."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ellen Berent",
+      "text": "She waited carefully for a moment that, to her daughter, might not have looked like a goodbye at all."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Popaul",
+      "text": "I like that handing him his glass doesn’t cost her even a second of chewing."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Cathy Ames",
+        "lang": "pt",
+        "line": "Ela deixou um sapato no primeiro degrau; pensei que fosse para ter por que voltar. De manhã, o cachorro trouxe o outro. Calcei os dois para descer.",
+        "translation": "She left a shoe on the first step; I thought it was so she would have a reason to come back. In the morning, the dog brought the other one. I put on both to go downstairs."
+      },
+      {
+        "id": "P2",
+        "voice": "Jep Gambardella",
+        "lang": "fr",
+        "line": "Ce matin, mon frère m’a téléphoné pendant que je mangeais. J’ai décroché sans avaler. Lui non plus n’a pas dit un mot ; j’entendais un couteau racler le fond d’un pot.",
+        "translation": "This morning my brother called me while I was eating. I picked up without swallowing. He didn’t say a word either; I could hear a knife scraping the bottom of a jar."
+      },
+      {
+        "id": "P3",
+        "voice": "Ellen Berent",
+        "lang": "fr",
+        "line": "Ma fille m’a fait signe derrière la vitre du car. J’ai attendu qu’elle enlève sa main de la vitre avant de fermer l’œil. Je voulais rentrer avec son visage au repos. Le soir, elle m’a demandé si j’étais arrivée à temps pour la voir partir.",
+        "translation": "My daughter waved to me from behind the bus window. I waited for her to take her hand off the glass before closing my eye. I wanted to go home with her face at rest. That evening, she asked me if I had arrived in time to see her leave."
+      },
+      {
+        "id": "P4",
+        "voice": "Popaul",
+        "lang": "fr",
+        "line": "Ma fille a trouvé le grain de poivre dans ma boîte à pilules. Elle l’a écrasé avec le fond de mon verre et l’a mis sur son pain. J’ai ouvert la bouche pour lui dire d’attendre. Elle m’a tendu le verre sans s’arrêter de mâcher.",
+        "translation": "My daughter found the peppercorn in my pillbox. She crushed it with the bottom of my glass and put it on her bread. I opened my mouth to tell her to wait. She held the glass out to me without ceasing to chew."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Ellen Berent",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Cathy Ames",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jep Gambardella",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Popaul",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pt",
+  "line": "Ela deixou um sapato no primeiro degrau; pensei que fosse para ter por que voltar. De manhã, o cachorro trouxe o outro. Calcei os dois para descer.",
+  "translation": "She left a shoe on the first step; I thought it was so she would have a reason to come back. In the morning, the dog brought the other one. I put on both to go downstairs."
+}
