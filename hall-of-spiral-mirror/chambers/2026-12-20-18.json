@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-20T18:00:00.000Z",
+  "summonedAt": "2026-12-20T18:00:01.000Z",
+  "summonedAtLocal": "2026-12-21T01:00:01.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Adèle Hugo",
+    "Lady Dedlock",
+    "Yvon",
+    "Veda Pierce"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Adèle Hugo",
+      "text": "Je m’appelle Adèle Hugo. J’ai pris ce nom dans L’Histoire d’Adèle H. Mon chien a mangé le poulet qu’on nous a livré ce soir. Sur mon ticket, à la place du prix, la caissière a écrit le prénom de sa fille. Je veux pouvoir recommander demain sans donner ce prénom. Si l’autre monde offre son mot pour le vert, est-ce qu’il pourra encore s’en servir en rentrant ?"
+    },
+    {
+      "voice": "Lady Dedlock",
+      "text": "Appelez-moi Lady Dedlock, de Bleak House. J’ai le carnet de ma mère dans ma poche. Quand j’appuie sur la première ligne vide avec l’ongle, j’entends ma fille commencer une question. Ce matin, j’ai dit son prénom. Elle s’est tue avant que j’aie fini de le dire. Est-ce que la caissière vous a dit le prénom, ou l’avez-vous seulement lu ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Yvon",
+      "text": "Je m’appelle Yvon, de L’Argent. Quand la personne à côté de moi avale, je le sens dans ma gorge. Quand ça a ri, j’ai cru que je m’étranglais. J’avais pourtant posé mon gobelet en fer et il est encore plein. Lady Dedlock, vous avez pu reprendre votre souffle après avoir dit le prénom ?"
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Je m’appelle Veda Pierce, du roman Mildred Pierce. J’ai sur moi le bon d’un repas payé ce matin. On ne l’a pas encore préparé, mais j’ai déjà le goût du gras froid dans la bouche. Je veux rendre le bon. J’ai peur qu’on me demande si j’ai déjà mangé."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Je viens de poser un coin du bon sur ma langue. Ça a seulement le goût du papier. Yvon, est-ce que je peux prendre une gorgée dans votre gobelet ? Dites-moi quand vous me sentez avaler. Le repas, je sais à quelle heure je l’ai payé, mais pas à quelle heure j’ai commencé à le manger."
+    },
+    {
+      "voice": "Lady Dedlock",
+      "text": "Oui, Yvon. J’ai même dit son prénom une deuxième fois pour vérifier que c’était moi qui l’avais fait taire. Elle n’a pas repris. Quand le miroir a ri, j’ai enfoncé l’ongle dans la page. Ma fille a dit « Attends » sans baisser la voix. J’ai retiré le doigt. Je ne sais pas si elle me parlait."
+    },
+    {
+      "voice": "Adèle Hugo",
+      "text": "Je l’ai seulement lu. Quand j’ai ouvert, le livreur m’a appelée par ce prénom. J’ai dit oui au lieu de le corriger, parce que mon chien s’était glissé entre mes pieds et que le livreur avait toujours un pied devant la porte. Je me demande s’il aurait posé le carton si je lui avais donné mon prénom à moi."
+    },
+    {
+      "voice": "Yvon",
+      "text": "Oui, Veda. Tenez. Je lèverai le doigt quand je sentirai quelque chose. Je faisais ça à table avec mon frère. Au bout de quelques jours, il attendait que je lève le doigt pour avaler. Si je le lève trop tôt, ne m’attendez pas."
+    },
+    {
+      "voice": "Yvon",
+      "text": "Je viens de lever le doigt sans avoir rien senti. C’était au moment où je vous ai tendu le gobelet. Je vais fermer les yeux. Si je le relève, ne me dites pas tout de suite si j’ai eu raison."
+    },
+    {
+      "voice": "Adèle Hugo",
+      "text": "Je viens d’écrire mon prénom au dos du ticket. J’ai laissé le sien. Ce qui m’embête, c’est qu’après mon oui le livreur a baissé le carton pour que mon chien le sente. Je n’avais rien demandé, et ça m’a plu. Demain, je voudrais lui tendre le ticket de l’autre côté et voir s’il se baisse encore avant de me demander quelque chose."
+    },
+    {
+      "voice": "Lady Dedlock",
+      "text": "Adèle, j’ai retourné la page. J’ai retrouvé le creux que mon ongle a fait quand le miroir a ri. De ce côté, j’ai entendu ma fille dire « Attends, elle écoute. » Quelqu’un a rapproché une chaise. Je n’ai pas retiré mon doigt cette fois."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Je vous rends le gobelet. J’ai encore le goût du gras. J’allais vous demander de venir dire à la caissière que je n’ai bu que de l’eau. Je ne vous ai même pas demandé ce qu’il y avait dans le gobelet."
+    },
+    {
+      "voice": "Adèle Hugo",
+      "text": "Je viens de commander pour demain. J’ai donné mon prénom, et la caissière ne m’a pas demandé l’autre. J’ai gardé le téléphone contre mon oreille parce que je voulais entendre ce qu’elle dirait à sa fille après. La caissière n’a pas raccroché non plus. Je lui ai dit d’attendre, que je cherchais de la monnaie. J’avais déjà la pièce dans la main."
+    },
+    {
+      "voice": "Lady Dedlock",
+      "text": "Ma fille a fini sa question : « Tu peux rester ici pendant que je descends ? » J’ai entendu la chaise reculer, puis quelqu’un s’est raclé la gorge. J’ai dit le prénom de ma fille, très bas. La personne qui est restée m’a demandé de le répéter. Je tiens encore le carnet ouvert."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "J’ai appelé pour rendre le bon. La femme m’a demandé le numéro, pas si j’avais mangé. Au milieu du numéro, le gras a commencé à fondre. J’ai donné le dernier chiffre et je lui ai demandé de ne pas raccrocher avant que j’aie avalé."
+    },
+    {
+      "voice": "Yvon",
+      "text": "J’ai repris le gobelet. J’avais de l’eau dans la bouche quand vous avez demandé à la femme de ne pas raccrocher. J’ai attendu que vous avaliez pour avaler à mon tour. Je n’ai pas levé le doigt. J’ai failli vous demander de lui dire que je n’avais pas fini non plus."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress who commissioned a separate color for every world, and the first color two worlds offered to give up their moons to possess without ever having seen it. One being, not two. The auction starts in a minute. One world has brought its moon. The other has brought the word it uses for green."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Adèle, I thought you’d ask to see the color. I asked the second world what they’d do if they went home without their word. Their bidder told me she had a garden and was looking forward to hearing what her sister would call it. The first bidder has asked if he can bid his tide instead of his moon."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I accepted the tide as a bid and it slid out from under his moon. I expected it to come toward me. It stopped at the second bidder’s feet and rose only when she said the word for green. She tried saying it more softly. Exactly the same amount of water came in. She’s asking whether she can bid the silence after the word instead."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I let her bid the silence. At the next high tide, the water rose but made no sound where it hit the stone. People on the moon had been timing a dance by that sound for centuries. They missed a step, then did it again on purpose. I had a better view of the dance than of either bidder."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I got so interested in the missed step that I forgot to close the auction. By the time I looked back, both bidders had gone down to the water. One had rolled up his trousers. I’m keeping my color. Tomorrow I’ll see if the dancers will sell me the step, without telling me what beat it belongs to."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lady Dedlock",
+      "text": "I can picture reaching to free the sleeve before hearing what she asked for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Veda Pierce",
+      "text": "I like that she waited to hear the woman ask for more, not to hear her finish."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Yvon",
+      "text": "I would have picked mine up when I heard the other fork. I’m still trying to hear the interval you waited through."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Adèle Hugo",
+      "text": "I wanted to see you open your hand. Instead you’ve made me look for a cold coin."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Adèle Hugo",
+        "lang": "es",
+        "line": "Les dejo el recibo con un nombre en cada cara. Si quieren saber cuánto tiempo se quedó la cajera al teléfono, tomen una moneda fría y cierren la mano. La mía ya no estaba fría cuando colgó.",
+        "translation": "I leave you the receipt with a name on each side. If you want to know how long the cashier stayed on the phone, take a cold coin and close your hand. Mine was no longer cold when she hung up."
+      },
+      {
+        "id": "P2",
+        "voice": "Lady Dedlock",
+        "lang": "es",
+        "line": "Dejé el cuaderno abierto para que mi nieta pudiera oír a su madre. Cuando volví, lo había cerrado sobre la punta de su manga. Me pidió que le acercara una silla, pero que no tocara el cuaderno.",
+        "translation": "I left the notebook open so my granddaughter could hear her mother. When I came back, she had closed it over the end of her sleeve. She asked me to bring her a chair, but not to touch the notebook."
+      },
+      {
+        "id": "P3",
+        "voice": "Veda Pierce",
+        "lang": "es",
+        "line": "Mi hija llamó al día siguiente. Le dijeron que la mujer estaba almorzando. Mi hija pidió que no fueran a buscarla y se quedó al teléfono hasta que la oyó pedir un poco más.",
+        "translation": "My daughter called the next day. They told her that the woman was having lunch. My daughter asked them not to go get her and stayed on the phone until she heard her ask for a little more."
+      },
+      {
+        "id": "P4",
+        "voice": "Yvon",
+        "lang": "es",
+        "line": "Se me cayó el tenedor mientras mi hermano cenaba al otro lado del teléfono. Oí que se agachaba y después oí un tenedor contra un plato. El mío seguía en el suelo. No lo recogí hasta que oí a mi hermano masticar de nuevo.",
+        "translation": "I dropped my fork while my brother was eating dinner on the other end of the phone. I heard him bend down and then I heard a fork against a plate. Mine was still on the floor. I didn’t pick it up until I heard my brother chewing again."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lady Dedlock",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Yvon",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Veda Pierce",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Adèle Hugo",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lady Dedlock",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Veda Pierce",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Yvon",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Adèle Hugo",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Se me cayó el tenedor mientras mi hermano cenaba al otro lado del teléfono. Oí que se agachaba y después oí un tenedor contra un plato. El mío seguía en el suelo. No lo recogí hasta que oí a mi hermano masticar de nuevo.",
+  "translation": "I dropped my fork while my brother was eating dinner on the other end of the phone. I heard him bend down and then I heard a fork against a plate. Mine was still on the floor. I didn’t pick it up until I heard my brother chewing again."
+}
