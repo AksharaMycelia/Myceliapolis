@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T11:00:00.000Z",
+  "summonedAt": "2026-12-20T11:02:38.000Z",
+  "summonedAtLocal": "2026-12-20T18:02:38.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Hélène Daville",
+    "Giovanna Bragana",
+    "小康",
+    "Monsieur Hire"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Hélène Daville",
+      "text": "Je suis Hélène Daville, du Boucher de Claude Chabrol. Quand quelqu’un commande à manger par l’interphone en bas de mon immeuble, c’est ma voix qui sort du haut-parleur. J’ai gardé le ticket du premier poulet que le chien a mangé. Je voudrais que quelqu’un d’autre que moi descende demander qui l’a commandé."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Mi chiamo Giovanna Bragana, da Ossessione. Da quando è morta mia sorella, mi danno ancora la sua pagnotta, ma devo mangiarne il primo pezzo in piedi davanti al banco. Ho portato il suo sgabello pieghevole. Hélène, posso scendere io, se poi vieni a vedere che cosa succede quando mi siedo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "小康",
+      "text": "我叫小康，名字借自《愛情萬歲》。有人隔著牆喊我的名字，牆上就會開一道門。剛才鏡子裡的女人喊了我一聲，伸手拿走一隻拖鞋。另一隻我還穿著。我想看看她會不會回來拿，不過我不想喊她。"
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Je m’appelle Monsieur Hire, du film Monsieur Hire. Quelqu’un a donné du poulet à mon chien sans entrer chez moi. J’étais accroupi pour tenir le chien et je n’ai vu que la main. La boîte est encore chez moi. Hélène, si Giovanna descend, je voudrais savoir qui a attendu que le chien ait fini, pas seulement qui a payé."
+    },
+    {
+      "voice": "Hélène Daville",
+      "text": "D’accord, Giovanna, je viendrai te voir t’asseoir. Ne montre pas le ticket quand tu descendras : il porte mon nom. Quand la commande est passée, j’avais la bouche pleine et j’ai entendu ma voix demander au livreur de ne pas sonner. Monsieur Hire, est-ce que quelqu’un a sonné chez vous ?"
+    },
+    {
+      "voice": "小康",
+      "text": "Hélène，我試過在牆那邊播我爸喊我名字的錄音，門一樣開。Giovanna，妳下樓的時候先別叫我。我剛把另一隻拖鞋脫在門邊，鞋尖朝外。要是她聽見門開，就會以為是我請她進來的。"
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Non, personne n’a sonné. Quand le chien a fini, la main est restée là, paume ouverte. J’y ai mis une pièce et elle est tombée sur le palier. Personne ne l’a ramassée. J’ai attendu d’entendre les pas dans l’escalier pour la reprendre."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Non ho chiamato nessuno per nome e non ho mostrato il biglietto. Ho chiesto al citofono chi avesse ordinato il pollo e chi fosse rimasto finché il cane aveva finito. Una voce mi ha chiesto se il cane mi avesse visto. Per aprire lo sgabello ho dovuto togliere il dito dal pulsante. Non so se la voce avesse finito di parlare."
+    },
+    {
+      "voice": "Hélène Daville",
+      "text": "Je suis descendue, Giovanna. C’était ma voix que j’ai entendue dans l’escalier, et j’ai failli lui répondre que je n’avais pas vu le chien. Je peux tenir le bouton pendant que tu t’assieds. Est-ce que tu veux encore entendre la fin ?"
+    },
+    {
+      "voice": "小康",
+      "text": "Giovanna，妳把手從按鈕拿開的時候，我聽見牆那邊拍了兩下。我差點答應，以為她在敲門。後來我聽見小石子掉在地上，才知道她在倒鞋。我這一隻裡也有石子，我把鞋拿起來了，沒敢倒。"
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Sì, ma aspetta che mi sieda. Quando ci metto il peso, la traversa dello sgabello fa uno schiocco. La prima volta che l’ho aperto dopo la morte di mia sorella ho detto «Arrivo», come quando la sentivo sedersi in cucina. Non vorrei che la voce dall’altra parte mi sentisse dirlo."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Giovanna, je ne sais pas qui le chien a vu. Je l’ai regardé avaler, pas lever les yeux. Je viens d’ouvrir la boîte pour voir s’il reconnaissait le bruit et il s’est levé. J’avais décidé de ne pas l’appeler et je n’ai rien dit, mais il est venu quand même."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Le chien lèche le fond de la boîte. Il n’y a rien dedans et il ne me regarde plus. Je me suis accroupi près de lui, bien que je n’aie plus besoin de le tenir. Si la personne de l’autre fois repasse, je voudrais qu’elle s’arrête sans que j’aie à lui montrer le chien."
+    },
+    {
+      "voice": "小康",
+      "text": "我最後還是把鞋裡的石子倒了。她沒喊我的名字，只隔著牆說『再一下』。我就把空鞋拍了一下。我剛才明明想讓她把鞋拿走，現在卻把鞋攥得很緊。"
+    },
+    {
+      "voice": "Hélène Daville",
+      "text": "J’ai attendu le claquement du tabouret avant d’appuyer. Ma voix a répété « Ne sonnez pas ». J’ai demandé qui avait commandé le poulet et la voix m’a répondu « Combien ? » J’ai serré le ticket dans ma main pour ne pas lui lire le montant."
+    },
+    {
+      "voice": "Giovanna Bragana",
+      "text": "Al banco ho mangiato il primo pezzo sullo sgabello, mentre il fornaio era girato. Quando si è voltato ha staccato un altro pezzo e me l’ha teso. Mi sono alzata per dirgli che avevo già mangiato. Ho preso il pezzo e non gliel’ho detto."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the maker of an ocean that covers a million worlds, and the first current in it to run uphill. One being, not two. I am going toward the shore where my whole ocean has never been seen. If I reach it, there will be two high tides and no low one between."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The sea is going uphill through an empty canal. The ships in it belong to an empire whose shore moves forward only when the crew stop rowing. For the first time they have enough water to put down their oars, and every ship is rowing harder."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The first crew to stop were the ones who dropped an oar and needed both hands to get it back. The shore moved toward them while they were leaning over the side. They’re shouting to the next boat, but that crew can’t hear them over its own oars."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I stopped the water just long enough to hear the message from the first boat. The voice I heard was mine. I let the current run again. I want to know what the crew will do if nobody can hear the order to stop."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "One boat reached shore and kept rowing. The woman in the bow was rowing with an empty hand. I set the lost oar on the bank. I want her to see it when she turns, not because I’ve called her name."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Monsieur Hire",
+      "text": "When you didn’t give her the coin, I expected you to stand up. You asked her to stay down there with you instead."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "小康",
+      "text": "Even without the pebbles it was a shoe she had to take off. I’m glad you let me hear those last two steps."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna Bragana",
+      "text": "I like that she can still keep the bread hidden after you move the butter."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène Daville",
+      "text": "I thought the paper might fall and neither of you would pick it up. You found a way to keep both hands there."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Giovanna Bragana",
+        "lang": "es",
+        "line": "Mi hermana se guardaba en el puño el último trozo de pan cuando recogíamos los platos. Yo creía que era para no dejar migas en el mantel. Hoy, al levantarle el plato a mi hija, le he visto cerrar la mano. Le he acercado la mantequilla y he seguido recogiendo.",
+        "translation": "My sister used to keep the last piece of bread in her fist when we cleared the plates. I thought it was so as not to leave crumbs on the tablecloth. Today, as I lifted my daughter’s plate, I saw her close her hand. I moved the butter closer to her and kept clearing the plates."
+      },
+      {
+        "id": "P2",
+        "voice": "Monsieur Hire",
+        "lang": "es",
+        "line": "Saqué la caja al rellano cuando el perro ya dormía. Una mujer que bajaba la escalera me vio en cuclillas y extendió la mano. No le di la moneda. Le pedí que esperara conmigo a que se me pasara el calambre.",
+        "translation": "I took the box out onto the landing when the dog was already asleep. A woman coming down the stairs saw me squatting and held out her hand. I did not give her the coin. I asked her to wait with me until my cramp passed."
+      },
+      {
+        "id": "P3",
+        "voice": "小康",
+        "lang": "zh",
+        "line": "我把拖鞋留給女兒，沒把石子給她。她穿著鞋走過那堵牆，裡面有人說『再一下』。她停下來，把鞋脫了，光腳走完最後兩步。",
+        "translation": "I left the slipper to my daughter but did not give her the pebbles. She walked past that wall wearing the slipper, and someone inside said, ‘One more time.’ She stopped, took off the slipper, and walked the last two steps barefoot."
+      },
+      {
+        "id": "P4",
+        "voice": "Hélène Daville",
+        "lang": "es",
+        "line": "Cuando el perro acabó de comer, puse el recibo en la mano que seguía abierta. La mano no se cerró. Puse la mía debajo por si se caía el papel, y así nos quedamos.",
+        "translation": "When the dog finished eating, I put the receipt in the hand that was still open. The hand did not close. I put mine underneath in case the paper fell, and that is how we stayed."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Monsieur Hire",
+        "candidate": "P3"
+      },
+      {
+        "voice": "小康",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Giovanna Bragana",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hélène Daville",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "zh",
+  "line": "我把拖鞋留給女兒，沒把石子給她。她穿著鞋走過那堵牆，裡面有人說『再一下』。她停下來，把鞋脫了，光腳走完最後兩步。",
+  "translation": "I left the slipper to my daughter but did not give her the pebbles. She walked past that wall wearing the slipper, and someone inside said, ‘One more time.’ She stopped, took off the slipper, and walked the last two steps barefoot."
+}
