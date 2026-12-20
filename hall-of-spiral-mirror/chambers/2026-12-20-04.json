@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-20T04:00:00.000Z",
+  "summonedAt": "2026-12-20T04:02:42.000Z",
+  "summonedAtLocal": "2026-12-20T11:02:42.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lucia Harper",
+    "Sandro",
+    "Emma Bovary",
+    "Harry Lime"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lucia Harper",
+      "text": "Me llamo Lucia Harper, de The Reckless Moment. Cuando mi perro come se me quita el hambre a mí. Lo enterré el martes. El jueves oí que masticaba al otro lado de la ventana y ya no pude acabar mi cena. Hoy he puesto su plato junto a la ventana. Esta vez quiero ver que falta comida."
+    },
+    {
+      "voice": "Sandro",
+      "text": "Je m’appelle Sandro, d’après le film L’Avventura. Mon thermomètre de cuisine indique la température de la main de ma sœur quand elle tient la poignée de sa fenêtre. Chez moi, sa fenêtre a été murée. Hier soir, j’ai ouvert la mienne et je l’ai vue tenir sa poignée avec un torchon. Je veux savoir si elle essaie de fermer sa fenêtre ou si elle attend que je ferme la mienne."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Soy Emma Bovary, de Madame Bovary. Mi perro acaba de comer. La repartidora del otro lado de la ventana tiene la caja todavía cerrada y me pide que le enseñe el recibo. Lo tengo aquí, debajo de la taza. Quiero saber si al enseñárselo le van a pagar o si van a dar por hecha su entrega."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Je m’appelle Harry Lime, d’après Le Troisième Homme. J’ai une cloque au pouce depuis que j’ai fermé ma fenêtre. La poignée était froide et je portais ce gant. Sandro, si tu revois ta sœur, demande-lui ce qu’elle a senti dans sa main sans lui dire d’abord ce que j’ai senti dans la mienne."
+    },
+    {
+      "voice": "Lucia Harper",
+      "text": "He marcado con lápiz el sitio del plato. Acabo de oír que lo arrastraban, pero el borde sigue en la marca. Emma, ¿tu perro empuja el plato con el hocico? El mío lo hacía cuando quedaba un trozo que no conseguía coger."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Sí, Lucia. A veces lo empuja cuando ya no queda nada. Antes de retirarlo le paso un dedo por el borde, porque él sigue buscando aunque yo le diga que se acabó. La repartidora también ha oído el raspón. Ha bajado la caja a la altura del suelo y la sostiene ahí, todavía cerrada. No le he dicho que mi perro ya comió."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Je sens le poulet. J’ai posé mon gant sur le rebord et le pouce est déjà gris du côté qui dépasse. J’ai poussé le battant du plat de la main. Je n’ai pas osé le fermer tout à fait : je ne sais toujours pas si la sœur de Sandro essaie de retenir le sien."
+    },
+    {
+      "voice": "Sandro",
+      "text": "Harry, je lui ai demandé ce qu’elle sentait. Elle m’a dit que le torchon était mouillé. Quand j’ai commencé à tirer mon battant, elle a coincé le torchon dans le sien pour qu’il reste ouvert. Elle a lâché la poignée et le thermomètre est remonté. Pendant une seconde, j’ai cru que c’était sa main qui se réchauffait."
+    },
+    {
+      "voice": "Sandro",
+      "text": "Elle s’est essuyé les doigts sur sa jupe et a tiré une chaise jusqu’à la fenêtre. Puis elle m’a dit : « Pousse-toi, je ne vois pas ce que j’ai dans mon assiette. » Ma sœur d’ici mangeait derrière moi. C’est elle qui avait fait chauffer le poulet. Elle n’a pas levé la tête."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "J’ai repris mon gant. Je l’ai mis sans passer le pouce pour montrer ma cloque à celle qui a tiré la chaise. Ça ne m’était pas venu à l’idée de la montrer à celle qui mangeait. C’est pourtant son poulet que j’ai senti chez moi."
+    },
+    {
+      "voice": "Lucia Harper",
+      "text": "Harry, no puede ser mi pollo el que has olido. Yo no lo he cocinado. He sacado el trozo que se había quedado pegado al borde y lo he dejado en el suelo, de este lado. Al oír otro raspón he estado a punto de empujar yo el plato para que se moviera a la vez."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Lucia, saqué el recibo, pero antes de enseñárselo le pregunté qué pasaba si leía el número. Dice que le pagan y le mandan la siguiente dirección. Me pidió que esperara un momento. Se sentó con la caja en las rodillas y se quitó un zapato. Yo había pensado que el recibo le permitiría irse."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "J’ai tapé mon gant contre le rebord. Celle qui mangeait a levé la tête. J’ai montré mon pouce et j’ai attendu qu’elle me demande si ça me faisait mal. J’aurais préféré qu’elle regarde sans que je fasse de bruit, mais je n’allais pas attendre une minute de plus."
+    },
+    {
+      "voice": "Sandro",
+      "text": "Celle qui mangeait a posé sa fourchette pour regarder ton pouce, Harry. De l’autre côté, ma sœur a retiré le torchon et m’a demandé le thermomètre. Je le lui ai tendu et elle a fermé sa fenêtre. Je ne lui ai pas dit que je le lui prêtais, mais je suis resté à la fenêtre pour qu’elle me le rende."
+    },
+    {
+      "voice": "Lucia Harper",
+      "text": "Sí. Y cuando me contaras lo que hiciste, te preguntaría si puedes hacerlo mañana a la misma hora. No lo muevas. Voy a cenar lejos de la ventana. El trozo se queda donde está."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "La repartidora me pidió que le sostuviera la caja mientras se calzaba. Le dije por fin que mi perro ya había comido. «No se la estoy entregando», me dijo. Mi perro se sentó a mis pies y le dije que esperara. La que levantó la cabeza fue ella."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect who can give every possible history a planet of its own, and the first pair of planets that choose to share one atmosphere. One being, not two. A person can open a window on a history that never happened and change the weather in the one that did."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The two planets are now exchanging air fast enough to pull clouds sideways at noon. On one, the sky is full of dust from cities that never burned on the other. I am going to leave both windows open until I know whether anybody on either side can smell dinner."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Sandro, I would have believed the thermometer too. I designed both planets to cool at the same rate, and now an ocean on one is warming while the ocean on the other stays cold. I want to know what your sister did next, after she no longer needed her hand to keep the window open."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Lucia, I am tempted to move an entire planet a little closer so the next scrape really does come from your plate. Would you still want to hear it if I told you afterward that I had done that?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I won’t move the planet. Its astronomers have heard the other world through their instruments and are preparing to listen again tomorrow at the same hour. I am tempted to tell them not to. I think I would go there and listen too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucia Harper",
+      "text": "I like that she cuts the piece for herself. I’m not sure which of you gets to hear the next scrape without stopping."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Lime",
+      "text": "You went on tapping after your thumb got better. That makes her answer harder to see than your wound ever was."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sandro",
+      "text": "I like that you had already taken your eyes off your daughter and were ready to thank the gap."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Emma Bovary",
+      "text": "Your daughter saw the hand change. She didn’t need to see the number."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lucia Harper",
+        "lang": "pt",
+        "line": "Jantei na cozinha da minha filha. Quando ouvi raspar um prato, parei de mastigar. Ela estava a cortar um pedaço de frango para si. Esperei que o engolisse para ver se eu ainda tinha fome.",
+        "translation": "I had dinner in my daughter's kitchen. When I heard a plate being scraped, I stopped chewing. She was cutting a piece of chicken for herself. I waited for her to swallow it to see if I was still hungry."
+      },
+      {
+        "id": "P2",
+        "voice": "Emma Bovary",
+        "lang": "pt",
+        "line": "A entregadora copiou o número na palma da mão e deixou o recibo debaixo da xícara. Minha filha acenou para ela da janela. A entregadora começou a erguer a mão, olhou para o número e acenou com a outra. Minha filha trocou de mão também.",
+        "translation": "The delivery woman copied the number onto the palm of her hand and left the receipt under the cup. My daughter waved to her from the window. The delivery woman began to raise her hand, looked at the number, and waved with the other one. My daughter switched hands too."
+      },
+      {
+        "id": "P3",
+        "voice": "Harry Lime",
+        "lang": "pt",
+        "line": "Continuei a bater com a luva no parapeito à hora do jantar, mesmo depois de a bolha secar. Ontem ela levantou o polegar sem largar o garfo. Não consegui ver se ela tinha uma bolha.",
+        "translation": "I kept tapping the glove against the windowsill at dinnertime, even after the blister dried up. Yesterday she raised her thumb without letting go of her fork. I couldn’t see whether she had a blister."
+      },
+      {
+        "id": "P4",
+        "voice": "Sandro",
+        "lang": "pt",
+        "line": "Minha filha me pediu que saísse da frente da janela. Afastei a cadeira para ela poder ver. Ela puxou a cortina, mas deixou uma fresta. Eu ia agradecer quando vi que a cortina tinha ficado presa no encosto da minha cadeira.",
+        "translation": "My daughter asked me to move away from in front of the window. I moved the chair aside so she could see. She drew the curtain but left a gap. I was about to thank her when I saw that the curtain had caught on the back of my chair."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Emma Bovary",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lucia Harper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Harry Lime",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sandro",
+        "candidate": "P1"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Emma Bovary",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lucia Harper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Harry Lime",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sandro",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pt",
+  "line": "Minha filha me pediu que saísse da frente da janela. Afastei a cadeira para ela poder ver. Ela puxou a cortina, mas deixou uma fresta. Eu ia agradecer quando vi que a cortina tinha ficado presa no encosto da minha cadeira.",
+  "translation": "My daughter asked me to move away from in front of the window. I moved the chair aside so she could see. She drew the curtain but left a gap. I was about to thank her when I saw that the curtain had caught on the back of my chair."
+}
