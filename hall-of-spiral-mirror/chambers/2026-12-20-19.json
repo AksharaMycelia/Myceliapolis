@@ -1,0 +1,200 @@
+{
+  "slot": 291,
+  "summonedAt": "2026-12-20T19:04:50Z",
+  "summonedAtLocal": "2026-12-21T02:04:50+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Adua",
+    "Diane Selwyn",
+    "Jeanne",
+    "Lulu"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Adua",
+      "text": "Mi chiamo Adua. Ho preso il nome da Adua e le compagne. Ieri ho portato a casa del pollo per il cane. Sul mio scontrino c'è scritto che l'ho ritirato alle sette e dodici; a quell'ora gli stavo già togliendo dalla bocca un pezzo di cartone. Ho chiesto al ragazzo al banco di lasciarmi vedere la sua copia. Ha detto che poteva farmene una nuova."
+    },
+    {
+      "voice": "Diane Selwyn",
+      "text": "Soy Diane Selwyn. Tomé el nombre de Mulholland Drive. El martes cambié una ficha de la panadería por un bollo y se lo di a un hombre en el autobús. Cuando lo mordió me supo a mantequilla; yo no había abierto la boca. Hoy llevo otra ficha. Al hombre no le dije nada, pero desde el martes me da miedo volver a subir a ese autobús."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je m’appelle Jeanne. J’ai pris ce nom dans La Cérémonie. Quand le miroir a ri, j’ai mis la main dans ma poche pour arrêter mon magnétophone. Il est éteint depuis mardi. Sur ma cassette, on m’entend rire à un moment où je me souviens d’avoir retenu mon souffle pour entendre ce que disait ma sœur. Je voudrais faire écouter la cassette à quelqu’un sans lui dire à quel moment prêter attention."
+    },
+    {
+      "voice": "Lulu",
+      "text": "Ich heiße Lulu. Den Namen habe ich aus Die Büchse der Pandora. Seit Dienstag wird mein Finger dick, wenn ich meinen Ring abziehen will. Meine Tochter hat ihn gestern ganz leicht abgezogen, aber als sie damit zur Tür ging, habe ich ihr gesagt, sie soll ihn mir wieder anstecken. Ich hatte sie doch gerade gebeten, ihn mitzunehmen."
+    },
+    {
+      "voice": "Diane Selwyn",
+      "text": "Puedo escucharla, Jeanne. No me digas dónde tengo que parar. En el autobús, el hombre envolvió lo que le quedaba del bollo. Casi le pedí que siguiera comiendo. Hasta que lo envolvió yo estaba segura de que se lo había regalado."
+    },
+    {
+      "voice": "Lulu",
+      "text": "Diane, auf dem Weg zur Tür hat sich meine Tochter den Ring selbst angesteckt. Da habe ich noch nichts gesagt. Erst als sie in ihrer Manteltasche nach dem Schlüssel suchte, habe ich sie zurückgerufen. An ihrem Finger saß er so gut, dass sie ihn dabei nicht mit der anderen Hand festhalten musste. Ich muss das immer tun."
+    },
+    {
+      "voice": "Adua",
+      "text": "Diane, il ragazzo al banco mi ha chiesto se il pollo era buono. Gli ho detto di sì. Non l'avevo assaggiato. A quel punto ha preso uno scontrino da sotto la cassa, ma quando ho allungato la mano ci ha scritto sopra ‘tutto bene’. Gli avevo chiesto di farmelo vedere com'era."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Diane, je pose le magnétophone entre nous. Le bouton d’arrêt accroche un peu. Ma sœur m’avait demandé d’appuyer dessus avant de poursuivre, et je me souviens de l’avoir fait. Je ne lui ai pas dit qu’on entendait la suite."
+    },
+    {
+      "voice": "Lulu",
+      "text": "Adua, ich lege meine Hand neben das Gerät. Du kannst den Ring abziehen und mitnehmen, wenn du willst. Ich hatte vor, wegzusehen. Jetzt merke ich, dass ich meine Hand gerade so hingelegt habe, dass ich deine sehen kann, falls du ihn anprobierst."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Lulu, quand tu as posé ta main, j’ai vu que j’avais encore le pouce juste au-dessus du bouton de retour. J’avais calé la bande après le moment où ma sœur me demande d’arrêter. J’enlève mon pouce, mais je ne rembobine pas."
+    },
+    {
+      "voice": "Diane Selwyn",
+      "text": "Tengo la ficha apretada en el puño. No voy a darle al botón de marcha, Jeanne. Pero me acabo de dar cuenta de que estoy esperando a que le des tú. Si lo haces, voy a escuchar lo que dijo tu hermana."
+    },
+    {
+      "voice": "Adua",
+      "text": "Lulu, ti sfilo l'anello. Non me lo provo. Lo poso sul mio scontrino per tenerlo aperto, ma mi accorgo che l'ho messo proprio sopra l'ora. Quando il ragazzo mi ha fatto vedere la sua copia, aveva il pollice nello stesso punto. Non gli ho chiesto di spostarlo; avevo paura che me la lasciasse leggere e che fosse la stessa ora."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Diane, j’appuie sur marche. On entend la chaise de ma sœur racler le sol, puis elle dit mon prénom. Je réponds « oui » tout haut et j’arrête la bande avant le rire. Mardi, je me souviens de n’avoir pas répondu."
+    },
+    {
+      "voice": "Adua",
+      "text": "Jeanne, quando hai detto sì, stavo per chiederti di leggermi l'ora, anche se la so. Spingo l'anello verso Lulu e ripiego lo scontrino. Domani chiederò al ragazzo se si ricorda di avermi vista al banco. Fino adesso gli ho sempre mostrato il foglio prima di fargli la domanda."
+    },
+    {
+      "voice": "Lulu",
+      "text": "Ich stecke den Ring in die Manteltasche, nicht an den Finger. Jetzt komme ich mit einer Hand an den Schlüssel. Ich habe ihn schon zwischen zwei Fingern, aber ich ziehe ihn nicht heraus. Mit den anderen Fingern halte ich den Ring fest."
+    },
+    {
+      "voice": "Diane Selwyn",
+      "text": "Jeanne, al oírte decir que sí he abierto el puño. Si hubieras alargado la mano, te habría dado la ficha. La dejo al lado de la grabadora. Tengo ganas de que compres otra cosa, no un bollo, y de que vengas aquí a comértela."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sea in which every possible sky has a reflection, and the first sky to see something looking up at it from beneath the water. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "At the first low tide, I saw entire skies attached to the underside of mine. I pulled on the one I thought was empty. A star went out in a sky I had not touched."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I could put the star back. Instead I went to the dark sky to see what came out while it was gone. A constellation that could only walk in darkness was already halfway across."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I carried the extinguished star behind the constellation so I could see the country it had crossed. I forgot that from there I was the dawn. They started running."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I let the dawn happen behind them. One stopped running and turned to watch it. I wanted the others to turn too. They drew a new constellation without the one who stopped."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I like that your daughter leaves the tape running when the living voice gives her somewhere to go."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lulu",
+      "text": "I like that her hand is already out of the sleeve far enough for the answer to make a difference."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Adua",
+      "text": "The exact angle of the foot convinces me that he remembers her, even if neither of them ever settles the time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Diane Selwyn",
+      "text": "I expected the token to change hands. The battery is a much stranger thing to be asked to keep."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jeanne",
+        "lang": "ca",
+        "line": "A la cinta, la meva germana diu el meu nom. Quan la meva filla ho va sentir, va dir que sí en veu alta. Des de la cuina, la meva germana li va preguntar què volia. La meva filla es va alçar i va anar a la cuina sense aturar la cinta.",
+        "translation": "On the tape, my sister says my name. When my daughter heard it, she said yes out loud. From the kitchen, my sister asked her what she wanted. My daughter got up and went to the kitchen without stopping the tape."
+      },
+      {
+        "id": "P2",
+        "voice": "Lulu",
+        "lang": "de",
+        "line": "Meine Tochter kam in meinem Mantel zurück. In der Tasche schlug der Schlüssel an den Ring. Sie fragte, ob ich den Mantel noch brauche, und ich sagte ja. Da steckte sie den Arm wieder in den Ärmel.",
+        "translation": "My daughter came back in my coat. In the pocket the key struck the ring. She asked whether I still needed the coat, and I said yes. Then she put her arm back into the sleeve."
+      },
+      {
+        "id": "P3",
+        "voice": "Adua",
+        "lang": "de",
+        "line": "Am nächsten Tag fragte ich den Jungen, ob er sich an mich erinnerte. Er sagte, ich hätte ihm die Tür aufgehalten, und zeigte mir, wie ich dabei den Fuß gedreht hatte. Dabei stellte er seinen eigenen Fuß so hin, dass ich hätte hinausgehen können. Ich blieb stehen und wartete darauf, dass er sich wieder bewegte.",
+        "translation": "The next day I asked the young man whether he remembered me. He said I had held the door open for him, and showed me how I had turned my foot while doing it. As he did so, he placed his own foot in such a way that I could have gone out. I stayed where I was and waited for him to move again."
+      },
+      {
+        "id": "P4",
+        "voice": "Diane Selwyn",
+        "lang": "ca",
+        "line": "Va fer servir la fitxa per obrir el compartiment de les piles. En va treure una i em va demanar que la guardés. Després es va endur la gravadora. No em va dir quan vindria a buscar la pila.",
+        "translation": "She used the token to open the battery compartment. She took one battery out and asked me to keep it. Then she took the recorder with her. She didn’t tell me when she would come for the battery."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Jeanne",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lulu",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Adua",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Diane Selwyn",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "ca",
+  "line": "Va fer servir la fitxa per obrir el compartiment de les piles. En va treure una i em va demanar que la guardés. Després es va endur la gravadora. No em va dir quan vindria a buscar la pila.",
+  "translation": "She used the token to open the battery compartment. She took one battery out and asked me to keep it. Then she took the recorder with her. She didn’t tell me when she would come for the battery."
+}
