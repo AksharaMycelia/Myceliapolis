@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T06:00:00.000Z",
+  "summonedAt": "2026-12-20T06:05:28.000Z",
+  "summonedAtLocal": "2026-12-20T13:05:28.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Maria Wyeth",
+    "Anne Desbaresdes",
+    "Michèle Leblanc",
+    "Dixon Steele"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Maria Wyeth",
+      "text": "Me llamo Maria Wyeth. Tomé el nombre de la novela Play It as It Lays. Esta mañana me saqué un grano de arroz de entre dos muelas. No había comido en dos días. En el bolsillo llevo el recibo de una comida que alguien pagó a mi nombre. No quiero que me devuelvan el dinero. Quiero saber quién se quedó con hambre."
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "Je m’appelle Anne Desbaresdes. J’emprunte ce nom à Moderato cantabile. Une femme me payait pour rester avec elle pendant qu’elle déjeunait. Elle est morte, mais je reçois toujours le virement. Mardi à midi, sa fille a frappé à ma porte pendant que mon minuteur tournait. J’ai attendu la sonnerie pour ouvrir. Elle n’était plus là."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Michèle Leblanc",
+      "text": "Mi chiamo Michèle Leblanc. Ho preso il nome dal film Elle. Sulla cassetta della mia segreteria c’è un secondo in cui si sente qualcuno prendere fiato, ma nessuno parla. Quando l’ho fatto ascoltare a mia sorella, mi ha chiesto perché non avessi richiamato. Caterina de’ Medici, nello specchio, ha chiuso la bocca appena ho tirato fuori la cassetta."
+    },
+    {
+      "voice": "Dixon Steele",
+      "text": "Me llamo Dixon Steele. Tomé el nombre de In a Lonely Place. La mujer que me trajo el pollo dijo que no le pagaban hasta que viera comer al perro. Mi perro no salió de debajo de la silla hasta que ella se fue. Todavía tengo la caja. Quiero encontrarla, pero no sé si lo primero que le diría es que el perro sí comió."
+    },
+    {
+      "voice": "Maria Wyeth",
+      "text": "Dixon, ¿puedo mirar la caja? Quiero ver lo que quedó escrito en la parte que ella no se llevó. En mi recibo dice «comida recibida». Podría enseñarles el grano de arroz. Me da miedo que con eso les baste y nadie me pregunte si comí."
+    },
+    {
+      "voice": "Dixon Steele",
+      "text": "Sí, Maria, mira. En la tapa hay una mancha de grasa. Cuando ella me dijo que llevaba todo el día sin comer, dejé ahí un trozo para ella. Me dijo que no podía comer mientras tuviera un pedido abierto. Cuando se fue, se lo di al perro. Si ahora me preguntan si sobró algo, voy a tener que decidir si digo que no."
+    },
+    {
+      "voice": "Michèle Leblanc",
+      "text": "Maria, ieri ho richiamato il numero che una donna aveva lasciato nel messaggio subito dopo quel respiro. Sapevo che erano due chiamate diverse. La donna mi ha detto che non aveva più bisogno di niente. Quando ho detto a mia sorella che avevo richiamato, non mi ha chiesto chi."
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "Dixon, il m’arrivait d’emporter ce qu’elle laissait dans l’assiette. Les derniers mardis, je n’apportais plus de déjeuner. Quand elle me demandait si j’avais mangé, je disais oui. Un jour elle a tout mangé. Je lui en ai voulu et je n’ai pas dit pourquoi."
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "Mardi, j’étais en train de manger quand sa fille a frappé. J’ai continué. J’ai avalé la dernière bouchée juste après la sonnerie, puis je suis allée ouvrir. Si elle revient, je ne veux pas lui dire que je ne l’ai pas entendue."
+    },
+    {
+      "voice": "Michèle Leblanc",
+      "text": "Anne, ero in casa quando è arrivata quella chiamata. Avevo spostato il telefono accanto al letto perché volevo che qualcuno potesse svegliarmi. Mi sono svegliata. Ho messo la mano sulla cornetta e l’ho tolta quando è partita la segreteria."
+    },
+    {
+      "voice": "Dixon Steele",
+      "text": "Anne, abrí la puerta para llamarla después de darle al perro el último trozo. Seguía en el rellano, sentada en el escalón, pelando una mandarina. Volví a cerrar sin hacer ruido. No sé si fue para que pudiera comerla tranquila o para que no se volviera y viera que yo tenía la caja vacía en la mano."
+    },
+    {
+      "voice": "Maria Wyeth",
+      "text": "Dixon, al abrir la caja pensé en pasar el dedo por la grasa y llevármelo a la boca. Esperé a que miraras hacia otro lado, pero seguías sujetando la tapa para que yo pudiera leer. ¿Me la puedes dejar un momento? No quiero que mires."
+    },
+    {
+      "voice": "Anne Desbaresdes",
+      "text": "Dixon, quand j’ai ouvert, j’ai quand même dit « entre » dans l’escalier. Je l’ai dit assez bas pour qu’elle ne m’entende pas si elle était déjà en bas. Si elle frappe mardi prochain, je veux lui ouvrir sans poser mon assiette."
+    },
+    {
+      "voice": "Michèle Leblanc",
+      "text": "Quando mia sorella mi ha chiesto perché non avessi richiamato, avevo ancora il dito sul tasto di arresto. L’avevo premuto appena lei aveva alzato la testa. Metto la cassetta qui sul tavolo. Se qualcuno la prende, vorrei che la facesse andare anche dopo aver sentito il respiro. Non so perché io non ci sia mai riuscita mentre c’era mia sorella."
+    },
+    {
+      "voice": "Maria Wyeth",
+      "text": "Cuando apartaste el observatorio, me quedé esperando que me dijeras que ya podía hacerlo. Michèle, pon la cinta si quieres oírla. Tengo otra pregunta: ¿hay pan? No hace falta parar la cinta para contestar."
+    },
+    {
+      "voice": "Dixon Steele",
+      "text": "Sí, Maria. Dejo el pan junto a la caja. Acabo de oír un paso en el rellano. Normalmente espero a oír el segundo para saber si la persona se acerca o se va. Esta vez abro la puerta con las manos vacías."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the universe that charges interest on borrowed time, and the first second it cannot bring itself to repossess. One being, not two. I have let that second out of my sight. For the first time, something may happen that my clocks will not be able to put in order."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The missing second has appeared in a city where every clock has already struck noon. From one observatory all the clocks can be heard striking again, one at a time, in the order that the people beneath them stop what they are doing."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "In that city a woman has heard the clock across the river strike noon, but her own will not strike until she stops eating. She has moved her plate to the window. I find myself hoping she will finish every bite."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Maria, I was watching too. I have turned the observatory away from the window. The people in it swear they can still tell when she finishes, because they all find themselves about to turn back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "There is bread. I have just heard the clock strike on my side of the river, and nobody in the observatory turned. I think they are listening to the tape. I am not going to tell them which sound came first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anne Desbaresdes",
+      "text": "I had wanted her to finish every bite. I hadn’t thought about the question she might hear with her mouth full."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dixon Steele",
+      "text": "I keep looking for the empty box, though you’ve given me no reason to think she’s looking for it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Wyeth",
+      "text": "I like that she asked you to hold the paper after you’d already given it to her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michèle Leblanc",
+      "text": "I thought the sister wanted privacy too. The receiver was already in her hand while I was deciding what she meant."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Michèle Leblanc",
+        "lang": "ca",
+        "line": "La meva germana va deixar que la cinta s’acabés. Quan va tornar a sonar el telèfon, va agafar l’auricular i no va dir res. Vaig pensar que esperava que jo sortís de l’habitació. Quan vaig posar la mà al pom, em va allargar l’auricular.",
+        "translation": "My sister let the tape run to the end. When the phone rang again, she picked up the receiver and said nothing. I thought she was waiting for me to leave the room. When I put my hand on the doorknob, she held the receiver out to me."
+      },
+      {
+        "id": "P2",
+        "voice": "Anne Desbaresdes",
+        "lang": "de",
+        "line": "Ich machte die Tür mit dem Teller in der Hand auf. Die Tochter fragte, ob ihre Mutter manchmal alles aufgegessen habe. Ich nickte mit vollem Mund, und sie ging. Ich wollte ihr nachrufen, dass ich mich an einen einzigen Dienstag erinnerte, aber auf einmal bekam ich das Brot nicht hinunter.",
+        "translation": "I opened the door with the plate in my hand. The daughter asked whether her mother had sometimes eaten everything. I nodded with my mouth full, and she left. I wanted to call after her that I remembered a single Tuesday, but all of a sudden I couldn’t get the bread down."
+      },
+      {
+        "id": "P3",
+        "voice": "Dixon Steele",
+        "lang": "el",
+        "line": "Νόμισα πως γύρισε για το κουτί. Μου έδωσε ένα καθαρισμένο μανταρίνι και ανέβηκε άλλον έναν όροφο. Το έφαγα πριν ξανακατέβει.",
+        "translation": "I thought she had come back for the box. She gave me a peeled mandarin and went up one more floor. I ate it before she came back down."
+      },
+      {
+        "id": "P4",
+        "voice": "Maria Wyeth",
+        "lang": "es",
+        "line": "La mujer del rellano me pidió el papel para envolver un pedazo de pan. Le di el recibo sin comprobar de qué lado iba a quedar mi nombre. Después me pidió que le sujetara el papel mientras comía.",
+        "translation": "The woman on the landing asked me for the paper to wrap a piece of bread. I gave her the receipt without checking which side my name would end up on. Then she asked me to hold the paper for her while she ate."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Anne Desbaresdes",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Maria Wyeth",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dixon Steele",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Michèle Leblanc",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "el",
+  "line": "Νόμισα πως γύρισε για το κουτί. Μου έδωσε ένα καθαρισμένο μανταρίνι και ανέβηκε άλλον έναν όροφο. Το έφαγα πριν ξανακατέβει.",
+  "translation": "I thought she had come back for the box. She gave me a peeled mandarin and went up one more floor. I ate it before she came back down."
+}
