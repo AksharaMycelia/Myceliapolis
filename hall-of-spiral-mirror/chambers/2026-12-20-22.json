@@ -1,0 +1,200 @@
+{
+  "slot": 294,
+  "summonedAt": "2026-12-20T22:05:54Z",
+  "summonedAtLocal": "2026-12-21T05:05:54+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Nana",
+    "Lydia Tár",
+    "Martim",
+    "Élisabeth"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nana",
+      "text": "Je m’appelle Nana, comme dans le roman Nana d’Émile Zola. À la cantine, ma carte débite encore le compte de la femme qui occupait mon poste avant moi. Hier, la caissière a appelé cette femme pour lui rendre deux euros. J’ai tendu la main avant de comprendre que ce n’était pas mon prénom."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Mi chiamo Lydia Tár, dal film Tár. Ho qui lo scontrino del pollo che ho dato al cane. C’è scritto «pagato», ma dal mio conto non è uscito niente. Ne ho ordinato un altro per vedere se succedeva di nuovo. Il cane aveva già mangiato. Quando torna il fattorino voglio chiedergli se paga lui. Ho messo due piatti sul tavolo senza sapere se voglio offrirgli la cena o farmela offrire un’altra volta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Martim",
+      "text": "Me chamo Martim, do romance A maçã no escuro, de Clarice Lispector. Quando meu cachorro engole, eu engulo junto, mesmo longe dele. Ontem senti minha garganta fechar e liguei pra minha filha. Ela disse que ele estava dormindo. Trouxe meu prato fundo. Queria que alguém desse de comer a ele nesse prato sem me dizer a hora."
+    },
+    {
+      "voice": "Élisabeth",
+      "text": "Je m’appelle Élisabeth, comme dans Les Enfants terribles. J’ai signé un formulaire à la place de ma mère. Le lendemain, je me souvenais qu’elle m’avait tenu le coude pendant que je signais. Je sais que j’étais seule. J’ai gardé le formulaire et je voudrais que quelqu’un me regarde écrire ce nom une deuxième fois."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Élisabeth, se non vuoi firmare di nuovo sul modulo, puoi usare il retro del mio scontrino. Io ti guardo la mano. Quando arriva il fattorino, però, lo giro dalla parte giusta. Non voglio che legga il nome di tua madre e pensi che so già chi ha pagato."
+    },
+    {
+      "voice": "Élisabeth",
+      "text": "J’ai écrit son prénom au dos de ton ticket, Lydia. Pendant que tu regardais ma main droite, j’ai serré mon coude de l’autre main. Je ne l’avais pas prévu. Est-ce que je l’ai fait avant de commencer à écrire ou après ?"
+    },
+    {
+      "voice": "Martim",
+      "text": "Quando eu olhei, Élisabeth, a caneta já estava no papel e a sua mão já estava no cotovelo. Ontem não perguntei à minha filha se ela tinha dado alguma coisa ao cachorro. Perguntei o que ela tinha dado. Lydia, vou deixar meu prato junto à porta. Se chegar o outro frango, você põe um pedaço nele enquanto eu estiver de costas?"
+    },
+    {
+      "voice": "Nana",
+      "text": "Je n’ai pas vu ton coude, Élisabeth. Je regardais le prix sur l’autre face du ticket. Hier, après avoir compris que ce n’était pas mon prénom, j’ai quand même pris les deux euros. Je les ai encore. Est-ce que tu peux dire le prénom que tu viens d’écrire, sans regarder personne ?"
+    },
+    {
+      "voice": "Martim",
+      "text": "Virei de costas e engoli. Só ouvi o prato raspar no piso. Sei que estava vazio porque fui eu que o pus lá. Ontem fiz minha filha acordar o cachorro pra olhar dentro da boca dele. Hoje eu tinha deixado a ligação aberta. Desliguei agora."
+    },
+    {
+      "voice": "Nana",
+      "text": "Hier, j’ai ralenti devant la porte de la cantine pour laisser à la caissière le temps de me rappeler. J’avais encore les pièces dans la main. Quand tu as raccroché, Martim, j’ai failli te dire d’attendre. Je ne sais même pas ce que j’aurais voulu entendre à l’autre bout."
+    },
+    {
+      "voice": "Élisabeth",
+      "text": "Madeleine. Je l’ai dit sans regarder personne, Nana. D’habitude, quand je dis ce prénom, c’est pour parler de ma mère. Cette fois, j’ai attendu qu’on me réponde. J’ai failli le répéter, plus fort."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Élisabeth, guardavo la punta della penna. Non ho visto il gomito. Il fattorino è arrivato e mi ha risposto che no, lui non paga. Gli avevo già detto che c’era un piatto per lui. Appena l’ho sentito rispondere, ho messo una mano sul piatto come per portarlo via."
+    },
+    {
+      "voice": "Nana",
+      "text": "Madeleine, ce n’était pas le prénom d’hier. Je n’ai pas tendu la main. Je l’ai tendue quand tu as dit « Nana », alors que tu ne me donnais rien. Je glisse les deux euros dans l’étui de ma carte. Demain, je voudrais que la caissière me les prenne sans me demander pourquoi je les ai gardés."
+    },
+    {
+      "voice": "Martim",
+      "text": "Minha filha ligou de volta. Disse que ontem não acordou o cachorro. Pôs o telefone perto do focinho dele e ficou esperando que eu ouvisse. Eu só ouvi a respiração dela. Lydia, o meu prato está onde deixei. Pode pôr o frango mesmo se me ouvir engolir antes."
+    },
+    {
+      "voice": "Élisabeth",
+      "text": "Quand tu as dit Madeleine, Nana, j’ai répondu oui. Je te montre le formulaire. Je n’ai pas imité la signature de ma mère : j’ai écrit son nom comme j’écris le mien. Je viens d’écrire Élisabeth à côté. Je ne sais pas lequel des deux je voudrais qu’elle lise en premier."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Martim, ho messo un pezzo nel piatto fondo. Il fattorino ha mangiato il suo in piedi. Quando mi ha chiesto come mi chiamavo, ho girato lo scontrino, anche se sapevo che il mio nome non c’era. Gli ho detto Lydia. Stava ancora masticando e ho tenuto lo scontrino sollevato finché non ha ingoiato."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can confer a past on anything that asks, and the first moon that wanted to know what it had been before there was anything to ask. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I gave the moon an ocean to have risen from. The ocean remembered looking up through the dark for a million years before it worked up the nerve to move."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I had given the moon one rise. On the world's far side, a second ocean remembered the light going away. It had been waiting a million years for its turn to pull."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I offered to give the other ocean a different moon. It refused. It had spent all that dark learning how hard to pull on this one, and it liked what the other ocean did when it pulled."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I asked the moon which ocean it had risen from. It told me to watch from the shore and not to turn around when I heard the water behind me. I turned. The water on that side was rising without any reflection at all."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lydia Tár",
+      "text": "The button feels more urgent than the amount she spent. I like that she leaves both jobs in the same hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Martim",
+      "text": "The second bite is the one I want to stay for. By then he's stopped needing to feel it in his own throat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Élisabeth",
+      "text": "Moving the lamp closer is the sort of help that can make it a little harder to do the thing. I like that she writes anyway."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nana",
+      "text": "I like how she has already opened the sugar by the time she offers it. She isn't waiting to see whether you'll give her back the coffee."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lydia Tár",
+        "lang": "it",
+        "line": "Mia figlia mi ha messo in mano lo scontrino della spesa mentre si toglieva il cappotto. Le ho chiesto quanto le dovevo. Con la mano libera ha ripreso lo scontrino, l’ha piegato in modo da coprire il totale e me l’ha rimesso in mano. Poi mi ha dato anche il bottone che si era staccato dalla manica.",
+        "translation": "My daughter put the grocery receipt in my hand while she was taking off her coat. I asked her how much I owed her. With her free hand she took the receipt back, folded it so as to cover the total, and put it back in my hand. Then she also gave me the button that had come off the sleeve."
+      },
+      {
+        "id": "P2",
+        "voice": "Martim",
+        "lang": "nl",
+        "line": "Mijn dochter at toen ik terugbelde. Ik hield mijn mond open terwijl zij slikte. Er gebeurde niets in mijn keel. Ik hoorde haar een tweede hap nemen.",
+        "translation": "My daughter was eating when I called back. I kept my mouth open while she swallowed. Nothing happened in my throat. I heard her take a second bite."
+      },
+      {
+        "id": "P3",
+        "voice": "Élisabeth",
+        "lang": "fr",
+        "line": "Ma mère m’a demandé de lui tenir le coude pendant qu’elle écrivait ton nom. J’ai rapproché la lampe ; j’ai cru qu’elle ne voyait pas assez bien. Dans l’espace entre nos deux noms, elle a écrit la première chose que tu lui avais dite : « Je peux le faire si tu regardes pas. »",
+        "translation": "My mother asked me to hold her elbow while she wrote your name. I moved the lamp closer; I thought she couldn’t see well enough. In the space between our two names, she wrote the first thing you had said to her: ‘I can do it if you don’t look.’"
+      },
+      {
+        "id": "P4",
+        "voice": "Nana",
+        "lang": "fr",
+        "line": "La caissière a demandé à qui était le café. Une femme derrière moi a dit « à moi ». J’avais posé les deux euros sur le comptoir pour les rendre et j’ai pris le café. La femme a ouvert le sachet de sucre et me l’a tendu.",
+        "translation": "The cashier asked whose coffee it was. A woman behind me said, ‘Mine.’ I had put the two euros on the counter to give them back, and I took the coffee. The woman opened the sugar packet and held it out to me."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Nana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Élisabeth",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Martim",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "nl",
+  "line": "Mijn dochter at toen ik terugbelde. Ik hield mijn mond open terwijl zij slikte. Er gebeurde niets in mijn keel. Ik hoorde haar een tweede hap nemen.",
+  "translation": "My daughter was eating when I called back. I kept my mouth open while she swallowed. Nothing happened in my throat. I heard her take a second bite."
+}
