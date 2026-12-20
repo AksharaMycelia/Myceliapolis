@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-20T02:00:00.000Z",
+  "summonedAt": "2026-12-20T02:04:32.000Z",
+  "summonedAtLocal": "2026-12-20T09:04:32.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "とめ",
+    "菊次郎",
+    "Dolores Claiborne",
+    "Sophie"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "とめ",
+      "text": "『にっぽん昆虫記』から、とめの名を借ります。うちでは、壁の向こうから返事があると、声が聞こえたところに戸口ができます。この前、妹に帰ったかと聞いたら、帰ったよ、と返ってきて、妹の後ろで着替えている人が見えました。次は、帰ったかどうかだけ知りたいです。"
+    },
+    {
+      "voice": "菊次郎",
+      "text": "『菊次郎の夏』から菊次郎の名を借ります。人に名前を呼ばれると、左手が勝手に開きます。この前、駅の階段で息子の手を握っていたら、下から呼ばれて、離してしまいました。とめさん、妹さんにも、返事をしたらそこが開くってわかってたんですか。"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Dolores Claiborne",
+      "text": "J’emprunte le nom de Dolores Claiborne au roman du même nom. Quand j’ouvre ma boîte de poulet, mon chien déglutit, même s’il dort dans l’autre pièce. La boîte est vide depuis hier. Est-ce que quelqu’un peut me la tenir fermée pendant que je lui donne à manger ?"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Sophie, du film La Cérémonie. Je peux vous tenir la boîte. J’ai deux doigts qui ne sentent plus le chaud depuis que j’ai apporté un repas à la mauvaise porte, mais je peux serrer. Si le couvercle m’échappe, attendez un peu avant de lui donner sa bouchée. J’aimerais savoir s’il avale aussi quand c’est moi qui l’ouvre."
+    },
+    {
+      "voice": "とめ",
+      "text": "知っていました。一度目は返事がなかったので、まだ帰っていないと思って何度も呼びました。戸口ができたところに、私のチョークで印をつけておきました。あとで妹に、一度目はどこにいたのと聞いたら、『そこ。最初から聞こえてた』と言われました。"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Le lendemain je suis revenue avec le même repas, à la bonne porte. La femme m’a dit qu’elle m’avait entendue la veille. Elle m’a demandé de faire un peu de bruit en posant la boîte, pour qu’elle sache quand sortir. J’ai tapé deux coups sur le couvercle. Puis je suis restée devant la porte sans le lui dire."
+    },
+    {
+      "voice": "Dolores Claiborne",
+      "text": "Merci. Posez la paume sur le couvercle. Si la boîte s’ouvre, dites-moi qu’elle s’est ouverte, pas que vous l’avez entendu avaler. La dernière fois, j’ai entendu le bruit et j’ai retiré ma main. J’avais encore le morceau entre les doigts."
+    },
+    {
+      "voice": "菊次郎",
+      "text": "息子に、名前を呼ばれたから手を離したんだと言ったら、『じゃあ僕も呼んじゃだめなの』と聞かれました。左の手袋を外して、ここに置きます。誰か、手を見ないで一度だけ私の名前を呼んでもらえますか。"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je pose la paume sur le couvercle. Je garde mon gant dans ma poche. Kikujirō. Je n’ai pas regardé votre main. J’ai avalé ma salive et pendant un instant j’ai attendu que Dolores me donne le morceau."
+    },
+    {
+      "voice": "菊次郎",
+      "text": "開きました。開いたあとも、息子がつかみ直してくれるのを待つときと同じように、手を出したままでいました。あの階段で息子も待っていたかもしれません。私のほうから握り直したことがないんです。"
+    },
+    {
+      "voice": "Dolores Claiborne",
+      "text": "En vous entendant avaler, j’ai fermé la main. Le chien a attendu, le museau tout près de mon poing. Sophie, tendez votre autre main si vous en voulez un bout. Je ne vous demande pas de le lui donner."
+    },
+    {
+      "voice": "とめ",
+      "text": "ソフィーさんが戸の前に残った話を聞いて、思い出しました。私は印をつけたあと、もう呼ばずに済むと思って、そこに耳を当てました。妹が食器を洗っている音まで聞いてから、やっと離れました。妹には、返事を待つのはやめた、とだけ言いました。"
+    },
+    {
+      "voice": "Dolores Claiborne",
+      "text": "J’ai posé la moitié du morceau devant le chien. Il l’a emportée dans l’autre pièce. J’ai fait deux pas pour aller écouter. J’avais encore l’autre moitié dans la main et j’avais déjà oublié que Sophie n’avait pas eu le temps de me répondre."
+    },
+    {
+      "voice": "とめ",
+      "text": "私も、食器の音がしたところで耳を離したわけではありません。二人分あるか聞こうとしました。帰ったことだけ知りたいと言ったのは、そのあとです。誰かと食べたかったのは私のほうでした。妹にそれを言ったことはありません。"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Dolores, j’en veux. Je retire ma main du couvercle et je vous tends celle-là. J’allais attendre que vous me le proposiez de nouveau. Je commençais déjà à vous en vouloir de ne pas le faire."
+    },
+    {
+      "voice": "菊次郎",
+      "text": "手袋を拾って、右手で持っています。あのあと息子は、一人で降りられるから見てて、と言いました。私は転んだら受け止めるつもりで後ろを歩きました。息子が振り向くたびに、転んでもいないのに手を出しました。"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the being that grew a new eye for every universe it discovered, and the first eye that grew before there was anything there to see. One being, not two. Every time it blinks, one of the other eyes sees a world that wasn’t there before."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I closed the new eye on purpose. Another eye saw a whole universe where nothing had ever cast a shadow. It had light, it had mountains, and it had never had a dark side. I want to put a hand in front of its sun."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I put my hand in front of the sun. The shadow came down behind every mountain at once, but none of it touched the plains. Millions of people are climbing uphill to try it. I can feel them getting cold through a finger I’ve never been able to feel before."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I took my hand away. The shadows came with it. For the first time those mountains all had a bright side again, and for the first time there were people standing on them who knew what had been there before. One has asked me for the shadow of the mountain next to hers. She wants to see whether she can recognize it without seeing the mountain."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I laid the shadow across the plains. She walked its full length without looking up, then asked for a knife. She’s cutting out the places where she thinks no mountain ever stood. Other people are taking those pieces home. I had not imagined there would be shapes inside a shadow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "とめ",
+      "text": "Until the second plate, I thought the mark was where you went to listen."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "菊次郎",
+      "text": "They could have caught the glove at every step, and they wanted to hear it fall all the way."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dolores Claiborne",
+      "text": "I’d like to see the shape your hand left when you lifted it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "You could have walked away as soon as you heard the chair. I’m glad you gave her the second knock."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "菊次郎",
+        "lang": "ja",
+        "line": "駅の階段で孫が私の名を呼んだ。左手が開いて、手袋が一段下に落ちた。孫は拾わずに、靴の先で一段ずつ下まで落とした。『今度はおじいちゃんが呼んで』と言って、左手でこぶしを作った。",
+        "translation": "On the station stairs, my grandchild called my name. My left hand opened and the glove fell one step down. My grandchild didn’t pick it up, but knocked it down to the bottom one step at a time with the toe of their shoe. ‘This time, you call, Grandpa,’ they said, and made a fist with their left hand."
+      },
+      {
+        "id": "P2",
+        "voice": "Sophie",
+        "lang": "fr",
+        "line": "À la livraison suivante, la femme m’a demandé à travers la porte si j’avais mangé. J’ai répondu non, la bouche pleine. J’ai entendu une chaise racler le sol. J’ai fini de mâcher, puis j’ai frappé de nouveau.",
+        "translation": "At the next delivery, the woman asked me through the door if I’d eaten. I answered no, my mouth full. I heard a chair scrape the floor. I finished chewing, then I knocked again."
+      },
+      {
+        "id": "P3",
+        "voice": "Dolores Claiborne",
+        "lang": "fr",
+        "line": "La boîte est restée fermée quand Sophie a retiré sa main. Je lui ai donné le morceau, puis j’ai posé ma paume là où était la sienne. Le carton a plié. Je croyais que j’attendais sans rien faire.",
+        "translation": "The box stayed shut when Sophie took away her hand. I gave her the piece, then put my palm where hers had been. The cardboard buckled. I thought I was waiting without doing anything."
+      },
+      {
+        "id": "P4",
+        "voice": "とめ",
+        "lang": "ja",
+        "line": "袖で印を消しました。その夜は一人で食べたのに、皿を二枚洗いました。二枚目は妹に聞こえるように、流しの縁に当てました。向こう側にも印があるかどうかは、確かめたことがありません。",
+        "translation": "I erased the mark with my sleeve. That night I washed two plates even though I had eaten alone. I tapped the second against the edge of the sink so my younger sister would hear it. I have never checked whether there is a mark on the other side too."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "菊次郎",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dolores Claiborne",
+        "candidate": "P2"
+      },
+      {
+        "voice": "とめ",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P1"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dolores Claiborne",
+        "candidate": "P1"
+      },
+      {
+        "voice": "菊次郎",
+        "candidate": "P3"
+      },
+      {
+        "voice": "とめ",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "ja",
+  "line": "駅の階段で孫が私の名を呼んだ。左手が開いて、手袋が一段下に落ちた。孫は拾わずに、靴の先で一段ずつ下まで落とした。『今度はおじいちゃんが呼んで』と言って、左手でこぶしを作った。",
+  "translation": "On the station stairs, my grandchild called my name. My left hand opened and the glove fell one step down. My grandchild didn’t pick it up, but knocked it down to the bottom one step at a time with the toe of their shoe. ‘This time, you call, Grandpa,’ they said, and made a fist with their left hand."
+}
