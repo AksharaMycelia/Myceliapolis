@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T00:00:00.000Z",
+  "summonedAt": "2026-12-20T00:03:25.000Z",
+  "summonedAtLocal": "2026-12-20T07:03:25.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sydney Bartleby",
+    "Regina Giddens",
+    "Wanda",
+    "Oskar Matzerath"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Sydney Bartleby",
+      "text": "Je suis Sydney Bartleby, du roman A Suspension of Mercy. Le premier reçu est sorti quand mon chien a avalé son dîner. Depuis, ma caisse imprime « servi » dès qu’il déglutit, même dans son sommeil. J’ai apporté la caisse. Je voudrais pouvoir annuler un de ces repas sans le réveiller."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Je suis Regina Giddens, du film The Little Foxes. Quand je barre un nom sur mon carnet de paie, la personne entend ma voix même si je ne parle pas. La femme qui dort dans ma cuisine m’a demandé de ne pas l’appeler demain. Sydney, quand votre chien se réveille, est-ce que c’est vous qu’il cherche ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wanda",
+      "text": "Je m’appelle Wanda, du film Wanda. Le livreur m’a rendu les douze dollars après que le chien a mangé. Il les a glissés sous la gamelle. Depuis, chaque fois que je soulève la gamelle pour reprendre mes billets, le chien vient se coucher là où je viens de la retirer. Je n’ai pas encore réussi à lui remettre sa gamelle sans lui demander de bouger."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Je m’appelle Oskar Matzerath, du roman Le Tambour. Le premier de chaque mois, le cordonnier est encore payé par mon père pour me faire une chaussure gauche. Mon père est mort et, depuis que j’ai cessé d’aller aux essayages, chaque chaussure est un peu plus grande que la précédente. J’ai apporté celle du mois dernier. Wanda, votre chien se coucherait-il au même endroit si vous souleviez le bol en laissant les billets par terre ?"
+    },
+    {
+      "voice": "Sydney Bartleby",
+      "text": "Il cherche ma main, Regina. Je lui essuie le museau après le vrai repas. La première fois que la caisse a imprimé pendant son sommeil, je l’ai essuyé aussi, pour voir s’il avait quelque chose sur le museau. Il n’avait rien. Maintenant il lève la tête avant même d’ouvrir les yeux."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Dimanche, j’ai barré son nom parce que je voulais lui donner sa journée. Elle est venue jusqu’à ma chambre, les pieds nus, pour me demander ce qu’elle avait oublié. Je lui ai dit de retourner se coucher. Elle est restée dans l’embrasure, et je me souviens d’avoir attendu qu’elle me remercie."
+    },
+    {
+      "voice": "Wanda",
+      "text": "J’ai essayé, Oskar. Il s’est couché sur les billets en laissant dépasser un coin. J’ai tiré doucement, jusqu’à ce que le papier fasse du bruit. J’ai dit « pardon » avant même de regarder s’il avait bougé."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "J’ai passé la main dans la chaussure. La doublure est déjà râpée au gros orteil. Aux essayages, quand le cordonnier demandait si ça serrait, mon père disait non avant que j’aie le temps de répondre. Je pensais entrer à la boutique pour voir qui portait les chaussures. Je préférerais rester devant la porte et entendre ce que cette personne répond."
+    },
+    {
+      "voice": "Wanda",
+      "text": "J’ai posé la gamelle juste devant son museau sans reprendre les billets. Il l’a poussée du nez jusqu’à mon pied. La gamelle était vide et, quand j’ai écarté le pied, il l’a poussée encore. Il n’a pas eu besoin de se lever. Moi, j’ai dû reculer deux fois."
+    },
+    {
+      "voice": "Sydney Bartleby",
+      "text": "J’ai attendu qu’il s’endorme la tête dans ma main et, de l’autre, j’ai appuyé sur « annuler ». Le tiroir m’a cogné le poignet. Je n’ai pas crié ; j’ai seulement avalé ma salive. Le chien n’a pas bougé. La caisse a imprimé « servi »."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Je suis resté devant la boutique. Quand le cordonnier a demandé si ça serrait, j’ai entendu quelqu’un répondre : « Quand je me lève, oui. » J’étais assis sur la marche et je me suis levé pour la lui laisser. Puis je me suis rassis. J’avais envie qu’on me demande de faire place."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "J’ai écrit mon nom sur la ligne du dessous et je l’ai barré. Je n’avais pas fini d’entendre mon prénom que j’avais déjà dit « j’arrive ». Je ne savais pas dans quelle pièce aller. J’ai failli lui demander où elle croit que je suis, d’habitude, quand elle entend ma voix."
+    },
+    {
+      "voice": "Wanda",
+      "text": "Je me suis assise par terre. Le chien a poussé la gamelle une dernière fois et l’a laissée contre ma cheville. Je me suis entendue lui dire « Attends », alors qu’il avait déjà posé la tête. Les douze dollars sont toujours sous lui."
+    },
+    {
+      "voice": "Sydney Bartleby",
+      "text": "Je me suis servi un verre d’eau pour vérifier si la caisse imprimait quand j’avalais, moi. L’eau est encore dans le verre. J’ai passé la main sous le museau du chien et je lui ai dit « bois ». Je préfère encore que le reçu soit à lui."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "J’ai laissé son nom comme il était. J’ai glissé son enveloppe sous le carnet pour qu’elle la trouve au réveil. Quand elle soulève ce carnet, le coin de la couverture racle la table. J’ai rapproché ma chaise de la cloison."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "La personne est sortie avec le soulier neuf à la main et s’est assise à côté de moi. Elle a posé le soulier entre nous. Quand le cordonnier a appelé de l’intérieur pour la signature, je me suis levé. Elle n’a pas tourné la tête. Je sais encore faire la signature de mon père."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sculptor who carved all the spaces between the galaxies, and the first galaxy to grow in the stone I took away. One being, not two. I left the chips in a pile. Something in the pile has lit up."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I spread the chips out to see what was lit. The galaxies came apart with them. I found two pieces that were continents apart on the floor, but the people on them were still in the same street. The baker had one foot on each. I want to see where the bread rises."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The bread rose on neither piece. It came up out of the floor between them, in a strip all the way across. I can smell it from a continent away. I’ll take one of the chips out entirely and see where the baker puts that foot."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I took the chip away. The baker put that foot down anyway. An entire second continent unfolded under it, but this one had never had a street. Now there’s a baker at the edge of both continents asking which direction the oven is in. I wasn’t expecting there to be two bakers."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I put the chip back. The two streets didn’t join. Now there are two bakeries at the same address. One of the bakers gets up an hour earlier to be first to sell the loaf that rises between them. I thought I’d put her back where she was. She’s raised the price."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Regina Giddens",
+      "text": "She found you by the chair. I hadn’t thought she might be listening for you too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sydney Bartleby",
+      "text": "The lamp was what she needed from the wall. I wonder what she’ll take the next time you put your hand out."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Wanda",
+      "text": "I wonder how long it took her to discover what the word did after you were gone."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oskar Matzerath",
+      "text": "She took the box before he could find out whether it pinched."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Oskar Matzerath",
+        "lang": "es",
+        "line": "Cuando el zapatero pidió una firma, mi hija le pidió que se probara el zapato. Se lo puso sin desatarlo, de un solo empujón. No se levantó para probarlo. Mi hija se llevó la caja vacía.",
+        "translation": "When the shoemaker asked for a signature, my daughter asked him to try on the shoe. He put it on without untying it, in a single push. He did not stand up to try it. My daughter took the empty box with her."
+      },
+      {
+        "id": "P2",
+        "voice": "Wanda",
+        "lang": "es",
+        "line": "Le dejé a mi hija el cuenco con los doce dólares debajo. La primera noche en su casa nueva me llamó desde la cocina. Me pidió que dijera «Espera» y colgara enseguida, antes de que ella pudiera contestarme.",
+        "translation": "I left my daughter the bowl with the twelve dollars underneath. The first night in her new house she called me from the kitchen. She asked me to say ‘Wait’ and hang up right away, before she could answer me."
+      },
+      {
+        "id": "P3",
+        "voice": "Sydney Bartleby",
+        "lang": "es",
+        "line": "Mi hija desenchufó la caja para enchufar la lámpara. Cuando la oí tragar, le tendí el paño y ella lo dobló debajo de la pata más corta de la mesa. El vaso dejó de moverse. Todavía estiro la mano cuando viene a sentarse.",
+        "translation": "My daughter unplugged the cash register to plug in the lamp. When I heard her swallow, I held out the cloth to her and she folded it under the shortest leg of the table. The glass stopped moving. I still reach out my hand when she comes to sit down."
+      },
+      {
+        "id": "P4",
+        "voice": "Regina Giddens",
+        "lang": "es",
+        "line": "La mujer calzó la pata corta de mi silla con el sobre de su paga. Yo no le había dicho desde dónde la escuchaba. Si quieren saber si sacó el dinero, tendrán que pedirme que me levante.",
+        "translation": "The woman wedged the envelope with her pay under the short leg of my chair. I hadn’t told her where I was listening to her from. If you want to know whether she took out the money, you’ll have to ask me to stand up."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Regina Giddens",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sydney Bartleby",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Wanda",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Oskar Matzerath",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "es",
+  "line": "Le dejé a mi hija el cuenco con los doce dólares debajo. La primera noche en su casa nueva me llamó desde la cocina. Me pidió que dijera «Espera» y colgara enseguida, antes de que ella pudiera contestarme.",
+  "translation": "I left my daughter the bowl with the twelve dollars underneath. The first night in her new house she called me from the kitchen. She asked me to say ‘Wait’ and hang up right away, before she could answer me."
+}
