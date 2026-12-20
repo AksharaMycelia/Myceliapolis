@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T10:00:00.000Z",
+  "summonedAt": "2026-12-20T10:00:47.000Z",
+  "summonedAtLocal": "2026-12-20T17:00:47.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Catherine",
+    "Morvern Callar",
+    "Mathilde",
+    "David Locke"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Catherine",
+      "text": "Je m’appelle Catherine, de Jules et Jim. J’ai gardé le papier gras d’un repas que j’avais commandé pour moi. C’est seulement quand mon chien a commencé à mâcher que j’ai senti l’odeur du repas. Je voudrais l’entendre manger quelque chose que je n’ai pas acheté."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Je m’appelle Morvern Callar, du roman du même nom d’Alan Warner. À la caisse, un homme m’a tendu un billet. J’ai dit merci avant qu’il me dise que c’était la monnaie de la femme qui venait de sortir. Je suis revenue le lendemain avec le billet. C’est lui que j’espérais revoir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mathilde",
+      "text": "Je m’appelle Mathilde, de La Femme d’à côté. Il faut que les gens détournent les yeux pour que j’arrive à avaler. L’aide à domicile a tourné sa chaise vers le mur ce midi. Elle a attendu le bruit dans ma gorge avant d’écrire. Quand elle a tendu la main pour reprendre la boîte, j’ai dit que je n’avais pas fini."
+    },
+    {
+      "voice": "David Locke",
+      "text": "Je suis David Locke. J’ai pris ce nom dans Profession : reporter. Je tiens le verre de mon père. Chaque fois que je dis son prénom, j’entends quelqu’un boire dedans, même quand le verre est vide. J’ai donné le verre à Catherine de Médicis et je lui ai dit le prénom pour savoir si elle entendrait la même chose. À présent je voudrais qu’elle me rende le verre sans me dire ce qu’elle a entendu."
+    },
+    {
+      "voice": "Mathilde",
+      "text": "David, elle a écrit « repas pris » alors que j’en étais à la première bouchée. Elle s’est mise à tousser et j’ai avalé la suivante pendant qu’elle toussait. Je lui ai tendu le verre. Elle s’est retournée pour le prendre et je me suis surprise à attendre qu’elle tousse encore."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Mathilde, je peux froisser le papier si vous voulez avaler sans qu’on vous entende. Je l’ai fait devant mon chien en espérant retrouver l’odeur du repas. Il s’est assis devant moi. J’ai continué bien après avoir compris que je ne sentirais rien, parce qu’il attendait encore."
+    },
+    {
+      "voice": "David Locke",
+      "text": "Mathilde, quand vous avez dit que vous lui aviez tendu le verre, j’ai regardé la bouche de Catherine de Médicis. Elle tient toujours le mien. Elle s’est humecté les lèvres. J’ai envie de lui demander de boire au moment précis où je dirai le prénom de mon père, pour que cette fois je ne puisse pas savoir qui a bu."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Catherine, je suis retournée faire la queue avec le billet à la main. Quand mon tour est venu, je n’avais rien à poser sur le tapis. La caissière a cru que je voulais de la monnaie. Je lui ai dit oui, mais quand elle a tendu la main, je n’ai pas lâché le billet."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Morvern, il restait un bout de pain dans le pli. J’allais vous tendre le papier pour que ce soit vous qui le donniez au chien. Mais ce pain aussi, je l’ai payé. Je mets le morceau dans ma bouche et je vous tends le papier quand même."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Je prends le papier et j’y pose le billet. L’homme aurait pu le poser sur le tapis ; il me l’a mis dans la main. J’avais oublié que le tapis était à l’arrêt. Personne ne lui demandait de se dépêcher."
+    },
+    {
+      "voice": "David Locke",
+      "text": "Morvern, j’ai tendu la main. Catherine de Médicis a approché le verre de mes lèvres au lieu de le mettre dans ma main. Je l’avais laissé vide exprès. Quand le bord m’a touché, j’ai ouvert la bouche et j’ai attendu l’eau."
+    },
+    {
+      "voice": "Mathilde",
+      "text": "Catherine, j’ai ouvert ma boîte quand vous avez mis le pain dans votre bouche. Il reste le seul morceau avec de la peau. C’est celui que je garde toujours pour la fin. Je vous le montre. Je veux qu’il vous fasse envie et je ne veux pas vous le donner."
+    },
+    {
+      "voice": "Mathilde",
+      "text": "J’ai attendu que le bruit s’arrête. J’ai détaché la peau du morceau et je l’ai mise dans ma bouche. Catherine, vous n’avez pas besoin de tourner votre chaise. J’aimerais que vous restiez même si je mets longtemps à avaler."
+    },
+    {
+      "voice": "David Locke",
+      "text": "J’ai avalé ma salive. Catherine de Médicis a mis le verre dans ma main sans me dire ce qu’elle avait entendu. Je le lui rends. Je sais qu’il est vide et je n’ai pas soif, mais je voudrais qu’elle le tienne encore contre ma bouche."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Je laisse le billet dans le pli. Je voudrais revoir l’homme dans un autre rayon, devant quelque chose qu’il n’arrive pas à atteindre. Je ne sais pas si j’irais tout de suite le lui chercher."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Je reste, Mathilde. Le chien est venu entre nos chaises quand vous avez détaché la peau. Je l’ai rappelé et il est revenu tout de suite. J’aurais voulu qu’il ne le fasse pas, mais je l’ai caressé comme je fais chaque fois qu’il revient."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the emperor who kept every extinct species alive on a separate moon, and the first empty moon to take offense. One being, not two. Tonight the empty moon has come close enough to touch the others. I have not decided what it will take, but it won’t be a specimen."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The empty moon has passed beneath the one whose inhabitants only sing when nothing is watching. It turned its far side up to listen. Now the moon that was singing has rolled over too, and nobody in the empire can see either face."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I sent the empire’s largest dish to listen for the singing. Before it could record anything, the empty moon scraped along its rim. I can hear the scrape from my palace. I’m tempted to play it back louder and see who answers."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I played the scrape back once. The singing moon stayed quiet. All the other moons answered, each with a sound it had been saving for a different occasion. I wanted the singing moon more after that, and I stopped the playback before anyone else could mistake it for an invitation."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The empty moon has left a bright ring on the inside of the dish. I went there expecting to find it worn smooth. It is rougher than the rest. I am putting my ear against it without calling anyone."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mathilde",
+      "text": "I don’t know if I’d have heard the pen as company or as a record. I like that you let her hear it either way."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "David Locke",
+      "text": "You made weight the reason for her hand to stay. She changed the cup and kept her hand there anyway."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine",
+      "text": "I like that you found out whom the whistle called by walking into the kitchen yourself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Morvern Callar",
+      "text": "I had already decided he wanted the tin. I like that you left him the note and left yourself holding something you hadn’t meant to keep."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "David Locke",
+        "lang": "pt",
+        "line": "Minha filha me trouxe um copo de água na cama. Fingi que era pesado demais e ela ficou segurando o fundo. Na noite seguinte o copo era de plástico. Ela segurou do mesmo jeito.",
+        "translation": "My daughter brought me a glass of water while I was in bed. I pretended it was too heavy and she kept holding the bottom. The following night the cup was plastic. She held it the same way."
+      },
+      {
+        "id": "P2",
+        "voice": "Catherine",
+        "lang": "es",
+        "line": "Mi hija aprendió a llamar al perro con mi silbido. Anoche silbó y fui yo la que volvió a la cocina. Tenía las manos en la masa y me pidió que le apartara el pelo de los ojos. Cuando terminé, mantuvo la cabeza inclinada.",
+        "translation": "My daughter learned to call the dog with my whistle. Last night she whistled and I was the one who came back to the kitchen. She had her hands in the dough and asked me to move her hair out of her eyes. When I finished, she kept her head tilted."
+      },
+      {
+        "id": "P3",
+        "voice": "Mathilde",
+        "lang": "cs",
+        "line": "Druhý den jsem jí řekla, že už jsem jedla. Přesto otočila židli ke zdi a otevřela si vlastní krabičku. Když jsem ji uslyšela polknout, cvakla jsem propiskou. Chtěla jsem, aby to slyšela.",
+        "translation": "The next day I told her that I had already eaten. Even so, she turned her chair toward the wall and opened her own little box. When I heard her swallow, I clicked the ballpoint pen. I wanted her to hear it."
+      },
+      {
+        "id": "P4",
+        "voice": "Morvern Callar",
+        "lang": "sv",
+        "line": "Nästa gång jag såg honom stod han på tå vid en hylla. Jag tog ner burken han sträckte sig efter. Han bad mig hålla undan den medan han läste lappen bakom den.",
+        "translation": "The next time I saw him, he was standing on tiptoe by a shelf. I took down the tin he was reaching for. He asked me to hold it out of the way while he read the note behind it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "David Locke",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Catherine",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mathilde",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Morvern Callar",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "cs",
+  "line": "Druhý den jsem jí řekla, že už jsem jedla. Přesto otočila židli ke zdi a otevřela si vlastní krabičku. Když jsem ji uslyšela polknout, cvakla jsem propiskou. Chtěla jsem, aby to slyšela.",
+  "translation": "The next day I told her that I had already eaten. Even so, she turned her chair toward the wall and opened her own little box. When I heard her swallow, I clicked the ballpoint pen. I wanted her to hear it."
+}
