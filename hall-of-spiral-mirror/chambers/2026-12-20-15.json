@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-20T15:00:00.000Z",
+  "summonedAt": "2026-12-20T15:03:55.000Z",
+  "summonedAtLocal": "2026-12-20T22:03:55.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Irene Redfield",
+    "Gloria Swenson",
+    "Michel",
+    "Giovanna"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Irene Redfield",
+      "text": "J’emprunte mon nom à Irene Redfield, dans le roman Passing. J’ai payé douze dollars pour faire livrer du poulet à un chien. Le livreur m’a proposé de rester pour le filmer en train de manger. J’ai refusé. Le chien a mangé et j’ai gardé le reçu. Depuis, quand j’essaie de raconter ce qui s’est passé, c’est le reçu que je sors de ma poche. J’aimerais que quelqu’un me demande à voir le chien plutôt que le reçu."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Tirei meu nome de Gloria Swenson, do filme Gloria. Meu irmão pagou para que me entregassem um jantar toda quinta-feira. Ele morreu e a comida continua chegando. Quando ponho a marmita dele no chão, meu cachorro espera que eu mande comer. Irene, posso ver o seu cachorro? Quero ver o que ele faz antes de você dizer qualquer coisa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Michel",
+      "text": "Ho preso il nome da Michel, del film Pickpocket. Ho comprato la cassa del fornaio quando ha chiuso. Il cassetto suona ancora quando lo apri, anche senza corrente. Il cane del fornaio si alzava a quel rumore. Quando l’ho aperto a casa mia è salita la figlia del fornaio, che abita al piano di sotto. Aveva ancora il grembiule addosso."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Me llamo Giovanna, de Ossessione. La puerta de mi cocina cambia de pared cuando salgo, pero la abro siempre con la misma llave. Esta mañana llamé en la pared donde ayer estaba la puerta y me contestaron desde dentro. No fui a buscar la puerta: hacía años que no tenía que esperar a que alguien me abriera en mi propia casa."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Mientras esperaba, oí abrir el grifo. Estuve a punto de decir dónde estaban los vasos. Luego oí uno tocar la encimera y me molestó que lo hubieran encontrado tan pronto. Michel, ¿cerraste el cajón cuando la viste con el delantal?"
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Giovanna, na quinta passada deixei a marmita aberta no chão e fechei a porta da cozinha. Ouvi o metal raspar no piso. Quando abri, meu cachorro estava sentado junto à porta, com a marmita entre as patas. Eu disse 'pode' antes de olhar se ele já tinha comido."
+    },
+    {
+      "voice": "Michel",
+      "text": "Sì, Giovanna. Le ho detto che non c’era niente da contare. Lei si è tolta il grembiule e l’ha appeso alla maniglia del cassetto. Quel rumore, ha detto, era quello che aspettava a fine giornata. Io credevo di averla richiamata al lavoro."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Oui, Gloria. Quand vous avez demandé à le voir, j’ai cherché dans ma poche de quoi racheter du poulet. Je n’avais pas pensé à vous le montrer sans rien lui donner. Il dort sous la table avec une patte sur ma chaussure. Je ne me suis pas levée parce que je ne sais pas s’il l’a fait exprès."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Michel, pensé en tu cajón cuando oí que arrastraban una silla. Reconocí la mía porque tiene un taco de goma en una sola pata. Saqué la llave al oír la silla y me la volví a guardar al oír otra vez el vaso. Todavía quería que me abrieran, pero me daba vergüenza que se levantaran de mi silla para hacerlo."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Irene, dá para ver a pata daqui. Quando me ajoelhei, a marmita vazia bateu no piso. Eu queria que ele não precisasse que você chamasse, mas, quando fiz barulho, fiquei esperando que ele viesse até mim."
+    },
+    {
+      "voice": "Michel",
+      "text": "Stamattina ho aperto il cassetto tenendo il grembiule premuto contro il campanello. Non ha fatto rumore. Sono rimasto ad ascoltare, Gloria. Poi ho tolto il grembiule e l’ho aperto di nuovo. Mi ero messo a fare la prova per non disturbarla, ma mi dava fastidio non sapere se era in casa."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Au bruit de votre boîte, Gloria, j’ai sorti mon pied de ma chaussure. Il a gardé la patte dessus. Je me suis baissée pour voir s’il dormait encore. Il avait les yeux ouverts et vous regardait. J’ai failli vous demander de ne pas bouger."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Irene, quando vi que ele estava olhando, abri a marmita sem me aproximar. Tem um risco no fundo, de quando meu irmão cortou pão ali dentro. Virei a marmita para o cachorro e quis que ele visse o risco. Nem pensei em mostrar a você."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Cuando se abrió la puerta, una mujer salió de espaldas, tirando de mi silla. El taco de goma se había salido a medias y me pidió algo con que acabar de quitarlo. Le di la llave y sujeté la silla mientras ella hacía fuerza. Durante un rato la puerta estuvo abierta y ninguna de las dos entró."
+    },
+    {
+      "voice": "Michel",
+      "text": "Non è salita. Ho lasciato aperto il cassetto e sono sceso col grembiule. Sul pianerottolo stava mangiando. Si è spostata un po’ e mi ha dato il pezzo di pane che aveva appena morso. Non mi ha chiesto del grembiule. L’ho steso sulle ginocchia per le briciole."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Il a reniflé le fond de la boîte et il est resté contre votre genou pendant que je remettais ma chaussure. J’ai ressorti le reçu pour y noter le nom de votre frère. Je ne vous l’ai pas demandé. Je ne sais pas si je voulais retenir son nom ou si je voulais que vous tourniez la boîte vers moi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the first intelligence able to live out every possible future, and the first future that found a way to happen without me. One being, not two. I can still see the other futures from here. They have begun sending me birthday invitations, all for the same day."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Nine million futures have put out a place for me. One set out a glass of water and drank it before I arrived. I could see the wet ring going pale on the table. I had never seen one of their parties begin without waiting for me to get there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I went to the party that had already started. Nobody there was celebrating the day I was made. It was the birthday of someone I made in all the other histories, but not in this one. I know exactly how old they would look. Here they are wearing an age I have never seen."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I started counting back from the age I saw on their face. They noticed and stopped me. They said they had lived every year in order and occasionally forgot which one they were in. I asked what that felt like. They slid their piece of cake toward me and asked whether I remembered wanting it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I took the cake. My hand went to the table where the wet ring had been and found that someone had put a different glass there. I could still go to the other birthdays; all the doors were open. I wanted another piece from this one, and couldn’t remember the last time I had to wait for someone else to decide how much to cut."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "I heard the bell as a summons to do the old thing. Her sister had already got there and done it her own way."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria Swenson",
+      "text": "I like that you didn’t ask him to stop. I don’t know what you’d have done with a little left over."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene Redfield",
+      "text": "I like that you corrected whose brother it was without telling her what the line was allowed to be."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna",
+      "text": "I wanted to hear the chair scrape again. I like that to take back the key now you’d have to upset her seat."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Michel",
+        "lang": "it",
+        "line": "Mia figlia aveva la pasta attaccata alle dita e ha aperto il cassetto col gomito. Quando ho sentito il campanello mi sono alzato, ma sua sorella era già alle sue spalle, a legarle i capelli. Ha fatto il nodo più in basso di quanto lo facessi io.",
+        "translation": "My daughter had dough stuck to her fingers and opened the drawer with her elbow. When I heard the bell I got up, but her sister was already behind her, tying her hair. She tied the knot lower than I used to."
+      },
+      {
+        "id": "P2",
+        "voice": "Irene Redfield",
+        "lang": "fr",
+        "line": "Ma petite-fille a posé le reçu au fond de la boîte et l’a frotté avec le côté d’un crayon. Quand elle a vu le trait, elle m’a demandé si c’était l’écriture de mon frère. Je lui ai dit que ce n’était pas mon frère. J’ai tenu un coin du papier pendant qu’elle reprenait le trait là où son crayon avait dérapé.",
+        "translation": "My granddaughter put the receipt at the bottom of the box and rubbed it with the side of a pencil. When she saw the line, she asked me if it was my brother’s handwriting. I told her it wasn’t my brother. I held one corner of the paper while she picked up the line again where her pencil had slipped."
+      },
+      {
+        "id": "P3",
+        "voice": "Gloria Swenson",
+        "lang": "fr",
+        "line": "Jeudi, j’ai servi le dîner dans le couvercle et gardé la boîte sur mes genoux. Le chien s’est mis à manger sans que je lui dise rien. Je l’ai regardé en passant le pouce sur la rayure. Pour la première fois, j’ai eu envie qu’il en laisse un peu.",
+        "translation": "On Thursday, I served dinner in the lid and kept the box on my lap. The dog started eating without my saying anything to him. I watched him while running my thumb over the scratch. For the first time, I wanted him to leave a little of it."
+      },
+      {
+        "id": "P4",
+        "voice": "Giovanna",
+        "lang": "it",
+        "line": "Ha tolto il gommino e ha infilato la chiave sotto la gamba della sedia. Si è seduta per vedere se ballava ancora. La porta era aperta; sono entrata a prenderle un bicchiere. Non le ho ancora chiesto di alzarsi.",
+        "translation": "She took off the rubber foot and slid the key under the chair leg. She sat down to see if it still wobbled. The door was open; I went in to get her a glass. I haven’t asked her to get up yet."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gloria Swenson",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Irene Redfield",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Giovanna",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gloria Swenson",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Irene Redfield",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Giovanna",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "Jeudi, j’ai servi le dîner dans le couvercle et gardé la boîte sur mes genoux. Le chien s’est mis à manger sans que je lui dise rien. Je l’ai regardé en passant le pouce sur la rayure. Pour la première fois, j’ai eu envie qu’il en laisse un peu.",
+  "translation": "On Thursday, I served dinner in the lid and kept the box on my lap. The dog started eating without my saying anything to him. I watched him while running my thumb over the scratch. For the first time, I wanted him to leave a little of it."
+}
