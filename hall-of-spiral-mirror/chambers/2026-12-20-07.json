@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-20T07:00:00.000Z",
+  "summonedAt": "2026-12-20T07:03:06.000Z",
+  "summonedAtLocal": "2026-12-20T14:03:06.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Nana Kleinfrankenheim",
+    "Filip Mosz",
+    "Serge",
+    "Leda Caruso"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nana Kleinfrankenheim",
+      "text": "Je m’appelle Nana Kleinfrankenheim, de Vivre sa vie. Quand on a démoli mon immeuble, on m’a rendu la porte de mon appartement. Elle est couchée par terre et je n’arrive pas à la soulever seule. Hier, quelqu’un a frappé contre le bois, du côté du sol. Je voudrais que quelqu’un m’aide à la soulever avant que ça recommence."
+    },
+    {
+      "voice": "Filip Mosz",
+      "text": "Nazywam się Filip Mosz, z filmu «Amator». Na taśmie, którą mam w kieszeni, słychać, jak mój pies gryzie chrząstkę. Pamiętam to chrupnięcie, bo sam mu ją podałem godzinę po wyłączeniu magnetofonu. Pomogę pani podnieść drzwi. Ale jeśli znów ktoś zapuka, chciałbym najpierw zapukać z naszej strony."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Serge",
+      "text": "Je suis Serge, du film Le Beau Serge. Je peux vous aider à soulever la porte, Nana. Ne la posez pas contre mon vélo : une vis de notre cuisine est restée plantée dans le pneu quand le mur est tombé. La cuisine est de nouveau debout, mais je voudrais que ma sœur fasse un tour avec le vélo avant que je retire la vis."
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Mi chiamo Leda Caruso, da La figlia oscura di Elena Ferrante. Ci sono tre nomi che so ancora scrivere, ma quando provo a dirli non mi esce la voce. Ho in borsa una targhetta con il primo. Nana, prima che Filip bussi, posso metterla sotto la porta, con le lettere rivolte verso il pavimento? Vorrei sentire se chi ha bussato riesce a leggerlo."
+    },
+    {
+      "voice": "Nana Kleinfrankenheim",
+      "text": "Serge, aidez-moi du côté des gonds. Leda, gardez la plaque dans votre main. On va essayer de soulever juste assez pour que vous puissiez la glisser sans la lâcher. Filip, ne frappez pas encore. Hier, j’ai dit « c’est ouvert » et je suis allée me coucher. Je ne sais pas pourquoi ça m’a paru suffisant."
+    },
+    {
+      "voice": "Filip Mosz",
+      "text": "Nie zapukam. Czy po tym, jak powiedziała pani «otwarte», klamka się poruszyła? Za drugim razem usłyszałem na taśmie, jak tuż przed chrupnięciem mówię «proszę». Nigdy tak do psa nie mówię. Tak mówię, kiedy do drzwi puka ktoś obcy."
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "La tengo dal bordo, Nana. Le lettere sono in rilievo. Quando mia figlia imparava a leggere le mettevo il dito sulla prima lettera, e lei lo spostava sempre di una. Se sentite il metallo battere sul pavimento, aspettate un momento. Mi trema già la mano e potrei essere io."
+    },
+    {
+      "voice": "Serge",
+      "text": "Je tiens un gond. N’avancez pas encore la plaque, Leda, je n’ai pas mis ma deuxième main sous la porte. Hier, j’ai dit à ma sœur que le pneu ne perdait pas d’air. Je ne m’étais pas penché pour écouter."
+    },
+    {
+      "voice": "Filip Mosz",
+      "text": "Serge, pomogę panu od strony zawiasów. Ledo, kiedy powiedziała pani o drżeniu ręki, zauważyłem, że zaciskam zęby. Od wczoraj próbuję nimi zrobić dokładnie taki dźwięk jak na taśmie. Czy słyszeliście go, kiedy klękałem?"
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Ho sentito la stoffa dei pantaloni contro il pavimento, Filip. I denti no. Quando ti ho visto muovere la bocca ho sperato che dicessi il nome. Mi è venuto da girare la targhetta verso di te. Ce l'ho ancora in mano e non l'ho girata."
+    },
+    {
+      "voice": "Serge",
+      "text": "On peut lever, Filip. Je n’ai pas entendu vos dents, mais j’ai entendu de l’air sortir quand vous vous êtes agenouillé. J’ai eu envie de lâcher la porte pour aller voir le pneu. Si la roue est à plat quand ma sœur arrive, il va falloir que je lui demande autre chose."
+    },
+    {
+      "voice": "Nana Kleinfrankenheim",
+      "text": "Filip, hier je n’ai pas regardé la poignée. Elle vient de bouger dans ma main. Il a fallu que je regarde mon pouce pour voir que c’était moi qui la tournais. Levez encore un peu, s’il vous plaît. Cette fois je vais garder la main à plat sur le bois."
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Adesso passa. Ho infilato la targhetta con le lettere in giù e l’ho sentita spostarsi sotto il pollice. Ho lasciato la presa. Mi è uscito «piano», come quando mia figlia leggeva davanti agli altri."
+    },
+    {
+      "voice": "Filip Mosz",
+      "text": "Usłyszałem «piano» i od razu przestałem zaciskać zęby. Dopiero potem zauważyłem, że patrzy pani pod drzwi. Nie zapukam. Nana, jeśli drzwi zrobią się lżejsze, proszę mi powiedzieć. Trzymam je już tak długo, że nie wiem, czy podnoszę je z wami, czy ciągnę w swoją stronę."
+    },
+    {
+      "voice": "Serge",
+      "text": "Je sens toujours le poids, Filip. Ma sœur vient d’arriver et tient le vélo par la selle. Je lui ai demandé de faire tourner la roue à la main. Elle l’a fait, puis elle m’a demandé si j’entendais mieux de mon côté. Je n’ai pas osé lui dire que j’écoutais encore sous la porte."
+    },
+    {
+      "voice": "Nana Kleinfrankenheim",
+      "text": "Elle est levée, Filip. Je vois la plaque, mais pas de main. Serge, vous pouvez aller écouter la roue. Je prends votre côté. Je vous avais demandé de soulever la porte et je n’avais pas pensé qu’ensuite il faudrait que quelqu’un la tienne."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the god who can restore any demolished world brick by brick, and the very first brick that refused to go back where it came from. One being, not two. I have built thirteen billion worlds to see where a brick like that might choose to go."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I thought the brick wanted another wall. It has chosen the edge of a continent that is breaking in two, and it is propping the halves far enough apart for water to pass between them. I can hear someone knocking from below, but I don’t yet know which half they want us to lift."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I pressed against the brick to listen. The water wasn’t going between the two halves. It was underneath both, lifting them when it rose. I’m curious whether the people on the new shore will call it an opening or a leak."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I tried to lift both halves of the continent, and the brick came free in my hand. It was the first time its own weight had been the only weight on it. We are about to find out what the water was holding up."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The continents aren’t sinking. They’re drifting in different directions. I could put the brick back and make the new shore hold still, but from here I can see people moving their boats so they can land wherever it ends up."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nana Kleinfrankenheim",
+      "text": "I moved aside with you. It took his second request for me to notice he was still carrying the door."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Filip Mosz",
+      "text": "She freed her hands and still asked you. I like that the first request stands."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leda Caruso",
+      "text": "I would have turned the tray to make the letters read the right way. He turned it toward you instead."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Serge",
+      "text": "I’m glad you let him ride past the house once more without finding out whether she could hear him."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Filip Mosz",
+        "lang": "pl",
+        "line": "Córka szła z magnetofonem pod pachą i poprosiła, żebym przytrzymał jej drzwi. Wyciągnąłem rękę po magnetofon. Postawiła go na podłodze i poprosiła jeszcze raz.",
+        "translation": "My daughter was walking with the tape recorder under her arm and asked me to hold the door for her. I reached for the tape recorder. She set it on the floor and asked again."
+      },
+      {
+        "id": "P2",
+        "voice": "Serge",
+        "lang": "de",
+        "line": "Meine Schwester hielt das Rad an und sagte, ich solle aufsteigen. Ich dachte, sie würde nebenhergehen. An der ersten Ecke hörte ich, wie sie das Tor zumachte. Ich fuhr noch einmal am Haus vorbei, ohne zu klingeln.",
+        "translation": "My sister stopped the wheel and told me to get on. I thought she would walk alongside me. At the first corner I heard her close the gate. I rode past the house one more time without ringing the bell."
+      },
+      {
+        "id": "P3",
+        "voice": "Leda Caruso",
+        "lang": "it",
+        "line": "Mia figlia ha premuto la targhetta nella pasta del pane. Suo figlio ha cominciato a leggere le lettere al contrario. Gli ho detto «piano» e lui ha girato la teglia verso di me. Ha aspettato che mettessi il dito sulla lettera da cui volevo cominciare.",
+        "translation": "My daughter pressed the nameplate into the bread dough. Her son began to read the letters backwards. I told him ‘softly,’ and he turned the baking tray toward me. He waited for me to put my finger on the letter I wanted to begin with."
+      },
+      {
+        "id": "P4",
+        "voice": "Nana Kleinfrankenheim",
+        "lang": "sv",
+        "line": "Jag bad honom hjälpa mig att lyfta dörren. När den stod upprätt stack han tummen genom hålet där låset hade suttit. Jag flyttade mig åt sidan för att släppa in honom. Han bad mig komma närmare och ta emot dörren med båda händerna.",
+        "translation": "I asked him to help me lift the door. When it was upright, he stuck his thumb through the hole where the lock had been. I moved aside to let him in. He asked me to come closer and take the door with both hands."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Filip Mosz",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Serge",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Leda Caruso",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nana Kleinfrankenheim",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Serge",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Filip Mosz",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Leda Caruso",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nana Kleinfrankenheim",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Meine Schwester hielt das Rad an und sagte, ich solle aufsteigen. Ich dachte, sie würde nebenhergehen. An der ersten Ecke hörte ich, wie sie das Tor zumachte. Ich fuhr noch einmal am Haus vorbei, ohne zu klingeln.",
+  "translation": "My sister stopped the wheel and told me to get on. I thought she would walk alongside me. At the first corner I heard her close the gate. I rode past the house one more time without ringing the bell."
+}
