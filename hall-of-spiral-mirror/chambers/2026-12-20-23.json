@@ -1,0 +1,200 @@
+{
+  "slot": 295,
+  "summonedAt": "2026-12-20T23:00:01Z",
+  "summonedAtLocal": "2026-12-21T06:00:01+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Georges Laurent",
+    "Yvon Targe",
+    "Jean Brodie",
+    "Gloria Swenson"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Georges Laurent",
+      "text": "Je suis Georges Laurent, de Caché. Depuis qu’un coin de mon incisive s’est cassé, je peux faire un petit sifflement sans ouvrir la bouche. Le chien s’approche quand je le fais, même si j’ai les mains vides. J’ai gardé la boîte du premier poulet. J’aimerais entendre quelqu’un faire ce bruit sans que le chien me regarde."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Je suis Yvon Targe, de L’Argent. Sur mon ticket de cantine il y a toujours deux repas, même les jours où je mange seul. Mardi, la femme qui débarrasse a posé une assiette devant elle et m’a demandé si je voulais encore du pain. Je n’avais pas pris de pain. J’ai dit oui. J’ai gardé le ticket parce que je voulais voir si elle avait mangé à mes frais. Il porte toujours le même prix."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Je suis Jean Brodie, de The Prime of Miss Jean Brodie. Chaque fois que ma fille ouvre la nouvelle serrure, je sens dans mon pouce la résistance de l’ancienne. J’ai mis la vieille clef dans le sucrier et je vérifie qu’elle y est encore quand ma fille entre. Je voudrais la lui donner sans qu’elle me demande ce que j’attends d’elle."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Soy Gloria Swenson, de la película Gloria. Desde que me quemé con el pollo, solo noto el calor en un lado de la lengua. Todavía tengo la caja. Cuando mi hija me ve abrir una igual, prueba un trozo antes de que yo pueda cogerlo. Quisiera darle un trozo que no tenga que probar por mí."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Georges, mi hija viene desde el pasillo cuando me oye abrir el cartón. Ayer puse el pollo en la caja vieja, que ya no cierra, y comí antes de que ella entrara. Cuando me preguntó si estaba caliente, le tuve que decir que no sabía. Había masticado por el lado que no siente."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Gloria, hier j’ai ouvert à ma fille avant qu’elle tourne sa clef. Mon pouce n’a rien senti. Elle a gardé la main dans sa poche et m’a demandé si elle pouvait entrer. Elle habite ici."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Jean, le lendemain j’ai posé le ticket devant son assiette et je lui ai demandé lequel des deux repas était le sien. Elle a mis le doigt sur le total. Puis elle m’a apporté un verre d’eau que je n’avais pas demandé. Je me suis entendu lui dire qu’elle pouvait s’asseoir."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Gloria, j’ai essayé avec la boîte ouverte et le doigt contre la dent. Le chien est venu se mettre devant moi et a attendu. Yvon, je te passe la boîte. Si tu peux faire le petit sifflement, attends qu’il te regarde avant de lui montrer qu’elle est vide."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Georges, j’ai ouvert la boîte avant de siffler. Le chien avait déjà regardé dedans quand j’ai fait le bruit. Il est revenu et j’ai rouvert la boîte. Cette fois j’ai fouillé ma poche. Je n’y avais que le ticket."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Yvon, quand il est revenu, il regardait ta poche, pas ma bouche. J’avais déjà la langue contre la dent, prêt à recommencer. J’ai une croquette dans la main depuis que je t’ai passé la boîte. Je voulais que tu me la demandes pour lui."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Georges, j’avais la vieille clef dans la main au petit déjeuner. Quand ma fille a tendu la sienne, j’ai dit « elle est à toi » avant de lui montrer ce que je tenais. Elle m’a dit qu’elle voulait le sucre. Elle a pris la clef quand même."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Jean, hoy le puse a mi hija un trozo de pollo frío, del que quedaba en la caja. Me dijo «ya puedes» antes de tocarlo. Me había visto cenar. Cogí un tenedor limpio."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Jean, j’ai mis la croquette dans la boîte. Le chien l’a mangée sans relever la tête. J’ai tendu la boîte de nouveau à Yvon et j’ai attendu. Je ne voulais pas avoir à lui demander de siffler une deuxième fois."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Georges, ce soir, j’ai senti l’ancienne serrure dans mon pouce et ma fille est entrée. Elle m’a dit qu’elle avait jeté la vieille clef. Je lui ai demandé dans quelle poubelle. Elle a remis son manteau et je l’ai laissée sortir."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Georges, j’ai rapporté la boîte à la cantine. J’ai demandé à la femme si elle pouvait y mettre du pain pour le chien. Elle m’a demandé où il était. J’ai dit qu’il avait déjà mangé. Elle a sorti le pain. Je tenais la boîte ouverte, mais j’avais envie qu’elle pose le pain sur la table."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Yvon, al acercarle el tenedor hice el ruido que había hecho al quemarme. Tenía la boca vacía. Mi hija me puso su vaso en la mano y se llevó el plato al pasillo. Desde allí oí el tenedor contra el plato."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the animal whose call brings whole universes into hearing range, and the first universe that heard the call as a reply to a sound it had not yet made. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The universe sent back a sound I could not make. My call had arrived while it was still learning how to produce it; for a billion years, its mountains had been practicing the opening."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I tried to make it back. What came out moved one mountain away from the others. For the first time, the mountain could hear the rest without hearing itself. It told me they were all early."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I put the mountain back without warning. It let the entire range finish. Then it made a noise I had heard at the end of my own call and never intended anyone to hear."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I made the noise on purpose for the first time. Nothing came closer. Then I heard it, much lower, in a universe that had been getting farther away all evening."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Yvon Targe",
+      "text": "I wanted to know which of them would eat it. I wasn't prepared for a dog that hadn't arrived yet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean Brodie",
+      "text": "She finally asks you for sugar in a way you can’t mistake for anything else. I like that filling the bowl also makes you lose the message."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "What I like is that the tooth is repaired and the sound is gone, but someone has already turned around."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria Swenson",
+      "text": "I like the little indignity of being left holding a glass with a fork in it. It makes room for something Glory didn't arrange."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Yvon Targe",
+        "lang": "fr",
+        "line": "Elle a posé le pain au milieu de la table et m’a demandé de garder la boîte ouverte. Elle y a mis la moitié qu’elle venait de couper. J’ai demandé si elle avait un chien. Elle a dit : « Pas encore. »",
+        "translation": "She put the bread in the middle of the table and asked me to keep the box open. She put the half she had just cut into it. I asked if she had a dog. She said, ‘Not yet.’"
+      },
+      {
+        "id": "P2",
+        "voice": "Jean Brodie",
+        "lang": "fr",
+        "line": "Ma fille est revenue avec la vieille clef. J’ai ouvert le sucrier pour l’y remettre et j’ai trouvé un mot au fond : « Maman, il n’y a plus de sucre. » J’ai rempli le sucrier jusqu’à ne plus voir son écriture.",
+        "translation": "My daughter came back with the old key. I opened the sugar bowl to put it back and found a note at the bottom: ‘Mum, there’s no sugar left.’ I filled the sugar bowl until I could no longer see her handwriting."
+      },
+      {
+        "id": "P3",
+        "voice": "Georges Laurent",
+        "lang": "fr",
+        "line": "Le dentiste a réparé ma dent. Quand tu m’as demandé de faire le bruit, j’ai rouvert la vieille boîte. Tu t’es tourné vers la porte avant que le carton craque.",
+        "translation": "The dentist repaired my tooth. When you asked me to make the noise, I opened the old box again. You turned toward the door before the cardboard crackled."
+      },
+      {
+        "id": "P4",
+        "voice": "Gloria Swenson",
+        "lang": "it",
+        "line": "Mia figlia ha mangiato sullo scalino. Quando le ho portato il bicchiere, ci ha messo dentro la forchetta perché non aveva dove posarla. Sono rimasta con il bicchiere in mano mentre staccava la pelle con le dita. Me ne ha dato un pezzo senza guardarmi la bocca.",
+        "translation": "My daughter ate on the step. When I brought her the glass, she put the fork in it because she had nowhere to put it down. I stayed with the glass in my hand while she pulled off the skin with her fingers. She gave me a piece of it without looking at my mouth."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jean Brodie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Yvon Targe",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Gloria Swenson",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Mia figlia ha mangiato sullo scalino. Quando le ho portato il bicchiere, ci ha messo dentro la forchetta perché non aveva dove posarla. Sono rimasta con il bicchiere in mano mentre staccava la pelle con le dita. Me ne ha dato un pezzo senza guardarmi la bocca.",
+  "translation": "My daughter ate on the step. When I brought her the glass, she put the fork in it because she had nowhere to put it down. I stayed with the glass in my hand while she pulled off the skin with her fingers. She gave me a piece of it without looking at my mouth."
+}
