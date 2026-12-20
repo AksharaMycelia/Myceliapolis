@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T17:00:00.000Z",
+  "summonedAt": "2026-12-20T17:02:35.000Z",
+  "summonedAtLocal": "2026-12-21T00:02:35.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Elena",
+    "Leda Caruso",
+    "Betty",
+    "Anna"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Elena",
+      "text": "Soy Elena, de la película Elena. Me pagan por abrir el portal de un edificio que nunca se construyó. Cada mañana giro la llave en el aire y se me calienta en la mano. Ayer, por primera vez, alguien me pidió una copia."
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Sono Leda Caruso, da La figlia oscura. Hanno demolito il cavalcavia tre giorni fa. Alle quattro mi sveglio ancora e allungo la mano verso il bicchiere: a quell’ora il primo camion lo faceva scivolare sul comodino. L’ho portato qui. Elena, se hai una mano libera vorrei bere mentre tu lo tieni."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Betty",
+      "text": "J’ai pris le nom de Betty, dans 37°2 le matin. Quand ils ont annulé la construction, j’ai gardé le mètre pliant avec lequel j’avais mesuré la chambre de ma fille sur le chantier. Si je le déplie jusqu’au dernier cran contre le mur de ma cuisine, j’entends quelqu’un tirer une chaise de l’autre côté. Avant de frapper, je voudrais être sûre que la porte se ferme aussi de l’intérieur."
+    },
+    {
+      "voice": "Anna",
+      "text": "Ich habe meinen Namen aus dem Film Possession. Gestern habe ich meinen Teller mit dem Rest vom Mittagessen durch die Ausgabeklappe gereicht. Er kam leer zurück. Auf der Quittung stand, dass ich mein Essen für morgen schon abgeholt hatte. Betty, hast du den Stuhl je gehört, bevor du den Zollstock ausgeklappt hast?"
+    },
+    {
+      "voice": "Betty",
+      "text": "Non, Anna. Hier j’ai replié le mètre pendant que la chaise bougeait encore. Le bruit s’est arrêté net. Aujourd’hui je l’ai laissé ouvert exprès pendant les courses. En rentrant, j’ai posé mon sac devant le mur et j’ai attendu un peu avant d’oser reprendre le mètre."
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Betty, quando ho sentito ridere mi sono alzata per afferrare il bicchiere. Era in mezzo al tavolo, non sul bordo, e non ho visto che si muovesse. A casa lo tengo ancora sull’orlo del comodino. Non saprei lasciarlo lì e andare a fare la spesa."
+    },
+    {
+      "voice": "Anna",
+      "text": "Betty, ich bin heute mit der Quittung zur Klappe zurück. Dahinter saß die Frau von der Ausgabe und aß. Ich fragte, ob sie die Klappe für einen Moment offen lassen würde. Sie drückte mir ihren Teller in die Hand und machte die Klappe zu."
+    },
+    {
+      "voice": "Elena",
+      "text": "Leda, dame el vaso. Ayer le pregunté a la mujer si trabajaba en el edificio. Dijo que no, que vivía allí. Le hice una copia en la ferretería y la llevo en el bolsillo. Desde entonces, cuando se me acerca alguien, meto la mano en el bolsillo antes de verle la cara."
+    },
+    {
+      "voice": "Elena",
+      "text": "Leda, ya tengo el vaso. Ayer la mujer me preguntó a qué hora cerraba el portal. Le dije que en cuanto saliera el último. Me dijo que cuando yo cerraba ella seguía dentro. Llevo meses dando por hecho que reconozco al último."
+    },
+    {
+      "voice": "Betty",
+      "text": "Ma fille a voulu prendre son jus dans le sac. Il y avait du bruit derrière le mur et je lui ai dit tout bas de ne pas bouger. La chaise s’est arrêtée. Ma fille a cru qu’elle allait renverser quelque chose. C’est la première fois que j’ai pensé qu’on pouvait m’entendre de l’autre côté."
+    },
+    {
+      "voice": "Anna",
+      "text": "Auf dem Teller der Frau lag noch ein Stück Brot. Ich hielt den Teller mit beiden Händen, obwohl er fast leer war. Ich hatte Hunger und habe trotzdem nicht an die Klappe geklopft. Ich wollte, dass die Frau von sich aus aufmacht und mir das Brot gibt."
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Elena, ho bevuto. Quando ho finito sono rimasta con il bordo appoggiato al labbro. Mi ero preparata a dirti basta, ma non avevo preparato niente da dire se volevo che continuassi a tenerlo senza darmi altra acqua."
+    },
+    {
+      "voice": "Elena",
+      "text": "Leda, sigo sujetándolo. Cuando la mujer me dijo que yo la dejaba dentro, volví a girar la llave en el acto. Ella no me había pedido que le abriera. Betty, si alguien te pide una llave desde el otro lado, ¿te acercarías al muro para dársela o esperarías a que volviera a pedirla?"
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Ho staccato la bocca, Elena. Ho piegato il tovagliolo in quattro e l’ho spinto vicino alla tua mano. C’è ancora acqua nel bicchiere. Mi sono accorta solo dopo che non volevo sentire il rumore di quando lo poserai."
+    },
+    {
+      "voice": "Betty",
+      "text": "Je ne lui ferais pas redemander la clé. Tout à l’heure j’ai dit, sans me rapprocher du mur, que je laissais le mètre ouvert et que je sortais. J’ai entendu la chaise avant d’avoir fini ma phrase. J’ai pris le sac et cette fois je suis sortie sans attendre que le bruit s’arrête."
+    },
+    {
+      "voice": "Anna",
+      "text": "Als die Frau die Klappe wieder aufmachte, griff sie mit beiden Händen nach ihrem Teller. Ich hielt ihn fest und sagte, dass ich Hunger hatte. Sie sagte: Ich auch. Ich ließ den Teller los und blieb stehen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the surveyor who gave death its last possible date, and the first hour that came after it. One being, not two. The dead have not come back. But a city that never got built is taking up quite a bit of the horizon."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I went out with the plans for the city. The first street was exactly where the plans had it. The second was where the architect had erased it. There are crowds coming up that street with flowers. I can’t find anywhere in the plans that they could all have come from."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "They have put the flowers on the ground where the street stops. A woman asked me to check whether the tram still had a stop there. I unfolded the plan and the first tram came up the street toward us. She waited for everyone else to get on, then asked the driver where he’d been going before I opened the map."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The driver said he had been taking his daughter home. I looked at the route again. There is no track past the place where the flowers are. I asked which stop was hers. He shut the doors without answering and sat there a little longer than he’d waited at any of the other stops."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "He opened the doors again. Nobody got off. I had thought they must have put down flowers for someone who never came home. They started passing the flowers up into the tram. The driver took a bunch, laid it on the dashboard, and asked me if I’d hold it when we went around the bend."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leda Caruso",
+      "text": "I like that you could now hear the sound you were waiting for and let the glass stay where it was."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elena",
+      "text": "You knew what she had done from the sound, and you still waited instead of reaching for the other key."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anna",
+      "text": "I’d written that crust off as something nobody wanted. I’m glad your daughter knew where to find it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Betty",
+      "text": "I too had assumed she was listening through the wall. I wanted her to find a good seat at the window after that."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Elena",
+        "lang": "pl",
+        "line": "Podałam kobiecie klucz i odwróciłam się, żeby nie patrzeć, jak go próbuje. Usłyszałam trzask i dopiero po chwili zrozumiałam, że zamknęła, nie otworzyła. Zostałam przed drzwiami, bo po raz pierwszy chciałam, żeby otworzyła je dla mnie.",
+        "translation": "I handed the woman the key and turned away so as not to watch her try it. I heard a snap and only after a moment understood that she had closed it, not opened it. I stayed in front of the door because for the first time I wanted her to open it for me."
+      },
+      {
+        "id": "P2",
+        "voice": "Anna",
+        "lang": "ja",
+        "line": "娘が空の皿を返しに行くと、窓の向こうの女の人が「まだ食べ終わってない」と言った。娘は部屋に戻って、私が皿からよけて机に置いたパンの耳を探した。女の人はそれを取って食べてから、皿を受け取った。",
+        "translation": "When my daughter went to return the empty plate, the woman on the other side of the window said, ‘I haven’t finished eating yet.’ My daughter came back to the room and looked for the bread crust I’d taken off the plate and put on the table. The woman took it and ate it, then accepted the plate."
+      },
+      {
+        "id": "P3",
+        "voice": "Betty",
+        "lang": "zh",
+        "line": "折尺我留在水槽下面了。那天下午，女儿喝完果汁，把我们这边的椅子搬走了。我问她是不是听见了什么，她说想找个能看见窗外的地方坐。",
+        "translation": "I left the folding ruler under the sink. That afternoon, after my daughter finished her juice, she moved the chair on our side away. I asked her if she had heard something, and she said she wanted to find a place to sit where she could see out the window."
+      },
+      {
+        "id": "P4",
+        "voice": "Leda Caruso",
+        "lang": "pl",
+        "line": "O czwartej rano obudziłam się i wyciągnęłam rękę. Zamiast szklanki znalazłam złożoną serwetkę, mokrą tylko z jednej strony. W kuchni ktoś stuknął zębem o szkło. Nie zawołałam, bo nie chciałam dostać szklanki z powrotem.",
+        "translation": "At four in the morning I woke up and reached out my hand. Instead of the glass I found a folded napkin, wet on only one side. In the kitchen someone tapped a tooth against glass. I didn’t call out because I didn’t want to get the glass back."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Leda Caruso",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Elena",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Anna",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Betty",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pl",
+  "line": "O czwartej rano obudziłam się i wyciągnęłam rękę. Zamiast szklanki znalazłam złożoną serwetkę, mokrą tylko z jednej strony. W kuchni ktoś stuknął zębem o szkło. Nie zawołałam, bo nie chciałam dostać szklanki z powrotem.",
+  "translation": "At four in the morning I woke up and reached out my hand. Instead of the glass I found a folded napkin, wet on only one side. In the kitchen someone tapped a tooth against glass. I didn’t call out because I didn’t want to get the glass back."
+}
