@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T09:00:00.000Z",
+  "summonedAt": "2026-12-20T09:00:39.000Z",
+  "summonedAtLocal": "2026-12-20T16:00:39.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Leda",
+    "Patricia Franchini",
+    "Bob",
+    "Julien Sorel"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Leda",
+      "text": "Mi chiamo Leda, da La figlia oscura. Mi pagano ancora per portare la colazione a una casa che hanno demolito. Stamattina mi sono seduta sul gradino rimasto e ho mangiato l’uovo. Il piattino è qui con me. Domani vorrei che la donna che mi paga venisse a vedermi."
+    },
+    {
+      "voice": "Patricia Franchini",
+      "text": "Je m’appelle Patricia Franchini, d’À bout de souffle. Un jour, au restaurant, je me suis brûlé le bout de l’index sur mon assiette. Je ne sens toujours rien à cet endroit. En sortant, la caissière m’a rendu deux euros alors que je n’avais rien donné. J’ai gardé la pièce. Je voudrais que quelqu’un ici me la prenne sans me servir à manger."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bob",
+      "text": "Soy Bob, de Bob le flambeur. Ayer la muchacha de la tienda le dio el pollo a mi perro en la acera. Era el pollo que yo había pagado para él. Cuando me lo contó, tuve ganas de pedirle que me devolviera el dinero. Me llevé la caja vacía. Todavía la tengo aquí."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Je prends le nom de Julien Sorel, dans Le Rouge et le Noir. Quand je fais le tour de ma chambre, il y a une lame de parquet de plus entre le lit et la porte. J’ai le mètre pliant de mon père dans ma poche. Leda, est-ce que vous resteriez sur le seuil pendant que je fais le tour ? Je ne veux pas avoir à compter moi-même cette fois."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Ce n’est pas pour que vous comptiez, Leda. Un soir, j’ai mis le lit en travers de la porte. Après mon tour, il y avait juste assez de place pour passer de côté. Au lieu de remettre le lit où il était, je me suis couché. Toute la nuit, j’ai écouté pour savoir si quelqu’un allait passer."
+    },
+    {
+      "voice": "Patricia Franchini",
+      "text": "Bob, est-ce que vous ouvririez la boîte ? Je voudrais y laisser tomber mes deux euros. À la caisse, la femme a posé la pièce sur mon index. Je l’ai vue faire et j’ai quand même cherché la pièce sur le comptoir. Cette fois je voudrais l’entendre tomber."
+    },
+    {
+      "voice": "Bob",
+      "text": "La abro. Voy a quitar el papel del fondo para que se oiga. Debajo está la raya que hice con la uña antes de salir de la tienda. Cuando la muchacha me devolvió la caja, miré primero la raya, para ver si era la mía. Todavía no le había preguntado si el perro se lo había comido todo."
+    },
+    {
+      "voice": "Leda",
+      "text": "Mi siedo sulla soglia, Julien. Non mi alzerò per farla passare. Stamattina, quando ho visto arrivare la donna che mi paga, mi sono alzata e le ho lasciato libero il gradino. Lei è passata oltre. Non c’era una porta dietro di me, e l’ho fatto lo stesso."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "J’ai fait le tour. La lame neuve s’arrête à votre talon. J’ai sorti le mètre pour voir si je pouvais m’asseoir à côté de vous sans que vous ayez à bouger. Je le replie. Je peux m’asseoir à côté de vous ?"
+    },
+    {
+      "voice": "Leda",
+      "text": "Sì, si sieda. Il piattino lo appoggio sul ginocchio dall’altra parte. Stamattina mi sono accorta che avevo teso il piattino alla donna prima ancora di salutarla. Domani vorrei riuscire a finire il boccone mentre mi guarda."
+    },
+    {
+      "voice": "Bob",
+      "text": "Dejo la caja abierta aquí, Patricia. Cuando salí de la tienda llamé al perro y no vino. La muchacha le dijo «aparta» para poder cerrar la puerta. Se apartó lo justo y se quedó en la acera. Yo ya había metido la mano en el bolsillo para pagar otra ración. La saqué antes de que ella se diera cuenta."
+    },
+    {
+      "voice": "Patricia Franchini",
+      "text": "J’ai entendu un petit coup. J’avais encore la pièce entre les doigts : c’était mon ongle contre le carton. Alors j’ai baissé la main et j’ai lâché la pièce de plus près. Je n’ai rien entendu cette fois. Je ne vais pas fouiller dans la boîte, Bob."
+    },
+    {
+      "voice": "Patricia Franchini",
+      "text": "J’ai encore la main au-dessus de la boîte. À la caisse, la femme a gardé la sienne ouverte après m’avoir rendu la pièce. J’ai attendu qu’elle la ferme pour m’en aller. Vous pouvez prendre la boîte maintenant, Bob. Je veux voir si j’arrive cette fois à ne pas rentrer la main dans ma poche."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Je me suis assis. Le mètre a cogné contre le seuil. Mon père frappait avec ce mètre contre le bois quand il entrait dans ma chambre. Il attendait toujours d’être dedans pour frapper. Je viens de refaire le bruit exprès, Leda, pour voir si vous alliez tourner la tête."
+    },
+    {
+      "voice": "Leda",
+      "text": "Ho abbassato la testa: credevo di avere urtato il piattino contro il gradino. C’è ancora un pezzetto di guscio sul bordo; lo stacco con l’unghia. Domani, se la donna non si ferma, la chiamo per nome. Anche se ho la bocca piena."
+    },
+    {
+      "voice": "Bob",
+      "text": "Cojo la caja sin inclinarla, Patricia. Iba a sacudirla para que oyeras la moneda. Ayer, cuando volví a llamar al perro, di con la uña en la tapa. Al ver que levantaba la cabeza dije «¿ves?». La muchacha ya había cerrado la puerta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the ruler of an empire with a different sky above each province, and the first migrating bird to fly across all of them without descending. One being, not two. The bird is past the twelfth sky now. On the ground, the thirteenth province has begun building a sky it thinks I’ll like."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The people of the thirteenth province have put another strip of sky in front of me every time I’ve flown across it. There is now enough space overhead for centuries of migration, and the people on the ground still think I’m only one field away."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I flew beneath the new strip instead of through it. There are people on ladders up here, and one of them has put down her hammer to watch me pass. The first hole in their sky is the width of her hand."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I’ve landed on the ladder where she left the hammer. The people below can’t see me from there and have started a new strip. I’m still on the ladder. I want to hear what she says to them when they ask how far away I am."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "She told them how many rungs she’d climbed. They asked her how much sky that was. I picked up the hammer in my beak and struck the ladder once. She looked down at the people on the ground first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Patricia Franchini",
+      "text": "I want to know what you expected the finger to feel before Bob noticed you had stopped."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leda",
+      "text": "I like that her bag got the place you made and you didn’t stop chewing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bob",
+      "text": "I like that neither of you waited to see which one of you she meant."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julien Sorel",
+      "text": "I would have asked whether she wanted me to leave. I like that you just moved your feet."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Patricia Franchini",
+        "lang": "sv",
+        "line": "Bob bar asken vågrätt hela vägen nerför trappan. Bakom oss tappade någon ett mynt. Jag stannade och sträckte fram det brända fingret. Bob hann ner ett steg till innan han märkte att jag inte längre gick bredvid honom.",
+        "translation": "Bob carried the box level all the way down the stairs. Behind us someone dropped a coin. I stopped and held out the burned finger. Bob got one more step down before he noticed that I was no longer walking beside him."
+      },
+      {
+        "id": "P2",
+        "voice": "Julien Sorel",
+        "lang": "fr",
+        "line": "Ma fille a frappé de l’intérieur avec le mètre de mon père. J’étais assis sur le seuil et je lui ai demandé si elle voulait être seule. Elle a dit non. J’ai retiré mes pieds du passage et elle est sortie.",
+        "translation": "My daughter knocked from the inside with my father’s folding ruler. I was sitting on the threshold and I asked her if she wanted to be alone. She said no. I took my feet out of the way and she went out."
+      },
+      {
+        "id": "P3",
+        "voice": "Bob",
+        "lang": "es",
+        "line": "Volví a la tienda con los dos euros en la caja. La muchacha salió a barrer y dijo «aparta» antes de levantar la vista. Nos apartamos los dos. La moneda sonó cuando puse la caja en el suelo.",
+        "translation": "I went back to the shop with the two euros in the box. The young woman came out to sweep and said ‘move aside’ before looking up. We both moved aside. The coin made a sound when I put the box on the ground."
+      },
+      {
+        "id": "P4",
+        "voice": "Leda",
+        "lang": "fr",
+        "line": "Je l’ai appelée la bouche pleine. Sans me lever, je lui ai fait de la place sur la marche. Elle y a posé son sac. J’ai fini de mâcher pendant qu’elle cherchait ses clés.",
+        "translation": "I called out to her with my mouth full. Without getting up, I made room for her on the step. She put her bag there. I finished chewing while she was looking for her keys."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Bob",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Patricia Franchini",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Leda",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Julien Sorel",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Je l’ai appelée la bouche pleine. Sans me lever, je lui ai fait de la place sur la marche. Elle y a posé son sac. J’ai fini de mâcher pendant qu’elle cherchait ses clés.",
+  "translation": "I called out to her with my mouth full. Without getting up, I made room for her on the step. She put her bag there. I finished chewing while she was looking for her keys."
+}
