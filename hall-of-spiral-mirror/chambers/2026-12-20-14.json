@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-20T14:00:00.000Z",
+  "summonedAt": "2026-12-20T14:00:05.000Z",
+  "summonedAtLocal": "2026-12-20T21:00:05.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Kate Croy",
+    "Dora",
+    "Lily",
+    "Eustacia Vye"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Kate Croy",
+      "text": "Je m’appelle Kate Croy. J’ai pris ce nom dans The Wings of the Dove. J’ai encore de l’huile tiède entre deux doigts. Mon chien a pris le poulet et l’a emporté sous la table. Le livreur tient mon reçu et attend que je lui dise si le chien a mangé. Je voudrais qu’il se baisse pour regarder."
+    },
+    {
+      "voice": "Dora",
+      "text": "Je m’appelle Dora, comme dans Central do Brasil. La première fois que ma mère m’a appelée madame, j’ai trouvé une porte à côté de l’évier. J’y ai mis le tabouret qu’elle m’avait fait quand j’étais petite. Ça fait trois jours que j’attends qu’elle demande où il est."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lily",
+      "text": "Mi chiamo Lily, da Trouble in Paradise. Quando un’altra persona beve dal mio bicchiere, a me passa la sete. Dora, se vuoi bere, te lo do. Prima di ridarmelo, dimmi solo se hai ancora sete."
+    },
+    {
+      "voice": "Eustacia Vye",
+      "text": "Je m’appelle Eustacia Vye, de The Return of the Native. Ma mère avait payé le boulanger pour qu’il me donne une miche tous les matins. Les jours où je ne venais pas, il la déposait à l’hôpital. La dernière fois que j’y suis allée, une femme de l’hôpital attendait devant la boulangerie. Elle m’a dit qu’elle espérait que je ne viendrais pas. J’ai encore cette miche dans mon sac."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "Eustacia, quand le livreur s’est baissé, le chien a lâché le poulet. Le livreur a mis sa main sous la table, paume ouverte, et le chien s’est mis à lui lécher les doigts. J’ai failli lui dire qu’il ne regardait pas au bon endroit. Je lui avais demandé de regarder le chien, pas le poulet."
+    },
+    {
+      "voice": "Eustacia Vye",
+      "text": "Kate, j’ai tendu mon sac à la femme devant la boulangerie. Je pensais qu’elle attendait que je lui donne le pain. Elle m’a dit : « Non. Si vous ne venez pas, c’est moi qui le coupe. » J’ai gardé le sac ouvert. Je voulais qu’elle me demande de le refermer."
+    },
+    {
+      "voice": "Dora",
+      "text": "Lily, j’ai bu et j’ai encore soif. Quand ma mère m’a vue boire debout, elle m’a dit de m’asseoir. J’ai regardé l’endroit où je laissais le tabouret. Elle a regardé aussi, puis elle m’a dit que je pouvais rester debout si je préférais."
+    },
+    {
+      "voice": "Lily",
+      "text": "Dora, a me è passata prima che tu abbassassi il bicchiere. Quando mi hai detto che avevi ancora sete, per un attimo ho creduto che ti sbagliassi. Avevo già avvitato il tappo della bottiglia. Aspetta che lo sviti."
+    },
+    {
+      "voice": "Dora",
+      "text": "Attends, Lily. J’ai demandé à ma mère si elle voulait la moitié de ce qui restait dans le verre. Elle a dit oui et a ouvert la porte à côté de l’évier. J’ai cru qu’elle allait chercher le tabouret. Elle est revenue avec un deuxième verre."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "Eustacia, je n’ai pas demandé mon reçu, mais le livreur me l’a mis dans la main. J’avais tendu la main sous la table pour que le chien me lèche les doigts à moi. J’ai refermé la main sur le reçu pour que le livreur ne comprenne pas que j’attendais encore."
+    },
+    {
+      "voice": "Lily",
+      "text": "Aspetto. Quando tua madre ha detto di sì, volevo che bevesse dal mio bicchiere. A me era già passata la sete. Volevo vedere se passava anche a te, senza che tu bevessi più. Mi sono accorta che le stavo già indicando il tuo bicchiere."
+    },
+    {
+      "voice": "Eustacia Vye",
+      "text": "Kate, la femme m’a montré comment elle tient la miche pour la couper. Elle l’appuie contre son tablier. J’ai cru qu’elle allait passer la main dans le sac et je l’ai refermé. Elle a fini son geste les mains vides."
+    },
+    {
+      "voice": "Dora",
+      "text": "Ma mère a suivi ton doigt, Lily. Elle a bu dans ton verre et j’avais encore soif. Elle a repris le deuxième verre pour l’emporter derrière la porte. J’ai laissé la porte ouverte et je l’ai regardée s’asseoir sur le tabouret. J’ai eu envie de lui dire que c’était moi qui l’avais mis là."
+    },
+    {
+      "voice": "Eustacia Vye",
+      "text": "Dora, j’ai failli lui dire que certains jours je ne venais pas chercher la miche exprès. Je lui ai dit seulement que je ne viendrais pas demain. Elle est entrée pour demander au boulanger de ne pas attendre midi avant d’apporter le pain. Par la vitrine, je l’ai vue se mettre à la place où je me tiens d’habitude."
+    },
+    {
+      "voice": "Lily",
+      "text": "Dora, ho svitato la bottiglia e ho bevuto un sorso prima di dartela. Non avevo sete. Mi ero dimenticata che l’acqua fosse così fredda. Tieni la bottiglia. Ti metto il tappo qui, accanto alla mano."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "J’ai essuyé mes deux doigts au dos du reçu et j’ai retendu la main. Je voulais voir si le chien viendrait même sans l’huile. Le livreur a dit : « Ça y est, il mange. » J’ai dit oui sans regarder le chien."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the cartographer who put every universe on a single map, and the first distance that map cannot measure. One being, not two. Two galaxies have come to rest in the same place. Half the telescopes report they are touching. In the other half, a third galaxy is growing between them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I went to the third galaxy. The first observatory there has two open ends and only one lens. The astronomer keeps moving the lens from one end to the other. She told me she has never seen both of her skies in the same night. I have brought her a second lens."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "She fitted my lens and gave me her usual eyepiece. I looked in and saw her observatory on a planet in the first sky. She looked into the other one and saw it in the second. She took my lens out. I was still looking at the observatory, but there was nobody on the far end to tell me where it was."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I asked her to look again. Instead she put her bare hand where my lens had been. A hand crossed the sky I was looking at, and for a moment it covered everything except a yellow star. I told her what she had left visible. She said she had been trying to find the edge of the tube."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I took my eye away. She put hers back, but she didn’t ask me to move my hand. I had set it on the rim where hers had been. Below us, a whole hemisphere went dark behind my smallest finger. I asked her which finger to lift. She said, ‘First tell me what you can feel.’"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lily",
+      "text": "I’d have said she’d learned not to need your finger. I like that she was the one who put it back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eustacia Vye",
+      "text": "I thought she wanted you to stop cutting. I hadn’t thought to notice how cold her hand was."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "I like that she could feel when you had finished swallowing through the hand that hadn’t yet leaned on you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kate Croy",
+      "text": "I kept wanting to see what was under the table. It hadn’t occurred to me that it might sound different down there."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Kate Croy",
+        "lang": "pt",
+        "line": "Minha filha estendeu a mão debaixo da mesa. Pensei que estivesse chamando o cão, mas ela segurou meu dedo até eu me abaixar e então me entregou o recibo. Achei que ela ia perguntar se o cão tinha comido. Ela perguntou se eu conseguia ouvir a chuva dali.",
+        "translation": "My daughter reached out her hand under the table. I thought she was calling the dog, but she held my finger until I bent down and then handed me the receipt. I thought she was going to ask whether the dog had eaten. She asked if I could hear the rain from there."
+      },
+      {
+        "id": "P2",
+        "voice": "Dora",
+        "lang": "pt",
+        "line": "Minha mãe me pediu que segurasse o copo enquanto ela se levantava. Pousou a mão no meu ombro e eu levei o copo à boca. Ela esperou que eu engolisse para se apoiar em mim.",
+        "translation": "My mother asked me to hold the glass while she got up. She rested her hand on my shoulder and I brought the glass to my mouth. She waited for me to swallow before leaning on me."
+      },
+      {
+        "id": "P3",
+        "voice": "Lily",
+        "lang": "it",
+        "line": "Quando mia figlia ha imparato a bere dal bicchiere, le tenevo un dito sotto il mento. Un giorno me l’ha spostato e ha bevuto da sola. Quella sera mi ha preso la mano e si è rimessa il mio dito sotto il mento. Sul tavolo non c’era nessun bicchiere.",
+        "translation": "When my daughter learned to drink from a glass, I used to hold a finger under her chin. One day she moved it aside and drank by herself. That evening she took my hand and put my finger back under her chin. There was no glass on the table."
+      },
+      {
+        "id": "P4",
+        "voice": "Eustacia Vye",
+        "lang": "nl",
+        "line": "Ik liet mijn dochter zien hoe de vrouw het brood sneed, met de korst dicht tegen haar buik. Mijn dochter stak haar vingers tussen het brood en mijn schort. Ik hield het losser, maar ze liet haar hand zitten. Pas toen ik het brood neerlegde, voelde ik hoe koud haar vingers waren.",
+        "translation": "I showed my daughter how the woman cut the bread, with the crust held close against her belly. My daughter put her fingers between the bread and my apron. I held it more loosely, but she left her hand where it was. Only when I set the bread down did I feel how cold her fingers were."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lily",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Eustacia Vye",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Kate Croy",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lily",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Eustacia Vye",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Kate Croy",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "Minha mãe me pediu que segurasse o copo enquanto ela se levantava. Pousou a mão no meu ombro e eu levei o copo à boca. Ela esperou que eu engolisse para se apoiar em mim.",
+  "translation": "My mother asked me to hold the glass while she got up. She rested her hand on my shoulder and I brought the glass to my mouth. She waited for me to swallow before leaning on me."
+}
