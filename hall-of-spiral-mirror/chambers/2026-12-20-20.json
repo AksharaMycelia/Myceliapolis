@@ -1,0 +1,223 @@
+{
+  "slot": 292,
+  "summonedAt": "2026-12-20T20:00:22Z",
+  "summonedAtLocal": "2026-12-21T03:00:22+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Veda Pierce",
+    "Ruth Patchett",
+    "Célestine",
+    "Lola"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Veda Pierce",
+      "text": "Je m’appelle Veda Pierce, j’ai pris ce nom dans Mildred Pierce. Pendant l’examen, je voyais le pouce de la technicienne à travers la vitre. Chaque fois qu’elle appuyait, je levais la main. Elle m’a donné le tracé et m’a dit que mon oreille gauche entendait très bien. J’ai gardé le papier."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Me llamo Ruth Patchett; tomé el nombre de la novela The Life and Loves of a She-Devil. El repartidor se fue seguro de que el perro había comido. Le enseñé el plato vacío, pero no le enseñé los trozos que el perro había escupido. Todavía sujetaba uno, caliente, cuando me pidió que firmara."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Célestine",
+      "text": "Mi chiamo Célestine, da Il diario di una cameriera. Da quando è morta mia madre, alle sei di ogni mattina mi viene in bocca il sapore dell’uovo. Mio fratello mi ha detto che da quel giorno rompe il suo direttamente nel lavandino. Ho ancora la chiave di casa sua. Domani voglio entrare prima che lo rompa."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich heiße Lola, aus Fassbinders Film Lola. Seit der Operation rieche ich das Hähnchen nicht mehr. Am Dienstag hat der Fahrer hier seinen Schlüssel verloren. Der Hund fing erst an zu fressen, als der Mann unter den Tisch sah. Ich hatte den Schlüssel da schon gefunden. Wenn der Mann morgen kommt, will ich, dass er sich hinsetzt."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Lola, el mío se sentó porque le dije que tenía que buscar un bolígrafo. Volví a poner un trozo en el plato y el perro se acercó a lamerle una rodilla. Quise pedirle que le diera el trozo con la mano. En lugar de eso, le acerqué el plato al perro."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Ruth, quando ho chiesto la chiave a mio fratello gli ho detto che era per annaffiare la sua pianta. Da allora lui la lascia sul pianerottolo, così non devo entrare. Mi sono accorta che domani vorrei portarmi dietro l’annaffiatoio lo stesso."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ruth, ich habe beim Lieferdienst nach dem Mann gefragt. Die Frau wollte wissen, ob etwas gefehlt hat. Ich sagte ja, obwohl ich seinen Schlüssel in der Hand hatte. Sie hat mir für morgen ein zweites Hähnchen versprochen. Von dem Mann hat sie nichts gesagt."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Célestine, j’ai posé mon papier sur la chaise à ma gauche. Chez moi, tout le monde déplace cette chaise de l’autre côté avant de s’asseoir. Si tu veux regarder le papier, j’aimerais que tu la laisses où elle est."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Le petit trait au crayon dans la marge, c’est moi qui l’ai fait. En rentrant, j’ai entendu la porte du placard à ma gauche et j’ai levé la main. J’étais seule. J’ai quand même voulu le noter."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Veda, lascio la sedia dov’è. Mi chino per leggere il segno e la chiave che tengo in mano batte contro il legno. Mi accorgo che sto guardando la tua mano. La chiave l’avevo già tirata fuori prima di chinarmi."
+    },
+    {
+      "voice": "Lola",
+      "text": "Célestine, ich habe den Schlüssel heute neben den Napf gelegt und mich unter den Tisch gesetzt. Der Hund ließ beides liegen und roch an meiner Hand. Da war nichts drin. Ich habe die Hand trotzdem zugemacht, damit er noch ein bisschen weitersucht."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Lola, abrí la mano cuando oí cerrarse la puerta. El perro se comió el trozo de entre mis dedos. Todavía alcancé al repartidor en la escalera. Le enseñé el papel en lugar de la mano."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ruth, heute kam derselbe Mann. Ich gab ihm den Schlüssel noch an der Tür. Er setzte sich, um seiner Tochter zu schreiben, dass er ihn wiederhat. Ich legte ihm ein Stück Hähnchen auf einen Teller. Er schob mir den Teller hin, ohne vom Telefon aufzusehen."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Je n’ai pas entendu ta clé, Célestine. J’ai levé la main quand j’ai vu que tu la regardais. C’est après que j’ai entendu le bruit. Tu peux t’asseoir sur le papier."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Mi siedo sul foglio, Veda. Rimetto la chiave in tasca. Domani busso prima delle sei. Voglio che mio fratello venga ad aprirmi con l’uovo ancora in mano."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "El repartidor me dijo que el papel era mío. Le pedí que volviera a sentarse, esta vez sin darle un motivo. Me dijo que no podía y me ofreció un pañuelo de papel para la mano. Lo guardé sin usarlo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the astronomer who taught a million universes to eclipse one another, and the first eclipse that falls across a universe from which no light has ever come. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The eclipse passed over a planet that had never had a day. For the duration, the planet cast a shadow. Every observatory in its universe turned away from the stars to see what lay inside it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Inside that shadow the astronomers found another eclipse, still in progress. It passed over places the planet would not have for another ten billion years. I tried to find one that nobody had put a name on."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I found a planet no observatory had marked. I put my name on it so they wouldn’t find it. Half the observatories turned their instruments off. The other half started looking for who had written it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I took my name off the planet. One observatory kept tracking the space where it had been written. Ten billion years from now someone there has turned all their instruments to face me. I intend to be there when they switch them on."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "She knows exactly how narrow the chair is. I like that she moves over anyway."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Célestine",
+      "text": "I like that the second knock is the one he answers with a question. The door is already open."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Veda Pierce",
+      "text": "I like how quickly she erases the mark once it has got her what she wants."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth Patchett",
+      "text": "I like that it still needs holding down after the plate is gone, at least as far as the dog is concerned."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lola",
+        "lang": "de",
+        "line": "Meine Tochter stellte den Stuhl vor die Tür, weil sie dachte, er sei für den Fahrer. Als ich abends nachsah, saß sie selbst darauf und aß das Hähnchen mit den Fingern. Ich fragte, warum sie nicht reinkomme. Sie rückte zur Seite, obwohl der Stuhl zu schmal für uns beide war.",
+        "translation": "My daughter put the chair outside the door because she thought it was for the driver. When I checked that evening, she was sitting on it herself and eating the chicken with her fingers. I asked why she did not come inside. She moved to one side, although the chair was too narrow for both of us."
+      },
+      {
+        "id": "P2",
+        "voice": "Célestine",
+        "lang": "de",
+        "line": "Mein Bruder hielt ein Ei in der Hand, als er aufmachte. Ich bat ihn, es mir an den Mund zu halten, ohne es aufzuschlagen. Um sechs schmeckte ich es und klopfte noch einmal an die offene Tür. Diesmal fragte er, wer da sei.",
+        "translation": "My brother was holding an egg in his hand when he opened the door. I asked him to hold it against my mouth without cracking it. At six I tasted it and knocked once more on the open door. This time he asked who was there."
+      },
+      {
+        "id": "P3",
+        "voice": "Veda Pierce",
+        "lang": "nl",
+        "line": "Mijn kleindochter zette een streepje naast het mijne. Ik vroeg wat ze gehoord had. ‘Niets,’ zei ze, ‘ik wil dat je je hand weer op mijn knie legt.’ Toen ik mijn hand teruglegde, gumde ze haar streepje uit.",
+        "translation": "My granddaughter made a little mark next to mine. I asked what she had heard. ‘Nothing,’ she said, ‘I want you to put your hand on my knee again.’ When I put my hand back, she erased her little mark."
+      },
+      {
+        "id": "P4",
+        "voice": "Ruth Patchett",
+        "lang": "pt",
+        "line": "Quando minha filha vestiu meu casaco, achou no bolso o lenço de papel que eu não tinha usado. Dobrou o lenço e calçou com ele o prato do cachorro, que balançava. Quando ela tirou o prato, o cachorro pôs uma pata em cima do lenço.",
+        "translation": "When my daughter put on my coat, she found in the pocket the tissue I hadn't used. She folded the tissue and used it to steady the dog's plate, which was wobbling. When she took the plate away, the dog put a paw on top of the tissue."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Célestine",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Veda Pierce",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ruth Patchett",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Célestine",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Veda Pierce",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ruth Patchett",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Mein Bruder hielt ein Ei in der Hand, als er aufmachte. Ich bat ihn, es mir an den Mund zu halten, ohne es aufzuschlagen. Um sechs schmeckte ich es und klopfte noch einmal an die offene Tür. Diesmal fragte er, wer da sei.",
+  "translation": "My brother was holding an egg in his hand when he opened the door. I asked him to hold it against my mouth without cracking it. At six I tasted it and knocked once more on the open door. This time he asked who was there."
+}
