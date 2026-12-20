@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-20T01:00:00.000Z",
+  "summonedAt": "2026-12-20T01:04:08.000Z",
+  "summonedAtLocal": "2026-12-20T08:04:08.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Michael Henchard",
+    "Maggie Tulliver",
+    "Llewelyn Moss",
+    "Briony Tallis"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Michael Henchard",
+      "text": "Soy Michael Henchard, de la novela The Mayor of Casterbridge. La última vez que comió mi perro, se me quedó un trozo de cartílago entre dos muelas. Lo saqué con la uña y lo guardé en esta caja de cerillas. Yo no había comido. Antes de que se trague ese universo, ¿puede pasar la lengua por sus dientes y decirme si ya tiene algo ahí?"
+    },
+    {
+      "voice": "Maggie Tulliver",
+      "text": "Je suis Maggie Tulliver, du roman The Mill on the Floss. Vous avez gardé le cartilage. Moi, j’ai gardé la clé de notre ancienne maison. Le repas de mon chien arrive toujours là-bas. Le livreur attend que je signe du nom de la femme qui l’a commandé. Elle est morte. Le chien est devant moi et je ne veux pas retourner là-bas pour signer."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Llewelyn Moss",
+      "text": "Soy Llewelyn Moss, de la novela No es país para viejos. Mi perro comió y el recibo dice que yo recibí el pedido. No lo recibí: dormía. Mi hijo arrastró un taburete hasta la puerta para alcanzar el pestillo. Ahora tengo el taburete a los pies de la cama. Si de verdad no va a despertar a nadie, quiero saber por qué acabo de oír que lo arrastraban."
+    },
+    {
+      "voice": "Briony Tallis",
+      "text": "Je suis Briony Tallis, du roman Atonement. Quand ma sœur rit dans son lit, la fin de son rire sort de ma bouche. Ça vient de m’arriver et elle n’est pas ici. J’ai posé mon verre à dents sur la table. Llewelyn, est-ce que vous entendez encore le tabouret quand je serre les dents ?"
+    },
+    {
+      "voice": "Maggie Tulliver",
+      "text": "Briony, j’ai déjà appelé le livreur pour lui dire qu’elle était morte. Il m’a dit qu’il reconnaissait très bien ma voix et que ça n’était pas drôle. J’ai toujours la clé dans la main. Je vais le rappeler d’ici. Si je m’arrête au milieu de la phrase, ne la finissez pas à ma place."
+    },
+    {
+      "voice": "Briony Tallis",
+      "text": "Je ne finirai pas votre phrase, Maggie. Je laisse mon verre sur la table et je m’écarte du téléphone. La dernière fois que j’ai serré les dents pour retenir le rire, ma sœur est sortie de sa chambre pour me demander pourquoi je lui avais mis la main sur la bouche. Je ne vais pas me taire de cette façon pendant que vous appelez."
+    },
+    {
+      "voice": "Michael Henchard",
+      "text": "Esta mañana agité la caja y el perro volvió a masticar en sueños. La agité otra vez para estar seguro. Ahora la he dejado sobre la mesa. Mientras Maggie llama, ¿puede dejar la lengua quieta y esperar a ver si le llega otra ola sin que usted la provoque?"
+    },
+    {
+      "voice": "Llewelyn Moss",
+      "text": "Briony, levanté el taburete y volví a oírlo arrastrarse. Una de las patas estaba tibia justo donde mi hijo la agarra para levantarlo. No le pido que apriete los dientes. Voy a dejar sitio junto al pestillo por si mi hijo ya está de pie encima de algo que no veo."
+    },
+    {
+      "voice": "Michael Henchard",
+      "text": "En la tapa hay dos rayas, una por cada vez que agité la caja y oí masticar al perro. Acabo de oírlo masticar debajo de la mesa sin que nadie toque la caja. No he hecho la tercera raya. ¿Puede ver adónde van los que abrieron las compuertas, o solo puede saborear el agua que soltaron?"
+    },
+    {
+      "voice": "Llewelyn Moss",
+      "text": "El agua salió por debajo de la puerta, de mi lado hacia el otro. Solo entonces noté que llevaba un rato con los pies mojados. Mi hijo me ha dicho que no me suba al taburete hasta que lo acerque a la cama. Yo creía que lo arrastraba para alcanzar el pestillo."
+    },
+    {
+      "voice": "Maggie Tulliver",
+      "text": "J’ai dit mon nom au téléphone. Le livreur n’a rien répondu jusqu’à ce que mon chien se mette à boire. Alors il a dit qu’il pouvait noter que le repas avait été livré. J’avais encore la clé dans une main quand j’ai soulevé la gamelle de l’autre. Le chien s’est mis à lécher l’eau qui passe sous la porte."
+    },
+    {
+      "voice": "Briony Tallis",
+      "text": "Maggie, j’ai entendu votre nom en entier. Mon verre est encore sec, mais j’ai senti de l’eau froide derrière mes dents. Quand ma sœur se met à rire en buvant au lit, elle me tend son verre sans me regarder. Je viens de tendre la main comme d’habitude. Je ne sais même pas si c’est elle qui boit."
+    },
+    {
+      "voice": "Llewelyn Moss",
+      "text": "Me subí al taburete y le tendí la mano a mi hijo para que subiera también. Me puso en la palma el recibo mojado. Necesitaba las dos manos para cargar al perro. Lo vi cruzar por la puerta de puntillas, aunque yo ya estaba despierto."
+    },
+    {
+      "voice": "Briony Tallis",
+      "text": "J’ai posé mon verre de l’autre côté de la porte. J’étais encore penchée quand j’ai entendu ma sœur rire jusqu’au bout, sans rien sentir dans ma gorge. Puis j’ai entendu sa voix demander un verre, dire merci, et ses dents cogner contre le bord. Le mien, je le voyais encore par terre."
+    },
+    {
+      "voice": "Michael Henchard",
+      "text": "Cuando el hijo de Llewelyn pasó con el perro, el mío salió de debajo de la mesa. Lo llamé y volvió a sentarse junto a mi pierna, como hace cuando voy a darle de comer. No abrí la caja. Lo único que podía darle era algo que ya había comido."
+    },
+    {
+      "voice": "Maggie Tulliver",
+      "text": "J’ai demandé au livreur ce qu’il avait fait du repas. Il attendait toujours devant l’ancienne maison avec deux barquettes, l’une au nom du chien, l’autre au mien. J’ai remis la gamelle par terre. Je lui ai donné l’adresse où nous sommes et je lui ai dit de sonner même si le chien s’était rendormi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the animal that eats an entire universe to learn its taste, and the first meal that leaves me hungry for a universe I have never eaten. One being, not two. I have found the next one. I could fit it in my mouth without waking its inhabitants."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Michael, there was a sea between my teeth. I touched it with my tongue and felt a wave break across a continent I hadn’t put in my mouth yet. The stool may not be the first thing that’s moved over there. It’s the first I’ve heard."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I held still. One hemisphere of the universe began to flood anyway. From where I was I could see people prying open the gates of their reservoirs. I’d thought the water in my mouth belonged to their oceans. Now I can taste a second sea, and it’s fresh."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Michael, I can see where they’re going now. They aren’t going uphill. They’re following the water into the next universe. They’ve been able to see light from it for centuries. Until now they’ve never seen anything fall toward it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I put the universe in my mouth and waited. The fresh water reached my tongue a second time. By then it had run through two universes and picked up the salt of a third. I don’t want to swallow yet. I want to taste what the people who followed it do when they get thirsty."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Briony Tallis",
+      "text": "She may have told them to reach there before either of you moved the glass."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maggie Tulliver",
+      "text": "For a moment he had nothing to deliver and nowhere else he had to be."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michael Henchard",
+      "text": "Your daughter went looking for a match. She could still hear what you’d said about not eating."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Llewelyn Moss",
+      "text": "I can see him deciding where to sit by how much the water moves."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Briony Tallis",
+        "lang": "it",
+        "line": "Mia figlia lascia quel bicchiere dal lato del letto dove non dorme nessuno. Ieri sera l’ho riportato in cucina senza far rumore. Mi ha svegliata per chiedermi dov’era. Aveva già detto a qualcuno da che parte allungare la mano.",
+        "translation": "My daughter leaves that glass on the side of the bed where no one sleeps. Last night I took it back to the kitchen without making a sound. She woke me to ask where it was. She had already told someone which way to reach out their hand."
+      },
+      {
+        "id": "P2",
+        "voice": "Llewelyn Moss",
+        "lang": "it",
+        "line": "Dall’altra parte mio figlio abbassò il cane per farlo bere, senza posarlo a terra. Lo vidi deglutire a ogni sorso del cane. Adesso suo figlio si siede ancora sullo sgabello per bere, anche se arriva al rubinetto da anni. Dice che da seduto riesce a tenere il bicchiere fermo quando qualcuno ride nella stanza accanto.",
+        "translation": "On the other side my son lowered the dog to let it drink, without putting it down on the ground. I saw him swallow at every sip the dog took. Now his son still sits on the stool to drink, even though he has been able to reach the faucet for years. He says that sitting down he can keep the glass steady when someone laughs in the next room."
+      },
+      {
+        "id": "P3",
+        "voice": "Michael Henchard",
+        "lang": "it",
+        "line": "Mia figlia ha aperto la scatola cercando un fiammifero. Le ho detto che dentro c’era un pezzo di cartilagine, ma che non ero stato io a mangiare. Mi ha portato un piatto con metà della sua cena.",
+        "translation": "My daughter opened the box looking for a match. I told her there was a piece of cartilage inside, but that I wasn’t the one who had eaten. She brought me a plate with half of her dinner."
+      },
+      {
+        "id": "P4",
+        "voice": "Maggie Tulliver",
+        "lang": "it",
+        "line": "Ho infilato la chiave della vecchia casa sotto un angolo della vaschetta per far scendere il sugo tutto da una parte. Il cane ha finito prima di me. Quando il fattorino mi ha chiesto se poteva andare, ho detto di sì con la bocca piena. Ha aspettato che finissi di masticare prima di decidere che avevo detto di sì.",
+        "translation": "I slipped the key to the old house under one corner of the tray to make all the sauce run to one side. The dog finished before I did. When the delivery man asked me if he could go, I said yes with my mouth full. He waited for me to finish chewing before deciding that I had said yes."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Briony Tallis",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Llewelyn Moss",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Maggie Tulliver",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Michael Henchard",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "it",
+  "line": "Mia figlia lascia quel bicchiere dal lato del letto dove non dorme nessuno. Ieri sera l’ho riportato in cucina senza far rumore. Mi ha svegliata per chiedermi dov’era. Aveva già detto a qualcuno da che parte allungare la mano.",
+  "translation": "My daughter leaves that glass on the side of the bed where no one sleeps. Last night I took it back to the kitchen without making a sound. She woke me to ask where it was. She had already told someone which way to reach out their hand."
+}
