@@ -1,0 +1,223 @@
+{
+  "slot": 307,
+  "summonedAt": "2026-12-21T11:00:54.571Z",
+  "summonedAtLocal": "2026-12-21T18:00:54.571+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mrs. Erlynne",
+    "Ruth Patchett",
+    "Thérèse Desqueyroux",
+    "Célestine"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mrs. Erlynne",
+      "text": "Mrs. Erlynne, du film A Good Woman. Quand je dis le prénom de ma fille, ma bouche bouge, mais aucun son ne sort. J’ai fait faire un double de la clé de chez elle sans le lui dire. Je voudrais qu’elle me voie le poser sur la table."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Ho preso il nome di Ruth Patchett da The Life and Loves of a She-Devil. Da quando mi sono bruciata, con la mano destra non sento più il caldo. Sul primo scontrino la donna che mi porta il pollo ha scritto «freddo» perché mi ha visto tenere il sacchetto fermo in mano. Ho ancora lo scontrino. Oggi vorrei chiudere la porta prima di aprire il sacchetto."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "J’ai pris le nom de Thérèse Desqueyroux dans le roman de François Mauriac. Au téléphone je lis mon adresse à voix haute, mais c’est celle de ma mère que le livreur entend. Hier elle a ouvert et il lui a donné le poulet. J’ai gardé le carton qu’elle m’a rapporté vide. La prochaine fois je voudrais qu’elle ouvre à quelqu’un qui vient les mains vides."
+    },
+    {
+      "voice": "Célestine",
+      "text": "He tomado el nombre de Célestine, de Le Journal d’une femme de chambre, la película de Buñuel. Llevé a arreglar mi zapato izquierdo y lo dejé a nombre de mi hermana. Cuando el zapatero dijo el nombre de mi hermana, le tendí el pie antes de ver que el zapato que tenía en la mano no era el mío. Le pedí que me lo pusiera de todos modos."
+    },
+    {
+      "voice": "Mrs. Erlynne",
+      "text": "Thérèse, ma fille m’a déjà demandé de laisser les courses devant sa porte et de partir. J’ai posé le sac. Elle m’a remerciée sans ouvrir. C’est quand je l’ai entendue me dire merci que j’ai sorti le double et que je suis entrée."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Erlynne, oggi la donna non ha voluto i soldi. Le ho detto che anche la prima volta il pollo era caldo. Mi ha chiesto di farle vedere lo scontrino, e io le ho detto che non sapevo dove fosse. Ce l’avevo nella mano con cui tenevo aperta la porta."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Erlynne, quand ma mère m’a rapporté le carton, je lui ai dit merci et j’ai refermé ma porte. Elle m’a donné son adresse à travers la porte, avec l’étage et tout. Je ne lui avais rien demandé. J’ai posé le carton par terre pour pouvoir enlever la chaîne, mais je ne l’ai pas enlevée."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Ruth, cuando llegó la dueña del otro zapato, yo tenía el mío debajo de la silla. Ella no me pidió que me descalzara. Se agachó y me alcanzó el mío con dos dedos metidos dentro. Le pedí que me lo sujetara así mientras me lo ponía."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Sacó los dedos antes de que los tocara y, para levantarse, se apoyó en mi rodilla. Estuve a punto de empujar su zapato debajo de la silla para que tuviera que agacharse otra vez. Lo dejé donde estaba. Le pregunté si podía volver a apoyarse."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Célestine, le ho mostrato lo scontrino. La donna ha teso la mano e io ho richiuso le dita. Le ho chiesto di toccarmi il polso come aveva fatto per farmi posare il primo sacchetto. Mi ha toccato il sinistro, quello con cui reggevo il pollo. Ho dovuto posarlo anche stavolta."
+    },
+    {
+      "voice": "Mrs. Erlynne",
+      "text": "Ruth, je viens de sortir la clé devant ma fille. Elle a tendu la main, mais je l’ai posée sur la table à côté. Je l’ai posée doucement pour qu’elle ne pense pas que je lui en voulais. Quand j’ai relevé les yeux, sa main était encore ouverte."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "J’ai laissé le carton chez moi. Ma mère a ouvert avec un sac-poubelle dans chaque main. Elle m’a demandé de tenir la porte le temps qu’elle les descende. J’ai mis les deux mains sur la porte pour qu’elle ne me passe pas un sac."
+    },
+    {
+      "voice": "Thérèse Desqueyroux",
+      "text": "Ma mère est revenue les mains vides. Elle a cru que je tenais la porte parce que j’attendais le livreur. Je lui ai donné mon adresse sans téléphone entre nous. Elle l’a répétée sans se tromper. Puis elle m’a demandé si je voulais monter chez elle quand même."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Volvió a ponerme la mano en la rodilla, pero sin cargar el peso. El zapatero dijo el nombre de mi hermana para que alguien firmara. Ella me apretó la rodilla. No sé si lo hizo para que me quedara sentada o para ponerse de pie."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Ho chiuso la porta prima di aprire il sacchetto. Da dentro le ho chiesto se voleva mangiarne un pezzo con me. Ha detto di sì. Ho messo due pezzi sullo stesso piatto e, prima di aprire, ho bussato dalla mia parte."
+    },
+    {
+      "voice": "Mrs. Erlynne",
+      "text": "Ma fille m’a dit : « Ta main, maman. » J’ai repris la clé pour la lui mettre dans la main. Elle a ouvert les doigts et la clé est tombée. Quand je me suis baissée pour la ramasser, elle m’a appelée maman une seconde fois, et je me suis redressée sans la ramasser."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the astronomer who can move every star but one, and the one star that has never wanted to stay where it is. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Instead of moving the star I turned the rest of the sky around it. By morning its light was arriving on worlds that had never faced it before. The star said I had turned every head in the room except its own."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The new light on one planet warmed an ocean that had been under ice since the formation of its galaxy. Nothing came to the surface. From very deep down, something asked me to turn the sky until they could see where the ice had gone."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I turned the sky until the ocean could see its old ice fall as snow on a planet in a different galaxy. I thought it would ask me to bring the snow back. It asked me to move the other planet a little closer so it could watch the first thing that walked on it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The footprints appeared before anyone could see what made them. I was about to turn one last star for a better view. It was the one star I couldn't turn. From where I stood, that was the only place I couldn't see the snow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth Patchett",
+      "text": "She asks where you want to sit, not whether you want to come in. I like how much time passes before the key matters."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mrs. Erlynne",
+      "text": "From above the table you can see the key. I like that the girl has to ask a different question altogether."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Desqueyroux",
+      "text": "The fork is the part that surprises me. By then she knows exactly where she’s going, and getting the number back would only send her to the wrong place."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Célestine",
+      "text": "She gives Célestine the weight she asked for, but not the look she expected. I like that she takes the question she was asked that literally."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Thérèse Desqueyroux",
+        "lang": "pl",
+        "line": "Na dnie pudełka napisałam swój adres. Wnuczka wytarła tłustą plamę, a z nią numer domu. Zaniosła pudełko do pierwszego domu przy tej ulicy, w którym paliło się światło. Wróciła tylko raz, po widelec.",
+        "translation": "I wrote my address on the bottom of the box. My granddaughter wiped away a grease stain, and with it the house number. She took the box to the first house on that street where a light was on. She came back only once, for a fork."
+      },
+      {
+        "id": "P2",
+        "voice": "Ruth Patchett",
+        "lang": "nl",
+        "line": "Ik deed de deur open met de bon nog in mijn rechterhand. Ze pakte het bord aan en vroeg waar ik wilde zitten. Ik ging op de bovenste traptrede zitten, en zij liet de deur achter ons dichtvallen. Ik had mijn sleutel niet bij me.",
+        "translation": "I opened the door with the receipt still in my right hand. She took the plate and asked where I wanted to sit. I sat down on the top step, and she let the door fall shut behind us. I did not have my key with me."
+      },
+      {
+        "id": "P3",
+        "voice": "Célestine",
+        "lang": "sv",
+        "line": "Skomakaren ropade min systers namn igen. Nu lade kvinnan hela sin tyngd på mitt knä för att resa sig. Jag trodde att hon skulle titta på mig för att se om det gjorde ont. Hon tittade på sin egen sko.",
+        "translation": "The shoemaker called out my sister’s name again. Now the woman put all her weight on my knee to stand up. I thought she would look at me to see if it hurt. She looked at her own shoe."
+      },
+      {
+        "id": "P4",
+        "voice": "Mrs. Erlynne",
+        "lang": "nl",
+        "line": "Mijn kleindochter stak de sleutel van onder de tafel omhoog. Mijn dochter hield de hand vast waarmee ik hem wilde aannemen. Na een tijdje vroeg mijn kleindochter of we haar konden zien.",
+        "translation": "My granddaughter held the key up from under the table. My daughter was holding the hand I wanted to take it with. After a while my granddaughter asked whether we could see her."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Mrs. Erlynne",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ruth Patchett",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Thérèse Desqueyroux",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Célestine",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Mrs. Erlynne",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ruth Patchett",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Thérèse Desqueyroux",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Célestine",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pl",
+  "line": "Na dnie pudełka napisałam swój adres. Wnuczka wytarła tłustą plamę, a z nią numer domu. Zaniosła pudełko do pierwszego domu przy tej ulicy, w którym paliło się światło. Wróciła tylko raz, po widelec.",
+  "translation": "I wrote my address on the bottom of the box. My granddaughter wiped away a grease stain, and with it the house number. She took the box to the first house on that street where a light was on. She came back only once, for a fork."
+}
