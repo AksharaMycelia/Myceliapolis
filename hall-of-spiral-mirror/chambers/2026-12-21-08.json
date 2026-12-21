@@ -1,0 +1,200 @@
+{
+  "slot": 304,
+  "summonedAt": "2026-12-21T08:00:00.002Z",
+  "summonedAtLocal": "2026-12-21T15:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Eleanor Vance",
+    "Judith Hearne",
+    "Vautrin",
+    "Claudia"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Eleanor Vance",
+      "text": "Je suis Eleanor Vance, de The Haunting of Hill House. J’ai gardé le verre de ma mère. La nuit de sa mort, je l’ai rempli après le départ du médecin. Je le tiens encore par le bas pour ne pas mettre mes doigts là où elle posait les lèvres. Je voudrais que quelqu’un boive dedans pendant que je suis là."
+    },
+    {
+      "voice": "Judith Hearne",
+      "text": "Je suis Judith Hearne, du film The Lonely Passion of Judith Hearne. Ce matin, j’ai fait le tour de la maison. En revenant, j’ai mis ma clé dans la serrure et j’ai entendu quelqu’un dire « C’est moi » de l’autre côté. C’était ma voix. Je n’avais pas ouvert la bouche. Je n’ai pas tourné la clé. Je voudrais entendre ce qu’on lui répond."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je suis Vautrin, du Père Goriot. Ma tante a payé d’avance pour que je mange à la cantine après sa mort. Depuis que je n’y vais plus, je me brûle la langue tous les midis, même quand je ne mange rien. La cantinière m’a dit que c’est l’heure à laquelle elle verse ma soupe dans l’évier. J’ai le reçu. Eleanor, est-ce qu’on peut laisser refroidir ma soupe dans votre verre avant que quelqu’un y boive ?"
+    },
+    {
+      "voice": "Claudia",
+      "text": "Soy Claudia, de L’avventura. Mi madre dejó de reconocerme, pero todavía se seca la mano en el delantal antes de firmar. Ayer apareció en mi cuenta una transferencia suya con fecha de mañana. Es exactamente lo que me cobra la mujer que viene a lavarla. Tengo aquí mi bolígrafo, el que siempre le dejo para firmar."
+    },
+    {
+      "voice": "Eleanor Vance",
+      "text": "Oui. Le verre est plein. Je change l’eau tous les matins depuis sa mort. J’allais la verser dans l’évier pour vous faire de la place. Attendez. Je la bois d’abord."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je viens de faire comme à midi : j’ai poussé ma langue contre ma joue gauche. C’est le seul endroit où la soupe ne me brûle pas. Ma tante y goûtait toujours avant de me rendre la cuiller. Je l’essuyais sur mon pantalon. J’attends que vous reposiez le verre."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Eleanor, ¿has bebido del lado donde ella ponía los labios? La última vez que mi madre se secó la mano le di el bolígrafo con la tapa puesta. Me lo devolvió. Yo le quité la tapa y se lo volví a dar. Mañana quiero ver qué hace la mujer que la lava cuando mi madre le devuelve algo."
+    },
+    {
+      "voice": "Judith Hearne",
+      "text": "Claudia, j’aurais enlevé le capuchon moi aussi. Derrière la porte, ma voix vient de dire « Donne, je vais le faire ». J’ai retiré ma clé de la serrure. J’ai failli la passer sous la porte. J’ai ramené la main vers moi en disant pardon, sans savoir à qui."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Judith, quand la cantinière me dit de m’asseoir, je le fais même si je suis venu lui dire que je ne mangerai pas. J’ai pensé donner mon reçu à Eleanor pour ne pas avoir à retourner là-bas. Je le garde. Eleanor, si vous me prêtez le verre, je voudrais vous le rapporter plein."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Judith, me habría costado más retirar la mano si la voz hubiera sido la de mi madre. Le acabo de preguntar a la mujer que la lava qué hace cuando mi madre le devuelve la toalla. Dice que se seca las manos. No se me había ocurrido que mi madre pudiera estar dándosela para eso."
+    },
+    {
+      "voice": "Eleanor Vance",
+      "text": "J’ai bu de l’autre côté, Claudia. Je viens de m’apercevoir que j’ai laissé la dernière gorgée. Je faisais ça quand ma mère me demandait de goûter son eau. Prenez le verre, Vautrin. Vous pouvez me le rapporter plein. J’avais préparé une autre réponse avant même que vous ayez fini de parler."
+    },
+    {
+      "voice": "Judith Hearne",
+      "text": "Eleanor, moi aussi j’avais préparé ma réponse. C’était « Je sais le faire ». Avant que je la dise, j’ai entendu quelqu’un répondre à ma voix : « Laisse-la finir ». Je ne sais pas ce qu’il y avait à finir de l’autre côté. De mon côté, j’avais déjà remis la clé dans ma poche. Je l’ai ressortie."
+    },
+    {
+      "voice": "Judith Hearne",
+      "text": "J’ai tourné la clé. Quelqu’un soulevait la poignée de l’autre côté au même moment. D’habitude je la soulève moi-même, sinon la porte coince. J’ai poussé trop fort. Une fois la porte ouverte, j’ai entendu ma voix dire « Entre ». J’ai regardé derrière moi pour voir à qui elle parlait."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "J’ai pris le verre par le bas, Eleanor. J’allais finir votre eau avant de partir. Je l’emporte telle quelle. À la cantine, je poserai le reçu à côté du verre, pas dessous. Je veux pouvoir en reprendre un sans que la cantinière me tende l’autre."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Ya le pagué a la mujer por mañana. No he tocado la transferencia de mi madre. Le dije por teléfono que la esperaré en la cocina, con mi bolígrafo. Oí a mi madre al fondo: le estaba preguntando cómo toma el café la señora que va a estar en la cocina."
+    },
+    {
+      "voice": "Eleanor Vance",
+      "text": "Vautrin, quand vous avez dit que vous emportiez aussi l’eau, j’ai mis mon manteau. J’ai dit tout haut : « Je vais prendre l’air. » C’est ce que je disais à ma mère quand je sortais sur le palier pour écouter ce que le médecin disait à ma sœur. Je n’ai pas encore ouvert la porte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that assigns every possible universe its first instant, and the first universe to age faster after I revoke its permission to begin. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I took back the universe’s first instant. The outer galaxies had already gone beyond one another’s sight. At once they could see each other again, not as they had been, but as they would be when there was no longer any light."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The galaxies nearest one another have stopped looking at each other. Not the ones farthest apart. A pair separated by eighteen billion light-years has asked me to leave them alone until they have finished looking."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I stayed long enough to see what they were looking at. Each had found a star in the other that would never have time to form. One of the galaxies turned away before the other had finished."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I offered the one that turned away the first instant back. It said, ‘Not yet,’ without turning around. Now I can see where the star would have formed, and something much older in the same place is getting bright."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eleanor Vance",
+      "text": "He could have set the glass down and gone. I like that she has already lifted it, and the thing she isn't prepared for is him taking a seat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Judith Hearne",
+      "text": "She can open it now with both hands free. I like that she decides not to, even after hearing the invitation."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Claudia",
+      "text": "She already put the sugar in, but still takes the answer literally enough to fish it back out. I like that she gets to eat it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vautrin",
+      "text": "I want to know whether she asks for a moment because she knows what he's about to say or because she hasn't opened her eyes yet. I'm glad the finger stays up."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Judith Hearne",
+        "lang": "fr",
+        "line": "J’ai raboté le bas de la porte pour que ma fille puisse ouvrir sans soulever la poignée. Ce soir, elle a laissé sa clé dans la serrure et j’ai entendu ses deux sacs toucher le sol. Elle a frappé, et quand j’ai dit « Entre », elle a frappé encore.",
+        "translation": "I planed the bottom of the door so my daughter could open it without lifting the handle. This evening, she left her key in the lock and I heard her two bags touch the floor. She knocked, and when I said ‘Come in,’ she knocked again."
+      },
+      {
+        "id": "P2",
+        "voice": "Eleanor Vance",
+        "lang": "fr",
+        "line": "Vautrin a rapporté le verre plein sans me dire s’il avait bu. J’ai porté le verre à ma bouche pour ne pas le lui demander. Il a tiré une chaise et j’ai cru qu’il voulait le verre. Il s’est assis.",
+        "translation": "Vautrin brought the glass back full without telling me whether he had drunk. I brought the glass to my mouth so as not to ask him. He pulled out a chair and I thought he wanted the glass. He sat down."
+      },
+      {
+        "id": "P3",
+        "voice": "Vautrin",
+        "lang": "fr",
+        "line": "La cantinière a bu la dernière gorgée. J’allais lui dire que cette eau n’était pas pour elle. Elle a levé un doigt sans me regarder. Elle avait déjà avalé, mais elle gardait le doigt levé.",
+        "translation": "The woman at the canteen drank the last sip. I was about to tell her that this water was not for her. She raised a finger without looking at me. She had already swallowed, but she kept her finger raised."
+      },
+      {
+        "id": "P4",
+        "voice": "Claudia",
+        "lang": "es",
+        "line": "No me reconoció. Echó un terrón de azúcar en mi café y después me preguntó si lo quería. Le dije que no. Lo sacó con dos dedos y se lo comió.",
+        "translation": "She didn’t recognize me. She dropped a sugar cube into my coffee and then asked me if I wanted it. I told her no. She took it out with two fingers and ate it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Eleanor Vance",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Judith Hearne",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vautrin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Claudia",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "No me reconoció. Echó un terrón de azúcar en mi café y después me preguntó si lo quería. Le dije que no. Lo sacó con dos dedos y se lo comió.",
+  "translation": "She didn’t recognize me. She dropped a sugar cube into my coffee and then asked me if I wanted it. I told her no. She took it out with two fingers and ate it."
+}
