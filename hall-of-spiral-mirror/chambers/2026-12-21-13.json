@@ -1,0 +1,223 @@
+{
+  "slot": 309,
+  "summonedAt": "2026-12-21T13:04:31.325Z",
+  "summonedAtLocal": "2026-12-21T20:04:31.325+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Ann",
+    "Mathilde",
+    "Julie Kohler",
+    "Ruth Patchett"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Ann",
+      "text": "Je suis Ann, de Sexe, mensonges et vidéo. La serrure de ma cuisine ne sera posée que demain. Ce matin, j’ai trouvé dans ma poche une clé qui porte l’adresse et dont les dents sont déjà usées. Je veux savoir qui s’en est servi."
+    },
+    {
+      "voice": "Mathilde",
+      "text": "Je suis Mathilde, de La Femme d’à côté. Il me manque trois dents en bas à gauche. Le dentiste dit qu’elles n’ont jamais poussé, mais elles sont sur le moulage de ma mâchoire que j’ai apporté. Ann, est-ce que vous pourriez regarder si les autres dents correspondent ? Je ne veux pas commencer par celles qui manquent."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Julie Kohler",
+      "text": "Je suis Julie Kohler, de La Mariée était en noir. Depuis jeudi, je perds l’appétit dès que mon chien avale sa première bouchée, même si je suis au travail, à six rues de chez moi. J’ai gardé le reçu de jeudi. Aujourd’hui j’aimerais finir mon assiette, même s’il commence la sienne."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Je suis Ruth Patchett, de The Life and Loves of a She-Devil. Le livreur de poulet m’a dit que c’était sa première fois à mon adresse. Je l’avais reconnu à sa façon de replier la poignée du sac. J’ai ouvert le sac par le fond pour ne pas défaire son pli. Julie, il reste un morceau que je n’ai pas touché, si vous voulez essayer avec celui-là."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Il a replié la poignée juste assez pour que je puisse la prendre avec deux doigts, sans tourner le poignet. Il avait déjà fini avant que je sorte la main de ma poche. Mathilde, regardez le sac si vous voulez. J’allais vous montrer comment il a fait, mais après je ne saurais plus si vous reconnaissez son geste ou le mien."
+    },
+    {
+      "voice": "Mathilde",
+      "text": "J’ai passé deux doigts dans le pli. Ça m’allait si bien que j’ai failli vous demander depuis quand cet homme pliait mes sacs. Je ne l’ai jamais vu. Je vous rends le sac en le tenant par le fond."
+    },
+    {
+      "voice": "Ann",
+      "text": "Mathilde, je vois le même petit éclat sur votre incisive de droite et sur le moulage. Je n’ai pas regardé à gauche. Pendant que vous teniez le sac, j’ai changé ma clé de main pour essayer de ne pas la prendre comme d’habitude. Mon autre pouce est allé se mettre dans la même entaille."
+    },
+    {
+      "voice": "Julie Kohler",
+      "text": "Merci, Ruth. J’ai enlevé la peau du morceau, comme je le fais pour mon chien, et je l’ai mangée debout. Quand j’ai voulu m’asseoir avec le reste, j’ai attendu que quelqu’un me dise que je pouvais. Chez moi, c’est moi qui le lui dis."
+    },
+    {
+      "voice": "Ann",
+      "text": "Julie, j’ai mis ma clé sur le siège pour que la prochaine personne qui voudrait s’asseoir me demande à qui elle appartenait. J’espérais que quelqu’un me dirait que ce n’était pas la mienne. Je n’avais pas prévu que vous attendriez debout sans rien demander."
+    },
+    {
+      "voice": "Julie Kohler",
+      "text": "Je croyais que vous gardiez la place pour quelqu’un, Ann. Est-ce que vous pouvez reprendre la clé sans me dire de m’asseoir ? Je veux voir si je reste debout quand même."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "J’ai repris la poignée pendant que vous teniez encore le fond, Mathilde. Le livreur avait lâché le sac dès que j’avais passé mes deux doigts. Avec vous, j’ai attendu pour dire que je le tenais. J’avais envie que vous continuiez à le tenir sans que j’aie à vous le demander."
+    },
+    {
+      "voice": "Mathilde",
+      "text": "Ann, je me suis fait cet éclat hier, en mordant dans un noyau. Le moulage était déjà dans mon tiroir. Ruth, j’ai gardé la main sous le sac pour que rien ne tombe. Maintenant que vous me le dites, j’ai envie de l’y remettre, et ce n’est plus pour ça."
+    },
+    {
+      "voice": "Mathilde",
+      "text": "Je viens de voir qu’il y a aussi un éclat sur une des trois dents qui me manquent. Ma langue est allée le chercher. Ruth, au lieu de remettre ma main sous le sac, est-ce que je peux prendre la poignée avec vous ?"
+    },
+    {
+      "voice": "Julie Kohler",
+      "text": "Je me suis assise par terre, Ann. J’ai déplié le reçu pour y poser le morceau, et j’en ai mangé la moitié. Ce matin, j’avais dit à ma sœur de nourrir le chien sans m’attendre. Quand je n’ai plus eu faim, j’ai cherché mon téléphone pour lui dire d’attendre. Je savais pourtant qu’il avait déjà avalé."
+    },
+    {
+      "voice": "Ruth Patchett",
+      "text": "Oui. Je retire mon majeur, il y aura de la place à côté de mon index. Le sac est vide, maintenant. J’ai failli ne pas vous le dire, de peur que vous ne changiez d’avis."
+    },
+    {
+      "voice": "Ann",
+      "text": "Julie, j’ai repris la clé et je me suis assise sur la chaise. Je pensais la rendre à la personne qui avait ouvert la porte. Maintenant j’ai plutôt envie qu’elle frappe, même si elle sait entrer."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can give every universe as many futures as it wants, and the first future that came to ask me for a past. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I offered it a used past. It turned down the wars and the coronations. It chose a period in which the stars had not formed and asked me to leave in the part where no one had known if they ever would."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The borrowed past now has a billion years of darkness behind it. In the future that chose it, one star went out. The people there started arguing over whether it had ever been certain to light. They had not had that argument before."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I could show them the instant the star lit. One of them asked to see instead the last night on which it might not have. I sent the wrong night. It was the night before a different star, one they could still see."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I waited for them to send the wrong night back. They spent it outdoors instead. At noon the next day everyone was still watching the star, and the people elsewhere in the sky began to wonder why they were being looked at."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mathilde",
+      "text": "She doesn't ask whether you had the tooth. I like that the plaster gives her something more immediate to ask."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julie Kohler",
+      "text": "I like that her answer can be accurate and still leave the most interesting thing on the receipt unaccounted for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ann",
+      "text": "I like that she waits no longer than the meal to take it back. So much for giving up the key as the price of knocking."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth Patchett",
+      "text": "My favorite part is that she doesn't put her finger back. Ruth doesn't have to keep the bag between them to find out if she'll stay."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ruth Patchett",
+        "lang": "it",
+        "line": "Le dissi che il sacchetto era vuoto, e lei infilò lo stesso un dito nel manico. Alla porta lo sfilò per bussare. Quando non venne nessuno, mi chiese se potevamo aspettare ancora. Non rimise il dito.",
+        "translation": "I told her the bag was empty, and she slipped a finger into the handle anyway. At the door she slipped it out to knock. When no one came, she asked me if we could wait a little longer. She did not put her finger back in."
+      },
+      {
+        "id": "P2",
+        "voice": "Ann",
+        "lang": "it",
+        "line": "Mia figlia ha bussato dall’interno della cucina. Ho detto «avanti» senza alzare gli occhi. Uscendo, mi ha lasciato la chiave nel piatto, ma è tornata a riprenderla prima che finissi di mangiare.",
+        "translation": "My daughter knocked from inside the kitchen. I said ‘come in’ without looking up. As she left, she left the key on my plate, but she came back to take it again before I finished eating."
+      },
+      {
+        "id": "P3",
+        "voice": "Mathilde",
+        "lang": "pt",
+        "line": "Minha filha encontrou o molde e encostou a língua num dos dentes de gesso. Era um dos que nunca nasceram. Ela me perguntou se eu também sentia o frio.",
+        "translation": "My daughter found the cast and touched her tongue to one of the plaster teeth. It was one of the ones that never came in. She asked me if I felt the cold too."
+      },
+      {
+        "id": "P4",
+        "voice": "Julie Kohler",
+        "lang": "it",
+        "line": "Sul retro dello scontrino ho segnato l’ora in cui mi è passata la fame. Mia sorella mi ha detto che a quell’ora il cane non aveva ancora mangiato. Me l’ha restituito con un segno d’unto accanto all’ora. Non le avevo chiesto che cosa avesse mangiato lei.",
+        "translation": "On the back of the receipt I wrote down the time when my hunger went away. My sister told me that at that hour the dog hadn’t eaten yet. She gave it back to me with a grease mark next to the time. I hadn’t asked her what she had eaten."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Ann",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mathilde",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Julie Kohler",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ruth Patchett",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Ann",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mathilde",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Julie Kohler",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ruth Patchett",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pt",
+  "line": "Minha filha encontrou o molde e encostou a língua num dos dentes de gesso. Era um dos que nunca nasceram. Ela me perguntou se eu também sentia o frio.",
+  "translation": "My daughter found the cast and touched her tongue to one of the plaster teeth. It was one of the ones that never came in. She asked me if I felt the cold too."
+}
