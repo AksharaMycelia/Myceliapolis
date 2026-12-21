@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-21T22:00:00.000Z",
+  "summonedAt": "2026-12-21T22:00:00.002Z",
+  "summonedAtLocal": "2026-12-22T05:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Paulina Escobar",
+    "Lucia Harper",
+    "Regina Giddens",
+    "Nené"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Paulina Escobar",
+      "text": "Soy Paulina Escobar, de La muerte y la doncella. El recibo de doce dólares es mío. Mi perro se mete debajo de la mesa cuando lo saco. En el espejo, Hello Kitty Mahakali tiene el mismo recibo en la mano y, cuando lo saca, el perro sale a buscarla. Antes de irme quiero volver a sacar el mío y ver qué hace."
+    },
+    {
+      "voice": "Lucia Harper",
+      "text": "Je prends le nom de Lucia Harper, dans The Reckless Moment. Paulina, j’ai le relevé du premier repas de mon chien. On a débité mon compte onze ans avant ma naissance. Le livreur me fait signer à chaque fois. Ce soir je voudrais que mon chien mange même si je refuse de signer."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Mi chiamo Regina Giddens, da Piccole volpi. La chiave che ho in tasca apre sia la casa in cui mia madre mi lasciò sola sia quella in cui rimase con me. Quando lo specchio ha riso, Caterina de’ Medici ha teso la mano. Lucia, vuoi provarla tu? Non voglio dirti in quale delle due case ho imparato a girarla."
+    },
+    {
+      "voice": "Nené",
+      "text": "Soy Nené, de la novela Boquitas pintadas. Traje la silla en que el repartidor dejó la caja. El asiento es de plástico y, por debajo, todavía está caliente. Me llamó por el nombre de mi padre. Quiero que alguien se siente sin que yo le diga de quién era la silla. Regina, si vas a sacar la llave, ¿quieres sentarte?"
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Nené, ¿puedo dejar el recibo en tu silla? Me voy a sentar en el suelo. La última vez que el perro salió de debajo de la mesa fue porque lo llamé tres veces. Salió con la barriga pegada al suelo y yo le dije que era bueno. Esta vez quiero ver si sale sin que yo le diga nada."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Nené, mi siedo. Paulina, se vuoi puoi mettere il foglio sulle mie ginocchia. Da qui vedo la porta nuova. La serratura è all’altezza del punto in cui mia madre batteva sul vetro con la fede quando voleva che le aprissi. Non le ho mai chiesto perché non passasse dalla porta di casa."
+    },
+    {
+      "voice": "Lucia Harper",
+      "text": "Regina, je veux bien essayer ta clé. Je viens d’entendre le livreur poser la boîte de l’autre côté de la nouvelle porte. D’habitude il la garde à la main jusqu’à ce que j’aie signé. J’avais déjà sorti mon stylo. Je vais attendre que mon chien se lève avant de tourner la clé."
+    },
+    {
+      "voice": "Nené",
+      "text": "Sí, Paulina. Si el recibo se cae, déjalo en el suelo. Regina, cuando te sentaste agarré el respaldo. Mi padre me sujetaba así la silla aunque yo no me estuviera cayendo. Quería que te sentaras, pero no sabía que iba a hacer eso."
+    },
+    {
+      "voice": "Nené",
+      "text": "El asiento se ha enfriado. Lucia, por un momento quise pedirte la caja para ponerla otra vez encima, pero tendría que pedirle a Regina que se levantara. Regina, ¿estabas cómoda antes de que te dijera que tenía la mano en el respaldo?"
+    },
+    {
+      "voice": "Lucia Harper",
+      "text": "Nené, je peux laisser la boîte par terre. Mon chien s’est levé quand j’ai rangé le stylo. J’ai ouvert, et le livreur était déjà parti. Le bon dépasse sous la boîte du côté où mon chien vient de poser une patte. J’ai failli lui dire de reculer pour vérifier que le livreur avait bien laissé la ligne vide."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Se me cayó el recibo antes de llegar a las rodillas de Regina. Lo dejé en el suelo, Nené. El perro salió, pasó a mi lado y se llevó el papel debajo de la mesa. Yo ya tenía la mano abierta para acariciarlo."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Sì, Nené. E lo sono ancora. Quando Lucia ha aperto, ho alzato la mano. Facevo così da dietro il vetro per dire a mia madre che mi aveva svegliata e che andavo ad aprirle. Non c’era nessuno sulla soglia, e ho tenuto la mano alzata lo stesso."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Regina, desde el suelo te vi levantar la mano. El perro dio vuelta el recibo y está lamiendo la grasa del lado que no tiene letras. En el espejo yo solo miraba la cara de Hello Kitty Mahakali. Ahora quisiera ver qué tenía en la otra mano."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Paulina, adesso ho guardato il palmo di Caterina. Ha gli stessi segni che mi lascia la chiave quando la stringo in tasca. Pensavo che me la chiedesse. Lucia, tienila ancora un po’. Voglio uscire senza e vedere a quale delle due porte mi viene da bussare."
+    },
+    {
+      "voice": "Nené",
+      "text": "Regina, cuando te levantes me voy a sentar yo. El repartidor me llamó por el nombre de mi padre, pero no te conté que le pedí que lo repitiera. La segunda vez lo dijo mirando la caja, no a mí."
+    },
+    {
+      "voice": "Lucia Harper",
+      "text": "Je garde ta clé, Regina. Mon chien s’est mis à manger et le bon est toujours sous la boîte. Nené, j’ai dit mon nom en regardant la boîte, pour essayer. Mon chien a cessé de mâcher. Dès qu’il a recommencé, j’ai dit mon nom une deuxième fois."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can give a second past to every living thing, and the first past that would rather have a future of its own. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I gave the second past its own tomorrow. In half of all the inhabited worlds, a person came home and found a door where there had always been a window. In the other half they found someone finishing the breakfast they remembered never having eaten."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Entire coastlines are winding up in the wrong past. I expected the people who live there to look for their houses. Instead they have begun asking the people already on shore what the sea used to be like."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "One of the seas has remembered the sky of its old world and put the reflection back. At low tide the people can see a constellation that no sky has held for a billion years. They have stopped using it to navigate. They are waiting to see what it looks like from the other shore."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The people who crossed say they saw the same stars from the other shore. Their companions disagree about which shore they came back to. I let the second past tell me what happened next. It told me about a winter I have never given anyone."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nené",
+      "text": "You thought she was keeping the chair still. I like that she asks the chair to do something you can do just by sitting there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucia Harper",
+      "text": "I was watching the dog, and then it was your fork that stopped."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina Escobar",
+      "text": "She doesn't ask you to look at her instead. She sits where your eyes already went."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Regina Giddens",
+      "text": "I assumed the girl had moved the chair to reach the handle. I like that she wanted the chair itself outside."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nené",
+        "lang": "ru",
+        "line": "Внучка просунула ладонь под сиденье, пока я ела. Я думала, она держит стул, как держал мой отец. Когда я встала, она попросила меня сесть обратно: ей всё ещё было холодно.",
+        "translation": "My granddaughter slipped her palm under the seat while I ate. I thought she was holding the chair the way my father used to hold it. When I got up, she asked me to sit back down: she was still cold."
+      },
+      {
+        "id": "P2",
+        "voice": "Paulina Escobar",
+        "lang": "it",
+        "line": "Dopo la morte del cane, mia figlia lasciò cadere uno scontrino e si sedette per terra. Guardai sotto il tavolo prima di guardare lei. Mi fece posto da quella parte.",
+        "translation": "After the dog's death, my daughter dropped a receipt and sat on the floor. I looked under the table before I looked at her. She made room for me on that side."
+      },
+      {
+        "id": "P3",
+        "voice": "Regina Giddens",
+        "lang": "it",
+        "line": "Ho bussato piano per non svegliare mia madre, e da dentro qualcuno mi ha chiesto di bussare più forte. Ho sentito strisciare una sedia sul pavimento. Quando si è aperta la porta, ho teso la mano per tenere fermo lo schienale. Una bambina mi ha chiesto di spostarmi perché voleva portare la sedia fuori.",
+        "translation": "I knocked softly so as not to wake my mother, and someone inside asked me to knock louder. I heard a chair scrape across the floor. When the door opened, I held out my hand to steady the back of the chair. A little girl asked me to move aside because she wanted to take the chair outside."
+      },
+      {
+        "id": "P4",
+        "voice": "Lucia Harper",
+        "lang": "fr",
+        "line": "Ma fille a voulu savoir comment je disais mon nom au chien. Je lui ai montré, la tête baissée vers la boîte. Le lendemain elle a dit mon nom de la même façon, et le chien a continué de manger. J’ai reposé ma fourchette.",
+        "translation": "My daughter wanted to know how I said my name to the dog. I showed her, my head lowered toward the box. The next day she said my name in the same way, and the dog kept eating. I put my fork back down."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nené",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lucia Harper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Paulina Escobar",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Regina Giddens",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Ma fille a voulu savoir comment je disais mon nom au chien. Je lui ai montré, la tête baissée vers la boîte. Le lendemain elle a dit mon nom de la même façon, et le chien a continué de manger. J’ai reposé ma fourchette.",
+  "translation": "My daughter wanted to know how I said my name to the dog. I showed her, my head lowered toward the box. The next day she said my name in the same way, and the dog kept eating. I put my fork back down."
+}
