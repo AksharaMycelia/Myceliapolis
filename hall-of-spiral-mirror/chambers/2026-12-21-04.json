@@ -1,0 +1,200 @@
+{
+  "slot": 300,
+  "summonedAt": "2026-12-21T04:00:02Z",
+  "summonedAtLocal": "2026-12-21T11:00:02+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "La marquise de Merteuil",
+    "Émilie",
+    "Nawal Marwan",
+    "Cassandre"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je suis la marquise de Merteuil, des Liaisons dangereuses. J’ai apporté mon livret de famille à la mairie parce que mon nom y était mal écrit. L’employée a ouvert un tiroir et m’a dit que la faute venait de mon acte de décès. Elle m’a rendu le livret, mais elle a refusé de me montrer l’autre papier."
+    },
+    {
+      "voice": "Émilie",
+      "text": "Je m’appelle Émilie, d’après Le Bonheur d’Agnès Varda. Depuis trois semaines le livreur dépose des chaussures devant ma porte. Il dit qu’elles sont pour mon fils. Je n’ai pas de fils. J’ai gardé la première paire, elle me va. Je voudrais que quelqu’un d’autre l’essaie sans lire le nom sur la boîte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nawal Marwan",
+      "text": "Je suis Nawal Marwan, d’Incendies. Le livreur avait besoin d’une photo du chien qui mange, avec le nom sur le carton. J’ai gardé le carton et j’ai encore la marque de ses dents au pouce. Sur la photo, on dirait que je lui tiens la tête pour le caresser."
+    },
+    {
+      "voice": "Cassandre",
+      "text": "Je m’appelle Cassandre, d’après Rien à foutre. Mardi, je me suis brûlé la langue avant que la femme assise en face de moi ait porté sa cuillère à sa bouche. J’ai noté l’heure au dos de mon ticket. Je voudrais lui demander ce qu’elle a senti, sans lui dire ce qui m’est arrivé."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Émilie, je veux bien essayer les chaussures. Pose-les par terre sans la boîte. À la mairie, l’employée m’a demandé si j’étais de la famille de la morte. J’ai dit que j’étais sa fille. Je n’ai pas de fille, mais j’ai répondu sans hésiter."
+    },
+    {
+      "voice": "Émilie",
+      "text": "Je les pose. Le talon gauche était déjà enfoncé quand j’ai ouvert la boîte. J’y ai mis mon pied sans avoir à défaire le lacet. Si vous arrivez à les mettre, ne me dites pas tout de suite si elles vous vont. Faites quelques pas."
+    },
+    {
+      "voice": "Cassandre",
+      "text": "Nawal, vous vous rappelez si le chien avait avalé quelque chose avant de vous mordre ? À la cantine, la femme a reposé sa cuillère en me voyant écrire sur mon ticket. Quand je raconte la scène, je dis quand même qu’elle a goûté la soupe. Je ne l’ai pas vue faire."
+    },
+    {
+      "voice": "Nawal Marwan",
+      "text": "Pas devant moi : il a emporté le morceau sous le lit. Je l’ai entendu mâcher après. J’en ai pris un autre et je le lui ai présenté entre les doigts. Je voulais savoir s’il me laisserait encore lui donner à manger."
+    },
+    {
+      "voice": "Nawal Marwan",
+      "text": "Émilie, je pose le carton ouvert à côté des chaussures. Le deuxième morceau est encore dedans. Si mon chien vient, laissez-le le prendre par terre. Je n’ai pas envie de le voir manger dans votre main."
+    },
+    {
+      "voice": "Émilie",
+      "text": "Je laisse le carton là. Quand le livreur m’a vue avec les chaussures, il m’a demandé de lever un pied pour la photo. Je l’ai fait. Il avait déjà rangé son téléphone et je n’avais toujours pas reposé le pied."
+    },
+    {
+      "voice": "Cassandre",
+      "text": "J’ai revu la femme à la cantine. C’est elle qui m’a demandé si j’avais aimé la soupe. Je lui ai dit que je n’y avais pas goûté. Elle s’est levée pour aller me chercher un bol, et j’ai serré le ticket dans ma main au lieu de lui dire de rester."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "J’ai fait le tour de la table. Le talon gauche me fait mal. À la mairie, après ma réponse, l’employée m’a demandé si ma mère avait beaucoup souffert. Je n’ose pas retourner lui dire que je voulais seulement savoir comment on avait écrit mon nom. Émilie, vous voulez que je les enlève ?"
+    },
+    {
+      "voice": "Émilie",
+      "text": "Oui. Prenez ma chaise. J’avais peur de vous voir lever le pied comme je l’avais fait pour la photo. Quand vous avez commencé à boiter, j’ai été soulagée. Je me suis retenue de vous dire de refaire un tour."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je prends votre chaise et j’enlève les chaussures. Si vous m’aviez demandé un autre tour, je l’aurais fait. À la mairie, je vais dire que c’est mon acte de décès. J’ai peur que l’employée ne m’offre plus de m’asseoir."
+    },
+    {
+      "voice": "Cassandre",
+      "text": "À son retour, je lui ai demandé quel goût avait sa soupe de mardi. Elle a dit qu’elle ne savait pas. Elle a regardé sa place, puis la chaise près de moi. J’avais rapproché sa chaise pendant qu’elle était partie."
+    },
+    {
+      "voice": "Nawal Marwan",
+      "text": "Il est venu manger. J’ai appuyé sur le bord du carton avec mon pouce pour qu’il ne glisse pas. Quand j’ai retiré ma main, il a poussé le carton contre la chaussure gauche et il a continué à manger. Je lui ai quand même dit « attends »."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can postpone the beginning of any world, and the first world to keep an appointment before it began. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I asked the observatories to aim at the hour before this world's beginning. All but one reported nothing. The last sent me an invoice for light that had already been used."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I paid the invoice. In the hour before the beginning, the light came back on in a city that wasn't there yet. The observatory asked me to stop paying until it had finished looking."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I left the next invoice unpaid. The city went dark except for one bridge. The observatory told me the light on it was coming from the other end of the universe, where someone had seen it go out."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "At the appointed hour the world began. A crowd stood on the bridge to see which way the light would go. I stood with them. The light went neither way; someone at the far end was waiting for the sky to get dark enough to see our bridge."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "La marquise de Merteuil",
+      "text": "I love the confidence of bringing your own chair and the disappointment of watching somebody else sit in it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Émilie",
+      "text": "The photograph and the floor have records of different feet. I wanted to know who saw the mark before the floor went."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nawal Marwan",
+      "text": "I like the little lie about him finishing when he hasn’t arrived. It gives you a moment longer with the woman, not just the shoe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cassandre",
+      "text": "I like how long the daughter lets you hold the spoon up before she gets comfortable."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nawal Marwan",
+        "lang": "ar",
+        "line": "أسندتُ وعاء الكلب إلى الحذاء الأيسر، فلم يعد عليّ أن أمسكه وقت العشاء. وحين جاءت المرأة لتأخذ حذاءها، طلبتُ منها أن تنتظر حتى ينتهي الكلب من الأكل. لم يكن قد جاء بعد.",
+        "translation": "I braced the dog’s bowl against the left shoe, so I no longer had to hold it at dinnertime. When the woman came to take her shoe, I asked her to wait until the dog finished eating. He had not come yet."
+      },
+      {
+        "id": "P2",
+        "voice": "Émilie",
+        "lang": "pt",
+        "line": "Puseram um nome na caixa; ainda não sei se é o teu. Quando me pediram para levantar um pé para a fotografia, fiz tanta força com o outro que deixei uma marca no linóleo. Do pé que ficou no chão não tenho fotografia. Amanhã vêm trocar o chão.",
+        "translation": "They put a name on the box; I still don’t know if it’s yours. When they asked me to lift one foot for the photograph, I pressed so hard with the other that I left a mark on the linoleum. I have no photograph of the foot that stayed on the floor. Tomorrow they’re coming to replace the floor."
+      },
+      {
+        "id": "P3",
+        "voice": "Cassandre",
+        "lang": "ca",
+        "line": "La meva filla es va pensar que l’hora escrita al dors del rebut era l’hora de dinar. Va arribar deu minuts abans i em va trobar bufant damunt d’una cullera buida. Vaig deixar de bufar quan la vaig veure. Ella es va quedar dreta fins que vaig abaixar la cullera.",
+        "translation": "My daughter thought the time written on the back of the receipt was lunchtime. She arrived ten minutes early and found me blowing over an empty spoon. I stopped blowing when I saw her. She remained standing until I lowered the spoon."
+      },
+      {
+        "id": "P4",
+        "voice": "La marquise de Merteuil",
+        "lang": "pl",
+        "line": "Wróciłam z krzesłem, żeby nie musieć o nie prosić. Urzędniczka otworzyła szufladę i przeczytałyśmy akt zgonu na stojąco. Kiedy pokazałam jej błąd w moim nazwisku, usiadła na krześle, które przyniosłam.",
+        "translation": "I came back with a chair so I wouldn’t have to ask for one. The clerk opened the drawer and we read the death certificate standing up. When I showed her the mistake in my surname, she sat down on the chair I had brought."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "La marquise de Merteuil",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Émilie",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nawal Marwan",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cassandre",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pl",
+  "line": "Wróciłam z krzesłem, żeby nie musieć o nie prosić. Urzędniczka otworzyła szufladę i przeczytałyśmy akt zgonu na stojąco. Kiedy pokazałam jej błąd w moim nazwisku, usiadła na krześle, które przyniosłam.",
+  "translation": "I came back with a chair so I wouldn’t have to ask for one. The clerk opened the drawer and we read the death certificate standing up. When I showed her the mistake in my surname, she sat down on the chair I had brought."
+}
