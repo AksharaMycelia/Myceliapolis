@@ -1,0 +1,200 @@
+{
+  "slot": 296,
+  "summonedAt": "2026-12-21T00:01:12Z",
+  "summonedAtLocal": "2026-12-21T07:01:12+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Catherine Sloper",
+    "Leona Stevenson",
+    "Zama",
+    "Marisa Coulter"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Catherine Sloper",
+      "text": "J’emprunte le nom de Catherine Sloper au film L’Héritière. Quand je dis le prénom de ma mère, c’est la voix de ma sœur qui sort de ma bouche. La première fois, j’ai appelé ma sœur pour le lui dire. Elle m’a demandé de ne pas le faire devant ses enfants."
+    },
+    {
+      "voice": "Leona Stevenson",
+      "text": "Me llamo Leona Stevenson, por la película Sorry, Wrong Number. Cuando el perro muerde el pollo, lo siento en la muela que me sacaron en marzo. Me quedé con el bolígrafo de la repartidora. Quiero devolvérselo en persona, pero la única manera que conozco de llamarla es pedir otra cena."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Zama",
+      "text": "Soy Zama, de la novela Zama. Cancelé el pedido del perro cuando murió mi padre. Ahora le doy las sobras de mi plato azul y, cuando se las acaba, sigue llegando un recibo a nombre de mi padre. Leona, ¿la repartidora llegó a usar ese bolígrafo o te lo dio para que firmaras tú?"
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Ich habe meinen Namen von Marisa Coulter aus dem Roman Der Goldene Kompass. Seit wir die Klingel abmontiert haben, hebt mein Hund den Kopf, sobald jemand das Essen für ihn bezahlt. Heute hat er viermal den Kopf gehoben. Ich hatte nur einmal bestellt. Den alten Klingelknopf habe ich noch in der Tasche. Zama, hat dein Hund dir zugesehen, als du die Bestellung deines Vaters storniert hast?"
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Als er zum vierten Mal den Kopf hob, habe ich in meiner Tasche auf den Klingelknopf gedrückt. Unten im Treppenhaus ging eine Tür auf. Die Frau von unten kam barfuß herauf und fragte, ob ich schon gegessen hätte. Ich habe Ja gesagt, obwohl ich noch auf das Essen gewartet habe."
+    },
+    {
+      "voice": "Leona Stevenson",
+      "text": "Lo usó ella, Zama. Tachó la palabra «cliente» y escribió su nombre. Me pidió que le sujetara la bolsa mientras se ataba un cordón. Cuando se la devolví, ya tenía el bolígrafo en el bolsillo. No recuerdo haber decidido quedármelo."
+    },
+    {
+      "voice": "Zama",
+      "text": "Estaba debajo de la mesa, Marisa. Cuando llamé para cancelar, la mujer me preguntó si el perro seguía en casa. En vez de decirle que sí, dije su nombre. Salió corriendo de debajo de la mesa, y la mujer del teléfono me dio las gracias."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Zama, est-ce que tu voulais que le chien t’entende, ou seulement la femme au téléphone ? J’ai la clé de chez ma mère. Quand j’entre sans frapper, je dis son prénom pour ne pas lui faire peur. Hier elle m’a dit, de sa chambre : « Redis-le, ne viens pas. »"
+    },
+    {
+      "voice": "Leona Stevenson",
+      "text": "Llamé al restaurante y leí el nombre del recibo. La mujer que atendió dijo: «Soy yo». Iba a preguntarle cómo devolverle el bolígrafo, pero lo primero que le dije fue: «No hace falta que vengas». No se había ofrecido a venir."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Leona, j’ai dit à ma mère que je pouvais appeler ma sœur. Elle m’a demandé : « Pour quoi faire ? » Je suis restée dans l’entrée. J’ai dit mon propre prénom pour qu’elle sache qui était là, mais je l’ai dit moins fort."
+    },
+    {
+      "voice": "Zama",
+      "text": "Quería que lo oyera ella, Catherine. Cuando el perro salió, tuve ganas de pedirle que me repitiera la pregunta. Quería volver a llamarlo sin que pareciera que sólo quería verlo venir. Leona, si te paso el plato, ¿lo puedes dejar en el suelo sin llamarlo?"
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Die Frau fragte, was ich gegessen hatte. Ich sagte: Huhn. Das hatte ich für den Hund bestellt. Sie setzte sich auf die Stufe und fragte, ob sie auch etwas davon haben könnte. Ich habe sie nicht hereingebeten. Ich bin zu ihr auf die Stufe gegangen und habe die Tür offen gelassen."
+    },
+    {
+      "voice": "Leona Stevenson",
+      "text": "Sí, Zama. Cuando me pases el plato, lo dejo en el suelo y me quedo aquí. La repartidora me dijo a qué hora salía. La esperé a la salida y le di el bolígrafo. Cuando me dio las gracias, volví a meter la mano en el bolsillo. No tenía nada más suyo."
+    },
+    {
+      "voice": "Marisa Coulter",
+      "text": "Ich legte den Klingelknopf auf die Stufe, damit ich nicht noch einmal draufdrückte. Sie fragte, ob ich morgen bei ihr klopfen würde. Ich fragte, um wie viel Uhr. Sie sagte: Wenn du Hunger hast. Ich bin gleich mit ihr nach unten gegangen. Meine Bestellung war noch nicht da."
+    },
+    {
+      "voice": "Zama",
+      "text": "Leona, te pasé el plato. El perro comió y se echó junto a tus zapatos. Llegó el recibo a nombre de mi padre. Lo abrí para tener algo que mirar mientras esperaba que me pidieras que apartara al perro."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Zama, ma mère m’a répondu : « Je sais, Catherine. » J’ai sorti la clé de ma poche pour la lui rendre, mais elle ne me l’a pas demandée. Dehors, j’ai dit son prénom une troisième fois. Cette fois je ne voulais pas qu’elle me réponde."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the monarch who may repeal any law of nature once, and the force that keeps working in all the worlds where I have repealed it. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I repealed gravity in a world with three moons. Two left. The third went on orbiting, and for the first time I could not tell whether it was going around the planet or the planet was going around it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I set out for the remaining moon. Without gravity a journey was supposed to need no destination; nevertheless, by the time I arrived, the two moons that had left were already there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I found the three moons moving the planet from one orbit to another. Each held it long enough for the other two to see its far side. None was ever where I had calculated it would be."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "When the planet came round again I put out both hands. It went between them. The third moon had been going slowly enough to show me a place on its surface I’d never seen, and I had mistaken that for an offer to take it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine Sloper",
+      "text": "I like that the niece throws away the advantage of having a key so she can hear what they say when she knocks."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leona Stevenson",
+      "text": "The second time, I can imagine him saying his father’s name without waiting to see what it does to anyone’s foot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Zama",
+      "text": "I like that they saw you and made room, and let you go on thinking you hadn’t been seen."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marisa Coulter",
+      "text": "I like that she was invited to knock when she’s hungry, and now both of them can say she only came for a button."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Leona Stevenson",
+        "lang": "es",
+        "line": "El perro se durmió con el hocico sobre mi cordón. Le pedí a Zama que me leyera el nombre del recibo. Cuando lo dijo, levanté el pie y el perro no se movió. Zama volvió a decirlo, esta vez sin mirarme.",
+        "translation": "The dog fell asleep with its muzzle on my shoelace. I asked Zama to read me the name on the receipt. When he said it, I lifted my foot and the dog did not move. Zama said it again, this time without looking at me."
+      },
+      {
+        "id": "P2",
+        "voice": "Zama",
+        "lang": "es",
+        "line": "La primera vez que comiste del plato azul, el recibo llegó a nombre de mi padre. Me agaché para abrirlo debajo de la mesa, donde pensé que no ibas a verme. Apartaste los pies para hacerme sitio.",
+        "translation": "The first time you ate from the blue plate, the receipt came in my father's name. I bent down to open it under the table, where I thought you wouldn't see me. You moved your feet aside to make room for me."
+      },
+      {
+        "id": "P3",
+        "voice": "Catherine Sloper",
+        "lang": "fr",
+        "line": "J’ai donné la clé à ma nièce et je lui ai dit qu’elle n’avait pas besoin de frapper. Elle a frappé quand même, et ma mère a demandé qui était là. Ma nièce a répondu : « C’est moi. » J’ai reconnu la voix de ma mère de ce côté de la porte aussi.",
+        "translation": "I gave the key to my niece and told her she didn’t need to knock. She knocked anyway, and my mother asked who was there. My niece answered, ‘It’s me.’ I recognized my mother’s voice on this side of the door too."
+      },
+      {
+        "id": "P4",
+        "voice": "Marisa Coulter",
+        "lang": "es",
+        "line": "A la mañana siguiente llamé a su puerta con los nudillos. Me tendió el pulsador: «Sabía que volverías a buscarlo». Me lo metí en el bolsillo para que no tuviera que preguntarme a qué había venido.",
+        "translation": "The next morning I knocked on her door with my knuckles. She held out the button to me: ‘I knew you would come back for it.’ I put it in my pocket so she wouldn’t have to ask me what I had come for."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Catherine Sloper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Leona Stevenson",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Zama",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marisa Coulter",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "A la mañana siguiente llamé a su puerta con los nudillos. Me tendió el pulsador: «Sabía que volverías a buscarlo». Me lo metí en el bolsillo para que no tuviera que preguntarme a qué había venido.",
+  "translation": "The next morning I knocked on her door with my knuckles. She held out the button to me: ‘I knew you would come back for it.’ I put it in my pocket so she wouldn’t have to ask me what I had come for."
+}
