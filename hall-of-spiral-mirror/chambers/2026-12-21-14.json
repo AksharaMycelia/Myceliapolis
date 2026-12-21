@@ -1,0 +1,223 @@
+{
+  "slot": 310,
+  "summonedAt": "2026-12-21T14:05:27.966Z",
+  "summonedAtLocal": "2026-12-21T21:05:27.966+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Trelkovsky",
+    "Martha",
+    "Mabel Longhetti",
+    "Sophie"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Trelkovsky",
+      "text": "Je suis Trelkovsky, du Locataire. Quand quelqu’un sale son repas à ma table, je sens le sel sur ma langue. J’ai apporté ma salière. Je ne sais pas si ça arrive aussi quand je ne vois pas qui s’en sert."
+    },
+    {
+      "voice": "Martha",
+      "text": "Je prends le nom de Martha dans Qui a peur de Virginia Woolf ? Quand je dis le prénom de ma fille, c’est la voix de ma mère qui sort de ma bouche. J’ai gardé l’étiquette de sa valise ; elle a écrit son prénom dessus elle-même. Trelkovsky, je peux vous la tendre sans vous regarder. Lisez le prénom tout bas, quand vous voudrez."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mabel Longhetti",
+      "text": "Je suis Mabel Longhetti, d’Une femme sous influence. Le livreur a repris le sac pendant que je signais. Le chien n’a rien mangé, mais il m’a léché les doigts et je les lui ai tendus une deuxième fois. J’ai encore le reçu dans la main ; chaque fois que je le plie, le chien se lève."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je suis Sophie, de La Cérémonie. Depuis que ma mère est morte, à la cantine on me rend la monnaie sans que je paie. J’ai apporté la dernière pièce qu’elle m’a mise dans la main. Mabel, je voudrais vous la donner, mais je ne veux pas que vous me tendiez le reçu."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Martha, posez l’étiquette près de la salière. Je lirai le prénom tout bas. L’autre soir, j’ai retiré son assiette à mon frère parce que j’avais trop de sel dans la bouche. Il m’a demandé de la lui rendre. Il n’y avait pas encore touché."
+    },
+    {
+      "voice": "Martha",
+      "text": "Je pose l’étiquette près de la salière, le prénom contre la table. Vous pouvez la retourner ; je vous tourne le dos. L’autre jour, ma fille m’a répondu « Oui, mamie » sans me lâcher la main. Je ne lui ai pas demandé à qui elle répondait."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je pose la pièce entre nous, Mabel. À la cantine, la seule fois où j’ai laissé la monnaie, la caissière m’a suivie dehors pour me la rendre. Elle tenait encore sa cuillère de l’autre main."
+    },
+    {
+      "voice": "Mabel Longhetti",
+      "text": "Je prends la pièce, Sophie, et je pose le reçu déplié sur la table. D’habitude, après avoir mangé, le chien va se coucher sous le buffet et je n’arrive plus à le toucher. Il a la tête sur mon pied depuis une heure. J’ai le numéro du livreur."
+    },
+    {
+      "voice": "Mabel Longhetti",
+      "text": "J’ai composé le numéro sans retirer mon pied. Le livreur est encore en bas ; il dit que le sac est toujours chaud. Je lui ai demandé de monter sans appeler le chien. Une fois que j’ai raccroché, je me suis rappelé que je ne lui avais jamais dit son nom."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "J’ai retourné l’étiquette et lu le prénom tout bas. Sur la dernière syllabe, j’ai senti du sel sous la langue. J’ai remis l’étiquette face contre table. Je voudrais relire le prénom, et je ne suis plus sûr que ce soit pour Martha."
+    },
+    {
+      "voice": "Martha",
+      "text": "Je n’ai pas entendu le prénom, seulement le bruit de l’étiquette, et j’ai failli dire « oui ». Je ne savais pas que j’attendais qu’on m’appelle. Si vous vous souvenez du prénom, vous pouvez le redire. Laissez l’étiquette comme elle est."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Quand vous avez pris la pièce, Mabel, j’ai attendu la monnaie. J’ai même tendu la main. Je vais ouvrir au livreur. Je laisse le reçu là où vous l’avez posé."
+    },
+    {
+      "voice": "Mabel Longhetti",
+      "text": "Sophie, je prends le sac pendant que vous tenez la porte. Je pose un morceau sous le buffet, là où je ne peux pas atteindre le chien. Il mange. J’avais laissé mon pied au même endroit, mais quand il est ressorti, il est allé boire."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Je me souviens du prénom, Martha. En voyant le chien boire, j’ai eu envie de demander de l’eau plutôt que de le redire. L’autre soir, après avoir rendu son assiette à mon frère, j’ai attendu qu’il ait soif. Il a fini de manger et je n’ai pas touché à mon verre."
+    },
+    {
+      "voice": "Martha",
+      "text": "Je vous tends le verre. Ne redites pas le prénom, pour l’instant. Sur l’autre face de l’étiquette, c’est mon numéro de téléphone. Ma fille m’avait demandé d’écrire le sien."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Le livreur s’est essuyé les doigts sur son pantalon. J’ai pensé lui tendre le reçu. C’est là que j’ai vu que je l’avais repris. Je le remets sur la table, sans le plier."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can grant any galaxy the right to leave its universe, and the first galaxy to ask whether the darkness can come with it. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I gave the galaxy leave to take as much darkness as it could carry. It took none from between its stars. Instead the darkness beyond its farthest star began moving toward it, and every telescope in the universe went on seeing a little farther than before."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "A world that had never been visible asked me to put some of the darkness back. It had been sending out light for six billion years. It had never expected the light to arrive."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I asked the departing galaxy to leave a little darkness for that world. It sent back just enough to hide the world, but not the light that had already left it. Astronomers saw the light overhead all night and waited for something to rise."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The galaxy left while the astronomers were still waiting. I had supposed the darkness was for hiding where it went. In the new sky, it put out its brightest star, then watched how long the other stars took to notice."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Martha",
+      "text": "I like that she could have picked up the phone in her pocket. Leaving her own name costs her the chance to hear someone answer right away."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "You could have ended at the dog. I like that she asks for the same meal it got, not for the woman to come closer."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Trelkovsky",
+      "text": "I like that she refills a glass no one asked her to empty, and that you still taste it even though it was never your glass."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mabel Longhetti",
+      "text": "She doesn't have to know why the paper is there in order to walk down the stairs with it. I like that the dog goes with her."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Mabel Longhetti",
+        "lang": "es",
+        "line": "Mi nieta encontró el recibo dentro de mi zapato. Pensó que lo había puesto allí porque el zapato me quedaba grande. Se lo probó sin sacarlo y fue a abrirle al perro. Desde la mesa oí a los dos bajar por la escalera.",
+        "translation": "My granddaughter found the receipt inside my shoe. She thought I had put it there because the shoe was too big for me. She tried it on without taking the receipt out and went to open the door for the dog. From the table I heard the two of them go down the stairs."
+      },
+      {
+        "id": "P2",
+        "voice": "Trelkovsky",
+        "lang": "es",
+        "line": "Al día siguiente puse un vaso de agua junto a cada plato. Mi hermano dejó el suyo intacto. Después de cenar, mi sobrina se lo bebió de pie junto al fregadero. A mí me supo a sal y ella volvió para llenarlo otra vez.",
+        "translation": "The next day I put a glass of water beside each plate. My brother left his untouched. After dinner, my niece drank it standing by the sink. It tasted of salt to me, and she came back to fill it again."
+      },
+      {
+        "id": "P3",
+        "voice": "Sophie",
+        "lang": "es",
+        "line": "Le di mi moneda a una mujer y me quedé esperando el cambio. Ella puso un trozo de comida debajo del aparador. El perro se metió allí a comer, fuera de su alcance. Me gustaría que, una vez, alguien me dejara el plato allí.",
+        "translation": "I gave my coin to a woman and stayed waiting for change. She put a piece of food under the sideboard. The dog went in there to eat, out of her reach. I'd like someone, just once, to leave my plate there."
+      },
+      {
+        "id": "P4",
+        "voice": "Martha",
+        "lang": "es",
+        "line": "Llamé al número de tu etiqueta desde el teléfono de objetos perdidos. Dejé que sonara el que llevaba en el bolsillo. En el buzón de voz, mi madre dijo tu nombre. Después del pitido dije el mío.",
+        "translation": "I called the number on your tag from the lost and found phone. I let the one I was carrying in my pocket ring. In the voicemail, my mother said your name. After the beep I said mine."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Martha",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mabel Longhetti",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Martha",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mabel Longhetti",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Llamé al número de tu etiqueta desde el teléfono de objetos perdidos. Dejé que sonara el que llevaba en el bolsillo. En el buzón de voz, mi madre dijo tu nombre. Después del pitido dije el mío.",
+  "translation": "I called the number on your tag from the lost and found phone. I let the one I was carrying in my pocket ring. In the voicemail, my mother said your name. After the beep I said mine."
+}
