@@ -1,0 +1,200 @@
+{
+  "slot": 303,
+  "summonedAt": "2026-12-21T07:02:52.543Z",
+  "summonedAtLocal": "2026-12-21T14:02:52.543+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sophie",
+    "César",
+    "Emilio",
+    "Fortunata"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Sophie",
+      "text": "Je suis Sophie, de La Cérémonie. Cet après-midi, j’ai payé douze dollars pour du poulet. Je me souviens aussi d’avoir ouvert ma main devant le livreur pour lui montrer que je n’avais rien. Dans les deux cas il m’a donné le poulet, et j’ai mangé. Je n’ai qu’un ticket dans ma poche."
+    },
+    {
+      "voice": "César",
+      "text": "Soy César, de Abre los ojos. Cuando mastico oigo mi propia voz al otro lado de la puerta. Esta tarde llamó a mi hija por su nombre y ella dejó el pollo en el plato para ir a abrir. Después quité el pestillo. Lo tengo aquí, en el bolsillo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Emilio",
+      "text": "Sono Emilio, da Senilità. Ho qui l’ultimo vasetto di marmellata che ha comprato mia sorella. Quello che lascio nel piatto torna nel vasetto ogni volta che mi alzo da tavola. Ieri ho tirato via il piatto da sotto il rubinetto e ho visto che era ancora anche lì. Vorrei che stasera il vasetto lo finisse qualcun altro."
+    },
+    {
+      "voice": "Fortunata",
+      "text": "Soy Fortunata, de Fortunata y Jacinta. Cuando me pongo mi delantal de cuadros, me salen en los dedos las quemaduras de la tarde en que mi madre me enseñó a freír un huevo. Ayer se lo puso mi hija y las quemaduras me salieron a mí. Quiero que vuelva a ponérselo, pero esta vez quiero estar delante."
+    },
+    {
+      "voice": "Emilio",
+      "text": "Sophie, se ne vuoi, puoi prenderla dal vasetto. Quando mia sorella era in ospedale mi chiedeva di mangiare quello che lasciava, così l’infermiera smetteva di chiederle se aveva appetito. Dopo qualche giorno ho cominciato a farlo prima che me lo chiedesse. Una volta, quando sono tornato con il piatto pulito, mi ha detto che stava solo aspettando che il pane si ammorbidisse."
+    },
+    {
+      "voice": "César",
+      "text": "Cuando volvió a su silla, mi hija me preguntó si la había llamado. Le dije que no. Me pidió que dijera su nombre de todos modos. Me metí otro trozo de pollo en la boca para no tener que decirlo yo."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je prends une cuillerée, Emilio. Tu veux bien tenir mon ticket pendant que je mange ? Dans le souvenir où je n’ai pas payé, j’avais les deux mains prises et j’ai demandé au livreur de me le glisser dans la poche. Quand j’ai payé, il l’a fait sans me demander. C’est la seule des deux fois où j’ai eu envie de lui dire de ne pas me toucher."
+    },
+    {
+      "voice": "Fortunata",
+      "text": "César, ayer mi hija me llamó desde la cocina para que le desatara el delantal. Yo tenía los dedos bajo el grifo del baño y le dije que esperara un poco. Cuando llegué, se había cortado una de las cintas con las tijeras de la cocina. Lo primero que le pregunté fue por qué no había esperado."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Fortunata, j’ai rappelé le livreur quand il était déjà dans l’escalier. Je voulais lui dire de ne plus mettre la main dans ma poche comme ça. Il est remonté avec la monnaie et j’ai tendu la main avant même qu’il arrive sur le palier. Je ne lui ai rien dit. Les pièces étaient tièdes."
+    },
+    {
+      "voice": "Emilio",
+      "text": "Sì, Sophie, ti tengo lo scontrino. Mi sono alzato per vedere se nel vasetto mancava la tua cucchiaiata. Prima di guardare lì dentro ho guardato la tua bocca. Quando mia sorella mi sorprendeva a farlo, le dicevo che aveva una briciola sul mento."
+    },
+    {
+      "voice": "César",
+      "text": "Fortunata, cuando quité el pestillo, mi hija sostuvo la puerta para que yo pudiera sacar los tornillos. Al acabar me quedé muy quieto, con el pestillo en la mano. Ella seguía sosteniendo la puerta. Fui a la cocina a buscar otro trozo de pollo y, al volver, todavía estaba allí."
+    },
+    {
+      "voice": "Fortunata",
+      "text": "César, cuando mi hija me devolvió el delantal, le pedí que juntara los dos cabos para ver si podía coserlos. Los juntó. Le dije que no los soltara mientras iba a buscar la caja de costura. Cuando volví, los cabos seguían juntos en la mesa y ella se estaba comiendo el huevo."
+    },
+    {
+      "voice": "César",
+      "text": "Me guardé el pestillo y puse la mano donde ella tenía la suya. Dije su nombre antes de morder el pollo. Me lo quitó de la mano y volvió a la mesa. Desde allí me pidió que no soltara la puerta todavía."
+    },
+    {
+      "voice": "Fortunata",
+      "text": "Mi hija me pidió el delantal antes de terminar el huevo. Se lo pasé sin coser, con la cinta suelta en el bolsillo. Se lo puso sentada y me dijo: «Esta vez no te mires los dedos». Ayer, cuando me salieron las quemaduras, la puerta del baño estaba cerrada."
+    },
+    {
+      "voice": "Emilio",
+      "text": "Nel vasetto manca una cucchiaiata. Appoggio lo scontrino accanto alla tua mano, Sophie. Quando ti ho offerto il vasetto volevo che lo finissi, ma mentre tenevo il tuo scontrino mi sono tagliato una fetta di pane. Se ne vuoi ancora, me ne lasci un po’?"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Oui, je te laisse le pot. Je veux bien un peu de pain sans rien dessus. Laisse le ticket là pendant que je mange. Le livreur s’est arrêté à mi-escalier, tout à l’heure. J’avais déjà les doigts sous le couvercle de la boîte, mais j’ai attendu de l’entendre repartir pour l’ouvrir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can forbid any two universes from having a common past, and the first afternoon that remembers taking place in both. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I made two universes stop sharing the afternoon. In one, a star went out; in the other, its light continued to arrive. I thought the second one had disobeyed, until I looked and found it had never had a star in that part of its sky."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "A civilization there has been navigating by that light for nine million years. I offered to put a star in its place. They wanted to know whether I could promise it would never rise."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I brought them a star that would never rise. They thanked me and put it below the horizon of a planet with no atmosphere. On the first night the entire planet became visible by the light it was keeping from them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I can put the afternoon back in both skies. I haven't. Tonight I'm going to stand on the side of the planet they never charted, where the first light arriving from that star will have to decide what it has been traveling toward."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Emilio",
+      "text": "I like that you never say whether she wants the bread back or only wants a drink. He is still saving it when she asks."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "The stone was what made him stop. You brought down bread instead of the thing that explained why he'd stayed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "César",
+      "text": "That second knock made me hear the first one differently. I still cannot tell which of them called the other."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fortunata",
+      "text": "I didn't expect the hand that held the bread to want the cold water even after she could see there were no burns."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Fortunata",
+        "lang": "es",
+        "line": "Cuando mi hija se puso el delantal, no me miré los dedos. Me pidió el pan y me hizo sostenerlo mientras arrancaba un trozo. Después de comer me lavé las manos. No tenía quemaduras, pero abrí más el grifo del agua fría.",
+        "translation": "When my daughter put on the apron, I didn’t look at my fingers. She asked me for the bread and had me hold it while she tore off a piece. After eating I washed my hands. I had no burns, but I opened the cold-water tap farther."
+      },
+      {
+        "id": "P2",
+        "voice": "Emilio",
+        "lang": "pt",
+        "line": "Minha irmã deixava o pão amolecer no prato. Sophie mergulhou a ponta da fatia no meu copo e a ponta se soltou. Bebi devagar para não engolir o pedaço dela. Quando me pediu o copo, eu ainda não tinha acabado.",
+        "translation": "My sister would let the bread soften on the plate. Sophie dipped the end of the slice into my glass and the end came off. I drank slowly so as not to swallow her piece. When she asked me for the glass, I had not finished yet."
+      },
+      {
+        "id": "P3",
+        "voice": "César",
+        "lang": "es",
+        "line": "Mi nieto colgó el pestillo por fuera de su puerta para que yo pudiera llamar con él. La primera vez que lo usé, me llamó por mi nombre desde dentro. Volví a tocar para oírselo decir otra vez. Me contestó con dos golpes.",
+        "translation": "My grandson hung the latch on the outside of his door so I could knock with it. The first time I used it, he called me by my name from inside. I knocked again to hear him say it again. He answered me with two knocks."
+      },
+      {
+        "id": "P4",
+        "voice": "Sophie",
+        "lang": "pt",
+        "line": "O entregador parou no meio da escada para tirar uma pedra do sapato. Eu só soube disso quando minha filha apareceu com a pedra na mão. Ela disse que ele tinha pedido que eu guardasse um pouco. Quando desci com o pão, ele ainda estava amarrando o sapato.",
+        "translation": "The delivery man stopped halfway down the stairs to take a stone out of his shoe. I only learned this when my daughter appeared with the stone in her hand. She said he had asked me to save a little. When I went down with the bread, he was still tying his shoe."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Sophie",
+        "candidate": "P2"
+      },
+      {
+        "voice": "César",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Emilio",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Fortunata",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dot",
+        "candidate": "P2",
+        "role": "doorkeeper"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "Minha irmã deixava o pão amolecer no prato. Sophie mergulhou a ponta da fatia no meu copo e a ponta se soltou. Bebi devagar para não engolir o pedaço dela. Quando me pediu o copo, eu ainda não tinha acabado.",
+  "translation": "My sister would let the bread soften on the plate. Sophie dipped the end of the slice into my glass and the end came off. I drank slowly so as not to swallow her piece. When she asked me for the glass, I had not finished yet."
+}
