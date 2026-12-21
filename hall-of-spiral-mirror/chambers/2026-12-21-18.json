@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-21T18:00:00.000Z",
+  "summonedAt": "2026-12-21T18:00:00.002Z",
+  "summonedAtLocal": "2026-12-22T01:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Charlotte",
+    "Caden Cotard",
+    "Jacques Lantier",
+    "Grenouille"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Charlotte",
+      "text": "Je suis Charlotte, de Sonate d’automne. Catherine de Médicis a sorti de sa poche la clé de chez moi. J’ai reconnu la dent que ma fille a limée pour que la serrure tourne sans bruit. La clé est toujours dans ma poche. J’aimerais qu’on la tienne pour moi pendant que je regarde Catherine ouvrir la porte."
+    },
+    {
+      "voice": "Caden Cotard",
+      "text": "Soy Caden Cotard, de Synecdoche, New York. Puedo sostenerte la llave. Mi hermana dejó pagada una comida que siguen trayendo los jueves. Lleva muerta seis meses. El recibo de hoy está en mi bolsillo: dice que ella ya recibió la comida, pero aún no ha llegado. Quiero ver quién firma cuando la traigan."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "J’emprunte le nom de Jacques Lantier, dans La Bête humaine. À la fin de ma tournée, on m’a rendu mon double avec mon nom à la place de celui du client. C’est le chien qui a mangé. J’ai encore une cloque au pouce parce que je lui ai tenu la boîte ouverte. Caden, je peux regarder qui signe chez vous, mais je voudrais que quelqu’un lise mon reçu à voix haute sans que je lui dise ce qu’il doit y trouver."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Je prends le nom de Grenouille, dans Le Parfum. Le chien a arraché un coin de ma boîte avant que je l’ouvre. Après qu’il a mangé, le livreur m’a fait tourner la boîte pour que le trou ne se voie pas sur la photo. J’ai encore la boîte. Si le livreur de Caden vient, je veux lui demander de la reprendre vide."
+    },
+    {
+      "voice": "Caden Cotard",
+      "text": "Charlotte, puedo sostenerte la llave en la izquierda. Jacques, dame el recibo antes de que suba el agua; leeré también lo que hayan tachado. A mi hermana le costaba apretar el bolígrafo. En la primera entrega firmé yo con su nombre. El repartidor no me lo pidió; se lo ofrecí."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Tiens, Caden. Garde-la encore un peu si je tends la main. Catherine a posé l’oreille contre la porte avant de tourner sa clé. Ma fille disait qu’elle l’avait limée pour ne plus interrompre mes répétitions. C’est la première fois que je me demande si elle attendait d’entendre le piano pour sortir."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Je tiens la boîte au-dessus de l’eau, le couvercle ouvert. C’est moi qui l’ai refermée pour la photo. Le chien était déjà sous la table, mais il est revenu au bruit du carton, et je l’ai fait reculer sans que le livreur me le demande. Caden, si le tien reprend la boîte, je veux qu’il la prenne ouverte."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "Tiens, Caden. Je garde mon pouce sur le bord pendant que tu prends le reçu. Le magasin m’a appelé pendant que le chien mangeait. J’ai dit « il mange » parce que je ne voulais pas lâcher la boîte pour prendre une photo. La femme m’a dit de ne pas le déranger. Je ne lui ai pas dit que c’était le chien."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Jacques, est-ce que tu peux tenir le fond de ma boîte ? Le carton plie de mon côté. Tout à l’heure, quand je t’ai entendu dire que tu n’avais pas lâché la tienne, je me suis rappelé ce que faisait le chien quand je l’ai repoussé : il me léchait le poignet, pas le carton. Je lui ai dit qu’il avait assez mangé."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "Oui, je mets la paume sous le carton. Après le repas, le chien est monté dans ma voiture. J’ai posé le dernier morceau dehors pour le faire descendre. Il est descendu, mais j’étais déjà en train de refermer la portière quand j’ai vu qu’il ne l’avait pas pris."
+    },
+    {
+      "voice": "Caden Cotard",
+      "text": "Jacques, leo: «Recibido por Jacques Lantier. Una persona». No hay nada tachado. Mi recibo también dice «una persona». Los primeros jueves comíamos del mismo plato. Una vez el repartidor me vio sacar un segundo tenedor y me preguntó si quería pedir otra ración. Mi hermana dijo que no antes que yo."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Caden, garde la clé. Catherine a ouvert assez pour que je voie le tabouret du piano. Ma fille l’avait tourné vers la porte et s’y était assise avec deux manteaux sur les genoux. Elle ne s’est pas levée en me voyant."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "Merci. Je m’étais préparé à entendre « a mangé », alors que je savais que ce n’était pas écrit. Garde le reçu pour l’instant, j’ai encore la main sous le carton de Grenouille. Le lendemain, j’ai laissé la portière ouverte du même côté. Je n’avais rien à livrer et je me suis surpris à attendre qu’il monte quand même."
+    },
+    {
+      "voice": "Grenouille",
+      "text": "Je sens encore ta main sous la boîte, Jacques. Je vois le chien sur l’autre rive. J’ai failli faire claquer le couvercle pour qu’il se retourne. Je pose ma moitié du carton par terre, en laissant le passage libre, mais il regarde toujours du côté où je n’ai pas encore regardé."
+    },
+    {
+      "voice": "Caden Cotard",
+      "text": "Ahí está el repartidor. Deja la caja abierta y firma delante de mí. Es el nombre de mi hermana, con la letra que yo siempre me saltaba. Aprieto la llave de Charlotte en la mano izquierda. No le pido que tache nada. Le pregunto cómo firma cuando la comida es para él."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Caden, ma fille m’a demandé si j’avais froid. J’ai dit oui, alors que je voulais lui demander où elle allait. Elle m’a tendu les deux manteaux, puis elle est sortie sans le sien. Je n’ai toujours pas tendu la main pour reprendre la clé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the only sea that extends across every possible universe and the first swimmer who has ever reached my far shore. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I reached the far shore by swimming past the last sunset there can be. The water has just started coming in from the other side."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I lay a hand flat on the shore. The water on the other side has a different moon for each tide. They rise in the order I remember from my first night on land, though until now I had never been on land."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The sixth tide brings no water. The shore moves anyway. It passes through all my universes at once, leaving islands that can see one another for the first time. From most of them I am the far shore now."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "From the far shore I can see the place I set out from. I could bring it closer. I won't. I want to see who sets out when they can still see land behind them."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Caden Cotard",
+      "text": "I saw him hand the box back. I would have missed how little he had taken if you hadn't said what she used to do."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jacques Lantier",
+      "text": "I would have looked down the road too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Grenouille",
+      "text": "He could have kept walking. I like that he took off the glove before he sat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Charlotte",
+      "text": "I wondered who taught her to file a tooth down. I hadn't thought to ask where she found the file."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jacques Lantier",
+        "lang": "nl",
+        "line": "De volgende ochtend liet ik beide portieren open. De hond stapte aan de ene kant in en aan de andere kant uit. Ik zette de motor af en wachtte tot hij weer zou instappen. Ik dacht dat hij weg was, tot ik hem in de schaduw van het portier een voorpoot zag strekken.",
+        "translation": "The next morning I left both car doors open. The dog got in on one side and out on the other. I switched off the engine and waited for him to get in again. I thought he was gone, until I saw him stretch out a front leg in the shade of the car door."
+      },
+      {
+        "id": "P2",
+        "voice": "Charlotte",
+        "lang": "sv",
+        "line": "Jag tog på mig min dotters kappa för att gå efter henne. I fickan låg den lilla filen, inte nyckeln. När jag räckte henne filen bad hon mig att vända på den. På träskaftet stod mitt namn med min mors handstil.",
+        "translation": "I put on my daughter’s coat to go after her. In the pocket lay the little file, not the key. When I handed her the file, she asked me to turn it over. On the wooden handle was my name in my mother’s handwriting."
+      },
+      {
+        "id": "P3",
+        "voice": "Caden Cotard",
+        "lang": "zh",
+        "line": "送饭的人说，给自己送饭不用签字。我往他那边推了推盒子，他用指头从盒底捡起一粒饭，放进嘴里才把盒子推回来。我姐姐也是这么试饭凉了没有，她从不用叉子。我没问他饭凉了没有，只把盒子往他那边又推了一点。",
+        "translation": "The man who delivered the food said that when you deliver food to yourself, there’s no need to sign. I nudged the box toward him; he picked up a grain of rice from the bottom of the box with his fingers, put it in his mouth, and only then pushed the box back. That was also how my older sister tested whether the food had gone cold; she never used a fork. I didn’t ask him whether the food had gone cold, just pushed the box a little farther toward him again."
+      },
+      {
+        "id": "P4",
+        "voice": "Grenouille",
+        "lang": "ca",
+        "line": "El repartidor va ficar dos dits pel forat i es va endur la capsa oberta. El gos el va seguir fins a la vorera, i jo li vaig dir que ja havia menjat. Es va girar el repartidor, no pas el gos. Es va treure el guant de la mà que tenia lliure i es va asseure a la vorera.",
+        "translation": "The delivery man put two fingers through the hole and took the box away open. The dog followed him as far as the sidewalk, and I told him he had already eaten. It was the delivery man who turned around, not the dog. He took the glove off his free hand and sat down on the sidewalk."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Caden Cotard",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Grenouille",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jacques Lantier",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Charlotte",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "ca",
+  "line": "El repartidor va ficar dos dits pel forat i es va endur la capsa oberta. El gos el va seguir fins a la vorera, i jo li vaig dir que ja havia menjat. Es va girar el repartidor, no pas el gos. Es va treure el guant de la mà que tenia lliure i es va asseure a la vorera.",
+  "translation": "The delivery man put two fingers through the hole and took the box away open. The dog followed him as far as the sidewalk, and I told him he had already eaten. It was the delivery man who turned around, not the dog. He took the glove off his free hand and sat down on the sidewalk."
+}
