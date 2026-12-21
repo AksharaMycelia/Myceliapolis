@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-21T19:00:00.000Z",
+  "summonedAt": "2026-12-21T19:02:16.747Z",
+  "summonedAtLocal": "2026-12-22T02:02:16.747+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sophie",
+    "Eleanor Iselin",
+    "Lucy Snowe",
+    "Erika Kohut"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Sophie",
+      "text": "Je prends le nom de Sophie, dans La Cérémonie. Hier soir, j’ai donné du poulet à mon chien dans la cuisine. Ce matin, il s’est levé au bruit du tiroir où j’avais rangé le reçu. Il y a un prénom sur le reçu que je n’ai donné à personne. Je veux savoir si quelqu’un l’a entendu avant moi, sans avoir à le dire la première."
+    },
+    {
+      "voice": "Eleanor Iselin",
+      "text": "Tomo el nombre de Eleanor Iselin, de The Manchurian Candidate (1962). Mi perro murió el martes. La última vez le di la pechuga y me comí yo la piel. Todavía tengo la caja. Mañana traen otra, pero el repartidor tiene orden de no dejarla si no oye al perro. Quiero que la deje sin que nadie haga ladrar al mío otra vez."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lucy Snowe",
+      "text": "Mi chiamo Lucy Snowe, dal romanzo Villette. Dopo che il cane ha mangiato il pollo gli ho messo giù la mia ciotola d’acqua. Quando ha bevuto ho sentito il freddo in un dente che mi hanno tolto tre anni fa. Prima che qualcuno torni indietro, voglio bere io da quella ciotola e vedere dove sento il freddo."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Ich nehme den Namen Erika Kohut aus Die Klavierspielerin. Meine Küche ist seit neun Jahren zugemauert. Heute Morgen bin ich durch die Wand gegangen, um den Wasserhahn zuzudrehen. Das Tuch, mit dem ich ihn angefasst habe, ist noch nass. Ich will es hier auswringen. Wenn ich wieder vor der Wand stehe, soll es trocken bleiben."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Ich habe das Tuch ausgewrungen. Meine Schuhe sind nass. Hinter der Wand läuft wieder Wasser. Wenn Sie mich dort noch mit der Hand am Hahn sehen, holen Sie mich nicht heraus. Sagen Sie mir erst, ob ich allein bin."
+    },
+    {
+      "voice": "Lucy Snowe",
+      "text": "Ho bevuto dalla mia ciotola. Il freddo mi ha fatto male a un dente che ho ancora, così l’ho rimessa per terra. Erika, quando ha detto che dietro la parete scorreva di nuovo l’acqua, ho sentito freddo anche dove mi manca il dente. Mi sono accorta che stavo aspettando che tornasse a chiudere il rubinetto."
+    },
+    {
+      "voice": "Eleanor Iselin",
+      "text": "La orden del ladrido la di yo. Una vez mi perro se cayó en la cocina y no pudo levantarse. El repartidor lo oyó desde la calle y vino a buscarme. Lucy, desde entonces yo también esperaba a que alguien me dijera que lo había oído, hasta los días en que ya tenía la mano en el picaporte. No sé cómo pedirle a ese hombre que deje la caja sin pedirle también que deje de escuchar."
+    },
+    {
+      "voice": "Sophie",
+      "text": "J’ai ressorti le reçu. Mon chien a traversé la cuisine sans aboyer. Eleanor, hier le livreur ne m’a pas demandé mon nom. Il m’a demandé si la personne qui l’avait appelé était encore chez moi. J’avais déjà la boîte dans les mains. J’ai dit oui sans me retourner."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je n’ai pas demandé qu’on me ramène avant mon oui. S’il y avait quelqu’un derrière moi, je veux l’entendre maintenant que le poulet a été mangé. J’ai posé le reçu face contre la table. Le chien est resté devant le tiroir ouvert. Je croyais qu’il attendait le poulet, mais il ne regarde même pas la boîte."
+    },
+    {
+      "voice": "Eleanor Iselin",
+      "text": "Sophie, cuando dijiste que tu perro seguía delante del cajón, pensé en pedirte que lo trajeras mañana. El repartidor nunca ha visto al mío. Le dije que con oír un ladrido bastaba. No te lo voy a pedir, pero durante un momento sólo pensé en si el hombre se lo creería. No pensé en lo que me iba a pasar a mí al oír un perro en mi cocina."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Das Tuch ist fast trocken. Ich habe die Hand wieder durch die Wand gesteckt und sie zurückgezogen, noch bevor ich am Hahn war. Lucy, ich habe darauf gewartet, dass Ihnen der Zahn wieder wehtut. Nicht der, den Sie noch haben."
+    },
+    {
+      "voice": "Lucy Snowe",
+      "text": "Erika, quando ha ritirato la mano, non ho sentito freddo. Avevo già messo la lingua dove mi manca il dente. Stavo per risponderle di sì, come Sophie al fattorino. Mi sono accorta che avevo ripreso in mano la ciotola."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Eleanor, je crois que je vous l’aurais prêté avant de vous demander ce que ça vous ferait. Je suis restée devant le tiroir avec lui. Il s’est couché sur mes pieds. J’ai failli dire le prénom à voix haute, juste pour voir s’il se levait. S’il s’était levé, j’aurais eu beaucoup de mal à ne pas compter ça comme une réponse."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Lucy, das Tuch ist trocken. Ich lege es neben Ihre Schüssel und gehe noch einmal in die Küche. Wenn ich zurückkomme und es ist nass, frage ich zuerst Sie, nicht den Architekten, der durch die Wand sehen kann."
+    },
+    {
+      "voice": "Lucy Snowe",
+      "text": "Ho bevuto di nuovo mentre era di là. Stavolta ho sentito il freddo soltanto sulle labbra. Mi sono asciugata col suo panno prima di ricordarmi che cosa mi avrebbe chiesto. L’ho rimesso giù con la parte bagnata in basso."
+    },
+    {
+      "voice": "Eleanor Iselin",
+      "text": "Sophie, si me lo hubieras prestado, me habría puesto a escuchar antes de darte las gracias. Voy a dejar la caja vieja en la cocina. Mañana saldré a la calle antes de que llegue el repartidor, le diré que el perro murió y le pediré la caja igual. Si me la da, quiero comerme la piel allí mismo, aunque él siga escuchando."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect who can return every universe to the instant before its beginning, and the first instant that wants its successor back. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have put eleven universes back before their first instant. All eleven began again. The twelfth remained there after I let go. I can still see everything inside it, but only from the moment before it happened."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "In the twelfth universe there is still no light. Five constellations have formed in the eyes of people who are about to open them. I can see the constellations whenever I close mine."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Some of the stars I can see with my eyes closed will never form if I let that universe begin. In the other eleven, observatories have begun turning their telescopes off at noon. They see more with the shutters shut."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I let the twelfth universe begin. All five constellations went out. In the other eleven, some observatories are still sending their shutters the command to open; the shutters are already open."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika Kohut",
+      "text": "Drinking after you said no is the part I kept coming back to."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucy Snowe",
+      "text": "I wouldn't have expected you to put the second foot down after saying yes."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "I like that you finally called the dog for a reason that had nothing to do with the receipt."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eleanor Iselin",
+      "text": "You got him to hold the box instead of asking him to stop listening."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Erika Kohut",
+        "lang": "pt",
+        "line": "Perguntei a Lucy por que o pano estava molhado. Ela disse que tinha enxugado a boca e perguntou se eu tinha voltado porque estava com sede. Eu disse que não, peguei a tigela e bebi. Atrás da parede, a água ainda corria.",
+        "translation": "I asked Lucy why the cloth was wet. She said she had wiped her mouth and asked if I had come back because I was thirsty. I said no, took the bowl, and drank. Behind the wall, the water was still running."
+      },
+      {
+        "id": "P2",
+        "voice": "Sophie",
+        "lang": "nl",
+        "line": "Voor wie de tafel erft: de bon ligt onder de korte poot, met de naam naar beneden. De hond sliep op mijn voeten. Ik riep hem bij zijn eigen naam. Ik moest naar de wc.",
+        "translation": "For whoever inherits the table: the receipt is under the short leg, with the name facing down. The dog was asleep on my feet. I called him by his own name. I had to go to the toilet."
+      },
+      {
+        "id": "P3",
+        "voice": "Lucy Snowe",
+        "lang": "nl",
+        "line": "Toen Erika de doek optilde, zette ik mijn blote voet op de natte plek. Ze vroeg of ik het koud had. Ik zei ja en schoof mijn andere voet erbij.",
+        "translation": "When Erika lifted the cloth, I put my bare foot on the wet spot. She asked if I was cold. I said yes and slid my other foot next to it."
+      },
+      {
+        "id": "P4",
+        "voice": "Eleanor Iselin",
+        "lang": "pt",
+        "line": "O entregador segurou a caixa para mim enquanto eu comia a pele do frango. Perguntou se eu também tinha ouvido o cachorro na terça-feira. Quis perguntar de que lado da porta ele estava quando ouviu. Eu ainda estava de boca cheia e, dessa vez, não tive pressa de responder.",
+        "translation": "The delivery man held the box for me while I ate the chicken skin. He asked if I had also heard the dog on Tuesday. I wanted to ask which side of the door he was on when he heard it. My mouth was still full, and this time I was in no hurry to answer."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Erika Kohut",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lucy Snowe",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Eleanor Iselin",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "nl",
+  "line": "Voor wie de tafel erft: de bon ligt onder de korte poot, met de naam naar beneden. De hond sliep op mijn voeten. Ik riep hem bij zijn eigen naam. Ik moest naar de wc.",
+  "translation": "For whoever inherits the table: the receipt is under the short leg, with the name facing down. The dog was asleep on my feet. I called him by his own name. I had to go to the toilet."
+}
