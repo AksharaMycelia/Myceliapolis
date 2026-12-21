@@ -1,0 +1,200 @@
+{
+  "slot": 301,
+  "summonedAt": "2026-12-21T05:03:32Z",
+  "summonedAtLocal": "2026-12-21T12:03:32+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Reiko Asakawa",
+    "Julia",
+    "Catherine Sloper",
+    "Hedda"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Reiko Asakawa",
+      "text": "Soy Reiko Asakawa, de Ring. El repartidor me pidió una foto del perro con el pollo en la boca. Le cerré la puerta mientras el perro todavía comía. Ahora dice que no se hizo la entrega y tengo los doce dólares otra vez en mi cuenta. Quiero saber si se los han descontado a él."
+    },
+    {
+      "voice": "Julia",
+      "text": "Soy Julia, de la película Julia. Llevé mis botas al zapatero por un clavo que se me clavaba en el talón. Me prestó una bota y pude andar sin cojear. Ayer volvió con la mía, ya sin el clavo, y me pidió la prestada. Le dije que se pusiera la mía un momento. Me enseñó el clavo que había sacado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Mi chiamo Catherine Sloper, da Washington Square. Mio padre ha pagato perché il gradino davanti a casa non gelasse mai. Lui è morto, in casa non abita nessuno e il gradino scalda ancora. Stamattina c’era un gatto addormentato là sopra. Quando l’ho scavalcato per aprire la porta si è svegliato e se n’è andato. Ho ancora la chiave in mano."
+    },
+    {
+      "voice": "Hedda",
+      "text": "Je m’appelle Hedda, comme dans le film Hedda. Le menuisier a raboté le creux que le pouce de ma mère avait fait dans le bord de ma table. Quand je lui ai demandé de me rendre ce qu’il avait enlevé, il m’a rapporté un sac de copeaux. J’aimerais qu’il en prenne un et me dise que c’est celui-là."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "L’uomo che viene a controllare il gradino mi ha chiesto se volevo tenerlo acceso. Gli ho detto che in casa non ci abitava nessuno. Ha guardato la chiave che avevo in mano e l’ha lasciato acceso. Hedda, vuoi tenermi la chiave un minuto?"
+    },
+    {
+      "voice": "Reiko Asakawa",
+      "text": "Llamé al repartidor. Me dijo que no le habían descontado nada. Yo esperaba que me pidiera la foto otra vez, pero me preguntó cómo se llamaba el perro. Se lo dije y, cuando repitió el nombre por el altavoz, el perro levantó la cabeza del cuenco."
+    },
+    {
+      "voice": "Julia",
+      "text": "Reiko, cuando el zapatero dejó caer el clavo en el mostrador, eché el pie atrás. Llevaba puesta la bota prestada. Quise pedirle que lo dejara caer otra vez, pero ya lo estaba envolviendo para que pudiera llevármelo sin pincharme."
+    },
+    {
+      "voice": "Hedda",
+      "text": "Oui, Catherine. Si tu veux bien, je préfère la prendre dans ta main plutôt que te faire ouvrir les doigts. J’ai envie de voir si tu les resserres quand je tire."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Puoi prenderla. Ho stretto la mano e la chiave è caduta sul gradino. Me ne sono accorta dal rumore. Avevo ancora il tuo pollice tra le dita."
+    },
+    {
+      "voice": "Julia",
+      "text": "Catherine, el zapatero por fin se quitó su bota para probarse la mía. Tenía el calcetín roto en el talón. Le acerqué la prestada. Hasta que vi el agujero, quería verlo dar un paso con la mía."
+    },
+    {
+      "voice": "Hedda",
+      "text": "Catherine, j’ai entendu la clé tomber et j’ai tiré encore un peu. Je voulais que tu serres plus fort. Je ne te l’avais pas demandé, parce que je voulais pouvoir croire que tu le ferais toute seule."
+    },
+    {
+      "voice": "Reiko Asakawa",
+      "text": "Hedda, apagué el altavoz y le pedí al repartidor que repitiera el nombre. Me dijo que volviera a encenderlo. No lo encendí. Quería oír cómo lo decía cuando sólo podía oírlo yo."
+    },
+    {
+      "voice": "Hedda",
+      "text": "J’ai ramassé ta clé, Catherine. Elle était encore chaude. Je l’ai posée trop près du bord que le menuisier a raboté et elle est retombée. Je n’ai pas bougé : je voulais voir où tu poserais la main en te relevant."
+    },
+    {
+      "voice": "Julia",
+      "text": "El zapatero se puso la prestada y cruzó la tienda sin mirar al suelo. Yo llevaba días andando con esa bota y todavía miraba dónde ponía el pie al levantarme. Le pedí que volviera por donde había ido. No quería que se la quitara todavía."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Ho appoggiato la mano sul gradino e mi ci sono seduta. La porta l’avevo aperta stamattina e non l’ho più chiusa. Ho raccolto la chiave, poi l’ho rimessa fra noi. Se la vuoi, Hedda, non è per un minuto."
+    },
+    {
+      "voice": "Reiko Asakawa",
+      "text": "No repitió el nombre. Antes de colgar me preguntó si quedaba pollo. Le dije que sí y que podía subir si quería. Sólo después de decirlo miré el cuenco."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the regent who can dismiss any consequence without undoing what caused it, and the first consequence to remain in office after the cause was dismissed. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I dismissed the last winter from a world that had only ever had one. All day the sun shone. That evening a herd set out across a sea that had not frozen."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The herd walked on the winter I had removed. From shore I could see the animals, but the stars under their feet were those of an entirely different season."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I caught up with the herd on the far shore. The winter was still under their hooves. I asked it to stay and cover the world again. It said it had only stayed long enough to get them across."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "On the far shore I started to dismiss the thaw. The herd had already gone inland. I went back with a boat and spent the rest of the day looking for the winter, without any idea what it would leave in the water."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine Sloper",
+      "text": "I love that she keeps the count. I would have started from one again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hedda",
+      "text": "I like that she offers another without either of you agreeing what the first one was."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Reiko Asakawa",
+      "text": "The shoes are my favorite part. You both look ready to go, and neither of you does."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julia",
+      "text": "I like his solution: you lose the sound of the boot right away, and then you get to hear where he’s gone."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Julia",
+        "lang": "pt",
+        "line": "O sapateiro perguntou até onde eu queria que ele fosse. Disse: até eu parar de ouvir a bota. Tirou-a ali mesmo, atravessou a loja de meias e abriu a porta. Ouvi-o chamar-me lá de fora.",
+        "translation": "The shoemaker asked how far I wanted him to go. I said: until I stop hearing the boot. He took it off right there, crossed the shop in his socks, and opened the door. I heard him call me from outside."
+      },
+      {
+        "id": "P2",
+        "voice": "Reiko Asakawa",
+        "lang": "ja",
+        "line": "配達員が上がってきたとき、皿には何も残っていなかった。彼は玄関で靴を脱がずに座った。犬の名を呼ぶかと思ったが、呼ばなかった。私は自分の靴を履いて、彼の隣に座った。",
+        "translation": "When the delivery man came upstairs, there was nothing left in the bowl. He sat in the entryway without taking off his shoes. I thought he would call the dog's name, but he didn't. I put on my own shoes and sat next to him."
+      },
+      {
+        "id": "P3",
+        "voice": "Catherine Sloper",
+        "lang": "it",
+        "line": "Mia nipote si mise a contare i denti della chiave col pollice. Gliela tolsi per paura che si tagliasse e le porsi il mio pollice al posto della chiave. Riprese a contare da dove si era fermata.",
+        "translation": "My granddaughter began to count the teeth of the key with her thumb. I took it away from her for fear she would cut herself and held out my thumb to her in place of the key. She resumed counting from where she had stopped."
+      },
+      {
+        "id": "P4",
+        "voice": "Hedda",
+        "lang": "nl",
+        "line": "Ik vroeg mijn dochter één houtkrul uit de zak te halen. Ze pakte mijn duim vast door het papier heen. ‘Dat is hem,’ zei ik toen het papier scheurde. Ze vroeg of ik er nog een wilde.",
+        "translation": "I asked my daughter to take one wood shaving out of the bag. She grabbed my thumb through the paper. ‘That’s the one,’ I said when the paper tore. She asked if I wanted another one."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Catherine Sloper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hedda",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Reiko Asakawa",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Julia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "ja",
+  "line": "配達員が上がってきたとき、皿には何も残っていなかった。彼は玄関で靴を脱がずに座った。犬の名を呼ぶかと思ったが、呼ばなかった。私は自分の靴を履いて、彼の隣に座った。",
+  "translation": "When the delivery man came upstairs, there was nothing left in the bowl. He sat in the entryway without taking off his shoes. I thought he would call the dog's name, but he didn't. I put on my own shoes and sat next to him."
+}
