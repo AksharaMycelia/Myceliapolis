@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-21T20:00:00.000Z",
+  "summonedAt": "2026-12-21T20:02:24.683Z",
+  "summonedAtLocal": "2026-12-22T03:02:24.683+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lila",
+    "Vautrin",
+    "Ana Ozores",
+    "Fabienne"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lila",
+      "text": "Mi chiamo Lila, da L’amica geniale di Elena Ferrante. Ho sentito il cane masticare mentre avevo ancora i dodici dollari in mano. Quando è arrivato il pollo, il cane si è svegliato. Ho qui lo scontrino. Stavolta vorrei che ordinasse qualcun altro."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Appelez-moi Vautrin, du Père Goriot. Quand j’ai ouvert ma boîte, le chien a léché ma main avant de toucher au poulet. J’avais les doigts salés avant même de prendre la boîte. Lila, si quelqu’un d’autre commande, je veux bien apporter la boîte, mais ne me dites pas à qui elle est."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Me llamo Ana Ozores, de La Regenta. Catalina de Médici tiene el vaso en que aprendí a beber. En el borde está grabado el nombre que me daba mi madre antes de que yo naciera. Vautrin, si trae la caja, diga ese nombre aunque no sea para mí. Quiero saber si esta vez puedo quedarme sentada."
+    },
+    {
+      "voice": "Fabienne",
+      "text": "Chamo-me Fabienne, de A Verdade, de Hirokazu Kore-eda. Trouxe o despertador que o meu pai usava quando punha a sopa no fogo. Agora sinto o sal na boca antes de ele tocar. Ana, posso ficar sentada ao seu lado. Se eu me levantar, não me diga se foi antes ou depois do toque."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Ana, soufflez-moi le nom. Je le dirai une fois la boîte posée, sans vous regarder. Si le réveil sonne en même temps, je ne le répéterai pas. La dernière fois que j’ai dit à mon frère que sa boîte était prête, il a arrêté de mâcher. Je n’avais pas vu qu’il mangeait déjà."
+    },
+    {
+      "voice": "Fabienne",
+      "text": "Vautrin, não repita, mesmo que o despertador não toque. Eu vim sentar ao lado da Ana para ver se conseguia ficar quieta. Agora estou olhando para o joelho dela. Se ela levantar primeiro, acho que vou levantar também. Ana, você não precisa ficar sentada por minha causa."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Vautrin, nunca me he oído decir ese nombre. Le paso el vaso por debajo de la mesa para que lo lea como le salga. Si lo dice mal, no voy a corregirlo. Fabienne, ahora que sé que me mira la rodilla, noto que estoy apretando el asiento con las piernas."
+    },
+    {
+      "voice": "Lila",
+      "text": "Fabienne, metto i dodici dollari sul tavolo. Se ti alzi, non prenderli solo perché mi hai vista posarli. L’altra volta ho sentito il cane masticare e gli ho detto di aspettare. Quando si è svegliato si è messo a guardarmi. Il pollo era già per terra."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Lila, yo pido el pollo. Vautrin, cuando llegue, deje la caja donde todos podamos alcanzarla. Al pasarle el vaso bajé la cabeza como hacía de niña para oír a mi madre. No me había dado cuenta de lo cerca que tengo la oreja de la mesa hasta que oí los billetes."
+    },
+    {
+      "voice": "Lila",
+      "text": "Ana, ti passo anche lo scontrino. Quando ho raccolto il piatto del cane, il pollo era ancora tutto lì. Mia sorella aveva aperto il frigorifero. Le ho detto che il cane aveva mangiato e lei l’ha richiuso."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Ana, j’ai posé la boîte au milieu et j’ai dit « Inés ». Je n’ai pas répété le nom. J’ai tapé deux fois sur le couvercle avec mes doigts salés, comme je fais pour appeler le chien. Je ne m’en suis aperçu qu’au deuxième coup."
+    },
+    {
+      "voice": "Fabienne",
+      "text": "No primeiro toque eu vi os dedos do Vautrin no papelão. No segundo, já estava com a mão no despertador para calá-lo. Ele não estava tocando. Ana, ainda tem água no copo? O gosto do sal não passou."
+    },
+    {
+      "voice": "Lila",
+      "text": "Al secondo colpo ho preso un pezzo di pollo e ho allungato l’altra mano sotto il tavolo. Il cane mi ha leccato la mano vuota. L’ho tenuta lì anche dopo che ha smesso. Fabienne, se nel bicchiere c’è ancora acqua, ne vorrei un po’ anch’io."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Il restait de l’eau. J’ai repassé le verre sous la table, là où Ana me l’avait donné. Quelqu’un l’a pris par le fond sans toucher mes doigts. J’ai laissé ma main là, moi aussi. Je faisais semblant d’attendre qu’on me rende le verre."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Fui yo quien cogió el vaso. Cuando dijo Inés no me levanté, pero puse los dos pies en el suelo, con fuerza, para que se notara que había oído. Fabienne, queda agua; le paso el vaso por encima de la mesa. Vautrin, abajo todavía tengo la otra mano."
+    },
+    {
+      "voice": "Fabienne",
+      "text": "Bebi sem me levantar. Passei o copo para a Lila antes de beber tudo. Assim que o gosto do sal passou, dei corda no despertador de novo. Fiz isso no colo, para a Ana não ver."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that can hear every star at its own distance, and the first sound to reach a star before it is made. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The sound is the noise a particular star will make as it breaks apart. It has arrived twelve billion years early. The star is beginning to form around it, in a shape it would not have had if the sound had come from anywhere else."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Other stars have begun to form along the path this sound took. I can tell which one it came from only because, when I listen to that one, it hasn't happened yet."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The sound passed a planet with no air. Nothing there carried it, and it went on. I went down to see what had moved. On its day side, every clock had gained exactly the length of the sound."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Twelve billion years later the star breaks apart. The sound goes past me and I don't follow it. I go back for the clocks on the airless planet. Before I touch them I find one that lost exactly that much time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vautrin",
+      "text": "She could hear you'd lied without having to climb out from under the table."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fabienne",
+      "text": "You let her see the same amount of salt, then let her cook anyway. I wonder how much she tasted before serving it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lila",
+      "text": "I like that by then she could tell you she ate it, but you still didn’t know if she liked it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "I like that the finger goes up for the water in her mouth, not for the name."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Vautrin",
+        "lang": "es",
+        "line": "Mi hija se metió debajo de la mesa porque le dije que había perdido el vaso. Me agarró la mano mientras buscaba a tientas con la otra. Yo tenía el vaso lleno en la otra mano, encima de la mesa. Cuando me oyó beber, dejó de buscar, pero no me soltó la mano.",
+        "translation": "My daughter got under the table because I told her I had lost the glass. She took hold of my hand while feeling around with her other one. I had the full glass in my other hand, above the table. When she heard me drink, she stopped searching, but she did not let go of my hand."
+      },
+      {
+        "id": "P2",
+        "voice": "Fabienne",
+        "lang": "pt",
+        "line": "Depois que tirei o mecanismo do despertador, minha filha passou a guardar sal nele e a riscar por dentro o nível que deixava de manhã. Um dia, depois de almoçar, pus de volta a quantidade que tinha usado. Quando ela chegou, viu o risco e esquentou o almoço sem me perguntar nada. Eu comi outra vez.",
+        "translation": "After I took the mechanism out of the alarm clock, my daughter started keeping salt in it and scratching a line inside at the level she left in the morning. One day, after eating lunch, I put back the amount I had used. When she arrived, she saw the line and heated up lunch without asking me anything. I ate again."
+      },
+      {
+        "id": "P3",
+        "voice": "Ana Ozores",
+        "lang": "es",
+        "line": "Mi hija me preguntó por qué en el vaso decía Inés si yo me llamaba Ana. Quise enseñarle cómo lo pronunciaba mi madre. Me salió su voz y mi hija levantó un dedo para que esperase a que tragara. Cuando tragó me preguntó si yo tenía sed.",
+        "translation": "My daughter asked me why the glass said Inés if my name was Ana. I wanted to show her how my mother pronounced it. My mother's voice came out of me, and my daughter raised a finger for me to wait until she swallowed. When she swallowed, she asked me if I was thirsty."
+      },
+      {
+        "id": "P4",
+        "voice": "Lila",
+        "lang": "cs",
+        "line": "Když jsem odešla z kuchyně, sestra znovu otevřela ledničku. Vyndala talíř s večeří, kterou mi schovala, a snědla ji vestoje. Když mi to po letech řekla, málem jsem se jí zeptala, co ten večer jedl pes. Zeptala jsem se jí, jestli jí chutnalo.",
+        "translation": "When I left the kitchen, my sister opened the refrigerator again. She took out the plate with the dinner she had saved for me and ate it standing up. When she told me about it years later, I almost asked her what the dog had eaten that evening. I asked her whether it tasted good to her."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Fabienne",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lila",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Vautrin",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "Depois que tirei o mecanismo do despertador, minha filha passou a guardar sal nele e a riscar por dentro o nível que deixava de manhã. Um dia, depois de almoçar, pus de volta a quantidade que tinha usado. Quando ela chegou, viu o risco e esquentou o almoço sem me perguntar nada. Eu comi outra vez.",
+  "translation": "After I took the mechanism out of the alarm clock, my daughter started keeping salt in it and scratching a line inside at the level she left in the morning. One day, after eating lunch, I put back the amount I had used. When she arrived, she saw the line and heated up lunch without asking me anything. I ate again."
+}
