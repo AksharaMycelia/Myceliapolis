@@ -1,0 +1,200 @@
+{
+  "slot": 297,
+  "summonedAt": "2026-12-21T01:00:01Z",
+  "summonedAtLocal": "2026-12-21T08:00:01+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Veda Pierce",
+    "Nina Sayers",
+    "Corey",
+    "Quina"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Veda Pierce",
+      "text": "Veda Pierce, dans Mildred Pierce. Je n’entends le prénom de ma sœur qu’à travers la porte du cellier, même quand on me le dit à l’oreille. J’ai la clé dans ma poche. Je voudrais que quelqu’un essaie d’ouvrir sans appeler."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Nina Sayers, de Cisne negro. Cuando el perro come del plato azul, noto lo que mastica entre mis propios dientes, aunque estemos en cuartos distintos. Traje el plato. Quiero que alguien se lo ponga delante sin decirme qué hay en él."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Corey",
+      "text": "Corey, du Cercle rouge. Je ne sens plus le chaud sur la langue. Ma fille goûte mon pain avant de me le donner. J’ai gardé le ticket de la première fois : ce jour-là, elle avait commandé pour elle."
+    },
+    {
+      "voice": "Quina",
+      "text": "Quina, de A Sibila. Quando recebi o saco, o cheiro a fritos ficou no polegar da mão que não lhe tocou. Ainda tenho a mola de madeira que o fechava. Corey, pode cheirar-me os dois polegares antes de eu lhe dizer com que mão peguei no saco?"
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Nina, je peux avancer le plat à ton chien. Prends ma clé pendant que j’ai les mains occupées. Si tu ouvres et que quelqu’un répond, attends un peu avant de me dire qui tu vois."
+    },
+    {
+      "voice": "Corey",
+      "text": "La friture sur le premier que vous m’avez tendu, du savon sur l’autre. Je vous tends ma serviette. Ne me dites pas encore lequel a porté le sac. Je voudrais voir lequel vous essuyez."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Tomo tu llave, Veda. Al girarla noto algo duro entre los dientes. No he oído al perro comer. No me digas qué le pusiste. Dime sólo si ya le acercaste el plato."
+    },
+    {
+      "voice": "Quina",
+      "text": "Limpo o segundo, o que lhe cheirou a sabão. Foi a mão que recebeu o saco. Ia dar-lhe a mola para cheirar e dei por mim a limpá-la à sua toalha. Já não sei se quero que haja outra coisa aqui com o mesmo cheiro."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Dejo la mandíbula quieta. Lo duro sigue moviéndose. Abro la puerta lo justo para meter la mano y pongo la palma como cuando quiero que el perro escupa algo. No veo a quién le estoy haciendo el gesto."
+    },
+    {
+      "voice": "Corey",
+      "text": "Gardez la serviette, Quina. Le ticket dit qu’elle avait commandé deux petits pains. Quand j’ai voulu lui en rendre un, elle m’a demandé si le premier m’avait suffi. J’ai dit oui, et elle a remis l’autre dans le sac."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Le plat est devant lui. Quand tu as tendu la main, j’ai entendu le prénom de ma sœur du côté du cellier. C’était ma voix, mais je n’ai pas ouvert la bouche. J’allais te dire que c’était elle."
+    },
+    {
+      "voice": "Quina",
+      "text": "Dobro para dentro a parte da toalha que usei e estendo-a por baixo da mão de Nina. Demoro a perceber que estou a olhar para a boca dela, e não para a abertura da porta."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Lo duro desaparece en cuanto apoyo la mano en la toalla. Veda, yo no oí ningún nombre. No le miro la boca al perro. Lo que me cuesta es no abrir la mía para que Quina me diga si me falta un diente."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Je ne regarde pas ta bouche. Je passe dans le cellier et je cale la porte avec mon pied. Je m’apprêtais à t’appeler pour que tu la tiennes. Je ne sais pas si je vais retirer mon pied quand tu t’en iras."
+    },
+    {
+      "voice": "Corey",
+      "text": "Nina, je ne te demanderai pas d’ouvrir la bouche. Je viens de toucher le pain de deux doigts pour savoir s’il est chaud. Je pouvais déjà faire ça la première fois. Je ne sais pas pourquoi je gardais les mains sous la table quand ma fille goûtait."
+    },
+    {
+      "voice": "Quina",
+      "text": "Não lhe olho para a boca. Estendo-lhe a mola com a mão que cheira a sabão, para ela prender a toalha como quiser. Só então noto que ainda tenho o outro polegar levantado, à espera de que Corey o volte a cheirar sem eu pedir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the surveyor who assigns every universe a boundary, and the first boundary to discover it has an inside of its own. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I opened the boundary from the inside. There was room in it for an ocean bigger than either universe it divided. At either edge of the ocean, the tide went out at exactly the same hour."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I unfastened one coast to find out what was moving the water. The coast went with the tide. Nothing in either universe was missing except the direction from which their ships used to come home."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The ships came home anyway. They appeared above their cities, hulls dry, and a tide began to run through the streets. I put my instruments down. The needle kept turning toward the coast I’d taken away."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I turned the boundary until the needle pointed straight through me. The missing coast was on the other side. A ship was leaving it in a direction no one had needed before. I left my instruments where they were and went to see who was aboard."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Corey",
+      "text": "I like that she can ask for something to go with the bread without handing it over to be made for her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Veda Pierce",
+      "text": "I thought the shoe would keep the door from closing. Instead it gave her sister something to put away."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nina Sayers",
+      "text": "I like that the child can wait out the dog instead of giving the tooth to the first open hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Quina",
+      "text": "I thought the splinter would explain the smell. I wasn't expecting to watch her go back for it and use her teeth."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nina Sayers",
+        "lang": "ca",
+        "line": "Quan et va caure la primera dent, vas venir a buscar-me amb el puny tancat. Jo ja tenia la mà oberta. Vas passar de llarg i et vas asseure al costat del plat blau. Vas esperar que el gos acabés de menjar abans d’obrir la mà.",
+        "translation": "When your first tooth fell out, you came looking for me with your fist closed. I already had my hand open. You went right past me and sat down beside the blue plate. You waited for the dog to finish eating before opening your hand."
+      },
+      {
+        "id": "P2",
+        "voice": "Quina",
+        "lang": "ro",
+        "line": "Nepoata mea mi-a scos o așchie din degetul mare în timp ce îi povesteam despre mirosul de prăjeală. A aruncat-o fără s-o miroasă. Am așteptat să iasă din cameră ca s-o ridic și mi-am pus-o între dinți.",
+        "translation": "My granddaughter took a splinter out of my thumb while I was telling her about the smell of frying. She threw it away without smelling it. I waited for her to leave the room so I could pick it up, and I put it between my teeth."
+      },
+      {
+        "id": "P3",
+        "voice": "Veda Pierce",
+        "lang": "fr",
+        "line": "En sortant, j’ai coincé ma chaussure sous la porte. Le lendemain, ma sœur l’avait rangée avec l’autre. Je suis allée chercher la clé quand même.",
+        "translation": "On my way out, I wedged my shoe under the door. The next day, my sister had put it away with the other one. I went to get the key anyway."
+      },
+      {
+        "id": "P4",
+        "voice": "Corey",
+        "lang": "fr",
+        "line": "Le lendemain, j’ai posé les deux petits pains sur la table, sans le sac. Ma fille en a pris un et l’a gardé entre ses mains. Je lui ai demandé si elle voulait du beurre. Elle a dit oui sans me rendre le pain.",
+        "translation": "The next day, I put the two rolls on the table, without the bag. My daughter took one and kept it between her hands. I asked her if she wanted butter. She said yes without giving me back the bread."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Corey",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Veda Pierce",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nina Sayers",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Quina",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "ro",
+  "line": "Nepoata mea mi-a scos o așchie din degetul mare în timp ce îi povesteam despre mirosul de prăjeală. A aruncat-o fără s-o miroasă. Am așteptat să iasă din cameră ca s-o ridic și mi-am pus-o între dinți.",
+  "translation": "My granddaughter took a splinter out of my thumb while I was telling her about the smell of frying. She threw it away without smelling it. I waited for her to leave the room so I could pick it up, and I put it between my teeth."
+}
