@@ -1,0 +1,200 @@
+{
+  "slot": 308,
+  "summonedAt": "2026-12-21T12:05:15.509Z",
+  "summonedAtLocal": "2026-12-21T19:05:15.509+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "June Buckridge",
+    "Georges Laurent",
+    "Nino Sarratore",
+    "Lady Susan"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "June Buckridge",
+      "text": "Me llamo June Buckridge, de The Killing of Sister George. El sábado mi madre comió el pollo de pie junto al fregadero. Le pedí que firmara el recibo y me preguntó por qué, si no me debía nada. Todavía lo llevo doblado en el bolsillo."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Je m’appelle Georges Laurent, de Caché. Une dent qu’on m’a arrachée me fait mal chaque fois que mon chien mange derrière la porte. J’ai encore la dent, dans un petit tube. June, vous accepteriez de garder le tube un moment sans l’ouvrir ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nino Sarratore",
+      "text": "Chamo-me Nino Sarratore, de L’amica geniale. O meu pai deixou pagos estes sapatos antes de eu nascer. Sempre que os tiro, ouço mais um passo depois de pousar os dois pés no chão. Hoje quero tirá-los diante de alguém que nunca ouviu o meu pai andar."
+    },
+    {
+      "voice": "Lady Susan",
+      "text": "Mi chiamo Lady Susan, dal romanzo Lady Susan di Jane Austen. Hanno murato la porta della mia camera, ma il muro si apre quando nella stanza accanto dicono il mio nome. Ho ancora la chiave. Nino, puoi toglierti le scarpe vicino al muro? Vorrei vedere se si apre anche senza che nessuno mi chiami."
+    },
+    {
+      "voice": "Nino Sarratore",
+      "text": "Tirei o sapato direito junto ao muro. Vou tirar o esquerdo sem me apoiar. Susan, se o muro abrir, entra se quiseres. Não te peço que fiques para ouvir o passo. Já ia pedir-te que ficasses sem te dizer para quê."
+    },
+    {
+      "voice": "June Buckridge",
+      "text": "Sí, Georges. Me lo puede dar cerrado. Voy a guardarlo en el otro bolsillo. Antes de que yo sacara el papel, mi madre me dio a probar el pollo con los dedos. Abrí la boca sin pensarlo. Hacía años que no me daba de comer así."
+    },
+    {
+      "voice": "Lady Susan",
+      "text": "Hai detto Susan e ho alzato il piede per passare. Il muro è rimasto chiuso: sei dalla mia parte. Resto mentre togli l’altra scarpa. Se senti un passo adesso, il primo è il mio."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Tenez, June. Si je laisse la porte ouverte, mon chien attend que je lui donne le premier morceau à la main. Quand je la ferme et que la dent me fait mal, je sais qu’il mange sans moi. C’est à ce moment-là que j’ai le plus envie d’ouvrir la porte."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Nino, j’ai mis ma joue contre le mur. J’entends quelqu’un manger de l’autre côté, mais je n’ai pas mal à la dent. Enlevez votre chaussure quand vous voudrez. Je vais rester là pour voir si j’entends le pas sans cesser d’entendre manger."
+    },
+    {
+      "voice": "June Buckridge",
+      "text": "Ya tengo el tubo cerrado en el bolsillo, Georges. Mi madre tenía la mano firme cuando me dio de comer. Le tembló cuando le puse el bolígrafo entre los dedos. Se lo dejé en la mano mientras le decía que no tenía importancia."
+    },
+    {
+      "voice": "Nino Sarratore",
+      "text": "Tirei o esquerdo. Ouvi um passo onde ia pousar o pé, antes de o pé tocar no chão. Pousei-o mais para o lado. Agora há espaço para alguém passar entre mim e o muro; antes não havia."
+    },
+    {
+      "voice": "Lady Susan",
+      "text": "Nino, sono passata nello spazio che hai lasciato e ho urtato il muro con la chiave. Dall’altra parte hanno smesso di masticare. Non hanno detto il mio nome. Mi accorgo che ho già alzato la mano per battere di nuovo."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Quand la clé a touché le mur, j’ai passé la langue autour de la dent qui n’est plus là pour en décoller un morceau de viande. Je n’avais rien mangé. June, vous pouvez poser le tube si vous en avez assez de le porter, mais ne me le tendez pas. J’ai déjà la bouche ouverte."
+    },
+    {
+      "voice": "Lady Susan",
+      "text": "Ho posato la chiave e ho battuto col palmo. Il muro si è aperto a filo del pavimento. Mi hanno passato un piatto vuoto senza dire il mio nome. Mentre lo prendevo, dall’altra parte hanno ricominciato a masticare."
+    },
+    {
+      "voice": "June Buckridge",
+      "text": "He dejado el tubo en el suelo, Georges, al alcance de su mano. El sábado le acerqué a mi madre una silla cuando le di el bolígrafo. Para comer no se la había acercado. Ella dejó el bolígrafo en el asiento."
+    },
+    {
+      "voice": "Nino Sarratore",
+      "text": "Susan, depois de passares, pus o pé no sítio que tinha evitado. Ouvi o barulho que a sola fazia quando os sapatos eram novos. Continuo descalço. Há pouco queria perguntar-te se tinhas ouvido o mesmo que eu; agora, se te perguntar, vou querer que digas que não."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can move the boundary of anything that exists, and the first ocean to ask me to place its shore on the inside. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I put the shore inside. At the bottom of the ocean, where no wave should have been able to reach it, whole cliffs began to fall into the water. From far above we could see a beach growing out of the sand they lost."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The ocean asked me to leave the new beach alone. At low tide the beach was above a sky no one on our side had ever seen. A tide came in from there, and it brought stars with it that were small enough to strand on the sand."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The smallest star lit up the cliffs from underneath. The ocean asked if I would put the shore back once the tide turned. Then it saw that one cliff had already begun to erode from both sides."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "At the turn of the tide I went to move the shore back. Neither sea stopped me. Halfway back, the dry ground that was left between them was wide enough for a third tide to come in from neither ocean."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lady Susan",
+      "text": "I like the wrong side of the wall. She can't make the plate travel back just by leaving the key on it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "June Buckridge",
+      "text": "I like that she can send you the seat without picking up the piece of paper."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nino Sarratore",
+      "text": "You expect the new shoes to do the work. The old one turns out to be the reason he can leave first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "The bitten side is the one I would have avoided. I like how little he needs to know before choosing it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Georges Laurent",
+        "lang": "nl",
+        "line": "Ik raapte het buisje op en schoof het bord leeg terug. De volgende ochtend lag er voor mijn deur een stuk brood waar al een hap uit was. Ik nam een hap aan de kant waar de ander was opgehouden.",
+        "translation": "I picked up the little tube and slid the plate back empty. The next morning a piece of bread lay outside my door that already had a bite taken out of it. I took a bite on the side where the other person had stopped."
+      },
+      {
+        "id": "P2",
+        "voice": "Lady Susan",
+        "lang": "it",
+        "line": "Ho messo la chiave nel piatto perché mia figlia sapesse a chi rimandarlo. Lei ha tolto la chiave e ha mangiato nel piatto. Quando l’ho sentita masticare, ho bussato dalla parte sbagliata del muro.",
+        "translation": "I put the key on the plate so that my daughter would know who to send it back to. She took the key off and ate from the plate. When I heard her chewing, I knocked on the wrong side of the wall."
+      },
+      {
+        "id": "P3",
+        "voice": "June Buckridge",
+        "lang": "ca",
+        "line": "Vaig plegar el rebut una vegada més i el vaig posar sota la pota curta de la cadira. La mare va seure amb el plat a la falda. Quan es va aixecar, vaig allargar la mà cap al rebut. Ella va empènyer la cadira cap a mi amb el peu.",
+        "translation": "I folded the receipt one more time and put it under the short leg of the chair. Mother sat down with the plate in her lap. When she stood up, I reached for the receipt. She pushed the chair toward me with her foot."
+      },
+      {
+        "id": "P4",
+        "voice": "Nino Sarratore",
+        "lang": "it",
+        "line": "Avevo pagato in anticipo un paio di scarpe per te. Le hai provate senza alzarti. Poi hai messo una delle scarpe vecchie sotto la porta per tenerla aperta. Sono uscito io per primo.",
+        "translation": "I had paid in advance for a pair of shoes for you. You tried them on without getting up. Then you put one of the old shoes under the door to hold it open. I was the first to go out."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "June Buckridge",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nino Sarratore",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lady Susan",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "nl",
+  "line": "Ik raapte het buisje op en schoof het bord leeg terug. De volgende ochtend lag er voor mijn deur een stuk brood waar al een hap uit was. Ik nam een hap aan de kant waar de ander was opgehouden.",
+  "translation": "I picked up the little tube and slid the plate back empty. The next morning a piece of bread lay outside my door that already had a bite taken out of it. I took a bite on the side where the other person had stopped."
+}
