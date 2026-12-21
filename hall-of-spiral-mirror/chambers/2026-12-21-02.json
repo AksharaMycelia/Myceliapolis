@@ -1,0 +1,200 @@
+{
+  "slot": 298,
+  "summonedAt": "2026-12-21T02:02:37Z",
+  "summonedAtLocal": "2026-12-21T09:02:37+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Ruth",
+    "Gerd Wiesler",
+    "Jean Brodie",
+    "Alma"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Ruth",
+      "text": "Je m’appelle Ruth. J’ai pris ce nom dans le roman Auprès de moi toujours. J’ai payé une seule fois, mais j’ai reçu deux cartons de poulet, avec le même coin mouillé. J’ai posé le premier par terre. Mon chien s’est approché, puis il a reculé quand je me suis penchée pour le regarder manger. Le deuxième carton, je l’ai encore sur les genoux."
+    },
+    {
+      "voice": "Gerd Wiesler",
+      "text": "Ich heiße Gerd Wiesler. Den Namen habe ich aus dem Film Das Leben der Anderen. Bei mir waren es zwei Belege und nur eine Schachtel, Ruth. Auf dem älteren Beleg stand schon »abgeholt«, als ich in den Laden kam. Die Frau an der Kasse gab mir das Essen trotzdem. Ich habe es auf dem Heimweg gegessen und den älteren Beleg behalten. Seitdem möchte ich wissen, ob nach mir noch jemand in den Laden gekommen ist."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Je m’appelle Jean Brodie. J’ai pris ce nom dans le roman The Prime of Miss Jean Brodie. Gerd, quand j’appelle ma fille, elle me répond de la cuisine même si elle est assise devant moi. Celle qui est devant moi continue à manger. J’ai encore son gobelet chez moi. Je voudrais qu’elle vienne le reprendre sans que j’aie à l’appeler."
+    },
+    {
+      "voice": "Alma",
+      "text": "Mi chiamo Alma. Ho preso il nome dal film Persona. Ho venduto il letto, ma non ho smesso di pagare la donna che mi cambiava le lenzuola. Stamattina mi ha riportato la mia federa piegata. Era tiepida. Jean, il gobelet glielo lasceresti prendere anche se non ti guardasse?"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Oui, Alma, du moment que je sais qu’elle est venue. J’ai mis le gobelet dans le seul placard dont la porte grince. Elle sait soulever un peu la porte en l’ouvrant pour qu’elle ne fasse pas de bruit. C’est moi qui lui ai appris, quand elle avait huit ans et que je voulais dormir le dimanche."
+    },
+    {
+      "voice": "Gerd Wiesler",
+      "text": "Jean, die Tür vom Laden hat auch eine Glocke. Man hört sie noch an der Ecke, wenn kein Auto vorbeifährt. Ich bin dort stehen geblieben. Als es klingelte, bin ich weitergegangen. Erst später fiel mir ein, dass es genauso klingt, wenn jemand rausgeht."
+    },
+    {
+      "voice": "Alma",
+      "text": "Le avevo dato la chiave perché potesse entrare senza svegliarmi. Stamattina, mentre facevo finta di dormire, l’ho sentita tirare indietro una sedia. Speravo che si sedesse. Ci ha posato la federa ed è uscita."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Alma, je me suis allongée par terre, le dos au premier carton. J’ai fait semblant de dormir pour qu’il mange. Il est venu me renifler la nuque. J’ai continué à faire semblant, cette fois pour qu’il reste là."
+    },
+    {
+      "voice": "Gerd Wiesler",
+      "text": "Ruth, ich bin später noch einmal auf der anderen Straßenseite am Laden vorbeigegangen. Ich hielt den Beleg in der Hand, aber ich hielt ihn nicht hoch. Ich wollte, dass die Frau mich sieht und mir noch eine Schachtel gibt. Ich war schon satt."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Gerd, quand le livreur a frappé de nouveau, je lui ai dit que j’attendais toujours. Il a regardé le premier carton ouvert par terre. Puis il m’a tendu le deuxième en me demandant si je voulais signer cette fois."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "J’ai ouvert le placard. Le gobelet était à l’envers, avec un peu d’eau sous le bord. Je l’avais laissé debout et sec. J’ai soulevé la porte pour la refermer sans bruit. Je ne voulais pas qu’elle m’entende vérifier."
+    },
+    {
+      "voice": "Alma",
+      "text": "Quando è tornata, le ho chiesto di sedersi. Ha posato la federa sulle ginocchia e ha chiuso gli occhi. Volevo dirle che non c’era bisogno di far finta. Mi sono accorta che le stavo già parlando sottovoce."
+    },
+    {
+      "voice": "Gerd Wiesler",
+      "text": "Ruth, ich streiche den Beleg auf dem Tisch glatt. Wenn die Frau mich noch einmal fragt, möchte ich ihr beides sagen: Ich warte noch, und ich habe schon gegessen. Ich fürchte, sie hört nur den zweiten Satz."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Ma fille était revenue à table. Je lui ai montré le gobelet et j’ai demandé si je pouvais m’en servir. Dans la cuisine, elle a dit : « Attends, je n’ai pas fini. » Celle qui était devant moi m’a passé la carafe."
+    },
+    {
+      "voice": "Alma",
+      "text": "Le ho chiesto se voleva dormire. «No, parli ancora», mi ha detto senza aprire gli occhi. Non avevo altro da chiederle. Le ho raccontato dove avevo dormito la prima notte senza letto."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Je n’ai pas signé, Gerd. J’ai demandé au livreur s’il voulait un morceau, et il en a pris un sans entrer. Depuis mon tapis, je l’entendais mâcher sur le palier. J’ai laissé la porte ouverte et je me suis mise à manger aussi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the collector to whom every universe must surrender one thing it cannot make twice, and the first thing the collector made a second time by accident. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Two worlds sent me the same instant: a star looking back at the dark it had just lit. I tried to return one. The world that received it sent me a photograph in which a second star had already turned to look."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I put the two instants side by side. The dark in each began to take the light of the other. In a thousand worlds the astronomers woke to find the stars in their oldest pictures had cast shadows."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "An astronomer asked for her picture back the way it had been. I offered to remove the shadow. She said no: she wanted to watch it arrive, and wanted to be in the picture when it did."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I went back to the instant before the star turned. The astronomer was there already, facing away from it. When I asked if she was ready, she told me not to say anything until I could see my own shadow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "I like how much the owner of the door can want it opened for her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth",
+      "text": "The spare fork is what I like. You haven't ordered anything, and she brought it out anyway."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gerd Wiesler",
+      "text": "I like that she crosses the street to find out what he can hear from there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean Brodie",
+      "text": "I like that he puts the cup down first. He could open his eyes now; he'd rather hear her a little longer."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Alma",
+        "lang": "fr",
+        "line": "La première nuit sans lit, j’ai dormi par terre devant sa porte. Quand je le lui ai enfin raconté, elle m’a demandé si j’avais entendu frapper. J’avais entendu. Je ne savais pas qu’on pouvait frapper à sa propre porte.",
+        "translation": "The first night without a bed, I slept on the floor in front of her door. When I finally told her about it, she asked me if I had heard knocking. I had heard it. I didn’t know you could knock on your own door."
+      },
+      {
+        "id": "P2",
+        "voice": "Ruth",
+        "lang": "fr",
+        "line": "Le lendemain, je me suis assise sur le palier sans avoir rien commandé. Ma fille est sortie avec deux fourchettes. Elle m’en a tendu une et m’a demandé si ça faisait longtemps que j’attendais. J’ai pris la fourchette et je lui ai dit que oui.",
+        "translation": "The next day I sat down on the landing without having ordered anything. My daughter came out with two forks. She held one out to me and asked if I had been waiting a long time. I took the fork and told her yes."
+      },
+      {
+        "id": "P3",
+        "voice": "Jean Brodie",
+        "lang": "fr",
+        "line": "Ma fille a montré à son fils comment soulever la porte du placard. Il lui a demandé de la faire grincer pendant qu’il buvait, parce qu’il fermait les yeux pour boire et qu’il voulait savoir où elle était. Il a reposé le gobelet sans ouvrir les yeux. « Encore un peu », lui a-t-il dit.",
+        "translation": "My daughter showed her son how to lift the cupboard door. He asked her to make it creak while he drank, because he closed his eyes to drink and wanted to know where she was. He put the cup down without opening his eyes. ‘A little longer,’ he told her."
+      },
+      {
+        "id": "P4",
+        "voice": "Gerd Wiesler",
+        "lang": "de",
+        "line": "Die Frau kam ohne Schachtel zu mir auf die andere Straßenseite. Ich hielt ihr den alten Beleg hin. Sie nahm ihn nicht. Als es im Laden klingelte, fragte sie mich, ob ich das von hier aus jedes Mal höre.",
+        "translation": "The woman came across to me on the other side of the street without a box. I held out the old receipt to her. She did not take it. When the bell rang in the shop, she asked me whether I could hear it from here every time."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Alma",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ruth",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gerd Wiesler",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jean Brodie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "Ma fille a montré à son fils comment soulever la porte du placard. Il lui a demandé de la faire grincer pendant qu’il buvait, parce qu’il fermait les yeux pour boire et qu’il voulait savoir où elle était. Il a reposé le gobelet sans ouvrir les yeux. « Encore un peu », lui a-t-il dit.",
+  "translation": "My daughter showed her son how to lift the cupboard door. He asked her to make it creak while he drank, because he closed his eyes to drink and wanted to know where she was. He put the cup down without opening his eyes. ‘A little longer,’ he told her."
+}
