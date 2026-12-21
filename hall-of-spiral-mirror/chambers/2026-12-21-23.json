@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-21T23:00:00.000Z",
+  "summonedAt": "2026-12-21T23:00:00.001Z",
+  "summonedAtLocal": "2026-12-22T06:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Rita",
+    "Carol White",
+    "Catherine Sloper",
+    "Giovanna"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Rita",
+      "text": "Je prends le nom de Rita, dans Mulholland Drive. Hier ils ont emporté la friteuse. Ce matin, à l’heure où on l’allumait, de l’huile chaude m’a coulé sous l’alliance. Je n’étais pas dans la cuisine. J’aimerais que quelqu’un retourne là-bas avec moi. Pas celui qui a emporté la friteuse."
+    },
+    {
+      "voice": "Carol White",
+      "text": "Je suis Carol White, de Safe. J’ai un bouton de porcelaine dans la main. Je ne me rappelle pas l’avoir arraché, mais je sens encore quelqu’un tirer de l’autre côté, même quand je le pose. Dans la glace, Catherine de Médicis me montre ses mains vides. J’aurais préféré qu’elle tienne quelque chose. Je veux bien venir avec toi, Rita, si on n’a rien à rallumer."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Je prends le nom de Catherine Sloper, dans L’Héritière. J’ai dans ma poche le bon que ma mère a signé pour qu’on livre de la viande à mon chien tous les soirs. Elle est morte, le chien a pris du poids, et c’est moi qui descends ouvrir au livreur. Je voudrais que le livreur vienne une fois sans rien apporter. Rita, je peux venir avec toi, mais pas à l’heure du dîner. Il m’attend en bas même quand je ne suis pas là."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Prendo il nome di Giovanna, da Ossessione. Stamattina mi hanno pagata per un turno che non ho fatto. Ho ancora la busta chiusa in tasca. Nel mio specchio Hello Kitty Mahakali tiene il palmo teso, ma quando avvicino la busta ritira la mano. Rita, vengo anch’io. Vorrei vedere chi ha lavorato al mio posto prima di aprirla."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "La seule fois où j’ai gardé la porte fermée, le chien a léché le bas du battant. Quand je lui ai ouvert, il est sorti sans même regarder le paquet. Giovanna, tu peux venir lui demander s’il est payé pour apporter de la viande ou pour se présenter à cette heure ? Quand je lui pose une question, il me répond que ma mère a tout réglé."
+    },
+    {
+      "voice": "Rita",
+      "text": "Carol, on n’allumera rien. Près de l’évier, il y a un cahier où la personne qui donne les premiers soins met son nom. Ce matin j’ai passé ma main sous l’eau, chez moi. Quelqu’un m’a tenu le poignet jusqu’à ce que j’arrête de tirer. Si tu trouves un nom dans le cahier, ne me le lis pas tout de suite."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Catherine, glielo chiedo prima che tu gli apra. Al lavoro segnavamo l’ora in cui usciva la carne, mai quella in cui tornava il fattorino. Una sera tornò col sacchetto ancora chiuso. Il cuoco lo buttò e disse al fattorino di aspettare fino all’ora solita prima di andarsene. Io mi ricordo di aver lavato l’unica sedia libera mentre aspettava."
+    },
+    {
+      "voice": "Carol White",
+      "text": "Rita, le cahier est ouvert. Il y a un nom et je ne te le lirai pas. J’ai posé le bouton à côté de l’évier et j’ai mis mes deux mains à plat. Le bouton ne bouge pas, mais les doigts de ma main droite appuient si fort que les bouts blanchissent. Catherine, tu peux prendre le bouton pendant que je regarde le cahier ?"
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Je l’ai pris, Carol. Je croyais que ça tirerait aussi de mon côté. Je ne sens rien, et tes doigts sont toujours blancs. Regarde le cahier, je garde le bouton. Giovanna, chez moi non plus il n’y a pas de chaise pour le livreur. Je vais en mettre une devant la porte avant qu’il sonne. S’il vient sans paquet, je ne veux pas qu’il ait à me demander s’il peut rester."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Catherine, io mi siedo sul gradino. Stavo per dirti che gli avrei mostrato la busta prima di fargli la domanda. A me basta che il cuoco apra il cassetto della cassa perché cominci a rispondergli, anche se non so ancora che cosa vuole sapere. La busta resta in tasca."
+    },
+    {
+      "voice": "Rita",
+      "text": "Carol, je peux tenir le cahier pendant que tu retires tes mains. Je ne toucherai pas à ton poignet. Ce matin, j’ai arrêté de tirer parce que je voulais voir si la personne me lâcherait toute seule. Elle n’a pas serré plus fort. Elle n’a pas lâché non plus."
+    },
+    {
+      "voice": "Carol White",
+      "text": "Rita, tiens le cahier, s’il te plaît. Tant que je laissais la main à plat, je pouvais croire qu’on tirait sur moi. Quand je l’ai soulevée, je me suis entendue dire « attends » sans savoir à qui. Catherine, garde le bouton. Je voudrais savoir si c’est la première fois que je dis ça."
+    },
+    {
+      "voice": "Carol White",
+      "text": "Quand tu as pris le cahier, Rita, j’ai posé deux doigts sur le nom. Je croyais seulement tenir la page. Maintenant que je les relève, je vois que j’ai enfoncé un ongle dans le papier. Tu peux fermer le cahier même si je dis encore « attends »."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Gli ho chiesto se lo pagano per la carne o perché viene a quest’ora. Ha guardato la sedia e mi ha chiesto quanto pagano me per stare sul gradino. Stavo per dirgli che non mi paga nessuno. Ho sentito la busta sotto la mano e gli ho detto che non lo so."
+    },
+    {
+      "voice": "Rita",
+      "text": "J’ai fermé le cahier, Carol. Ce matin, quand on a fini par me lâcher, j’ai remis le poignet sous l’eau. Je n’avais plus besoin de l’eau. Je voulais savoir si la main reviendrait."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Il est venu sans paquet. J’ai sorti le bon quand il a regardé la chaise. Il a cru que je lui demandais de signer et s’est remis debout. J’ai rangé le bon avec ton bouton, Carol. Le chien a léché la main du livreur. J’ai ouvert ma porte pour lui donner à manger moi-même. Il m’a regardée ouvrir et il est resté dehors avec l’homme."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that can stop a universe from ending, and the first end that refuses to happen in only one universe. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I stopped a universe just as its last star was losing the ability to give off light. The star went on shining. The light appeared in another universe, where until that moment night had followed the same law everywhere."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The people in the bright half have spent ninety years building observatories to look for the source. One astronomer has written to ask me not for the source, but for the last thing the star had time to see."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I gave the astronomer the star's last view. There was no other star in it. That night, across the bright half, the astronomer began getting letters from people who could finally see another person's window go dark."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I let the star finish. Half the worlds in the second universe lost their new light. Some of the observatories turned away from the sky to keep watch on the half that had never been lit."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rita",
+      "text": "I reached for the ring too, before I read what she showed you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine Sloper",
+      "text": "I want to hear what he says once he's sitting, when he already has the thing you wanted to give him."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna",
+      "text": "I like when she asks you to wait. You might spend the rest of dinner wondering whether she knows whose coin it is."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Carol White",
+      "text": "I like that she asks you to examine the paper first. I can picture you not knowing which elbow to reach for."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Catherine Sloper",
+        "lang": "de",
+        "line": "Am nächsten Morgen stand der Stuhl schief, weil der Hund darunter geschlafen hatte. Ich füllte den Napf und stellte ihn an seinen alten Platz. Wenn ihr den Boten trefft, sagt ihm, dass ich den Stuhl nicht für den Hund hinausgestellt habe. Sagt es ihm erst, wenn er sitzt.",
+        "translation": "The next morning the chair stood crooked because the dog had slept underneath it. I filled the bowl and put it in its old place. If you meet the delivery man, tell him that I did not put the chair outside for the dog. Tell him only once he is seated."
+      },
+      {
+        "id": "P2",
+        "voice": "Rita",
+        "lang": "de",
+        "line": "Als meine Tochter meinen Ring anprobierte, kam er nur bis zum ersten Gelenk. Sie hielt mir die Hand hin, und ich griff nach dem Ring. »Noch nicht«, sagte sie und drehte die Hand um, damit ich sehen konnte, wo die Haut weiß wurde.",
+        "translation": "When my daughter tried on my ring, it went only as far as the first joint. She held out her hand to me, and I reached for the ring. ‘Not yet,’ she said and turned her hand over so I could see where the skin was turning white."
+      },
+      {
+        "id": "P3",
+        "voice": "Carol White",
+        "lang": "it",
+        "line": "Mia figlia ha chiuso il bottone fra due pagine bianche e ha mangiato col gomito destro appoggiato sul quaderno. Alla fine mi ha chiesto di vedere se c’era un segno sulla carta. Non ce n’era nessuno; il segno era sul gomito sinistro, quello che non aveva toccato il quaderno.",
+        "translation": "My daughter closed the button between two blank pages and ate with her right elbow resting on the notebook. At the end she asked me to see if there was a mark on the paper. There was none; the mark was on the left elbow, the one that had not touched the notebook."
+      },
+      {
+        "id": "P4",
+        "voice": "Giovanna",
+        "lang": "it",
+        "line": "Mia figlia ha aperto la busta e ha infilato una moneta sotto la gamba più corta della sedia. Le ho detto di rimetterla nella busta perché non sapevo ancora di chi fosse. Mi ha chiesto di aspettare che l’uomo posasse il piatto.",
+        "translation": "My daughter opened the envelope and slipped a coin under the shortest leg of the chair. I told her to put it back in the envelope because I did not yet know whose it was. She asked me to wait until the man put down his plate."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Catherine Sloper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Rita",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Giovanna",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Carol White",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Als meine Tochter meinen Ring anprobierte, kam er nur bis zum ersten Gelenk. Sie hielt mir die Hand hin, und ich griff nach dem Ring. »Noch nicht«, sagte sie und drehte die Hand um, damit ich sehen konnte, wo die Haut weiß wurde.",
+  "translation": "When my daughter tried on my ring, it went only as far as the first joint. She held out her hand to me, and I reached for the ring. ‘Not yet,’ she said and turned her hand over so I could see where the skin was turning white."
+}
