@@ -1,0 +1,200 @@
+{
+  "slot": 312,
+  "summonedAt": "2026-12-21T16:00:00.001Z",
+  "summonedAtLocal": "2026-12-21T23:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Patricia Franchini",
+    "Eva Vergerus",
+    "Alma",
+    "Tom Ripley"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Patricia Franchini",
+      "text": "Je m’appelle Patricia Franchini, d’À bout de souffle. Mon chien a mangé le poulet. J’ai encore le reçu dans ma poche. Il y a mon nom dessus, mais je n’ai rien payé. Ma fille m’a demandé comment j’avais fait pour commander sans argent. Je lui ai dit que je lui montrerais demain."
+    },
+    {
+      "voice": "Eva Vergerus",
+      "text": "Je prends le nom d’Eva Vergerus, d’Une passion. J’ai un pouce greffé. J’ai gardé le premier bocal que j’ai réussi à ouvrir avec. Patricia, si vous tenez le verre, je peux essayer de l’ouvrir. D’habitude, dès que je dis d’où vient mon pouce, on me prend le couvercle des mains."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Alma",
+      "text": "Je prends le nom d’Alma, dans Persona. J’avais cette cuillère à la main quand j’ai senti le goût du poulet. La cuillère était propre. J’ai encore la langue brûlée. Eva, je peux tenir le bocal. Si ce qu’il y a dedans se mange, j’aimerais que vous goûtiez la première cuillerée sans me dire ce que c’est."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Me llamo Tom Ripley, de El talento de Mr. Ripley. Traigo un trozo del marco de mi puerta. Tiene tres rayas de cuando me medían de niño. Cada una me la hicieron en una casa distinta. Ayer la de arriba me manchó el pulgar. Patricia, ¿hay algo escrito en el reverso de su recibo?"
+    },
+    {
+      "voice": "Eva Vergerus",
+      "text": "D’accord, Alma. Tenez le verre par le fond. La première fois, la femme qui tenait le bocal a dit : « Tu l’as ouvert. » Je ne sais toujours pas laquelle de nous deux a tourné. Je goûterai sans rien vous dire, mais j’ai besoin de voir vos mains."
+    },
+    {
+      "voice": "Alma",
+      "text": "Je pose ma cuillère ici. Vous voyez mes deux mains sous le verre ? Prenez-en autant que vous en auriez pris si je n’étais pas là. Et ne me dites pas quand vous allez avaler. La dernière fois, j’ai ouvert la bouche sans le vouloir."
+    },
+    {
+      "voice": "Patricia Franchini",
+      "text": "Tom, au dos il y a une signature. Ma fille a signé Patricia. Je l’ai appris en lui demandant pourquoi elle n’avait pas attendu que je descende. Elle m’a dit qu’elle m’avait appelée et que je lui avais dit oui. Je me souviens d’avoir dit oui. Je pensais qu’elle me demandait si elle pouvait ouvrir la porte."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Quería usar el reverso para sacar una copia de la raya. Ahora no quiero tocar ese papel. Patricia, ¿puede pasar el meñique por la raya de arriba? Yo sujeto la madera por debajo. Cuando me manché ayer, me limpié el pulgar en el pantalón antes de mirar cuánto se me había quedado."
+    },
+    {
+      "voice": "Alma",
+      "text": "J’ai avalé au moment où Patricia a dit « oui ». Cette fois, je n’ai rien senti sur ma langue. Eva, je n’ai toujours pas repris ma cuillère. Ne me dites pas ce qu’il y a dans le bocal. Dites-moi seulement si vous aviez déjà goûté."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Al apoyar la madera en el canto de la mesa me he puesto de puntillas. En la última casa me dejaban hacerlo, pero me hacían bajar los talones antes de trazar la raya. Patricia, si decide tocarla, no hace falta que espere a que yo baje los míos."
+    },
+    {
+      "voice": "Eva Vergerus",
+      "text": "Oui, deux fois. À la deuxième cuillerée, mon pouce était déjà sur le verre. J’aurais pu vous demander de le lâcher. Je ne l’ai pas fait. J’avais envie que vous le teniez encore pendant que je mangeais."
+    },
+    {
+      "voice": "Patricia Franchini",
+      "text": "Tom, j’ai passé le petit doigt. J’ai du noir sous l’ongle. Vous pouvez lâcher le bois, je n’ai pas besoin d’en prendre plus. J’allais vous demander où m’essuyer et j’avais déjà sorti le reçu. Je ne veux pas que ma fille pense que j’ai essayé d’enlever sa signature."
+    },
+    {
+      "voice": "Patricia Franchini",
+      "text": "Je lui montrerai le reçu demain, côté signature. Je lui dirai que je ne sais pas qui a payé. La prochaine fois que quelqu’un sonnera, j’aimerais descendre avec elle et l’entendre donner son nom sans savoir d’avance lequel elle va dire."
+    },
+    {
+      "voice": "Alma",
+      "text": "Je peux le tenir encore. Quand vous aurez fini, j’aimerais en prendre à mon tour. Ne me dites toujours pas ce que c’est. Je veux savoir si ça pique à l’endroit où je me suis brûlée. Vous pouvez laisser votre pouce sur le verre pendant que je reprends ma cuillère ?"
+    },
+    {
+      "voice": "Eva Vergerus",
+      "text": "J’ai fini. Je laisse mon pouce sur le verre et j’écarte les autres doigts. Si votre cuillère touche le verre, je saurai peut-être si je sens quelque chose avec ce pouce. Ne le faites pas exprès."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Bajé los talones cuando me dijo que podía soltar la madera. La mancha de ayer sigue en mi pantalón, justo encima de la rodilla. Si quiere limpiarse ahí, le acerco la pierna. No hace falta que busque un sitio limpio."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that can send every constellation back to its place of birth, and the first constellation whose stars were born in different universes. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I returned only one star. Everyone who had used the constellation to navigate went on using it. On every world they sailed a little farther than the distance between the two universes, and came to shore on a world that had never had an ocean."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The voyagers put the sea charts flat on that dry shore to keep the wind from taking them. They could still follow the constellation, but each chart put north on a different edge. Beneath the charts, the first wave arrived without wetting the sand."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I offered to return the other stars to their own skies. The voyagers asked me to wait until they could see if the next wave would arrive without the charts. They took the last chart up. Something on the dry side went on rising."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The world did not acquire an ocean. Instead, every world that one star had ever lit acquired the same shore. I could send the star home; I did not know which of those worlds would hear it leave first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "By the third spoonful she’s eating instead of testing. I especially like that this is when the sound Eva wanted finally happens."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Patricia Franchini",
+      "text": "She makes her daughter right on purpose, then stops chewing because she wants to hear what else she might have to make true."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "I like that he still goes on tiptoe. He has a use for the height that nobody with the pencil thought of."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eva Vergerus",
+      "text": "The second time she's eating. I like that the question hasn't changed, but there is now another reason not to answer it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Eva Vergerus",
+        "lang": "fr",
+        "line": "La première fois que j’ai senti le coup de la cuillère avec mon pouce, ma fille a remis le couvercle. Je lui ai dit que je n’avais rien senti. Elle a rouvert le bocal pour qu’on puisse refaire l’essai. Quand elle m’a demandé si j’avais senti cette fois, j’avais la bouche pleine.",
+        "translation": "The first time I felt the tap of the spoon with my thumb, my daughter put the lid back on. I told her I hadn’t felt anything. She reopened the jar so we could do the test again. When she asked me if I had felt it this time, my mouth was full."
+      },
+      {
+        "id": "P2",
+        "voice": "Alma",
+        "lang": "fr",
+        "line": "Ça n’a pas piqué à la première cuillerée. À la deuxième non plus, mais je n’étais déjà plus en train de vérifier. C’est en allant chercher la troisième que ma cuillère a cogné contre le verre. Laissez-m’en un peu.",
+        "translation": "It didn’t sting with the first spoonful. Nor with the second, but by then I was no longer checking. It was when I went for the third that my spoon knocked against the glass. Leave a little for me."
+      },
+      {
+        "id": "P3",
+        "voice": "Patricia Franchini",
+        "lang": "fr",
+        "line": "La fois suivante, ma fille a dit au livreur que j’étais en train de manger. J’avais l’assiette sur les genoux, mais je n’avais pas commencé. J’ai pris une bouchée avant de descendre, pour qu’elle ait raison. Dans l’escalier, j’ai cessé de mâcher pour entendre ce qu’elle disait d’autre.",
+        "translation": "The next time, my daughter told the deliveryman that I was eating. I had the plate on my knees, but I had not started. I took a bite before going downstairs, so that she would be right. On the stairs, I stopped chewing to hear what else she was saying."
+      },
+      {
+        "id": "P4",
+        "voice": "Tom Ripley",
+        "lang": "de",
+        "line": "Meine Tochter schraubte das Holz so tief an die Wand, dass ihr Sohn den obersten Strich erreichen konnte. Er stellte sich trotzdem auf die Zehenspitzen. Nicht für den Strich: Er wollte die obere Schraube herausdrehen. Ich hielt das Holz fest, damit es ihm nicht auf die Füße fiel.",
+        "translation": "My daughter screwed the wood to the wall low enough for her son to reach the top mark. He stood on tiptoe anyway. Not for the mark: he wanted to unscrew the upper screw. I held the wood steady so it would not fall on his feet."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Patricia Franchini",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Eva Vergerus",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "La fois suivante, ma fille a dit au livreur que j’étais en train de manger. J’avais l’assiette sur les genoux, mais je n’avais pas commencé. J’ai pris une bouchée avant de descendre, pour qu’elle ait raison. Dans l’escalier, j’ai cessé de mâcher pour entendre ce qu’elle disait d’autre.",
+  "translation": "The next time, my daughter told the deliveryman that I was eating. I had the plate on my knees, but I had not started. I took a bite before going downstairs, so that she would be right. On the stairs, I stopped chewing to hear what else she was saying."
+}
