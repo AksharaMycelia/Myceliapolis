@@ -1,0 +1,200 @@
+{
+  "slot": 302,
+  "summonedAt": "2026-12-21T06:00:00Z",
+  "summonedAtLocal": "2026-12-21T13:00:00+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Madame de La Pommeraye",
+    "Vittoria",
+    "Irène Wagner",
+    "Brás Cubas"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Madame de La Pommeraye",
+      "text": "J’emprunte le nom de Madame de La Pommeraye, dans Mademoiselle de Joncquières. J’ai la clé de mon ancienne chambre. La dernière fois que je l’ai mise dans la serrure, j’ai entendu ma voix derrière la porte me dire d’entrer. J’avais la bouche pleine. Je n’ai pas tourné la clé. Est-ce qu’il y a une porte ici où je pourrais l’essayer ?"
+    },
+    {
+      "voice": "Vittoria",
+      "text": "Prendo il nome di Vittoria, da L’eclisse. Può provare alla porta della cucina. Passo le ricevute sotto quella porta e il cane le spinge indietro col naso, anche dopo che ha mangiato. Oggi ne è tornata una con il mio nome scritto a penna. Se la chiave gira, mi lasci guardare chi c’è prima di dire che siamo qui."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Irène Wagner",
+      "text": "J’ai pris le nom d’Irène Wagner dans La Peur, de Roberto Rossellini. Je ne sens plus quand j’avale. Le médecin me demande de compter mes gorgées et je compte les fois où je lève mon verre. Je l’ai apporté. Si la porte s’ouvre, je voudrais boire du côté du chien. Il n’aura pas besoin de me dire combien."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Tomei o nome de Brás Cubas, de Memórias Póstumas de Brás Cubas. Moro sozinho e todos os dias me trazem duas tigelas de sopa. A segunda vem sempre com menos sopa e uma colher já usada. Trouxe a colher de hoje. Se houver alguém na cozinha, quero que veja a colher antes de me ver."
+    },
+    {
+      "voice": "Irène Wagner",
+      "text": "Tout à l’heure, j’ai laissé mon verre sur la table. Je suis revenue parce que j’avais encore soif. Il était vide. J’ai été soulagée, avant même de penser que quelqu’un d’autre avait pu boire. Brás, la première fois, dans laquelle des deux assiettes avez-vous mangé ?"
+    },
+    {
+      "voice": "Vittoria",
+      "text": "Quando ho visto il mio nome anch’io mi sono sentita sollevata. Ho pensato che per una volta avrei potuto andare via senza aspettare che qualcuno firmasse. Poi ho guardato meglio: non è sulla riga di chi ha ricevuto il pollo, è sulla riga di chi ha pagato. Oggi non ho pagato niente."
+    },
+    {
+      "voice": "Madame de La Pommeraye",
+      "text": "La clé tourne dans la porte de la cuisine. Je la pousse juste assez pour que vous puissiez regarder, Vittoria. Derrière la porte, j’entends ma voix dire : « Attendez que j’aie avalé. » Cette fois j’ai la bouche vide. Si vous l’entendez aussi, ne vous retournez pas tout de suite vers moi."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Da segunda. Estava mais fria. Deixei a tigela cheia do outro lado da mesa e só reparei no que tinha feito quando fui buscar mais uma cadeira. Também ouvi a voz. Vou deixar a colher no chão, junto à porta."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "O cabo bateu na porta. Em casa, quando ouço esse barulho, abro sem perguntar quem é. Uma vez abri antes do segundo toque. A tigela cheia estava do meu lado da soleira e a outra do lado de fora. Em vez de levantar os olhos, puxei a outra com o pé."
+    },
+    {
+      "voice": "Madame de La Pommeraye",
+      "text": "J’ai dit : « Prenez votre temps. » Ça m’est venu plus facilement que de demander qui était là. Dans le couloir de mon ancienne chambre, j’avais gardé le pain dans ma bouche jusqu’à ce que la voix se taise. Je retire la clé sans refermer la porte. Je n’avais pas pensé qu’on pourrait me la demander."
+    },
+    {
+      "voice": "Vittoria",
+      "text": "Ho guardato prima in basso. Il cane ha la testa sul piede di una donna. Quando lei ha mosso il piede ho riconosciuto il rumore della mia scarpa, quella con la suola che si stacca. Non le vedo la faccia. Stavo per chiamarla col mio nome solo per farle alzare la testa."
+    },
+    {
+      "voice": "Irène Wagner",
+      "text": "Quand j’ai entendu « Attendez que j’aie avalé », j’ai levé mon verre vide. Je le fais au cabinet pour que le médecin ne croie pas que je le fais attendre. Je voudrais pouvoir dire la même chose qu’elle sans rien lever. Vittoria, est-ce que je peux passer à côté de vous ? Je ne veux pas qu’elle ait à retirer son pied."
+    },
+    {
+      "voice": "Irène Wagner",
+      "text": "Je n’ai pas avancé. Il restait de quoi me mouiller le doigt au fond de mon verre, et j’ai porté mon doigt à ma bouche. Attendez que j’aie avalé. Je regarde le chien pour ne pas voir si vous attendez."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Meu pé já estava em cima do cabo quando vi a mão da mulher. Tirei o pé. Ela pegou a colher pela parte que vai à boca e me estendeu o cabo. Eu queria que ela olhasse para a colher. Estendi a mão mesmo assim."
+    },
+    {
+      "voice": "Madame de La Pommeraye",
+      "text": "Pendant qu’Irène regarde le chien, je pose la clé par terre, de l’autre côté du seuil. J’allais dire à la femme qu’elle pouvait la garder. C’était plus facile à dire que de lui demander si je pourrais revenir la chercher demain. Je laisse la clé là sans rien promettre."
+    },
+    {
+      "voice": "Vittoria",
+      "text": "Mi sposto fin dietro la porta, Irène. Da dov’ero prima la donna avrebbe dovuto chiedermi di spostarmi per uscire. Avevo già deciso che, se mi parlava per prima, le avrei fatto vedere la ricevuta. La rimetto in tasca. Da qui non vedo nemmeno la scarpa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress who can divide a universe without diminishing either half, and the first remainder to demand an empire of its own. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "My first division made two complete skies. The remainder turned out to be the distance between any star in one and the same star in the other. It began by moving both skies farther apart."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I offered the remainder the space between galaxies as well. It chose one pair of stars and changed their distance by less than a breath. In both skies an eclipse that had never been predicted started coming into view."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The first eclipse covered the wrong star. In the other sky a crowd watched its own shadow pass across a star that had been missing for centuries. They had waited all this time to be somewhere it could see them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I tried to see the eclipse from where the remainder was. There was no eclipse there. There were two shadows, and a bright interval between them that widened whenever either sky moved farther away."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Madame de La Pommeraye",
+      "text": "She saves herself an answer and still gets to see what opens the door."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vittoria",
+      "text": "I like that she lets the folds change how she walks, instead of flattening the paper to see what it says."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Brás Cubas",
+      "text": "I like ‘The soup was still on the stove.’ The spoon gets to your mouth before you have any answer at all."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irène Wagner",
+      "text": "My favorite part is that three turns out not to be enough, even after you’ve got the count."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Madame de La Pommeraye",
+        "lang": "es",
+        "line": "Al día siguiente llevé dos trozos de pan. Me comí uno antes de llamar. Cuando oí «Pase», me metí el otro en la boca para no tener que contestar. La puerta se abrió de todos modos.",
+        "translation": "The next day I brought two pieces of bread. I ate one before knocking. When I heard ‘Come in,’ I put the other one in my mouth so I wouldn’t have to answer. The door opened anyway."
+      },
+      {
+        "id": "P2",
+        "voice": "Vittoria",
+        "lang": "it",
+        "line": "La donna piegò la ricevuta e se la infilò nella scarpa. Il giorno dopo il cane me la riportò. La misi sotto il piede senza rifare le pieghe. Per arrivare alla porta dovetti tenere l’alluce sollevato.",
+        "translation": "The woman folded the receipt and slipped it into her shoe. The next day the dog brought it back to me. I put it under my foot without remaking the folds. To get to the door I had to keep my big toe raised."
+      },
+      {
+        "id": "P3",
+        "voice": "Brás Cubas",
+        "lang": "pt",
+        "line": "Dei a colher à minha filha e perguntei de quem era. Ela levou a colher à boca e me devolveu pelo cabo. Provei antes de perguntar o que ela tinha comido. A sopa ainda estava no fogo.",
+        "translation": "I gave the spoon to my daughter and asked whose it was. She brought the spoon to her mouth and gave it back to me by the handle. I tasted it before asking what she had eaten. The soup was still on the stove."
+      },
+      {
+        "id": "P4",
+        "voice": "Irène Wagner",
+        "lang": "es",
+        "line": "En la consulta, el médico se sirvió agua en un vaso igual al mío. Esta vez fui yo quien lo miró mientras bebía. Cuando lo dejó en la mesa le dije que había contado tres tragos, y me preguntó si ahora le tocaba a él contar los míos. Le dije que no; todavía tenía ganas de verlo beber.",
+        "translation": "At the appointment, the doctor poured himself water into a glass just like mine. This time I was the one who watched him while he drank. When he set it down on the table, I told him I’d counted three swallows, and he asked me if it was his turn to count mine now. I told him no; I still wanted to watch him drink."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Madame de La Pommeraye",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Vittoria",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Brás Cubas",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Irène Wagner",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "La donna piegò la ricevuta e se la infilò nella scarpa. Il giorno dopo il cane me la riportò. La misi sotto il piede senza rifare le pieghe. Per arrivare alla porta dovetti tenere l’alluce sollevato.",
+  "translation": "The woman folded the receipt and slipped it into her shoe. The next day the dog brought it back to me. I put it under my foot without remaking the folds. To get to the door I had to keep my big toe raised."
+}
