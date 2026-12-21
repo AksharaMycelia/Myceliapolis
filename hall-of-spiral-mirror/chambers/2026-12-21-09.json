@@ -1,0 +1,223 @@
+{
+  "slot": 305,
+  "summonedAt": "2026-12-21T09:00:00.000Z",
+  "summonedAtLocal": "2026-12-21T16:00:00.000+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Leona Stevenson",
+    "Morvern Callar",
+    "Jean Brodie",
+    "Paulina Escobar"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Leona Stevenson",
+      "text": "Je prends le nom de Leona Stevenson, dans le film Sorry, Wrong Number. J’ai encore la clef de chez ma mère. On a changé le nom sous la sonnette, mais la clef tourne. Hier quelqu’un m’a dit d’entrer avant que je sonne. Je suis restée dehors. J’avais reconnu la voix qui me disait de mettre le verrou quand j’étais seule."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Prendo il nome di Morvern Callar, dal film Morvern Callar. Il mio palazzo l’hanno demolito. Ho tenuto la scatola di latta in cui mettevamo i soldi per il riscaldamento. Sabato ci ho trovato una banconota. Prima di chiedermi chi ce l’avesse messa, ho sperato che ci fosse ancora qualcuno che aveva freddo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Ich nehme den Namen Jean Brodie aus dem Roman The Prime of Miss Jean Brodie. Seit Mittwoch schmecke ich nichts mehr, wofür ich bezahlt habe. Der Mann am Kiosk hat mir ein Stück von seiner Orange gegeben. Es war bitter. Ich habe ihm mein Wechselgeld hingelegt, weil ich mich bedanken wollte, und noch bevor er es nahm, war der Geschmack weg. Ich habe die Münze wieder eingesteckt. Der Geschmack kam nicht zurück."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Tomo el nombre de Paulina Escobar, de la película La muerte y la doncella. El hombre que traía el pollo le levantaba el hocico al perro con el recibo doblado. Ahora viene otro y el recibo me llega al teléfono. Conservo el último de papel. Cuando lo doblo, el perro alza la cabeza, pero si acerco la mano se aparta."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Jean, da quando hai detto che l’amaro non è tornato, tengo il pollice sul coperchio. Ti passo la scatola. Se vuoi, prendi la banconota, ma aprila tu. Se la aprissi io, finirei per chiederti se hai freddo."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Morvern, yo también dejé que otra persona recogiera algo sin decirle para qué. Puse el recibo en la mesa delante de mi hermana, sin doblar. El perro se lo sacó de los dedos y me lo dejó encima del zapato. Me quedé mirando la mano de mi hermana. Todavía quería ver si de ella también se apartaba."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Ich mache die Dose auf. Ich nehme den Schein nicht, aber ich lege meine Münze darunter, damit du sie nicht gleich siehst. Hast du etwas zu essen bei dir, Morvern? Bevor du mir etwas gibst: Ich habe gerade Geld in die Dose gelegt. Ich hatte vor, dir das erst zu sagen, wenn ich aufgegessen habe."
+    },
+    {
+      "voice": "Leona Stevenson",
+      "text": "J’avais mis la clef dans une enveloppe pour la rendre. J’avais écrit mon nom au dos, pas mon adresse. Quand on m’a dit d’entrer, j’ai déchiré l’enveloppe pour reprendre la clef. Paulina, j’aurais aimé que tu sois là pour regarder ma main. Moi, je regardais déjà si on pouvait encore lire mon nom sur les morceaux."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Jean, ho un uovo sodo. L’ho messo in tasca quand’era caldo. Te lo do adesso: stavo per aspettare che si raffreddasse, così, se lo prendevi, avrei saputo che lo volevi mangiare. La moneta resta nella scatola."
+    },
+    {
+      "voice": "Leona Stevenson",
+      "text": "Je suis retournée sur le palier. J’ai attendu sur la marche du dessous pour qu’on ne me voie pas par le judas. Quelqu’un a ouvert et a sorti un sac de courses vide. Je me suis levée pour le prendre, comme quand ma mère m’envoyait chercher du lait. Paulina, si tu venais avec moi, je te demanderais de sonner pour toi. Ne dis pas que je suis là."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Sí, Leona. Llamaría por mí y me guardaría el recibo antes de llamar. La primera vez que el perro se apartó, le puse el plato delante para que mi hermana creyera que sólo había querido darle de comer. Desde entonces, cada vez que intento tocarlo, me aseguro de tener el plato cerca."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Ich esse das Ei noch warm. Das Eigelb klebt mir am Gaumen und schmeckt ein bisschen nach Schwefel. Ich bin bei der Hälfte. Hattest du es für dich eingesteckt? Sag es mir bitte erst, wenn ich aufgegessen habe."
+    },
+    {
+      "voice": "Leona Stevenson",
+      "text": "Merci, Paulina. Si on te dit d’entrer, je ne veux pas que tu tiennes la porte pour moi. J’ai ramassé le sac et j’ai failli te le donner, pour que tu aies une raison de sonner. Je le garde. Je crois que même si cette personne met le verrou après t’avoir fait entrer, j’essaierai ma clef. Je ne le ferai pas pour entrer. J’ai envie qu’on m’entende l’essayer."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Aspetto che tu finisca, Jean. Quando Leona ha parlato della chiave, ho inclinato la scatola una volta per farti sentire la moneta. Speravo per un attimo che mi chiedessi di ridartela. Adesso ho rimesso la mano nella tasca dove c’era l’uovo."
+    },
+    {
+      "voice": "Jean Brodie",
+      "text": "Als die Münze geklappert hat, habe ich den letzten Bissen hinuntergeschluckt, bevor ich fertig gekaut hatte. Ich schmecke das Ei noch. Jetzt kannst du es mir sagen. Und wenn du die Münze einstecken willst, dann bitte nicht in die Tasche, in der das Ei war."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Leona, esta vez doblé el papel dentro del bolsillo. El perro no alzó la cabeza. Metió el hocico en el bolsillo y me rozó los nudillos con la nariz. Mi hermana iba a acercarme el plato. Levanté la otra mano para que esperara un poco."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that remembers every version of the sky it destroyed, and the first constellation to look at its destroyer and remember a different sky. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I drew the constellation a map of all the skies I had destroyed. It pointed to a star that was moving between the maps. It wasn't in any of the skies I'd saved."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I moved the maps apart. The star kept moving, and for the first time its passage took a measurable amount of time. On every surviving world the clocks gained the same afternoon."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I tried putting the maps back together. The clocks agreed with me, but the worlds didn't. In the time I'd just taken back, one of them had turned far enough to bring a continent into the light for the first time."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The constellation asked to see the sea off that continent. I told it I could take it there, but the route would no longer show up in any sky. It asked me whether I intended to keep the map. I put it down and went with it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leona Stevenson",
+      "text": "The bolt is my favorite detail. They want to hear you turn the key again, and they take care to keep you outside while you do it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina Escobar",
+      "text": "I like that the table gets fixed before anybody gets an answer about the dog."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean Brodie",
+      "text": "The first piece arrives with terms, and she can taste it. I want to know what the last piece tastes like after her daughter leaves."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Morvern Callar",
+      "text": "I like that he asks where, not whether. I can't tell if he found something she'd missed or gave her something new."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Leona Stevenson",
+        "lang": "fr",
+        "line": "J’ai tourné la clef sans pousser la porte. Quelqu’un m’a dit d’attendre et j’ai entendu qu’on mettait le verrou. J’avais déjà retiré la clef quand cette personne m’a demandé de refaire le bruit.",
+        "translation": "I turned the key without pushing the door. Someone told me to wait, and I heard the bolt being slid shut. I had already taken out the key when that person asked me to make the sound again."
+      },
+      {
+        "id": "P2",
+        "voice": "Morvern Callar",
+        "lang": "nl",
+        "line": "Na de sloop bracht ik het trommeltje naar de man die vroeger de stookolie leverde. Hij wilde het geld niet en vroeg waar het pijn deed. Ik haalde mijn hand uit mijn jaszak. Tot dan toe deed het nergens pijn.",
+        "translation": "After the demolition I took the tin to the man who used to deliver the heating oil. He didn't want the money and asked where it hurt. I took my hand out of my coat pocket. Until then nothing had hurt."
+      },
+      {
+        "id": "P3",
+        "voice": "Paulina Escobar",
+        "lang": "fr",
+        "line": "Le reçu est sous le pied court de la table. Ta mère l’y a glissé pendant que je tenais le bol. Je me suis baissée pour voir si le chien lui touchait la main. Elle m’a dit de tenir le bol bien droit.",
+        "translation": "The receipt is under the short leg of the table. Your mother slipped it there while I was holding the bowl. I bent down to see if the dog was touching her hand. She told me to keep the bowl level."
+      },
+      {
+        "id": "P4",
+        "voice": "Jean Brodie",
+        "lang": "de",
+        "line": "Meine Tochter bat mich, ihr eine Orange zu schälen, und gab mir dafür ein Stück. Ich schmeckte das Bittere. Als sie mir das letzte Stück hinhielt, fragte ich sie, was ich dafür tun sollte, und sie legte es mir einfach hin. Ich wartete mit dem Essen, bis sie nicht mehr da war.",
+        "translation": "My daughter asked me to peel an orange for her and gave me a piece in return. I tasted the bitterness. When she held out the last piece to me, I asked her what I should do for it, and she simply set it down for me. I waited to eat until she was no longer there."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Jean Brodie",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Paulina Escobar",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Leona Stevenson",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Morvern Callar",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Jean Brodie",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Paulina Escobar",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Leona Stevenson",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Morvern Callar",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "de",
+  "line": "Meine Tochter bat mich, ihr eine Orange zu schälen, und gab mir dafür ein Stück. Ich schmeckte das Bittere. Als sie mir das letzte Stück hinhielt, fragte ich sie, was ich dafür tun sollte, und sie legte es mir einfach hin. Ich wartete mit dem Essen, bis sie nicht mehr da war.",
+  "translation": "My daughter asked me to peel an orange for her and gave me a piece in return. I tasted the bitterness. When she held out the last piece to me, I asked her what I should do for it, and she simply set it down for me. I waited to eat until she was no longer there."
+}
