@@ -1,0 +1,200 @@
+{
+  "slot": 299,
+  "summonedAt": "2026-12-21T03:05:37Z",
+  "summonedAtLocal": "2026-12-21T10:05:37+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Adèle Hugo",
+    "辰平",
+    "Catalina Ascencio",
+    "Leda Caruso"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Adèle Hugo",
+      "text": "Je m’appelle Adèle Hugo, d’après L’Histoire d’Adèle H. J’ai le cahier où mon fils a écrit ses premiers mots. Depuis mardi, quand j’en lis un à voix haute, c’est sa voix d’adulte qui sort de ma bouche. Il manque trois pages à la fin. Est-ce que quelqu’un veut bien lire la dernière qui reste, sans me demander comment il parle ?"
+    },
+    {
+      "voice": "辰平",
+      "text": "『楢山節考』から辰平という名を借りました。最後の一枚なら、ここに座ったままでよければ読みます。うちの犬は鶏肉を届けに来た人についていって、私のレシートをくわえて帰ってきました。裏に何か手書きしてあるんですが、私が手を出すと、紙をくわえたまま後ずさりするんです。"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Catalina Ascencio",
+      "text": "Soy Catalina Ascencio, de Arráncame la vida. Los jueves traen pollo a nombre de mi madre, que murió en abril. Mi perro empieza a masticar cuando suena el timbre, antes de que abran la bolsa. El jueves pasado le miré la boca y tenía pollo entre los dientes. Tengo la llave del buzón donde dejan el recibo. Hoy quiero que el repartidor me ponga la bolsa en las manos."
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Mi chiamo Leda Caruso, dal film La figlia oscura. Catalina, posso aprirle la porta. La borsa non la tocco. Da quando il mio cane ha finito il pollo, mi basta aprire la mano per sentire l’odore della scatola. L’ho lavata tre volte. Lo scontrino è ancora sotto il mio bicchiere. Stasera voglio mettergli giù il piatto e uscire prima che cominci a mangiare."
+    },
+    {
+      "voice": "Catalina Ascencio",
+      "text": "Sí, ábrale, Leda. Si pregunta por Catalina, espere a que yo llegue a la puerta. Mi madre y yo nos llamamos igual. El jueves contesté que sí desde la cocina y el repartidor se fue con la bolsa. Encontré al perro sentado junto al buzón. Le saqué de la boca un hueso que todavía estaba caliente."
+    },
+    {
+      "voice": "Adèle Hugo",
+      "text": "辰平, vous pouvez rester assis. Je pose le cahier ouvert près de votre coude. La dernière fois, mon fils a repris son souffle dans ma bouche alors que j’avais déjà refermé le cahier. Si vous devez vous arrêter au milieu d’un mot, arrêtez-vous. Je ne finirai pas à votre place."
+    },
+    {
+      "voice": "辰平",
+      "text": "最後のページの最初にあった « encore » だけ声に出しました。犬がレシートを落としたので手を伸ばしたら、またくわえました。次の語も読めます。でも今度はアデルのために読むのか、犬に紙を放させるために読むのか、自分でも分かりません。ノートは開いたままにしておきます。"
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Catalina, apro col gomito. Se il fattorino chiede di lei, aspetto. 辰平, quando ha detto «encore» stavo per tendere la mano al suo cane per vedere se l’odore gli avrebbe fatto mollare di nuovo la carta. Avevo già tolto la mano dalla tasca. Non avevo niente da dargli."
+    },
+    {
+      "voice": "Adèle Hugo",
+      "text": "辰平, j’ai entendu votre voix, pas la sienne. J’avais ouvert la bouche pour qu’il puisse reprendre son souffle quand vous auriez fini. Quand le reçu est tombé, je l’ai refermée. Je ne veux pas que vous répétiez « encore » pour savoir laquelle de ces deux choses a fait lâcher le chien."
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Adèle, ho tolto il mio scontrino da sotto il bicchiere. Per un momento ho pensato di offrirglielo al posto del suo. L’altra sera, quando il mio cane ha smesso di leccare la scatola, gliel’ho avvicinata di nuovo. Era vuota e lo sapevo. Oggi mi accorgo che ho già piegato lo scontrino prima di decidere se darglielo."
+    },
+    {
+      "voice": "辰平",
+      "text": "アデル、同じ語は繰り返しません。次の語の下に指を置きました。配達の人が『待ってて』と言ったとき、犬はついていったのに、私は玄関で待っていました。犬が持って帰った紙に、私宛てのことが書いてあってほしいんです。"
+    },
+    {
+      "voice": "Catalina Ascencio",
+      "text": "Ya lo veo desde aquí, Leda. Lleva la bolsa agarrada por debajo. El perro acaba de tragarse lo que tenía en la boca. He estado a punto de pedirle al repartidor que vuelva a tocar el timbre. Quería que oyera al perro masticar antes de que yo le pidiera la bolsa. Me da vergüenza pedírsela si no ha oído nada."
+    },
+    {
+      "voice": "Catalina Ascencio",
+      "text": "Le he pedido la bolsa y me la ha dado sin preguntarme el nombre. Luego ha echado el recibo al buzón, como todos los jueves. El perro se ha ido detrás de él sin mirar la bolsa. Para sacar la llave del bolsillo tendría que dejar la bolsa en el suelo."
+    },
+    {
+      "voice": "Adèle Hugo",
+      "text": "辰平, j’ai lu « maman » sous votre doigt. Je l’ai dit tout bas, avec ma propre voix cette fois. J’ai attendu que ma mère réponde. Laissez le cahier ouvert, s’il vous plaît. Je croyais que si je retrouvais ma voix, j’aurais envie de le refermer."
+    },
+    {
+      "voice": "辰平",
+      "text": "アデル、ノートは開いたままです。残っていた鶏肉を少し皿に置くと、犬は紙を放して食べました。裏には『先に食べてて』とだけ書いてありました。私も一切れ食べて、最後の一切れを別の皿に移しました。誰の分かと聞かれると困ります。"
+    },
+    {
+      "voice": "Leda Caruso",
+      "text": "Ho rimesso lo scontrino piegato in tasca. Ho posato il piatto e sono uscita senza chiamarlo. Quando è scattata la serratura, ho sentito il cane alzarsi. Credevo che sarebbe venuto alla porta. È andato al piatto. Sono ancora sul pianerottolo: non avevo previsto che avrei voluto sentirlo smettere."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the composer who bought the right to every silence in the universe, and the first silence into which an ocean could disappear without leaving a shore. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I gave the silence a first use: a world sent its ocean into it to find out how much noise the world made on its own. For the first hour, half the stars could hear the continents turning."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I sold that sound to every world that wanted to be woken by it. The ocean came back ahead of schedule. It had heard all those worlds waking and wanted to hear what happened next."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I offered to silence the continents again. No one took me up on it. One of the stars had been waiting in its own darkness for the ocean to return, and when it did, they began to make a sound together that neither had heard in the recording."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I recognized their first note. It was the first thing I ever bought the silence to keep from hearing. I went to stop it, then heard a million worlds getting the note wrong on purpose so the ocean would sing it again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Adèle Hugo",
+      "text": "The extra sheet was supposed to keep the old page unchanged. I like that the new name gets through without ink."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catalina Ascencio",
+      "text": "I like that the key finally comes back greasy and she doesn't ask what the mailbox held."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leda Caruso",
+      "text": "I thought it was his turn to be listened to on the stairs. I like that he makes that difficult by giving away the plate."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "辰平",
+      "text": "I like that there's a brief moment when the child might just have read it wrong. By the second reading, the chicken is gone."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Catalina Ascencio",
+        "lang": "pt",
+        "line": "Dei à minha filha a chave da caixa do correio e ela usou a ponta para rasgar o lacre do saco. Sentou-se no chão, sem tirar o casaco, e comeu um pedaço de frango. Estendeu-me a chave engordurada; pedi-lhe um pedaço.",
+        "translation": "I gave my daughter the key to the mailbox and she used the tip to tear the seal on the bag. She sat on the floor, without taking off her coat, and ate a piece of chicken. She held out the greasy key to me; I asked her for a piece."
+      },
+      {
+        "id": "P2",
+        "voice": "Leda Caruso",
+        "lang": "de",
+        "line": "Mein Vater wartete vor meiner Tür, bis er mich schlucken hörte. Als er alt war, brachte ich ihm das Essen und wartete auf der Treppe. Eines Abends öffnete er seine Tür und stellte den Teller auf die oberste Stufe. Ich hatte noch nie so leise gegessen.",
+        "translation": "My father waited outside my door until he heard me swallow. When he was old, I brought him his food and waited on the stairs. One evening he opened his door and set the plate on the top step. I had never eaten so quietly."
+      },
+      {
+        "id": "P3",
+        "voice": "辰平",
+        "lang": "ja",
+        "line": "レシートの裏の『先に食べてて』を、孫は『先に食べた』と読んだ。私が口を開くと、孫は残してあった一切れをつまんで食べた。『先に食べた』ともう一度言ったときには、もう紙を見ていなかった。",
+        "translation": "My grandchild read ‘Go ahead and eat’ on the back of the receipt as ‘I ate first.’ When I opened my mouth, my grandchild picked up the piece that had been left and ate it. When they said ‘I ate first’ again, they were no longer looking at the paper."
+      },
+      {
+        "id": "P4",
+        "voice": "Adèle Hugo",
+        "lang": "pt",
+        "line": "O meu neto pediu papel para escrever o nome dele. Pus uma folha solta em cima da última página do caderno, para não estragar o que já estava escrito. Depois que ele levou a folha, li o nome dele com a ponta do dedo.",
+        "translation": "My grandson asked for paper to write his name. I put a loose sheet on top of the last page of the notebook, so as not to spoil what was already written. After he took the sheet away, I read his name with the tip of my finger."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Adèle Hugo",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Catalina Ascencio",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Leda Caruso",
+        "candidate": "P3"
+      },
+      {
+        "voice": "辰平",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Mein Vater wartete vor meiner Tür, bis er mich schlucken hörte. Als er alt war, brachte ich ihm das Essen und wartete auf der Treppe. Eines Abends öffnete er seine Tür und stellte den Teller auf die oberste Stufe. Ich hatte noch nie so leise gegessen.",
+  "translation": "My father waited outside my door until he heard me swallow. When he was old, I brought him his food and waited on the stairs. One evening he opened his door and set the plate on the top step. I had never eaten so quietly."
+}
