@@ -1,0 +1,200 @@
+{
+  "slot": 306,
+  "summonedAt": "2026-12-21T10:05:45.507Z",
+  "summonedAtLocal": "2026-12-21T17:05:45.507+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Veda Pierce",
+    "Justine",
+    "Hélène",
+    "Cesare"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Veda Pierce",
+      "text": "Je m’appelle Veda Pierce, du roman Mildred Pierce de James M. Cain. On m’a rendu les douze dollars quand le chien a avalé. Le reçu, lui, est au nom de ma mère. Je veux récupérer la boîte vide avant qu’on aille la lui porter."
+    },
+    {
+      "voice": "Justine",
+      "text": "Je m’appelle Justine, de Melancholia de Lars von Trier. Quand ma mère s’arrête au milieu d’un mot, ma langue se place toute seule pour le finir. J’ai encore la clé de chez elle, celle qu’elle m’a donnée en mars. Hier, elle a ouvert la main devant moi. J’ai serré la clé dans ma poche pour qu’elle ne fasse pas de bruit. Je voulais l’entendre me la demander."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hélène",
+      "text": "Mi chiamo Hélène, da Les Dames du bois de Boulogne di Robert Bresson. Sulle scale sento il colpo che fa la lavatrice quando si ferma. Accanto alla macchina non sento niente. Ho ancora il grembiule che mettevo per fare il bucato alla signora del secondo piano. Lei è morta, adesso lì dentro ci sono i miei vestiti. Vorrei sentire il colpo e restare seduta."
+    },
+    {
+      "voice": "Cesare",
+      "text": "Mi chiamo Cesare, da Non essere cattivo di Claudio Caligari. Hélène, io sento mia sorella che mette la forchetta in tavola solo quando ho il rubinetto aperto. Da domenica mangia da sua figlia; ieri ho aperto l’acqua e ho sentito lo stesso i due colpi. Al suo posto ho messo la mia forchetta, quella col manico storto. Vorrei che venisse qualcuno che non sa dove si sedeva, per vedere dove si mette senza che glielo dica."
+    },
+    {
+      "voice": "Cesare",
+      "text": "Stamattina mia nipote è passata a riprendere un piatto. Le ho detto di aspettare in cucina mentre lo cercavo. Quando sono tornato aveva aperto il rubinetto e mi ha chiesto perché ci fosse la mia forchetta al posto di sua madre. Io le ho chiesto se aveva sentito i due colpi. Mi ha detto: «Non ti ho chiesto questo». Il piatto ce l’aveva già in mano."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Cesare, la livreuse est revenue chercher la boîte. Je lui ai dit d’attendre : je voulais qu’elle entende le chien avaler. Il avait fini. Pendant que je lui expliquais le bruit, elle a pris mon verre et l’a posé par terre pour lui."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Veda, stamattina ho fatto partire la lavatrice senza metterci niente. Mi sono seduta sulle scale col grembiule in grembo. Al colpo non mi sono alzata; ho messo la mano nella tasca e ci ho trovato un fazzoletto della signora. Prima di fare il bucato controllavo sempre le sue tasche. Le mie no."
+    },
+    {
+      "voice": "Justine",
+      "text": "Veda, ce matin j’ai fait tourner la clé sur la table devant ma mère. Je voulais qu’elle l’entende avant de la voir. Elle a mis un coin de son torchon sous la clé et l’a poussée vers moi. Elle a cru que je cherchais à l’empêcher de faire du bruit. J’ai laissé le torchon là et j’ai continué à faire tourner la clé."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "Justine, j’ai versé l’eau dans la boîte parce que le chien n’arrivait pas à boire dans mon verre. La livreuse a décollé le reçu avant qu’il soit mouillé. Elle m’a demandé si elle devait le jeter. J’ai dit non avant de savoir laquelle de nous deux je voulais voir le garder."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Ho chiesto alla figlia della signora se rivoleva il fazzoletto. Mi ha detto che sua madre usava quelli di carta, ma che quello poteva prenderlo lo stesso. L’ho rimesso nella tasca del grembiule davanti a lei. La prima volta non ricordo di avercelo messo. Stavolta sì."
+    },
+    {
+      "voice": "Justine",
+      "text": "Veda, j’ai demandé à ma mère si elle voulait reprendre la clé. Elle s’est arrêtée à « Tu peux la… » et j’ai dit « garder » avec elle. Sauf qu’elle n’avait rien dit. Je lui ai demandé de finir quand même. Elle a dit « poser »."
+    },
+    {
+      "voice": "Cesare",
+      "text": "A mia nipote ho detto che avevo messo lì la mia forchetta perché sua madre aveva portato via la sua. Mia nipote è andata al cassetto e l’ha tirata fuori. Quando l’ha appoggiata ho sentito un colpo solo e stavo per dirle: «Non così», come quando le insegnavo ad apparecchiare. Hélène, volevo invitarti a sedere da me. Ma adesso sai già quale sedia starei a guardare."
+    },
+    {
+      "voice": "Justine",
+      "text": "Cesare, j’ai posé la clé sur le torchon. Ma mère a dit que la femme qui vient le jeudi la prendrait. J’ai repris la clé et j’ai dit que je viendrais lui ouvrir. Ma mère s’est arrêtée au milieu de « merci ». J’ai fini pour elle. Cette fois je ne lui ai pas demandé si c’était le bon mot."
+    },
+    {
+      "voice": "Veda Pierce",
+      "text": "J’ai gardé la boîte pour le chien et la livreuse a emporté le reçu. Ma mère m’a appelée après son passage. Elle m’a demandé si j’avais proposé à boire à la livreuse. J’ai regardé mon verre par terre et j’ai dit oui."
+    },
+    {
+      "voice": "Cesare",
+      "text": "Mia nipote mi ha invitato a mangiare da loro. Ho portato la mia forchetta in tasca, tenendola ferma perché non battesse contro le chiavi. Mia sorella non era ancora arrivata; in cucina c’era un posto apparecchiato. Ho chiesto a mia nipote se era per me. Mi ha detto che potevo apparecchiarne un altro."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Cesare, sono rimasta sul gradino anche quando è finito il bucato vero. La figlia della signora è scesa di nuovo e le ho fatto posto. Mi ha chiesto se avevo freddo alla mano che tenevo in tasca. Ho detto di sì. Si è messa la sua in tasca e siamo rimaste lì. Avrei voluto sapere se anche nella sua c’era qualcosa, ma non gliel’ho chiesto."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the instrument that can tune the vacuum between all things, and the first silence that only exists when two universes play out of tune. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I tuned two universes a little apart. Every star in both kept making light, but for eleven seconds nothing between them could be illuminated. Something immense walked the length of that darkness before I knew it was there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I tuned them farther apart to see if it would come back. The dark interval split. The thing did not enter either half. A second thing that I had taken for its shadow held one half open while the first went on."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I had wanted to see what could live in the dark. The one holding it open was looking across at something in full daylight. When I brought both universes back in tune, the thing in daylight disappeared first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I left the universes in tune. I thought the two things might come looking for their own interval. The next silence arrived from inside a star. I didn't touch it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "Blowing her nose is my favorite decision here. The other woman still has to decide what to do with her hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Justine",
+      "text": "I like that she waits for the door to be closed before announcing herself. She doesn't have to pretend the other key failed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cesare",
+      "text": "I had been looking at who would sit by the first plate. I like that the bent fork matters to the sister for an entirely different reason."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Veda Pierce",
+      "text": "She leaves the full glass exactly where she put it. I like that you go sit beside it without deciding who it's for."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Cesare",
+        "lang": "nl",
+        "line": "Mijn nichtje zei dat ik nog een plek kon dekken. Toen mijn zus binnenkwam, vroeg ze of ze mijn kromme vork mocht hebben. Pas toen ze de steel onder de korte tafelpoot schoof, haalde ik mijn knie onder het tafelblad vandaan. Het eerste bord bleef staan waar het stond.",
+        "translation": "My niece said I could set another place. When my sister came in, she asked if she could have my bent fork. Only when she slid the handle under the short table leg did I take my knee out from under the tabletop. The first plate stayed where it was."
+      },
+      {
+        "id": "P2",
+        "voice": "Justine",
+        "lang": "fr",
+        "line": "Jeudi, la femme m’a saluée sur le palier et a ouvert avec sa propre clé. J’avais la mienne à la main. J’ai attendu qu’elle referme la porte pour sonner.",
+        "translation": "On Thursday, the woman greeted me on the landing and opened the door with her own key. I had mine in my hand. I waited for her to close the door again before ringing the bell."
+      },
+      {
+        "id": "P3",
+        "voice": "Hélène",
+        "lang": "fr",
+        "line": "Sur la dernière marche, elle s’est retournée. J’ai sorti le mouchoir et elle a tendu la main. Je me suis mouchée. Elle a gardé la main tendue.",
+        "translation": "On the last step, she turned around. I took out the handkerchief and she held out her hand. I blew my nose. She kept her hand held out."
+      },
+      {
+        "id": "P4",
+        "voice": "Veda Pierce",
+        "lang": "fr",
+        "line": "Ma fille a rempli le verre et l’a posé à l’endroit où la livreuse s’était accroupie. Le chien attendait à côté. Elle lui a apporté sa gamelle sans toucher au verre. Au bout d’un moment, je suis allée m’asseoir par terre à côté du verre.",
+        "translation": "My daughter filled the glass and set it down in the spot where the delivery woman had crouched. The dog was waiting beside it. She brought him his bowl without touching the glass. After a while, I went and sat on the floor beside the glass."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Cesare",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Justine",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Veda Pierce",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "Sur la dernière marche, elle s’est retournée. J’ai sorti le mouchoir et elle a tendu la main. Je me suis mouchée. Elle a gardé la main tendue.",
+  "translation": "On the last step, she turned around. I took out the handkerchief and she held out her hand. I blew my nose. She kept her hand held out."
+}
