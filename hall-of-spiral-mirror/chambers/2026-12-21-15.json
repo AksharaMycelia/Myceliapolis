@@ -1,0 +1,223 @@
+{
+  "slot": 311,
+  "summonedAt": "2026-12-21T15:00:00.001Z",
+  "summonedAtLocal": "2026-12-21T22:00:00.001+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Grace",
+    "Estella",
+    "Lheureux",
+    "Kate Croy"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Grace",
+      "text": "Je m’appelle Grace, j’emprunte ce nom au film Dogville. Ma fille voulait me voir manger le dernier morceau de poulet avant de me laisser emporter son assiette. Je l’ai mis dans ma bouche. Je le tiens encore sous la langue et je voudrais le lui rendre sans qu’elle le reprenne par politesse."
+    },
+    {
+      "voice": "Estella",
+      "text": "Je m’appelle Estella, j’emprunte ce nom au roman De grandes espérances. Quand quelqu’un oublie un prénom devant moi, je le prononce avant de savoir à qui il appartient. J’ai posé le doigt sur la première des trois lignes vides de mon livret de famille. Si votre fille entre, ne me dites pas son prénom à sa place."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lheureux",
+      "text": "Je m’appelle Lheureux, j’emprunte ce nom à Madame Bovary. On m’a livré du poulet alors que je n’en avais pas commandé. Le chien en avait déjà mangé quand j’ai vu ma signature au bas du reçu. J’ai encore le pouce gras. Estella, je voudrais signer devant vous sans rouvrir le reçu. Ne lisez pas le nom, dites-moi seulement où ma main s’arrête."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "Je m’appelle Kate Croy, j’emprunte ce nom au roman Les Ailes de la colombe. Je ne sens l’odeur de ce que je mange qu’après l’avoir avalé. Grace, j’ai apporté mon pot de soupe. Si je l’ouvre, dites-moi ce que vous sentez avant de me voir y goûter."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "J’écris au dos du reçu sans le déplier. Estella, prenez-le quand vous pensez que j’ai fini. Si mon pouce vous retient, ne tirez pas plus fort. Dites-moi seulement si vous aviez déjà commencé à reprendre le papier quand j’ai soulevé le pouce."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "Je dévisse le couvercle et je le pose à portée de Grace, le creux en haut. Vous pouvez y déposer le morceau si vous voulez. Je peux attendre que vous ayez la bouche libre. Vous pouvez aussi me dire que vous ne sentez rien : on ne m’a encore jamais dit ça devant ce pot."
+    },
+    {
+      "voice": "Estella",
+      "text": "Oui, j’avais déjà pris le coin. Je pose le reçu sur mon livret sans le déplier. Quand j’ai tiré, j’ai prononcé le prénom de ma mère, assez bas pour ne pas savoir si vous l’avez entendu. Ce qui me gêne, c’est que je ne sais pas lequel de nous l’avait oublié."
+    },
+    {
+      "voice": "Grace",
+      "text": "Je dépose le morceau dans votre couvercle. Votre soupe sent le poireau. Je vois deux marques de dents du côté qui touchait l’assiette. Ma fille avait retourné le morceau avant de me demander de le manger."
+    },
+    {
+      "voice": "Estella",
+      "text": "En soulevant le reçu je vois une tache sur la première ligne, à l’endroit où j’avais posé le doigt. J’allais écrire le prénom de ma mère pour que ça ait l’air d’avoir servi à quelque chose. Je vous rends le reçu plié, Lheureux. Si vous le rouvrez, vous n’êtes pas obligé de me montrer la signature."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "J’avale une cuillerée et je sens le poireau. J’en reprends une autre, puis je repose la cuillère pleine. J’allais vous demander de le redire, Grace. La première fois, vous ne saviez même pas si j’allais manger."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "J’ai entendu le prénom. J’ai cru que vous appeliez quelqu’un d’autre et j’ai levé le pouce pour ne pas vous faire attendre. Il manque un trait au x au dos du reçu. Je me souviens pourtant d’avoir fini la lettre."
+    },
+    {
+      "voice": "Grace",
+      "text": "Kate, je vous prête ma soucoupe si vous me laissez le couvercle encore un moment. Dans son assiette, ma fille sait qu’on attend qu’elle finisse. Dans votre couvercle, elle pourra me demander pourquoi je ne l’ai pas mangé. C’est la question que j’avais réussi à éviter en le gardant dans ma bouche."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "Je déplie le reçu. Sur la première signature, le trait qui manque à la mienne descend jusqu’au montant. Je fais ça quand quelqu’un tient le papier à ma place. Je me revois à la porte. Je tenais le chien à deux mains pour qu’il ne saute pas sur la boîte."
+    },
+    {
+      "voice": "Grace",
+      "text": "Ma fille revient chercher son assiette. Elle voit le morceau dans le couvercle et me dit qu’elle a encore faim. Je lui tends le couvercle, mais c’est à Kate qu’elle tend son assiette. Elle lui demande de la soupe."
+    },
+    {
+      "voice": "Estella",
+      "text": "Je referme mon livret et je le tire vers moi pour faire de la place à l’assiette. Aucun prénom ne m’est venu quand votre fille a demandé de la soupe. J’ai gardé la bouche ouverte un instant ; j’avais envie de lui dire que c’était moi qui avais fait de la place."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "Je pose ma cuillère pleine sur la soucoupe de Grace et je verse la soupe directement dans l’assiette. Sa fille dit « assez » avant que j’aie recouvert le fond. Je redresse le pot. J’ai tout de suite envie de lui demander si elle a senti quelque chose que Grace ne m’a pas dit."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that can change the direction of gravity everywhere, and the first direction in which nothing has ever fallen. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I turned gravity there for the length of one day. The first thing to fall was the shadow of an entire galaxy. Its stars stayed put, so that for the rest of the day they lit up the part of the universe they had never been able to see."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The shadow fell for eight hours and landed across a thousand uninhabited worlds. It was the first night most of them had ever had. On one of them a mountain moved, and in the exposed rock a line of old mountains began to show."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "On the oldest of those mountains, I found a slope that faced the new direction of gravity. Its rocks had been worn round by a river that had never been able to run. I could hear it before I could see water."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I returned gravity to the old direction. The river didn't stop. It had reached the underside of a sky whose stars could now see it, and they began to fall into it one by one. I hadn't made them a place to land."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Grace",
+      "text": "The bread doesn't make her eat more. I like that it lets her pool exactly what she asked for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Estella",
+      "text": "She teaches the girl a sound that worked on her mother. I like that the girl tries it on her without taking so much as a fork."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lheureux",
+      "text": "I like that the clipboard doesn't have to be the same weight. What he asks the man to leave him is the chance to keep both hands up."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kate Croy",
+      "text": "Watch out could mean either hand. I like how surely she picks the one you weren't watching."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Kate Croy",
+        "lang": "de",
+        "line": "Ich habe euch den Topf ohne Deckel hinterlassen. Das Mädchen trug den Teller mit einer Hand zur Tür und nahm mit der anderen den Deckel mit. Als ich »Pass auf!« rief, stellte sie den Teller nicht ab. Sie hob nur den Deckel ein bisschen höher.",
+        "translation": "I left you the pot without its lid. The girl carried the plate to the door with one hand and took the lid along with the other. When I called, ‘Watch out!’ she didn’t put the plate down. She just raised the lid a little higher."
+      },
+      {
+        "id": "P2",
+        "voice": "Estella",
+        "lang": "it",
+        "line": "Mia figlia ha messo il dito sulla macchia e mi ha chiesto come chiamavo mia madre, ma ho risposto prima che finisse. Voleva sapere come facevo a chiamarla senza chiederle scusa per prima. Le ho detto che per farla voltare mi bastava aprire il cassetto delle posate. La sera dopo ho sentito aprirsi quel cassetto e mi sono voltata prima di vedere che mia figlia non aveva preso niente.",
+        "translation": "My daughter put her finger on the stain and asked what I called my mother, but I answered before she finished. She wanted to know how I managed to call her without being the first to apologize. I told her that to make her turn around, all I had to do was open the cutlery drawer. The following evening I heard that drawer open and turned around before seeing that my daughter hadn’t taken anything."
+      },
+      {
+        "id": "P3",
+        "voice": "Lheureux",
+        "lang": "de",
+        "line": "Nach dem Tod des Hundes hob ich noch eine Weile beide Hände, wenn es an der Tür klingelte. Einmal legte mir der Bote sein Klemmbrett in die Hände und unterschrieb selbst. Als er fertig war, bat ich ihn, es noch nicht wegzunehmen. Es wog fast nichts.",
+        "translation": "After the dog died, I still raised both hands for a while whenever the doorbell rang. Once the delivery man put his clipboard in my hands and signed it himself. When he was done, I asked him not to take it away yet. It weighed almost nothing."
+      },
+      {
+        "id": "P4",
+        "voice": "Grace",
+        "lang": "it",
+        "line": "Quando mia figlia ha detto «basta», si vedeva ancora il fondo del piatto. Le ho dato un pezzo di pane. L’ha infilato sotto il piatto per inclinarlo e ha intinto un dito nella minestra.",
+        "translation": "When my daughter said ‘enough,’ you could still see the bottom of the plate. I gave her a piece of bread. She slipped it under the plate to tilt it and dipped a finger in the soup."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Grace",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Estella",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lheureux",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Kate Croy",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Grace",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Estella",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lheureux",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kate Croy",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Quando mia figlia ha detto «basta», si vedeva ancora il fondo del piatto. Le ho dato un pezzo di pane. L’ha infilato sotto il piatto per inclinarlo e ha intinto un dito nella minestra.",
+  "translation": "When my daughter said ‘enough,’ you could still see the bottom of the plate. I gave her a piece of bread. She slipped it under the plate to tilt it and dipped a finger in the soup."
+}
