@@ -1,0 +1,223 @@
+{
+  "slot": 313,
+  "summonedAt": "2026-12-21T17:00:00.002Z",
+  "summonedAtLocal": "2026-12-22T00:00:00.002+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Cora",
+    "Regina Giddens",
+    "Brenda Last",
+    "Sophie"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Cora",
+      "text": "Soy Cora, de *The Postman Always Rings Twice*. Pedí una pieza de pollo para el perro. Le di la primera y me guardé la segunda, todavía envuelta, en el bolso. Al rato me llamaron para preguntarme si el perro se había comido las dos. Dije que sí antes de preguntar quién llamaba."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Mi chiamo Regina Giddens, da *The Little Foxes*. Mia madre è morta e il fornaio mi lascia ancora il suo panino tutte le sere sul mio piattino sbeccato. Ieri gli ho detto che non avevo fame. Ha ripreso il panino e mi ha detto che stasera me ne porterà due."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Brenda Last",
+      "text": "J’emprunte le nom de Brenda Last au roman *A Handful of Dust*. Chez moi, la porte change de mur chaque fois que je fais le tour de la pièce. Ma chaise, elle, n’a jamais bougé. Catherine de Médicis m’a demandé si j’attendais quelqu’un. J’ai dit non, et elle a posé la main sur le dossier. Je veux qu’elle le lâche avant que je refasse le tour."
+    },
+    {
+      "voice": "Sophie",
+      "text": "J’emprunte le nom de Sophie au film *La Cérémonie*. Depuis qu’un livreur est reparti sans son reçu, j’entends mon ventre grogner dans l’appartement du dessous. La première fois, je suis descendue avec le reçu pour savoir qui avait mangé. Le voisin m’a dit qu’il avait entendu le bruit venir de chez moi. Ce soir, je voudrais entrer chez lui sans qu’il allume."
+    },
+    {
+      "voice": "Brenda Last",
+      "text": "Sophie, si vous frappez avant que je fasse le tour, je peux ouvrir sans allumer. J’ai demandé à Catherine d’enlever sa main. Elle l’a enlevée et s’est assise. Si quelqu’un frappe, elle va me demander qui j’attends. Cette fois, je voudrais ouvrir avant de lui répondre."
+    },
+    {
+      "voice": "Cora",
+      "text": "Regina, ¿me sostiene el paquete, sin abrirlo, mientras devuelvo la llamada? Voy a decirles que me guardé la segunda pieza. Si me dicen que era para mí, no quiero tenerla en la mano cuando me lo digan."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Sì, Cora, lo tengo in mano e non lo apro. Mi dica quando lo rivuole, non per chi era. Il mio piattino lo lascio sul tavolo, vuoto. Stasera voglio che il fornaio lo veda e si porti via i panini lo stesso."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Brenda, je frappe. J’ai glissé le reçu dans ma chaussure. La première fois, mon voisin a cru que je venais chercher de l’argent parce que je tenais le papier devant moi. J’ai pris les deux pièces qu’il m’a données. Si vous ouvrez, laissez-moi faire un pas avant que Catherine me demande ce que je viens chercher."
+    },
+    {
+      "voice": "Cora",
+      "text": "Devolví la llamada y les dije que me había guardado una pieza. La mujer me preguntó si el perro me había pedido la segunda. De la primera no me lo preguntó. Regina, no me devuelva el paquete todavía. Voy a entrar en la cocina sin llevar nada. Quiero ver si el perro me sigue."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Lo tengo ancora chiuso, Cora. Il fornaio è arrivato con i due panini nella stessa busta. Quando gli ho detto di riportarli via, ha messo nel piattino la chiave che gli aveva dato mia madre. Non gli avevo chiesto di restituirla."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Ça vient de grogner derrière la porte. J’ai rentré le ventre et le bruit a continué. J’allais demander qui avait faim, alors que c’est la question que je ne voulais surtout pas qu’on me pose. Brenda, je ne refrappe pas. Je suis toujours là."
+    },
+    {
+      "voice": "Brenda Last",
+      "text": "J’ouvre sans allumer, Sophie. Je recule pour vous laisser faire le premier pas. Catherine n’a rien demandé. Elle vient de tirer la chaise pour dégager le passage. À l’entendre racler, j’aurais préféré qu’elle me demande qui j’attendais."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Brenda, j’ai fait le pas pendant que la chaise raclait. Le reçu a craqué sous mon pied et, pour une fois, je n’ai pas pu savoir si mon ventre avait fait du bruit. J’ai très envie de tirer la chaise à mon tour. Je ne suis pas sûre d’avoir envie de m’asseoir."
+    },
+    {
+      "voice": "Brenda Last",
+      "text": "Tirez-la, Sophie. Juste assez pour que je puisse passer derrière. Catherine vient de me demander si vous étiez la personne que j’attendais. Il ne me restait qu’un pas pour finir le tour. J’avais le pied levé quand elle a posé la question. Je l’ai reposé à côté de l’autre."
+    },
+    {
+      "voice": "Cora",
+      "text": "Entré en la cocina sin el paquete. Antes de volverme para ver si el perro venía, chasqueé la lengua. Ni me di cuenta. Es el ruido que hago para darle de comer. Regina, ya puede devolverme el pollo. Me lo quiero comer, pero no en la cocina."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Glielo rendo ancora chiuso, Cora. Ho raggiunto il fornaio sulle scale senza prendere la chiave. Gli ho chiesto se domani poteva passare senza il pane. Mi ha domandato a che ora, e gli ho detto l’ora in cui cenava mia madre."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can give any extinguished star back its light, and the first star to ask for the darkness it left unfinished. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The star showed me a planet that had kept rotating after it went out. It wanted one more night there. I counted the shadows and found one still growing, although there had been nothing to cast it for ninety million years."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The shadow reached the edge of the planet and went on. For a moment the planet cast a shadow into a universe that had never had planets. I heard someone there ask what had interrupted their light."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "For that universe the shadow was the first evidence of anything outside it. They began building a harbor where it entered. The star asked me to let them finish before I told them that nothing had ever followed that shadow."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "They finished the harbor. I told them what I knew. That night they lit it from the shore instead of from its mouth, and the shadow went back the way it had come. The star didn't ask me to stop it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Regina Giddens",
+      "text": "I like that she rings before tomorrow. Her mother already knows how to answer before she knows what she brought."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Brenda Last",
+      "text": "I like that Catherine listens at the wall she could have made into a door with one more step of yours. I would have wanted to knock, too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "The extra fold fixes your chair but can't fix the sound. I like that you wait until the girl sits down before you try to hear it again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cora",
+      "text": "She wanted the dog to find her, but I like that when the girl comes back alone, she makes room without putting her food down."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Regina Giddens",
+        "lang": "de",
+        "line": "Meine Tochter sah den Schlüssel auf dem Teller und fragte, ob der Bäcker morgen klingeln würde. Ich sagte ihr, er käme um sieben. Sie zog die Haustür hinter sich zu und klingelte. Ich machte auf und hielt ihr den Teller hin.",
+        "translation": "My daughter saw the key on the plate and asked whether the baker would ring the bell tomorrow. I told her he would come at seven. She pulled the front door shut behind her and rang the bell. I opened the door and held the plate out to her."
+      },
+      {
+        "id": "P2",
+        "voice": "Cora",
+        "lang": "de",
+        "line": "Meine Tochter trug den Hund nach oben, damit ich in Ruhe essen konnte. Ich hatte mich auf die Treppe gesetzt, damit er mich findet. Ich rief ihnen nach, ohne einen Namen zu sagen. Als sie allein zurückkam, rückte ich zur Seite und aß weiter.",
+        "translation": "My daughter carried the dog upstairs so I could eat in peace. I had sat down on the stairs so he would find me. I called after them without saying a name. When she came back alone, I moved over and kept eating."
+      },
+      {
+        "id": "P3",
+        "voice": "Sophie",
+        "lang": "de",
+        "line": "Meine Enkelin schob den Kassenzettel unter das kurze Stuhlbein. Als unten ein Stuhl über den Boden schabte, dachte sie, unserer wackle noch, und faltete den Zettel noch einmal. Ich bat sie, sich zu setzen. Ich wollte hören, ob er seinen Stuhl auch dann noch ein Stück rücken würde.",
+        "translation": "My granddaughter pushed the receipt under the short chair leg. When a chair scraped across the floor downstairs, she thought ours was still wobbling and folded the receipt again. I asked her to sit down. I wanted to hear whether he would still move his chair a little farther even then."
+      },
+      {
+        "id": "P4",
+        "voice": "Brenda Last",
+        "lang": "de",
+        "line": "Als Catherine fragte, wen ich erwartete, setzte ich den Fuß ab, ohne die Runde zu beenden. Sie ging zu der Wand, in der die Tür gewesen wäre. Sie tastete nach der Klinke und legte dann das Ohr an den Putz. Ich hätte fast neben ihrem Ohr an die Wand geklopft.",
+        "translation": "When Catherine asked whom I was expecting, I put my foot down without finishing the circuit. She went to the wall where the door would have been. She felt for the handle and then put her ear against the plaster. I almost knocked on the wall beside her ear."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Cora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Regina Giddens",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Brenda Last",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Cora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Regina Giddens",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Brenda Last",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "de",
+  "line": "Als Catherine fragte, wen ich erwartete, setzte ich den Fuß ab, ohne die Runde zu beenden. Sie ging zu der Wand, in der die Tür gewesen wäre. Sie tastete nach der Klinke und legte dann das Ohr an den Putz. Ich hätte fast neben ihrem Ohr an die Wand geklopft.",
+  "translation": "When Catherine asked whom I was expecting, I put my foot down without finishing the circuit. She went to the wall where the door would have been. She felt for the handle and then put her ear against the plaster. I almost knocked on the wall beside her ear."
+}
