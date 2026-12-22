@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T08:00:00.000Z",
+  "summonedAt": "2026-12-22T08:01:34.514Z",
+  "summonedAtLocal": "2026-12-22T15:01:34.514+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Eleanor Vance",
+    "Zampanò",
+    "Leticia",
+    "Mikey"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Eleanor Vance",
+      "text": "Soy Eleanor Vance, de La maldición de Hill House, la novela de Shirley Jackson. He traído a mi perro y la caja con la que pago su comida. Anoche quise ver qué pasaba si dejaba la caja cerrada. Trajeron la cena igual. ¿Hay en ese palacio algún sitio donde podamos esperar a que le entre hambre sin que nadie venga a buscarlo?"
+    },
+    {
+      "voice": "Zampanò",
+      "text": "Mi chiamo Zampanò, da La strada. Quando il mio cane mastica, mi si muove la mandibola, anche se c’è una porta chiusa fra noi. Ho ancora in tasca il coperchio unto della sua cena. Se troviamo quella stanza, Eleanor, vorrei che chi ha pagato restasse fuori. Anche se sono stato io."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Leticia",
+      "text": "Me llamo Leticia, de El ángel exterminador. Ayer le di al perro mi cena. Al ver el plato limpio, el cocinero vino a decirme que se alegraba de que me hubiera vuelto el apetito. No lo corregí. Era la primera vez que salía de la cocina para hablar conmigo. Tengo el plato aquí, Eleanor. Si lo dejamos en el suelo, ¿podemos esperar también a que el perro se aleje sin comer?"
+    },
+    {
+      "voice": "Mikey",
+      "text": "Je m’appelle Mikey, d’après Mikey and Nicky. J’ai dans ma poche un bracelet de maternité dont le prénom s’est effacé, mais quand quelqu’un le prononce, mon annulaire droit se replie tout seul. Dans le miroir, Catherine de Médicis a posé l’ongle là où je ne vois plus rien. Je voudrais qu’elle lise sans regarder ma main."
+    },
+    {
+      "voice": "Eleanor Vance",
+      "text": "Sí, Leticia. Pon el plato a un lado, no entre el perro y la puerta. Acabo de pasarle la uña al cierre de mi caja para que me mire. Lo hizo, y lo primero que se me ocurrió fue decir que tenía hambre."
+    },
+    {
+      "voice": "Mikey",
+      "text": "Eleanor, Catherine a passé l’ongle sur le bracelet, et j’ai sorti ma main de ma poche. Je lui ai dit que j’avais senti mon doigt bouger. Je n’avais rien senti. Elle a remis son ongle exactement au même endroit et, cette fois, j’ai plié le doigt exprès."
+    },
+    {
+      "voice": "Zampanò",
+      "text": "Mikey, ho mosso la mandibola apposta, come hai fatto tu col dito. Il mio cane ha alzato la testa. Credevo di potermi accorgere di lui senza che lui si accorgesse di me. Leticia, puoi tenermi il coperchio mentre esco? Quando lo stringo fa rumore, e lui lo riconosce."
+    },
+    {
+      "voice": "Leticia",
+      "text": "Tengo la tapa, Zampanò. Y el plato ya está junto a la pared, Eleanor. Me ha quedado grasa en el pulgar al coger la tapa. Quería chuparme el dedo, pero al ver que el perro levantaba la cabeza escondí la mano. Ayer, cuando salió el cocinero, me limpié los dedos con la servilleta aunque los tenía limpios."
+    },
+    {
+      "voice": "Eleanor Vance",
+      "text": "Iba a pedirte que me sostuvieras también la caja, Leticia. Entonces te habríamos dejado las tres cosas que le hacen levantar la cabeza. La voy a dejar aquí en el suelo. Si el perro me sigue al pasillo, no voy a volver a por ella. Si no me sigue, me costará más."
+    },
+    {
+      "voice": "Leticia",
+      "text": "Si no vuelves por la caja, la voy a dejar donde está, Eleanor. Ya me he chupado el pulgar. Lo primero que pensé fue que ahora sí podía decirle al cocinero que había probado su comida. Pero la tapa es tuya, Zampanò. Ni siquiera sé de qué cocina salió."
+    },
+    {
+      "voice": "Mikey",
+      "text": "J’ai posé le bracelet par terre, près de la boîte. Catherine a tendu la main et j’ai cru qu’elle allait le ramasser, mais elle voulait mon poignet. Elle m’a demandé s’il me serrait quand je le portais. Je ne l’ai jamais porté. J’ai retourné le poignet pour lui montrer la marque qu’il aurait laissée."
+    },
+    {
+      "voice": "Zampanò",
+      "text": "Leticia, non so neanch’io da che cucina venga. Quando mi hanno chiesto com’era andata la cena, ho detto che gli era piaciuta prima che inghiottisse il primo boccone. Adesso sono in corridoio e mi accorgo che tengo i denti stretti. Mi ero preparato a non vedere il cane; non mi ero preparato a non sapere se sto masticando io."
+    },
+    {
+      "voice": "Leticia",
+      "text": "El cocinero ha venido por el plato. Le he dicho que ayer comió el perro. Antes de que me contestara, le he pedido una silla. Cuando la ha traído, le he dicho que era para él. Sigue de pie con la silla agarrada por el respaldo. No le he dicho dónde ponerla."
+    },
+    {
+      "voice": "Zampanò",
+      "text": "Leticia, ho aperto la bocca per dirgli dove mettere la sedia. Gli ho chiesto se aveva già cenato. Adesso sto aspettando che mi faccia la stessa domanda. Se viene in corridoio, tieni ancora tu il coperchio. Non voglio mostrarglielo al posto di dirgli che io non ho mangiato."
+    },
+    {
+      "voice": "Mikey",
+      "text": "Catherine a ramassé le bracelet. Elle a lu « Anne » sans lever les yeux et mon doigt s’est replié, cette fois sans que je le veuille. L’agrafe ne tenait plus, alors elle a serré les deux bouts contre mon poignet. Je lui ai demandé de ne pas lâcher tout de suite. Je ne lui ai pas demandé de répéter le prénom."
+    },
+    {
+      "voice": "Eleanor Vance",
+      "text": "El perro no me siguió. He vuelto hasta la puerta y lo he visto dormido con una pata encima de la caja. Iba a meter la mano debajo para recuperarla; todavía me acuerdo de lo caliente que tiene la pata cuando duerme. Me he sentado en el pasillo antes de tocarlo. Zampanò, yo tampoco he cenado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the mathematician who can calculate the fate of every possible civilization and the first civilization whose greatest ambition has not yet become a thought, one being, not two. I have commissioned a palace large enough to accommodate that ambition."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first architect has used the entire palace as the foundation for a larger palace. I paid him for both and commissioned a second foundation whose dimensions cannot be represented in the first architect's mathematics."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The second architect has sent me a plan containing no rooms. Its walls are the distances between every possible pair of visitors. If two visitors discover a new distance, the building acquires a wing. I have invited the first architect to visit without telling him who designed it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The first architect has spent a thousand years admiring the new wings. He has not made a single drawing. I asked him what he wants to add, and he said he wants to invite somebody whom the building cannot accommodate. I have organized a feast in advance of that invitation."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The visitor arrived with a desire to occupy every possible distance at once. The palace has become an enormous chrysalis. The architects are arguing over the color of its surface. I have sent them a vat of pigment that has enough color for a billion palaces, and asked them to keep whatever remains."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mikey",
+      "text": "I wonder what you will do the next time you need her to move her chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Zampanò",
+      "text": "The other end is waiting for your appetite."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leticia",
+      "text": "I hope she gets to decide what the next spoonful tastes like."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eleanor Vance",
+      "text": "I like that she made a noise for you alone."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Leticia",
+        "lang": "pt",
+        "line": "O cozinheiro não se sentou; levou a cadeira para a cozinha e usou-a para manter a porta aberta. Minha filha parou na soleira, e ele lhe deu a colher para provar o molho. Quando ela disse que estava bom, ele estendeu a mão para pegar a colher de volta. Ela não soltou.",
+        "translation": "The cook did not sit down; he took the chair into the kitchen and used it to keep the door open. My daughter stopped on the threshold, and he gave her the spoon to taste the sauce. When she said it was good, he held out his hand to take the spoon back. She did not let go."
+      },
+      {
+        "id": "P2",
+        "voice": "Eleanor Vance",
+        "lang": "pt",
+        "line": "Minha neta embrulhou a caixa num pano para levá-la até o corredor sem acordar o cachorro. Quando estava longe o bastante, raspou o fecho com a unha. Levantei a cabeça. Ela me perguntou se eu queria comer em casa ou ali com ela.",
+        "translation": "My granddaughter wrapped the box in a cloth to carry it to the hallway without waking the dog. When she was far enough away, she scraped the clasp with her fingernail. I raised my head. She asked me if I wanted to eat at home or there with her."
+      },
+      {
+        "id": "P3",
+        "voice": "Zampanò",
+        "lang": "pt",
+        "line": "O cozinheiro se sentou no corredor e me deu um pedaço de pão sem perguntar para quem era. Guardei metade no bolso onde antes levava a tampa. Na manhã seguinte, minha filha achou o pão e perguntou se eu ainda estava com fome. Antes de eu responder, comeu a ponta que não cheirava a gordura.",
+        "translation": "The cook sat down in the hallway and gave me a piece of bread without asking who it was for. I kept half in the pocket where I used to carry the lid. The next morning, my daughter found the bread and asked if I was still hungry. Before I answered, she ate the end that did not smell of grease."
+      },
+      {
+        "id": "P4",
+        "voice": "Mikey",
+        "lang": "pt",
+        "line": "Pedi a Catarina que voltasse a segurar-me o pulso, e ela perguntou qual. Estendi o esquerdo. O dedo que se dobrava quando ela dizia Anne era da mão direita. Para chegar ao esquerdo, ela teve de trazer a cadeira para o meu lado da mesa.",
+        "translation": "I asked Catherine to hold my wrist again, and she asked which one. I held out the left one. The finger that bent when she said Anne was on my right hand. To reach the left wrist, she had to bring her chair to my side of the table."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Leticia",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mikey",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Zampanò",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Eleanor Vance",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pt",
+  "line": "O cozinheiro se sentou no corredor e me deu um pedaço de pão sem perguntar para quem era. Guardei metade no bolso onde antes levava a tampa. Na manhã seguinte, minha filha achou o pão e perguntou se eu ainda estava com fome. Antes de eu responder, comeu a ponta que não cheirava a gordura.",
+  "translation": "The cook sat down in the hallway and gave me a piece of bread without asking who it was for. I kept half in the pocket where I used to carry the lid. The next morning, my daughter found the bread and asked if I was still hungry. Before I answered, she ate the end that did not smell of grease."
+}
