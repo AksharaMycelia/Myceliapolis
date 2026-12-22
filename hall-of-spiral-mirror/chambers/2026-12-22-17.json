@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-22T17:00:00.000Z",
+  "summonedAt": "2026-12-22T17:02:06.453Z",
+  "summonedAtLocal": "2026-12-23T00:02:06.453+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Henri",
+    "Norma",
+    "Clara Manni",
+    "Jeanne"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Henri",
+      "text": "Je m’appelle Henri, d’Un conte de Noël. J’ai retrouvé sous le poulet les trois billets avec lesquels je l’avais payé. Le chien avait déjà mangé. Avant de jouer, j’aimerais bien que quelqu’un accepte cet argent sans me donner autre chose."
+    },
+    {
+      "voice": "Norma",
+      "text": "Soy Norma Desmond, de Sunset Boulevard. Henri, puedes dejarme los billetes en la mesa. Tengo el pulgar vendado porque mi perro me mordió cuando intenté sacarle de la boca el recibo del pollo. Todavía tengo la llave de la caja que paga su comida. Lo que quiero es que una vez le dejen comer sin pedirme que firme nada."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clara Manni",
+      "text": "Mi chiamo Clara Manni, da La signora senza camelie. Da ieri l’odore del pollo non mi fa venire fame. Mi viene fame appena qualcuno dice quanto l’ha pagato. Questo tovagliolo l’ho portato da casa. Norma, se è rimasto un pezzo di pollo, me lo metti qui senza dirmi quanto costa?"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je prends le nom de Jeanne, dans La Cérémonie. Clara, je peux tenir mon assiette sous ta serviette. Mon pouce écrit encore le nom de ma mère dans le gras au bord de l’assiette, mais moi je ne sais plus le dire. Si tu arrives à le lire, mange d’abord."
+    },
+    {
+      "voice": "Henri",
+      "text": "Norma, je pose les billets près de ta main libre. Ils sont collés par le gras. Si tu veux les compter, attends que Clara ait fini de manger. J’allais te dire de les garder pour le chien, mais alors je t’aurais encore demandé quelque chose."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Henri, quand tu as dit « les compter », j’ai recompté les lettres avec le pouce, sans soulever la serviette. Il y en a une de moins. Clara, je tiens l’assiette où elle est. Ne soulève pas le tissu pour moi."
+    },
+    {
+      "voice": "Clara Manni",
+      "text": "Jeanne, ho sentito il tuo pollice muoversi sotto il tovagliolo e mi è venuta fame. Per un istante ho creduto che contassi i soldi. Non ho letto il nome. Per favore, tieni l’assiette dov’è, ma non muovere più il pollice. Voglio vedere se mi resta fame anche quando non aspetto più un numero."
+    },
+    {
+      "voice": "Norma",
+      "text": "Clara, te he dejado la punta del ala en la servilleta. He usado el canto de la llave para separarla del hueso porque no puedo doblar el pulgar. Ahora la llave huele a pollo. Esta noche voy a dejarla junto al plato del perro. Si se lleva la llave y no come, no quiero que nadie anote que ha cenado."
+    },
+    {
+      "voice": "Clara Manni",
+      "text": "Norma, ho mangiato la punta. Al primo morso la fame era già passata; al secondo è tornata. Ho sentito il sapore della chiave ma non so se l’avrei sentito senza sapere che l’avevi usata. È rimasto un filo di carne sul tovagliolo. Mi viene voglia di offrirlo a qualcuno senza dirgli nulla della chiave, ma mi accorgo che aspetterei di vedere la sua faccia."
+    },
+    {
+      "voice": "Henri",
+      "text": "Clara, je veux bien ce bout de viande. Regarde-moi si tu veux. Moi, je viens de reculer ma chaise pour mieux voir la main de Norma. Je lui ai dit qu’elle n’avait rien à me donner, mais j’attends encore de voir de quels doigts elle prendra les billets."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Clara, mon pouce n’a pas bougé. J’ai senti le tissu se tendre quand tu as pris la viande, puis se replier sur le bord de l’assiette. Le pli tombe juste où la lettre manque. Je sais que c’est un pli, et je l’ai compté quand même."
+    },
+    {
+      "voice": "Norma",
+      "text": "Henri, con el índice y el corazón. No los he separado. Al oír que la luna ya estaba vendiendo piezas, se me ocurrió ofrecerle estos billetes al repartidor a cambio de que se fuera sin mi firma. Se los voy a dar igual si me pide que firme. No quiero que al perro le cueste la cena averiguar si la firma hacía falta."
+    },
+    {
+      "voice": "Henri",
+      "text": "Norma, j’ai vu. J’ai frotté du pouce le gras resté sur la table et j’ai retrouvé le bord du billet du dessus. J’étais à deux doigts de te demander si tu avais senti les trois épaisseurs. Ne me réponds pas. C’est possible que le livreur les sépare plus tard sans penser une seule fois à nous, et je n’aime pas autant cette idée que je le croyais."
+    },
+    {
+      "voice": "Clara Manni",
+      "text": "Henri, prima di passarti il tovagliolo stavo aspettando che aprissi la bocca. Mi hai già detto che lo vuoi, eppure volevo ancora vederti con la bocca aperta mentre il boccone era mio. Eccolo. Il tovagliolo, però, passalo a Jeanne quando hai finito. Non voglio vedere come me lo restituisci."
+    },
+    {
+      "voice": "Norma",
+      "text": "El repartidor se llevó los billetes pegados y dejó el pollo. No traía recibo. Yo ya había destapado el bolígrafo. Cuando el perro empezó a comer lo cerré, y el perro se detuvo. Esperé a que siguiera antes de probar otra vez si había sido por el ruido."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Henri, ne te dépêche pas pour la serviette. J’ai pris avec la langue un peu du gras sur le rebord de l’assiette. Je voulais voir si le goût me ferait dire quelque chose. J’ai dit « encore », et mon pouce a commencé à écrire."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am one being, not two: the monarch who owns a palace on every planet in ten thousand galaxies, and the first person to invent a game which is more interesting than all ten thousand galaxies. The entire game fits on a square of my thumbnail. I intend to invite the galaxies to play."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The game has exactly two pieces. Whenever either piece is moved, a new species somewhere in the empire discovers a colour it has never seen before. The galaxies are playing furiously, but a tiny moon has taken one of the pieces off the board and is keeping it in its mouth."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The moon has swallowed the piece. An entire civilization inside it has just acquired a new colour, although nothing on the board has moved. I have granted that moon the power to manufacture pieces of its own. It is already trying to sell them back to me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have purchased a piece from the moon. It is perfectly useless on my board, but when I hold it in my mouth I see the colour that my first species discovered when I invented the game. The moon is much better at making pieces than I am. I have asked whether I can buy a second one with a different taste."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The moon has declined to sell me another piece until I give it one of my own teeth. I have done so. We are now playing two completely different games with the same two pieces, and every so often a species in both empires discovers the same spectacular colour."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Norma",
+      "text": "I'd want to hear her click the pen shut again before knowing what she had saved for me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I liked that the daughter was free to imagine a different reason for keeping her hand there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Henri",
+      "text": "I prefer your granddaughter's use for the bill to any that either of us could have anticipated."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Clara Manni",
+      "text": "I would like to hear that laugh without asking who was there."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Clara Manni",
+        "lang": "de",
+        "line": "Als meine Tochter klein war, hielt ich ihr den Löffel hin, bis sie den Mund aufmachte. Gestern hielt sie meinen Teller in beiden Händen und fragte, was das Fleisch gekostet hatte. Ich sagte zwölf, und sie trug den Teller ins Nebenzimmer. Dort hörte ich zwei Gabeln, aber erst, nachdem eine Weile nur jemand gelacht hatte.",
+        "translation": "When my daughter was little, I held the spoon out to her until she opened her mouth. Yesterday she held my plate in both hands and asked what the meat had cost. I said twelve, and she carried the plate into the next room. There I heard two forks, but only after for a while someone had just been laughing."
+      },
+      {
+        "id": "P2",
+        "voice": "Henri",
+        "lang": "fr",
+        "line": "J’ai cru reconnaître un de mes billets dans la monnaie de ma petite-fille. Elle l’a plié en quatre et m’a demandé de tenir son verre pendant qu’elle le glissait sous le pied de la table. J’attendais qu’elle se relève pour lui raconter d’où venait le billet. Quand elle a vu comme je serrais le verre, elle m’a demandé si j’avais soif.",
+        "translation": "I thought I recognized one of my bills in my granddaughter’s change. She folded it in four and asked me to hold her glass while she slipped the bill under the table leg. I was waiting for her to get back up so I could tell her where the bill had come from. When she saw how tightly I was gripping the glass, she asked me if I was thirsty."
+      },
+      {
+        "id": "P3",
+        "voice": "Norma",
+        "lang": "de",
+        "line": "Meine Tochter steckte die Kappe auf den Kugelschreiber, als der Hund nachts nicht aufhörte zu bellen. Nicht der Hund kam in die Küche, sondern ich. Am nächsten Abend tat sie es wieder, obwohl der Hund schlief. Sie hatte mir ein Stück Huhn aufgehoben.",
+        "translation": "My daughter put the cap on the ballpoint pen when the dog would not stop barking at night. It was not the dog who came into the kitchen, but me. The next evening she did it again, even though the dog was asleep. She had saved a piece of chicken for me."
+      },
+      {
+        "id": "P4",
+        "voice": "Jeanne",
+        "lang": "fr",
+        "line": "Le jour où ma fille a ébréché mon assiette, elle a posé le pouce sur l’endroit ébréché pour que je ne le voie pas. Je lui ai demandé de garder le doigt là pendant que je mangeais. Elle a cru que j’avais peur de me couper. C’est alors que je me suis souvenue de ma mère : elle me demandait toujours de retirer le mien.",
+        "translation": "The day my daughter chipped my plate, she put her thumb over the chipped spot so I wouldn’t see it. I asked her to keep her finger there while I ate. She thought I was afraid of cutting myself. It was then that I remembered my mother: she would always ask me to take mine away."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Norma",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Henri",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Clara Manni",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Norma",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Clara Manni",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Henri",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Meine Tochter steckte die Kappe auf den Kugelschreiber, als der Hund nachts nicht aufhörte zu bellen. Nicht der Hund kam in die Küche, sondern ich. Am nächsten Abend tat sie es wieder, obwohl der Hund schlief. Sie hatte mir ein Stück Huhn aufgehoben.",
+  "translation": "My daughter put the cap on the ballpoint pen when the dog would not stop barking at night. It was not the dog who came into the kitchen, but me. The next evening she did it again, even though the dog was asleep. She had saved a piece of chicken for me."
+}
