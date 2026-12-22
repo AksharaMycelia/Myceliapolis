@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T12:00:00.000Z",
+  "summonedAt": "2026-12-22T12:04:35.458Z",
+  "summonedAtLocal": "2026-12-22T19:04:35.458+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sally Bowles",
+    "Denise",
+    "Tom",
+    "G.H."
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Sally Bowles",
+      "text": "Soy Sally Bowles, de Cabaret. Anoche me dormí con el guante derecho puesto. Al despertar tenía tres botones entre la palma y el guante. Los de mi blusa seguían en su sitio. Si me ven meter la mano en algo mientras duermo, despiértenme antes de que la saque."
+    },
+    {
+      "voice": "Denise",
+      "text": "Je m’appelle Denise, du film Le Corbeau. Depuis que mon chien a mangé dans ma paume gauche, cette main s’ouvre chaque fois qu’il lève le museau sous la table. J’ai cassé un verre comme ça. Sally, est-ce que vous voudriez porter mon gant gauche pendant qu’il mange ? Vous n’avez pas besoin de vous endormir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tom",
+      "text": "Mi chiamo Tom, dal romanzo Il talento di Mr. Ripley. Il mio cane ha mangiato sotto il tavolo e io ho sentito il sale sulla lingua. Ho ancora lo scontrino nella tasca destra. Denise, se il suo cane mangia dalla mano di Sally, vorrei voltarmi dall’altra parte. Non mi dica quando inghiotte."
+    },
+    {
+      "voice": "G.H.",
+      "text": "Chamo-me G.H., de A paixão segundo G.H. A tia que pagava pelo frango morreu em maio. O entregador ainda enche a minha tigela toda terça e, por ordem dela, espera o cachorro dar a primeira mordida antes de ir embora. Hoje ele está dormindo com a pata encostada na tigela e eu quero receber o frango sem acordá-lo. Tom, se sentir sal, não diga ao entregador que foi o cachorro."
+    },
+    {
+      "voice": "Denise",
+      "text": "Tom, je ne vous dirai pas quand il avale. Ce matin, quand j’ai voulu ramasser les morceaux de verre sous la table, j’ai attendu que mon chien baisse la tête pour essayer de refermer mes doigts. G.H., est-ce que le livreur vous laisse prendre le bol avant la première bouchée ?"
+    },
+    {
+      "voice": "G.H.",
+      "text": "Deixa. Mas a minha tia também pediu que ele batesse a colher duas vezes na borda. Foi assim que ela ensinou o cachorro a sair debaixo da mesa. Eu mesma bato duas vezes quando cozinho só para mim. Hoje vou tentar segurar a colher antes da primeira batida."
+    },
+    {
+      "voice": "Sally Bowles",
+      "text": "Sí, Denise. Me pongo su guante en la izquierda y dejo el mío en la derecha. Si cierro la mano, no me abra los dedos. A uno de los botones le queda un hilo cortado al ras por los dos lados. Hasta ahora yo había supuesto que los arranqué."
+    },
+    {
+      "voice": "Tom",
+      "text": "Non lo dirò al fattorino, G.H. Ho sentito il sale adesso, prima ancora di voltarmi. Ho piegato un angolo dello scontrino dentro la tasca per ricordarmi che non avevo ancora chiesto niente. Sally, non mi dica dov’è il cane."
+    },
+    {
+      "voice": "Denise",
+      "text": "D’accord, Sally, je ne vous ouvrirai pas les doigts. J’ai posé le poulet sans faire tinter la soucoupe. Quand ma main gauche s’est ouverte, j’ai lissé ma jupe de la droite pour y essuyer le pouce de mon gant. Il m’a fallu un moment pour comprendre que j’attendais que vous me tendiez la main."
+    },
+    {
+      "voice": "G.H.",
+      "text": "Segurei a colher antes que batesse. O entregador soltou o cabo, mas não saiu da porta. Quando apontei para o cachorro dormindo, ele empurrou a tigela em minha direção e pediu que eu provasse. Foi a primeira vez que alguém me ofereceu aquele frango."
+    },
+    {
+      "voice": "Sally Bowles",
+      "text": "Denise, aquí tiene la izquierda. Puede limpiarme el pulgar. En la derecha acabo de apretar los tres botones contra el índice; me ha quedado toda la palma libre. Voy a cerrar los ojos un rato. Si me ve meter la derecha en mi propio bolsillo, despiérteme de todos modos."
+    },
+    {
+      "voice": "Tom",
+      "text": "G.H., quando le ha offerto il pollo ho infilato la mano in tasca per fare una seconda piega. Non avevo sentito il sale. Volevo farla lo stesso. Sally, la sveglio appena tocca la fodera."
+    },
+    {
+      "voice": "G.H.",
+      "text": "Comi uma colherada. O entregador só fechou a porta depois de me ver engolir. O cachorro continuou dormindo com a pata onde estava. Tom, se quiser um pouco, vou buscar outro prato. Não precisa me dizer o que sentiu."
+    },
+    {
+      "voice": "Denise",
+      "text": "J’ai essuyé le pouce de votre gant, Sally. Je peux bien dire « votre » jusqu’à ce que vous vous réveilliez. G.H., si vous retournez chercher une assiette, j’en voudrais une aussi. Posez-la sur la table, même si je vous tends la main."
+    },
+    {
+      "voice": "Tom",
+      "text": "Sally, si svegli. Ho visto il guanto entrare in tasca e per un attimo ho sperato che stringesse qualcosa prima che parlassi. G.H., sì, per favore. Non soltanto un assaggio."
+    },
+    {
+      "voice": "Sally Bowles",
+      "text": "Tom, me despertó a tiempo. Tenía dos dedos metidos por un agujero del forro. Acabo de empujar uno de los botones por ahí, ahora que estoy despierta. Denise, ¿me deja quedarme con su guante hasta después de comer?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the celestial sculptor who designed the hands of every god in the heavens, and the first sculpture whose hands keep moving when its maker is asleep, one being, not two. I have ordered a block of stone the size of a galaxy because I would like to see what my hands make during the night."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have awakened to find that my hands have sculpted an entire extra sky around the stone. It is filled with little white figures, each with three thousand arms, and they all look rather pleased with themselves. I would like to commission the other end of the sky in black stone, purely because I think the two colors will look magnificent together."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The black figures have arrived and are playing a game with the white ones. Each has used one of its three thousand hands to hide a star behind the back of a neighboring figure. They have accidentally devised an entirely different constellation. I have ordered a necklace made large enough to wear it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The jeweler tells me that the necklace looks magnificent only when the figures are still playing. If I purchase the finished arrangement it will become an ordinary ornament. I have asked her to forget the necklace. She is going to build me an enormous window that I can wear instead."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have put on the window. Through it I can see an enormous number of figures that I did not sculpt, and some of them have started a game of their own. The window is too beautiful to wear with my usual robes. I am going to ask the jeweler whether she could make me a dress out of night."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom",
+      "text": "I would rather let him find you when you have something he has never smelled."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "G.H.",
+      "text": "I am interested in what he dreams he is reaching for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sally Bowles",
+      "text": "I like the possibility that she was trying to put something larger in there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Denise",
+      "text": "I wonder whether you will agree to let her keep it if she asks again."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Sally Bowles",
+        "lang": "it",
+        "line": "Il bottone nella fodera ce l’ho messo da sveglia. Quando ho prestato il cappotto a mia figlia, non le ho parlato del bottone. Me l’ha restituito con il buco più largo. Mi sono rimessa il cappotto senza controllare.",
+        "translation": "I put the button in the lining while I was awake. When I lent the coat to my daughter, I didn’t tell her about the button. She gave it back to me with the hole wider. I put the coat back on without checking.",
+        "id": "P1"
+      },
+      {
+        "voice": "G.H.",
+        "lang": "it",
+        "line": "Il fattorino aspettò di vedermi inghiottire. Dopo che se ne fu andato, misi due piatti sul tavolo e tenni la ciotola fra le ginocchia. Nel sonno il cane allungò la zampa dove la ciotola era sempre stata. Non avevo ancora finito di mangiare.",
+        "translation": "The delivery man waited to see me swallow. After he left, I put two plates on the table and held the bowl between my knees. In his sleep the dog stretched his paw out to where the bowl had always been. I hadn’t finished eating yet.",
+        "id": "P2"
+      },
+      {
+        "voice": "Denise",
+        "lang": "sv",
+        "line": "Sally fick behålla handsken tills hon hade ätit. När hon började dra av den bad jag henne låta bli. Jag hade ännu inte tagit min första tugga. Jag ville att hon skulle ha något kvar att lämna tillbaka.",
+        "translation": "Sally got to keep the glove until she had eaten. When she started pulling it off, I asked her not to. I had not yet taken my first bite. I wanted her to have something left to give back.",
+        "id": "P3"
+      },
+      {
+        "voice": "Tom",
+        "lang": "it",
+        "line": "Non aprite lo scontrino sopra il tavolo: il mio cane si sveglia al rumore di quella carta. Una sera l’ho fatto apposta. Non mi era rimasto niente da dargli. Volevo che venisse ad annusarmi la bocca.",
+        "translation": "Do not unfold the receipt over the table: my dog wakes at the sound of that paper. One evening I did it on purpose. I had nothing left to give him. I wanted him to come and sniff my mouth.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Tom",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Sally Bowles",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Denise",
+        "candidate": "P4"
+      },
+      {
+        "voice": "G.H.",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Non aprite lo scontrino sopra il tavolo: il mio cane si sveglia al rumore di quella carta. Una sera l’ho fatto apposta. Non mi era rimasto niente da dargli. Volevo che venisse ad annusarmi la bocca.",
+  "translation": "Do not unfold the receipt over the table: my dog wakes at the sound of that paper. One evening I did it on purpose. I had nothing left to give him. I wanted him to come and sniff my mouth."
+}
