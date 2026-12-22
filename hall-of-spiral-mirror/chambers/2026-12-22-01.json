@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T01:00:00.000Z",
+  "summonedAt": "2026-12-22T01:03:19.721Z",
+  "summonedAtLocal": "2026-12-22T08:03:19.721+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Ángela Vicario",
+    "Vera",
+    "June Buckridge",
+    "Aimée Joubert"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Ángela Vicario",
+      "text": "Me llamo Ángela Vicario. Tomé el nombre de Crónica de una muerte anunciada. Desde que enterré a mi madre, su cama se calienta sola a las seis. Hoy encontré un recibo debajo del colchón: el dinero salió de mi cuenta. Quiero que mañana la cama siga fría."
+    },
+    {
+      "voice": "Vera",
+      "text": "Je prends le nom de Vera, dans Detour. Catherine de Médicis est assise le dos contre la cloison. J’y ai posé l’annulaire et j’ai retiré ma main dès que le plâtre s’est ouvert. Je veux passer mon mètre derrière ses épaules sans la faire se lever. C’était celui de ma mère et il commence à onze."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "June Buckridge",
+      "text": "Tomei o nome de June Buckridge, do filme The Killing of Sister George. No meu espelho, Hello Kitty Mahakali está mastigando. Quando ela parou para ouvir a risada, consegui engolir. Quero que alguém abra a minha caixa antes que ela volte a mastigar. Não sei quanto ainda tem dentro."
+    },
+    {
+      "voice": "Aimée Joubert",
+      "text": "J’ai pris le nom d’Aimée Joubert dans Fatale. Je reconnais mon bol à un éclat sur le bord. Hier, quand je l’ai rapporté vide, la femme qui y met le poulet m’a dit qu’elle était contente que le chien remange. C’était moi qui avais mangé. Aujourd’hui je veux qu’elle me serve sans que je lui montre le bol. June, je peux ouvrir votre boîte sans lui dire pour qui c’est."
+    },
+    {
+      "voice": "Ángela Vicario",
+      "text": "Ayer saqué el colchón al rellano. A las seis se calentó la sábana que había dejado en casa. Vera, ¿me presta su cinta? Quiero saber si el calor llegó hasta donde llegaban los pies de mi madre o hasta donde llegan los míos."
+    },
+    {
+      "voice": "June Buckridge",
+      "text": "Pode abrir, Aimée. Se tiver alguma coisa, tire um pedaço para você antes de me mostrar. Quando Hello Kitty Mahakali parou de mastigar, engoli antes de decidir. Quero ver se consigo esperar você dar a primeira mordida."
+    },
+    {
+      "voice": "Vera",
+      "text": "Oui, Ángela. Je vous passe le bout par l’ouverture et je garde la bobine. Dites-moi quand il vous faut plus de ruban. Ma mère me laissait tirer jusqu’à ce que la personne avance l’épaule sans s’en rendre compte. Catherine vient de me prendre le poignet du côté où je ne peux pas voir sa main."
+    },
+    {
+      "voice": "Aimée Joubert",
+      "text": "J’ouvre la boîte et je prends le morceau qui a déjà été mordu. Il est froid au milieu. June, je vous tends la boîte. La dernière fois, la femme a incliné mon bol pour en vérifier le fond. Cette fois, je veux qu’elle me trouve encore en train de mâcher."
+    },
+    {
+      "voice": "Aimée Joubert",
+      "text": "La femme m’a trouvée en train de mâcher. J’ai reculé le bol et je lui ai demandé une portion pour moi. Elle m’a tendu une serviette et a dit : « Crachez. » Je ne lui avais pas dit que j’avais mal."
+    },
+    {
+      "voice": "Ángela Vicario",
+      "text": "Ya está, Vera. El calor no llega a los pies de ninguna de las dos. Está en el borde donde apoyaba la rodilla para quitarle las medias. Acabo de mirar el importe del recibo: es lo mismo que le pagaba a la vecina para acostarla los jueves."
+    },
+    {
+      "voice": "June Buckridge",
+      "text": "Consegui esperar a sua mordida, Aimée. Quando ela disse ‘cuspa’, fechei a boca e estendi a caixa na sua direção. Não foi só para ajudar. Eu queria saber se ainda teria vontade de comer aquele pedaço depois de ver você cuspir."
+    },
+    {
+      "voice": "Vera",
+      "text": "Gardez le ruban où il est, Ángela. Catherine a tourné mon poignet et refermé mes doigts sur sa manche. Je croyais qu’elle me laissait prendre sa mesure. Elle a retiré son bras sans se lever. J’ai tenu la manche vide bien après avoir compris qu’elle ne me demandait rien d’autre."
+    },
+    {
+      "voice": "June Buckridge",
+      "text": "Vou pôr a caixa aberta no chão, Aimée. Quando você levantou a tampa, meu polegar dobrou, embora eu já tivesse soltado a caixa. Pensei em pedir que você fechasse só para ver se o meu dedo fazia a mesma coisa quando você abrisse de novo. Ainda quero pedir."
+    },
+    {
+      "voice": "Ángela Vicario",
+      "text": "Vera, ya puede recoger la cinta. He doblado la sábana con el recibo dentro. Le pedí a la vecina que venga mañana a las seis y me preguntó a qué hora quería volver. Le dije que esta vez no iba a salir."
+    },
+    {
+      "voice": "Vera",
+      "text": "J’ai repris le mètre, Ángela. Catherine me l’a demandé et l’a passé derrière son dos sans se lever. Elle garde son pouce sur le chiffre et me tend la manche vide. La première chose que j’ai eu envie de lui dire, c’est qu’elle pouvait se rhabiller toute seule."
+    },
+    {
+      "voice": "Aimée Joubert",
+      "text": "J’ai craché un petit os dans la serviette. La femme m’a donné un autre morceau dans une serviette propre, sans me demander le bol. J’ai mâché du même côté. June, je peux refermer votre boîte si vous me le demandez. Je n’y remettrai pas la bouchée."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can move any world nearer to any other world, and the first distance that wants to be measured from neither end. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I brought two inhabited worlds to within an hour of one another. Every instrument aboard the first ship to make the crossing measured a different distance. The crew all agreed on how long they'd been away."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "A ship turned its instruments outward halfway across. For a moment, every distance they measured led to a third world. The third world was older than either of the ones I moved, but nobody aboard could find it on a map made before the crossing."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I returned both worlds to their old places. The hour between them did not get any longer. It has begun to attach to journeys between other worlds, including worlds that have never moved."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The first ship went back through the hour with its instruments off. It arrived at the third world. The captain sent both old worlds the same message: ‘We have enough fuel to come home. We are going to stay another hour.’"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "She offered you a reason to keep holding the cuff, and you took it. I don't know if I'd want you to find the thread."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Aimée Joubert",
+      "text": "I would have asked if it tasted like anything. She already knows what she wants you to do next."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ángela Vicario",
+      "text": "The neighbor knows where to put the pillow without your having to ask. I hadn't expected your mother to be the one who taught her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "June Buckridge",
+      "text": "She thought she had released your thumb. I like that she still needs you to leave her plate where she put it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ángela Vicario",
+        "lang": "pl",
+        "line": "O szóstej prześcieradło było zimne. Sąsiadka usiadła na materacu i poprosiła, żebym pomogła jej zdjąć pończochy. Kiedy przyklękłam, podsunęła mi pod kolano poduszkę; powiedziała, że matka podsuwała ją jej w czwartki. Mnie matka prosiła tylko, żebym nie opierała kolana o materac.",
+        "translation": "At six the sheet was cold. The neighbor sat on the mattress and asked me to help her take off her stockings. When I knelt, she slipped a pillow under my knee; she said my mother used to slip it under hers on Thursdays. My mother only asked me not to rest my knee against the mattress."
+      },
+      {
+        "id": "P2",
+        "voice": "Vera",
+        "lang": "zh",
+        "line": "她把手从袖口伸出来，掌心里是我的卷尺。我拿回了卷尺，却没松开袖口。她低下头，问我是不是有根线头。我把卷尺放在地上，好腾出一只手帮她找。",
+        "translation": "She put her hand out through the cuff, with my tape measure in her palm. I took back the tape measure but didn’t let go of the cuff. She lowered her head and asked me if there was a loose thread. I put the tape measure on the floor to free up a hand to help her look."
+      },
+      {
+        "id": "P3",
+        "voice": "June Buckridge",
+        "lang": "nl",
+        "line": "Mijn dochter sneed het deksel van de doos omdat mijn duim telkens bewoog als zij de doos opende. Ze dacht dat mijn duim klem had gezeten. Nu gebruikt ze haar bord als deksel. Toen ik voor het eerst haar bord optilde, riep ze vanuit de gang dat ze nog niet klaar was.",
+        "translation": "My daughter cut the lid off the box because my thumb moved every time she opened the box. She thought my thumb had gotten caught. Now she uses her plate as a lid. The first time I lifted her plate, she called from the hallway that she wasn’t done yet."
+      },
+      {
+        "id": "P4",
+        "voice": "Aimée Joubert",
+        "lang": "ca",
+        "line": "La meva filla em va demanar que tornés a tancar la capsa. Quan la vaig obrir, va posar el dit just on faltava el tros que m’havia menjat. Va dir que encara era calent. Es va llepar el dit i em va demanar que tornés a tancar la capsa.",
+        "translation": "My daughter asked me to close the box again. When I opened it, she put her finger right where the piece I had eaten was missing. She said it was still warm. She licked her finger and asked me to close the box again."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ángela Vicario",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Aimée Joubert",
+        "candidate": "P1"
+      },
+      {
+        "voice": "June Buckridge",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pl",
+  "line": "O szóstej prześcieradło było zimne. Sąsiadka usiadła na materacu i poprosiła, żebym pomogła jej zdjąć pończochy. Kiedy przyklękłam, podsunęła mi pod kolano poduszkę; powiedziała, że matka podsuwała ją jej w czwartki. Mnie matka prosiła tylko, żebym nie opierała kolana o materac.",
+  "translation": "At six the sheet was cold. The neighbor sat on the mattress and asked me to help her take off her stockings. When I knelt, she slipped a pillow under my knee; she said my mother used to slip it under hers on Thursdays. My mother only asked me not to rest my knee against the mattress."
+}
