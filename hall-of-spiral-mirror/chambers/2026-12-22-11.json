@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T11:00:00.000Z",
+  "summonedAt": "2026-12-22T11:05:40.368Z",
+  "summonedAtLocal": "2026-12-22T18:05:40.368+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Faraday",
+    "Vera",
+    "Tom Ripley",
+    "Helen Brent"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Faraday",
+      "text": "Faraday, de The Little Stranger. Je me suis cassé le pouce au cours d’une fouille. J’ai ici une lettre qui porte mon nom, avec le F que je n’arrive plus à tracer depuis. Si on joue ma vie ce soir, je voudrais savoir qui a raconté l’accident."
+    },
+    {
+      "voice": "Vera",
+      "text": "Vera, de Dolores Claiborne. Traigo una caja de pollo que aún está caliente. En el recibo han impreso el nombre de mi madre y, debajo, un asiento en la primera fila. Si está ahí, quiero darle un trozo antes de que alguien le diga quién soy."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Tom Ripley, de O Talentoso Ripley. Desde ontem, a água tem um gosto que nunca teve. Trouxe o copo de casa. Quero que alguém beba nele antes que eu diga que gosto é."
+    },
+    {
+      "voice": "Helen Brent",
+      "text": "Sono Helen Brent, di Born to Kill. Mi manca un dente che stamattina avevo ancora. Il teatro me l’ha mandato in una busta, con l’ordine di restituirlo a fine spettacolo. Voglio che venga a riprenderselo chi me l’ha tolto."
+    },
+    {
+      "voice": "Helen Brent",
+      "text": "Tom, io un sorso lo prenderei. Se tengo l’acqua dalla parte del dente, forse mi ricordo se mi hanno fatto sciacquare. Non mi dica niente del sapore, ma tenga lei la busta mentre bevo. Se gliela chiedono, si faccia dire quale dente gli serve."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Tome. Eu seguro o envelope sem abrir. Se doer, pode cuspir no copo. Eu quero beber depois de você."
+    },
+    {
+      "voice": "Vera",
+      "text": "Helen, si necesita dónde escupir, le puedo dar la tapa cuando abra la caja. Ya hay una mujer en el asiento del recibo. El acomodador no me deja pasar: dice que en el primer acto todavía no ha tenido hijos. Le he dicho que no voy a llamarla madre. Sólo quiero que me deje pasar con la comida."
+    },
+    {
+      "voice": "Faraday",
+      "text": "Vera, l’ouvreur me laisse passer. Il dit que j’ai déjà eu mon accident, même si l’acteur n’est pas encore tombé. Je peux porter un morceau à cette femme. Si elle me demande de la part de qui, quel nom voulez-vous que je lui donne ?"
+    },
+    {
+      "voice": "Helen Brent",
+      "text": "Grazie, Vera, l’ho mandata giù. Tom, sa di acqua tiepida. Prima di inghiottire ho aspettato che qualcuno mi lasciasse andare il mento. Non mi ricordo di aver mai dovuto farlo. Se viene qualcuno per la busta, gli chieda anche come mi ha fatto bere."
+    },
+    {
+      "voice": "Vera",
+      "text": "Faraday, si pregunta, dígale que compró dos y que le han mandado el segundo. Llévele la caja entera. Si mete la mano por debajo de la tapa, no se la levante. Mi madre escogía a tientas el trozo más grande y me lo daba. Desde aquí puedo ver cuál saca sin que me vea a mí."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Bebi, Helen. Para mim ainda tem gosto de óleo de fritura. Depois pus a mão no meu próprio queixo para ver como eu teria segurado o seu. Quer o envelope de volta?"
+    },
+    {
+      "voice": "Faraday",
+      "text": "J’ai posé la boîte sur ses genoux sans lever le couvercle. Elle a glissé une main dessous et, de l’autre, a écarté mon pouce de la charnière. Elle m’a appelé Faraday. Je ne lui avais parlé que des deux boîtes."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Um homem me ofereceu o programa dele pelo copo. Perguntou se eu podia deixar a água também. Estendi o copo e, antes que ele pegasse, bebi o resto. Ele ainda quis o copo."
+    },
+    {
+      "voice": "Helen Brent",
+      "text": "Sì, Tom, la riprendo. Mi sono avvicinata alla donna con la scatola per chiederle del dente. Mi ha messo due dita sotto il mento e mi ha chiesto se volevo ancora acqua. Ho alzato la mano e lei ha tolto le dita. Non sapevo che bastasse."
+    },
+    {
+      "voice": "Vera",
+      "text": "Helen, vi que retiró la mano en cuanto usted levantó la suya. Después sacó el trozo más grande, le arrancó la piel con los dientes y volvió a meterlo en la caja. En casa siempre me daba el que no tenía piel. Estuve a punto de gritarle que ése era el mío."
+    },
+    {
+      "voice": "Faraday",
+      "text": "Quand je lui ai demandé qui lui avait raconté ma chute, elle m’a dit : « Vous. Je tenais le papier quand vous avez signé. » J’ai sorti ma lettre pour lui montrer que je ne sais plus signer comme ça. Avant que je dise quoi que ce soit, elle en tenait déjà le coin."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can summon any extinct civilization in its entirety and the first creature whose arrival makes a civilization invent an entirely new past, one being, not two. Tonight I have summoned one of the empires that never existed. I want to attend its national theatre."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The empire's entire history lasts as long as one performance. Its archaeologists dig up five thousand years of history between the first and second acts. I have asked the theatre to reserve ten thousand seats for people who could only have been born if the second act were different."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The ten thousand spectators have arrived with ten thousand exquisitely detailed and incompatible histories of their empire. They have all purchased programmes for the same performance. I have asked the playwright to take a copy of every programme, then add one act that not a single spectator could have anticipated."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The playwright has added a fifth act which takes place in a country that appears in none of the programmes. Its inhabitants have come to the theatre to see their own history. In the interval they have begun exchanging programmes with the ten thousand spectators. I have bought the printing press a moon of its own."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The press has printed a programme for the moon itself. Its first performance is scheduled for tomorrow, but the moon has already begun selling tickets for a production the empire has never heard of. I intend to buy a seat in the middle of the audience and leave my official programme at home."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Helen Brent",
+      "text": "I would buy a ticket just to see how long that takes."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "I wanted her to take a second bite of the skin."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Faraday",
+      "text": "That is a use for the letter I hadn't expected."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "I would be curious whether they make another notch."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Faraday",
+        "lang": "de",
+        "line": "Sie hielt das Blatt fest, während ich aufschrieb, dass ich vor dem Sturz um Hilfe gerufen hatte. Als ich fertig war, bat sie mich um das Blatt. Ich hielt ihr eine Ecke fest, bis das Stück Huhn eingewickelt war.",
+        "translation": "She held the sheet steady while I wrote down that I had called for help before the fall. When I was finished, she asked me for the sheet. I held one corner steady for her until the piece of chicken was wrapped up.",
+        "id": "P1"
+      },
+      {
+        "voice": "Tom Ripley",
+        "lang": "de",
+        "line": "Der Mann sagte, seine Tochter habe den Rand angeschlagen, noch bevor sie aus dem Glas trinken konnte. Ich wusste, welche Stelle er meinte; dort hatte ich den Daumen, als ich es Helen hinhielt. Als er mir ein anderes Glas brachte, suchte ich mit demselben Daumen nach der Kerbe. Das zweite Glas ist für euch.",
+        "translation": "The man said his daughter had chipped the rim before she was even able to drink from the glass. I knew which spot he meant; that was where my thumb was when I held it out to Helen. When he brought me a different glass, I felt for the notch with the same thumb. The second glass is for you.",
+        "id": "P2"
+      },
+      {
+        "voice": "Helen Brent",
+        "lang": "de",
+        "line": "Im Programm steht, ich hätte nach dem Glas gegriffen. Wenn ihr mich spielt, lasst das Glas auf dem Tisch, bis ihr wirklich Durst habt. Ihr dürft euch so viel Zeit lassen, dass die Leute schon ihre Mäntel anziehen.",
+        "translation": "The programme says I reached for the glass. When you play me, leave the glass on the table until you are really thirsty. You may take so much time that the people are already putting on their coats.",
+        "id": "P3"
+      },
+      {
+        "voice": "Vera",
+        "lang": "de",
+        "line": "Meine Mutter aß die Haut vom größten Stück und legte das Fleisch zurück. Erst da fiel mir ein, wie oft ich sie um das Stück ohne Haut gebeten hatte. Wenn ihr mir etwas mitbringt, macht die Schachtel auf, bevor ihr meinen Namen ruft.",
+        "translation": "My mother ate the skin off the biggest piece and put the meat back. Only then did I remember how often I had asked her for the piece without skin. If you bring me something, open the box before you call my name.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Helen Brent",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Faraday",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "de",
+  "line": "Sie hielt das Blatt fest, während ich aufschrieb, dass ich vor dem Sturz um Hilfe gerufen hatte. Als ich fertig war, bat sie mich um das Blatt. Ich hielt ihr eine Ecke fest, bis das Stück Huhn eingewickelt war.",
+  "translation": "She held the sheet steady while I wrote down that I had called for help before the fall. When I was finished, she asked me for the sheet. I held one corner steady for her until the piece of chicken was wrapped up."
+}
