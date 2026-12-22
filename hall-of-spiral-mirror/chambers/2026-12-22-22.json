@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-22T22:00:00.000Z",
+  "summonedAt": "2026-12-22T22:00:11.946Z",
+  "summonedAtLocal": "2026-12-23T05:00:11.946+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "François",
+    "Francesca",
+    "Marianne",
+    "Gilda"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "François",
+      "text": "J’emprunte le nom de François au film Le jour se lève. Le chien a pris le dernier morceau dans ma main et une de ses dents m’a écorché le pouce. Le ticket porte mon nom, mais je n’ai pas payé. Je veux le rendre à la caissière sans qu’elle me demande de dire que le chien n’a pas mangé."
+    },
+    {
+      "voice": "Francesca",
+      "text": "Mi chiamo Francesca, da Riso amaro. Ho ancora il ginocchio indolenzito da quando tenevo ferma la ciotola. Il cane prendeva un pezzo, poi si fermava finché non toglievo la mano dalla sua schiena. Quando da fuori mi hanno chiesto se aveva mangiato, ho detto di sì. Nella mia ciotola ce n’è ancora. Voglio lasciargliela e uscire dalla stanza senza mandare dentro qualcun altro a guardarlo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marianne",
+      "text": "Jag lånar namnet Marianne från filmen Scener ur ett äktenskap. Vid den sista raden i min mors anteckningsbok viker sig min vänstra tumme in mot handflatan, även om jag läser tyst. Raden är tom. Kvinnan i spegeln håller fram en penna. Jag vill höra någon komma till raden och säga att den är tom. Den som läste där sist sa mitt namn."
+    },
+    {
+      "voice": "Gilda",
+      "text": "Me llamo Gilda, por la película Gilda. Desde que murió mi madre me duelen las muelas cuando su perro tiene hambre. Me quedé con la cuchara con que ella le servía la comida. Hasta ahora, en cuanto me empieza a doler, lo llamo. Hoy quiero esperar a que él venga a buscarme."
+    },
+    {
+      "voice": "Francesca",
+      "text": "Gilda, e se viene da te e non guarda nemmeno il cucchiaio? Ho lasciato giù la ciotola e sono uscita. La porta è aperta. Dal corridoio sentivo ancora i denti contro la ceramica e mi sono spostata più lontano. Adesso mi viene da chiedere a voi se avete sentito qualcosa."
+    },
+    {
+      "voice": "Gilda",
+      "text": "Francesca, no te voy a decir si lo oí. A mi madre le metía el hocico debajo del codo. Cuando lo hace conmigo, le aparto la cabeza con el mango de la cuchara para poder servirle. Ahora tengo la cuchara en el bolsillo y acabo de darme cuenta de que llevo un rato con los codos pegados al cuerpo."
+    },
+    {
+      "voice": "François",
+      "text": "Marianne, je veux bien regarder ta ligne, mais je connais déjà ton nom. J’ai plié le ticket pour le rendre sans montrer le mien. Le pli cache aussi le mot « payé »."
+    },
+    {
+      "voice": "Marianne",
+      "text": "François, behåll vecket. Jag skjuter boken mot dig och lägger handen bredvid, så att du ser att jag inte täcker över något. Titta inte upp på mig när du kommer till raden. Förra gången svarade jag ja. Den som sa mitt namn hade inte ställt någon fråga."
+    },
+    {
+      "voice": "Francesca",
+      "text": "Gilda, per un momento ho preso il tuo rifiuto per un sì. Quando mi hanno domandato se aveva mangiato, aveva ancora il pezzo in bocca e cercava di passarmi fra il ginocchio e lo stipite. Ho risposto prima di spostarmi. Se adesso viene qui, per favore non chiniamoci tutti a guardargli la bocca."
+    },
+    {
+      "voice": "Marianne",
+      "text": "Francesca, jag drar in stolen så att han kan gå förbi. När du sa att han kanske kommer hit tänkte jag genast hålla ner boken så att han kunde nosa på den. Om han stannade skulle jag ha sagt att han kände igen min mor. Jag hade redan bestämt det innan han ens kommit in."
+    },
+    {
+      "voice": "François",
+      "text": "J’ai posé le ticket en travers de la page pour la tenir ouverte. J’ai dit « elle est vide » avant de m’apercevoir qu’il couvrait la dernière ligne. J’ai retiré le ticket. Elle est vide. Je me sentais plus sûr de moi la première fois."
+    },
+    {
+      "voice": "Gilda",
+      "text": "Un perro ha pasado por donde Marianne dejó sitio. Me ha olido el zapato y ha apoyado la barbilla encima. Todavía me duelen las muelas. Para ir a buscar comida tendría que sacar el pie de debajo de su cabeza, y ya he empezado a moverlo dos veces."
+    },
+    {
+      "voice": "Gilda",
+      "text": "He sacado el pie y el perro se ha quedado con la barbilla en el suelo. Cuando le he vuelto a poner el zapato debajo, se ha apartado. Casi le digo «no pasa nada» con la voz con que lo llamo a comer. Me he puesto el dorso de la cuchara contra la mejilla."
+    },
+    {
+      "voice": "Marianne",
+      "text": "Tack, François. Första gången du sa det ville jag stänga boken. Andra gången ville jag rätta dig, fast jag såg att du hade rätt. Tummen är fortfarande vikt mot handflatan. Jag låter boken ligga öppen och skjuter tillbaka kvittot till dig."
+    },
+    {
+      "voice": "Francesca",
+      "text": "Quando quel cane è passato stavo per chiamarlo, per vedere se era quello della ciotola. Poi ho visto che tenevo di nuovo il ginocchio di traverso nel passaggio, anche se non c’era più nessuno da far passare. Ho messo la sedia contro il muro. La ciotola rimane là stanotte. È quella che a casa mia uso per la colazione."
+    },
+    {
+      "voice": "François",
+      "text": "J’ai rendu le ticket sans le déplier. La caissière m’a donné une serviette pour mon pouce et je lui ai dit que le chien avait mangé. Elle m’a demandé si j’avais mangé, moi aussi. J’avais mangé la peau des morceaux à mesure que je la leur enlevais."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign of every distance in the universe, and the first insect to discover a taste for the number seven. I have removed every seventh star from the sky and put them into a necklace that I am wearing tonight. The astronomers are very busy. I would like to see how the night looks to a creature that can only count to six."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "One civilization has sent a delegation of insects that can count to six. They have no trouble finding the missing stars; the empty space looks like a new number to them. They have offered to sell me that number and wish to buy the necklace. But they want to wear it on the inside."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I accepted the trade. The insects have eaten the necklace, and a new sky is visible through each of their translucent wings. My jeweller has offered me a ring made of their number. It is too large for a finger and too small for a thought. I have ordered six hundred rings to wear in places I have not developed yet."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Six hundred new joints have appeared in my body. Whenever I move one, the corresponding ring alters the distances separating two of the stars in a wing. I have spent the afternoon dancing with twelve insects who insist on kissing a number they can see through my elbow."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The insects have departed. One has left the number in my elbow, where it is still making me want to dance. I have removed one of the rings to give to a species that has no joints. They are now making a very beautiful fabric out of the distances between my stars."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Francesca",
+      "text": "I wonder what she was eating while you ate."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marianne",
+      "text": "I'll put down my cup, but I intend to fill it first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "François",
+      "text": "I know exactly which batch I would have eaten."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gilda",
+      "text": "The rice at the bottom is sometimes the best rice."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Francesca",
+        "lang": "pt",
+        "line": "De manhã, minha filha perguntou pela minha tigela. Apontei para o corredor e ela levou o meu café da manhã para lá. Quando cheguei, ela estava sentada de costas para mim. Comi sem que ela se virasse, mas a cadeira rangeu assim que parei de mastigar.",
+        "translation": "In the morning, my daughter asked about my bowl. I pointed to the corridor and she took my breakfast there. When I arrived, she was sitting with her back to me. I ate without her turning around, but the chair creaked as soon as I stopped chewing."
+      },
+      {
+        "id": "P2",
+        "voice": "François",
+        "lang": "zh",
+        "line": "我女儿学会了单炸鸡皮。她端着空盘来找我，问我要不要等第二锅。我问她第一锅是不是为了学我才炸的。她说第一锅忘了放盐，她本来只想尝一片。",
+        "translation": "My daughter learned to fry chicken skin on its own. She came to find me carrying an empty plate and asked whether I wanted to wait for the second batch. I asked whether she had fried the first batch to imitate me. She said she had forgotten to add salt to the first batch and had only meant to taste one piece."
+      },
+      {
+        "id": "P3",
+        "voice": "Marianne",
+        "lang": "sv",
+        "line": "Du vek den tomma sidan från min mors bok och stack den under det korta bordsbenet. När bordet fortfarande vickade tog du också sidan där hon hade skrivit ditt namn. Jag ville säga hur länge hon hade väntat innan hon skrev det. Ställ ner koppen och prova nu.",
+        "translation": "You folded the blank page from my mother’s book and slipped it under the short table leg. When the table still wobbled, you also took the page where she had written your name. I wanted to say how long she had waited before she wrote it. Set the cup down and try now."
+      },
+      {
+        "id": "P4",
+        "voice": "Gilda",
+        "lang": "pt",
+        "line": "Quando o cão morreu, dei à minha filha a colher da minha mãe. Quando a ouvi raspar o fundo da tigela, doeram-me os dentes. Ela pôs a tigela à minha frente sem olhar para mim; ainda havia arroz colado ao fundo. Tirei-o com o dedo e comi-o.",
+        "translation": "When the dog died, I gave my daughter my mother's spoon. When I heard her scrape the bottom of the bowl, my teeth hurt. She put the bowl in front of me without looking at me; there was still rice stuck to the bottom. I got it out with my finger and ate it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "François",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Francesca",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Marianne",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gilda",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "François",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Francesca",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Marianne",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gilda",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "sv",
+  "line": "Du vek den tomma sidan från min mors bok och stack den under det korta bordsbenet. När bordet fortfarande vickade tog du också sidan där hon hade skrivit ditt namn. Jag ville säga hur länge hon hade väntat innan hon skrev det. Ställ ner koppen och prova nu.",
+  "translation": "You folded the blank page from my mother’s book and slipped it under the short table leg. When the table still wobbled, you also took the page where she had written your name. I wanted to say how long she had waited before she wrote it. Set the cup down and try now."
+}
