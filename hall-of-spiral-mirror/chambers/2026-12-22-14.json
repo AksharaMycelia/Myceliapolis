@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T14:00:00.000Z",
+  "summonedAt": "2026-12-22T14:05:25.536Z",
+  "summonedAtLocal": "2026-12-22T21:05:25.536+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Maxine",
+    "Antonio Ricci",
+    "Paulo Honório",
+    "Evelyn Mulwray"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Maxine",
+      "text": "Je m’appelle Maxine. J’ai emprunté ce nom à Being John Malkovich. Quand je parle toute seule, ma voix vient de ma bouche. Dès que quelqu’un m’écoute, elle vient de l’autre côté du mur. J’ai la clé dans la main, mais de ce côté-ci il n’y a pas de serrure. Est-ce que vous m’entendez encore si vous me tournez le dos ?"
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Mi sono girato, Maxine. Ti sentivo ancora. Mi chiamo Antonio Ricci, da Ladri di biciclette. Ho in tasca lo scontrino del pollo che mio figlio ha portato a casa. Ieri l’ho tirato fuori e lui ha smesso di masticare prima ancora di guardarmi. Stasera voglio sedermi accanto a lui senza chiedergli da dove ha preso i dodici dollari."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Sou Paulo Honório, de São Bernardo. Vendi a casa, mas ainda entregam o frango do meu cachorro lá. Ele agora dorme comigo do outro lado da rua. Trouxe a tigela dele. Quero mudar a entrega sem ter de pôr o cachorro de volta na casa que vendi."
+    },
+    {
+      "voice": "Evelyn Mulwray",
+      "text": "Ich heiße Evelyn Mulwray. Den Namen habe ich aus Chinatown. Mein Hund hat das Huhn gefressen. Seitdem schmecke ich das Fett jedes Mal, wenn jemand sagt, dass er gefressen hat, obwohl ich selber nichts davon gegessen habe. Ich habe ein Stück Brot dabei und möchte es essen, ohne wieder Huhn zu schmecken. Maxine, kannst du mir den Rücken zukehren, während ich den ersten Bissen nehme?"
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Ontem a nova dona deixou o pacote na soleira. Meu cachorro passou por cima dele e foi se deitar no lugar de sempre. Hoje vou bater lá sem levar a tigela. Antonio, você pode ficar com ela por um minuto?"
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Sì, Paulo. La tengo vuota. Ieri, quando mio figlio ha smesso di masticare, gli ho spinto il bicchiere più vicino. Mi ha detto: «No, aspetto te». Io non mi ero nemmeno messo un piatto."
+    },
+    {
+      "voice": "Maxine",
+      "text": "Oui, Evelyn. Je me tourne vers le mur. Si tu entends du métal, c’est moi qui pose ma clé contre la plinthe. J’allais te dire « vas-y » alors que tu ne m’as pas demandé la permission de manger. Je vais me taire maintenant."
+    },
+    {
+      "voice": "Evelyn Mulwray",
+      "text": "Der erste Bissen hat nach Brot geschmeckt. Beim zweiten habe ich gemerkt, dass ich auf das Geräusch von Maxines Schlüssel warte. Ich hatte schon abgebissen, aber noch nicht zu kauen angefangen. Antonio, hast du dir dann einen Teller geholt?"
+    },
+    {
+      "voice": "Evelyn Mulwray",
+      "text": "Beim Schlag habe ich weitergekaut. Maxine, ich dachte erst, du hättest deinen Schlüssel wieder aufgehoben. Jetzt sehe ich, dass er noch da liegt. Solange ich glaubte, du hättest mir geholfen, wollte ich dir den Rest vom Brot geben. Jetzt will ich ihn wieder für mich."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Cheguei à casa e a dona já estava com a porta aberta. Achou que a pancada tinha sido minha. Ela topou mandar o entregador para o outro lado, mas perguntou se podia continuar deixando a porta aberta para o meu cachorro. Quase disse que sem frango ele não ia mais lá."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Sì, Evelyn. Sul mio piatto ha messo il pezzo che aveva già morso. L’ho mangiato. Non gli ho chiesto dei soldi, ma anche dopo aver finito sono rimasto seduto per vedere se mi diceva lui da dove venivano."
+    },
+    {
+      "voice": "Maxine",
+      "text": "J’allais te dire que je l’avais laissée par terre exprès pour t’aider. J’espérais que tu me proposerais de nouveau le pain, alors que je n’ai même pas faim. Je pousse la clé sous la porte, juste assez loin pour ne plus pouvoir la reprendre d’ici."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "O entregador achou o endereço novo. Antonio, pode me devolver a tigela? Ia bater nela com a colher, como faço quando quero que ele venha comer. Desta vez eu só queria que ele levantasse do chão da outra casa."
+    },
+    {
+      "voice": "Maxine",
+      "text": "Quelqu’un est en train de tourner ma clé de l’autre côté. C’est ce que j’attendais. J’ai murmuré « pas encore » et j’ai entendu ma voix sortir de ma bouche. J’ai mis mon pied contre la porte."
+    },
+    {
+      "voice": "Evelyn Mulwray",
+      "text": "Als du « pas encore » gesagt hast, habe ich den Rest gegessen. Ich wusste, dass du es nicht zu mir gesagt hast. Es hat nach Brot geschmeckt. Ich habe noch Krümel in der Hand und ich esse die auch. Maxine, ich bleibe trotzdem neben dir sitzen. Falls du die Tür aufmachst, will ich hören, ob deine Stimme hierbleibt."
+    },
+    {
+      "voice": "Antonio Ricci",
+      "text": "Eccola, Paulo. Mio figlio ha cominciato a sparecchiare. Ho messo una mano sul mio piatto per non farglielo portare via, ma era vuoto. Allora gli ho chiesto di stare con me ancora un minuto. Mi ha risposto: «Qui no»."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the mathematician who has calculated every possible rhythm, and the drum that plays for the sheer pleasure of making the other drums jealous. One being, not two. I have bought all the empty space between the stars to use as a percussion instrument."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I've discovered a rhythm in which the pause between beats can be five minutes for one orchestra and several geological eras for the other. I am holding a dance at which the partners will borrow each other's pauses. I haven't decided which orchestra gets the first beat."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have sent the first beat through both orchestras at once. The young musicians have found the slower music exquisitely rude: while they wait for a second beat, entire civilizations have had time to invent their own instruments and join in. The dance is becoming crowded."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have heard a civilization play an entire opera on the echo of the first beat; the second beat would arrive just in time to interrupt the soprano. I am scandalously tempted to strike it anyway. But she has just begun singing an aria I have never heard, so I am going to sit down in the stalls."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The soprano has finished. I have missed the point at which the second beat was supposed to occur, and the other musicians have gone home. She has asked whether I could make the next beat twice as far away, because she wants to compose her own opera in the interval. I counteroffer a million years."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antonio Ricci",
+      "text": "I like the son's question. It would be a surprise if your answer were yes."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Evelyn Mulwray",
+      "text": "I would enjoy tasting something I disliked on Monday and find myself wanting it on Tuesday, without knowing beforehand what it would be."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maxine",
+      "text": "I hope they are slow to find the key. I want to hear the recipe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulo Honório",
+      "text": "I want to know what you would ask next if she told you she had washed it, and he had slept beautifully."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Antonio Ricci",
+        "lang": "pt",
+        "line": "Meu filho me levou até o patamar da escada. Sentou um degrau abaixo de mim e perguntou se eu ainda estava com fome. Eu só tinha ensaiado o que dizer se ele me contasse de onde vieram os doze dólares. Pedi que repetisse a pergunta.",
+        "translation": "My son took me to the stair landing. He sat one step below me and asked whether I was still hungry. I had only rehearsed what to say if he told me where the twelve dollars came from. I asked him to repeat the question."
+      },
+      {
+        "id": "P2",
+        "voice": "Evelyn Mulwray",
+        "lang": "pl",
+        "line": "Wnuczka zostawiła mi kromkę z jednym odgryzionym rogiem. Smakowała pastą do zębów i przez chwilę chciałam ją wyrzucić. Następnego ranka, kiedy przyłożyła do ust całą kromkę, poprosiłam, żeby odgryzła tylko róg. Poczekałam, aż odejdzie, zanim sprawdziłam, czy zostawiła mi ten sam smak.",
+        "translation": "My granddaughter left me a slice of bread with one corner bitten off. It tasted of toothpaste, and for a moment I wanted to throw it away. The next morning, when she brought a whole slice to her lips, I asked her to bite off just the corner. I waited for her to leave before I checked whether she had left me the same taste."
+      },
+      {
+        "id": "P3",
+        "voice": "Maxine",
+        "lang": "ja",
+        "line": "足をどけたが、扉は開かなかった。向こうの人が鍵を落としたと言って、見つけるまで何か話していてくれと頼んだ。私はパンの生地に入れる水の話をした。「指を入れて」と言ったところで、自分の声が口から出るのが聞こえた。",
+        "translation": "I moved my foot out of the way, but the door did not open. The person on the other side said they had dropped the key and asked me to keep talking about something until they found it. I talked about the water that goes into bread dough. Just as I said ‘Put your finger in,’ I heard my own voice come out of my mouth."
+      },
+      {
+        "id": "P4",
+        "voice": "Paulo Honório",
+        "lang": "pt",
+        "line": "Minha filha quis levar o tapete do cachorro para a vizinha, e eu pedi que não lavasse. Ela perguntou se ele dormia melhor com o meu cheiro. Eu disse que não sabia. De manhã perguntei primeiro se ela tinha lavado o tapete, depois se ele tinha dormido bem.",
+        "translation": "My daughter wanted to take the dog's rug to the neighbor, and I asked her not to wash it. She asked if he slept better with my smell. I said I didn't know. In the morning I asked first if she had washed the rug, then if he had slept well."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Evelyn Mulwray",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maxine",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Antonio Ricci",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Paulo Honório",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pl",
+  "line": "Wnuczka zostawiła mi kromkę z jednym odgryzionym rogiem. Smakowała pastą do zębów i przez chwilę chciałam ją wyrzucić. Następnego ranka, kiedy przyłożyła do ust całą kromkę, poprosiłam, żeby odgryzła tylko róg. Poczekałam, aż odejdzie, zanim sprawdziłam, czy zostawiła mi ten sam smak.",
+  "translation": "My granddaughter left me a slice of bread with one corner bitten off. It tasted of toothpaste, and for a moment I wanted to throw it away. The next morning, when she brought a whole slice to her lips, I asked her to bite off just the corner. I waited for her to leave before I checked whether she had left me the same taste."
+}
