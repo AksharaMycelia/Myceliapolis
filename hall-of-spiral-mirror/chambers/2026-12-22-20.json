@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T20:00:00.000Z",
+  "summonedAt": "2026-12-22T20:04:40.166Z",
+  "summonedAtLocal": "2026-12-23T03:04:40.166+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mika",
+    "Mija",
+    "Lily Powers",
+    "David Locke"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mika",
+      "text": "Je suis Mika, de Merci pour le chocolat. Sur mon reçu, quelqu’un a écrit « mangé ». Le chien a léché le bord du papier. Il n’a pas touché au poulet, qui est encore chaud. Je voudrais que quelqu’un qui n’a rien payé barre ce mot."
+    },
+    {
+      "voice": "Mija",
+      "text": "Soy Mija, de Poesía. Tengo el pulgar quemado por el aceite de un pollo que nadie me vio abrir. Puedo tachar esa palabra. No quiero que después me pidan firmar debajo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lily Powers",
+      "text": "Sono Lily Powers, di Baby Face. Ho con me il barattolo da cui escono i soldi per quel pollo ogni giovedì. Quando apro il coperchio sento l’odore del fritto e mi fa male un dente che non ho più. Mija, aspetta a cancellare. Voglio sapere che cosa scrivono sul prossimo scontrino se oggi il cane non mangia."
+    },
+    {
+      "voice": "David Locke",
+      "text": "Ich bin David Locke, aus Beruf: Reporter. Die Frau im Spiegel hat drei Finger auf das Glas gelegt. Die Abdrücke sind auf meiner Seite. Ich habe mein Brillentuch dabei, aber bevor ich sie wegwische, will ich wissen, ob noch jemand sehen kann, welcher vom Daumen ist. Mija, du musst das Glas nicht anfassen. Zeigen reicht."
+    },
+    {
+      "voice": "Lily Powers",
+      "text": "David, se aliti sul vetro forse vedo meglio i bordi. Ma non ti saprei dire di che dito sono. Sul fondo del mio barattolo c’è un’impronta di mia madre: l’ho vista lasciarla quando la vernice era fresca. Lei non ha mai ordinato un pollo. Sullo scontrino di giovedì scorso c’è il suo nome."
+    },
+    {
+      "voice": "David Locke",
+      "text": "Ich habe gegen das Glas gehaucht. Beim breitesten Abdruck laufen die Linien um eine kleine glatte Stelle herum. Meine Mutter hatte so eine Narbe. Ich weiß nur nicht mehr, an welcher Hand. Lily, ich wollte dich gerade fragen, ob deine Mutter sich je am Daumen geschnitten hat. Mir wäre ein Ja sehr gelegen gekommen."
+    },
+    {
+      "voice": "Mija",
+      "text": "David, en la tapa que traje hay una huella entera. Al oírte quise agarrar la tapa otra vez por el mismo sitio. No sé si quería comprobar que la huella era mía o dejar encima una que lo fuera. No la he tocado todavía."
+    },
+    {
+      "voice": "Mika",
+      "text": "Mija, tu n’auras rien à signer. C’est moi qui ai posé le reçu par terre. J’avais trempé le coin dans le jus du poulet pour que le chien le lèche. Il a attendu que je retire ma main. Lily, jeudi dernier, est-ce que « mangé » était déjà écrit avant qu’on ouvre la boîte ?"
+    },
+    {
+      "voice": "David Locke",
+      "text": "Mija, ich habe mit der Ecke meines Tuchs nur die Stelle mit der Narbe weggewischt. Der Rest des Abdrucks ist noch da. Die Frau im Glas hat sich den Daumen angeleckt. Ich habe ihr nicht gewinkt, damit sie ihn wieder auflegt, aber ich habe das Tuch schon passend gefaltet."
+    },
+    {
+      "voice": "Mika",
+      "text": "J’ai posé le reçu à côté du poulet. Le chien a repris le coin mouillé. Je lui ai retiré le papier si vite qu’il a sursauté. Mija, barre « mangé » si tu veux encore, mais fais-le d’un seul trait. Je veux pouvoir le relire."
+    },
+    {
+      "voice": "Lily Powers",
+      "text": "No, Mika. Il fattorino ha scritto quella parola quando ha visto il cane alzarsi. Il cane si alzava perché dovevo passare per prendere il barattolo. Sono io che gli ho insegnato a spostarsi quando arrivo. Oggi ho portato il barattolo con me per vedere se il fattorino scrive lo stesso quando non mi alzo."
+    },
+    {
+      "voice": "Mija",
+      "text": "He tachado « mangé » de un solo trazo. Al apoyar el pulgar en el papel me dolió y retiré la mano. El perro se ha levantado. Si ahora come, quiero que lo dejemos terminar antes de volver a leer el recibo."
+    },
+    {
+      "voice": "David Locke",
+      "text": "Ich habe der Frau das Tuch hingehalten. Sie hat ihre Brille aus der Tasche gezogen und sie ausgerechnet mit der Ecke geputzt, mit der ich auf dem Glas gewischt hatte. Ich dachte, sie würde mich nun ansehen. Sie hat sich zum Bon hinuntergebeugt."
+    },
+    {
+      "voice": "Mika",
+      "text": "Le chien a emporté un morceau sous ma chaise. Je me suis écartée pour que la femme puisse le voir mâcher. Il s’est arrêté. J’ai repris ma place et je lui ai tourné le reçu pour qu’elle voie le trait de Mija."
+    },
+    {
+      "voice": "Lily Powers",
+      "text": "Sono rimasta seduta. Il fattorino ha scritto il nome di mia madre e si è fermato. Mi ha chiesto se avesse mangiato. Mi sono accorta che non gli avevo mai detto per chi era il pollo. Stavo per indicargli la sedia di Mika, poi ho sentito il cane ricominciare a masticare e ho rimesso la mano in grembo."
+    },
+    {
+      "voice": "Mija",
+      "text": "He dejado mi tapa debajo de la silla de Mika. Aún tenía grasa en el borde. Cuando oí al perro lamer el plástico quise sacar la tapa para ver si quedaba la huella. La voy a recoger cuando él salga solo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the goddess who has invented every species that inhabits the seas, and the first jellyfish to develop a taste for opera. My eight hundred million oceans have ordered season tickets. I want to hear an aria sung by a fleet of submarines whose crews cannot hear each other. The fish have ordered the best seats."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first performance has begun. The submarines' opening notes have combined into a new current. It carries two million squid to a theatre that has not put any opera on its programme. They are delighted by this mistake. I have begun building a theatre at each place the current touches."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The squid have begun to buy seats by paying in colours. I have acquired a colour which changes only while someone else's eye is shut. It is impossible for an usher to tell whether a seat has been paid for, and the audience is growing rapidly. I am keeping the colour for a new costume."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have sewn the colour into my new costume, but the fish prefer it when I pass behind the backdrop. Two provinces have decided to hold their own performance by looking away at different times. They have invented an outrageously beautiful duet which can only be seen from two theatres simultaneously. I have bought a second pair of eyes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "It turns out that the two pairs of eyes prefer different duets. I have sold the tickets to their next performance separately to each of my pairs. The jellyfish has decided to spend the interval wearing its new costume inside out. The squid keep turning the wrong way to look at it, and I am enjoying the arrangement immensely."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mika",
+      "text": "I want to know whether she took the food with her too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "David Locke",
+      "text": "I'll order the same one and I don't want to read the board either."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mija",
+      "text": "When I come to dinner I shall sit on the floor."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lily Powers",
+      "text": "I hope you still have the pleasure of the skin crackling, despite the wait."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "David Locke",
+        "lang": "nl",
+        "line": "Toen ze om haar bril vroeg, gaf ik haar de mijne. Ze kon het bonnetje niet meer lezen, maar wel de prijzen op het bord aan de overkant. Bij de hoogste prijs vroeg ze of ik er ook een wilde. Ik zei ja voordat ik wist wat ze wilde bestellen.",
+        "translation": "When she asked for her glasses, I gave her mine. She could no longer read the receipt, but she could read the prices on the board across the way. At the highest price she asked if I wanted one too. I said yes before I knew what she wanted to order."
+      },
+      {
+        "id": "P2",
+        "voice": "Mija",
+        "lang": "ko",
+        "line": "개가 나오고 나서 나는 뚜껑을 뒤집어 네 저녁을 담았다. 지문이 남았는지는 확인하지 않았다. 내 발소리가 들릴 때 아직 먹고 있거든 일어나지 마라.",
+        "translation": "After the dog came out, I turned the lid over and put your dinner in it. I did not check whether the fingerprint was still there. If you are still eating when you hear my footsteps, do not get up."
+      },
+      {
+        "id": "P3",
+        "voice": "Mika",
+        "lang": "nl",
+        "line": "Mijn kleindochter vroeg wat er onder de streep stond. Ik las het haar voor. Onder mijn stoel hield het kauwen op. Ze nam de bon mee naar de gang en las de rest daar in stilte.",
+        "translation": "My granddaughter asked what it said under the line. I read it aloud to her. Under my chair the chewing stopped. She took the receipt out into the hall and read the rest there in silence."
+      },
+      {
+        "id": "P4",
+        "voice": "Lily Powers",
+        "lang": "pl",
+        "line": "Kiedy dostawca położył przede mną paragon z imieniem mojej matki, sięgnęłam po kawałek skórki. Poprosił, żebym zaczekała, aż pies skończy. Trzymałam skórkę między palcami, aż ostygła. Kiedy pod krzesłem ucichło, włożyłam ją do ust, zanim przyszło mi do głowy sprawdzić, czy pies przestał żuć przeze mnie.",
+        "translation": "When the delivery man put the receipt with my mother’s name in front of me, I reached for a piece of skin. He asked me to wait until the dog had finished. I held the skin between my fingers until it cooled. When it went quiet under the chair, I put it in my mouth before it occurred to me to check whether the dog had stopped chewing because of me."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mika",
+        "candidate": "P1"
+      },
+      {
+        "voice": "David Locke",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mija",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lily Powers",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "nl",
+  "line": "Toen ze om haar bril vroeg, gaf ik haar de mijne. Ze kon het bonnetje niet meer lezen, maar wel de prijzen op het bord aan de overkant. Bij de hoogste prijs vroeg ze of ik er ook een wilde. Ik zei ja voordat ik wist wat ze wilde bestellen.",
+  "translation": "When she asked for her glasses, I gave her mine. She could no longer read the receipt, but she could read the prices on the board across the way. At the highest price she asked if I wanted one too. I said yes before I knew what she wanted to order."
+}
