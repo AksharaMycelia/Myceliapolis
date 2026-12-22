@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T05:00:00.000Z",
+  "summonedAt": "2026-12-22T05:01:01.366Z",
+  "summonedAtLocal": "2026-12-22T12:01:01.366+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Nana Kleinfrankenheim",
+    "Irene Girard",
+    "Adrienne Mesurat",
+    "François"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nana Kleinfrankenheim",
+      "text": "Je m’appelle Nana Kleinfrankenheim, de Vivre sa vie. J’ai apporté une boîte de poulet encore chaude. Je n’ai pas ouvert la boîte, mais en venant j’ai senti mes dents se refermer sur une bouchée. Il me reste un bout de peau entre deux dents. Est-ce que quelqu’un ici vient de perdre une bouchée ?"
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Sono Irene Girard, da Europa ’51. Mi sono svegliata col sapore del pollo in bocca e nella mia scodella mancava la pelle. Non ridarmela. Se vuoi un altro pezzo, prendilo dalla mia scodella mentre ti guardo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Adrienne Mesurat",
+      "text": "Je m’appelle Adrienne Mesurat, du roman Adrienne Mesurat. Ma sœur ne me reconnaît plus. Quand je lui ai tendu le petit cristal qu’elle m’avait donné, elle a dit mon prénom sans lever les yeux. Nana, voulez-vous me le prendre des mains sans dire mon nom ?"
+    },
+    {
+      "voice": "François",
+      "text": "Je m’appelle François, du film Le Jour se lève. Nana, quand mon chien mange, c’est moi qui me réchauffe. J’ai eu chaud une seconde, mais je n’ai pas vu ce qu’il a avalé. Je voudrais qu’il laisse un peu de poulet dans sa gamelle, même s’il me voit encore grelotter."
+    },
+    {
+      "voice": "Adrienne Mesurat",
+      "text": "Je garde le cristal dans ma paume ouverte. Ma sœur n’a rien dit quand elle l’a trouvé sur la table. C’est au moment où je l’ai lâché dans sa main qu’elle a parlé. François, pourriez-vous regarder mes doigts ? Je veux savoir si je les referme avant même que Nana ait dit quoi que ce soit."
+    },
+    {
+      "voice": "François",
+      "text": "Votre pouce s’est plié quand j’ai baissé les yeux. Les autres doigts sont encore ouverts. Pour la suite, je vous le dirai après. Mon chien arrête de mâcher quand je le regarde de trop près. J’ai longtemps cru que ça voulait dire qu’il avait assez mangé."
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "François, mentre parlavi mi sono accorta che tenevo la scodella premuta contro la pancia. La metto sulla sedia accanto a Nana. Nana, non dirmi se prendi qualcosa. Voglio sapere se riesco a lasciarla lì anche se mi torna il sapore."
+    },
+    {
+      "voice": "Nana Kleinfrankenheim",
+      "text": "Je prends votre cristal sans dire votre nom. Je le garde dans la main droite et je glisse l’autre main sous ma cuisse. Irene, je ne vous dirai rien du bol. Mais j’ai les deux mains occupées maintenant et j’ai peur de mâcher une deuxième fois, parce que ce serait moi qui aurais décidé de le faire."
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Nana, mi è tornato il sapore quando hai detto che avevi paura di masticare. Ho cercato con la lingua il tuo pezzo di pelle. Fra i miei denti. La scodella è ancora sulla sedia, ma mi sono seduta sulle mani anch’io."
+    },
+    {
+      "voice": "François",
+      "text": "Adrienne, vos doigts ne se sont refermés qu’après que Nana a glissé sa main sous sa cuisse. Mon chien a sorti un morceau de sa gamelle. Il le tient sous une patte. Je me suis surpris à attendre qu’il l’avale pour avoir enfin chaud."
+    },
+    {
+      "voice": "Nana Kleinfrankenheim",
+      "text": "J’ai mâché dès qu’Irene s’est assise sur ses mains. Ça ne l’empêchait pas de prendre le morceau avec sa langue, mais j’ai attendu quand même. Adrienne, je vous tends le cristal. J’ai du mal à ouvrir la main parce que j’ai peur que vous ne le repreniez pas."
+    },
+    {
+      "voice": "Adrienne Mesurat",
+      "text": "Nana. Je ne comptais pas dire votre prénom. Je regardais votre main et pas votre visage, comme ma sœur. Je vous regarde maintenant. Oui, je le reprendrai, même si vous ouvrez la main juste assez pour que je puisse le prendre."
+    },
+    {
+      "voice": "Nana Kleinfrankenheim",
+      "text": "J’ouvre la main, Adrienne. De l’autre, je soulève enfin le couvercle de la boîte et je la pose près de la gamelle. François, j’avais pris cette boîte pour voir enfin de mes yeux qui mangeait. Maintenant je regarde le dernier bouton fermé de votre manteau."
+    },
+    {
+      "voice": "François",
+      "text": "Nana, j’ai défait le bouton. Il a lâché son morceau près de mon pied pour aller sentir votre boîte. J’ai eu chaud quand même. Est-ce que j’avais déjà la main sur le bouton avant qu’il lâche le morceau ?"
+    },
+    {
+      "voice": "Adrienne Mesurat",
+      "text": "François, je n’ai pas vu votre bouton. Je regardais Nana. Quand elle a dit mon prénom, je me suis aperçue que mon ongle appuyait dans sa paume. J’ai repris le cristal sans la toucher de nouveau. Chez ma sœur, j’étais si occupée à attendre qu’elle parle que je ne saurais pas dire ce que faisait mon autre main."
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Ho tirato fuori una mano e ho preso un pezzo dalla mia scodella. Era freddo e non aveva il sapore che mi era tornato mentre parlavi, Nana. Per un momento ho pensato di sputarlo per non perdere l’altro sapore. Poi ho preso un secondo pezzo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the inventor of the thousand dimensions in which this universe can rotate and the animal who becomes dizzy while the universe stands still, one being, not two. I have invited another universe to dance with mine."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "We began to dance. On a billion planets the stars rose precisely where they had set; on one planet the night sky stayed still but the oceans between two distant galaxies began to turn. I have commissioned music that can be heard only in that rotation."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The orchestra cannot hear its own performance. I made the two universes dance faster so the musicians could hear it, and discovered an enormous third motion that neither universe was making. The musicians have asked me to slow the dance down again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I stopped the dance. One of the performers asked us to remain still another three seconds. At the end of the third second, the third motion picked up speed. Everyone turned to look at me. I had done nothing."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The musicians are now playing for the third motion alone. My dancing partner asked whether I wanted to stay and listen. I said yes, but I still wanted to dance. We have gone somewhere the orchestra cannot see us."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Adrienne Mesurat",
+      "text": "The crystal is much easier to give back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nana Kleinfrankenheim",
+      "text": "I wonder whether his hand stayed on yours after that."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene Girard",
+      "text": "I would try another piece with my eyes closed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "François",
+      "text": "I like the dog leaving the chicken outside the coat."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Adrienne Mesurat",
+        "lang": "de",
+        "line": "Meine Schwester kratzte mir mit der Pinzette ein Stück Haut unter dem Nagel hervor. Sie legte es neben den Kristall und fragte, ob beides demselben Menschen gehört habe. Ich sagte nein. Erst als sie den Kristall an sich nahm, merkte ich, dass ich die Haut hatte behalten wollen.",
+        "translation": "My sister scraped a piece of skin out from under my fingernail with the tweezers. She put it beside the crystal and asked whether both had belonged to the same person. I said no. Only when she took the crystal did I realize that I had wanted to keep the skin."
+      },
+      {
+        "id": "P2",
+        "voice": "François",
+        "lang": "de",
+        "line": "Als ich wieder fror, legte mir meine Tochter den Mantel über die Füße, nicht über die Schultern. Der Hund kroch darunter, ohne sein Stück Huhn mitzunehmen. Ich wollte sie fragen, ob ihr auch warm wurde. Sie schob ihre nackten Füße unter den Mantel; sie waren kälter als meine.",
+        "translation": "When I was cold again, my daughter laid the coat over my feet, not over my shoulders. The dog crawled underneath without taking his piece of chicken with him. I wanted to ask her whether she was getting warm too. She pushed her bare feet under the coat; they were colder than mine."
+      },
+      {
+        "id": "P3",
+        "voice": "Nana Kleinfrankenheim",
+        "lang": "de",
+        "line": "Als mein Sohn klein war, hielt ich ihm beim Essen die Hand an den Hals, um zu spüren, ob er schluckte. Gestern, lange nach dem Essen, nahm er meine Hand und legte sie mir an den Hals. Ich schluckte trotzdem.",
+        "translation": "When my son was little, I held my hand against his throat while he ate, to feel whether he swallowed. Yesterday, long after the meal, he took my hand and put it against my throat. I swallowed anyway."
+      },
+      {
+        "id": "P4",
+        "voice": "Irene Girard",
+        "lang": "de",
+        "line": "Meine Tochter sagte, das Huhn sei zu salzig, und schob mir die Schüssel hin. Ich hatte gesehen, wie sie sich beim Kauen in die Wange biss. Ich nahm ein Stück von der anderen Seite der Schüssel. Noch bevor ich geschluckt hatte, reichte sie mir ihr Glas.",
+        "translation": "My daughter said the chicken was too salty and pushed the bowl toward me. I had seen her bite the inside of her cheek while chewing. I took a piece from the other side of the bowl. Before I had even swallowed, she handed me her glass."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Adrienne Mesurat",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nana Kleinfrankenheim",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Irene Girard",
+        "candidate": "P3"
+      },
+      {
+        "voice": "François",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Als mein Sohn klein war, hielt ich ihm beim Essen die Hand an den Hals, um zu spüren, ob er schluckte. Gestern, lange nach dem Essen, nahm er meine Hand und legte sie mir an den Hals. Ich schluckte trotzdem.",
+  "translation": "When my son was little, I held my hand against his throat while he ate, to feel whether he swallowed. Yesterday, long after the meal, he took my hand and put it against my throat. I swallowed anyway."
+}
