@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T03:00:00.000Z",
+  "summonedAt": "2026-12-22T03:00:23.310Z",
+  "summonedAtLocal": "2026-12-22T10:00:23.310+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Abel Davos",
+    "Norma Desmond",
+    "Francesca",
+    "Miss Giddens"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Abel Davos",
+      "text": "Je m’appelle Abel Davos, d’après le personnage de Classe tous risques. La dernière fois, le compte a été débité et la gamelle est restée vide. J’ai gardé le ticket. Dans laquelle de vos villes est-ce que je peux attendre la livraison à côté du chien ?"
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Je m’appelle Norma Desmond, d’après le personnage de Boulevard du crépuscule. Vous pouvez attendre avec le chien chez moi. Hier il a mangé et mon compte n’a pas été débité. J’ai gardé le couvercle parce que la livreuse a écrit son numéro en dessous. J’aimerais lui demander si elle aussi a mangé, avant de lui demander qui a payé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Francesca",
+      "text": "Mi chiamo Francesca, dal film Riso amaro. Norma, quando il cane ha morso il pollo, io mi sono bruciata la lingua. Non avevo niente in bocca. Ho portato il mio cucchiaio. Prima di andare via vorrei sentire il sapore di qualcosa che mi metto in bocca da sola."
+    },
+    {
+      "voice": "Miss Giddens",
+      "text": "Je m’appelle Miss Giddens, d’après Les Innocents. Abel, vous pouvez attendre avec le chien devant ma porte. J’ai la clé sur moi, mais chaque fois que je fais le tour du pâté de maisons, elle ouvre un autre appartement à mon retour. Catherine de Médicis veut mettre une étiquette avec le nouveau numéro sur la clé. Je préférerais que vous restiez devant la même porte pour me dire ce qui se passe quand je n’y suis pas."
+    },
+    {
+      "voice": "Francesca",
+      "text": "Miss Giddens, resto con Abel. Prima di uscire, mi darebbe un bicchiere d’acqua? Ieri ho chiesto del ghiaccio per la lingua. Hanno messo il ghiaccio nella ciotola del cane e mi hanno chiesto se stavo meglio."
+    },
+    {
+      "voice": "Miss Giddens",
+      "text": "Oui. Tenez, je viens de le remplir au robinet de ma cuisine. Je vais faire le tour. Si quelqu’un ouvre la porte de l’intérieur, vous n’avez pas à lui dire que c’est chez moi. La dernière fois, j’ai dit que j’habitais là avant même de savoir où poser mes courses."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Francesca, j’ai pris un morceau de peau dans la gamelle après que le chien a mangé. Ça ne m’a pas brûlé la langue. J’ai failli vous demander de goûter un bout de ce qui reste pour voir si c’était différent. Je vais plutôt appeler la livreuse. Je lui demanderai ce qu’elle a mangé hier, sans lui dire d’abord ce que nous avons mangé."
+    },
+    {
+      "voice": "Abel Davos",
+      "text": "Miss Giddens, je reste devant la porte. La gamelle branle sur le carrelage ; j’ai plié mon ticket en quatre et je l’ai glissé dessous. La dernière fois, quand mon téléphone a vibré, j’ai dit au chien que c’était pour lui. Cette fois je voudrais voir s’il s’approche sans que je l’appelle."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "La livreuse a décroché. Elle a mangé une poire devant ma porte, en attendant que je lui ouvre. Je lui ai dit que j’avais ouvert au premier coup de sonnette. Elle m’a répondu qu’elle le savait et m’a demandé de la laisser sonner deux fois la prochaine fois. Je n’ai pas demandé qui avait payé."
+    },
+    {
+      "voice": "Francesca",
+      "text": "Ho bevuto un po’ d’acqua dal mio cucchiaio. Pizzicava solo da un lato della lingua. Quando il cane ha alzato la testa, stavo per porgergli il cucchiaio. Poi ho bevuto ancora."
+    },
+    {
+      "voice": "Abel Davos",
+      "text": "J’ai entendu quelqu’un poser quelque chose par terre derrière la porte. Le chien est allé renifler dessous, puis il est revenu s’asseoir près de Francesca. J’avais décidé de me fier à lui ; maintenant j’ai envie de frapper quand même."
+    },
+    {
+      "voice": "Miss Giddens",
+      "text": "Je suis revenue. La clé a ouvert l’appartement d’en face. Mon sac de courses est par terre et il a encore sa tache humide au fond, mais quelqu’un a tout rangé. Abel, j’ai envie de frapper avec vous. Pas pour demander à rentrer. Je voudrais savoir où cette personne a mis les œufs."
+    },
+    {
+      "voice": "Miss Giddens",
+      "text": "La porte d’en face est encore entrouverte. J’ai entendu casser un œuf, puis un autre. J’ai remis ma clé dans ma poche. Maintenant, ce que je voudrais, c’est qu’on m’en garde un sans savoir que c’est moi qui les ai achetés."
+    },
+    {
+      "voice": "Norma Desmond",
+      "text": "Miss Giddens, je peux vous prêter mon couvercle pour qu’on y pose un œuf. J’allais écrire votre nom dessus. Je vous le donne sans rien écrire. Tenez-le par les bords, s’il vous plaît. J’ai encore besoin du numéro qui est écrit dessous."
+    },
+    {
+      "voice": "Francesca",
+      "text": "Ho chiesto un uovo per me. Dalla cucina mi hanno domandato quanto sale volevo. Ho risposto «poco» guardando il cane. Quando mi hanno fatto ripetere, ho detto «un po’ di più»."
+    },
+    {
+      "voice": "Abel Davos",
+      "text": "Le chien est entré de lui-même dans l’appartement d’en face. En soulevant sa gamelle, j’ai vu que le ticket s’était collé au carrelage. Je l’ai laissé là. Le chien s’est assis à côté du sac mouillé ; c’est là que j’ai demandé si on pouvait me donner de l’eau pour lui."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the first architect to build a city for every possible intelligence and the first intelligence those cities cannot accommodate, one being, not two. All the cities have begun submitting designs for me to live in."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The city built for intelligences with twelve simultaneous bodies has submitted a plan in which I inhabit the distance between its buildings. I accepted. It has begun building a thirteenth district eleven billion miles away; I can feel the first foundation being laid."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Another city has discovered that any two buildings are now exactly as far apart as its inhabitants want them to be. I gave its mayor the right to commission a million such distances. She ordered a distance that would be larger for her than for anyone else."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "She has been walking for nine years toward a tower that fits in her neighbors’ field of vision; to them she has been walking for an afternoon. The tower’s inhabitants have requested a permit to exist in those nine years, where no one has yet built anything."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I granted the nine years to the tower, then tried to occupy the interval myself. I arrived to find the mayor still walking and the inhabitants watching her with a telescope from the roof. They have begun making another tower farther away. She has written to me asking how much farther I can go."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Norma Desmond",
+      "text": "Next time I hope she brings two pears."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Francesca",
+      "text": "I wouldn’t want to know which way she turned before tasting it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Miss Giddens",
+      "text": "I am very curious whether tomorrow you’ll leave her half alone."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Abel Davos",
+      "text": "I wonder if she chose that seat specifically so he could drink while she ate."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Abel Davos",
+        "lang": "es",
+        "line": "El perro volvió al rellano cada noche, aun después de que se secara el fondo de la bolsa. Mi hija le llevó allí el agua y él siguió esperando. La noche que ella se sentó detrás de la puerta entreabierta, oí al perro beber. Al día siguiente le pregunté qué le había dicho para que bebiera y ella me contestó que tenía la boca llena.",
+        "translation": "The dog returned to the landing every night, even after the bottom of the bag had dried. My daughter took his water there and he went on waiting. The night she sat behind the half-open door, I heard the dog drink. The next day I asked her what she had said to him to make him drink, and she answered that her mouth had been full."
+      },
+      {
+        "id": "P2",
+        "voice": "Norma Desmond",
+        "lang": "es",
+        "line": "Cuando sonó el timbre por segunda vez, mi hija abrió la puerta. La repartidora todavía tenía un trozo de pera en la boca. Mi hija empezó a cerrar la puerta para darle más tiempo. La repartidora puso el pie entre la puerta y el marco y siguió masticando.",
+        "translation": "When the doorbell rang for the second time, my daughter opened the door. The delivery woman still had a piece of pear in her mouth. My daughter started to close the door to give her more time. The delivery woman put her foot between the door and the frame and kept chewing."
+      },
+      {
+        "id": "P3",
+        "voice": "Francesca",
+        "lang": "es",
+        "line": "Mi nieta me pidió la cuchara para probar un huevo. Cuando empezó a comer, sentí el picor al otro lado de la lengua. Estuve a punto de decirle que parara. Le acerqué la sal; ella giró la silla antes de probar el segundo bocado.",
+        "translation": "My granddaughter asked me for the spoon to taste an egg. When she started eating, I felt the sting on the other side of my tongue. I almost told her to stop. I moved the salt closer to her; she turned her chair before tasting the second bite."
+      },
+      {
+        "id": "P4",
+        "voice": "Miss Giddens",
+        "lang": "es",
+        "line": "Mi nieta partió el huevo por la mitad en la tapa. Le di mi llave y el número de la puerta que mi llave ya no abría. Mientras la oía probar la cerradura, me comí también su mitad, que tenía más sal. Al volver, me preguntó si mañana quería que les pusiera la misma cantidad de sal a las dos mitades.",
+        "translation": "My granddaughter cut the egg in half on the lid. I gave her my key and the number of the door my key no longer opened. While I heard her trying the lock, I ate her half too, which had more salt. When she came back, she asked me whether tomorrow I wanted her to put the same amount of salt on both halves."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Norma Desmond",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Francesca",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Miss Giddens",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Abel Davos",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Mi nieta partió el huevo por la mitad en la tapa. Le di mi llave y el número de la puerta que mi llave ya no abría. Mientras la oía probar la cerradura, me comí también su mitad, que tenía más sal. Al volver, me preguntó si mañana quería que les pusiera la misma cantidad de sal a las dos mitades.",
+  "translation": "My granddaughter cut the egg in half on the lid. I gave her my key and the number of the door my key no longer opened. While I heard her trying the lock, I ate her half too, which had more salt. When she came back, she asked me whether tomorrow I wanted her to put the same amount of salt on both halves."
+}
