@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T06:00:00.000Z",
+  "summonedAt": "2026-12-22T06:04:38.946Z",
+  "summonedAtLocal": "2026-12-22T13:04:38.946+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Jeanne",
+    "Julie",
+    "Nicole Burnell",
+    "Violette"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Jeanne",
+      "text": "Je m'appelle Jeanne, comme dans La Cérémonie de Claude Chabrol. Depuis que le chien a mangé, j'ai le palais brûlé. Je n'ai pas mangé de poulet. La livreuse avait écrit un numéro au dos du ticket et m'a demandé de le lui rendre. J'ai refusé. Plus tard, je lui ai demandé de revenir le chercher. Elle m'a dit que ce trajet-là ne serait pas payé."
+    },
+    {
+      "voice": "Julie",
+      "text": "Je m’appelle Julie, de Trois couleurs : Bleu. J’ai fait le tour du pâté de maisons et ma clé a ouvert la même porte. Dans la cuisine, il y avait un reçu signé par ma mère trois ans après son enterrement. Catherine de Médicis tient la même clé dans sa main. Le numéro que la livreuse voulait reprendre, Jeanne, c’était le tien ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nicole Burnell",
+      "text": "Je suis Nicole Burnell, du film De beaux lendemains. J’ai apporté ma boîte à déjeuner. Je l’ai vidée avant d’entrer et, quand le miroir a ri, une pièce a tinté dedans. Mon père me payait quand je rapportais la boîte vide. Il est mort et je voudrais pouvoir la garder sans qu’on me paie."
+    },
+    {
+      "voice": "Violette",
+      "text": "Je m’appelle Violette, comme dans Violette Nozière de Claude Chabrol. Après le départ du livreur, j’ai serré dans ma main le billet que j’avais préparé pour le payer. Depuis, je n’arrive plus à ouvrir cette main toute seule. Dans le miroir, Hello Kitty Mahakali me tend une de ses mains vides. Nicole, est-ce que tu veux bien m’ouvrir les doigts sans prendre le billet ?"
+    },
+    {
+      "voice": "Julie",
+      "text": "J’ai voulu refaire le tour à l’envers. J’avais déjà le pied levé quand j’ai compris que je le faisais pour remettre ma mère dans sa tombe. Nicole, est-ce que je peux poser ma clé à côté de ta boîte, pas dedans ? La prochaine fois, je veux frapper à la porte."
+    },
+    {
+      "voice": "Nicole Burnell",
+      "text": "Je pose la boîte par terre pour avoir les deux mains libres. Oui, Julie, mets ta clé à côté, et laisse la boîte là même si je m’éloigne. Violette, je vais te tenir le poignet d’une main et ouvrir tes doigts de l’autre. Si le billet tombe, je ne le ramasserai pas."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Non, Julie. J'ai appelé et c'est la livreuse qui a décroché. J'ai entendu deux coups de patte sur le carrelage, comme quand mon chien n'arrive pas à prendre un morceau. Il dormait à mes pieds. J'allais lui proposer de payer le retour. À la place, je lui ai demandé si je pouvais faire le trajet. Elle a voulu savoir si je viendrais avec le chien."
+    },
+    {
+      "voice": "Violette",
+      "text": "Oui. Commence par le petit doigt. Le livreur m’a demandé à travers la porte si je voulais qu’il attende. J’entendais le chien manger. J’ai attendu qu’il finisse pour répondre, et le livreur était déjà parti. Nicole, tu peux lâcher mon poignet. Je voudrais voir si ma main reste ouverte quand tu ne la tiens plus."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "J'ai dit que je viendrais seule. Elle m'a donné son adresse, puis elle a dit, loin du téléphone : « Tu peux manger le reste. » J'avais la main sur le collier et j'ai senti mon chien avaler dans son sommeil. Violette, est-ce que tu peux rester près de lui pendant que je vais rendre le ticket à la livreuse ? Il n'a pas besoin qu'on le retienne."
+    },
+    {
+      "voice": "Julie",
+      "text": "J’ai posé ma clé près de la boîte, puis j’ai frappé. J’ai reconnu la voix de ma mère : « Entre, tu as ta clé. » Quand j’ai dit que je ne l’avais pas, elle en a poussé une sous la porte. Je ne l’ai pas ramassée. J’ai frappé une deuxième fois."
+    },
+    {
+      "voice": "Nicole Burnell",
+      "text": "Je te lâche le poignet, Violette. En retirant la main, je l’ai tournée paume en l’air. Mon père me faisait faire ça même quand il n’avait pas la monnaie. Je vais attendre un peu avant de la remettre sur mon genou."
+    },
+    {
+      "voice": "Violette",
+      "text": "Je reste, Jeanne. Nicole, ma main est restée ouverte assez longtemps pour que le billet tombe près de la clé. Le chien a posé le menton dans ma paume. J’ai commencé à refermer les doigts. Je viens de retirer ma main et de la poser à plat sur le carrelage, à côté de lui."
+    },
+    {
+      "voice": "Violette",
+      "text": "Le chien s’est levé pour boire. J’ai tapé deux fois sur le carrelage avec la main que tu m’as ouverte, Nicole. Il a tourné une oreille sans lever la tête. J’ai failli taper encore. J’ai retourné ma main et je l’ai laissée là, paume en l’air, à la distance où elle était quand il a choisi d’aller boire."
+    },
+    {
+      "voice": "Nicole Burnell",
+      "text": "J’ai repris la boîte sans sortir la pièce. Il me restait du pain dans ma poche ; je l’ai mis dans la boîte. Quand je l’ai soulevée, je n’ai plus entendu la pièce. J’ai envie de manger le pain, mais pas encore de retrouver le bruit."
+    },
+    {
+      "voice": "Julie",
+      "text": "Ma mère a entrouvert la porte avec du beurre sur le pouce. La clé était par terre entre nous. Elle m’a demandé si elle pouvait finir sa tartine. J’ai dit oui, mais j’avais mis le pied dans l’entrebâillement. Je viens de le retirer."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "La livreuse m'a ouvert en chaussettes. Je lui ai rendu le ticket. Elle l'a plié sans regarder le numéro et l'a glissé sous le pied de la table, qui bougeait. Elle m'a proposé un morceau de poulet. Il était froid. Je lui ai demandé de souffler dessus quand même."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect of a thousand roads to every star and the creature who was born with a taste for journeys that have no shortest route, one being, not two. I am returning the instruments that measure efficiency to their makers."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "An astronomer has offered to build for me a road that takes longer every time I use it. I ordered one beginning at a young star and stretching through the next million years of its life. I wish to see what happens on the ninth journey."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "On the ninth journey the road passed through a civilization that had grown to admire the exact purple of my first departure. They have named that color with a word that takes six months to pronounce. I commissioned an entire new star solely to illuminate its seventh syllable."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The seventh syllable looks magnificent, but I have been told that everyone there prefers the eighth, which has no color. I am buying the nine million instruments their ancestors made for the eighth syllable. I want the most extravagant piece of music that has ever been performed without a sound."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I heard nothing. The astronomer told me she liked the seventh syllable better, and had bought a ticket back to the day the star was lit. I bought another ticket. I want her to tell me what she sees in the purple while we are sitting beside each other."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "Did you open your mouth to tell him or were you about to take another bite?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julie",
+      "text": "I am tempted to buy her a whole loaf of crust."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Violette",
+      "text": "I would like to hear what she says when she puts the cup down."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nicole Burnell",
+      "text": "I would very much like to know how much bread is enough to muffle the coin."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Violette",
+        "lang": "it",
+        "line": "Ho insegnato a mia figlia a tenere ferma la ciotola senza chiamare il cane. Anni dopo, lei mi ha tenuto ferma la tazza mentre bevevo. Quando ho finito di bere, ho tenuto le labbra sul bordo. Non avevo più sete, ma non volevo che togliesse la mano.",
+        "translation": "I taught my daughter to hold the bowl steady without calling the dog. Years later, she held the cup steady for me while I drank. When I finished drinking, I kept my lips on the rim. I was no longer thirsty, but I didn’t want her to take her hand away."
+      },
+      {
+        "id": "P2",
+        "voice": "Jeanne",
+        "lang": "it",
+        "line": "Mi ha chiesto di reggerle il piatto. Prima di prendere il pezzo ha soffiato sulle dita. Mi è passato il bruciore mentre masticava. A casa ho aperto la bocca per raccontarvelo e il cane ha alzato la testa.",
+        "translation": "She asked me to hold her plate for her. Before taking the piece she blew on her fingers. The burning went away while she was chewing. At home I opened my mouth to tell you about it and the dog raised his head."
+      },
+      {
+        "id": "P3",
+        "voice": "Nicole Burnell",
+        "lang": "it",
+        "line": "Mio padre mi dava una moneta quando tornavo a casa con il portapranzo vuoto. Oggi ho messo un pezzo di pane sopra la moneta e il portapranzo non fa più rumore. Ho fame. Stacco un boccone dalla crosta senza sollevare il pane.",
+        "translation": "My father gave me a coin when I came home with the lunchbox empty. Today I put a piece of bread on top of the coin and the lunchbox no longer makes any noise. I am hungry. I break off a bite from the crust without lifting the bread."
+      },
+      {
+        "id": "P4",
+        "voice": "Julie",
+        "lang": "it",
+        "line": "Quando ho tolto il piede, mia madre ha chiuso la porta senza girare la chiave. Da dentro mi ha chiesto se volevo la crosta, e io le ho detto di no. L’ho sentita spezzarla con i denti prima che potessi cambiare idea. Sul retro della ricevuta ho scritto che non sapevo che piacesse anche a lei.",
+        "translation": "When I took my foot away, my mother closed the door without turning the key. From inside she asked me whether I wanted the crust, and I told her no. I heard her break it with her teeth before I could change my mind. On the back of the receipt I wrote that I hadn’t known she liked it too."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nicole Burnell",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Violette",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Julie",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Quando ho tolto il piede, mia madre ha chiuso la porta senza girare la chiave. Da dentro mi ha chiesto se volevo la crosta, e io le ho detto di no. L’ho sentita spezzarla con i denti prima che potessi cambiare idea. Sul retro della ricevuta ho scritto che non sapevo che piacesse anche a lei.",
+  "translation": "When I took my foot away, my mother closed the door without turning the key. From inside she asked me whether I wanted the crust, and I told her no. I heard her break it with her teeth before I could change my mind. On the back of the receipt I wrote that I hadn’t known she liked it too."
+}
