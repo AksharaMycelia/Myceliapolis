@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T23:00:00.000Z",
+  "summonedAt": "2026-12-22T23:01:24.185Z",
+  "summonedAtLocal": "2026-12-23T06:01:24.185+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Thérèse",
+    "Nastasja Filipowna",
+    "Lola",
+    "Irene"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Thérèse",
+      "text": "J’emprunte mon nom à Thérèse, dans Les Âmes fortes de Jean Giono. Je vois Catherine de Médicis derrière la vitre. Je lui montre la dernière page de mon livret de famille. J’ai gratté trois noms avec la pointe d’un couteau. Je me souviens d’avoir tenu la page avec mon pouce. Je ne me souviens pas du nom de la personne qui me regardait faire. Votre livre peut-il retrouver cette personne sans remettre les noms sur la page ?"
+    },
+    {
+      "voice": "Nastasja Filipowna",
+      "text": "Biorę imię od Nastasji Filipowny z Idioty Dostojewskiego. Mój pies dostaje obiad w papierowej torbie. Na każdej torbie jest podpis mojej matki, chociaż matka nie żyje. Wczoraj torba była pusta. Mam ją przy sobie. Chcę, żeby ktoś podpisał się pod tym, że była pusta, zanim pies usłyszy, jak ją otwieram."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lola",
+      "text": "Me llamo Lola, por Lola, la película de Rainer Werner Fassbinder. Tengo una quemadura en el pulgar de levantar la tapa de una caja de pollo que no era para mí. Este recibo dice que la entregué a las ocho, y es verdad. Quiero leerle el recibo al libro y que me diga en qué momento se dio cuenta de que yo también tenía hambre."
+    },
+    {
+      "voice": "Irene",
+      "text": "Ho preso il nome da Irene, nel film Miele di Valeria Golino. Da quando il mio cane ha mangiato quel pollo, trovo dodici dollari in questa tasca ogni mattina. Ieri li ho dati a un uomo. Quando è arrivato alla cassa, non li aveva più e ha dovuto lasciare il pane. Lola, se ti do i soldi, li tieni in mano mentre il libro legge il tuo scontrino? Voglio vedere se mi tornano in tasca prima che tu te ne accorga."
+    },
+    {
+      "voice": "Irene",
+      "text": "Metto i dodici dollari davanti a Lola. Può lasciarli lì. Ieri avevo già la mano in tasca quando l’uomo ha allungato la sua verso il pane. Non ricordo se stessi cercando altri soldi per lui o aspettando di sentire tornare quelli che gli avevo dato. Su questo il libro può leggere me, ma non gli do la mia mano da stampare."
+    },
+    {
+      "voice": "Thérèse",
+      "text": "Nastasja, pose le sac sur mon livret. Je peux le palper sans l’ouvrir. Si je ne sens rien, j’écrirai que je n’ai rien senti. Quand j’ai gratté le troisième nom, quelqu’un a glissé un doigt sous la feuille pour que je ne la troue pas. Ce doigt n’a laissé aucune marque. C’est lui que je voudrais que le livre voie."
+    },
+    {
+      "voice": "Nastasja Filipowna",
+      "text": "Kładę torbę na twojej książeczce, podpisem do dołu. Jeśli nic nie poczujesz, tak właśnie napisz. Wczoraj już po ciężarze wiedziałam, że jest pusta, a mimo to postawiłam ją w zwykłym miejscu i zawołałam psa."
+    },
+    {
+      "voice": "Lola",
+      "text": "Irene, cojo los doce dólares con la izquierda. Sostengo el recibo por una esquina para que el libro pueda leerlo sin tocarme el pulgar. Yo supe que tenía hambre cuando oí al perro masticar del otro lado de la puerta. Quiero que el libro me diga si lo notó antes o si le dio hambre al oírlo también."
+    },
+    {
+      "voice": "Thérèse",
+      "text": "Sur le sac, j’écris : « Je n’ai rien senti à l’intérieur. » Je ne le retourne pas. Je mets mon propre doigt sous la page du dessin. Si le livre ne s’ouvre pas, je n’insisterai pas. Quand j’ai senti le doigt sous la feuille, j’ai cru qu’on allait m’enlever le couteau. J’ai appuyé plus fort avant de m’apercevoir qu’on m’aidait."
+    },
+    {
+      "voice": "Lola",
+      "text": "Aparto el recibo cuando oigo partirse el cartón. Me ha vuelto a dar hambre y sé que en esa tapa no hay pollo. Irene, todavía noto los bordes de los billetes en la mano; si ya te han vuelto al bolsillo, no me avises. Quiero escoger qué comer antes de abrir la mano."
+    },
+    {
+      "voice": "Nastasja Filipowna",
+      "text": "Czytam, co napisałaś, i podnoszę torbę obiema rękami, żeby nie zaszeleściła. Na trzask okładki mój pies siada tak, jak siada przed jedzeniem. Nie mówię mu, żeby czekał. Trzymam torbę nieruchomo, a on patrzy na moje usta."
+    },
+    {
+      "voice": "Irene",
+      "text": "Mi tolgo la giacca senza toccare la tasca e la metto sullo schienale. Ieri ho offerto all’uomo di tornare a comprargli il pane. Mi ha detto di lasciarlo dov’era: aveva appena detto alla cassiera che non lo voleva. Lola, non aprire la mano per farmi sapere com’è andata."
+    },
+    {
+      "voice": "Nastasja Filipowna",
+      "text": "Mam w kieszeni kromkę chleba. Dzielę ją i kładę połowę na podłodze, nie w torbie. Pies sięga po nią dopiero wtedy, kiedy słyszy, jak gryzę swój kawałek. Składam torbę tak, żeby na wierzchu zostało to, co napisała Thérèse."
+    },
+    {
+      "voice": "Irene",
+      "text": "Dopo che l’uomo è uscito, ho comprato il pane che aveva lasciato. Ne ho mangiato metà per strada e ho messo il resto in quella stessa tasca. Ho buttato il sacchetto prima di rientrare. So che rumore fa quando lo apro, e lo sa anche il mio cane. Ieri non volevo che venisse a vedere quanto ne avevo lasciato."
+    },
+    {
+      "voice": "Lola",
+      "text": "Elijo una pera y abro la mano para cogerla sin mirar qué cae. Al oír el primer mordisco, el libro deja de masticar su página. Le acerco la pera por el lado que no he mordido. Si no la quiere, quiero que me lo diga antes de leerme otra vez."
+    },
+    {
+      "voice": "Thérèse",
+      "text": "Le livre est resté fermé. Je retire mon doigt et je range le couteau. Si je retrouve la personne, je lui demanderai d’abord si je lui ai fait mal. Après avoir gratté le troisième nom, j’ai soufflé sur la page. Je n’ai pas regardé sa main."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress of all of the world's libraries, and the first book that has learned how to read its reader. I have ordered my servants to print twelve million copies of a book whose pages can turn the person reading them. I am eagerly awaiting the reviews from the other side of the spine."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first reader that one of my books has turned is a planet. The book is particularly interested in the far side of that planet, which the inhabitants have never been able to visit. They have begun to send the book requests to turn them individually. Lola, give me the receipt. I shall have your thumb printed in the margin, at the point where the book gets hungry."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The book has printed a drawing of the space under Thérèse's page, but it wants to be held open by that very finger before it will show what's in the margin. Lola, it has decided to eat its own front cover. It says the sound of cardboard breaking reminds it of its first reader chewing."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The twelve million books each have eaten their front covers. I have commissioned a new edition printed on the edible rings of an ancient tree. The books now want to find a reader who has never read anything. I am sending a copy to a moon with one eye and three mouths, which has requested that I print the book in a flavour."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Lola, my book is hungry for that pear. It has traded its last blank page for it. The moon says it likes the flavour of the blank page more than the flavour of the text. I have ordered the bookseller to print two separate editions of the same book: one of the text, and one of the spaces between the words."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nastasja Filipowna",
+      "text": "I hope it smells of something so good that the dog licks it again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse",
+      "text": "I want to know what she spread the butter on."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene",
+      "text": "I would go with her to that bakery."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "I should like a copy of the edition with the seeds inside."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Nastasja Filipowna",
+        "lang": "pl",
+        "line": "Na jednej stronie tej torby jest podpis mojej matki, na drugiej ktoś napisał, że nic w środku nie poczuł. Jeśli nie macie talerza, rozłóżcie torbę pod chlebem, podpisem do góry. Pies zlizał kiedyś okruch z ostatniej litery i rozmazał atrament. Nie poprawiajcie tej litery, nawet jeśli wiecie, jak się nazywała.",
+        "translation": "On one side of this bag is my mother's signature; on the other, someone wrote that they felt nothing inside. If you don't have a plate, spread the bag out under the bread, signature side up. The dog once licked a crumb off the last letter and smudged the ink. Don't correct that letter, even if you know what her name was."
+      },
+      {
+        "id": "P2",
+        "voice": "Lola",
+        "lang": "pt",
+        "line": "Se a edição em branco vos souber a pera, não pensem que o livro a comeu toda. Deixou as sementes e o pedaço que eu já tinha mordido. Comi esse pedaço depois de fechar o livro. Mesmo assim, esperei ouvi-lo abrir-se.",
+        "translation": "If the blank edition tastes like pear to you, don't think that the book ate the whole pear. It left the seeds and the piece I had already bitten. I ate that piece after closing the book. Even so, I waited to hear it open."
+      },
+      {
+        "id": "P3",
+        "voice": "Thérèse",
+        "lang": "de",
+        "line": "Wenn ihr meinen Namen aus dem Familienbuch kratzt, legt ein Brett unter das Blatt. Die Person, die mir das Blatt festhielt, hatte am nächsten Morgen ein Pflaster am Finger. Beim Frühstück kam Butter darauf. Ich gab ihr ein frisches, ohne sie zu fragen, warum sie es brauchte.",
+        "translation": "If you scrape my name out of the family register, put a board under the sheet. The person who held the sheet steady for me had a bandage on their finger the next morning. At breakfast, butter got on it. I gave them a fresh one without asking why they needed it."
+      },
+      {
+        "id": "P4",
+        "voice": "Irene",
+        "lang": "pt",
+        "line": "No primeiro dia em que vestiu o meu casaco, a minha filha voltou da padaria com doze dólares e um saco vazio. Disse que tinha dado metade do pão a um homem e comido a outra antes de meter a mão no bolso. Ia perguntar-lhe se tinha pago o pão. Perguntei-lhe se ainda estava quente quando o partiu.",
+        "translation": "On the first day she wore my coat, my daughter came back from the bakery with twelve dollars and an empty bag. She said she had given half the bread to a man and eaten the other half before putting her hand in her pocket. I was going to ask her whether she had paid for the bread. I asked her whether it was still warm when she broke it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nastasja Filipowna",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Thérèse",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Wenn ihr meinen Namen aus dem Familienbuch kratzt, legt ein Brett unter das Blatt. Die Person, die mir das Blatt festhielt, hatte am nächsten Morgen ein Pflaster am Finger. Beim Frühstück kam Butter darauf. Ich gab ihr ein frisches, ohne sie zu fragen, warum sie es brauchte.",
+  "translation": "If you scrape my name out of the family register, put a board under the sheet. The person who held the sheet steady for me had a bandage on their finger the next morning. At breakfast, butter got on it. I gave them a fresh one without asking why they needed it."
+}
