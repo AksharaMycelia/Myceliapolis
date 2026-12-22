@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T09:00:00.000Z",
+  "summonedAt": "2026-12-22T09:00:41.261Z",
+  "summonedAtLocal": "2026-12-22T16:00:41.261+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Zama",
+    "Giovanna",
+    "Hester",
+    "Martha"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Zama",
+      "text": "Soy Zama, de la película Zama. Trabajo en una cocina donde el aceite sigue caliente pero la mesa en que cortamos la carne se ha helado. Esta mañana una mujer pidió un muslo y dejó doce dólares debajo de mi plato, no en la caja. Quiero comer delante de ella y ver si me cobra."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Sono Giovanna, dal film Ossessione. Mi sono bruciata il palmo aprendo il cartone per il cane. Lui ha mangiato e io ho ancora lo scontrino. Zama, posso sedermi accanto a te quando torna quella donna? Vorrei farle vedere lo scontrino senza dirle chi ha mangiato."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hester",
+      "text": "Je suis Hester, du film The Deep Blue Sea. Dans le miroir, Catherine de Médicis me demande mon nom chaque fois que je porte à ma bouche la cuillère de ma mère. Ce matin j’ai répondu, puis j’ai recraché : je ne reconnaissais plus ce que je mangeais. Giovanna, si je m’assieds avec vous, est-ce que je peux goûter avant qu’on lise le ticket ?"
+    },
+    {
+      "voice": "Martha",
+      "text": "Soy Martha, de la película ¿Quién teme a Virginia Woolf? Mi padre dejó pagada una cámara fría para sus semillas de manzano. Esta mañana me devolvieron el dinero y las semillas estaban tibias. Zama, ¿puedo dejar una en un rincón de la mesa helada mientras comes? Quiero tocarla antes de irme y saber que ya se está enfriando."
+    },
+    {
+      "voice": "Hester",
+      "text": "Martha, tu peux mettre ta graine dans ma cuillère pendant que je mange avec les doigts. Je voudrais un morceau de ce fruit avant qu’il gèle. Ce matin, c’est le prénom de ma mère que j’ai donné à Catherine. Elle a dit : « Oui, c’est bien toi. »"
+    },
+    {
+      "voice": "Zama",
+      "text": "Martha, pon la semilla en la esquina de la mesa. Giovanna, siéntate conmigo. Antes de servirle el muslo, me chupé un dedo y la mujer me vio. Le enseñé la otra mano para que viera que estaba limpia. Fue entonces cuando sacó los doce dólares."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Hester, metto lo scontrino a faccia in giù. Zama, quando torna quella donna glielo porgo con la mano bruciata. Dopo aver mangiato, il cane ha continuato a leccarmi il polso anche quando mi ero già lavata. Se la donna mi chiede della mano, non dirle del cane prima che io abbia risposto."
+    },
+    {
+      "voice": "Martha",
+      "text": "Gracias, Zama. La dejo en la esquina. Hester, quédate con tu cuchara. El empleado me pidió que firmara el reembolso y yo firmé con el nombre de mi padre sin que me lo pidiera. Hasta que me dio el dinero pensé que con eso volverían a encender la cámara."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Martha, ho appoggiato il palmo sul tavolo vicino al seme. Ora non sento quasi più la bruciatura, ma non sento bene neanche lo scontrino quando lo riprendo. Non l’avevo tenuto per riavere i soldi. Adesso non so cosa farò se è lei a offrirmeli."
+    },
+    {
+      "voice": "Hester",
+      "text": "Giovanna, si tu veux, je tiendrai le ticket à l’envers pendant que tu lui montres ta main. J’ai pris un morceau de fruit avec les doigts. Dans ma bouche il n’avait pas de goût, mais en léchant le jus sur mon poignet j’ai senti qu’il était acide. Dans le miroir, Catherine s’est essuyé le sien avant que je puisse voir s’il était mouillé."
+    },
+    {
+      "voice": "Zama",
+      "text": "Volvió la mujer. No le dije nada de tu mano, Giovanna. Di un mordisco al muslo y levanté un poco el plato para sacar el dinero. Ella puso un dedo en el borde y lo sostuvo. Ahora puedo sacar los billetes sin soltar el muslo, pero no sé si eso es lo que espera que haga."
+    },
+    {
+      "voice": "Martha",
+      "text": "Al tocar la semilla se me quedó pegada al dedo. La despegué con uno de los billetes del reembolso y la dejé otra vez en la mesa. Señora, ese billete no se lo estoy ofreciendo. No tenía a mano otra cosa tan fina."
+    },
+    {
+      "voice": "Martha",
+      "text": "Ya está fría. Si la mesa se descongela, no me la cambies de sitio, Zama. Esta mañana no me dejaron entrar hasta que ya habían apagado la cámara. Si la semilla se vuelve a calentar, quiero estar aquí para tocarla."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Hester, lo scontrino tienilo ancora tu. Signora, questa è la mano con cui ho aperto il cartone. Quando smette di tenere fermo il piatto di Zama, le faccio posto accanto a me. Mi sposta la sedia, ma non per sedersi: si china a guardare se c’è il cane."
+    },
+    {
+      "voice": "Zama",
+      "text": "No he movido tu semilla, Martha. Cuando la mujer se agachó, dejé el dinero debajo del plato y seguí comiendo. Ya no quedaba carne en el hueso, pero lo tuve un poco más en la boca para que me viera cuando se levantara."
+    },
+    {
+      "voice": "Hester",
+      "text": "Je tiens toujours le ticket à l’envers, Giovanna. J’ai mis un deuxième morceau de fruit dans la cuillère de ma mère et je l’ai présentée à Catherine. Elle m’a demandé mon nom sans quitter le fruit des yeux. Je lui ai dit de goûter d’abord, mais je n’ai pas lâché le manche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the emperor of every season in which a seed has ever germinated and the first flower that has chosen the climate in which it will grow, one being, not two. This year I have purchased all the winters of a neighboring universe."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The gardeners of that universe have discovered their trees can bear fruit throughout the year, but the fruit has no color at all. I have offered them a winter of my own making, in which only the fruit will freeze."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "They have found that each frozen fruit gives its own temperature to the seed. Their astronomers are cultivating an apple that requires a winter eleven million years long. I bought the first orchard without asking what the apple will taste like."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "One gardener has proposed opening a summer inside the apple before the rest of its winter has elapsed. I have ordered a million such summers, all with different suns. She is going to select the one in which a single bite can last until the next summer."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The gardener tasted the apple and selected a very short summer; she wants a second bite to be a separate pleasure. I have given her the orchard and asked her to keep one seed for me. The first autumn in a universe without winter is now hers to invent."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Martha",
+      "text": "If the table dries completely I wonder where she will put the banknote."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna",
+      "text": "I would like to smell her hand after a second meal."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Zama",
+      "text": "Do you still want the bone now that he is sitting there?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hester",
+      "text": "I hope she likes the taste enough to delay the experiment a little more."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hester",
+        "lang": "nl",
+        "line": "Mijn dochter vroeg hoe haar oma heette toen ze met mijn moeders lepel een hap nam. Ik zei mijn eigen naam. Ze vroeg of ik me op straat zou omdraaien als zij die naam riep. Ik wilde het meteen proberen, maar ze wilde eerst de lepel aflikken.",
+        "translation": "My daughter asked what her grandmother was called when she took a bite with my mother’s spoon. I said my own name. She asked if I would turn around in the street if she called out that name. I wanted to try it right away, but she wanted to lick the spoon clean first."
+      },
+      {
+        "id": "P2",
+        "voice": "Zama",
+        "lang": "es",
+        "line": "Cuando la mujer se fue, mi hijo me quitó el hueso de la mano; pensó que me dolía un diente. Al día siguiente me sirvió la carne deshuesada y se quedó sentado. Yo quería decirle que el hueso no me había hecho daño, pero él ya estaba comiendo de su plato. Lo miré hasta que levantó la cabeza.",
+        "translation": "When the woman left, my son took the bone out of my hand; he thought one of my teeth hurt. The next day he served me the deboned meat and stayed seated. I wanted to tell him that the bone had not hurt me, but he was already eating from his plate. I watched him until he lifted his head."
+      },
+      {
+        "id": "P3",
+        "voice": "Giovanna",
+        "lang": "es",
+        "line": "La primera vez que mi hija cocinó para mí, me tendió la mano antes de traer el plato. Le miré la palma por si se había quemado. Me acercó más la mano, hasta que pude oler por separado la cebolla y el jabón.",
+        "translation": "The first time my daughter cooked for me, she held out her hand to me before bringing the plate. I looked at her palm in case she had burned herself. She brought her hand closer to me, until I could smell the onion and the soap separately."
+      },
+      {
+        "id": "P4",
+        "voice": "Martha",
+        "lang": "es",
+        "line": "Cuando mi nieta encontró el billete debajo de una pata de la mesa, creyó que lo había puesto allí para que la semilla rodara hacia mí. Lo cambió de lado y extendió la mano. No quería la semilla; estaba esperando la primera gota. Me pidió que no enderezara la mesa hasta que cayera otra.",
+        "translation": "When my granddaughter found the banknote under one of the table legs, she thought I had put it there so that the seed would roll toward me. She moved it to the other side and held out her hand. She didn’t want the seed; she was waiting for the first drop. She asked me not to level the table until another one fell."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Martha",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Giovanna",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Hester",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Zama",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "es",
+  "line": "La primera vez que mi hija cocinó para mí, me tendió la mano antes de traer el plato. Le miré la palma por si se había quemado. Me acercó más la mano, hasta que pude oler por separado la cebolla y el jabón.",
+  "translation": "The first time my daughter cooked for me, she held out her hand to me before bringing the plate. I looked at her palm in case she had burned herself. She brought her hand closer to me, until I could smell the onion and the soap separately."
+}
