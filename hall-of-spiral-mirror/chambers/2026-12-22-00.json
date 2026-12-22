@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T00:00:00.000Z",
+  "summonedAt": "2026-12-22T00:03:14.297Z",
+  "summonedAtLocal": "2026-12-22T07:03:14.297+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Vincent",
+    "Fosca",
+    "Pedro Páramo",
+    "Robert Klein"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Vincent",
+      "text": "J’ai pris le nom de Vincent dans le film L’Emploi du temps. Dans ma glace, Hello Kitty Mahakali tient le sac pendant que je décolle le reçu de mon pouce. J’ai du gras jusque sous l’ongle. On m’a dit de ne pas rentrer avant d’avoir entendu le chien mâcher. Je voudrais pouvoir partir même s’il attend mon départ pour manger."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Ho preso il nome di Fosca dal film Passione d’amore. Nello specchio Caterina de’ Medici tiene la mia dentiera in mano. Il dentista ci ha messo tre denti che non ho mai avuto, anche se gli avevo detto di lasciare lo spazio. Caterina dice di non capire che cosa le chiedo e fa per infilarmela. Non voglio riprenderla. Voglio che mi lasci finire."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Pedro Páramo",
+      "text": "Tomé el nombre de Pedro Páramo, de la novela Pedro Páramo de Juan Rulfo. Cuando se oyó la risa, metí la mano en el bolsillo. La moneda que me dio mi padre para la cena del perro sigue tan caliente como cuando me la puso en la mano. Murió anteayer. Si la meto en la máquina no me la devuelve. Quiero pagar la cena con otra."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Ich habe mir den Namen Robert Klein aus dem Film Monsieur Klein geliehen. Seit gestern höre ich auf dem linken Ohr wieder. Das Erste, was ich gehört habe, war meine Schwester. Sie sagt, sie habe nichts gesagt. Ich habe meinen Küchenstuhl mitgebracht. Ich möchte, dass sich jemand links von mir daraufsetzt und mit mir redet. Bitte nicht lauter als sonst."
+    },
+    {
+      "voice": "Vincent",
+      "text": "Robert, je m’assieds à ta gauche, là où le chien ne me voit pas. Je te lis mon reçu sans hausser la voix : le poulet est payé, le reste du papier est blanc. Si tu entends le chien pendant que je parle, garde-le pour toi. Je veux pouvoir sortir sans que quelqu’un ait à rester à ma place."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Bis zu ‚bezahlt‘ habe ich dir zugehört, Vincent. Danach habe ich versucht, meine Schwester zu hören, während du noch gesprochen hast. Lass den Zettel bitte nicht hier. Sonst bitte ich den Nächsten, mir genau dasselbe vorzulesen."
+    },
+    {
+      "voice": "Pedro Páramo",
+      "text": "Robert, ¿puedo sentarme a tu izquierda cuando se levante Vincent? No traigo nada escrito. Acabo de meter otra moneda en la máquina y me la ha devuelto. Dice que el pollo ya está pagado. Mi padre no me dijo qué hacer con la suya si yo llegaba tarde."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Pedro, non voglio la sedia. Robert, mentre lui si siede posso continuare a parlarti da destra? Non ti chiederò che cosa hai sentito. Caterina aspetta che apra la bocca per riprendere fiato e allora mi avvicina la dentiera."
+    },
+    {
+      "voice": "Pedro Páramo",
+      "text": "Fosca, sigo de pie. Robert, si quieres que te hable desde aquí, no hace falta que te vuelvas. Mi padre solía dejarme la moneda en la mesa. La última vez me la puso en la mano y me sujetó la muñeca hasta que dije que sí."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Pedro, ich stelle den Stuhl dahin, wo du gerade stehst. Du kannst dich setzen, ohne weiterzuerzählen. Fosca, sprich ruhig von rechts weiter. Früher habe ich meiner Schwester immer auf die Lippen geschaut. Gestern habe ich zum ersten Mal geantwortet, ohne hinzusehen. Ich habe auch Ja gesagt. Erst da hat sie sich zu mir umgedreht."
+    },
+    {
+      "voice": "Vincent",
+      "text": "Je prends le reçu, Robert. Sur le palier, celui qui m’a envoyé m’appelle. Il ne me demande pas si le chien a mangé. Il me demande si je suis toujours là et je dis oui, le pied sur la première marche."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Robert, da qui riesco a dirtelo. Quando il dentista mi ha chiesto se mi stava bene, avevo in mano la ricevuta e ho detto: «È mia». Lui ha annuito. Adesso Caterina ha posato la dentiera sul tavolo e io ci ho messo sopra la mano. Non voglio che me la porti via."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Ich habe dich verstanden, Fosca. Du musst mir die Zähne nicht zeigen. Meine Schwester hat gestern nach meinem Ja ihre Tasche vom Küchenstuhl genommen. Als sie auf der Treppe war, hätte ich sie bitten können zu bleiben. Stattdessen habe ich mich auf den Stuhl gesetzt und ihn so gedreht, dass die Treppe links von mir war."
+    },
+    {
+      "voice": "Vincent",
+      "text": "Sur la troisième marche, j’entends deux petits coups derrière moi. J’essaie de faire le même bruit avec mes dents. Je pourrais dire au téléphone que c’était le chien. Je descends le reste des marches sans rappeler, avec le reçu dans la main."
+    },
+    {
+      "voice": "Pedro Páramo",
+      "text": "Me siento donde pusiste la silla, Robert. Dejo la moneda de mi padre en la mesa, donde él solía dejarla. La otra me la guardo para la cena de mañana. No te he pedido que recojas la de mi padre, pero te estoy mirando la mano."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Ho tolto la mano, Robert. Lascio la dentiera sul tavolo e batto l’unghia sui tre denti che ha aggiunto il dentista, uno alla volta. Non mi rispondere ancora. Ce n’è uno che avevo già e vorrei farti sentire anche quello."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that can stop every clock in existence, and the first interval to grow longer after all its clocks have stopped. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I stopped them all at once. Across the observable universe, one side of every astronomical transit continued without the other. People could see a star disappear behind a planet, but nowhere did it come out again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "On the far side of each planet, the stars are still shining. Between those who saw them disappear and those who never saw them disappear, there is now more time than either group knows what to do with."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "One planet has crossed the entire interval without casting a shadow. On the other side its people have an afternoon of light they have never seen before, although the star that lit it was lost on their side generations ago."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I started the clocks again. On that planet, anyone who wants to see the afternoon a second time must watch from a different place. Nobody has worked out where to stand to see it a third time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vincent",
+      "text": "I kept waiting for the click too. I missed that she had already gone where you'd asked."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fosca",
+      "text": "What I like is that she didn't need the teeth for the second tap."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Robert Klein",
+      "text": "She stopped to tie her shoe, and for a moment there was time for another yes."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pedro Páramo",
+      "text": "You were going to save the coin for its warmth. She spent it on light."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Vincent",
+        "lang": "pl",
+        "line": "Kiedy córka znalazła paragon, zapytała, czy pies wtedy zjadł. Na schodach poprosiłem, żeby zeszła niżej i dwa razy stuknęła zębami. Zeszła, a potem zawołała: «Chodź». Musiała powtórzyć, bo wciąż czekałem na stuknięcie.",
+        "translation": "When my daughter found the receipt, she asked whether the dog had eaten that time. On the stairs I asked her to go down farther and click her teeth twice. She went down, then called, ‘Come.’ She had to say it again because I was still waiting for the click."
+      },
+      {
+        "id": "P2",
+        "voice": "Fosca",
+        "lang": "it",
+        "line": "Mia figlia ha posato la dentiera nel bicchiere e al primo colpo il cane è venuto in cucina. La sera dopo ha battuto con l’unghia sul bicchiere vuoto. Stavolta mi sono alzata io. Il cane era già sotto il tavolo.",
+        "translation": "My daughter put the dentures in the glass, and at the first tap the dog came into the kitchen. The next evening she tapped the empty glass with her fingernail. This time I was the one who got up. The dog was already under the table."
+      },
+      {
+        "id": "P3",
+        "voice": "Pedro Páramo",
+        "lang": "it",
+        "line": "Mia nipote ha messo la moneta di mio padre nella macchina dopo che il cane aveva mangiato. Voleva che si accendesse la luce per poter vedere una vite che le era caduta sotto. L’ha trovata e me l’ha messa in mano. Era fredda.",
+        "translation": "My granddaughter put my father’s coin into the machine after the dog had eaten. She wanted the light to come on so she could see a screw she had dropped underneath it. She found it and put it in my hand. It was cold."
+      },
+      {
+        "id": "P4",
+        "voice": "Robert Klein",
+        "lang": "sv",
+        "line": "På nedersta trappsteget stannade min syster för att knyta skon, och jag sa ja en gång till. Hon drog åt knuten och gick ut. När min dotter kom hem drog hon stolen intill köksbordet. Det var då jag fick höra hur hon tuggar när hon tror att jag inte hör.",
+        "translation": "On the bottom step my sister stopped to tie her shoe, and I said yes one more time. She tightened the knot and went out. When my daughter came home she pulled the chair up to the kitchen table. That was when I got to hear how she chews when she thinks I can’t hear."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Vincent",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Fosca",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Robert Klein",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Pedro Páramo",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "it",
+  "line": "Mia nipote ha messo la moneta di mio padre nella macchina dopo che il cane aveva mangiato. Voleva che si accendesse la luce per poter vedere una vite che le era caduta sotto. L’ha trovata e me l’ha messa in mano. Era fredda.",
+  "translation": "My granddaughter put my father’s coin into the machine after the dog had eaten. She wanted the light to come on so she could see a screw she had dropped underneath it. She found it and put it in my hand. It was cold."
+}
