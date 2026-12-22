@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T16:00:00.000Z",
+  "summonedAt": "2026-12-22T16:01:09.906Z",
+  "summonedAtLocal": "2026-12-22T23:01:09.906+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Liliom",
+    "Ferdinand",
+    "Bárbara",
+    "Elena"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Liliom",
+      "text": "Soy Liliom, de la película Liliom de Fritz Lang. El perro que tengo debajo de la mesa acaba de comer. Cuando arrugo mi recibo, se levanta aunque ya no tenga hambre. Antes de que le pongas esa cara, quiero verlo acostarse otra vez."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "Je suis Ferdinand, de Pierrot le Fou. Depuis dimanche, j’ai dans la bouche le goût de ce que mon chien avale. Il est chez moi, mais quand vous avez dit que le vôtre venait de manger, j’ai senti du poulet froid. J’ai ma tasse sur moi. Est-ce que je peux lui donner de l’eau avec, pour voir si ça m’enlève le goût ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bárbara",
+      "text": "Soy Bárbara, de Doña Bárbara, la novela de Rómulo Gallegos. En el espejo veo a Catalina de Médicis con una llave en la mano. La mía abre la misma puerta desde hace treinta años, pero cada vez que vuelvo encuentro la cerradura un poco más abajo. Anoche tuve que arrodillarme. Liliom, ¿tu perro también se levanta cuando oye una llave, o sólo con el papel?"
+    },
+    {
+      "voice": "Elena",
+      "text": "Soy Elena, de la película Elena de Andréi Zviáguintsev. Mi madre dejó pagadas dos raciones de pollo para cada jueves. Una me la como yo. La otra me piden que la deje en la escalera, en este plato de acero que tiene su nombre debajo. Siempre me devuelven el plato limpio. Hoy quiero quedarme a ver quién se come el pollo."
+    },
+    {
+      "voice": "Bárbara",
+      "text": "Elena, ¿te pidieron que dejaras el plato o también que te fueras? Anoche, al arrodillarme, vi un círculo limpio en el polvo junto a mi puerta. Antes de abrir, arrastré el pie por encima. No quería que quien volviera con el plato supiera que yo lo había visto."
+    },
+    {
+      "voice": "Liliom",
+      "text": "Bárbara, si la llave suena del lado de dentro, se echa. Si suena del otro lado, araña la puerta. Ferdinand, pon tu taza sobre mi recibo para que no golpee la baldosa. No le llames; que beba si quiere."
+    },
+    {
+      "voice": "Elena",
+      "text": "No me pidieron que me fuera, Bárbara. La primera vez me quedé sentada más arriba y oí a alguien sentarse en el último peldaño. Ninguno de los dos se movió hasta que se enfrió el pollo. Hoy me voy a sentar en ese peldaño, con el plato a mi lado."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "Je pose ma tasse sur le reçu. J’ai senti l’eau froide à la place d’une dent que je n’ai plus, et le chien n’a pas encore baissé la tête. S’il boit, ne me le dis pas tout de suite, Liliom. Tout à l’heure, j’ai senti le poulet seulement après que tu m’en as parlé."
+    },
+    {
+      "voice": "Liliom",
+      "text": "Ferdinand, no te voy a avisar. Aparté la silla para dejarlo tranquilo y el perro se vino detrás de mí. Voy a salir un momento. Déjame la puerta abierta; no quiero que tenga que arañarla si quiere volver a entrar."
+    },
+    {
+      "voice": "Bárbara",
+      "text": "He metido mi llave sin girarla y alguien la ha empujado desde el otro lado hasta devolvérmela. La volví a meter, sólo un poco. Quería saber si seguía ahí, pero no quería que me abriera."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "Je retiens la porte avec mon pied. D’ici je ne vois plus ma tasse. Bárbara, quand tu as dit qu’on t’avait rendu la clé, j’ai senti du métal à la place de ma dent. Tu n’as pas dit avec quoi on te l’a repoussée. Ne me le dis pas non plus."
+    },
+    {
+      "voice": "Elena",
+      "text": "Desde este peldaño se oye tragar a quien está sentado arriba. Yo ya me había comido mi ración la primera vez, pero me quedaba un trozo entre los dientes y tardé en sacarlo. No había pensado que esa persona podía oírme. He puesto el plato donde tendrá que moverlo si quiere sentarse en el mismo sitio."
+    },
+    {
+      "voice": "Elena",
+      "text": "La persona que ha venido se ha sentado en el suelo. No ha tenido que mover el plato. Desde aquí sólo le veo la nuca. Me ha pedido que le quite el hueso al pollo, y cuando he metido los dedos he notado que por dentro todavía estaba caliente."
+    },
+    {
+      "voice": "Liliom",
+      "text": "Ya se ha echado, Ferdinand. Tiene la cabeza apoyada en tu zapato. Si necesitas sacar el pie, yo puedo sujetar la puerta desde aquí. Mi recibo puede quedarse donde está."
+    },
+    {
+      "voice": "Bárbara",
+      "text": "Me senté en el suelo y la cerradura me quedó a la altura del oído. Alguien del otro lado tosió y se levantó. Cuando oí que se iba, empujé la llave hasta que cayó dentro. Ahora quiero que vuelva a dármela. Si sólo quisiera entrar, habría girado la llave cuando todavía la tenía en la mano."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "Je garde mon pied où il est, Liliom. Apporte-moi ma tasse, s’il te plaît, sans y remettre d’eau. Je voudrais boire ce qui reste, même s’il n’y a qu’une goutte. Je ne veux toujours pas que tu me dises s’il a bu."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am one being, not two: the sovereign who has invented a hundred million species, and a purple creature that can take absolutely any shape but is best pleased by two dots and a crooked smile. Today I shall dress my entire empire in that face."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first creatures to accept the face were my stars. Astronomers have been horrified to discover that a star can now look pleased without increasing its temperature. One star has turned purple simply because it likes the colour. Its former planets are deciding whether they prefer purple daylight."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "A planet has complained that the new face doesn't have a nose. I have offered to give it a nose equal in size to the entire Andromeda galaxy. It has accepted and has already begun smelling a neighbouring universe."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The neighbouring universe smells of peaches, although it has never produced a single fruit. I have ordered a peach the size of a dwarf galaxy and sent it there in a small purple hat. I am dying to see what they put it on."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The hat has arrived without the peach. They tell me they have eaten it and are now wondering whether there is anything that could make the same smell come out of their own universe. I have sent them another hat, with absolutely nothing under it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bárbara",
+      "text": "I'll pull back a little the second time, if you like."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ferdinand",
+      "text": "I want to know what she tasted. I hope neither of you has to say."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elena",
+      "text": "I would be curious whether the next Thursday's portion had the same piece left over."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Liliom",
+      "text": "I'd pick up Ferdinand's shoe and see if it still felt warm."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ferdinand",
+        "lang": "fr",
+        "line": "J’ai repris ma tasse, je l’ai penchée et j’ai avalé. Ma fille a attendu que j’avale pour me la prendre. Je lui ai dit qu’elle était vide. Elle a tourné l’endroit mouillé du bord vers sa bouche.",
+        "translation": "I took back my cup, tilted it, and swallowed. My daughter waited for me to swallow before taking it from me. I told her it was empty. She turned the wet spot on the rim toward her mouth."
+      },
+      {
+        "id": "P2",
+        "voice": "Bárbara",
+        "lang": "pt",
+        "line": "Se acharem a minha chave do lado de dentro, não abram a porta. Sentem-se no chão e empurrem a chave pela fechadura até sentirem que eu a seguro. Não soltem logo. Quero ter que puxar duas vezes.",
+        "translation": "If you find my key on the inside, don't open the door. Sit on the floor and push the key through the lock until you feel me holding it. Don't let go right away. I want to have to pull twice."
+      },
+      {
+        "id": "P3",
+        "voice": "Liliom",
+        "lang": "pt",
+        "line": "Entreguei a xícara a Ferdinand, dobrei o recibo molhado e enfiei-o sob a porta. Ferdinand tirou o pé devagar e deixou o sapato no chão. O cão se levantou logo depois, mas foi atrás dele, não de mim. Se vierem buscar o recibo, tragam alguma coisa para segurar a porta.",
+        "translation": "I handed the cup to Ferdinand, folded the wet receipt, and slipped it under the door. Ferdinand took his foot out slowly and left the shoe on the floor. The dog got up shortly afterward, but went after him, not me. If you come for the receipt, bring something to hold the door."
+      },
+      {
+        "id": "P4",
+        "voice": "Elena",
+        "lang": "fr",
+        "line": "On m’a rendu l’assiette avec un morceau de poulet contre le bord. Je ne sais pas si on l’avait laissé pour moi. Le jeudi suivant, je suis descendue avec les deux portions.",
+        "translation": "The plate was returned to me with a piece of chicken against the rim. I don’t know whether it had been left for me. The following Thursday, I went downstairs with both portions."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ferdinand",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Liliom",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bárbara",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Elena",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "Se acharem a minha chave do lado de dentro, não abram a porta. Sentem-se no chão e empurrem a chave pela fechadura até sentirem que eu a seguro. Não soltem logo. Quero ter que puxar duas vezes.",
+  "translation": "If you find my key on the inside, don't open the door. Sit on the floor and push the key through the lock until you feel me holding it. Don't let go right away. I want to have to pull twice."
+}
