@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T19:00:00.000Z",
+  "summonedAt": "2026-12-22T19:01:40.229Z",
+  "summonedAtLocal": "2026-12-23T02:01:40.229+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Violette",
+    "Morvern Callar",
+    "Caterina de’ Medici",
+    "Val"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Violette",
+      "text": "Je m’appelle Violette, un nom que j’emprunte au film Violette Nozière. Je me suis mordu l’intérieur de la joue en mangeant debout. Il me reste un morceau de poulet dans ma boîte. Si une de vos chaises me choisit et que je me relève avant d’avoir fini, est-ce qu’elle pourra me suivre ?"
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Me llamo Morvern Callar, por la película Morvern Callar. Traje el cuenco de mi perro. Le enseñaron a sentarse para comer antes de que fuera mío. A veces se sienta delante del horno apagado. Violette, si una silla la sigue, ¿puede dejar que pase junto a mi perro? Quiero ver qué hace él sin tener que llamarlo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Caterina de’ Medici",
+      "text": "Mi chiamo Caterina de’ Medici, dal film La regina Margot. Ogni volta che mi alzo trovo la sedia in un punto diverso da quello in cui l’avevo trovata. Ho un gessetto blu. Violette, posso fare un segno per terra? Quando mi alzo mi dica dov’è il segno, non dove sono io."
+    },
+    {
+      "voice": "Val",
+      "text": "Sou Val, do filme Que Horas Ela Volta?. Vendi a última cadeira da cozinha ontem, mas fiquei com a almofada. O cachorro só começou a comer quando me sentei no chão. Caterina, posso pôr a almofada ao lado da sua marca? Quero ver se alguma cadeira vem buscá-la sem que eu me sente."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Val, ¿su perro empezó a comer en cuanto usted se sentó o esperó a que lo mirara? El mío acaba de sentarse al oír que ponían la mesa. Voy a dejar su cuenco boca abajo junto a la raya de Caterina. No quiero que lo llenen si lo eligen. Quiero ver si se levanta antes de que alguien le diga que puede."
+    },
+    {
+      "voice": "Caterina de’ Medici",
+      "text": "Sì, Val. Appoggi un angolo del cuscino sulla riga; dall’altra parte la riga finisce sotto la gamba anteriore della sedia. Morvern, per il momento resto in piedi. A casa, quando mi alzo, mi chiedono sempre perché l’ho fatto. Nessuno mi ha mai detto che cosa ha fatto la sedia subito prima."
+    },
+    {
+      "voice": "Violette",
+      "text": "Caterina, le trait dépasse de deux doigts du pied avant. Morvern, je laisserai passer la chaise entre votre chien et moi. Mais ma boîte a claqué quand je l’ai fermée et il a tourné la tête. Vous savez s’il attend que je la rouvre ou qu’on le félicite d’être resté assis ?"
+    },
+    {
+      "voice": "Val",
+      "text": "Morvern, ele começou a comer assim que minha mão tocou o chão. Eu ainda não tinha olhado para ele. Caterina, pus a ponta da almofada sobre o risco e fiquei em pé. Quando a caixa da Violette bateu, fui eu que dobrei os joelhos. Não sei se a cadeira já tinha se mexido."
+    },
+    {
+      "voice": "Caterina de’ Medici",
+      "text": "Val, quando ha piegato le ginocchia ho allungato la mano verso il suo gomito. È stato allora che mi sono seduta. Ora ho il tallone sulla riga. Violette, sta ancora guardando le due dita di prima? Se il mio piede le copre, me lo dica senza chiedermi di alzarmi."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Violette, no sé cuál de las dos cosas esperaba. He bajado la mano para coger el cuenco y se ha levantado antes de que yo lo tocara. Tiene una pata encima. He tirado un poco del borde y no ha apretado más fuerte. De todos modos he soltado el cuenco. Sigue boca abajo."
+    },
+    {
+      "voice": "Violette",
+      "text": "Caterina, je vois encore un doigt de bleu à gauche de votre talon. Je vais m’asseoir par terre et rouvrir ma boîte. Val, si je me relève d’un coup, ne me prenez pas par le coude. La dernière fois que quelqu’un l’a fait, j’ai dit merci avant de savoir si je voulais qu’on me retienne."
+    },
+    {
+      "voice": "Val",
+      "text": "Não vou pegar no seu braço, Violette. Caterina, um pé da cadeira está em cima da ponta da almofada. Não se levante por minha causa. Puxei de leve, como a Morvern fez com a tigela. Agora quero saber se a cadeira solta a almofada quando eu parar de puxar."
+    },
+    {
+      "voice": "Val",
+      "text": "Caterina, a cadeira tirou o pé quando parei de puxar. Peguei a almofada e vi que a marca ficou no lado em que eu costumava sentar. Deixei a almofada no chão de novo. Majestade, se quiser abaixar a cabeça para olhar, quer que eu segure a coroa ou que eu saia de perto?"
+    },
+    {
+      "voice": "Caterina de’ Medici",
+      "text": "Mi sono alzata. La sedia è oltre la ciotola. Ho del blu sotto il tallone e, prima di rimetterlo a terra, mi sono voltata per vedere se Violette mi stava ancora guardando. Val, prima di andarmene vorrei vedere da che parte si sedeva lei."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Caterina, mi perro quitó la pata del cuenco cuando usted se levantó. No fue detrás de la silla. Vino a oler la mano con que yo había tirado del borde. La tenía cerrada sin darme cuenta. Se la abrí para que viera que no había nada. Se ha sentado otra vez, más cerca."
+    },
+    {
+      "voice": "Violette",
+      "text": "Caterina, je vous ai vue vous retourner. J’ai voulu vous répondre et je me suis mordu la joue une deuxième fois. Quand je me suis relevée, Val ne m’a pas touchée. Une chaise est passée entre le chien et moi. J’ai dit « attends » la bouche pleine, avant de voir de quel côté elle allait."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the queen who possesses every conceivable throne, and the first chair that has learned to choose who sits on it. I have made an enormous parade ground out of the seats of seven thousand empires. They will walk around it themselves today. I am curious which of them will want to be sat on."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The thrones can follow whoever they please. Six of them have gone abroad together and returned with a dining table on their heads; it is a continent in size. I shall have the table set for a single guest of their choice. I am annoyed that the invitation was not addressed to me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "A delegation of three planets has arrived. Their inhabitants grow upside down, and have been treating the thrones' feet as the seat. The six thrones are arguing among themselves over which end of the table to turn upward. One of them has sent me a bill for its coronation. I was not aware until now that it had a crown."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I authorised the coronation. The throne turned the crown upside down and set it on my head, which has now become a seat for the upside-down monarchs. They tell me my hair is excellent upholstery. I should like to see the view from up there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Val, hold the crown for me. I want to look up at my own seat. The three monarchs see an entire continent of tiny blue hairs on which they are resting; one of them has begun to braid the roads between the hairs. I shall use that braid as my crown next time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Morvern Callar",
+      "text": "Did he keep his paw there when he heard the bag?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Caterina de’ Medici",
+      "text": "Vorrei sapere dove metterebbe la sedia il quarto giorno."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Violette",
+      "text": "I would have liked to see her face while she waited for you to sit."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Val",
+      "text": "Put your hands on the cushion again when you feel like it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Morvern Callar",
+        "lang": "nl",
+        "line": "Mijn dochter hield haar hand boven de lege voerbak. De hond legde zijn poot op haar hand. Ze vroeg of ze er nu wat in moest doen. Ik had de zak al open.",
+        "translation": "My daughter held her hand above the empty food bowl. The dog put his paw on her hand. She asked whether she should put something in it now. I already had the bag open."
+      },
+      {
+        "id": "P2",
+        "voice": "Violette",
+        "lang": "it",
+        "line": "Mia figlia mi ha sentita dire «aspetta» con la bocca piena. La sera dopo, mentre sparecchiavo, si è messa in bocca un pezzo di pane prima di dirmelo. Mi sono rimessa a sedere. Solo allora ha cominciato a masticare.",
+        "translation": "My daughter heard me say ‘wait’ with my mouth full. The next evening, while I was clearing the table, she put a piece of bread in her mouth before saying it to me. I sat back down. Only then did she start chewing."
+      },
+      {
+        "id": "P3",
+        "voice": "Val",
+        "lang": "nl",
+        "line": "Mijn dochter zette haar hiel in de afdruk van de stoelpoot. Ze vroeg of ik het kussen wilde vasthouden terwijl ze haar schoen aantrok. Voor ze wegliep klopte ze er twee keer op. Morgen wil ik zien of ze ook klopt als ik het kussen niet vasthoud.",
+        "translation": "My daughter put her heel in the imprint of the chair leg. She asked if I would hold the cushion while she put on her shoe. Before she walked away, she tapped on it twice. Tomorrow I want to see if she taps on it when I’m not holding the cushion."
+      },
+      {
+        "id": "P4",
+        "voice": "Caterina de’ Medici",
+        "lang": "it",
+        "line": "Mia nipote ha fatto una riga col mio gesso dove arrivava il suo tallone quando si sedeva. Il giorno dopo ha spostato la sedia in avanti e ha fatto un segno più lontano. Le ho detto che così non poteva sapere quanto fosse cresciuta. La terza mattina, prima che si svegliasse, ho spostato io la sedia di un dito all’indietro.",
+        "translation": "My granddaughter drew a line with my chalk where her heel reached when she sat down. The next day she moved the chair forward and made a mark farther away. I told her that this way she couldn’t know how much she had grown. On the third morning, before she woke up, I moved the chair one finger’s width backward myself."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Val",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Violette",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Morvern Callar",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Caterina de’ Medici",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Mia figlia mi ha sentita dire «aspetta» con la bocca piena. La sera dopo, mentre sparecchiavo, si è messa in bocca un pezzo di pane prima di dirmelo. Mi sono rimessa a sedere. Solo allora ha cominciato a masticare.",
+  "translation": "My daughter heard me say ‘wait’ with my mouth full. The next evening, while I was clearing the table, she put a piece of bread in her mouth before saying it to me. I sat back down. Only then did she start chewing."
+}
