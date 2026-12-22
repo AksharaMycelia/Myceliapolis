@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T04:00:00.000Z",
+  "summonedAt": "2026-12-22T04:04:49.392Z",
+  "summonedAtLocal": "2026-12-22T11:04:49.392+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Nelly Dean",
+    "Irène",
+    "Carmen Sotillo",
+    "François"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nelly Dean",
+      "text": "J’ai pris le nom de Nelly Dean dans Les Hauts de Hurlevent. Le chien a mangé le poulet. C’est dans ma bouche que ça a brûlé. Je lui ai ouvert la gueule pour chercher la brûlure. Je n’ai pas pensé à regarder la mienne. Le ticket est à moi, même si je ne sais pas qui a payé. Il reste un morceau dans la boîte. Je voudrais le manger pendant que quelqu’un me regarde, moi."
+    },
+    {
+      "voice": "Irène",
+      "text": "J’ai pris le nom d’Irène dans Europa ’51. Dans le miroir, Hello Kitty Mahakali tient mon sac par le fond, là où le gras traverse le papier. La personne qui me l’a donné m’a appelée. Je m’étais déjà retournée quand je me suis rendu compte que je n’avais pas compris le nom. Celui qui est écrit sur le sac est le mien. Je te regarderai manger, Nelly. Dis-moi quand tu es prête, mais sans dire mon nom. Je voudrais savoir si je me retourne."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "He tomado el nombre de Carmen Sotillo de Cinco horas con Mario. Desde que murió mi madre, su caja da las vueltas antes de que yo compre nada. La llave me la quedé yo. Nelly, quiero cerrar la caja mientras tú comes. No quiero que dejes de comer para que yo pueda cerrarla."
+    },
+    {
+      "voice": "François",
+      "text": "J’ai pris le nom de François dans Le Bonheur. Dans le miroir, Catherine de Médicis tient mon cahier ouvert avec un doigt posé sur une ligne vide. Chaque fois que j’essaie de me rappeler le nom que j’y avais écrit, ma main gauche se ferme. Irène, si tu te retournes, dis-le-moi après, pas pendant. Je voudrais savoir si ma main fait la même chose pour un nom que je n’ai jamais porté."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Je suis prête. Ferme ta caisse quand tu veux, Carmen. Je garde le ticket sous mon pouce. Je ne vous ai pas dit que j’avais donné un deuxième morceau au chien, juste pour voir si ça me brûlerait encore. Il n’en demandait pas. Si tu te retournes, je continuerai à manger."
+    },
+    {
+      "voice": "Irène",
+      "text": "J’attends que tu aies avalé pour le dire. Quand tu as dit que tu étais prête, j’ai regardé ta bouche. C’est quand tu as dit que le chien n’en demandait pas que je me suis retournée. J’ai regardé à hauteur de visage, pas par terre. La personne qui m’a donné le sac m’avait touché le coude. Je viens de m’en souvenir. Cette fois, personne ne m’a touchée."
+    },
+    {
+      "voice": "François",
+      "text": "Ma main était ouverte quand tu t’es retournée. Elle s’est fermée quand tu as dit que personne ne t’avait touchée. J’ai le coin de mon cahier dans le poing et Catherine a toujours le doigt sur la ligne. Irène, du côté où on t’a touché le coude, est-ce que tu tenais déjà le sac ?"
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "He cerrado la caja antes de que tragaras, Nelly. Ha caído una moneda dentro. Te he tendido la mano para que me dieras las vueltas, aunque acabo de oír dónde están. Mi madre tendía la mano así cuando volvía yo de comprar. No sé si tú me has visto hacerlo."
+    },
+    {
+      "voice": "Irène",
+      "text": "Oui. Je tenais déjà le sac de ce côté. Quand on m’a touché le coude, j’ai tendu l’autre main. C’est ce geste-là dont je me souvenais quand je disais qu’on m’avait donné le sac. Carmen, tu peux garder la tienne ouverte ? J’ai presque mis la mienne dedans quand tu l’as tendue."
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "Sí. La dejo abierta sobre la mesa. La llave está en la otra mano, pero he tenido que mirarla para estar segura cuando dijiste que casi me tocabas. Puedes poner tu mano encima. Si cierro los dedos, no esperes a que te suelte: tira de la tuya."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "J’ai vu ta main, Carmen. J’ai cru que tu voulais que je crache l’os dedans. J’avais déjà baissé la tête vers ta paume. Je l’ai posé sur mon ticket, du côté du prix. Le poulet était froid. C’est quand Irène s’est retournée que j’ai senti le sel."
+    },
+    {
+      "voice": "François",
+      "text": "J’ai tiré sur mon cahier. La page a tourné sous le doigt de Catherine. Elle touche le même endroit sur la page suivante. Je lui ai demandé pourquoi elle avait lâché. Elle n’a toujours pas levé le doigt."
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "Cuando bajaste la cabeza moví la mano hacia ti, Nelly. Habría recogido el hueso. De niña, después de contar las vueltas, mi madre me pasaba el papel de la carnicería para que yo lo tirara. Yo volvía a la cocina con el papel arrugado y decía que ya lo había tirado. Me gustaba el olor. Voy a dejar la llave al lado de tu ticket, pero no voy a limpiarte la mesa."
+    },
+    {
+      "voice": "François",
+      "text": "J’ai dit « Catherine », et ma main s’est ouverte. Le cahier est tombé. Elle a laissé son doigt à la même hauteur. J’ai mis ma paume dessous. J’ai dû regarder pour m’assurer qu’elle ne me touchait pas."
+    },
+    {
+      "voice": "Nelly Dean",
+      "text": "Je vais jeter l’os moi-même. Le ticket, je le garde. Je t’aurais demandé de te retourner encore une fois, Irène, si je n’avais pas déjà mangé le bout de peau qui me restait collé au pouce. Je ne sais pas de quel côté tu regardais."
+    },
+    {
+      "voice": "Irène",
+      "text": "Nelly, tu peux me le demander même si tu n’as plus rien dans la bouche. Je ne sais pas si je me retournerai. Carmen, je pose ma main sur la tienne. C’est moi qui ferme les doigts. Le sac tombe entre mes pieds. Avant même de le voir par terre, j’ai failli te remercier de me l’avoir donné."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the god who remembers every thing that has ever existed and the first thing whose existence he cannot remember, one being, not two. I am going to excavate my own arrival."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have opened the earliest memory in every galaxy. Each contains an object older than its entire universe, and none of these objects has a common shape. I have set them all in orbit around a star that was born this morning."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The star has reached its first memory. It contains the orbit I have just placed around it, with one of the objects missing. I have sent twelve expeditions to find the missing object, and a thirteenth to find what the star remembers instead."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "All twelve expeditions came back with the same object, but there is now a different gap in each of their own histories. The thirteenth brought me an instrument that can record a gap without recording what surrounds it. I am taking it to a place I have never been."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "There is a gap the size of my whole memory on a planet whose inhabitants have never heard of me. I have asked them to build something there without telling them what is missing. They have started with a very large swimming pool."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irène",
+      "text": "I didn’t expect anybody to get out of my pool with something in their hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Carmen Sotillo",
+      "text": "Did she remember which pocket? I would have asked her to put it back in the same one."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nelly Dean",
+      "text": "I want to hear how she got it, not how you paid for it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "François",
+      "text": "I am curious what happens when you call her from the chair and she doesn’t come."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "François",
+        "lang": "fr",
+        "line": "Quand ma fille m’a demandé de dire son nom, j’ai posé le doigt sur la ligne où elle l’écrivait d’habitude. Elle a fermé le cahier sur mon doigt. « Sans te lever », a-t-elle dit. C’est comme ça que j’ai appris qu’elle ne m’avait jamais entendu le dire quand nous étions dans la même pièce.",
+        "translation": "When my daughter asked me to say her name, I put my finger on the line where she usually wrote it. She closed the notebook on my finger. ‘Without getting up,’ she said. That’s how I learned that she had never heard me say it when we were in the same room."
+      },
+      {
+        "id": "P2",
+        "voice": "Carmen Sotillo",
+        "lang": "ca",
+        "line": "La meva néta em va dur un tros de paper net de la carnisseria. Li vaig dir que aquell no feia olor de res, i se’l va guardar a la butxaca. L’endemà me’l va tornar a donar sense haver passat per la botiga. Aquesta vegada no el vaig olorar fins que va marxar.",
+        "translation": "My granddaughter brought me a piece of clean paper from the butcher’s. I told her that one didn’t smell of anything, and she put it in her pocket. The next day she gave it back to me without having stopped by the shop. This time I didn’t smell it until she left."
+      },
+      {
+        "id": "P3",
+        "voice": "Nelly Dean",
+        "lang": "fr",
+        "line": "Ma petite-fille m’a demandé de regarder ailleurs pendant qu’elle mangeait. J’ai tourné la tête vers le chien, mais elle m’a dit que lui aussi avait besoin qu’on le laisse tranquille. Alors j’ai regardé mon assiette, et elle a commencé à m’expliquer comment elle avait eu le poulet. Je n’ai pas levé les yeux quand elle m’a dit que c’était moi qui l’avais acheté.",
+        "translation": "My granddaughter asked me to look elsewhere while she ate. I turned my head toward the dog, but she told me that he too needed to be left alone. So I looked at my plate, and she began to explain to me how she had got the chicken. I did not raise my eyes when she told me that I was the one who had bought it."
+      },
+      {
+        "id": "P4",
+        "voice": "Irène",
+        "lang": "fr",
+        "line": "Quand ma fille a lâché ma main à la piscine, j’ai dit merci. Elle a sorti la tête de l’eau pour me demander ce qu’elle m’avait donné. Je lui ai montré ma main vide. Elle y a craché l’eau qu’elle avait dans la bouche.",
+        "translation": "When my daughter let go of my hand at the pool, I said thank you. She lifted her head out of the water to ask me what she had given me. I showed her my empty hand. She spat the water she had in her mouth into it."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nelly Dean",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Irène",
+        "candidate": "P1"
+      },
+      {
+        "voice": "François",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Carmen Sotillo",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Quand ma fille a lâché ma main à la piscine, j’ai dit merci. Elle a sorti la tête de l’eau pour me demander ce qu’elle m’avait donné. Je lui ai montré ma main vide. Elle y a craché l’eau qu’elle avait dans la bouche.",
+  "translation": "When my daughter let go of my hand at the pool, I said thank you. She lifted her head out of the water to ask me what she had given me. I showed her my empty hand. She spat the water she had in her mouth into it."
+}
