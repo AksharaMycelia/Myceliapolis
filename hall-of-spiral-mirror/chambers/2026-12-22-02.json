@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T02:00:00.000Z",
+  "summonedAt": "2026-12-22T02:00:36.538Z",
+  "summonedAtLocal": "2026-12-22T09:00:36.538+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Arthur Seaton",
+    "Ellen Berent",
+    "Lucienne",
+    "Irene Redfield"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Arthur Seaton",
+      "text": "Je m’appelle Arthur Seaton. J’ai pris ce nom dans Saturday Night and Sunday Morning. Dans le miroir, je vois Hello Kitty Mahakali. Le reçu du poulet porte ma signature. Je n’étais pas chez moi quand on a livré le seau. En rentrant, j’ai trouvé le chien qui léchait le couvercle. J’ai gardé le reçu. Je voudrais savoir à qui on a demandé de signer."
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Je m’appelle Ellen Berent, de Leave Her to Heaven. Arthur, je n’ai rien signé non plus. Je me suis brûlé le pouce en ouvrant la boîte de poulet pour mon chien. La livreuse m’a donné son torchon et l’a laissé chez moi. Mon chien s’était levé avant qu’elle frappe. Si elle revient chercher son torchon, je voudrais reconnaître son pas sans attendre que le chien se lève."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lucienne",
+      "text": "Je m’appelle Lucienne, d’après Les Noces rouges. Ellen, moi aussi je me retourne avant qu’on frappe. Mon père avait payé d’avance pour qu’on me livre du pain. Depuis sa mort, j’ai déjà de la mie entre les dents quand le boulanger arrive. J’ai gardé le carton sur lequel mon père avait noté le jour de la livraison. Je voudrais entendre frapper une fois sans avoir à avaler."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Je m’appelle Irene Redfield, du roman Passing. Je vois Catherine de Médicis. Il me manque une dent. Quand elle dit mon prénom, je sens une dent à cet endroit, mais mon doigt ne trouve rien. J’ai apporté le verre où je laisse ma prothèse la nuit. Lucienne, est-ce que je peux lui demander de dire votre prénom ? Je voudrais savoir si je sens la dent quand elle parle à quelqu’un d’autre."
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Je peux sortir et frapper, Lucienne. J’allais vous demander si, de l’autre côté de la porte, j’ai le pas de la livreuse. Je ne sais même pas à quoi ressemble son pas : dans mon souvenir, le chien est déjà debout. Je laisse le torchon ici. Si vous m’entendez revenir, ne venez pas tout de suite m’ouvrir."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Ellen, je n’irai pas ouvrir. Je garde mon verre à la main. Une fois, j’ai demandé à mon dentiste de regarder. Il m’a dit d’ouvrir la bouche et la dent a disparu avant même que j’ouvre. J’ai ouvert quand même. Lucienne, je n’ai encore rien demandé à Catherine."
+    },
+    {
+      "voice": "Lucienne",
+      "text": "Irene, demandez-lui de dire mon prénom pendant qu’Ellen est encore dehors. Je ne savais pas que mon père l’avait écrit au dos du carton. C’est le boulanger qui me l’a montré quand j’ai voulu lui dire qu’il se trompait de maison. Ellen, je vous laisserai dehors le temps de passer la langue sur mes dents. Si j’avale, ne frappez pas une deuxième fois."
+    },
+    {
+      "voice": "Arthur Seaton",
+      "text": "Le livreur ne se souvient pas du visage. Il se souvient qu’on lui a demandé de fermer doucement pour ne pas réveiller le chien. Moi, j’attends que le chien aboie pour savoir qu’il y a quelqu’un. Ellen, si quelqu’un vous parle avant que vous ayez frappé, ne lui demandez pas son nom tout de suite. Écoutez d’abord ce qu’il vous demande de faire."
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "J’avais la main levée quand quelqu’un a dit : « De l’autre main. » C’est ce que la livreuse m’avait dit quand j’avais voulu prendre le torchon avec le pouce brûlé. Je n’ai pas reconnu la voix. J’ai changé de main et j’ai frappé une fois."
+    },
+    {
+      "voice": "Arthur Seaton",
+      "text": "Ellen, quand vous avez dit « de l’autre main », j’ai passé le reçu dans ma droite. Je signe de la gauche depuis que je me suis coupé l’index. Sur le reçu, le A est comme je le faisais de la droite. J’avais pris ça pour la preuve que je n’avais pas signé. Je tiens le papier de la droite depuis que vous avez parlé, et ne m’en suis aperçu qu’en voulant vous le montrer."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "J’ai demandé à Catherine de dire « Lucienne » pendant qu’Ellen était dehors. Elle l’a dit juste avant le coup. J’ai senti une dent du côté où il ne m’en manque aucune. J’ai essayé de les compter avec la langue et j’ai recommencé trois fois au même endroit. Le verre était sous ma bouche. Depuis que vous avez parlé, Arthur, je le tiens à deux mains."
+    },
+    {
+      "voice": "Lucienne",
+      "text": "J’ai entendu le coup sans avaler. La mie était toujours là. C’est quand Irene a dit qu’elle tenait son verre à deux mains que j’ai avalé. Irene, j’ai cru que vous alliez me le tendre et je ne voulais pas que vous me voyiez cracher dedans. Est-ce que vous y aviez seulement pensé ?"
+    },
+    {
+      "voice": "Arthur Seaton",
+      "text": "Je vais rappeler le livreur. Cette fois, je vais lui demander de quel côté on a posé le couvercle, s’il était encore là quand on l’a ouvert. Je le retourne toujours pour que le chien ait de quoi lécher pendant que je lui coupe sa part. Jusqu’ici, j’espérais que le livreur se souviendrait de quelque chose. Maintenant, j’ai peur qu’il me dise qu’on l’a retourné."
+    },
+    {
+      "voice": "Ellen Berent",
+      "text": "Je n’ai pas frappé une deuxième fois, Lucienne. J’ai gardé la main levée en attendant que la même voix me dise de la baisser. J’aurais obéi sans lui demander son nom. N’ouvrez pas pour le torchon. Je viendrai le chercher quand la porte sera déjà ouverte."
+    },
+    {
+      "voice": "Irene Redfield",
+      "text": "Non, Lucienne. J’avais peur que la dent tombe par terre. Mais quand vous avez dit que vous ne vouliez pas que je vous voie cracher, j’ai regardé au fond du verre pour voir s’il y avait de la mie. Je savais très bien que je ne vous l’avais pas tendu. Je le pose à l’envers."
+    },
+    {
+      "voice": "Lucienne",
+      "text": "Irene, laissez le verre comme ça. Le pain d’hier est toujours sur la table. Je l’avais gardé pour montrer au boulanger où il manquait de la mie. Ellen, j’ouvre, et je vais me couper une tranche du côté du trou. Si vous en voulez aussi, dites-le-moi avant de repartir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the surveyor who assigned a direction to every point in creation and the first direction he could not assign, one being, not two. This morning an ocean followed me inland without moving a drop of water."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The sea stayed inside its coasts. But when I finally went down to it, every inlet opened in the direction I had come from. There is now an unexplored shore along three thousand miles that every fisherman here can map from memory."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I sent a ship down a channel everyone here knows to be too narrow. It came back from the direction marked inland, carrying a message from an admiral who wanted me to stop walking. She was trying to establish longitude."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I stood still. The admiral took a bearing and found a coast within every degree of her instrument. She called for more ships, not to find out which reading was right, but because on the twenty-third coast it was the beginning of whale season."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I started walking again. The admiral let twenty-three fleets vanish and followed one whale into a direction I had not assigned. Yesterday I could have told her where to come back. Today I can only leave the harbor open."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Arthur Seaton",
+      "text": "I want to know which hand you held out. I like that you don’t say."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ellen Berent",
+      "text": "That crust is louder because she told you to eat it, even though she didn’t."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene Redfield",
+      "text": "She carried it out before you could tell her it was empty. I’m glad you didn’t send her back for the card."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucienne",
+      "text": "I like how sure she was you’d take a second bite."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lucienne",
+        "lang": "pt",
+        "line": "Minha neta me pediu a faca quando viu o buraco no pão. Achei que fosse cortar aquele pedaço fora. Ela passou manteiga por dentro do buraco, até onde a ponta da faca alcançava, e me pediu que mordesse do outro lado. Só senti o gosto da manteiga na segunda mordida.",
+        "translation": "My granddaughter asked me for the knife when she saw the hole in the bread. I thought she was going to cut that piece out. She spread butter inside the hole, as far as the tip of the knife could reach, and asked me to bite from the other side. I only tasted the butter on the second bite."
+      },
+      {
+        "id": "P2",
+        "voice": "Ellen Berent",
+        "lang": "nl",
+        "line": "Mijn dochter vroeg aan welke kant van de deur ik had gestaan. Ik wees naar de gang en ze deed de deur achter zich dicht. Toen ik mijn goede hand op de klink legde, zei ze: ‘Blijf maar eten.’ Ik at ook de korst; ik wilde weten of ze die kon horen.",
+        "translation": "My daughter asked which side of the door I had stood on. I pointed to the hallway and she closed the door behind her. When I put my good hand on the handle, she said, ‘Go on eating.’ I ate the crust too; I wanted to know whether she could hear it."
+      },
+      {
+        "id": "P3",
+        "voice": "Irene Redfield",
+        "lang": "pt",
+        "line": "No dia seguinte, a minha filha passou um cartão por baixo do copo virado e levou-o para o quintal com as duas mãos. Chamei-a da cozinha para lhe dizer que eu não tinha apanhado nada. Voltou sem o cartão e perguntou se eu queria o copo lavado. Pedi-lhe que o deixasse onde estava; só à noite fui ver onde o tinha deixado.",
+        "translation": "The next day, my daughter slid a piece of card under the overturned glass and carried it into the yard with both hands. I called to her from the kitchen to tell her that I hadn’t caught anything. She came back without the card and asked if I wanted the glass washed. I asked her to leave it where it was; only that night did I go to see where she had left it."
+      },
+      {
+        "id": "P4",
+        "voice": "Arthur Seaton",
+        "lang": "pt",
+        "line": "A minha filha pôs a tampa sobre o recibo para o vento não o levar. O cão lambeu o lado de cima, onde ela tinha pousado a mão. Eu ia dizer ao cão que era do outro lado. Em vez disso, estendi a minha.",
+        "translation": "My daughter put the lid on top of the receipt so the wind wouldn’t carry it away. The dog licked the upper side, where she had rested her hand. I was about to tell the dog it was on the other side. Instead, I held out mine."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Arthur Seaton",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ellen Berent",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Irene Redfield",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lucienne",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pt",
+  "line": "Minha neta me pediu a faca quando viu o buraco no pão. Achei que fosse cortar aquele pedaço fora. Ela passou manteiga por dentro do buraco, até onde a ponta da faca alcançava, e me pediu que mordesse do outro lado. Só senti o gosto da manteiga na segunda mordida.",
+  "translation": "My granddaughter asked me for the knife when she saw the hole in the bread. I thought she was going to cut that piece out. She spread butter inside the hole, as far as the tip of the knife could reach, and asked me to bite from the other side. I only tasted the butter on the second bite."
+}
