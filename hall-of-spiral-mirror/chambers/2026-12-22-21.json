@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T21:00:00.000Z",
+  "summonedAt": "2026-12-22T21:05:02.141Z",
+  "summonedAtLocal": "2026-12-23T04:05:02.141+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Gorodish",
+    "Shige",
+    "Lila Cerullo",
+    "Celestina"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Gorodish",
+      "text": "Je m’appelle Gorodish, de Diva. Il me reste un bout de poulet coincé dans une dent. J’ai gardé le ticket, mais j’aimerais bien manger une pêche sans que personne se serve de l’heure à laquelle je l’ai mangée."
+    },
+    {
+      "voice": "Shige",
+      "text": "Ich bin Shige aus Tokyo Story. Mein Hund hat das Huhn gefressen. Den Deckel habe ich behalten. Meine Mutter hat ihren Namen daraufgeschrieben, obwohl sie seit gestern nicht mehr aufstehen kann. Ich möchte wissen, wer ihr den Stift gebracht hat."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Mi chiamo Lila Cerullo, da L’amica geniale. Avevo chiuso il mio quaderno prima di entrare. Ora è aperto sulle ultime tre righe, tutte vuote, e ho l’inchiostro ancora fresco sul dito medio. Nello specchio Caterina de’ Medici tiene una mano chiusa. Prima di andarmene voglio vedere se ha lei la mia penna."
+    },
+    {
+      "voice": "Celestina",
+      "text": "Me llamo Celestina, de La Celestina. Tengo la palma quemada: agarré el cuenco antes de que el perro lo volcara. Cerré la caja del dinero con mi llave, pero ya han traído la cena de mañana. Quiero saber a quién va a mirar el repartidor cuando le diga que no la quiero."
+    },
+    {
+      "voice": "Celestina",
+      "text": "Gorodish, guarda el hueso donde no lo alcance el perro. El repartidor me preguntó cuánto pesaba el animal y se lo dije porque creí que era para calcular la ración. Cuando vuelva, voy a preguntarle para qué lo apuntó antes de decirle que no."
+    },
+    {
+      "voice": "Shige",
+      "text": "Lila, ich habe mich gefragt, wer meiner Mutter den Stift gebracht hat. Ich habe nicht daran gedacht, dass er jemandem fehlen könnte. Du kannst dir die Schrift auf dem Deckel ansehen. Ich möchte nur nicht, dass du mit dem Finger darüberfährst. Bei den letzten zwei Buchstaben ist die Tinte noch feucht."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Non tocco il coperchio. Ho asciugato il dito col polsino e richiuso il quaderno. Appena l’ho riaperto mi è tornato l’inchiostro sullo stesso dito. Non so più se le lettere bagnate ti dicono quando tua madre ha scritto. Dov’era il coperchio quando l’hai trovato?"
+    },
+    {
+      "voice": "Gorodish",
+      "text": "J’ai mordu dans la pêche. Le poulet s’est détaché de ma dent et je l’ai recraché dans mon ticket. Le noyau est dans ma poche, Celestina. Le chien a levé la tête et j’ai arrêté de mâcher pour voir vers quoi il allait se tourner."
+    },
+    {
+      "voice": "Gorodish",
+      "text": "J’ai avalé ma bouchée en regardant le chien. Je ne pourrais même pas dire quel goût elle avait. Je ne vends pas l’autre moitié. Shige, si ta mère aime les pêches, je peux t’en couper un morceau à emporter, mais je mange le mien ici."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Se Shige vuole portarne un pezzo a sua madre, possiamo incartarlo con un foglio del mio quaderno. Prendetelo all’inizio, non alla fine. Quando ho sollevato la copertina, Caterina ha aperto la mano. Tiene la penna dalla punta, come si fa per porgerla. La riconosco, ma non so se la sta porgendo a me."
+    },
+    {
+      "voice": "Celestina",
+      "text": "El repartidor ha vuelto. Ha extendido la mano al ver la llave, pero tenía los ojos puestos en el perro. He dejado el paquete entre los dos. Le he preguntado para qué apuntó el peso y ha dicho «once kilos», como si eso fuera lo que yo no recordaba."
+    },
+    {
+      "voice": "Shige",
+      "text": "Unter ihrem Wasserglas, Lila. Ich hatte ihr das Glas hingestellt, damit sie trinken kann, ohne mich zu rufen. Es war noch voll. Gorodish, schneid mir bitte ein Stück ab. Lass das Blatt im Heft, Lila. Ich lege den Pfirsich auf den Deckel. Wenn dabei etwas von ihrem Namen abgeht, bringe ich ihr den Deckel trotzdem zurück."
+    },
+    {
+      "voice": "Celestina",
+      "text": "Le he dicho que se lleve el paquete. Ha mirado al perro y el perro se ha apartado enseguida. Yo no me he apartado. Ha tenido que salir de lado, y al pasar me ha rozado la palma con el paquete. Estaba tibio."
+    },
+    {
+      "voice": "Gorodish",
+      "text": "J’ai posé le morceau sur le couvercle, Shige. Un peu de jus a coulé sur le nom. J’ai failli l’essuyer avec ma manche sans te demander. J’ai mangé ma part et j’ai gardé la peau dans ma bouche après avoir avalé le reste. C’est elle qui avait le goût de pêche."
+    },
+    {
+      "voice": "Lila Cerullo",
+      "text": "Caterina mi ha restituito la penna e ha chiesto uno straccio. Stavo ancora tenendo aperto il quaderno, perché pensavo che non avesse finito di scrivere. Voleva pulirsi il dito prima di chiedere una fetta di pesca. Le ho porto l’altro polsino."
+    },
+    {
+      "voice": "Shige",
+      "text": "Als ich ihr den Deckel hinhielt, zog meine Mutter den Stift aus meiner Hemdtasche. Sie musste nur warten, bis ich mich zu ihr herunterbeugte. Sie legte den Stift neben den Pfirsich und bat mich, wieder gerade zu stehen, damit sie beim Essen mein Gesicht sehen konnte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am one being: the emperor of every possible season, and a peach tree that has begun to grow fruits in a season which none of my calendars contains. The astronomers propose to extend the year. I would prefer to have an extra fruit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The fruit has grown enormously. It contains a different season in each half and a fifth season in the stone. Gorodish, you may pick it and eat it whenever you please. I shall be buying the next calendar from whichever creature is able to eat the stone."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The astronomers have offered to purchase the half that Gorodish has not yet eaten. They tell me the old year can be recovered from the deciduous trees, but no one knows how to make it smell of peaches. I have told them they must ask Gorodish. I am buying an enormous bottle of perfume from a year that hasn't happened."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The perfume seller has arrived smelling of twelve different springtimes. He has offered to buy back all our winters in exchange for a drop of my perfume. I have declined, but I will sell him a single winter at the very end of his own calendar. I want to hear what he sings while the peaches sleep."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The winter has grown seven snowflakes with a scent of its own. The perfumer has made me a bottle of it and charged me for the six that melted en route. I am keeping his invoice because the paper smells better than the perfume. Caterina, would you like the last slice of peach?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Shige",
+      "text": "I would like to share one with her when she is not looking at anyone."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gorodish",
+      "text": "I wonder what she smelled, not what she thought of you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lila Cerullo",
+      "text": "I wish I had that particular paper in which to wrap my peach."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Celestina",
+      "text": "I would invite him to sit down for that dinner."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Gorodish",
+        "lang": "es",
+        "line": "Mi hija me pidió el recibo para calzar una mesa que cojeaba. Le advertí que había escupido en él. Se lo acercó a la nariz y luego me pidió que levantara la mesa.",
+        "translation": "My daughter asked me for the receipt to shim a wobbly table. I warned her that I had spat into it. She brought it up to her nose and then asked me to lift the table."
+      },
+      {
+        "id": "P2",
+        "voice": "Lila Cerullo",
+        "lang": "ca",
+        "line": "Vaig deixar tres ratlles en blanc per a la meva filla i vaig posar la ploma damunt la llibreta. Va arrencar el full per portar-me un tros de préssec. Quan em va preguntar si volia que guardés el paper, li vaig dir que sí. Hi va embolicar el seu tros.",
+        "translation": "I left three lines blank for my daughter and put the pen on top of the notebook. She tore out the sheet to bring me a piece of peach. When she asked me if I wanted her to keep the paper, I told her yes. She wrapped her piece in it."
+      },
+      {
+        "id": "P3",
+        "voice": "Shige",
+        "lang": "sv",
+        "line": "Mamma såg på mig när hon åt persikan. Jag log för tidigt, innan hon hade tuggat färdigt. Hon lät nästa bit ligga tills jag såg ut som vanligt igen. Det tog längre tid än jag trodde.",
+        "translation": "Mom looked at me as she ate the peach. I smiled too soon, before she had finished chewing. She left the next piece where it was until I looked like myself again. It took longer than I thought."
+      },
+      {
+        "id": "P4",
+        "voice": "Celestina",
+        "lang": "es",
+        "line": "Cuando yo falte, si traen la cena a mi nombre, no hace falta que se la devolváis por mí. Aquella vez le dije al repartidor que no la quería. Al pasar me rozó con el paquete y extendí la mano. No alcancé a tocarlo otra vez.",
+        "translation": "When I am gone, if they bring dinner in my name, you don't have to give it back to them for me. That time I told the delivery man I didn't want it. As he passed, he brushed against me with the parcel and I held out my hand. I didn't manage to touch it again."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gorodish",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lila Cerullo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Shige",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Celestina",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Cuando yo falte, si traen la cena a mi nombre, no hace falta que se la devolváis por mí. Aquella vez le dije al repartidor que no la quería. Al pasar me rozó con el paquete y extendí la mano. No alcancé a tocarlo otra vez.",
+  "translation": "When I am gone, if they bring dinner in my name, you don't have to give it back to them for me. That time I told the delivery man I didn't want it. As he passed, he brushed against me with the parcel and I held out my hand. I didn't manage to touch it again."
+}
