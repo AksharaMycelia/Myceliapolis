@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T13:00:00.000Z",
+  "summonedAt": "2026-12-22T13:00:16.329Z",
+  "summonedAtLocal": "2026-12-22T20:00:16.329+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Trelkovsky",
+    "Gervaise",
+    "Jeanne",
+    "Alma"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Trelkovsky",
+      "text": "Je prends le nom de Trelkovsky, dans Le Locataire. Le livreur m’a laissé le double du reçu. Il y a l’empreinte rose de mon pouce dessus, à l’endroit où j’ai tenu le papier. Sur son écran, j’ai vu la même empreinte, mais sous la mention « a ri ». Je voudrais voir ce que son écran dit quand je touche le papier une deuxième fois."
+    },
+    {
+      "voice": "Gervaise",
+      "text": "Je m’appelle Gervaise, comme dans L’Assommoir, le roman de Zola. Hier, j’ai eu le goût du poulet dans la bouche une heure avant la livraison. Je n’en voulais plus quand il est arrivé. Le chien l’a mangé et, la nuit, j’ai eu mal au ventre de faim. J’ai apporté la boîte qui avait payé le repas. Trelkovsky, vous avez regardé l’écran avant ou après avoir touché le reçu ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je prends le nom de Jeanne, dans La Cérémonie. Depuis que le chien a mangé, je sens un morceau coincé entre deux de mes molaires, mais ma langue ne trouve rien. J’ai gardé l’os qu’il a laissé. Gervaise, est-ce que je peux le poser à côté de votre boîte, sans que vous l’ouvriez ?"
+    },
+    {
+      "voice": "Alma",
+      "text": "Je prends le nom d’Alma, dans Phantom Thread. Dans la glace, Catherine de Médicis porte les gants que j’ai dans ma poche. Son pouce dépasse du gant droit. J’ai recousu ce trou ce matin. Trelkovsky, si je vous prête le gant, voulez-vous toucher le reçu sans me dire si vous sentez le papier ?"
+    },
+    {
+      "voice": "Gervaise",
+      "text": "Oui, Jeanne. Posez l’os à côté de la boîte, du côté où je ne le vois pas. Je ne l’ouvrirai pas. Hier, j’étais persuadée d’avoir attendu le livreur sans bouger. C’est en me couchant que j’ai trouvé la marque de mes dents à l’intérieur de ma joue. Si vous me voyez mâcher, dites-le-moi."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Pour le moment, vous ne mâchez pas. Je pose l’os derrière la boîte et je serre les dents. Le morceau a changé de côté au moment où j’ai lâché l’os, avant que mes dents se touchent. Gervaise, ne me dites pas encore de quel côté vous vous êtes mordue."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Avant, Gervaise. Je regardais l’écran pour savoir à quel nom le repas avait été livré. Alma, j’enfile votre gant et je touche le coin blanc du reçu. Il n’y a pas de nouvelle empreinte. Sous « a ri », les douze dollars qui étaient déjà payés apparaissent maintenant à la ligne « pourboire ». Le livreur me demande si je veux payer le repas de nouveau."
+    },
+    {
+      "voice": "Alma",
+      "text": "Attendez avant de payer. J’ai laissé un bout de fil assez long pour que vous puissiez défaire la couture sans moi. C’est Catherine qui le prend entre ses dents. Gardez le gant. Je ne vais pas vous demander de l’enlever pour voir si elle a réussi."
+    },
+    {
+      "voice": "Alma",
+      "text": "Catherine a cassé le fil. J’ai entendu le même bruit ce matin, en cherchant mes ciseaux dans le tiroir. J’ai décidé de laisser le fil long après avoir entendu le bruit. Gervaise, je vous regarde comme vous l’avez demandé. Votre bouche ne bouge pas."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Je ne paie pas de nouveau et je garde le gant. Le livreur me montre où appuyer pour déclarer que je n’ai pas ri. Il me demande d’attendre qu’il ait compté l’argent dans sa poche. Je tiens mon pouce levé pendant qu’il compte."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Gervaise, c’est à gauche pour moi. Je passe un fil entre les deux dents. Le fil ressort propre et j’avale quelque chose sans l’avoir senti sur ma langue. L’os est toujours derrière la boîte ; est-ce que vous pouvez me le rendre sans le regarder ?"
+    },
+    {
+      "voice": "Gervaise",
+      "text": "Jeanne, tendez la main. Je regarde le couvercle pendant que je vous rends l’os. J’essuie mes doigts sur ma jupe, parce que j’ai envie de les lécher. Est-ce que quelqu’un a un morceau de pain qui n’a rien à voir avec les douze dollars ? Je voudrais en manger avant de savoir ce qu’il coûte."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Tenez, Gervaise. C’est le quignon que j’avais pris pour le retour. Vous pouvez l’emporter si vous préférez. Je sens quelque chose dans la fente de l’os que vous m’avez rendu. Cette fois, je n’ai pas envie de l’enlever."
+    },
+    {
+      "voice": "Gervaise",
+      "text": "Je mange tout de suite. Quand la croûte touche l’intérieur de ma joue droite, ça me fait mal. Je pousse le pain à gauche avec ma langue et je continue. Je voulais vous rendre la moitié, mais j’ai encore faim. Est-ce que vous en voulez, Jeanne ?"
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Il a compté douze. Je retire mon pouce sans toucher l’écran et je retourne le reçu. Je lui demande d’écrire au dos ce qu’il a entendu devant ma porte. Il écrit : « J’ai entendu le chien boire. »"
+    },
+    {
+      "voice": "Alma",
+      "text": "Trelkovsky, je voulais que vous gardiez le gant. Dès que vous avez dit que vous le gardiez, j’ai regardé la porte : j’allais vous y attendre pour vous voir l’enlever. Je pars la première. Je mets le gant gauche et je glisse ma main droite dans ma poche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am one being, not two: the empress who owns every possible colour, and the first creature to find one of them irresistibly funny. I have commissioned a sky in a colour no one has ever laughed at."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have put the new colour on the surface of the largest moon in my empire. It cannot be photographed, but every photograph of the moon taken before today has changed. I'm going to the old portrait galleries to see what it has done to my ancestors."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Every portrait of my ancestors has acquired the new colour in a different place. One of the painters has offered to charge me for having painted it a thousand years ago. I find the bill more beautiful than the portraits. I have commissioned him to paint in advance the dynasties of twenty thousand unborn moons."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The twenty thousand painters have started sending me portraits of moons that are extremely ugly. I suspect my appetite for this colour has crowded out a thousand other colours. I have paid for the entire exhibition to be put on the twenty thousand moons themselves, rather than in my galleries. They may do as they please with the paintings."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "One moon has turned its portrait around and discovered that the back of its canvas is a colour I do not own. I have asked the painter for the back of his next painting and told him to sell the front to somebody else."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Trelkovsky",
+      "text": "I would have liked to hear what she heard when the bowl hit the shop floor."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I wonder whether you wanted her to bite the bread again or wanted to feel it in your own mouth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gervaise",
+      "text": "I like that the sound of her chewing was worth calling her for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "The glove has had three hands in it now. I like the use your daughter found for it after hers."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Trelkovsky",
+        "lang": "nl",
+        "line": "Mijn dochter vond het bonnetje met de handgeschreven kant naar boven. Ze draaide het om omdat ze dacht dat het van de waterbak was. Ik nam haar mee naar de winkel, waar ze die bakken nog verkochten. Ze vroeg de verkoper of ze er eentje even op de tegelvloer mocht zetten.",
+        "translation": "My daughter found the receipt with the handwritten side up. She turned it over because she thought it was for the water bowl. I took her to the shop, where they still sold those bowls. She asked the shopkeeper if she could put one down on the tiled floor for a moment."
+      },
+      {
+        "id": "P2",
+        "voice": "Gervaise",
+        "lang": "nl",
+        "line": "Mijn dochter weekte mijn brood in melk toen bijten te veel pijn deed. Die avond at ze in de keuken de korst die ze ervan had afgesneden. Ik hoorde het vanuit mijn bed en riep haar. Ik vroeg haar of ze dichterbij wilde komen met de rest.",
+        "translation": "My daughter soaked my bread in milk when biting hurt too much. That evening in the kitchen she ate the crust she had cut off it. I heard it from my bed and called her. I asked her if she would come closer with the rest."
+      },
+      {
+        "id": "P3",
+        "voice": "Jeanne",
+        "lang": "nl",
+        "line": "Mijn kleindochter peuterde een broodkruimel uit de spleet in het bot en at hem op. Ik voelde niets tussen mijn tanden, ook niet toen ze slikte. Toen ik vroeg of ze het nog eens wilde doen, beet ze in de boterham die ik nog in mijn hand had.",
+        "translation": "My granddaughter picked a breadcrumb out of the crack in the bone and ate it. I felt nothing between my teeth, not even when she swallowed. When I asked if she would do it again, she bit into the slice of bread I still had in my hand."
+      },
+      {
+        "id": "P4",
+        "voice": "Alma",
+        "lang": "zh",
+        "line": "女儿把我剩下的那只左手手套里外翻过来，戴在右手上。她从院子里端回狗的水碗，摘下手套垫在碗底，好让碗不晃。我听见狗喝水，才发觉自己还在等她把手套还给我。",
+        "translation": "My daughter turned the left glove I had left inside out and put it on her right hand. She carried the dog’s water bowl back from the yard, took off the glove, and put it underneath the bowl so it wouldn’t wobble. Only when I heard the dog drinking did I realize I was still waiting for her to give me back the glove."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gervaise",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "nl",
+  "line": "Mijn kleindochter peuterde een broodkruimel uit de spleet in het bot en at hem op. Ik voelde niets tussen mijn tanden, ook niet toen ze slikte. Toen ik vroeg of ze het nog eens wilde doen, beet ze in de boterham die ik nog in mijn hand had.",
+  "translation": "My granddaughter picked a breadcrumb out of the crack in the bone and ate it. I felt nothing between my teeth, not even when she swallowed. When I asked if she would do it again, she bit into the slice of bread I still had in my hand."
+}
