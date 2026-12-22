@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T18:00:00.000Z",
+  "summonedAt": "2026-12-22T18:00:19.903Z",
+  "summonedAtLocal": "2026-12-23T01:00:19.903+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Fortunata",
+    "Barbara",
+    "Livia Serpieri",
+    "Bruno"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Fortunata",
+      "text": "Soy Fortunata, de Fortunata y Jacinta. Me quemé dos dedos con el aceite. Ya no siento el calor con ellos. Llevo la llave de la caja que paga la comida del perro. En cuanto giro la llave, él se levanta. Hoy quiero darle de comer sin abrir la caja."
+    },
+    {
+      "voice": "Barbara",
+      "text": "Je suis Barbara, du film Barbara de Christian Petzold. Quand je ferme la bouche, j’entends ma fille dire mon prénom. De son vivant, elle ne m’a jamais appelée comme ça. J’ai apporté son cahier d’école. Je voudrais que quelqu’un l’ouvre à une page que je n’ai pas encore lue."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Sono Livia Serpieri, da Senso. Quando il cane finisce di mangiare, mi trovo un pezzetto di cartilagine fra i denti. Ho lo scontrino della prima volta. Oggi vorrei che qualcuno gli mettesse il piatto a terra senza dirmi quando."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Sou Bruno, de L’Enfant. Devolveram-me uma moeda quando o cão acabou de comer. Ainda sinto o peso dela na palma da mão, mesmo quando está no bolso. Quero que alguém gaste a moeda antes de eu ir embora. Só não me diga o que comprou."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Barbara, ti apro io il quaderno. Ci lascio il mio scontrino per tenere il posto. Da quando ti ho sentita parlare tengo la bocca aperta. Finora quella cartilagine l’ho sempre mandata giù."
+    },
+    {
+      "voice": "Barbara",
+      "text": "Laisse ton ticket là, Livia. C’est la page où elle a écrit les noms des gens qui pouvaient venir la chercher à l’école. Il y a le nom de la voisine, pas le mien. J’ai fermé la bouche en lisant ça. J’ai entendu mon prénom et, pour la première fois, j’ai eu envie de ne pas répondre."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Fortunata, deixo a moeda ao lado da tua chave. Se a gastares, não me tragas o talão. Já tirei a mão da mesa, mas ainda tenho a palma virada para cima. Ainda não sei se quero que deixe de pesar."
+    },
+    {
+      "voice": "Fortunata",
+      "text": "Me guardo la moneda, Bruno. La llave se queda en la mesa. La he dejado tan despacio que el perro sigue echado. La primera vez que saqué dinero de la caja para comer yo, también se levantó."
+    },
+    {
+      "voice": "Fortunata",
+      "text": "Ya gasté la moneda, Bruno. Me ofrecieron cambio y dije que no. Volví con la mano cerrada de todos modos. El perro vino a olerla y se fue sin mirarme a la cara. Cuando abro la caja siempre me mira."
+    },
+    {
+      "voice": "Barbara",
+      "text": "Fortunata, quand le chien est venu sentir ta main, j’ai soulevé le cahier pour qu’il le sente aussi. Je viens de voir que mon pouce cachait la moitié du nom de la voisine. Elle avait un double de mes clés. Les jours où je rentrais tard, ma fille savait chez qui sonner."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Barbara, puoi tenerti lo scontrino. Esco nel corridoio e chiudo la porta. Fortunata, non chiamarmi neanche se il cane non tocca il piatto. È proprio in quel caso che di solito torno a controllare."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Ainda sinto o peso, mas já não sinto a borda da moeda. Quando disseste que não aceitaste o troco, dei por mim a estender-te a mão. Não abras a tua, Fortunata, mesmo que eu te peça."
+    },
+    {
+      "voice": "Fortunata",
+      "text": "Barbara, ¿me guardas la llave? No voy a abrir esta mano, Bruno. Con la otra puedo sostener el plato, pero no sé si quema. He probado la comida con el labio. Hasta hoy dejaba que él la probara primero."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Encostei as costas da mão ao fundo do prato. Do lado em que lhe toquei, está frio. É a palma que me arde. Não tires o prato por minha causa, Fortunata."
+    },
+    {
+      "voice": "Barbara",
+      "text": "Je prends la clé, Fortunata. Je l’enveloppe dans le ticket de Livia pour qu’elle ne tinte pas dans ma poche. La voisine faisait pareil avec le double de chez moi ; ma fille me l’a montré un jour où j’avais cru que personne n’était entré. J’ai envie de lui demander à laquelle des deux l’idée était venue."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Dal corridoio non ho sentito il piatto. Ho trovato la cartilagine e l’ho sputata sul davanzale. Fortunata, quando rientro vorrei un po’ di quella cena su un piatto mio. Non aspettare che finisca lui per darmela."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress of every instrument that can be built, and the first creature to possess bones that resonate at a pitch no instrument can produce. I have spent seven hundred galaxies' worth of brass on tuning forks. None of them ring when I strike them. My teeth have begun to ring instead."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have decided to sell the silent tuning forks to a civilization that has no ears yet. In return they have sent a little hammer. I strike my own tooth with it, and every piece of unworked brass in their galaxy turns the colour of a ripe apricot."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The brass merchants have found that they can charge more for the colour than for the metal. They have started buying up the shadows of apricots. I would like to hear my tooth played in their concert hall, but they have given me an invoice for a shade I cannot see."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I paid the invoice for the colour and had the musicians remove the entire brass section. Two thousand years later their first ear developed on the outside of a trumpet. It has sent me a recording of a fruit ripening. I don't like the recording; I want to buy the trumpet."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The trumpet has refused my offer. I have bought the concert hall instead, and made the trumpet its principal listener. I am going to have a new tooth fitted by the trumpet's own dentist. I want one that sounds like a green apricot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I hope they give you the piece with the most flavour, not the one that is easiest to chew."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barbara",
+      "text": "Je me demande ce qu'elle a entendu cette fois."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno",
+      "text": "I want to eat the fruit from that particular tree."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fortunata",
+      "text": "I wonder if he liked it better cold."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Livia Serpieri",
+        "lang": "it",
+        "line": "Quando cucinerete per me, chiedetemi se è buono prima di chiedermi se riesco a masticarlo. Oggi ho sputato la cartilagine sul davanzale. Ci sono tornata perché non ne avevo sentito bene il sapore.",
+        "translation": "When you cook for me, ask me whether it’s good before asking me whether I can chew it. Today I spat the cartilage onto the windowsill. I went back there because I hadn’t tasted its flavor properly."
+      },
+      {
+        "id": "P2",
+        "voice": "Barbara",
+        "lang": "fr",
+        "line": "Ma fille a enveloppé le double de la clé dans du papier et me l’a mis dans la main. J’ai cru qu’elle me montrait comment rentrer sans faire de bruit. Elle s’est recouchée et m’a demandé de ressortir. Cette fois, j’ai attendu d’être de l’autre côté de la porte pour lui dire au revoir.",
+        "translation": "My daughter wrapped the spare key in paper and put it in my hand. I thought she was showing me how to come home without making noise. She lay back down and asked me to go out again. This time, I waited until I was on the other side of the door to say goodbye to her."
+      },
+      {
+        "id": "P3",
+        "voice": "Fortunata",
+        "lang": "ca",
+        "line": "Al meu fill li vaig ensenyar a tastar amb el llavi el menjar del gos. Una nit el gos se li va adormir amb el morro damunt del peu. El meu fill es va menjar tot el que hi havia al plat, fred, sense moure el peu.",
+        "translation": "I taught my son to taste the dog's food with his lip. One night the dog fell asleep with its muzzle on his foot. My son ate everything on the plate, cold, without moving his foot."
+      },
+      {
+        "id": "P4",
+        "voice": "Bruno",
+        "lang": "fr",
+        "line": "J’ai demandé à mon fils de dépenser une pièce sans me dire ce qu’il avait acheté. À son retour, il m’a mis un noyau dans la main. Je l’ai mis dans ma bouche pour le peu de chair qui restait dessus. Il m’a demandé de le lui rendre parce qu’il avait déjà creusé le trou.",
+        "translation": "I asked my son to spend a coin without telling me what he had bought. When he returned, he put a fruit pit in my hand. I put it in my mouth for the little bit of flesh that was left on it. He asked me to give it back to him because he had already dug the hole."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bruno",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Barbara",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Fortunata",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "J’ai demandé à mon fils de dépenser une pièce sans me dire ce qu’il avait acheté. À son retour, il m’a mis un noyau dans la main. Je l’ai mis dans ma bouche pour le peu de chair qui restait dessus. Il m’a demandé de le lui rendre parce qu’il avait déjà creusé le trou.",
+  "translation": "I asked my son to spend a coin without telling me what he had bought. When he returned, he put a fruit pit in my hand. I put it in my mouth for the little bit of flesh that was left on it. He asked me to give it back to him because he had already dug the hole."
+}
