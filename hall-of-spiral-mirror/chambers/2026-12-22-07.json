@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T07:00:00.000Z",
+  "summonedAt": "2026-12-22T07:00:28.370Z",
+  "summonedAtLocal": "2026-12-22T14:00:28.370+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Jean Harrington",
+    "Asami Yamazaki",
+    "Sophie",
+    "Verónica"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Jean Harrington",
+      "text": "Je m’appelle Jean Harrington, du film The Lady Eve. L’homme qui a ouvert le compte est mort, mais il est toujours débité à midi. C’est à ce moment précis que mon ventre se met à gargouiller. J’ai gardé le premier reçu. J’aimerais manger quelque chose avant le prochain prélèvement."
+    },
+    {
+      "voice": "Asami Yamazaki",
+      "text": "Mi chiamo Asami Yamazaki, dal film Audition. Il cane mi ha morso il pollice mentre gli aprivo il secchiello e da allora con quel dito non sento più il caldo. C’è ancora un pezzo di pollo sul fondo. Prima che qualcuno lo mangi, vorrei che lo toccasse e mi dicesse se scotta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je m’appelle Sophie, du film La Cérémonie. Chez moi, quand le chien a bu, j’ai senti l’eau froide à l’endroit où on m’a arraché une dent la semaine dernière. Je lui ai enlevé sa gamelle alors qu’il buvait encore. Je l’ai sous le bras et j’aimerais la lui rendre ce soir."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Me llamo Verónica, de la película La mujer sin cabeza. Catalina de Médici tiene mi muestrario de pintura. Mi hija raspó una de las muestras hasta que se vio el cartón. Cuando cierro los ojos todavía veo el color que quitó. Quiero que Catalina me devuelva el muestrario sin retocar esa muestra."
+    },
+    {
+      "voice": "Asami Yamazaki",
+      "text": "Sophie, il mio ha continuato a mangiare mentre mi usciva sangue dal pollice. Ho tenuto il coperchio: c’è ancora la piega che ci ho fatto col dito. Jean, puoi prendere il pezzo, ma dimmi se scotta prima di mettertelo in bocca. Non voglio doverlo capire da come mastichi."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Asami, a mi hija le sostuve el cartón mientras raspaba. Luego tiré el polvo; no sabía que había ido a buscar un sobre. Catalina acaba de pasar el dedo por la muestra. Si me devuelve el muestrario, quiero que me deje ver el dedo antes de limpiárselo."
+    },
+    {
+      "voice": "Jean Harrington",
+      "text": "Ça ne brûle pas, Asami. J’ai touché le côté qui était contre le fond. En tendant la main, j’ai sorti mon reçu sans m’en rendre compte. Je le remets dans ma poche. Mon ventre n’a pas fait de bruit, mais je vais prendre une bouchée."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Asami, le mien est allé boire dans la soucoupe d’un pot de fleurs après que je lui ai enlevé sa gamelle. J’ai senti le froid de nouveau et j’ai vidé la soucoupe aussi. Il m’a suivie jusqu’à l’évier."
+    },
+    {
+      "voice": "Jean Harrington",
+      "text": "J’ai avalé. Je n’ai toujours pas faim, mais je veux le bout de peau qui reste sur le morceau. Je viens de m’essuyer les doigts au dos du reçu. Jusqu’ici, je prenais soin de ne pas le tacher."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Jean, Catalina se limpió el dedo en el reverso del muestrario y me lo devolvió. La mancha es más oscura que el color que veo cuando cierro los ojos. La tapé con el pulgar sin pensarlo. No quiero que mi hija crea que guardé un poco de polvo para mí."
+    },
+    {
+      "voice": "Asami Yamazaki",
+      "text": "Jean, stavo per infilare il pollice sotto il pezzo per controllare. Con quello non avrei sentito niente. Sophie, quando gli ridai la ciotola, posso tenerla io da sotto? Se mi fa male la mano, non gliela tolgo. Te lo dico."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Oui. À l’évier, j’ai essayé de lui donner de l’eau tiède dans le creux de ma main. Il a bu et j’ai senti le froid quand même. Prends la gamelle, je vais ouvrir le robinet froid."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Je te tends la gamelle pleine, Asami. J’ai senti le froid pendant que je la remplissais, avant que le chien puisse boire. J’ai avancé l’autre main pour l’écarter et il m’a léché l’index. Je garde cette main sur ma jambe."
+    },
+    {
+      "voice": "Asami Yamazaki",
+      "text": "Sophie, mi fa male. Credevo che la ciotola sarebbe diventata più leggera mentre beveva, invece il cane la spinge in giù col muso. La appoggio sul pavimento e sfilo il pollice piano. Spinge ancora."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Al quitar el pulgar me quedó polvo en la yema. Mi hija abrió el sobre debajo de mi mano. Le dije que todavía quedaba un poco en el cartón, pero no movió el sobre. Me pidió que abriera la mano entera para ver si me había manchado en otra parte."
+    },
+    {
+      "voice": "Jean Harrington",
+      "text": "J’ai mangé la peau. À midi, mon ventre a gargouillé. Je savais qu’il ne restait plus rien dans le seau et qu’Asami n’avait pas fini avec la gamelle. J’ai quand même attendu qu’elle se lève, le reçu dans ma poche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the astronomer who can distinguish every wavelength that has ever existed and the first creature to grow an eye for a color no star can emit, one being, not two. I have ordered a sky in which that color can occur."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The color appeared in the new sky. The inhabitants could not see it, but eleven million of them simultaneously invented a new kind of ornament and wore it across their foreheads. My eye has developed a taste for the space between pairs of those ornaments."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "One jeweler from that civilization has made me a pair of ornaments forty million light-years apart. They are not in the sky simultaneously from any known point of view. I want her to build the second pair farther apart, and to tell me when she considers them finished."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "She says the second pair will not be finished until one ornament has been lost. I have paid her for four more pairs. I do not want a map of where they are; I want to be shown how the lost one changes the color of the one that remains."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The lost ornament has given the remaining one a shade of blue I would never have selected. I have bought the jewelers a constellation of their own, not in exchange for another ornament. I want them to discover what else they enjoy making."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean Harrington",
+      "text": "I like that the amount mattered just as the bit of paper did."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Verónica",
+      "text": "I would like to know whether that shade of white has a name of its own."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Asami Yamazaki",
+      "text": "I want to hear whether the second sound is different."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "I am interested in where she puts her finger tomorrow."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Verónica",
+        "lang": "ja",
+        "line": "娘が指輪の下も見せてと言うので、何年かぶりに指輪を外した。娘は私の指に残った白い跡を親指で押した。指輪を封筒に入れ、表に私の旧姓を書いた。",
+        "translation": "When my daughter asked me to show her underneath the ring too, I took it off for the first time in years. She pressed her thumb against the white mark left on my finger. She put the ring in the envelope and wrote my former surname on the front."
+      },
+      {
+        "id": "P2",
+        "voice": "Sophie",
+        "lang": "ca",
+        "line": "La meva filla posava un dit a terra al costat de l’abeurador. Jo li deia que s’apartés, que el gos volia beure. Un dia, amb l’abeurador buit, el gos el va empènyer fins que li va tocar el dit i se’n va anar. L’endemà vaig deixar l’abeurador un pam més lluny de la paret.",
+        "translation": "My daughter used to put a finger on the floor beside the water bowl. I would tell her to move away, that the dog wanted to drink. One day, with the bowl empty, the dog pushed it until it touched her finger, and then he went away. The next day I left the bowl a handspan farther from the wall."
+      },
+      {
+        "id": "P3",
+        "voice": "Asami Yamazaki",
+        "lang": "ja",
+        "line": "孫はへこんだ蓋を裏返して、犬の皿の下に置いた。犬が鼻で皿を押すと、私が蓋をへこませたときと同じ音がした。私は皿に添えていた手を引っ込めた。孫は犬が飲み終わるのを待ってから、自分で皿を押した。",
+        "translation": "My grandchild turned the dented lid over and put it under the dog’s bowl. When the dog pushed the bowl with its nose, it made the same sound as when I dented the lid. I pulled away the hand I had been holding against the bowl. My grandchild waited until the dog finished drinking, then pressed the bowl themself."
+      },
+      {
+        "id": "P4",
+        "voice": "Jean Harrington",
+        "lang": "nl",
+        "line": "Mijn dochter vouwde het bonnetje op en schoof het onder de korte tafelpoot. Ze had het bedrag gelezen; ik dacht dat ze zou opstaan om een ander stukje papier te halen. Ze bleef zitten en vroeg om het laatste stuk kip. Ik kon het aangeven zonder op te staan.",
+        "translation": "My daughter folded up the receipt and slid it under the short table leg. She had read the amount; I thought she would get up to fetch another bit of paper. She stayed seated and asked for the last piece of chicken. I could pass it to her without getting up."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jean Harrington",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Verónica",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Asami Yamazaki",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "ca",
+  "line": "La meva filla posava un dit a terra al costat de l’abeurador. Jo li deia que s’apartés, que el gos volia beure. Un dia, amb l’abeurador buit, el gos el va empènyer fins que li va tocar el dit i se’n va anar. L’endemà vaig deixar l’abeurador un pam més lluny de la paret.",
+  "translation": "My daughter used to put a finger on the floor beside the water bowl. I would tell her to move away, that the dog wanted to drink. One day, with the bowl empty, the dog pushed it until it touched her finger, and then he went away. The next day I left the bowl a handspan farther from the wall."
+}
