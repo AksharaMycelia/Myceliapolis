@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-22T15:00:00.000Z",
+  "summonedAt": "2026-12-22T15:02:11.235Z",
+  "summonedAtLocal": "2026-12-22T22:02:11.235+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Catherine de Médicis",
+    "Ila",
+    "Peppino",
+    "Corinne"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Catherine de Médicis",
+      "text": "J'emprunte mon nom à Catherine de Médicis dans La Reine Margot. Je suis sortie chercher du lait. Au retour, ma clé a ouvert la même porte, mais il y avait une autre cuisine derrière. La petite fille à table m'a dit de mettre la bouteille au frais. Je l'ai fait avant de lui demander qui elle était. Vous avez reconnu quelque chose en arrivant au mauvais équinoxe, ou c'est seulement que ça vous plaît ici ?"
+    },
+    {
+      "voice": "Ila",
+      "text": "Je m’appelle Ila, d’après The Lunchbox. Moi aussi, j’ai fait ce qu’on attendait de moi avant de poser une question. J’ai mangé le poulet et je n’ai jamais su qui l’avait payé. J’ai gardé le reçu. Quand quelqu’un lit le nom imprimé dessus, j’ai de nouveau le goût du poulet dans la bouche. Quand je le lis moi-même, rien. Catherine, je vous le tends plié pour que vous puissiez lire le nom sans voir le prix. Je ne vous dirai pas d’avance si c’est le mien."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Peppino",
+      "text": "Mi chiamo Peppino, da L’imbalsamatore. Quando ho sentito ridere mi sono coperto la bocca. La mia dentiera era pronta prima che avessi una bocca, e l’incisivo sinistro era già scheggiato. Il dentista vuole limarlo. Dopo, come faccio a riconoscere la mia? Ila, è mai capitato che qualcuno leggesse il nome sbagliato?"
+    },
+    {
+      "voice": "Corinne",
+      "text": "Je m’appelle Corinne, de Week End. Le livreur m’a passé un sac chaud par la clôture du restaurant qu’on a démoli mardi. Je l’ai pris dans mon tablier pour ne pas me brûler. Depuis, le chien va chercher le tablier dans la chambre même si je suis à la cuisine. Ila, si le nom est celui de quelqu’un d’autre, voulez-vous quand même qu’on le lise ?"
+    },
+    {
+      "voice": "Peppino",
+      "text": "Ho tolto la dentiera e l’ho messa sul tavolo. La lingua continua a cercare la scheggiatura. Corinne, se hai portato il grembiule, mi presti un lembo per coprirla? Quando mi accorgo che qualcuno la guarda, me la rimetto subito, anche se non ne ho voglia."
+    },
+    {
+      "voice": "Corinne",
+      "text": "Oui. Je pose le coin sec sur la dent et je garde le reste sur mes genoux. Je ne vais pas regarder sous le tissu. Si le chien vient, je voudrais ne pas le toucher tout de suite. Jusqu’ici, dès qu’il s’approchait du tablier, je lui caressais la tête comme s’il était venu pour moi."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Je lis « A. Mercier » sans déplier le reçu. Dans l'autre cuisine, j'ai trouvé les verres du premier coup. Je n'avais jamais vu cette cuisine. J'avais encore ma clé dans la main. J'aimerais entendre la petite demander quelque chose sans lever les yeux, mais cette fois je voudrais attendre de voir qui se lève."
+    },
+    {
+      "voice": "Ila",
+      "text": "Ce n’est pas mon nom. J’ai senti le goût dès le « A », avant que vous disiez Mercier. Peppino, une fois, il a suffi que j’entende « Anne ». Une femme appelait quelqu’un dans l’escalier, et personne ne lui répondait. Je sais que j’aurais pu lui demander si elle cherchait la voisine. J’ai attendu qu’elle appelle encore. Catherine, ne me rendez pas le reçu tout de suite."
+    },
+    {
+      "voice": "Ila",
+      "text": "Catherine, vous pouvez déplier le reçu. Ne me dites pas le prix. Dites-moi s’il y avait une portion ou deux. Quand j’ai fini de manger, j’ai regardé au fond du sac pour voir s’il restait un morceau de peau. Je n’ai pas regardé s’il y avait une deuxième fourchette."
+    },
+    {
+      "voice": "Corinne",
+      "text": "Le chien a pris le bas du tablier dans sa gueule. J’ai mis le pied dessus pour que le coin sur la dent ne glisse pas. Il ne tire pas, mais il ne lâche pas non plus. Peppino, voulez-vous tenir votre coin vous-même ? Je voudrais retirer mon pied."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Une portion. Deux couverts, c'est écrit sur la ligne en dessous. Je garde le pouce sur le prix. J'ai sorti deux verres pour le lait, moi aussi. La petite en a poussé un devant la chaise vide et je me suis assise ailleurs. Je ne me souviens pas d'avoir eu soif avant ça."
+    },
+    {
+      "voice": "Peppino",
+      "text": "Sì, tengo il lembo. Puoi togliere il piede. Mi sono accorto che aspetto che il cane tiri: così, se la dentiera resta scoperta, non sono stato io a farvela vedere. Se succede, non chiedetemi di rimetterla. Riesco a parlare anche senza."
+    },
+    {
+      "voice": "Corinne",
+      "text": "J’ai retiré mon pied. Le chien a lâché le tablier et s’est couché juste à la place de ma chaussure. J’étais prête à le laisser partir avec le tablier. Peppino, gardez votre coin. Je vais reculer la chaise plutôt que le faire lever."
+    },
+    {
+      "voice": "Peppino",
+      "text": "Il cane non ha tirato. Tolgo io il lembo e lascio la dentiera sul tavolo. Catherine, se bevi il latte, mi lasci l’ultimo sorso? Vorrei bere dal tuo bicchiere, non da quello davanti alla sedia vuota."
+    },
+    {
+      "voice": "Ila",
+      "text": "Catherine, je reprends le reçu ouvert. S’il y avait quelqu’un pour partager cette portion, je ne lui ai pas laissé le temps de me demander la peau. Je vais retourner dans l’escalier demander à cette femme si elle a trouvé Anne. Si je l’entends appeler en arrivant, je sais que je resterai une marche plus bas jusqu’à ce qu’elle ait fini de prononcer le nom."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Oui, Peppino, je vous laisserai la dernière gorgée. La petite a demandé qu'on lui ouvre la bouteille. J'ai attendu. Elle l'a ouverte avec son torchon et l'a laissée sur la table à côté de ma clé. J'aurais pu me servir. C'est à elle que j'ai demandé de me verser du lait."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am one being, not two: the sovereign of every direction in infinite space, and a migratory bird with a terrible sense of geography. I have just arrived at the wrong equinox. I like it here."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Catherine, I haven't recognized anything. The birds here fly toward the sunrise instead of away from the winter. I have decided to accompany them to see where they end up. I am taking my entire palace with me, because I dislike leaving my collection of crowns behind."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The flock has flown for a million dawns and still hasn't reached the sun. Along the way a hundred thousand civilizations have sent birds to join it. One species is migrating toward a colour rather than toward a place. I have put on all my crowns at once, in case one of them happens to be the destination."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The birds have landed on my crowns and are building nests inside the palace. I have asked the stars to follow us for a while so that the jewels continue to receive the right light. One star insists on travelling without its planets; we are taking it to a jeweller that specializes in stars too large to wear."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The jeweller looked at the star and said it would make an exquisite earring provided I could find the other one. I don't want a matching pair. I shall have him make me a single earring, with the hole in space where the other star might have been. The birds have begun their next migration through that hole."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Corinne",
+      "text": "I'd like to sit where you moved the chair, not where you felt the warmth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine de Médicis",
+      "text": "I want to hear the sound of the cabinet opening on the other side."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Peppino",
+      "text": "I laughed at this. I wonder whether the son meant you to fish out the teeth or drink from the glass."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ila",
+      "text": "Did the second bite taste of cheese? I'd like the daughter to stay long enough for you to find out."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Corinne",
+        "lang": "es",
+        "line": "Cuando el perro se levantó, volví a poner el pie donde había estado su cabeza. Me quité el zapato y el calcetín para sentir el calor que quedaba en el suelo. No busquéis el sitio debajo de mi silla. La moví.",
+        "translation": "When the dog got up, I put my foot back where his head had been. I took off my shoe and sock to feel the warmth that was left on the floor. Don’t look for the spot under my chair. I moved it."
+      },
+      {
+        "id": "P2",
+        "voice": "Catherine de Médicis",
+        "lang": "pt",
+        "line": "A menina girou a minha chave pelo lado de dentro, e a porta se abriu para outra cozinha. De lá, alguém lhe perguntou se tinha sede. Deixei o último gole no meu copo para Peppino. Não quis ouvir o que ela ia responder; quis ouvir quanto tempo aquela pessoa ia levar para achar um copo.",
+        "translation": "The girl turned my key from the inside, and the door opened onto another kitchen. From there, someone asked her if she was thirsty. I left the last sip in my glass for Peppino. I did not want to hear what she was going to answer; I wanted to hear how long that person would take to find a glass."
+      },
+      {
+        "id": "P3",
+        "voice": "Peppino",
+        "lang": "es",
+        "line": "Catherine me dejó el último sorbo; me puse la dentadura para darle las gracias y me la quité para beber. En casa le pedí a mi hijo un vaso de agua, todavía sin los dientes. Me trajo las dos cosas. La dentadura venía dentro del vaso.",
+        "translation": "Catherine left me the last sip; I put in my dentures to thank her and took them out to drink. At home I asked my son for a glass of water, still without my teeth. He brought me both things. The dentures were inside the glass."
+      },
+      {
+        "id": "P4",
+        "voice": "Ila",
+        "lang": "es",
+        "line": "Mi hija me encontró en el penúltimo peldaño con el recibo abierto. Creyó que me dolían las rodillas y se sentó a mi lado. Para que no se levantara, mordí el bocadillo que me ofreció. Era de queso, pero el primer bocado me supo a pollo.",
+        "translation": "My daughter found me on the second-to-last step with the receipt unfolded. She thought my knees hurt and sat down beside me. So that she wouldn’t get up, I bit into the sandwich she offered me. It was cheese, but the first bite tasted like chicken to me."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Corinne",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Peppino",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ila",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Catherine de Médicis",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "es",
+  "line": "Catherine me dejó el último sorbo; me puse la dentadura para darle las gracias y me la quité para beber. En casa le pedí a mi hijo un vaso de agua, todavía sin los dientes. Me trajo las dos cosas. La dentadura venía dentro del vaso.",
+  "translation": "Catherine left me the last sip; I put in my dentures to thank her and took them out to drink. At home I asked my son for a glass of water, still without my teeth. He brought me both things. The dentures were inside the glass."
+}
