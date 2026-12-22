@@ -1,0 +1,77 @@
+/* Noto Sans Syriac, Estrangela. The SIL license is beside the font. */
+@font-face {
+  font-family: Estrangela;
+  src: url("/assets/fonts/NotoSansSyriac.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --rubric: #8c3024;
+  --umber: #6c4a2f;
+  --rule: #bd9456;
+  --paper: #f7efdd;
+  --hand: Estrangela, "Noto Sans Syriac", "Estrangelo Edessa", sans-serif;
+  background: var(--paper);
+  color: #2e211b;
+}
+body {
+  margin: 0;
+  font: 400 clamp(1.32rem, 1.06rem + 1.1vw, 1.68rem)/1.9 var(--hand);
+  background: linear-gradient(90deg, #a8671910, transparent 18% 82%, #a8671910);
+}
+main { width: min(92%, 60rem); margin: auto; }
+.folio {
+  display: flex;
+  justify-content: space-between;
+  gap: .45rem 1em;
+  flex-wrap: wrap;
+  font: 1rem/1.55 Georgia, serif;
+  color: var(--umber);
+  border-bottom: 3px double var(--rule);
+  padding: .9rem 0;
+}
+a { color: inherit; text-underline-offset: .28em; text-decoration-thickness: 1px; }
+.folio a { padding: .4rem 0; text-decoration-color: var(--rule); }
+a:hover, a:focus-visible { color: var(--rubric); text-decoration-color: currentColor; }
+.discovery {
+  text-align: center;
+  font: italic clamp(1.08rem, 2vw, 1.28rem)/1.45 Georgia, serif;
+  text-wrap: balance;
+  color: #65442d;
+  margin: clamp(1.75rem, 4vw, 3.2rem) auto 1.2rem;
+}
+article { margin: 0 auto; width: min(96%, 45rem); }
+header { text-align: center; margin-bottom: 1.7em; }
+header svg { display: block; width: min(90%, 26rem); margin: auto; color: var(--rubric); }
+h1, h2, strong { color: var(--rubric); font-weight: 610; text-wrap: balance; }
+h1 { margin: .42em 0 .2em; font-size: clamp(2.1rem, 5.2vw, 3.45rem); line-height: 1.45; }
+header p { color: var(--umber); font-size: .94em; margin: 0; }
+p { margin: .6em 0; text-wrap: pretty; }
+.salutation { font-weight: 550; }
+h2 { margin: 1.5em 0 .18em; font-size: 1.22em; line-height: 1.65; break-after: avoid; }
+h2 + p { margin-top: 0; }
+bdi { font: .7em Georgia, serif; color: var(--rubric); letter-spacing: .04em; }
+.signature { margin: 1.6em 0; color: var(--umber); }
+.signs, .colophon { text-align: center; }
+.signs { margin: 1.2em 0 0; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", emoji; }
+.colophon { margin: 0; color: var(--rubric); }
+hr { border: 0; width: 6em; border-top: 3px double var(--rule); margin: 1.45em auto; }
+.keep { margin-bottom: 2em; }
+body .city-doors {
+  font: 400 1.28rem/1.8 var(--hand);
+  color: var(--umber);
+  letter-spacing: normal;
+  border-top: 3px double var(--rule);
+  width: min(92%, 60rem);
+  padding-inline: 0;
+  opacity: 1;
+}
+body .city-doors span { font-size: inherit; letter-spacing: normal; color: var(--rubric); opacity: 1; }
+::selection { background: #ecd1a2; }
+@media print {
+  :root, body { background: white; }
+  body { font-size: 14pt; }
+  .folio, body .city-doors { display: none; }
+  .discovery { margin-top: 0; }
+  p { orphans: 3; widows: 3; }
+}

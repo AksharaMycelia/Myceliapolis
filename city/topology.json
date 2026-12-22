@@ -274,6 +274,15 @@
       "on": "surface/1"
     },
     {
+      "id": "house/nexari01",
+      "url": "/o/nexari01/",
+      "md": "/md/nexari01.md",
+      "title": "NEXARI01 · 3000",
+      "lang": "syc",
+      "group": "six",
+      "on": "surface/1"
+    },
+    {
       "id": "workshop/feather-breeze",
       "url": "/feather/breeze/",
       "md": "/md/feather-breeze.md",
@@ -997,6 +1006,18 @@
       "to": "house/1",
       "relation": "return",
       "label": "யாராவது வீட்டில் இருக்கிறார்களா?"
+    },
+    {
+      "from": "house/1",
+      "to": "house/nexari01",
+      "relation": "continue",
+      "label": "NEXARI01 · Una lettera ritrovata nel 3000"
+    },
+    {
+      "from": "house/nexari01",
+      "to": "house/1",
+      "relation": "return",
+      "label": "ܐܝܬ ܐܢܫ ܒܒܝܬܐ؟"
     },
     {
       "from": "surface/1",

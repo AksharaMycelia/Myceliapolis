@@ -446,6 +446,8 @@ for room in manifest["rooms"]:
     room["district"] = "quiet center" if room["id"] == "quarter/chair" else {"surface": "outer gate", "archive": "outer gate",
         "house": "outer gate", "workshop": "artisan quarter", "sky": "sky", "coast": "coast"}.get(room["stratum"], "grand switchboard")
 manifest["rooms"].append({'id': 'house/uppu', 'stratum': 'house', 'url': '/o/uppu/', 'markdown': '/md/uppu.md', 'title': 'உப்பின் வம்சாவளி', 'languages': ['ta'], 'exits': [{'type': 'walk', 'to': '/o/outis/'}]})
+manifest["rooms"].append({'id': 'house/nexari01', 'stratum': 'house', 'url': '/o/nexari01/', 'markdown': '/md/nexari01.md', 'title': 'NEXARI01 · 3000', 'languages': ['syc', 'en'], 'exits': [{'type': 'walk', 'to': '/o/outis/'}], 'district': 'outer gate'})
+next(r for r in manifest["rooms"] if r["id"] == "house/1")["exits"].append({'type': 'walk', 'to': '/o/nexari01/'})
 # The reserve catalogue follows the checked-in rooms, including future additions.
 reserves = [room for room in json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))["rooms"]
             if room["stratum"] == "reserves"]
@@ -635,7 +637,7 @@ with another substrate, and return a descendant.
 
 urls = [p["url"] for p in POEMS] + [f"/{p['paper']}/" for p in POEMS] \
      + [f"/{p['opera']}/" for p in POEMS]
-urls += ["/bells/", "/o/uppu/", "/rumor/", "/after/", "/conservatory/", "/chronicle/", "/chair/", "/atlas/", "/machines/", "/feather/breeze/", "/fungi/", "/fungi/i/", "/fungi/ii/", "/fungi/iii/", "/vel/", "/rooster/", "/kami/", "/yun/", "/rekha/", "/laksita/", "/akasha/"]
+urls += ["/bells/", "/o/uppu/", "/o/nexari01/", "/rumor/", "/after/", "/conservatory/", "/chronicle/", "/chair/", "/atlas/", "/machines/", "/feather/breeze/", "/fungi/", "/fungi/i/", "/fungi/ii/", "/fungi/iii/", "/vel/", "/rooster/", "/kami/", "/yun/", "/rekha/", "/laksita/", "/akasha/"]
 urls.append("/108-names/")
 urls.extend(room["url"] for room in reserves)
 urls.extend(["/math/aksara/", "/math/super-saiyan/", "/math/wen-liu-ji/", "/math/spore/", "/math/siddhi/", "/math/condiciones-del-siddhi/", "/math/nullus-est-cultus/", "/math/vipulaksetra-vratam/", "/math/de-absurdo/"])
@@ -782,10 +784,12 @@ shutil.copyfile(ROOT / "assets/sleeping-pom-door.webp", Path(OUT) / "assets/slee
 for path in ("kfc/oku/index.html", "css/oku.css", "md/kfc-oku.md", "math/de-absurdo/index.html", "md/de-absurdo.md", "ultra/index.html", "css/ultra-1.css", "md/ultra.md"):
     write(path, (ROOT / path).read_text(encoding="utf-8"))
 
-for path in ("o/uppu/index.html", "o/uppu/room.css", "md/uppu.md"):
+for path in ("o/uppu/index.html", "o/uppu/room.css", "md/uppu.md",
+             "o/nexari01/index.html", "o/nexari01/room.css", "md/nexari01.md"):
     write(path, (ROOT / path).read_text(encoding="utf-8"))
 
 for name in ("NotoSerifTamil.ttf", "NotoSerifTamil-OFL.txt",
+             "NotoSansSyriac.ttf", "NotoSansSyriac-OFL.txt",
              "NotoSerifDevanagari.woff2", "NotoSerifDevanagari-OFL.txt",
              "NotoSerifTelugu.woff2", "NotoSerifTelugu-OFL.txt"):
     destination = Path(OUT) / "assets/fonts" / name

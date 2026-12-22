@@ -35,6 +35,7 @@ for (const [n, url, title, paper, key, opera, paperTitle, at, mark] of poems) {
 
 rooms.push(
   { id: 'house/uppu', url: '/o/uppu/', md: '/md/uppu.md', title: 'உப்பின் வம்சாவளி', lang: 'ta', group: 'six', on: 'surface/1' },
+  { id: 'house/nexari01', url: '/o/nexari01/', md: '/md/nexari01.md', title: 'NEXARI01 · 3000', lang: 'syc', group: 'six', on: 'surface/1' },
   { id: 'workshop/feather-breeze', url: '/feather/breeze/', md: '/md/feather-breeze.md', title: 'மயிலிறகு', lang: 'ta', group: 'workshop', at: [692, 190], inspect: '/feather/breeze/temper.mjs' },
   { id: 'workshop/feather', url: '/feather/first/', md: '/md/feather.md', title: 'One Feather', group: 'workshop', access: 'secondary', on: 'workshop/feather-breeze', inspect: '/feather/optics.mjs' },
   { id: 'workshop/minuguru', url: '/feather/minuguru/', md: '/md/feather-minuguru.md', title: 'మిణుగురు', lang: 'te', group: 'workshop', access: 'secondary', on: 'workshop/feather-breeze' },
@@ -84,6 +85,8 @@ rooms.push(
 
 door('house/1', 'house/uppu', 'continue');
 door('house/uppu', 'house/1', 'return', { label: 'யாராவது வீட்டில் இருக்கிறார்களா?' });
+door('house/1', 'house/nexari01', 'continue', { label: 'NEXARI01 · Una lettera ritrovata nel 3000' });
+door('house/nexari01', 'house/1', 'return', { label: 'ܐܝܬ ܐܢܫ ܒܒܝܬܐ؟' });
 
 // The front door also opens straight onto the rest of the city.
 for (const to of ['workshop/feather-breeze', 'workshop/vel', 'workshop/kami', 'workshop/rooster', 'workshop/machines', 'switchboard/fungi', 'tavern/rumor', 'quarter/threshold', 'quarter/chair']) door('surface/1', to);

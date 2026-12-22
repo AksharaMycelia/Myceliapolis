@@ -28,6 +28,7 @@ const FRAME = {
   es: { doors: 'Puertas', map: 'Mapa de la ciudad', text: 'Texto plano', here: 'Estás en', also: 'como página', from: 'Puertas desde aquí', data: 'todas las puertas como datos' },
   te: { doors: 'తలుపులు', map: 'నగర పటం', text: 'సాదా వచనం', here: 'మీరు ఉన్న చోటు', also: 'పేజీగా', from: 'ఇక్కడి నుండి తలుపులు', data: 'అన్ని తలుపులూ డేటాగా' },
   ta: { doors: 'கதவுகள்', map: 'நகர வரைபடம்', text: 'உரை வடிவம்', here: 'நீங்கள் இருக்கும் இடம்', also: 'பக்கமாக', from: 'இங்கிருந்து கதவுகள்', data: 'எல்லாக் கதவுகளும் தரவாக' },
+  syc: { doors: 'ܬܪ̈ܥܐ', map: 'ܨܘܪܬܐ ܕܡܕܝܢܬܐ', text: 'ܟܬܒܐ ܦܫܝܛܐ', here: 'ܗܪܟܐ ܐܢܬ', also: 'ܒܕܦܐ', from: 'ܬܪ̈ܥܐ ܕܡܢ ܗܪܟܐ', data: 'ܪܫܝܡܬܐ ܕܟܠܗܘܢ ܬܪ̈ܥܐ' },
 };
 const frame = r => FRAME[langOf(r)] || FRAME.en;
 

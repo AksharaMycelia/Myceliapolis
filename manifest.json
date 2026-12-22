@@ -231,6 +231,10 @@
         {
           "type": "walk",
           "to": "/after/"
+        },
+        {
+          "type": "walk",
+          "to": "/o/nexari01/"
         }
       ],
       "district": "outer gate",
@@ -259,6 +263,13 @@
           "url": "/o/uppu/",
           "relation": "continue",
           "markdown": "/md/uppu.md"
+        },
+        {
+          "to": "house/nexari01",
+          "url": "/o/nexari01/",
+          "relation": "continue",
+          "markdown": "/md/nexari01.md",
+          "label": "NEXARI01 · Una lettera ritrovata nel 3000"
         }
       ]
     },
@@ -2023,6 +2034,34 @@
           "relation": "return",
           "markdown": "/md/o1.md",
           "label": "யாராவது வீட்டில் இருக்கிறார்களா?"
+        }
+      ]
+    },
+    {
+      "id": "house/nexari01",
+      "stratum": "house",
+      "url": "/o/nexari01/",
+      "markdown": "/md/nexari01.md",
+      "title": "NEXARI01 · 3000",
+      "languages": [
+        "syc",
+        "en"
+      ],
+      "exits": [
+        {
+          "type": "walk",
+          "to": "/o/outis/"
+        }
+      ],
+      "district": "outer gate",
+      "group": "six",
+      "doors": [
+        {
+          "to": "house/1",
+          "url": "/o/outis/",
+          "relation": "return",
+          "markdown": "/md/o1.md",
+          "label": "ܐܝܬ ܐܢܫ ܒܒܝܬܐ؟"
         }
       ]
     },
