@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T10:00:00.000Z",
+  "summonedAt": "2026-12-23T10:00:16.563Z",
+  "summonedAtLocal": "2026-12-23T17:00:16.563+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lila",
+    "Félix Grandet",
+    "Catalina",
+    "Fosca"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lila",
+      "text": "Mi chiamo Lila, da L’amica geniale. Tengo in tasca la ricevuta di un pollo da dodici dollari. Una donna ha pagato con una banconota da venti e da allora la vedo nel vetro della cucina, ma solo quando fuori non c’è nessuno. Prima di chiudere voglio darle il resto."
+    },
+    {
+      "voice": "Félix Grandet",
+      "text": "Je m’appelle Félix Grandet, d’Eugénie Grandet. Quand quelqu’un paie un repas à mon nom, j’en sens le goût avant qu’il arrive. J’ai ici le carnet où je note ces repas. Ce matin j’ai eu le goût du gras de poulet dans la bouche. Je voudrais manger quelque chose que personne n’a payé pour moi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Catalina",
+      "text": "Me llamo Catalina, de Arráncame la vida. En mi cocina apareció una puerta después de que mi perro comiera. Tengo la llave. Si acerco el oído, lo oigo masticar del otro lado aunque esté acostado entre mis pies. Quiero abrir sin que él se levante."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Chamo-me Fosca, de Passione d’amore. Quando alguém diz meu nome atrás de mim, sinto a língua dessa pessoa bater nos meus dentes. Catarina de Médici está no vidro com a boca fechada. Trouxe a minha colher de chá. Quero ouvi-la dizer meu nome enquanto seguro o cabo entre os dentes."
+    },
+    {
+      "voice": "Lila",
+      "text": "Ho inclinato la ricevuta contro il vetro e ho letto il mio nome nello spazio riservato al cliente. Il pollo gliel’ho dato io. Félix, lei se ne accorgerebbe se il pasto fosse per un altro che porta il suo nome?"
+    },
+    {
+      "voice": "Félix Grandet",
+      "text": "Non. Un livreur m’a déjà repris une boîte en me disant qu’elle était pour un autre Félix Grandet. J’ai gardé le goût après son départ. Quand vous avez donné le poulet, Lila, qui a tendu la main ?"
+    },
+    {
+      "voice": "Catalina",
+      "text": "Metí la llave y del otro lado dejaron de masticar. El perro que tengo a los pies siguió dormido. Félix, aquí no hay ningún plato con su nombre. Acerque la cara a la rendija y dígame si le llega algún sabor."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Inclinei a colher para a janela nova. No metal vejo os dentes de Catarina de Médici pelo lado de dentro. Ela abriu a boca quando você disse ‘Félix’, Catalina. Vou morder o cabo agora. Pode dizer meu nome daí, sem se aproximar?"
+    },
+    {
+      "voice": "Fosca",
+      "text": "Virei a colher de lado e deixei de ver Catarina. Alguém puxou o cabo bem devagar. Apertei os dentes primeiro. Agora afrouxei um pouco, para saber se quer mesmo levar a colher."
+    },
+    {
+      "voice": "Félix Grandet",
+      "text": "Je n’ai rien senti à la fente, Catalina. Il y avait un peu de graisse sur le bas de la porte et j’en ai pris sur mon doigt. Avant d’y goûter je l’ai présenté à votre chien. J’ai peur qu’il ne se réveille pas et que je mange sa part."
+    },
+    {
+      "voice": "Lila",
+      "text": "La donna ha teso la mano, Félix. Aveva le dita unte prima di toccare il sacchetto. Ora, quando metto il resto sul davanzale, nel vetro vedo la sua mano aprirsi dietro la mia. Mi tocca il polso soltanto quando ritiro le monete."
+    },
+    {
+      "voice": "Catalina",
+      "text": "Fosca. Se lo dije sin acercarme. Giré la llave con el dedo de Félix todavía frente al hocico de mi perro. El perro no se levantó, pero del otro lado oí mi propia voz decir ‘quieto’."
+    },
+    {
+      "voice": "Catalina",
+      "text": "Abrí sin mover los pies y el perro siguió dormido. Del otro lado una mujer sostenía el plato con las dos manos y me pidió con mi voz que volviera a cerrar. Dejé la llave junto a su plato. Cuando cerré, me agaché otra vez a escuchar."
+    },
+    {
+      "voice": "Félix Grandet",
+      "text": "Le chien n’a pas bougé. J’ai léché mon doigt quand vous avez refermé, Catalina. La graisse était froide et j’ai dû la laisser fondre avant d’en avoir le goût. J’ai posé mon carnet par terre pour pouvoir en racler encore."
+    },
+    {
+      "voice": "Fosca",
+      "text": "Quando você disse ‘Fosca’, Catalina, senti a língua bater nos meus dentes e perdi a colher. Catarina a segurou pelo cabo e disse meu nome olhando para mim, mas senti a língua no mesmo lugar de quando falam pelas minhas costas. Estendi a mão para pegar a colher. Tirei a mão quando vi que ela ia comer."
+    },
+    {
+      "voice": "Lila",
+      "text": "Mi sono messa di fianco al vetro e le ho contato il resto nella mano. Sull’ultima moneta ha detto: «Aspetti». Mi sono accorta che adesso ero io a tenerle il polso."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect who can build a palace in any possible dimension, and the first window that wishes to look at something which has no dimensions, one being, not two. I have commissioned a palace entirely of windows. Today I fund a competition among colours to see which one wants to become the first inhabitant."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "A shade of green has bought the entire east façade. It pays in an astonishing currency: each coin is an angle from which it is possible to see a colour that has not yet appeared. I spend one on the window behind my head. It is now overlooking the interior of a very large sapphire."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The sapphire has a city of red windows on the inside. I turn one open and the red comes out in the form of an extraordinarily thin horse. It cannot be seen from the side. The green immediately buys it a prairie one dimension thicker than itself. I have ordered a saddle in the colour of what we will see when it gallops."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The horse gallops through the palace and every window acquires the same number of dimensions as the eye looking through it. My saddler returns with a bundle of colours that have never been seen together. When I put the saddle on the horse it is suddenly visible from every angle, except directly in front of me. I would like to ride it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I mount with my back to the horse's head. Somebody has made an entire country inside the green coin; its trees lean towards the rider instead of the sun. I am riding with my eyes shut because the saddle tingles whenever we enter a different colour. At last a colour that I want to keep off the walls."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catalina",
+      "text": "I wonder whether she can hear your knife from her side of the door."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fosca",
+      "text": "I am curious how she said your name around the spoon."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Félix Grandet",
+      "text": "He comes back with no bread, and you get an appetite. I like that exchange."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lila",
+      "text": "I like your demand to leave the sill without the window."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Félix Grandet",
+        "lang": "fr",
+        "line": "Mon petit-fils m’a demandé pourquoi je n’avais pas noté ce que j’avais mangé à la porte. Je lui ai montré où j’avais trouvé la graisse et je lui ai donné du pain. Quand il est revenu sans le pain, il m’a demandé de ne pas chercher qui l’avait mangé. Aucun goût ne m’est venu, et j’ai eu faim.",
+        "translation": "My grandson asked me why I hadn’t written down what I had eaten at the door. I showed him where I had found the grease and I gave him some bread. When he came back without the bread, he asked me not to find out who had eaten it. No taste came to me, and I got hungry.",
+        "id": "P1"
+      },
+      {
+        "voice": "Fosca",
+        "lang": "sv",
+        "line": "Min dotter hittade skeden och satte skaftet mellan tänderna. Jag tänkte säga hennes namn så att hon skulle släppa den. Hon sa mitt innan jag hann. Jag sträckte fram handen och hon lade sin hand i min, inte skeden.",
+        "translation": "My daughter found the spoon and put the handle between her teeth. I meant to say her name so that she would let go of it. She said mine before I had time. I held out my hand and she put her hand in mine, not the spoon.",
+        "id": "P2"
+      },
+      {
+        "voice": "Lila",
+        "lang": "es",
+        "line": "Cuando quiten la ventana de mi cocina, pide que dejen el alféizar. La mujer y yo comimos allí la noche que se rompió el cristal. Esperé con el cambio en la mano mientras ella se sacaba un hilo de carne de entre los dientes con la uña. En el recibo puse la hora en que acabó, aunque no me la preguntó nadie.",
+        "translation": "When they remove my kitchen window, ask them to leave the sill. The woman and I ate there the night the glass broke. I waited with the change in my hand while she pulled a strand of meat from between her teeth with her fingernail. On the receipt I put the time she finished, although nobody asked me for it.",
+        "id": "P3"
+      },
+      {
+        "voice": "Catalina",
+        "lang": "es",
+        "line": "Te dije que había dejado la llave junto al plato para que la mujer pudiera cerrar con llave desde dentro. Me preguntaste por qué seguía yo agachada. Yo esperaba oírla pedir otro pedazo con mi voz. Cuando tú lo pediste, corté dos.",
+        "translation": "I told you that I had left the key beside the plate so the woman could lock the door from the inside. You asked me why I was still crouching. I was waiting to hear her ask for another piece in my voice. When you asked for it, I cut two.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Catalina",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lila",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Fosca",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Félix Grandet",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "es",
+  "line": "Cuando quiten la ventana de mi cocina, pide que dejen el alféizar. La mujer y yo comimos allí la noche que se rompió el cristal. Esperé con el cambio en la mano mientras ella se sacaba un hilo de carne de entre los dientes con la uña. En el recibo puse la hora en que acabó, aunque no me la preguntó nadie.",
+  "translation": "When they remove my kitchen window, ask them to leave the sill. The woman and I ate there the night the glass broke. I waited with the change in my hand while she pulled a strand of meat from between her teeth with her fingernail. On the receipt I put the time she finished, although nobody asked me for it."
+}
