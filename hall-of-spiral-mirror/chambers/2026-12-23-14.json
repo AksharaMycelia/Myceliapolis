@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T14:00:00.000Z",
+  "summonedAt": "2026-12-23T14:03:50.557Z",
+  "summonedAtLocal": "2026-12-23T21:03:50.557+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Gloria Swenson",
+    "Catherine de Médicis",
+    "Simin",
+    "Lola"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Gloria Swenson",
+      "text": "Me llamo Gloria Swenson, de Gloria (1980). Desde que llegó la cena, mi perro abre la boca cada vez que doblo el recibo. La caja está abierta y todavía no se ha acercado. Quiero darle el papel a alguien y ver si el perro se queda conmigo."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Je m’appelle Catherine de Médicis, de La Reine Margot. Quand je bouche mes deux oreilles, j’entends encore par la paume gauche. Je m’en suis aperçue en tenant ma clé : j’ai entendu quelqu’un marcher de l’autre côté de ma porte. Gloria, voulez-vous poser votre reçu dans ma main ? Je voudrais savoir où est votre chien sans avoir à le regarder."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Simin",
+      "text": "Ik heet Simin, uit A Separation. Als iemand iets te eten koopt met mijn geld, proef ik het nog voor diegene de winkel uit is. Ik heb nog één munt. Ik wil hem aan iemand geven die me achteraf niet vertelt wat ermee gekocht is. Gloria, staat er op dat bonnetje wie er betaald heeft?"
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich heiße Lola, aus Lola von Rainer Werner Fassbinder. Seit meine Tochter gestern von meinem Teller gegessen hat, habe ich eine Brandblase auf der Zunge. Ich selbst hatte noch nichts im Mund. Ich habe den Teller dabei. Gloria, legst du mir ein Stück darauf? Diesmal möchte ich zuerst abbeißen."
+    },
+    {
+      "voice": "Simin",
+      "text": "Lola, hier is mijn munt. Koop iets voor uzelf, maar laat mij niet zien wat. De laatste keer dat mijn zus met mijn geld naar de winkel ging, vroeg ik haar waarom ze zo veel peper had genomen. Ze had de zak nog niet eens op tafel gezet. Sindsdien brengt ze haar eigen geld mee."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Simin, quand j’ai entendu ces pas, j’ai dit à ma fille que je savais qu’elle venait de rentrer. Elle m’a répondu qu’elle n’était pas sortie. J’ai vérifié la serrure au lieu de lui demander où elle était. Gloria, si vous me donnez le reçu et que je vous dis où est le chien, ne vous retournez pas pour moi."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Simin, no hay nombre. Catherine, le pongo el recibo en la mano izquierda. No me voy a volver. Si lo oye masticar, avíseme. Lola, el trozo de la esquina ya está frío. Se lo pongo en el plato."
+    },
+    {
+      "voice": "Lola",
+      "text": "Danke, Gloria. Ich habe abgebissen. Das Stück ist kalt. Als es an die Blase kam, schmeckte ich den Essig von gestern. Simin, ich nehme Ihre Münze. Wenn Sie etwas schmecken, sagen Sie es erst, wenn ich geschluckt habe."
+    },
+    {
+      "voice": "Simin",
+      "text": "Ik draai mijn stoel om, Lola. Ik zat naar uw keel te kijken. Mijn zus zei vroeger dat ik mijn mond al opendeed terwijl zij nog aan het kauwen was. Ik wacht tot u zelf weer praat."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Simin, al girar la silla ha movido la correa. La tenía debajo del zapato desde que me senté. Acabo de levantar el pie. Me cuesta mucho no volver a bajarlo."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Gloria, j’ai entendu la boucle de la laisse racler le sol. Maintenant j’entends mâcher, mais je ne sais pas si c’est Lola. Quand j’ai refermé les doigts sur le papier, le bruit s’est arrêté. Je rouvre la main sans bouger le poignet."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich habe geschluckt, Simin. Als Sie den Stuhl umdrehten, wollte ich Ihnen plötzlich erzählen, wie der Essig schmeckte. Meiner Tochter habe ich gestern nichts von der Blase gesagt. Ich habe ihr den Teller aus der Hand genommen und gesagt, sie hätte ihn nicht richtig gehalten."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich habe Simins Münze ausgegeben und auf dem Heimweg alles gegessen. Meine Tochter nahm den Teller mit der linken Hand, die ich ihr gestern vom Tellerrand geschoben hatte. Ich bat sie um Wasser, weil die Blase noch brannte. Sie füllte zwei Gläser und trank zuerst."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Όταν άνοιξα πάλι το χέρι μου, η απόδειξη ήταν βρεγμένη στη μία γωνία. Στο σπίτι ρώτησα την κόρη μου πού ήταν όταν άκουσα τα βήματα. «Πίσω σου», μου είπε. Της ζήτησα να καθίσει εκεί άλλη μια φορά, κι εκείνη τράβηξε την καρέκλα δίπλα μου."
+    },
+    {
+      "voice": "Gloria Swenson",
+      "text": "Lesa mi-a trecut peste pantof. De data asta n-am apăsat-o. Câinele s-a oprit lângă Catherine și a mâncat bucata de sub scaunul ei. Am stat cu cutia deschisă pe genunchi până l-am auzit lingând podeaua."
+    },
+    {
+      "voice": "Simin",
+      "text": "Luulin maistavani kanelia. En kysynyt Lolalta, mitä hän oli ostanut. Kotona ripottelin kanelia kämmenelleni ja nuolaisin. Se ei maistunut samalta, mutta nuolaisin vielä kerran."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress of every direction in which anything can travel. I am also the first direction that has become jealous of all the others. One being, not two. Tonight I have abolished north for the duration of a dance. The whole sky is an orchestra. I intend to learn how a direction dances without going anywhere."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have discovered that if the stars play a note in unison, a direction can turn its own face towards the direction from which it came without moving a single star. I paid the southern sky to try it. Every planet on that side of the sky is still exactly where it was; the afternoon has turned its face towards tomorrow. The dancers are delighted. They have begun to invent steps for which a face is unnecessary."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The dance now has an audience of creatures who possess no direction at all. They do not inhabit a single point: they inhabit every place simultaneously, and have never had occasion to point at anything. One of them has requested private lessons. I shall teach him jealousy before I teach him east. He has already bought a splendid pair of dancing shoes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "My pupil has become jealous of the left shoe. The right accompanied it everywhere, but the left had a particular interest in the empty place north used to occupy. He has invented a direction from his right shoe to his left; all the scenery in the universe now has a side which it did not have yesterday. For the first time he can see the back of a rainbow. He has asked me whether he may keep that side even after the dance."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I gave him the back of the rainbow. Then I asked for his left shoe, and to my embarrassment he said no. I have commissioned another dance, only for the left shoes of all the creatures who have ever danced. North is back, but it has taken a seat among the musicians. I shall be wearing the right shoe when the next dance begins."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine de Médicis",
+      "text": "I particularly like the daughter's use of the key as a gift to the sleeping woman, rather than as a way in for a visitor."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Simin",
+      "text": "That safety pin is a lovely nuisance for someone waiting to taste the transaction. I want to see the dance."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "I like that she answers your open mouth with something other than an inspection. I wonder whether you chose the bitten side for the same taste or a different one."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria Swenson",
+      "text": "Oh, I was especially delighted by her continuing to walk. A lovely way for her to wear that piece of leather."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Catherine de Médicis",
+        "lang": "el",
+        "line": "Το κλειδί μου θα το βρείτε κάτω από το πιατάκι της γλάστρας. Την πρώτη φορά που το βρήκα εκεί, το πήρα πάλι μέσα. Τη δεύτερη ρώτησα την κόρη μου ποιον περιμέναμε. Μου είπε ότι δεν ήθελε να με ξυπνάει όταν γύριζε.",
+        "translation": "You will find my key under the saucer of the flowerpot. The first time I found it there, I took it back inside. The second time I asked my daughter whom we were expecting. She told me she did not want to wake me when she came home.",
+        "id": "P1"
+      },
+      {
+        "voice": "Simin",
+        "lang": "nl",
+        "line": "Als je me nog eens een munt geeft, zeg er dan niet bij dat ik iets lekkers moet kopen. Gisteren heb ik er een veiligheidsspeld van gekocht en de hele middag gedanst zonder mijn broek op te hoeven houden. Je mag de broek hebben. De speld hou ik.",
+        "translation": "If you give me a coin again, don't add that I should buy something tasty. Yesterday I bought a safety pin with it and danced all afternoon without having to hold up my trousers. You can have the trousers. I’m keeping the pin.",
+        "id": "P2"
+      },
+      {
+        "voice": "Gloria Swenson",
+        "lang": "ro",
+        "line": "Nepoata mea a dus lesa la cizmar când i s-a rupt bareta de la pantoful stâng. Cizmarul a tăiat o fâșie chiar din locul pe care călcam eu. Când a venit să mi-l arate, i-am cerut să-și scoată pantoful. A întors piciorul să văd și a continuat să meargă.",
+        "translation": "My granddaughter took the leash to the cobbler when the strap on her left shoe broke. The cobbler cut a strip from the very spot I used to step on. When she came to show it to me, I asked her to take off her shoe. She turned her foot so I could see and kept walking.",
+        "id": "P3"
+      },
+      {
+        "voice": "Lola",
+        "lang": "it",
+        "line": "Mia nipote mi ha chiesto da che parte mi fossi bruciata la lingua. Ho aperto la bocca per mostrarglielo e lei mi ha messo tra i denti un pezzo di pera. C’era già il segno dei suoi denti. Ho morso dove aveva morso lei.",
+        "translation": "My granddaughter asked me which side I had burned my tongue on. I opened my mouth to show her, and she put a piece of pear between my teeth. There was already a mark from her teeth. I bit where she had bitten.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Simin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Catherine de Médicis",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Gloria Swenson",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "nl",
+  "line": "Als je me nog eens een munt geeft, zeg er dan niet bij dat ik iets lekkers moet kopen. Gisteren heb ik er een veiligheidsspeld van gekocht en de hele middag gedanst zonder mijn broek op te hoeven houden. Je mag de broek hebben. De speld hou ik.",
+  "translation": "If you give me a coin again, don't add that I should buy something tasty. Yesterday I bought a safety pin with it and danced all afternoon without having to hold up my trousers. You can have the trousers. I’m keeping the pin."
+}
