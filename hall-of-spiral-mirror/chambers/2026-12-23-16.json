@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T16:00:00.000Z",
+  "summonedAt": "2026-12-23T16:02:57.947Z",
+  "summonedAtLocal": "2026-12-23T23:02:57.947+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Carmen Sotillo",
+    "Ida Sessions",
+    "Séverine",
+    "Bruno"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Carmen Sotillo",
+      "text": "Sou Carmen Sotillo, de Cinco horas con Mario. Pago um pão por dia desde antes de ter dentes. O de hoje está no balcão. Antes de cortar o seu tecido, pode me fazer um bolso que eu consiga fechar por dentro? Minha mão não cabe entre o balcão e o seu cotovelo."
+    },
+    {
+      "voice": "Ida Sessions",
+      "text": "Soy Ida Sessions, de Chinatown. Todavía tengo la mano caliente de sostener la bolsa mientras comía el perro. En el recibo dice que recogió el pollo mi hija. Quiero que ella pueda venir a decir que no, sin que me pidan otra vez que firme por ella."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je suis Séverine, de Belle de jour. Mon dé à coudre est tombé derrière le comptoir. Catherine de Médicis l’a ramassé dans la glace et l’a mis à son doigt. Depuis, je ne sens plus le bout du mien. Ne coupez pas la distance derrière le comptoir avant que je récupère mon dé."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Sono Bruno, da L’Enfant. Il cane ha mangiato il pollo, ma si è tirato indietro ogni volta che ho provato ad accarezzarlo. Ho ancora in tasca il guinzaglio che non mi ha lasciato agganciare. Prima che si tagli il vestito, mi dica dove posso mettere la ciotola senza costringerlo a mangiare vicino a me."
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "Ida, no primeiro recibo do meu pão está o meu nome e a assinatura da minha mãe. Por muito tempo o padeiro continuou entregando o pão a ela, mesmo quando eu já alcançava o balcão. O bolso não precisa ser maior que um pão. Deixe a abertura de fora comigo para eu costurar."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Avant de fermer la doublure, laissez-moi y passer la main. J’ai appuyé mon doigt engourdi sur le comptoir. Dans la glace, Catherine a soufflé dessus; j’ai senti son souffle. Je voulais lui demander de me rendre le dé, mais j’ai attendu qu’elle recommence."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Il cane ha sentito il moschettone nella mia tasca e si è seduto. Gli ho insegnato a farlo prima di dargli da mangiare. Metta lei la ciotola all’imboccatura, per favore. Da me aspetta ancora il permesso."
+    },
+    {
+      "voice": "Ida Sessions",
+      "text": "He dejado el cuenco a la entrada del bolsillo. El perro no miró a Bruno; me miró a mí, porque todavía tengo la bolsa en la mano. Carmen, antes de coser la abertura de fuera, déjeme meter ahí el recibo. Si mi hija no me ve, quizá no me pida permiso para cogerlo."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Catherine a retiré le dé et me l’a tendu par l’ouverture de la doublure. J’ai pris son doigt au lieu du dé. Elle m’a demandé de lâcher; j’ai ouvert la main. J’ai encore l’impression que c’est elle qui me tient."
+    },
+    {
+      "voice": "Ida Sessions",
+      "text": "He metido el recibo en el bolsillo y me he dado la vuelta. Mi hija no ha buscado en el bolsillo. Me ha abierto los dedos uno por uno, como hace para recuperar algo que le he quitado. Al ver que la mano estaba vacía, me ha pedido la otra."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Quando il cane ha messo il muso nella ciotola, ho fatto scattare il moschettone apposta. Si è voltato e io gli ho detto bravo. Non era quello che volevo dirgli."
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "Pus o pão no bolso. Ia mostrar à sua filha onde estava o recibo, Ida, quando vi que eu mesma estava tapando a abertura com a mão. Ela nem tinha tentado alcançar o bolso. Debaixo da minha mão, a casca do pão estalou."
+    },
+    {
+      "voice": "Carmen Sotillo",
+      "text": "A filha de Ida achou o recibo e tirou também a ponta do pão. Era a parte que eu guardava para o fim. Abri a boca para dizer isso e ela me deu a ponta na boca. Continuei com as mãos no bolso enquanto mastigava."
+    },
+    {
+      "voice": "Séverine",
+      "text": "À l’entracte, j’ai retrouvé mon dé sous mon siège. Catherine a ouvert la bouche et j’ai cru qu’elle allait souffler de nouveau. Elle m’a demandé si mon doigt était toujours engourdi. J’ai dit oui avant de vérifier."
+    },
+    {
+      "voice": "Ida Sessions",
+      "text": "Le dije que podíamos volver a la tienda para que dijera que no había recogido el pollo. «Tú sabes quién lo recogió», me dijo. Me puso el recibo en la mano y me cerró los dedos."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Durante il terzo atto ho lasciato il guinzaglio sulla sedia e sono andato in fondo alla sala. Il cane ha finito di mangiare. Quando sono tornato, si era steso al mio posto. Per sedermi avrei dovuto chiamarlo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who owns the intervening space between any two things, and I am the first creature that cannot be separated from anything by space. One being, not two. I have opened an enormous dressmaker's shop. I intend to wear entire distances, starting with the distance from the smallest moon to the edge of the furthest galaxy."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I shall not cut the space behind the counter. Instead I shall line my dress with it. Carmen, the pocket is large enough for your whole province, and you can close it from either side. Bruno, I have made a second pocket from an entirely new distance, one the dog could cross before a leash attached to the collar could reach it. I suspect that the dress will be extremely impractical at the opera."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The dressmakers have stitched an entire nebula into a sleeve. A young star mistook the seam for its orbit and discovered that it could travel around my arm in much less than a second. It has bought itself a matching sleeve and is now trying to wear me. I have never been worn before. I rather like the idea."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "We arrived at the opera wearing one another. The dressmaker came too and complained that she could not see either of our backs. On hearing this, the star stitched her a third back which nobody had owned. We have been passing it to other members of the audience to see how it looks on them. I am now terribly envious of the dressmaker, because the third act appears to take place on her back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have enjoyed seeing the third act from the dressmaker's back so much that I asked her to make me a garment consisting entirely of the distance between a stage and its audience. She smiled and sold me the one she was already wearing. I stepped into it and immediately found myself in the middle of the orchestra, holding an unfinished aria in my teeth. The tenor is looking for it. I shall sing it first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno",
+      "text": "I find your raised hand more interesting than the applause. The dog has already gone on to something else."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Carmen Sotillo",
+      "text": "I find the fingertip in darkness exquisite, especially because you got what you asked for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "The last sentence makes me want to give her an even larger thimble."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ida Sessions",
+      "text": "I like how the open lining can become somebody else's pocket for something you never anticipated."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Carmen Sotillo",
+        "lang": "pt",
+        "line": "Eu pagava um pão por dia para a sua mãe. Quando ela começou a me trazer um pedaço já mordido, eu disse que preferia o pão inteiro. No dia seguinte, ela deixou um pão inteiro no meu bolso. Antes de acender a luz, procurei a marca dos dentes dela com a ponta do dedo.",
+        "translation": "I paid for one loaf of bread a day for your mother. When she started bringing me a piece she had already bitten into, I said I preferred the whole loaf. The next day, she left a whole loaf in my pocket. Before turning on the light, I looked for her teeth marks with the tip of my finger.",
+        "id": "P1"
+      },
+      {
+        "voice": "Ida Sessions",
+        "lang": "es",
+        "line": "En la tienda imprimieron otro recibo, esta vez a mi nombre. El que lleva el nombre de mi hija se lo cosí al forro del abrigo antes de devolvérselo. No le dije que lo había hecho. Si lo encontráis, no volváis a coser el forro.",
+        "translation": "At the shop they printed another receipt, this time in my name. I sewed the one that bears my daughter’s name to the lining of her coat before giving it back to her. I didn’t tell her I had done it. If you find it, don’t sew the lining back up.",
+        "id": "P2"
+      },
+      {
+        "voice": "Bruno",
+        "lang": "it",
+        "line": "Quando tutti hanno gridato bravo, il cane non ha mosso un orecchio. Mio figlio ha rimesso il pane nel tovagliolo. Ho aspettato che ricominciasse a mangiare e mi sono accorto che tenevo ancora una mano alzata.",
+        "translation": "When everyone shouted bravo, the dog did not move an ear. My son put the bread back in the napkin. I waited for him to start eating again and realized I was still holding one hand up.",
+        "id": "P3"
+      },
+      {
+        "voice": "Séverine",
+        "lang": "ca",
+        "line": "El dia que vaig regalar el meu didal a la meva néta, li quedava gran. Li vaig ensenyar a doblegar una mica el dit perquè no li caigués. L’endemà li va caure al meu costat i em va demanar que l’hi tornés a posar. La vaig veure estirar el dit just abans que li caigués.",
+        "translation": "The day I gave my thimble to my granddaughter, it was too big for her. I taught her to bend her finger a little so it wouldn’t fall off. The next day it fell beside me and she asked me to put it back on her. I saw her straighten her finger just before it fell off.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Bruno",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ida Sessions",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Carmen Sotillo",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "ca",
+  "line": "El dia que vaig regalar el meu didal a la meva néta, li quedava gran. Li vaig ensenyar a doblegar una mica el dit perquè no li caigués. L’endemà li va caure al meu costat i em va demanar que l’hi tornés a posar. La vaig veure estirar el dit just abans que li caigués.",
+  "translation": "The day I gave my thimble to my granddaughter, it was too big for her. I taught her to bend her finger a little so it wouldn’t fall off. The next day it fell beside me and she asked me to put it back on her. I saw her straighten her finger just before it fell off."
+}
