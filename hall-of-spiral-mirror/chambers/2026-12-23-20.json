@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T20:00:00.000Z",
+  "summonedAt": "2026-12-23T20:00:12.446Z",
+  "summonedAtLocal": "2026-12-24T03:00:12.446+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Ruth",
+    "Pepa",
+    "Margaret Ford",
+    "Erika"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Ruth",
+      "text": "Je m'appelle Ruth, du roman Never Let Me Go. Lorsque je traverse un mur chez moi, il y reste désormais une porte. Je viens de voir Catherine de Médicis entrer dans la cuisine de ma mère par le mur où j'étais passée ce matin. Elle n'a pas eu besoin de clef. J'ai encore la clef de la cuisine, et je voudrais pouvoir fermer cette pièce avant le retour de ma mère."
+    },
+    {
+      "voice": "Pepa",
+      "text": "Soy Pepa, de la película Mujeres al borde de un ataque de nervios. Cuando pago la comida de otra persona, noto en mi boca el sabor de lo que deja en el plato. Hello Kitty Mahakali acaba de entregarme un recibo a mi nombre de una comida que yo no pedí. Está pagado y me sabe la boca a grasa. Quiero encontrar a quien comió."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Margaret Ford",
+      "text": "Chamo-me Margaret Ford, do filme House of Games. Quando o meu cão acaba de comer, a minha mão escreve involuntariamente no meu caderno a última coisa que disse a pessoa que pagou a comida. Ontem escrevi «Para ela poder dormir», mas não sei a quem a pessoa se referia. Quero estar ao lado de quem pagar a próxima refeição."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich heiße Erika, aus dem Film Die Klavierspielerin. Solange jemand unter meinem Namen Geld schuldet, bin ich satt. Ich habe seit drei Tagen nichts gegessen. Ich habe einen Geldumschlag bei mir, auf den meine Mutter meinen Namen geschrieben hat. Ich möchte wieder Hunger haben."
+    },
+    {
+      "voice": "Erika",
+      "text": "Pepa, steht auf Ihrem Beleg auch der Name dessen, der das Geld bekommen hat? Ich bräuchte so einen Namen, damit ich die Schulden bezahlen kann. Meine Mutter hat mich seit drei Tagen nicht gefragt, ob ich gegessen habe. Sie fragt nur, ob ich noch satt bin."
+    },
+    {
+      "voice": "Pepa",
+      "text": "Sí, Erika. Pone «Celia» en la casilla de quien cobró, pero no figura ningún restaurante. Puedes copiar el nombre; el recibo me lo quedo. Le he dado la vuelta y hay cuatro huellas de dedos pequeños llenas de grasa. Antes de que le des el sobre a Celia, quiero ver a quién tiene sentado a la mesa."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Pepa, je viens d'essayer ma clef. Je peux toujours fermer l'ancienne porte, mais la porte par laquelle Catherine est entrée n'a pas de serrure du côté de la cuisine. Sur la table il y a une assiette que je ne connais pas. Venez la voir si vous voulez. Je vous demanderai seulement de ressortir par l'ancienne porte, celle que je peux fermer."
+    },
+    {
+      "voice": "Margaret Ford",
+      "text": "Ruth, espero junto à porta que a sua chave fecha. Trouxe o cão comigo, mas não o deixarei tocar no prato. Erika, quando encontrarmos Celia, pode perguntar-lhe quanto custa uma porção para o meu cão? Ontem mostrei à minha filha a frase que escrevi no caderno e ela pensou que eu estava a mandá-la para a cama."
+    },
+    {
+      "voice": "Pepa",
+      "text": "Ruth, he entrado por la puerta que puedes cerrar. En el plato sólo veo una servilleta doblada. La he levantado para tirarla y en ese momento he dejado de saborear la grasa. La he devuelto a su sitio y ha vuelto el sabor. Margaret, que espere el perro; quiero ver si alguien vuelve a buscar esta servilleta."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Je suis passée de l'autre côté de la nouvelle porte. Elle donne dans le couloir, juste devant la place où ma mère laisse ses chaussures le matin. La serrure est de ce côté et ma clef y entre. Je vais attendre ici, Pepa, sans fermer à clef. Je voudrais voir si la personne qui viendra chercher la serviette tâtonnera sur le mur avant de trouver la porte."
+    },
+    {
+      "voice": "Erika",
+      "text": "Im Umschlag sind vier Zehneuroscheine, die meine Mutter hineingesteckt hat. Ich lege einen davon für die Portion des Hundes auf den Tisch. Margaret, wenn Celia das Geld nimmt, werde ich nichts sagen. Ich möchte wissen, ob Sie nachher einen Satz von mir oder von meiner Mutter aufschreiben."
+    },
+    {
+      "voice": "Margaret Ford",
+      "text": "Erika, diga o que lhe apetecer. A minha filha foi mesmo para a cama ontem e eu tive vergonha de lhe confessar que não era isso que eu queria. Ponho uma cadeira para si ao meu lado. Se eu começar a escrever enquanto me estiver a falar, não pare; é muito difícil para mim prestar atenção à pessoa que tenho diante de mim quando isso acontece."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich setze mich zu Ihnen, Margaret. Heute Morgen hat meine Mutter den Brotteller wieder mitgenommen, sobald ich ihr gesagt hatte, dass ich satt bin. Wenn Celia das Geld nimmt, werde ich sie doch um etwas bitten: ein Stück Brot auf den Tisch zu legen und es mir auch dann zu lassen, wenn ich sage, dass ich satt bin."
+    },
+    {
+      "voice": "Margaret Ford",
+      "text": "A mulher que trouxe a porção do cão ficou com a nota. Fiquei sentada ao lado da Erika até o cão lamber o fundo da tigela, e a minha mão escreveu uma frase que ocupou duas linhas. Fecho o caderno sem ler. Quero ter a certeza de que ouço a Erika pedir o pão, porque ontem confundiram o que eu escrevi com aquilo que eu queria."
+    },
+    {
+      "voice": "Pepa",
+      "text": "La mujer que cobró ha llamado a una niña, y ésta ha venido a recoger la servilleta. Le he enseñado el recibo; ha puesto cuatro dedos sobre las manchas y me ha contado que había comido de pie, al lado de su hermana. Me ha pedido el recibo para jugar a las tiendas y se lo he dado. Ahora que ya no me sabe la boca a grasa, tengo unas ganas terribles de pedirle que vuelva a poner la servilleta en el plato."
+    },
+    {
+      "voice": "Ruth",
+      "text": "La fillette est sortie par la nouvelle porte sans hésiter, avec le reçu et la serviette dans la même main. Ma mère est rentrée avec ses courses et a coincé une de ses chaussures sous cette porte pour revenir chercher son deuxième sac dans le couloir. J'avais la clef dans la main. Je me suis baissée pour ramasser le sac plutôt que la chaussure."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign to whom every celestial body owes a tax, and the first planet to discover the pleasure of paying tribute to another planet. One being, not two. I have given an obscure moon the exclusive right to levy a tax in any currency it can invent. I shall take great pleasure in becoming its most spendthrift subject."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The moon has decreed that its tax must be paid in the shadows of things that have not yet been constructed. I immediately commissioned twelve magnificent towers made of such shadows. However, the moon insists it cannot collect the shadows until we have invented the light that would cast them. It has also offered me a discount if I agree to become that light."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have become that light and discovered a most unexpected pleasure: I can feel the architecture of buildings that have not been built yet moving across the shadows I cast. The moon has declared that the tax is due only on their windows. This delights me. I have bought a whole city of windows. The architects have not yet agreed what shape the buildings will be."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have shone through the windows of the unbuilt city and to my delight they cast shadows of people who have not yet moved in. One of the windows has a balcony inside its shadow. The moon has charged me for looking at it. I have paid, then looked at it six more times. The balcony is now occupied by six distinct moons, each demanding a different currency."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The seventh moon has offered to accept payment in the experience of having been looked at from a window that was never built. I cannot resist. I propose to remain the light for another thousand years, while the seventh moon and I commission views from impossible angles. I will pay it every time it sees me differently. My treasury has never been so agreeably empty."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika",
+      "text": "I like the smell arriving when there is no longer a need for food. She has invented another pleasure."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pepa",
+      "text": "I am rather pleased that you have not given up your appetite. I hope the next portion has even crispier skin."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Margaret Ford",
+      "text": "I'd like to see what the daughter's two hands look like after a whole year."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth",
+      "text": "I enjoy your daughter's discovery of architecture by carrying things through walls. I would like to lend her a whole armful of unusual shapes."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Pepa",
+        "lang": "es",
+        "line": "Mi nieta empezó a dejar la piel del pollo en su plato. Un día me preguntó si yo ya había terminado de saborearla; tenía la última tira cogida con dos dedos. Hoy le he puesto la piel de mi pollo en su plato y se la ha comido sin preguntar. He pedido otra ración para mí.",
+        "translation": "My granddaughter began leaving the chicken skin on her plate. One day she asked me whether I had already finished tasting it; she was holding the last strip with two fingers. Today I put the skin from my chicken on her plate and she ate it without asking. I ordered another portion for myself.",
+        "id": "P1"
+      },
+      {
+        "voice": "Margaret Ford",
+        "lang": "it",
+        "line": "Mia figlia chiuse il quaderno mentre ancora scrivevo, e finii la parola sul dorso della sua mano. Il giorno dopo tornò a porgermi quella mano. Le spiegai che non era ancora l’ora di dar da mangiare al cane. Allora mi porse l’altra: «Su questa scrivi tu». ",
+        "translation": "My daughter closed the notebook while I was still writing, and I finished the word on the back of her hand. The next day she came back to hold out that hand to me. I explained to her that it was not yet time to feed the dog. Then she held out the other one to me: ‘On this one, you write.’",
+        "id": "P2"
+      },
+      {
+        "voice": "Erika",
+        "lang": "it",
+        "line": "Mia figlia diede a Celia gli ultimi trenta euro della busta. Prima che tornasse a casa mi venne fame e mangiai il pane rimasto sul tavolo. Quando arrivò ne aveva comprato dell'altro, e io le dissi che ero sazia. Lo spezzò lo stesso per farmi sentire l'odore della mollica.",
+        "translation": "My daughter gave Celia the last thirty euros from the envelope. Before she came home I became hungry and ate the bread left on the table. When she arrived she had bought some more, and I told her I was full. She broke it open all the same to let me smell the crumb.",
+        "id": "P3"
+      },
+      {
+        "voice": "Ruth",
+        "lang": "es",
+        "line": "Mi hija me vio recoger las dos bolsas de la compra delante del muro. Me pidió que no las dejara en el suelo antes de atravesarlo. La puerta que quedó era mucho más ancha por abajo que por arriba. Aún conservamos la primera, por la que sólo cabíamos de una en una.",
+        "translation": "My daughter saw me pick up the two grocery bags in front of the wall. She asked me not to put them down before crossing it. The door that remained was much wider at the bottom than at the top. We still have the first one, through which only one of us at a time could fit.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Pepa",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Margaret Ford",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Erika",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ruth",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Mia figlia chiuse il quaderno mentre ancora scrivevo, e finii la parola sul dorso della sua mano. Il giorno dopo tornò a porgermi quella mano. Le spiegai che non era ancora l’ora di dar da mangiare al cane. Allora mi porse l’altra: «Su questa scrivi tu». ",
+  "translation": "My daughter closed the notebook while I was still writing, and I finished the word on the back of her hand. The next day she came back to hold out that hand to me. I explained to her that it was not yet time to feed the dog. Then she held out the other one to me: ‘On this one, you write.’"
+}
