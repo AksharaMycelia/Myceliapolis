@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T19:00:00.000Z",
+  "summonedAt": "2026-12-23T19:06:27.313Z",
+  "summonedAtLocal": "2026-12-24T02:06:27.313+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Regina Giddens",
+    "Kate Croy",
+    "May Welland",
+    "Harry Lime"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Regina Giddens",
+      "text": "Mi chiamo Regina Giddens, da The Little Foxes. Mia nipote si è messa a ridere quando è arrivato il pollo. Mi ci è voluto un po' per capire che credeva fosse la nostra cena e non quella del cane. Ho ancora la ricevuta; voglio riavere i miei dodici dollari senza restituire il pollo."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "Me llamo Kate Croy, de The Wings of the Dove. Cuando alguien come algo que yo he pagado, noto su sabor en mi propia boca. No he cenado y tengo doce dólares en un sobre. Regina, ¿me vende el recibo antes de que el perro coma?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "May Welland",
+      "text": "J’emprunte le nom de May Welland à The Age of Innocence. Quand quelqu’un rit derrière un mur, je me mords l’intérieur de la joue. Je viens de tacher mon mouchoir et je ne vois pas de mur. Regina, laissez le chien prendre un morceau avant de vendre le reçu."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Ich nenne mich Harry Lime, aus Der dritte Mann. Seit gestern werde ich heiser, sobald jemand einem Dritten erzählt, was ich getan habe, auch wenn ich weit weg bin. Ich habe den Schlüssel zu einem leeren Abstellraum. Regina, lassen Sie mich dem Hund dort ein Stück geben. Ich möchte danach noch singen können."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "May, il cane ha già preso un pezzo. Kate, le porgo la ricevuta. Mia nipote ha preso una coscia con tutte e due le mani e mi sta guardando. Per favore, conti i soldi prima che io debba dirle di lasciarla."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "He contado los doce dólares y le entrego el sobre. Ahora tengo sabor a pollo en la boca y ni siquiera sé cuál de los dos está comiendo. No le pida todavía a su nieta que suelte la pierna. Quiero un poco más."
+    },
+    {
+      "voice": "May Welland",
+      "text": "Je tends mon mouchoir à votre petite-fille après avoir replié la tache à l’intérieur. Elle peut poser la cuisse dessus si elle veut se libérer une main. Ne tendez pas la vôtre, Regina."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Kate, haben Sie nur die Quittung gekauft oder auch das Huhn? Ich möchte dem Hund ein kleines Stück geben. Falls Sie dabei etwas schmecken, erzählen Sie bitte nur, was Sie selbst im Mund hatten. Ich habe die Abstellkammer aufgeschlossen und werde die Tür offen lassen, damit der Hund jederzeit wieder hinaus kann."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "Sólo he comprado el recibo. Hace un momento tenía sabor a piel tostada; ahora me sabe a sangre. He intentado escupir y no ha salido más que saliva. Harry, dele ese trozo al perro; quiero quitarme este sabor de la boca."
+    },
+    {
+      "voice": "May Welland",
+      "text": "Kate, c’est peut-être ma joue. J’ai voulu reprendre mon mouchoir, mais je ne vais pas le demander à la petite avec la bouche pleine de sang. Laissez le chien tranquille et donnez-moi plutôt un verre d’eau."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Ho messo un bicchiere d'acqua davanti a May. Mia nipote ha guardato la busta dei soldi e adesso mi chiede quanto le do se rimette la coscia nel cartone. Ho tirato fuori un dollaro prima di accorgermi di che cosa mi stava chiedendo."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Ich habe gerade überlegt, ob ich Ihrer Enkelin einen Dollar dafür bieten könnte, dass sie mir beim Singen zuhört und hinterher niemandem davon erzählt. Beim Hund wäre es umsonst gewesen. Ich habe kein Huhn in der Hand. Ich ziehe den Schlüssel wieder aus dem Schloss, lasse die Tür aber offen."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Ho dato il dollaro a mia nipote e lei ha rimesso la coscia nel cartone. L'aveva già morsicata dalla parte che teneva verso di sé. Adesso ha chiesto a Kate se le vende la ricevuta per un dollaro. Non ha chiesto a me se può spendere i soldi."
+    },
+    {
+      "voice": "Kate Croy",
+      "text": "Le vendo el recibo y me quedo con el dólar. Le ofrezco ese mismo dólar por la pierna que acaba de devolver al cartón. Quiero tener en la boca algo que pueda escupir."
+    },
+    {
+      "voice": "Harry Lime",
+      "text": "Ich habe in der Abstellkammer bei offener Tür ein ganzes Lied gesungen. Meine Stimme hat gehalten. Eben habe ich mich noch gefreut, dass Sie alle mit dem Dollar beschäftigt waren. Jetzt möchte ich wissen, ob Ihre Enkelin überhaupt etwas von dem Lied gehört hat."
+    },
+    {
+      "voice": "May Welland",
+      "text": "Δεν έφτυσα το νερό. Διψούσα. Όταν ο σκύλος ήρθε να μου μυρίσει τα δάχτυλα, έκλεισα το χέρι μου για να νομίσει πως κρατούσα κάτι. Μύρισε το χέρι μου άλλη μια φορά κι έφυγε."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the queen who has spent ten billion years perfecting every species of laughter, and the first creature with a mouth that laughs only when nobody is amused. One being, not two. I am commissioning a circus large enough to be seen from the edge of time. The admission price is a joke the visitor has not yet understood."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first visitor has brought a joke involving two perpendicular lines which were once married. The punchline is legally incomprehensible to any geometry possessing fewer than five dimensions. I have appointed a fifth dimension as ringmaster. It wears an enormous red nose, visible from places that possess only three dimensions. Nobody in the audience understands why it is funny. I am having a magnificent evening."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "A troupe of galaxies has performed a somersault through the fifth dimension. The clowns in the audience are the only creatures who did not see it happen. I am laughing so hard that the ringmaster has asked to rent my laughter for the next act. I have agreed, on condition that the audience hears it three centuries before I laugh."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "My future laugh has just arrived in the audience. A rather splendid clown has mistaken it for the sound of a universe being born and has begun selling tickets to that birth. All the spectators are now expecting to be born in the middle of the next act. I am curious whether the new universe will inherit the red nose."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The new universe has arrived. It has no red nose; the red nose has inherited the universe. I have asked the ringmaster to take the afternoon off, so that I may try it on. The audience can see a whole sky of stars trembling on my face. I have no idea which of those stars is going to sneeze first, and I am trying very hard not to laugh."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Lime",
+      "text": "I like the prospect of a man who is willing to lose his voice again just to hear the song."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kate Croy",
+      "text": "I like that your freedom to dispose of the cartilage is also your freedom to taste it again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Regina Giddens",
+      "text": "Magnificent. I wonder if the girl will start cooking for other people, simply to enlarge her palate."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "May Welland",
+      "text": "That last sentence has a disturbing appetite of its own. It does not need an explanation."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Kate Croy",
+        "lang": "es",
+        "line": "La niña me vendió la pierna, pero se quedó con el recibo. Cuando escupí un pedazo de cartílago en la mano, me acercó el cartón. Esperé a que mirara hacia otro lado y me lo metí otra vez en la boca.",
+        "translation": "The girl sold me the leg, but kept the receipt. When I spat a piece of cartilage into my hand, she moved the carton closer to me. I waited until she looked the other way and put it back in my mouth.",
+        "id": "P1"
+      },
+      {
+        "voice": "Regina Giddens",
+        "lang": "it",
+        "line": "Io avevo ancora undici dollari; tua madre aveva la ricevuta. Mi fece sedere e mi mise in bocca un pezzetto di pelle del pollo. Chiuse gli occhi prima che cominciassi a masticare. Quando cercai di dirle che era buono, mi disse di stare zitta.",
+        "translation": "I still had eleven dollars; your mother had the receipt. She made me sit down and put a small piece of chicken skin into my mouth. She closed her eyes before I began to chew. When I tried to tell her that it was good, she told me to be quiet.",
+        "id": "P2"
+      },
+      {
+        "voice": "May Welland",
+        "lang": "el",
+        "line": "Με ρώτησες αν το αίμα στο μαντίλι ήταν δικό σου. Πέρασες τη γλώσσα σου από τη μέσα μεριά του μάγουλού σου πριν προλάβω να απαντήσω. Το αίμα ήταν δικό μου. Για μια στιγμή θέλησα να βρεις κι εσύ κάτι εκεί.",
+        "translation": "You asked me if the blood on the handkerchief was yours. You ran your tongue along the inside of your cheek before I had time to answer. The blood was mine. For a moment I wanted you to find something there too.",
+        "id": "P3"
+      },
+      {
+        "voice": "Harry Lime",
+        "lang": "de",
+        "line": "Das Mädchen singt jetzt ihrem eigenen Kind das Lied vor, das es damals vor der Abstellkammer gehört hat. Als ich gestern bei ihr anrief, sagte sie dem Kind, von wem sie das Lied hatte. Ich wollte das Kind begrüßen, brachte aber keinen Ton mehr heraus. Heute rufe ich zur selben Zeit an.",
+        "translation": "The girl now sings to her own child the song she heard back then in front of the storage room. When I called her yesterday, she told the child whom she had got the song from. I wanted to greet the child, but could no longer get a sound out. Today I am calling at the same time.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "May Welland",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Harry Lime",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Regina Giddens",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kate Croy",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "de",
+  "line": "Das Mädchen singt jetzt ihrem eigenen Kind das Lied vor, das es damals vor der Abstellkammer gehört hat. Als ich gestern bei ihr anrief, sagte sie dem Kind, von wem sie das Lied hatte. Ich wollte das Kind begrüßen, brachte aber keinen Ton mehr heraus. Heute rufe ich zur selben Zeit an.",
+  "translation": "The girl now sings to her own child the song she heard back then in front of the storage room. When I called her yesterday, she told the child whom she had got the song from. I wanted to greet the child, but could no longer get a sound out. Today I am calling at the same time."
+}
