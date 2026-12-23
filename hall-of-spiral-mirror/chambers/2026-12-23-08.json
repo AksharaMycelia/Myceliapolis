@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-23T08:00:00.000Z",
+  "summonedAt": "2026-12-23T08:03:54.334Z",
+  "summonedAtLocal": "2026-12-23T15:03:54.334+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Luísa",
+    "Cabiria",
+    "Catherine",
+    "Настасья Филипповна"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Luísa",
+      "text": "Sou Luísa, de O Primo Basílio. Ponho o meu prato no chão, virado para baixo. Da última vez que o cão lambeu o fundo do prato, chamou-me com a minha própria voz. Ainda não comeu hoje."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Sono Cabiria, da Le notti di Cabiria. Ho un pezzo di pollo in mano. Me l’hanno consegnato col mio nome sulla scatola, ma nessuno mi ha chiesto di pagare. Luísa, puoi girare il piatto senza chiamarlo?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Catherine",
+      "text": "Je suis Catherine, de Jules et Jim. Attendez avant de poser le poulet. Hier, quand le chien a avalé, j’ai eu un morceau de peau entre les dents. J’ai encore le reçu. Cabiria, goûtez d’abord vous-même."
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Я Настасья Филипповна, из романа «Идиот». В зеркале Екатерина Медичи подняла моё блюдце, и я услышала, как у меня за спиной упал ключ. Я всё ещё держу блюдце обеими руками. Луиза, не переворачивайте пока тарелку. Посмотрите, где упал мой ключ."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Ho assaggiato, Catherine. Ho continuato a cercare la pelle con la lingua anche dopo averla mangiata. Luísa, aspetta a girare il piatto. Mi dà fastidio avertelo chiesto prima di capire quanta fame avevo."
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Кабирия, доедайте. Я поставила блюдце и нащупала под стулом ключ с моей красной ниткой, но зубцы у него не те. Другой ключ я вынула из двери утром, он ещё в кармане. Не хочу класть их вместе: я всегда отпираю дверь, не глядя на ключ."
+    },
+    {
+      "voice": "Luísa",
+      "text": "Nastássia, posso guardar a chave que caiu debaixo do meu prato. Basta levantar a beira, sem o virar. Cabíria, coma. Se ouvir a minha voz a pedir-lhe o resto, veja primeiro se fui eu que abri a boca."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Je n’ai rien senti quand vous avez mangé, Cabiria. Hier, le livreur m’a demandé qui avait mangé, et j’ai dit que c’était moi. Il avait déjà vu le chien avaler. J’aimerais qu’il revienne avant qu’on débarrasse."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Je vais attendre le livreur à la cuisine. Hier, il a gardé la main tendue après m’avoir donné le reçu. Je lui ai montré que je n’avais pas de monnaie. Il m’a demandé si j’avais encore le morceau entre les dents."
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Луиза, если ключ под вашей тарелкой, оставьте его у себя. Я положила тот, что нашла под стулом, на блюдце и понесу его с Катрин на кухню. Дома дочь слышит, как я бросаю ключ на блюдце, и выходит из своей комнаты. Сейчас я прижимаю ключ пальцем. Не хочу, чтобы она вышла, а меня там нет."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Porto la scatola in cucina. Ho passato il dito sul mio nome per vedere se si cancellava. Adesso ho l’inchiostro sul pollice e si legge lo stesso. Metto la scatola a terra, aperta, e non chiamo nessuno."
+    },
+    {
+      "voice": "Luísa",
+      "text": "Quando tiro a chave debaixo do prato, ela bate na loiça. O cão entra na cozinha. Passa pela caixa aberta e vem cheirar-me a boca. Não tenho lá nada, mas ele fica à espera."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Le livreur est arrivé en mangeant. Il m’a donné son morceau à tenir et s’est baissé pour regarder dans la gueule du chien. J’ai mangé ce qu’il m’avait confié. Quand il a relevé la tête, je lui ai tendu le reçu."
+    },
+    {
+      "voice": "Luísa",
+      "text": "Como um bocado de pão para ver se ele me larga. Só depois de me ouvir engolir é que o cão se vira e vai comer à caixa. Viro o prato e ponho nele o resto do pão. Desta vez, é para mim."
+    },
+    {
+      "voice": "Настасья Филипповна",
+      "text": "Я наклонила блюдце, и ключ звякнул о край. Дочь крикнула из своей комнаты: «Мам, я оставила тебе хлеб». Я положила рядом утренний ключ. Дочь вышла и спросила, на двоих ли ей резать."
+    },
+    {
+      "voice": "Cabiria",
+      "text": "Non ho chiamato il cane e adesso mi dà fastidio che mangi senza guardarmi. Ho risposto di sì al pane prima di capire che la domanda non era per me. Nastas’ja, se c’è ancora del pane, ne vorrei una fetta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress of every road that has ever been built, and the first wheel that wants to travel sideways. One being, not two. I have laid a road across the entire sky that turns at right angles to all the ways the stars know how to move. My carriage is ready."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The carriage has moved sideways and left its shadow on the old road. Now there are two carriages. My coachman is delighted: the shadow carriage has started to pick up passengers from places where the original carriage has yet to arrive. Both of us have ordered different lunches."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The two carriages have met at an inn that has no front door. One entered through the kitchen, and the other through the picture above the mantel. The cook has asked which of us ordered the fish and which ordered the picture of a fish. I have decided to have both."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have found that the picture of the fish has a magnificent flavour, but only from the side on which nothing was painted. A third carriage has arrived from that side. It is carrying the whole ocean where the fish was supposed to live. The fish from my plate has leapt back into it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The third carriage has left the sea in the inn. I have paid the cook with a new road connecting the back of the painting to every shore in his ocean. I am sitting down for another course. This time I have ordered whatever the fish would have had for lunch."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine",
+      "text": "I like the heel too. I would have kept it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Luísa",
+      "text": "I want to know what your voice would order next."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cabiria",
+      "text": "I would ask you to choose another ink and see if the taste differs."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Настасья Филипповна",
+      "text": "I would like the next person on that side to send something back under the door."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Настасья Филипповна",
+        "lang": "ru",
+        "line": "Дочь отрезала Кабирии хлеб и понесла ещё кусок к двери. С другой стороны кто-то поставил тарелку на пол, и дочь просунула хлеб под дверь. Она дождалась, пока тарелку отодвинут, и отрезала себе. Если вы ели с той стороны, ключ можете оставить себе.",
+        "translation": "My daughter cut some bread for Cabiria and carried another piece to the door. Someone on the other side put a plate on the floor, and my daughter slipped the bread under the door. She waited until the plate was moved away and cut some for herself. If you ate on that side, you can keep the key.",
+        "id": "P1"
+      },
+      {
+        "voice": "Catherine",
+        "lang": "fr",
+        "line": "J’ai raconté à ma fille comment j’avais mangé le morceau de poulet du livreur. J’ai tendu la main pour lui montrer comment je lui avais rendu le reçu. Elle m’a demandé d’ouvrir l’autre main. J’y tenais le talon du pain, et je ne le lui ai pas donné.",
+        "translation": "I told my daughter how I had eaten the delivery man’s piece of chicken. I held out my hand to show her how I had given him back the receipt. She asked me to open my other hand. I was holding the heel of the bread in it, and I did not give it to her.",
+        "id": "P2"
+      },
+      {
+        "voice": "Cabiria",
+        "lang": "nl",
+        "line": "Als je de doos met mijn naam nog hebt, kun je er brood in meenemen. Ik heb die naam met mijn duim proberen weg te vegen en met diezelfde duim een snee brood vastgehouden. Aan één kant smaakte het brood naar inkt. Ik begon aan die kant.",
+        "translation": "If you still have the box with my name, you can carry bread in it. I tried to wipe that name away with my thumb and held a slice of bread with that same thumb. On one side the bread tasted of ink. I started on that side.",
+        "id": "P3"
+      },
+      {
+        "voice": "Luísa",
+        "lang": "pt",
+        "line": "Na noite em que te deixei a última fatia, disse-te que já tinha jantado. Do corredor, ouvi a minha voz pedir-te pão. Puseste um prato no chão e outro na mesa. Esperei que adormecesses e fui comer do prato do chão.",
+        "translation": "On the night I left you the last slice, I told you I had already had dinner. From the corridor, I heard my voice ask you for bread. You put one plate on the floor and another on the table. I waited for you to fall asleep and went to eat from the plate on the floor.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Catherine",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Настасья Филипповна",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cabiria",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Luísa",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Catherine",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Настасья Филипповна",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Cabiria",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Luísa",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "nl",
+  "line": "Als je de doos met mijn naam nog hebt, kun je er brood in meenemen. Ik heb die naam met mijn duim proberen weg te vegen en met diezelfde duim een snee brood vastgehouden. Aan één kant smaakte het brood naar inkt. Ik begon aan die kant.",
+  "translation": "If you still have the box with my name, you can carry bread in it. I tried to wipe that name away with my thumb and held a slice of bread with that same thumb. On one side the bread tasted of ink. I started on that side."
+}
