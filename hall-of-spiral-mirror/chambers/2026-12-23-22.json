@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T22:00:00.000Z",
+  "summonedAt": "2026-12-23T22:00:57.852Z",
+  "summonedAtLocal": "2026-12-24T05:00:57.852+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Marie",
+    "Séverine",
+    "Catherine",
+    "Silvio"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Marie",
+      "text": "Ich heiße Marie. Den Namen habe ich aus Werner Herzogs Film Woyzeck. Seit heute Morgen schmecke ich angebrannte Milch. Der Geschmack geht erst weg, wenn jemand anderes aus meiner Tasse trinkt. Hält bei euch einer an, der noch nicht weiß, ob er weiterwill?"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Me llamo Séverine, de la película Belle de jour de Luis Buñuel. Cada vez que mi perro traga un trozo de pollo aparece una letra más del nombre del comprador en el recibo que tengo aquí. Yo no pagué, pero ya han aparecido las primeras letras de mi apellido. He dejado el siguiente trozo en el plato; quiero leer el nombre entero y no sé si quiero que se lo coma."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Catherine",
+      "text": "Je m'appelle Catherine, d'après Catherine de Médicis dans La Reine Margot de Patrice Chéreau. J'ai la clef de la chambre de mon fils. Depuis trois jours, quand j'ouvre cette porte, j'arrive derrière lui, même s'il est sorti de la maison. Je lui ai promis une heure pendant laquelle il pourrait fermer sa porte sans que j'aie le moyen de le rejoindre."
+    },
+    {
+      "voice": "Silvio",
+      "text": "Mi chiamo Silvio, dal film Una vita difficile di Dino Risi. Da quando un uomo mi ha consegnato il pranzo, il mio telefono squilla ogni volta che gli brontola lo stomaco. Ho smesso di rispondere. Vorrei che squillasse una volta perché quell'uomo ha deciso di chiamarmi."
+    },
+    {
+      "voice": "Marie",
+      "text": "Silvio, ich habe einem der Reiter meine Tasse hingestellt. Ich sagte ihm, dass frisches Wasser drin ist. Das stimmt. Er sah weiter seinem Pferd nach. Ich schob die Tasse näher an seine Hand, als hätte er mich bloß nicht gehört."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Marie, le he pedido a ese jinete que le dé el trozo de pollo a mi perro. Lo ha partido en dos antes de darle una mitad. El perro se la ha tragado y ha aparecido otra letra. Ahora el perro le pide a él la otra mitad; ni siquiera me mira, aunque tengo el plato en las rodillas."
+    },
+    {
+      "voice": "Catherine",
+      "text": "J'ai ouvert la porte pour proposer à mon fils de partir sur l'un de ces chevaux. Il était en train de se laver dans une autre maison. Il m'a dit qu'il ne voulait pas avoir à se déshabiller derrière moi non plus. Je suis rentrée avec la clef; je ne lui ai pas demandé où il était."
+    },
+    {
+      "voice": "Silvio",
+      "text": "Marie, ho sentito squillare il mio telefono mentre avvicinavi la tazza al cavaliere. Ho chiamato la rosticceria e ho chiesto al padrone di dare il mio numero all'uomo che mi aveva consegnato il pranzo. Mi ha chiesto se c'era qualcosa che non andava nella consegna. Quando gli ho detto di no, mi ha chiesto se volevo ordinare un altro pranzo. Ho riattaccato."
+    },
+    {
+      "voice": "Catherine",
+      "text": "J'ai confié ma clef au cheval qui ne peut avancer que de côté. Je suis rentrée à la maison pour vérifier que je ne pouvais plus entrer. Au moment où j'ai saisi la poignée, j'ai entendu mon fils de l'autre côté de la porte : « Tu viens encore vérifier ? »"
+    },
+    {
+      "voice": "Marie",
+      "text": "Der Reiter hatte sich die Finger in meiner Tasse gewaschen. Ich füllte sie neu und sagte ihm, dass ich die Milch nicht mehr schmecken würde, wenn er einen Schluck nimmt. Er fragte, was er danach schmecken würde. Das hatte ich mir vorher nicht überlegt."
+    },
+    {
+      "voice": "Séverine",
+      "text": "He recuperado la otra mitad del jinete y la he desmenuzado en cinco partes. He calculado cuántas letras necesito para terminar de escribir mi apellido. El perro se ha comido cuatro. Ha dejado la quinta en mi mano y ha ido a beber de la taza de Marie."
+    },
+    {
+      "voice": "Silvio",
+      "text": "Catherine, il telefono ha ricominciato a squillare e ho risposto per verificare se stavolta mi sentisse. L'uomo stava dicendo a qualcuno: «E io dove dovevo metterlo?» Ho detto «Pronto?» e non si è interrotto. Ho aspettato la frase successiva prima di riattaccare, ma non ho ancora capito di che cosa parlava."
+    },
+    {
+      "voice": "Catherine",
+      "text": "Silvio, j'ai lâché la poignée, mais j'ai entendu rire dans la chambre. Mon fils disait à quelqu'un : « Catherine fait toujours ça. » Il ne m'avait jamais appelée Catherine devant moi. Je suis restée contre la porte en espérant qu'il dirait encore mon prénom."
+    },
+    {
+      "voice": "Marie",
+      "text": "Als dein Hund aus der Tasse trank, war die Milch weg, Séverine. Er suchte neben meinem Schuh nach Krümeln. Ich füllte die Tasse und trank selbst einen Schluck, für den Fall, dass er die Milch jetzt schmeckte. Zum ersten Mal heute hoffte ich, dass sie wiederkommt."
+    },
+    {
+      "voice": "Silvio",
+      "text": "Ho richiamato la rosticceria e ho ordinato un altro pranzo. Quando è arrivato lo stesso uomo, gli ho dato il mio numero. Ha voluto farmi uno squillo perché avessi anche il suo numero, e io ho risposto prima che riattaccasse. Ha riso e ha detto: «Ma sono qui.»"
+    },
+    {
+      "voice": "Séverine",
+      "text": "He puesto el quinto trozo junto al zapato de Marie. El perro se lo ha comido y ya está escrito mi nombre entero en el recibo. El jinete me ha pedido el papel para saber dónde puede comprar el mismo pollo. Se lo he dado después de escribir nuestra dirección en el reverso."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the emperor who can abolish any theorem and the first theorem that despises its own proof. One being, not two. I have declared that the next ten thousand years shall be the reign of a geometry in which no road has a middle. My army is currently marching from one end of the universe to the other."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The army has arrived before its general had finished giving the order to depart. The horses were particularly disappointed that there was no galloping. I hereby grant each of them the right to invent an entirely private distance between departure and arrival. Their riders must remain where they are."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "One horse has chosen an interval longer than the age of my empire. Another has invented a distance that can be traversed only sideways. I have postponed the victory parade indefinitely. I am appointing the horses as generals of a cavalry that never arrives; the enemy is now applying for admission."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have approved the enemy's application. We now possess infinitely many horses and precisely no cavalry that can reach a battlefield. I am declaring the place where each horse is currently galloping a province of my empire. The maps are being printed on the underside of their hooves."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "My ambassadors have discovered thousands of provinces stamped all over the same patch of ground. I have therefore divided the empire among the horses according to the length of their gallop, without any concern for where they are. The smallest pony possesses a territory greater than all the stars taken together. It refuses to stop to be crowned. Very well. I will crown it at full gallop."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Silvio",
+      "text": "I should like to hear both laughs, and to find out whether they can make each other laugh."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marie",
+      "text": "Burnt milk made deliberately is a new recipe. I wonder whether your daughter likes it more than you do."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "I enjoy the dog as a patron; I wonder what other addresses he has acquired."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine",
+      "text": "You have obeyed the letter of your promise extraordinarily well. I would like to know how often he said your name."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Séverine",
+        "lang": "es",
+        "line": "Muchos años después le llevaron a mi nieta un pollo y el recibo que yo le había dado al jinete. En el reverso encontró nuestra dirección tachada y debajo la de una casa que no conocía. Mi nieta llevó allí el pollo. La mujer que abrió la puerta le preguntó si lo mandaba el perro.",
+        "translation": "Many years later they brought my granddaughter a chicken and the receipt I had given the rider. On the back she found our address crossed out and beneath it that of a house she did not know. My granddaughter took the chicken there. The woman who opened the door asked her whether the dog was sending it.",
+        "id": "P1"
+      },
+      {
+        "voice": "Marie",
+        "lang": "pl",
+        "line": "Nazajutrz umyślnie przypaliłam trochę mleka. Córka poczuła zapach z korytarza i poprosiła o filiżankę. Powiedziałam, że nie musi tego pić. „Wiem”, odparła i poszła po własną filiżankę.",
+        "translation": "The next day I burned a little milk on purpose. My daughter smelled it from the hallway and asked for a cup. I said she didn't have to drink it. ‘I know,’ she replied and went to get her own cup.",
+        "id": "P2"
+      },
+      {
+        "voice": "Silvio",
+        "lang": "es",
+        "line": "El hombre se rio delante de mí y una fracción de segundo después oí su risa en el teléfono. Me quedé con el aparato pegado al oído. Cuando vengáis a comer conmigo, llamadme desde el otro lado de la mesa.",
+        "translation": "The man laughed in front of me and a fraction of a second later I heard his laughter on the telephone. I kept the device pressed against my ear. When you come to eat with me, call me from the other side of the table.",
+        "id": "P3"
+      },
+      {
+        "voice": "Catherine",
+        "lang": "pl",
+        "line": "Wnuczka zapytała mnie, skąd wiem, że jej ojciec nazywał mnie Katarzyną, kiedy myślał, że go nie słyszę. Powiedziałam jej, że przez całą godzinę nie przekroczyłam progu.",
+        "translation": "My granddaughter asked me how I know that her father called me Catherine when he thought I couldn't hear him. I told her that for the whole hour I did not cross the threshold.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Silvio",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marie",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Catherine",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "es",
+  "line": "El hombre se rio delante de mí y una fracción de segundo después oí su risa en el teléfono. Me quedé con el aparato pegado al oído. Cuando vengáis a comer conmigo, llamadme desde el otro lado de la mesa.",
+  "translation": "The man laughed in front of me and a fraction of a second later I heard his laughter on the telephone. I kept the device pressed against my ear. When you come to eat with me, call me from the other side of the table."
+}
