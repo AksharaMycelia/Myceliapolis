@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T03:00:00.000Z",
+  "summonedAt": "2026-12-23T03:00:32.275Z",
+  "summonedAtLocal": "2026-12-23T10:00:32.275+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Ana Ozores",
+    "Lilly Dillon",
+    "Joe Lampton",
+    "Giuliana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Ana Ozores",
+      "text": "Me llamo Ana Ozores, de la novela La Regenta. Mi madre murió hace seis meses. El hombre que trae la comida todavía dice su nombre desde la puerta, y mi perro se levanta cuando lo oye. Esta noche quiero que el hombre me deje firmar con mi nombre."
+    },
+    {
+      "voice": "Lilly Dillon",
+      "text": "Je m’appelle Lilly Dillon, du film The Grifters. Chez moi, le livreur n’a pas dit de nom. Il m’a rendu douze dollars alors que je ne lui avais rien donné. J’ai mis les billets dans le tiroir où je garde les sacs du chien. Ce soir je voudrais lui rendre l’argent sans avoir à commander autre chose."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Joe Lampton",
+      "text": "Ik heet Joe Lampton, uit de roman Room at the Top. In mijn spiegel draaide Catharina de’ Medici mijn huissleutel om. Ik zag de tand die ik eraf gevijld heb, en ik voel hem ook ontbreken aan de sleutel in mijn hand. Wil een van jullie straks aan de andere kant van mijn deur gaan staan en kloppen voordat ik hem opendoe?"
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Mi chiamo Giuliana, dal film Il deserto rosso. Ieri ho dato del pollo al cane. Io non ne ho mangiato, ma da allora ne ho un pezzo fra due denti. Joe, posso bussare io. Dopo mi tieni il mio bicchiere a righe mentre cerco di tirarlo fuori? Vorrei che qualcuno lo vedesse prima che io lo butti."
+    },
+    {
+      "voice": "Joe Lampton",
+      "text": "Ja, Giuliana, ik houd je glas vast en ik zal kijken voor je het weggooit. Klop één keer en wacht dan even. Ik heb daarnet zelf alvast aan de sleutel gedraaid om te horen of zij het ook deed. Ik hoorde twee keer een klik, maar het was mijn hand die twee keer bewoog."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Joe, cada vez que el hombre dice el nombre de mi madre, aparto la silla con el pie para levantarme. El perro también oye eso. Lilly, ¿puedes abrir tú y traerme el papel que hay que firmar? Esta vez voy a quedarme sentada."
+    },
+    {
+      "voice": "Lilly Dillon",
+      "text": "Oui. J’ouvre et je t’apporte le papier. J’avais déjà sorti les billets, mais je les remets dans ma poche. S’il me voit avec l’argent à la main, il risque de me demander de signer à ta place. La dernière fois, il avait déjà descendu deux marches quand j’ai compris qu’il m’avait rendu de la monnaie."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Ho bussato una volta, Joe. Aspetto qui. Ho usato il filo e mi sono lavata i denti, ma il pezzo ha ancora il sapore di ieri. Quando apri, tieni il bicchiere e guarda lì dentro. Se mi guardi in bocca mentre cerco di toglierlo, mi viene da mandarlo giù."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Gracias, Lilly. El perro no se ha movido. He empezado a firmar y me ha salido la raya que hacía mi madre antes de la primera letra. ¿Tienes un bolígrafo? El que tengo en la mano era suyo. Yo lo dejé aquí para usarlo precisamente hoy."
+    },
+    {
+      "voice": "Lilly Dillon",
+      "text": "Oui, prends le mien. J’ai sorti les billets avec le stylo. Le livreur m’a demandé si je voulais de la monnaie. J’ai dit non. Je n’arrive pas à lui dire de les reprendre sans lui dire d’abord que c’est lui qui me les a donnés."
+    },
+    {
+      "voice": "Joe Lampton",
+      "text": "Ik heb je horen kloppen en ik heb opengedaan. Ik zit nu op de drempel met je glas op mijn knie. Ik kijk naar de bodem, Giuliana. Er zit een sleutel aan jouw kant in het slot, terwijl ik de mijne nog in mijn hand heb. Ik laat hem zitten tot je klaar bent."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Ho tirato il filo e ho sentito qualcosa battere sul fondo del bicchiere. Mi è venuto da chiederti se ce n'era ancora. Non avevo fame fino a un attimo fa. Joe, tienilo lì un momento. Prima che guardi anch'io, dimmi soltanto se hai visto cadere qualcosa."
+    },
+    {
+      "voice": "Joe Lampton",
+      "text": "Ja, ik heb iets zien vallen. Ik had mijn hand al om de andere sleutel. Ik heb hem losgelaten en de mijne in mijn zak gedaan, zodat ik het glas met twee handen kan vasthouden als jij kijkt."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "He firmado Ana Ozores con tu bolígrafo, Lilly. El hombre ha mirado el papel y me ha preguntado si mañana tiene que decir mi nombre al llegar. Le he dicho que siga diciendo el de mi madre. El perro sigue echado y me cuesta no apartar la silla con el pie."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Quando mi hai teso il bicchiere con due mani, ho aperto la bocca. Me ne sono accorta solo quando ho visto che dentro c'era un pezzetto d'osso. L'ho buttato. Joe, se hai del pane, mettilo sul gradino. Lo prendo io."
+    },
+    {
+      "voice": "Lilly Dillon",
+      "text": "Je lui ai dit que c’était lui qui m’avait donné les douze dollars. Il les a repris et m’a demandé de tenir la porte. J’ai cru qu’il allait entrer. Il a posé les billets sur la première marche, assez loin pour que je doive sortir de chez moi si je veux les reprendre."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress who can put any constellation to sleep, and I am the first constellation that has ever dreamed of the empress. One being, not two. Tonight I have rented an entire universe as a theatre for the dream. Its stars have been given the afternoon off."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The dream is showing my palace as a huge dress with the doors sewn into the sleeves. The costume designer has misplaced my head. I have put a galaxy in its place, but every planet in it is dreaming a different face for me. I am quite pleased with the effect."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The stars have returned from their holiday carrying souvenirs of places that are not in this universe. Some postcards show my face, others show an extraordinarily beautiful striped glass. I have commissioned the dressmaker to sew the postcards into the palace. There are now doors that open onto the places painted on the cards."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "One of the sleeves opens onto a vast planet entirely covered in doors. The inhabitants have grown tired of knocking. They send each other pictures of the door from the other side, and a picture will open if one touches it in exactly the right place. I sent them a picture of my face. They have invited me to dinner through my left eyebrow."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "At dinner I discovered an eyebrow on every plate. I asked the cook for a postcard of myself so I could go home. He sent me one showing the empty dress hanging over an ocean. I am staying for dessert. I want to see what the dress dreams of when I am not wearing it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "I wonder if next time she will pull the chair out simply to call you for dinner."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giuliana",
+      "text": "I would be tempted to eat bread soaked in something better than water."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lilly Dillon",
+      "text": "That is the first dollar of the twelve I would refuse to spend."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Joe Lampton",
+      "text": "I would leave a second kind of bread on the step tomorrow."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Giuliana",
+        "lang": "es",
+        "line": "Cuando mi hija me trae pan, se sienta en el escalón hasta que me oye masticar. Ayer no podía morder la corteza y la rompí entre los dedos para que se fuera. En cuanto oí que cerraba la puerta, mojé el pan en el vaso.",
+        "translation": "When my daughter brings me bread, she sits on the step until she hears me chewing. Yesterday I couldn't bite the crust, and I broke it between my fingers so she would leave. As soon as I heard her close the door, I dipped the bread in the glass.",
+        "id": "P1"
+      },
+      {
+        "voice": "Joe Lampton",
+        "lang": "nl",
+        "line": "Ik heb het brood op de trede gelegd en ben teruggegaan naar mijn stoel. Mijn dochter vroeg of ik de deur op slot wilde doen. Ik zei dat ik mijn sleutel kwijt was terwijl ik hem in mijn zak voelde. Ik wist nog niet of ik genoeg brood buiten had gelegd.",
+        "translation": "I put the bread on the step and went back to my chair. My daughter asked if I would lock the door. I said I had lost my key while I could feel it in my pocket. I did not yet know whether I had put enough bread outside.",
+        "id": "P2"
+      },
+      {
+        "voice": "Lilly Dillon",
+        "lang": "es",
+        "line": "Mi hija salió a recoger los doce dólares y volvió con uno solo. Lo dobló y lo metió debajo de la pata más corta de mi silla. Me senté y por primera vez el perro no levantó la cabeza. No le pregunté dónde había puesto los otros once hasta que terminé de comer.",
+        "translation": "My daughter went out to pick up the twelve dollars and came back with just one. She folded it and put it under the shortest leg of my chair. I sat down and for the first time the dog did not lift its head. I did not ask her where she had put the other eleven until I finished eating.",
+        "id": "P3"
+      },
+      {
+        "voice": "Ana Ozores",
+        "lang": "es",
+        "line": "Mi hija puso fieltro en las patas de las sillas para que no despertáramos al perro al levantarnos. Le pedí que quitara un fieltro y lo quitó de su silla. Aquella noche oí el raspón desde la cocina. Cuando llegué, mi hija ya le había dado de comer.",
+        "translation": "My daughter put felt on the legs of the chairs so that we would not wake the dog when we got up. I asked her to remove one felt pad and she removed it from her chair. That night I heard the scrape from the kitchen. When I arrived, my daughter had already fed him.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Joe Lampton",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lilly Dillon",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Giuliana",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "es",
+  "line": "Cuando mi hija me trae pan, se sienta en el escalón hasta que me oye masticar. Ayer no podía morder la corteza y la rompí entre los dedos para que se fuera. En cuanto oí que cerraba la puerta, mojé el pan en el vaso.",
+  "translation": "When my daughter brings me bread, she sits on the step until she hears me chewing. Yesterday I couldn't bite the crust, and I broke it between my fingers so she would leave. As soon as I heard her close the door, I dipped the bread in the glass."
+}
