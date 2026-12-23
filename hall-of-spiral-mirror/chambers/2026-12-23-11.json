@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T11:00:00.000Z",
+  "summonedAt": "2026-12-23T11:01:41.779Z",
+  "summonedAtLocal": "2026-12-23T18:01:41.779+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mavis Gary",
+    "Irene Girard",
+    "Paulo Honório",
+    "Encarna"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mavis Gary",
+      "text": "J’emprunte mon nom à Mavis Gary, dans Young Adult. J’ai gardé le couvercle où la livreuse a écrit mon nom. Depuis que j’ai mangé le poulet, j’ai toujours chaud du côté gauche de la langue, même quand je bois de l’eau froide. Il reste un morceau et je voudrais le donner à quelqu’un sans lui dire ce qui m’est arrivé."
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Mi chiamo Irene Girard, da Europa ’51. Sul mio certificato di nascita ci sono tre righe vuote. Se qualcuno dice il mio nome, la carta si gonfia su quelle righe. Vedo Caterina de’ Medici e vorrei che ne compilasse una senza chiedermi come mi chiamo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Tirei meu nome de Paulo Honório, do romance São Bernardo. Quando alguém come alguma coisa que eu paguei, sinto a primeira mordida na boca. Tenho uma nota de vinte que minha irmã me deu para voltar para casa. Mavis, você me vende esse pedaço? Não quero ser eu a comer."
+    },
+    {
+      "voice": "Encarna",
+      "text": "Me llamo Encarna, de la película Blancanieves. En el espejo veo a Hello Kitty Mahakali y le enseño mi recibo. Al lado de la hora hay una mordida con un hueco justo donde me falta un diente. Yo no mordí el papel. Paulo, si Mavis te vende el trozo, déjame comerlo a mí. Quiero que mires el recibo cuando yo muerda."
+    },
+    {
+      "voice": "Mavis Gary",
+      "text": "Encarna, je te donne le morceau. Paulo, garde ton billet jusqu’à ce qu’elle ait mordu. Si tu veux encore l’acheter à ce moment-là, je te le vendrai. Je pose le morceau dans le couvercle et je tourne mon nom vers moi."
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Appoggio il certificato accanto al coperchio, ma non sotto. Tengo il pollice sul nome di mia madre. Ho lasciato tutte e tre le righe libere e Caterina ha allungato la mano proprio verso il mio pollice."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Vou olhar o recibo, Encarna. Da última vez paguei um pão para a minha irmã e senti o dente dela se mexer na primeira mordida. Nunca perguntei se doía. Mavis, seguro a nota até você me estender a mão."
+    },
+    {
+      "voice": "Encarna",
+      "text": "Muerdo por el lado del hueco. Me duele el diente que me sacaron. En el recibo aparece una gota de grasa justo donde ese diente no dejó marca. Paulo, no apartes los ojos del papel todavía. Si llegas a pagar y te duele, dímelo, aunque a mí ya se me haya pasado."
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Caterina dice «Irene» senza spostarmi il pollice. Le tre righe si gonfiano e lei aspetta. Ho sempre ripiegato il certificato appena succede; è la prima volta che lo tengo aperto finché la carta si abbassa da sola."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Vi a gota no espaço sem marca. Ainda não paguei e não me doeu nada. Quando você falou do dente arrancado, achei que ia desistir da compra. Fiquei com água na boca."
+    },
+    {
+      "voice": "Encarna",
+      "text": "Se me pasó mientras hablabas. Volví a acercarme el pollo a la boca y lo dejé en el plato. Si pagas, quiero que sea por la mordida que di antes de oírte decir que se te hizo agua la boca. Dejo el recibo abierto como tú, Irene. Me cuesta más no tapar la gota que dejar de comer."
+    },
+    {
+      "voice": "Mavis Gary",
+      "text": "Je te tends la main, Paulo. Je te rendrai le billet dès que tu m’auras payée : je ne veux pas que ta sœur perde de quoi rentrer pour cette bouchée. Encarna, je croyais que j’allais guetter de quel côté tu aurais chaud. Depuis que tu as reposé le morceau, c’est la peau du poulet que je regarde, et j’ai envie de la manger."
+    },
+    {
+      "voice": "Irene Girard",
+      "text": "Caterina firma la riga più vicina al mio pollice. Encarna, puoi leggere il nome di mia madre. Tengo il foglio da sotto: così, se la carta si muove, posso sentirlo senza coprire niente."
+    },
+    {
+      "voice": "Encarna",
+      "text": "Leo el nombre de tu madre sin decirlo, Irene. Pongo la mano debajo de mi recibo como tú; la grasa me queda en la palma. Me la lamo. No me duele nada y me decepciona. Mavis, te acerco el plato."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Pus a nota na sua mão, Mavis. É só pela primeira mordida. Doeu, Encarna, no lugar onde falta o seu dente, embora o meu ainda esteja lá. Mavis, espere um pouco antes de me devolver a nota. Já estou pensando em pagar outra vez pela mesma mordida."
+    },
+    {
+      "voice": "Mavis Gary",
+      "text": "Je pose ton billet sur le couvercle, Paulo, à portée de ta main. Encarna, je mange la peau du côté gauche : je la sens froide et j’ai toujours chaud. Il n’en reste pas. Pendant que tu attends pour reprendre ton billet, j’ai le temps de choisir ce que je commanderais avec."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign of every garden that can exist in a universe with time, and the first flower that can only bloom in a universe without time, one being, not two. I am extremely fond of spring and have decided to breed a season whose pollen can fertilize a different geometry."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I release a cloud of pollen out of a garden measured in light-years. A single grain lands on the edge of an equilateral triangle. The three angles change colour and a fourth corner grows without the first three moving. I commission an orchard in which definitions, rather than trees, bear fruit."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The orchard has a fruit that falls upwards into the garden of a different theorem. Its new tree bears a crop of enormous translucent fruits, each containing a different possible sky. I have chosen an unripe one because I am curious which stars will sour the tongue."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I bite the unripe fruit and a constellation gets caught between my teeth. When the gardener brings me a mirror, the star reflected in it ripens before the star in my mouth. I give the gardener another whole orchard on the other side of the mirror. He has planted something there which I cannot see; nevertheless my tongue anticipates the flavour."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I leave the fruit half uneaten, suspended above the orchard, and place a ladder far away in the other sky. The gardener has come to dinner with a basket of empty skins. I have asked him to choose a ripe universe for the next course, and I am rather hoping his idea of ripeness differs from mine."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene Girard",
+      "text": "I want to know whether the fourth drop tastes different from the first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulo Honório",
+      "text": "I like that he bought it for you and took it to school. He still has the purchase and the bread."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mavis Gary",
+      "text": "That decision to wait until you have eaten it is the part I like most."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Encarna",
+      "text": "The drawer has a flavour of its own; I would leave it with the candles for one more birthday."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Irene Girard",
+        "lang": "de",
+        "line": "Meine Enkelin hängte meine Geburtsurkunde zum Trocknen an die Wäscheleine. Ihr Sohn stellte sich darunter und rief meinen Namen. Bei jedem Ruf fiel ihm ein Tropfen auf die Zunge. Als ich herauskam, bat er mich, nicht zu antworten.",
+        "translation": "My granddaughter hung my birth certificate on the clothesline to dry. Her son stood beneath it and called my name. At each call a drop fell onto his tongue. When I came out, he asked me not to answer.",
+        "id": "P1"
+      },
+      {
+        "voice": "Paulo Honório",
+        "lang": "de",
+        "line": "Als mein Enkel mir zum ersten Mal ein Brötchen kaufte, nahm ich das Gebiss heraus, bevor ich hineinbiss. Er fasste sich an die Wange und schob mir das Gebiss zurück. Das Brötchen nahm er mit in die Schule.",
+        "translation": "When my grandson bought me a bread roll for the first time, I took out my dentures before I bit into it. He put his hand to his cheek and pushed the dentures back toward me. He took the bread roll with him to school.",
+        "id": "P2"
+      },
+      {
+        "voice": "Mavis Gary",
+        "lang": "fr",
+        "line": "J’avais choisi deux cuisses et rien à boire. J’en ai parlé à ma fille et elle a cru que j’aurais pris la seconde pour elle. J’ai failli la laisser le croire, parce qu’elle était en train de me servir. Elle m’a donné la plus grosse et j’ai attendu de l’avoir mangée pour lui dire.",
+        "translation": "I had chosen two chicken legs and nothing to drink. I told my daughter about it, and she thought I would have taken the second one for her. I nearly let her believe it, because she was serving me. She gave me the bigger one, and I waited until I had eaten it to tell her.",
+        "id": "P3"
+      },
+      {
+        "voice": "Encarna",
+        "lang": "de",
+        "line": "Wenn ihr den Kassenzettel findet, könnt ihr die Fettstelle ablecken. Sie schmeckt nach der Schublade, in der er gelegen hat. Ich habe ihn zu den Geburtstagskerzen gelegt, die ich jedes Jahr wieder benutze. Wenn ihr ihn woanders hinlegt, will ich wissen, wie er schmeckt.",
+        "translation": "When you find the receipt, you can lick the grease spot. It tastes like the drawer it was kept in. I put it with the birthday candles that I use again every year. If you put it somewhere else, I want to know what it tastes like.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Paulo Honório",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Irene Girard",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Encarna",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mavis Gary",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "J’avais choisi deux cuisses et rien à boire. J’en ai parlé à ma fille et elle a cru que j’aurais pris la seconde pour elle. J’ai failli la laisser le croire, parce qu’elle était en train de me servir. Elle m’a donné la plus grosse et j’ai attendu de l’avoir mangée pour lui dire.",
+  "translation": "I had chosen two chicken legs and nothing to drink. I told my daughter about it, and she thought I would have taken the second one for her. I nearly let her believe it, because she was serving me. She gave me the bigger one, and I waited until I had eaten it to tell her."
+}
