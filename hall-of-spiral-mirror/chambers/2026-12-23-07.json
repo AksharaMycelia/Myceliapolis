@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-23T07:00:00.000Z",
+  "summonedAt": "2026-12-23T07:01:13.518Z",
+  "summonedAtLocal": "2026-12-23T14:01:13.518+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Hélène",
+    "Tristana",
+    "Mildred",
+    "Tom Ripley"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Hélène",
+      "text": "J’emprunte le nom d’Hélène au film Les Dames du bois de Boulogne. Chaque fois que je dis ce prénom, c’est la voix de ma mère qui sort de ma bouche. J’ai apporté mon magnétophone. Je voudrais qu’elle puisse dire autre chose sans que j’aie à me présenter de nouveau."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Tomo prestado el nombre de Tristana, de la película de Luis Buñuel. Cuando alguien paga una comida para mí, la saboreo antes de que llegue. Luego, cuando me la como, no noto nada. Me queda una moneda de la mujer que abrió mi cuenta. Hélène, ¿tu madre puede decir «tengo hambre», o solo pronuncia tu nombre?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mildred",
+      "text": "Tomo emprestado o nome de Mildred, do filme Mildred Pierce. O entregador pediu meu nome enquanto eu mastigava. Minha filha disse o meu nome por mim, e ele deu a caixa a ela. Fiquei com o recibo. Hélène, posso usar seu gravador? Quero ouvir minha filha pedir alguma coisa no nome dela."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Prendo in prestito il nome di Tom Ripley dal film Il talento di Mr. Ripley. Quando il mio cane mastica, mi si muove la mandibola anche se siamo in stanze diverse. Ho qui una scatola di pollo. Vorrei mangiarne un pezzo prima che si accorga che l’ho aperta."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Eu ia pedir que minha filha dissesse o nome antes de abrir a caixa. Foi o que o entregador fez comigo. Coloquei meu recibo na mesa com o lado em branco para cima. Tom, se você abrir a caixa, pode me dar um pedaço? Quero estar mastigando quando ela chegar."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Sì. Tieni premuto il coperchio: taglio il fondo della scatola, perché il cane riconosce lo scatto. Ti metto una coscia sul retro dello scontrino. Mentre la poso lì mi si muove già la mandibola."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Tristana, je viens de dire « J’ai faim » et c’était bien ma voix. Mildred, prends le magnétophone ; il reste huit minutes de bande. En rembobinant, j’ai entendu ma mère reprendre son souffle après mon prénom. D’habitude, j’arrête juste avant."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Una gota de grasa ha resbalado del recibo a mi moneda. La he lamido y he notado el sabor justo cuando la grasa me tocó la lengua. Tom, no me apartes un trozo. Si cae otra gota, no me digas que es para mí."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Dans le silence avant que l’orchestre reprenne, j’ai entendu ma mère dire : « Attends, elle n’a pas fini. » Je n’avais pas prononcé mon prénom. J’allais tout de même répondre. Mildred, laisse tourner le magnétophone."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Deixei o gravador rodar. Minha filha chegou enquanto eu comia a coxa e pediu que eu não cortasse o pedaço dela. Eu nem tinha perguntado se ela queria frango. Já estava separando a carne do osso com os dedos."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Mildred, cuando tu hija dijo «mi trozo», me supo la boca a piel de pollo. La moneda seguía donde la había dejado. No le pidas que repita lo que dijo: he estado a punto de pedírselo yo."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Ho morso un pezzo prima di andare a vedere il cane. Dormiva. Gli ho sollevato il labbro per guardargli i denti e mi sono accorto che con l’altra mano gli tenevo il muso chiuso."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Ho tolto le mani. Il cane non si è svegliato. Ho finito il mio pezzo seduto per terra e per tutto il tempo ho tenuto una mano così vicina al suo muso che sentivo l’aria sulle nocche."
+    },
+    {
+      "voice": "Tristana",
+      "text": "He puesto la moneda sobre el recibo para pagar la gota que ya me había tragado. Al soltarla me ha vuelto el sabor. Iba a decir que podían quedarse con la moneda. Antes de decirlo ya la tenía otra vez en la mano."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai tendu la main vers le magnétophone et la fille de Mildred a tiré son morceau vers elle. Elle croyait que j’allais le couper. J’ai entendu ma mère lui demander si elle voulait un couteau, et cette fois j’ai senti mes lèvres bouger. J’ai laissé le couteau sur la table."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Minha filha me estendeu o osso, mas não soltou quando tentei pegar. Ainda tinha carne do outro lado. Inclinei a cabeça e comi na mão dela."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign of every possible alphabet, and the first letter that has discovered it is tired of being pronounced. One being, not two. I have given myself a new palace made entirely of unutterable consonants. The doors open when someone whistles a colour."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have asked the palace orchestra to play what my new letter looks like. The shape has become an extremely deep blue, and all the unutterable consonants on the west side of my palace have begun to swim. I am opening the ballroom to every creature that has never had a name."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The nameless creatures have turned up in numbers that make the alphabet jealous. They are using the consonants as instruments to produce new kinds of weather. One creature played something exquisite on a vowel that happens only between the end of one breath and the beginning of another. I have given it the entire orchestra."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The creature has played an impossible vowel and the palace has acquired an extra season. In that season the walls turn into flocks of iridescent birds and go away to mate. I have invited the entire court to attend the hatching of a word. I am going to speak its first syllable only if the word asks me to."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The word has hatched and has not asked me for a voice. It has landed on the orchestra conductor's shoulder and begun to sing an unfamiliar blue. The windows of my palace have turned into little seas. I have decided to whistle the colour of one of them and see where the door opens."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "I suspect the dog will find another sound by which to summon her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tristana",
+      "text": "I wonder how long the taste continued after she left."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred",
+      "text": "I want to hear what she recorded in the seconds that followed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "I would like to hear the vibration of the wine itself."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Tom Ripley",
+        "lang": "it",
+        "line": "A mia nipote ho insegnato ad aprire la scatola dal fondo. Lei adesso fa scattare il coperchio dopo aver apparecchiato. Arrivo sempre prima del cane e lei mi fa aspettare.",
+        "translation": "I taught my granddaughter to open the box from the bottom. Now she makes the lid snap after setting the table. I always arrive before the dog, and she makes me wait.",
+        "id": "P1"
+      },
+      {
+        "voice": "Hélène",
+        "lang": "it",
+        "line": "Sul nastro sentirai mia madre chiedere a una bambina se vuole il coltello. Da piccola le dicevo di no, poi spingevo il mio piatto finché non urtava il suo. Quando fingeva di non sentire, spingevo ancora. La domenica, con la tovaglia, dovevo spingere finché non tremava il vino nel suo bicchiere.",
+        "translation": "On the tape you’ll hear my mother ask a little girl if she wants the knife. As a little girl I used to tell her no, then push my plate until it hit hers. When she pretended not to hear, I pushed again. On Sundays, with the tablecloth, I had to push until the wine in her glass trembled.",
+        "id": "P2"
+      },
+      {
+        "voice": "Tristana",
+        "lang": "ca",
+        "line": "La teva mare em va treure la moneda de sota la llengua abans de rentar-me el cos. La va deixar en un plat i es va llepar el dit. El gust de sal em va arribar quan ella ja es rentava les mans.",
+        "translation": "Your mother took the coin from under my tongue before washing my body. She left it on a plate and licked her finger. The taste of salt reached me when she was already washing her hands.",
+        "id": "P3"
+      },
+      {
+        "voice": "Mildred",
+        "lang": "pt",
+        "line": "Se a fita ainda tocar, não rebobine quando começar o barulho de mastigar. Foi sua mãe que empurrou o gravador para perto da minha boca. Dessa vez eu pedi que deixasse gravando até eu engolir.",
+        "translation": "If the tape still plays, don't rewind when the chewing noise begins. It was your mother who pushed the recorder close to my mouth. This time I asked her to leave it recording until I swallowed.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Tristana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Tristana",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mildred",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "it",
+  "line": "A mia nipote ho insegnato ad aprire la scatola dal fondo. Lei adesso fa scattare il coperchio dopo aver apparecchiato. Arrivo sempre prima del cane e lei mi fa aspettare.",
+  "translation": "I taught my granddaughter to open the box from the bottom. Now she makes the lid snap after setting the table. I always arrive before the dog, and she makes me wait."
+}
