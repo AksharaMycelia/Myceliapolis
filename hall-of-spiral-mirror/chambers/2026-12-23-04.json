@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T04:00:00.000Z",
+  "summonedAt": "2026-12-23T04:00:22.713Z",
+  "summonedAtLocal": "2026-12-23T11:00:22.713+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Séverine",
+    "Gloria",
+    "Antonietta",
+    "Walter Faber"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Séverine",
+      "text": "Je suis Séverine, de Belle de jour. Catherine de Médicis porte ma bague. Je l’ai retirée hier parce que mon doigt avait enflé, mais je la sens de nouveau me serrer quand je regarde sa main. Si quelqu’un peut lui parler, ne lui demandez pas de me la rendre. Demandez-lui juste de l’enlever."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Soy Gloria, de la película Gloria. Mi perro comió de esa caja ayer. Hoy Hello Kitty Mahakali se la ha puesto delante y él se ha sentado sin tocarla. Quiero que ella salga un momento. Yo también puedo salir, pero alguien tiene que quedarse a mirar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Antonietta",
+      "text": "Mi chiamo Antonietta, da Una giornata particolare. Da quando non riesco più a chiudere la mano destra, il fornaio ha la chiave della mia cassetta e prende da sé i soldi del pane. Stamattina gli ho detto che non ne volevo. Si è pagato lo stesso e me l’ha lasciato sul tavolo. Voglio indietro la chiave, non i soldi. Gloria, posso restare io col cane. Se non mangia, non gli avvicino la scatola."
+    },
+    {
+      "voice": "Walter Faber",
+      "text": "Ich heiße Walter Faber, aus dem Roman Homo faber. Auf meiner Quittung steht: »Der Hund hat gefressen.« Seit der Lieferung steckt mir ein Stück Knorpel zwischen zwei Zähnen. Ich habe mir nichts bestellt. Antonietta, wenn du bei Glorias Hund bleibst, sieh bitte auch kurz zu mir. Sag mir, wenn ich kaue."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Walter, je peux regarder ta mâchoire. Tu peux regarder ma main. Catherine a passé l’ongle sous ma bague et j’ai plié le doigt pour l’aider à la retirer ; puis j’ai vu qu’elle la repoussait vers le fond de son doigt. Je vais lui tourner le dos. Dis-moi si je plie le doigt quand même."
+    },
+    {
+      "voice": "Walter Faber",
+      "text": "Séverine, du hast den Finger gebeugt, als ich die Quittung gefaltet habe. Ich konnte Catherines Hand dabei nicht sehen. Wenn du mich ansiehst, sag bitte nur, ob sich mein Kiefer bewegt. Sag nicht gleich, dass ich esse."
+    },
+    {
+      "voice": "Antonietta",
+      "text": "Quando ho appoggiato la destra sul tavolo il cane mi ha leccato fra due dita. Sono le dita che non riesco a chiudere. Stamattina le avevo usate per spingere via il pane e c’era rimasta una briciola. Gloria, la scatola è ancora intatta. Non posso dirti che il cane non abbia mangiato."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Antonietta, no te quedes con la mano ahí por mí. Ayer el perro se apartó con un trozo todavía en la caja. Yo seguí sujetándosela hasta que volvió, y guardé el recibo cuando ya no quedaba nada. ¿Esta vez se apartó él primero o retiraste tú la mano?"
+    },
+    {
+      "voice": "Gloria",
+      "text": "Walter, quédate con mi recibo. Voy a dejar la caja en el suelo y salir con las manos vacías. Dejo la puerta abierta; si el perro me sigue, no lo llames. Ayer, cada vez que se me acercó, le volví a poner la caja delante."
+    },
+    {
+      "voice": "Antonietta",
+      "text": "Ho ritirato io la mano, Gloria. Il cane ci teneva ancora il naso. Al fornaio ho chiesto la chiave. L’ha tirata fuori e ha aspettato che gli porgessi la sinistra. Gli ho detto di posarla sul tavolo: non voglio doverla prendere prima che lui se ne vada."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Ta mâchoire a bougé une fois, Walter. Je me suis retournée : Catherine avait encore l’ongle sous la bague et j’ai ouvert la main, cette fois, comme pour la recevoir. Je ne me souviens pas d’avoir décidé de faire ça. Antonietta, je vais lui demander de la poser aussi. Je garde les mains sous la table."
+    },
+    {
+      "voice": "Walter Faber",
+      "text": "Ich nehme deine Quittung, Gloria. Séverine, ich habe den Knorpel mit der Zunge gelöst. Als der Hund den Kopf hob, hätte ich den Knorpel beinahe in die Schachtel gespuckt. Jetzt halte ich ihn unter der Zunge. Sieh ruhig weiter hin."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je te regarde, Walter. Catherine a posé la bague et j’ai encore eu mal tant qu’elle gardait la main à côté. J’ai failli lui demander de sortir. Mais je veux la remettre pendant qu’elle est là et essayer de l’enlever sans qu’elle m’aide."
+    },
+    {
+      "voice": "Antonietta",
+      "text": "Il fornaio ha posato la chiave e se n’è andato. A quel punto volevo il pane, ma con una mano sola non riuscivo a spezzarlo. L’ho chiamato perché tornasse a tagliarmene un pezzo. Mentre lo aspettavo, ho infilato la chiave in tasca."
+    },
+    {
+      "voice": "Walter Faber",
+      "text": "Ich habe den Knorpel auf meine Quittung gelegt und sie wieder gefaltet. Glorias Quittung liegt noch offen da. Wenn der Bäcker zurückkommt, bitte ich ihn auch um ein Stück Brot. Séverine, dabei möchte ich, dass du zusiehst. Aber hinterher brauche ich nicht zu wissen, wann sich mein Kiefer bewegt hat."
+    },
+    {
+      "voice": "Gloria",
+      "text": "El perro ha salido y se ha echado sobre mi pie. Para ver si queda pollo tendría que levantarme y despertarlo. Antonietta, cuando vuelva el panadero, pídele un trozo para mí también. Lo puedo comer aquí."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who owns every possible mirror, and the first reflection to discover that it can cast a shadow. One being, not two. I have hired a hundred billion suns to draw the shadow in all directions at once. I am going to make a new game with it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "My reflection's many shadows have met somewhere beyond all the mirrors. They form a game board whose squares each have the shape of a different sun. To move a piece one must change the colour of a single star. I have invited the suns to play with me. They have asked what colour I am."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I played the colour of my reflection when it is facing away from the mirror. The suns have found it irresistible, and they have all chosen to play that colour. The board has become a single enormous square. One sun has moved itself out of the game, and its absence is now the most beautiful piece on the board."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I took the absent square off the board and placed it in the middle of my crown. It turns out the sun has not left at all; it is playing an entirely different game with the crown's other jewels. I have asked for the rules. It has taken my crown off the table and put it on its own head."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The sun has invented a game in which the crown itself moves and the pieces remain stationary. I have left the crown with it. My reflection is now wearing the old game board as a cloak. It turns out the hundred billion shadows are very warm. I am going to play the new game without asking what counts as winning."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "I like that Catherine wanted some bread of her own."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Antonietta",
+      "text": "I would watch with interest to see if she took another bite."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Walter Faber",
+      "text": "I'd rather be the daughter in this piece than the person looking."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria",
+      "text": "I would be tempted to put my foot back into it while it was still warm."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Walter Faber",
+        "lang": "sv",
+        "line": "Min dotter öppnade kvittot och frågade om hon fick kasta broskbiten. Jag sade ja, men när hon höll papperet över soptunnan bad jag henne visa mig biten en gång till. Hon vek upp papperet och tog en tugga av sin smörgås medan jag tittade på brosket. Jag hade inte märkt att hon höll smörgåsen i andra handen.",
+        "translation": "My daughter opened the receipt and asked if she could throw away the piece of cartilage. I said yes, but when she held the paper over the trash can I asked her to show me the piece once more. She unfolded the paper and took a bite of her sandwich while I looked at the cartilage. I had not noticed that she was holding the sandwich in her other hand.",
+        "id": "P1"
+      },
+      {
+        "voice": "Gloria",
+        "lang": "nl",
+        "line": "Ik trok mijn voet uit mijn schoen om mijn brood te halen zonder de hond wakker te maken. Toen ik terugkwam, was de hond weg, maar de schoen was nog warm. Als jullie die schoen vinden, laat hem dan staan tot hij koud is.",
+        "translation": "I pulled my foot out of my shoe to get my bread without waking the dog. When I came back, the dog was gone, but the shoe was still warm. If you find that shoe, leave it there until it is cold.",
+        "id": "P2"
+      },
+      {
+        "voice": "Antonietta",
+        "lang": "pl",
+        "line": "Kiedy piekarz wrócił, moja wnuczka poprosiła go o kromkę i zatrzymała go w połowie krojenia. Wyjął nóż i przytrzymał bochenek, a ona wgryzła się w skórkę. Zapytał, czy może już puścić.",
+        "translation": "When the baker returned, my granddaughter asked him for a slice and stopped him halfway through cutting. He pulled out the knife and held the loaf still, and she bit into the crust. He asked whether he could let go now.",
+        "id": "P3"
+      },
+      {
+        "voice": "Séverine",
+        "lang": "pl",
+        "line": "Katarzyna podparła mi łokieć, kiedy próbowałam zdjąć pierścionek, a ja pociągnęłam za mocno, bo czekała. Poprosiłam ją, żeby nadal trzymała mnie za łokieć, ale już nie czekała. Odwróciła głowę i poprosiła o chleb także dla siebie. Zjadłam swój z pierścionkiem zsuniętym do połowy.",
+        "translation": "Catherine supported my elbow when I was trying to take off the ring, and I pulled too hard because she was waiting. I asked her to keep holding me by the elbow but not to wait anymore. She turned her head and asked for bread for herself as well. I ate mine with the ring slid halfway off.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Antonietta",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Walter Faber",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pl",
+  "line": "Kiedy piekarz wrócił, moja wnuczka poprosiła go o kromkę i zatrzymała go w połowie krojenia. Wyjął nóż i przytrzymał bochenek, a ona wgryzła się w skórkę. Zapytał, czy może już puścić.",
+  "translation": "When the baker returned, my granddaughter asked him for a slice and stopped him halfway through cutting. He pulled out the knife and held the loaf still, and she bit into the crust. He asked whether he could let go now."
+}
