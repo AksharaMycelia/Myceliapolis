@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T05:00:00.000Z",
+  "summonedAt": "2026-12-23T05:00:51.710Z",
+  "summonedAtLocal": "2026-12-23T12:00:51.710+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Frédérique",
+    "Clara",
+    "Robert Klein",
+    "Abigail"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Frédérique",
+      "text": "Je prends le nom de Frédérique dans Les Biches. Cette gamelle est à moi. Je peux la prendre à deux mains quand elle est brûlante. Je ne sens la chaleur qu’une fois que le chien a mangé. Si votre heure arrive, pourriez-vous regarder mes mains pendant qu’il mange ?"
+    },
+    {
+      "voice": "Clara",
+      "text": "Prenc el nom de Clara, de Le Jour se lève. El carnisser em va tornar aquesta moneda i em va dir que el meu pare ja havia pagat. Feia dos dies que era mort. Cada cop que em gasto la moneda, la torno a trobar sota la llengua. Us miraré les mans, Frédérique. Si em veieu escopir res, no ho recolliu de seguida."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Půjčil jsem si jméno Robert Klein z filmu Monsieur Klein. Když někdo ukrojí z kuřete, za které jsem zaplatil, ztuhne mi pravý palec. Tady je účtenka. Jestli večeře dorazí, nechte ji v krabici. Chtěl bych si ji jednou donést domů celou."
+    },
+    {
+      "voice": "Abigail",
+      "text": "Ich nehme den Namen Abigail aus The Favourite. Katharina von Medici hat im Spiegel den Mund geöffnet, und einer meiner Zähne ist locker geworden. So merke ich, dass jemand für mich bestellt hat. Der Löffel hier gehört mir. Heute möchte ich erst probieren und dann entscheiden, ob ich das Gericht bestelle."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Clara, je laisserai votre monnaie où elle tombe. Je tiens ma gamelle sous l’assiette. La dernière fois que le chien a mangé pendant mon sommeil, je me suis réveillée en cherchant la gamelle dans les draps."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Palec mi už ztuhl. Zasouvám účtenku pod okraj talíře, abych ji nemusel držet. Minule jsem krabici nesl až domů na předloktích. Uvnitř bylo kuře rozkrájené a někdo k němu přidal vidličky pro šest lidí."
+    },
+    {
+      "voice": "Clara",
+      "text": "Poso la moneda al damunt del rebut. Si cau la pruna, la vull comprar jo. El pare em feia dur els paquets a taula, però no em deixava tastar res fins que havia llegit el paper. Avui vull mossegar abans que ningú em digui qui ha pagat."
+    },
+    {
+      "voice": "Abigail",
+      "text": "Clara, wenn die Pflaume fällt, beißen Sie ruhig zuerst. Ich halte den Löffel darunter und nehme den Saft. Ich kann den Zahn mit der Zunge festhalten, aber dabei läuft mir Speichel aus dem Mund. Gestern hat mir jemand deshalb noch eine Portion gebracht."
+    },
+    {
+      "voice": "Abigail",
+      "text": "Clara, die Mulde halte ich weiter unter Ihre Pflaume. Mit dem Stiel habe ich etwas Saft vom zweiten Teller genommen. Der Zahn ist noch locker, aber ich höre auf, ihn mit der Zunge festzuhalten. Wenn er herausfällt, bestellen Sie mir bitte nichts Weiches."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Le chien vient de lécher le dessous de la gamelle. Je l’ai entendu avaler et j’ai senti la chaleur entre deux doigts. Clara, j’ai failli vous appeler. Je voulais que vous voyiez le début, mais mordez d’abord."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Frédérique, palec mi povolil, když váš pes polkl. Chtěl jsem se vás zeptat, co mu kdo dal. Ale poprvé můžu strčit ruku do kapsy, aniž ji musím vést druhou rukou, a právě to dělám. Účtenku nechám, kde je."
+    },
+    {
+      "voice": "Clara",
+      "text": "Us mirava els dits quan he mossegat, Frédérique, però he tancat els ulls quan m’ha entrat el suc a la boca. La moneda m’ha tornat sota la llengua. L’escupo a terra. Us heu cremat?"
+    },
+    {
+      "voice": "Abigail",
+      "text": "Ich habe jetzt von beiden Tellern gekostet. Ich bestelle die saure Pflaume, mit der Stelle, an der Sie gekostet haben. Als ich das sage, fällt der Zahn auf den Löffel. Ich lasse ihn liegen und nehme die Pflaume mit der Hand."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Clara, minci nezvednu. Vyndávám ruku z kapsy a pokládám ji na stůl dlaní vzhůru. Jestli přinesou krabici, chtěl bych ji chvíli držet. Až pak se rozhodnu, jestli s ní půjdu domů."
+    },
+    {
+      "voice": "Clara",
+      "text": "Gràcies, Robert. La moneda ha quedat dreta a la junta de dues rajoles. M’agenollo per veure les mans de la Frédérique per sota del plat. Faig la segona mossegada sense apartar la vista."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Oui, et j’ai attendu que vous regardiez pour ouvrir les doigts. Je pose la gamelle par terre. Si je la cherche encore cette nuit, dites-moi où elle est sans me la rapporter."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the emperor who owns all the hours that have ever passed, and the first clock that has become fond of an hour that never occurred. One being, not two. I have reserved a million calendars for that hour. I would like to see what eventually arrives for dinner."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The hour has sent a silver plate ahead of itself. On it there are four tiny clock hands, each of which points to a different temperature. I turned one towards the sun. The sun cooled enough to become a perfectly ripe plum. I am waiting for it to fall."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Clara, the plum has fallen on the plate, and I have sold it to you for the coin. But the sun was also dreaming of its own afternoon. It has brought another plum which is six minutes riper than the first. I have decided to keep the two on separate plates so that I may taste those six minutes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I tasted the six minutes. They are far more sour than the plum. I would like to buy the interval between ripeness and sweetness and plant it in the royal orchard. The gardeners say the interval germinates only in a clock. I have put it inside my own dial and can hear the seed knocking against the glass."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "My clock has sprouted branches. The hour that never occurred is sitting on one of them eating the plum's stone. All the calendars have begun to grow in the same little orchard, and the calendars of an entirely different civilization have come to pollinate them. I am going to leave the clock running and eat the next fruit before looking at the time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Abigail",
+      "text": "I would bring her to the orchard rather than tell her again how you ordered it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Robert Klein",
+      "text": "Now I want to know where she was going in her coat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Frédérique",
+      "text": "I would want to know what happened to the dog next."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Clara",
+      "text": "I hope she saved you the sourer plum."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Robert Klein",
+        "lang": "cs",
+        "line": "Jednou jsem opravdu donesl domů krabici s celým kuřetem. Dcera ji podepřela kolenem, abych mohl uvolnit jednu ruku. Čekal jsem, že se podívá dovnitř. Místo toho mě požádala, abych jí zapnul kabát.",
+        "translation": "Once I really did bring home a box with a whole chicken. My daughter propped it up with her knee so that I could free one hand. I expected her to look inside. Instead she asked me to fasten her coat.",
+        "id": "P1"
+      },
+      {
+        "voice": "Frédérique",
+        "lang": "nl",
+        "line": "De eerste keer dat jij de hete kom liet vallen, at de hond van de vloer. Ik stak mijn hand uit zodat je erin kon knijpen als de pijn kwam. Je pakte de hond op en legde hem in mijn armen.",
+        "translation": "The first time you dropped the hot bowl, the dog ate from the floor. I held out my hand so you could squeeze it if the pain came. You picked up the dog and put him in my arms.",
+        "id": "P2"
+      },
+      {
+        "voice": "Abigail",
+        "lang": "de",
+        "line": "Deine Mutter war sechs, als ich ihr den Zahn zeigen wollte. Sie leckte den Löffel am Stiel ab und wollte wissen, wo ich die Pflaume herhatte. Ich sagte ihr, ich hätte sie selbst bestellt. Sie fragte noch einmal.",
+        "translation": "Your mother was six when I wanted to show her the tooth. She licked the spoon at the handle and wanted to know where I had got the plum. I told her I had ordered it myself. She asked again.",
+        "id": "P3"
+      },
+      {
+        "voice": "Clara",
+        "lang": "ca",
+        "line": "La meva filla va treure la moneda de la junta amb un ganivet i se la va gastar en dues prunes. Va seure a terra per menjar-ne una. No li vaig dir que ja tornava a tenir la moneda sota la llengua: volia que, almenys un cop, em convidés ella.",
+        "translation": "My daughter took the coin out of the joint with a knife and spent it on two plums. She sat on the floor to eat one. I didn't tell her that I already had the coin under my tongue again: I wanted her, for once at least, to treat me.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Abigail",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Clara",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Robert Klein",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Frédérique",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Deine Mutter war sechs, als ich ihr den Zahn zeigen wollte. Sie leckte den Löffel am Stiel ab und wollte wissen, wo ich die Pflaume herhatte. Ich sagte ihr, ich hätte sie selbst bestellt. Sie fragte noch einmal.",
+  "translation": "Your mother was six when I wanted to show her the tooth. She licked the spoon at the handle and wanted to know where I had got the plum. I told her I had ordered it myself. She asked again."
+}
