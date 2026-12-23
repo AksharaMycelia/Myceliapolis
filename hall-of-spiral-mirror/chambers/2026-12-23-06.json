@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T06:00:00.000Z",
+  "summonedAt": "2026-12-23T06:01:04.452Z",
+  "summonedAtLocal": "2026-12-23T13:01:04.452+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Alice",
+    "Erika",
+    "Paulina",
+    "Lilly"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Alice",
+      "text": "Ho preso il nome Alice dal film Monsieur Hire. Mia sorella vive dall’altra parte dell’oceano. Da quando ho pagato una cena al suo cane, lo sento mangiare tutte le sere, ma non sento niente quando lei gli dice di aspettare. Ho ancora lo scontrino. Il gioielliere può venire a prendere la misura prima che lei gli metta giù la ciotola?"
+    },
+    {
+      "voice": "Erika",
+      "text": "Tomé el nombre Erika de la novela La pianista, de Elfriede Jelinek. Tengo una caja de lata que me devuelve el dinero si nadie traga nada de la comida que compré. El día que enterré a mi padre pagué dos desayunos. Me trajeron de vuelta las dos tostadas enteras, pero la caja solo me devolvió el dinero de una. Quiero saber quién desayunó conmigo. Alice, ¿has visto comer al perro desde entonces, o solo lo oyes?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Paulina",
+      "text": "J’ai pris le nom de Paulina dans le film La Jeune Fille et la Mort. Quand Catherine de Médicis a ouvert la porte de ma cuisine dans le miroir, le bas de la porte m’a râpé le pied ici. J’ai encore ma clé dans la main. Alice, demande à ta sœur de retenir le chien si elle voit une porte s’ouvrir. Je voudrais retirer mon pied sans la fermer."
+    },
+    {
+      "voice": "Lilly",
+      "text": "Ich habe den Namen Lilly aus dem Film The Grifters. Ich habe den Pappdeckel von dem Eimer behalten, aus dem mein Hund gefressen hat. Wenn ich daran rieche, weiß ich, ob der Mann, der den Eimer gebracht hat, an dem Tag schon gegessen hatte. In meinem Spiegel hält Hello Kitty Mahakali den Eimer von unten fest. Erika, ist die Person, die dir die Toasts zurückgebracht hat, noch da? Ich möchte, dass sie sich hinsetzt, bevor du das Geld aus der Dose nimmst."
+    },
+    {
+      "voice": "Lilly",
+      "text": "Bei dem Geräusch hat mein Hund aufgehört zu kauen. Er ist zu der Tür gegangen, an der der Mann gewartet hatte. Der Mann hatte an dem Tag noch nichts gegessen. Ich habe ihm zugesehen, wie er wieder die Treppe hinunterging. Paulina, wenn dein Fuß noch unter der Tür ist, kann ich den Deckel darunterschieben. Ich möchte nur nicht, dass du sie danach zumachst."
+    },
+    {
+      "voice": "Erika",
+      "text": "La mujer sigue aquí, Lilly. Le acerqué una silla y la puso enfrente del sitio de mi padre, no del mío. Dice que la mañana del entierro desayunó con alguien en esta mesa y que a mí no me vio. No he sacado el dinero de la caja."
+    },
+    {
+      "voice": "Paulina",
+      "text": "Glisse-le, Lilly. Je ne bouge pas le pied avant de sentir le carton. Catherine n’a pas levé la tête quand je lui ai dit d’attendre, mais elle a sursauté quand j’ai toussé. Si tu entends ce qu’elle dit, même si elle ne parle pas de moi, répète-le-moi."
+    },
+    {
+      "voice": "Alice",
+      "text": "Erika, non vedo il cane da quando mia sorella è partita. Quando mangia spinge sempre la ciotola fino al muro. Paulina, dopo il cucchiaio ho sentito una donna dire: «Tienilo fermo.» Ho posato una mano sul mio piatto prima di rendermi conto che non sapevo a chi avesse parlato."
+    },
+    {
+      "voice": "Alice",
+      "text": "Dalla fessura ho sentito spostare una sedia. Poi il cane ha ricominciato a mangiare. Quella sera avevo pagato solo la cena del cane. Ho controllato di nuovo lo scontrino, come se nel frattempo potesse esserci finita anche la cena di mia sorella. Se dalla barca la vedi seduta, non farla alzare per me."
+    },
+    {
+      "voice": "Lilly",
+      "text": "Paulina, der Deckel liegt jetzt unter der Tür. Ich habe Catherine sagen hören: »Laisse la chaise là.« Ich habe den Stuhl neben der Tür stehen lassen. Jetzt sehe ich den Mann auf der Treppe wieder. Auf seinem Teller liegt nur ein Löffel, und er hält ihn mit dem Daumen fest."
+    },
+    {
+      "voice": "Erika",
+      "text": "Lilly, la mujer me ha enseñado cómo sujetaba el plato la persona que desayunó con ella, con el pulgar por encima del borde. Dice que esa persona no comió. He puesto una de las tostadas delante de ella. Sin tocar el pan, ha empujado el plato hasta el sitio de mi padre."
+    },
+    {
+      "voice": "Paulina",
+      "text": "J’ai retiré mon pied. J’ai entendu le carton craquer, mais le battant n’a pas bougé. J’ai posé ma clé sur la chaise pour avoir les mains libres. Quand Catherine a demandé si j’attendais quelqu’un, j’ai dit non avant de me souvenir de l’homme dans l’escalier."
+    },
+    {
+      "voice": "Alice",
+      "text": "Ho sentito mia sorella dire «Vieni» prima di posare la ciotola. Mi ero dimenticata che, quando cenavamo insieme, ero io a dire al cane di aspettare. Avevo già il pollice sul bordo del piatto e stavo per dirlo di nuovo. Stavolta volevo solo sentirla continuare a parlare."
+    },
+    {
+      "voice": "Paulina",
+      "text": "J’ai repris la clé pour dégager la chaise. J’ai demandé à Catherine d’attendre encore un peu avant de retirer le carton, et cette fois elle a attendu. Je me suis assise dans le passage. Quand j’ai entendu quelqu’un monter, j’ai tourné ma chaise au lieu de me lever."
+    },
+    {
+      "voice": "Erika",
+      "text": "Me he sentado en el sitio de mi padre, con la caja en las rodillas, y he mordido la tostada. La mujer se ha vuelto hacia la silla que acabo de dejar y ha dicho: «Hoy sí come». He seguido masticando sin volverme."
+    },
+    {
+      "voice": "Lilly",
+      "text": "Der Mann hat sich auf den Stuhl gesetzt und mich um etwas Warmes gebeten. Als ich ihm die Suppe brachte, bat er mich, die Tür anzulehnen. Ich habe den Deckel darunter weggezogen. Jetzt sitze ich auf der Treppe, auf der ich ihm damals nachgesehen habe. Ich höre nicht, ob er isst."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress of all the maps of the world, and the first island that would like to wear the sea as a necklace. One being, not two. I have commissioned a jeweller who works in distances rather than gold, and asked him to fit the entire Pacific Ocean around my neck."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Alice, the jeweller has taken the measurement. The sound of the spoon striking your sister's bowl is now eleven thousand miles long. He has offered to thread it through the necklace. I heard it slide through the Pacific and discovered an extraordinary sound that no ocean had ever made before."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The jeweller has finished the necklace and it is magnificent, but the sea now has a clasp with a tiny open space between its two ends. An entire fleet is sailing through the opening into an ocean I have never owned. I have asked to travel in the smallest vessel. I want to see how the island looks from there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The vessel has brought me to a shore where nobody has ever seen an island. The sea has been everywhere. They are astonished that a piece of ground could have an edge. A woman has asked to borrow the necklace, not to wear it, but to learn how to draw a coastline with it. I have given her the clasp."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The woman has drawn a coastline that surrounds a single cup of water. Inside the cup a new ocean is forming and ships are putting out from its lip. I have been invited to wear the cup as an earring. I have declined, for the moment: I would rather sail there while the tea is still warm."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina",
+      "text": "If I were coming back I might bring another chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lilly",
+      "text": "I like the possibility that the staircase has a taste no dining room has."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika",
+      "text": "I would ask her for the heel of the loaf."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alice",
+      "text": "I would ask your sister what she was eating."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Paulina",
+        "lang": "pt",
+        "line": "A chave está no bolso do casaco que deixei no encosto. Se ouvires alguém subir, não precisas de te levantar. Eu virava a cadeira para que a pessoa não tivesse de falar comigo só por passar tão perto. Às vezes, depois de ela passar, arrastava uma perna da cadeira para ver se a pessoa voltava.",
+        "translation": "The key is in the pocket of the coat I left on the back of the chair. If you hear someone coming up, you don't have to get up. I used to turn the chair so the person wouldn't have to speak to me just because they passed so close. Sometimes, after they passed, I would scrape one leg of the chair to see if the person came back.",
+        "id": "P1"
+      },
+      {
+        "voice": "Lilly",
+        "lang": "zh",
+        "line": "我没听见你端着碗出门。等我来收碗，你已经坐在楼梯上，用他留下的勺子喝锅里剩下的汤。你说你本来只想尝一口，可是坐下来以后才觉得饿。",
+        "translation": "I didn’t hear you go out carrying the bowl. When I came to collect the bowl, you were already sitting on the stairs, eating the soup left in the pot with the spoon he had left behind. You said you’d only meant to taste a mouthful, but you didn’t feel hungry until you sat down.",
+        "id": "P2"
+      },
+      {
+        "voice": "Erika",
+        "lang": "pt",
+        "line": "A moeda está na lata; embrulhei-a no papel em que trouxe o pão para casa. A mulher me disse que o pão já estava pago. A primeira vez que me disse isso, procurei quem tinha pago e o pão esfriou no colo dela. Da segunda vez, pedi que o partisse com as mãos.",
+        "translation": "The coin is in the tin; I wrapped it in the paper in which I brought the bread home. The woman told me the bread had already been paid for. The first time she told me that, I looked for who had paid and the bread went cold in her lap. The second time, I asked her to break it with her hands.",
+        "id": "P3"
+      },
+      {
+        "voice": "Alice",
+        "lang": "pt",
+        "line": "Na primeira vez que a minha irmã conseguiu me ouvir, eu disse quanto tinha custado a comida do cão. Ela perguntou se eu já tinha comido. Fui até a cozinha com o recibo ainda na mão para ver o que tinha no prato. Se ela perguntar o mesmo a vocês, não digam logo que sim.",
+        "translation": "The first time my sister managed to hear me, I said how much the dog's food had cost. She asked if I had already eaten. I went to the kitchen with the receipt still in my hand to see what was on my plate. If she asks you the same thing, don't say yes right away.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Paulina",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Alice",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Erika",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lilly",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "zh",
+  "line": "我没听见你端着碗出门。等我来收碗，你已经坐在楼梯上，用他留下的勺子喝锅里剩下的汤。你说你本来只想尝一口，可是坐下来以后才觉得饿。",
+  "translation": "I didn’t hear you go out carrying the bowl. When I came to collect the bowl, you were already sitting on the stairs, eating the soup left in the pot with the spoon he had left behind. You said you’d only meant to taste a mouthful, but you didn’t feel hungry until you sat down."
+}
