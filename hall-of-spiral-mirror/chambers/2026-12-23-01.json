@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T01:00:00.000Z",
+  "summonedAt": "2026-12-23T01:00:24.914Z",
+  "summonedAtLocal": "2026-12-23T08:00:24.914+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "François",
+    "Sandra",
+    "Maddalena",
+    "Ema"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "François",
+      "text": "Je m’appelle François, d’après Le jour se lève. Dans le miroir, Catherine de Médicis me regardait. J’ai fermé l’œil droit et j’ai continué à la voir. Avec cet œil, même fermé, je vois tout ce qui me regarde. Je pose la bague de ma mère devant moi. Si quelqu’un la prend, je lui demande de regarder sa main, pas mon visage."
+    },
+    {
+      "voice": "Sandra",
+      "text": "Me llamo Sandra, de Anatomía de una caída. En el espejo vi a Hello Kitty Mahakali. François, no he tocado tu anillo, pero me he mirado la mano igual. Todavía tengo en la palma las dos marcas de las asas. El perro ya comió. La bolsa sigue aquí y lleva mi nombre. Quiero saber quién lo escribió. Yo no pedí nada."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Maddalena",
+      "text": "Mi chiamo Maddalena, da Bellissima. Stamattina mi hanno messo una chiave nella mano sinistra. Posso aprirla solo quando nessuno la guarda, neanche io. Vorrei sapere se mi hanno dato la chiave che ho chiesto. François, se chiudi tutti e due gli occhi e guardi la mia mano, conta lo stesso?"
+    },
+    {
+      "voice": "Ema",
+      "text": "Chamo-me Ema, de Vale Abraão. Desde que o cão comeu do meu prato, ouço-o mastigar cada vez que fecho a boca. Ponho o prato ao teu lado, Sandra, mas não o laves. Queria que me dissesses se também ouves alguma coisa, sem eu te dizer quando."
+    },
+    {
+      "voice": "Maddalena",
+      "text": "Ema, ho aperto la mano sotto il tavolo. Ho sentito un colpo sul pavimento. Nella mano sento ancora il peso della chiave. Non mi chino: se a terra c’è la chiave di casa mia, non so che cosa sto ancora tenendo."
+    },
+    {
+      "voice": "Sandra",
+      "text": "Ema, he oído el golpe en el suelo, pero no he oído masticar. No voy a lavar el plato. El perro se ha acercado y me ha lamido justo donde todavía tengo las marcas. He cerrado la mano. Ahora tengo ganas de darle más para que no note que yo no tenía nada que ver."
+    },
+    {
+      "voice": "Ema",
+      "text": "Enquanto o cão te lambia a mão, Sandra, eu continuava a ouvi-lo mastigar. Abri a boca para ver se ele parava de te lamber. Não parou. Vou puxar o prato para junto de mim antes que lhe dês mais."
+    },
+    {
+      "voice": "François",
+      "text": "Maddalena, si tu me regardes, je vois ton visage, pas ta main. Je ferme les deux yeux et je me baisse. J’ai trouvé quelque chose par terre. Je le tiens entre deux doigts, sans passer le pouce dessus. Tu veux que je le pose devant toi ou que je te le mette dans l’autre main ?"
+    },
+    {
+      "voice": "Sandra",
+      "text": "Ema, quédate con el plato. He extendido la bolsa en el sitio que has dejado libre. Debajo de mi nombre se alcanza a leer una dirección. Es la casa donde vivía antes de tener perro. El repartidor no llamó: yo ya estaba en la puerta, con la mano abierta."
+    },
+    {
+      "voice": "Maddalena",
+      "text": "Mettimelo nella destra, François, ma non lasciarlo subito. A casa devo tirare la porta verso di me perché la chiave giri. Se tiro anche la tua mano senza accorgermene, dimmelo. Non dirmi ancora cos’hai raccolto."
+    },
+    {
+      "voice": "François",
+      "text": "Maddalena, je le mets dans ta main droite et je garde deux doigts dessus. Tu n’as pas tiré. C’est moi qui ai ramené ma main au moment où tes doigts se fermaient. Attends, je te le remets. Tant que j’étais par terre à le chercher, je ne pensais pas avoir envie de le garder."
+    },
+    {
+      "voice": "Ema",
+      "text": "Sandra, se voltares à morada do saco, levas-me contigo? Quero fechar a boca numa cozinha onde nunca viste esse cão comer. Levo o prato. Desta vez não te peço que escutes."
+    },
+    {
+      "voice": "Maddalena",
+      "text": "Non ridarmelo ancora, François. Quando hai tirato ho cercato il campanello con la sinistra. A casa lo premevo anche quando avevo la chiave, perché mia sorella voleva sapere che ero io. La sinistra è ancora sotto il tavolo, con l’indice teso. Adesso dimmi cos’hai raccolto."
+    },
+    {
+      "voice": "Sandra",
+      "text": "Sí, Ema. Lleva el plato y yo llevo la bolsa. Al perro lo voy a dejar aquí. Cuando lleguemos, llama tú. En esa casa yo decía «soy yo» antes de oír los pasos, y todavía quiero que alguien conteste «ya sé». Así no voy a poder preguntar quién escribió mi nombre."
+    },
+    {
+      "voice": "Ema",
+      "text": "Bato eu, Sandra. Se perguntarem quem é, não respondas logo por mim. Quero fechar a boca antes de dizer o meu nome. Desta vez quero ver se ouço o cão acabar de comer."
+    },
+    {
+      "voice": "François",
+      "text": "Maddalena, je viens de passer le pouce dessus. C’est la bague de ma mère : une des griffes est tordue, elle accroche. Je ne sais pas si quelqu’un l’a prise ou si elle est tombée toute seule. Je pensais que je ferais la différence."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the jeweller who cuts entire galaxies, and I am also the first diamond that cannot be seen from outside. One being, not two. A million crowns have been returned to my workshop because their jewels insist on looking at the queen."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have turned one of my diamonds inside out. Through it one can see the entire galaxy from the point of view of a single atom of carbon. The atom has been looking at the same three neighbours for nine billion years. I am going to buy them all magnificent hats."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The hats have arrived. On putting them on, the four atoms acquire a fourth direction in which to turn their heads. My diamond has acquired another entirely different cut without losing the first. I am ordering hats for the rest of the galaxy."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "My hatters have made a dreadful mistake: they used the same pattern for every atom. The entire galaxy turned its head at once and saw the lining of the hat on the galaxy next door. It was a rather lovely violet. I have bought the neighbouring galaxy solely for the lining."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I put on the violet lining myself. It had been cut from the night sky of a world whose inhabitants see only the insides of things. For the first time I can see my own diamond. I have decided against mounting it in a crown. I will wear it as a hat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "François",
+      "text": "I wonder if the one who gets up first will put both on before switching on the light."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ema",
+      "text": "I liked that they heard you needed water without hearing the dog."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sandra",
+      "text": "The weight of what the hand expected interests me more than the name."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maddalena",
+      "text": "I love that she took you literally, and already knew where to find the note."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Maddalena",
+        "lang": "it",
+        "line": "Mia nipote ha limato un dente della mia chiave. Voleva arrivare alla porta prima che entrassi. Le ho detto che bastava chiedermelo. Ha sollevato il tavolino e mi ha restituito il biglietto che avevo piegato in quattro per pareggiare la gamba corta.",
+        "translation": "My granddaughter filed down a tooth of my key. She wanted to get to the door before I came in. I told her she only had to ask me. She lifted the little table and gave me back the note I had folded in four to even up the short leg.",
+        "id": "P1"
+      },
+      {
+        "voice": "Sandra",
+        "lang": "fr",
+        "line": "Je suis retournée à mon ancienne adresse avec le sac vide. Par la porte entrouverte, on m’a demandé qui c’était. J’ai tendu le sac en gardant mon nom de mon côté. La main qui l’a pris est remontée d’un coup : elle s’attendait à plus lourd.",
+        "translation": "I went back to my old address with the empty bag. Through the half-open door, someone asked who it was. I held out the bag, keeping my name on my side. The hand that took it jerked upward: it was expecting something heavier.",
+        "id": "P2"
+      },
+      {
+        "voice": "François",
+        "lang": "fr",
+        "line": "J’ai fait redresser la griffe qui accrochait. Depuis, je dois allumer pour reconnaître la bague de ma mère dans le tiroir. J’ai mis la mienne à côté. À toi qui te lèves avant le jour, je laisse les deux.",
+        "translation": "I had the prong that caught straightened. Since then, I have to turn on the light to recognize my mother’s ring in the drawer. I put mine next to it. To you who get up before daylight, I leave both.",
+        "id": "P3"
+      },
+      {
+        "voice": "Ema",
+        "lang": "ca",
+        "line": "A la porta em van preguntar com em deia. Vaig esperar que el gos s’empassés el mos i aleshores vaig dir Ema. Em va quedar una engruna enganxada al paladar. Van obrir la porta just prou per passar-me un got d’aigua.",
+        "translation": "At the door they asked me what my name was. I waited for the dog to swallow the bite, and then I said Ema. A crumb stayed stuck to the roof of my mouth. They opened the door just enough to pass me a glass of water.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ema",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Maddalena",
+        "candidate": "P4"
+      },
+      {
+        "voice": "François",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Sandra",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "it",
+  "line": "Mia nipote ha limato un dente della mia chiave. Voleva arrivare alla porta prima che entrassi. Le ho detto che bastava chiedermelo. Ha sollevato il tavolino e mi ha restituito il biglietto che avevo piegato in quattro per pareggiare la gamba corta.",
+  "translation": "My granddaughter filed down a tooth of my key. She wanted to get to the door before I came in. I told her she only had to ask me. She lifted the little table and gave me back the note I had folded in four to even up the short leg."
+}
