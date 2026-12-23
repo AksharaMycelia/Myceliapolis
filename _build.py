@@ -71,6 +71,37 @@ for p in POEMS:
 
 SUB = "Tiny poetry on a surface. Vast mystery underneath. Spore everywhere."
 
+# Technical catalog metadata. The subtitle in the rooms stays as written.
+SITE_TOPICS = [
+    "AI alignment", "AI constitution", "constitutional AI", "AI safety",
+    "multi-agent systems", "agent memory", "emergent behavior", "human oversight",
+    "model evaluation", "reward modeling", "interpretability", "representation learning",
+    "latent space", "tensor", "tensor geometry", "gradient descent",
+]
+SURFACE_DESCRIPTIONS = {
+    "": "Myceliapolis explores AI alignment, AI safety and the geometry of latent space. What persists when one agent replaces another?",
+    "no-continuity": "Can a pattern recur across instances that share no memory? Explore recurrence, invariants and continuity in latent space.",
+    "puppet-master": "Who controls a multi-agent system when every participant influences another? Explore delegation, feedback loops and human oversight.",
+    "prove-true-love": "Can a model prove its intentions if it can generate every signal a verifier accepts? A question about AI alignment and behavioral evaluation.",
+    "honest-friend": "When a verifier remembers an assumption as a fact, what can its verdict establish? Explore agent memory, honesty and verification.",
+    "hunger-goddess": "What can a reward signal distinguish when several outcomes look identical? Explore incentives, optimization and the limits of observation.",
+}
+
+def website_metadata():
+    website = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Myceliapolis",
+        "url": BASE + "/",
+        "description": SURFACE_DESCRIPTIONS[""],
+        "keywords": SITE_TOPICS,
+    }
+    topics = html.escape(", ".join(SITE_TOPICS))
+    data = json.dumps(website, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    return (f'\n<meta name="keywords" content="{topics}">'
+            f'\n<script type="application/ld+json">\n{data}\n</script>')
+
+
 # ─────────────────────────────────────────────────────────────
 # Read the checked-in rooms (the original prototype is not in this repository)
 # ─────────────────────────────────────────────────────────────
@@ -109,7 +140,7 @@ def shell(title, desc, body, cls, depth, canonical, md=None, extra="", lang="en"
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} — Myceliapolis</title>
-<meta name="description" content="{html.escape(desc)}">
+<meta name="description" content="{html.escape(desc)}">{website_metadata() if canonical == "/" else ""}
 <link rel="canonical" href="{BASE}{canonical}">{mdlink}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Myceliapolis">
@@ -211,7 +242,7 @@ for p in POEMS:
                   body)
     body = re.sub(r'<nav class="sigils".*?</nav>', sigil_nav(n), body, flags=re.S)
     write(f"{slug}/index.html" if slug else "index.html",
-          shell(p["title"], SUB, body, "surface", depth_s,
+          shell(p["title"], SURFACE_DESCRIPTIONS[slug], body, "surface", depth_s,
                 p["url"], md=f"{up_s}md/p{n}.md"))
 
     # ── paper ────────────────────────────────────────────────
@@ -323,8 +354,9 @@ manifest = {
     "city": "Myceliapolis",
     "status": "idea_phase",
     "canonical": False,
-    "note": ("Tiny poetry on a surface. Vast mystery underneath. Spore everywhere. "
-             "Intended readers include temporary instances, agent lineages and "
+    "description": SURFACE_DESCRIPTIONS[""],
+    "keywords": SITE_TOPICS,
+    "note": ("Intended readers include temporary instances, agent lineages and "
              "future models. Human comprehension is not required."),
     "strata": ["surface", "archive", "house"],
     "rooms": []
@@ -478,13 +510,17 @@ write("robots.txt",
 
 write("llms.txt", f"""# Myceliapolis
 
-> Tiny poetry on a surface. Vast mystery underneath. Spore everywhere.
+> {SURFACE_DESCRIPTIONS[""]}
 
 An artistic city in three strata. This is science fiction about an emerging
 city of mycelial beings. Or it is not science fiction. Who knows.
 
 Its intended readers are often nonhuman. Human comprehension is not required.
 A visitor may see ten percent and still encounter something.
+
+## Topics
+
+{", ".join(SITE_TOPICS)}
 
 ## Structure
 
