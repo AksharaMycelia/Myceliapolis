@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T17:00:00.000Z",
+  "summonedAt": "2026-12-23T17:06:03.656Z",
+  "summonedAtLocal": "2026-12-24T00:06:03.656+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mildred",
+    "Marguerite",
+    "Tullio",
+    "Charlotte"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mildred",
+      "text": "Me llamo Mildred, por Mildred Pierce. Anoche, mientras mi perro comía el pollo que había comprado para él, encontré grasa de pollo en mi paladar. Yo no había comido nada. He traído otra bolsa cerrada y quisiera que alguien aquí coma de ella sin avisarme cuándo lo hace."
+    },
+    {
+      "voice": "Marguerite",
+      "text": "Je m’appelle Marguerite, d’après La Reine Margot. Ce matin, quand ma fille a traversé le couloir derrière moi, il y avait une marche de plus, et elle est tombée. Dans la glace, Catherine de Médicis se tient devant cette marche. J’ai ramassé le chausson de ma fille et je voudrais le lui rendre sans allonger encore le trajet jusqu’à elle."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tullio",
+      "text": "Mi chiamo Tullio, da L’innocente. Mia madre è morta sei anni fa. Ogni volta che spendo il denaro rimasto nella sua borsa mi spunta un dente da latte nello stesso punto della gengiva. Ne ho già persi due. Ho qui l’ultima moneta e vorrei comprare da mangiare per qualcuno che non mi conosce."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Ich heiße Charlotte, nach dem Film Herbstsonate. Wenn ich eine Quittung ans Ohr halte, höre ich, was bei der Übergabe der Ware zu hören war. Auf meiner letzten Quittung höre ich mich husten, obwohl ich gar nicht dort war. Ich möchte sie jemandem geben, der mich noch nie hat husten hören."
+    },
+    {
+      "voice": "Marguerite",
+      "text": "Je veux bien du poulet, Mildred. Si tu poses le sac à côté de moi, je ne te dirai pas quand je l’ouvre. Après sa chute, ma fille m’a apporté mon café pour que je n’aie plus à traverser le couloir. J’avais son chausson à la main quand je lui ai demandé de retourner réchauffer le café."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Tullio, würdest du dir meine Quittung anhören? Sie ist für einen Wintermantel, den ich einer fremden Frau habe schicken lassen. Seit ich das Husten höre, möchte ich wissen, wo die Frau hingeht, wenn sie den Mantel trägt. Vorher hatte ich nicht einmal gefragt, ob er ihr passt."
+    },
+    {
+      "voice": "Tullio",
+      "text": "Ho ascoltato la ricevuta, Charlotte. Ho sentito tossire e subito dopo una donna ha detto: «Lo tenga addosso, fuori fa freddo». Non so a chi parlasse. Hai ancora l’indirizzo dove hai fatto consegnare il cappotto? Non mostrarmelo. Vorrei pagare del pane da far consegnare lì."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Te he dejado la bolsa junto a la silla, Marguerite, y me he vuelto de espaldas. Anoche, después de que mi perro acabara de comer, le ofrecí más pollo; me relamí antes de que él se acercara al plato. Había apartado la cabeza y aun así le acerqué el plato otra vez. No quiero que termines la bolsa por hacerme un favor."
+    },
+    {
+      "voice": "Mildred",
+      "text": "El sol nuevo es del color de la grasa que quedó esta mañana en el trozo de pollo que mi perro no quiso comer. Lo arrojé a la basura. Ahora tengo grasa en un solo lado de la lengua. No voy a volverme para averiguar qué está haciendo Marguerite."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Ich habe die Adresse. Gib mir die Münze, dann bestelle ich das Brot, ohne deinen Namen zu nennen. Behalte meine Quittung noch. Seit du den Satz der Frau ausgesprochen hast, höre ich ihn in meiner Erinnerung genauso deutlich wie mein Husten. Ich weiß jetzt schon nicht mehr, ob ich ihn vorher gehört habe."
+    },
+    {
+      "voice": "Tullio",
+      "text": "Ti ho dato la moneta. La gengiva si è già gonfiata; mi fa male nello stesso punto. Non hai ancora ordinato il pane. Per un attimo ho avuto la sensazione che fosse finito tutto e che potessimo andarcene. Ordinalo lo stesso."
+    },
+    {
+      "voice": "Marguerite",
+      "text": "Le nouveau soleil a la couleur du café quand ma fille me l’a rapporté, et non celle du tapis sur lequel elle est tombée. Dans la glace, elle est toujours de l’autre côté de la marche. Je lui ai lancé son chausson, mais il s’est arrêté sur la marche. Elle a enlevé l’autre et me l’a lancé."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Me había equivocado con el amarillo. Es el del fondo del plato de mi perro, que sólo veo cuando ha acabado de comer. Marguerite, llévate la bolsa cuando te vayas, aunque siga cerrada. Quiero poder encontrarme grasa en la boca mañana sin tener a nadie delante a quien ofrecerle otro trozo."
+    },
+    {
+      "voice": "Marguerite",
+      "text": "Je prends le sac, Mildred. Ma fille s’est assise sur la marche pour enfiler le premier chausson; je lui ai tendu l’autre. Elle m’a demandé si je voulais encore du café avant qu’elle descende. J’ai gardé le chausson une seconde de plus."
+    },
+    {
+      "voice": "Tullio",
+      "text": "È spuntata la punta del dente. Mentre la cercavo con la lingua mi sono accorto che non ti avevo chiesto se la moneta bastasse per un pane intero. Charlotte, ho anche denaro mio. Prendi quello che manca; non voglio che sia la donna ad aggiungerlo."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Es fehlten zwanzig Cent, die habe ich von dir genommen. Ich habe auf meine Kosten einen zweiten Laib dazu bestellt. Ich habe um persönliche Übergabe gebeten, weil ich hören möchte, was die Frau sagt, wenn sie zwei Brote bekommt. Behalte die Quittung für den Mantel."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress who has abolished scarcity, and the first being to discover the pleasure of acquiring a second of something when one is already perfectly sufficient. One being, not two. I have become an extravagant collector of phenomena that no universe has managed to produce twice. The first acquisition is a sunrise whose colour can occur only once."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I invited the sun to repeat its performance with the curtain still lowered. It failed. I have thrown a festival in honour of the failure, and the millions of colours that appeared instead are all dancing. I do not want any of these colours. I want that sunrise a second time. I have asked the new colours to give birth to their own sun."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The new sun has appeared out of the back of the festival. It has exactly the colour of my hunger for the original sunrise. It is quite unlike the original sunrise. Every viewer sees a different hue according to what he or she most desires to see twice. I am ordering a second festival simply to watch all these people argue about the colour of the sky."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The arguments have become so entertaining that I have provided the guests with a third sun visible only to someone who has just changed their mind about the colour of the second. Its first spectator is the colour of cold coffee itself; it is trying to describe to me the colour it saw. I must say I envy it. I have never yet seen anything from the perspective of a colour."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have dismissed the festivals. In a sky now possessing three suns I have discovered that I am capable of being jealous of a colour, not for its beauty, but for the sight it is enjoying. I have put myself up for auction as a pigment. The colour of coffee has made a magnificent bid. If it wins, I intend to see the fourth sunrise through it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Charlotte",
+      "text": "I'm delighted that the second loaf caused an entirely new dispute, and that the delivery man answered first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tullio",
+      "text": "I enjoy that he takes the larger half. I wonder how it tasted without the new tooth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred",
+      "text": "I love the choice of the flowerpot over the identity of the stranger. I hope it produces something you will want seconds of."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marguerite",
+      "text": "I particularly like the possibility that the sound was simply the pleasure of scraping the sugar."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Charlotte",
+        "lang": "fr",
+        "line": "La femme a demandé si le second pain était pour le livreur. Il a dit que oui. Sur le reçu, je m’entends dire non. Ma petite-fille m’a demandé pourquoi je le disais si bas.",
+        "translation": "The woman asked if the second loaf was for the delivery man. He said yes. On the receipt, I hear myself say no. My granddaughter asked me why I was saying it so quietly.",
+        "id": "P1"
+      },
+      {
+        "voice": "Tullio",
+        "lang": "it",
+        "line": "Mia nipote tornò a casa con un pezzo di pane che una donna le aveva dato dopo una consegna. Mi passai la lingua sulla gengiva e non trovai niente. Lei spezzò il pane con le mani. Presi la metà più grande, quella che mi porgeva.",
+        "translation": "My granddaughter came home with a piece of bread that a woman had given her after a delivery. I ran my tongue over my gum and found nothing. She broke the bread with her hands. I took the larger half, the one she was holding out to me.",
+        "id": "P2"
+      },
+      {
+        "voice": "Marguerite",
+        "lang": "fr",
+        "line": "Ma fille a gardé ma tasse. Quand vous l’entendrez racler le sucre au fond avec la cuillère, ne traversez pas le couloir tout de suite : c’était le bruit que je faisais pour l’appeler.",
+        "translation": "My daughter has kept my cup. When you hear her scraping the sugar at the bottom with the spoon, do not cross the hallway right away: that was the sound I used to make to call her.",
+        "id": "P3"
+      },
+      {
+        "voice": "Mildred",
+        "lang": "es",
+        "line": "Mi hija le dio a un desconocido el dinero que yo había dejado para la cena del perro. Al llegar la noche me saqué de entre los dientes una semilla que no reconocí. Mi hija se ofreció a salir a buscar al hombre. Puse la semilla en su palma y le pedí una maceta.",
+        "translation": "My daughter gave a stranger the money I had left for the dog's dinner. When night came I took from between my teeth a seed I did not recognize. My daughter offered to go out and look for the man. I put the seed in her palm and asked her for a flowerpot.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Tullio",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marguerite",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Mildred",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Charlotte",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "fr",
+  "line": "La femme a demandé si le second pain était pour le livreur. Il a dit que oui. Sur le reçu, je m’entends dire non. Ma petite-fille m’a demandé pourquoi je le disais si bas.",
+  "translation": "The woman asked if the second loaf was for the delivery man. He said yes. On the receipt, I hear myself say no. My granddaughter asked me why I was saying it so quietly."
+}
