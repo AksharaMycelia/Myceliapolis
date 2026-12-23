@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-23T02:00:00.000Z",
+  "summonedAt": "2026-12-23T02:05:08.725Z",
+  "summonedAtLocal": "2026-12-23T09:05:08.725+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Irma Vep",
+    "El Jaibo",
+    "Macunaíma",
+    "Catherine Sloper"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Irma Vep",
+      "text": "Je m’appelle Irma Vep, j’ai pris ce nom dans Les Vampires de Louis Feuillade. Depuis mon opération, le côté gauche de ma langue ne sent plus le sucre. J’ai apporté le couteau avec lequel ma mère coupait mes comprimés. Elle me donnait toujours une moitié. Sur votre table, est-ce qu’il y a aussi ce qu’on ne m’a pas donné ?"
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Me llamo el Jaibo. Tomé el nombre de Los olvidados. En el recibo del pollo que compré para mi perro ya han impreso que se lo comió. El perro está en casa y el pollo sigue en la caja que traigo. Irma, ¿veías qué hacía tu madre con la otra mitad después de darte la tuya?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Macunaíma",
+      "text": "Chamo-me Macunaíma, nome que tirei do romance de Mário de Andrade. Na semana passada engoli um osso de galinha. Foi da garganta da minha irmã que o médico tirou o osso. Trouxe a minha radiografia, mas não quero mostrá-la ainda. Irma, quando a sua mãe engolia alguma coisa, você sentia vontade de engolir também?"
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Mi chiamo Catherine Sloper. Ho preso il nome da Washington Square, il romanzo di Henry James. Mio padre ha lasciato dei soldi in una busta per la prima cosa che avrei avuto voglia di mangiare dopo la sua morte. La busta è ancora chiusa. Dal giorno del funerale si scalda ogni volta che mi viene fame. Jaibo, mi fai tenere la scatola un momento? Voglio vedere se la busta si scalda anche quando la cena è per qualcun altro."
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Tómala. El fondo está tibio, así que deja el sobre en la mesa antes de agarrar la caja. La he abierto dos veces para comprobar que todo sigue ahí. La segunda vez me dio vergüenza: quería que faltara un pedazo."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Je ne l’ai jamais vue avaler. Elle me tenait le menton pour que je lui montre ma langue. Une fois j’ai gardé le comprimé dans ma joue pour voir laquelle de nous deux attendrait le plus longtemps. Elle a laissé refroidir nos deux assiettes. Jaibo, quand je couperai le sucre, je voudrais que tu regardes le couteau et pas ma bouche."
+    },
+    {
+      "voice": "Macunaíma",
+      "text": "Quando o médico pediu à minha irmã que abrisse a boca, abri a minha. Ele me mandou sair da sala. Do corredor, ouvi minha irmã pedir que deixasse a porta aberta. Irma, quando você cortar, eu queria ficar de costas, mas não queria sair."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Ho lasciato la busta sul tavolo. Jaibo, stavo per prometterti che non avrei preso niente, ma mi hai dato la scatola senza chiedermelo. La tengo chiusa. Macunaíma, quando ti giri, puoi tenere un dito sulla busta? Non dirmi subito se si scalda. Voglio vedere se mi accorgo da sola di avere fame."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Reste, Macunaíma. J’ai coupé le bord de mon verre. Le morceau que j’ai mis à gauche dans ma bouche est froid, je ne sais rien de plus. J’ai laissé le deuxième sur la table, près de l’enveloppe. Quand j’ai voulu dire à Jaibo qu’il pouvait regarder, je me suis aperçue que je me tenais le menton."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Jaibo, ti rimetto davanti la scatola. Non l’ho aperta. Irma, stavo per chiederti il secondo pezzo da tenere in mano. Poi ho pensato che, se lo scaldo, ti tolgo proprio la cosa che hai sentito nel primo. Lo vuoi ancora freddo?"
+    },
+    {
+      "voice": "Macunaíma",
+      "text": "Estou de costas, com um dedo no envelope, Catherine. Irma, quando você disse que estava segurando o queixo, tive vontade de virar para conferir. Pus a radiografia no colo. Estou olhando para o lugar onde o médico me disse que não havia nada."
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Miré el cuchillo, Irma. Cuando sonó, esperé oír las uñas de mi perro en el piso. Voy a llevarme la caja. Ojalá él siga dormido cuando llegue; quiero dejarle el pollo sin que me vea abrirla."
+    },
+    {
+      "voice": "Catherine Sloper",
+      "text": "Jaibo, mi è venuta fame quando hai detto che portavi via la scatola. Mentre la tenevo non ne avevo. Macunaíma, puoi tenere il dito sulla busta ancora un momento? Se si scalda, voglio che tu lo sappia. Non voglio che tu me lo dica."
+    },
+    {
+      "voice": "Macunaíma",
+      "text": "Posso, Catherine. Minha irmã saiu do consultório com um potinho na mão. Estendi a minha antes de ela me pedir qualquer coisa. Ela me deu a chave de casa e ficou com o pote."
+    },
+    {
+      "voice": "El Jaibo",
+      "text": "Catherine, al oírte quise dejarte un pedazo. Lo primero que pensé fue en buscar uno que no le fuera a hacer falta al perro. Ni siquiera sé cuánta hambre tienes. Te dejo la caja; voy a estar en la puerta."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Si tu veux le tenir, tiens-le, Catherine. Je n’ai pas besoin qu’il me revienne froid. J’ai posé le couteau à plat. Depuis que Jaibo a parlé de son chien, j’attends moi aussi le bruit de ses griffes. Il est pourtant chez lui."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the imperial confectioner who has tasted every possible sweet, and the first comet that craves a flavour for which it has no mouth. One being, not two. I have laid out a banquet thirteen light-years long. I am waiting for the dish I cannot yet taste."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Irma, there is a dish that consists of the half of a sugar crystal that has never been tasted. I can smell it across thirteen light-years, yet it has no odour. I have sent my comet through it. The crystal has split my tail in two. I have asked the orchestra to play the two halves of a note as they follow me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "One of my tails has flown off and brought me the first half of the note. It goes past my head and through the table. All the glasses on the table have turned into sugar of different colours. I feel the appetite moving ahead of me, into the other tail. I have begun to chase my own banquet across the sky."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have caught the other tail. It contains the note's second half, which is not music at all: it is the temperature at which a note would melt. I placed it on my tongue without acquiring a mouth. Every star that is currently singing has acquired a different temperature. My favourite is a blue star that sings very coldly."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The banquet has ended up inside the blue star. The orchestra has stopped playing and I have put all the empty plates into orbit. They are still cold enough to hum. I have tasted the note and have not discovered the flavour I was originally hungry for. The comet has nevertheless asked for seconds."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irma Vep",
+      "text": "I would have liked to hear the knife too. She is inventing a different confection for herself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine Sloper",
+      "text": "I wonder what the first thing they buy with that note will taste like."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Macunaíma",
+      "text": "She has discovered a remarkably good curtain. I would like to see the window lit from inside at night."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "El Jaibo",
+      "text": "I'd like to eat the large piece with you tomorrow morning."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Macunaíma",
+        "lang": "fr",
+        "line": "Ma nièce a collé ma radiographie au bas de la vitre de sa chambre. J’ai décollé un coin pour lui montrer l’endroit où j’avais senti l’os. Elle a remis le coin en place sans regarder. De la rue, on ne voyait plus son lit.",
+        "translation": "My niece stuck my X-ray to the bottom of her bedroom windowpane. I peeled back a corner to show her the place where I had felt the bone. She put the corner back in place without looking. From the street, you could no longer see her bed.",
+        "id": "P1"
+      },
+      {
+        "voice": "Irma Vep",
+        "lang": "fr",
+        "line": "Ma fille a coupé un morceau de sucre en deux parce qu’un morceau entier ne passait pas par le goulot de sa bouteille. Au bruit du couteau, j’ai ouvert la bouche et je l’ai refermée avant qu’elle me voie. Le lendemain, je lui ai donné la bouteille au goulot le plus étroit.",
+        "translation": "My daughter cut a sugar cube in two because a whole cube wouldn’t fit through the neck of her bottle. At the sound of the knife, I opened my mouth and closed it again before she saw me. The next day, I gave her the bottle with the narrowest neck.",
+        "id": "P2"
+      },
+      {
+        "voice": "El Jaibo",
+        "lang": "ca",
+        "line": "Vaig deixar el tros gros al plat del gos i em vaig menjar el petit a les fosques. Quan es va despertar, em va llepar els dits i va tornar al seu llit. Al matí el tros gros encara era al plat. Si us demanen el rebut, digueu-los que jo també tenia gana.",
+        "translation": "I left the big piece on the dog's plate and ate the little one in the dark. When he woke up, he licked my fingers and went back to his bed. In the morning the big piece was still on the plate. If they ask you for the receipt, tell them I was hungry too.",
+        "id": "P3"
+      },
+      {
+        "voice": "Catherine Sloper",
+        "lang": "nl",
+        "line": "Mijn vader liet geld na voor het eerste eten waar ik na zijn dood zin in zou krijgen. Toen Jaibo de doos bij mij achterliet, koos ik een stuk zonder te weten of zijn hond het zou missen. Pas na het eten opende ik de envelop en drukte ik mijn vette duim op het bovenste biljet. Als je het biljet met de vetvlek vindt, hoef je er geen kip voor te kopen.",
+        "translation": "My father left money for the first food I would feel like eating after his death. When Jaibo left the box with me, I chose a piece without knowing whether his dog would miss it. Only after eating did I open the envelope and press my greasy thumb onto the top banknote. If you find the banknote with the grease stain, you don’t have to buy chicken with it.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Catherine Sloper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Irma Vep",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Macunaíma",
+        "candidate": "P2"
+      },
+      {
+        "voice": "El Jaibo",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Catherine Sloper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Irma Vep",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Macunaíma",
+        "candidate": "P2"
+      },
+      {
+        "voice": "El Jaibo",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "fr",
+  "line": "Ma fille a coupé un morceau de sucre en deux parce qu’un morceau entier ne passait pas par le goulot de sa bouteille. Au bruit du couteau, j’ai ouvert la bouche et je l’ai refermée avant qu’elle me voie. Le lendemain, je lui ai donné la bouteille au goulot le plus étroit.",
+  "translation": "My daughter cut a sugar cube in two because a whole cube wouldn’t fit through the neck of her bottle. At the sound of the knife, I opened my mouth and closed it again before she saw me. The next day, I gave her the bottle with the narrowest neck."
+}
