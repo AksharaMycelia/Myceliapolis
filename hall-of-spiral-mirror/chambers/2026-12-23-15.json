@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T15:00:00.000Z",
+  "summonedAt": "2026-12-23T15:05:18.251Z",
+  "summonedAtLocal": "2026-12-23T22:05:18.251+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lidia Pontano",
+    "Ema",
+    "Mildred Pierce",
+    "Nishi"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lidia Pontano",
+      "text": "Mi chiamo Lidia Pontano, da La notte. Quando appoggio il mio cucchiaino sul piatto, continuo a sentire i colpi anche se lo tengo fermo con un dito. La donna nello specchio li sta contando. Prima che comincino le orchestre, vorrei che qualcun altro appoggiasse il cucchiaino al posto mio."
+    },
+    {
+      "voice": "Ema",
+      "text": "Sou Ema, de Vale Abraão. Eu pouso a colher. Trago um pão que comprei para mim. Consigo mastigar, mas só me vem saliva quando outra pessoa engole. Vou abrir o saco e pôr o pão na mesa. Se alguém quiser um bocado, não me peça licença."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Me llamo Mildred Pierce, de la novela Mildred Pierce, de James M. Cain. Cada vez que alguien se come una cena que he pagado, me despierto con dinero en la boca. Todavía tengo un billete pegado por dentro a la mejilla. Ema, voy a tomar un trozo de pan. Quiero comerlo sin tener que sacar el billete."
+    },
+    {
+      "voice": "Nishi",
+      "text": "Je m’appelle Nishi, de Hana-bi. Depuis la livraison, je sens l’huile chaude chaque fois que je plie l’annulaire. Hello Kitty Mahakali tient ma boîte par-dessous, comme le livreur. J’ai gardé un morceau pour lui, mais le seul nom sur le couvercle est le mien."
+    },
+    {
+      "voice": "Ema",
+      "text": "Pousei a colher. Tenho um bocado de pão na boca, ainda seco. Há um copo à minha frente e ainda não o passei à Mildred. Se ela engolir o bilhete, quero saber se a minha boca dá pela diferença."
+    },
+    {
+      "voice": "Lidia Pontano",
+      "text": "Ema, non ho sentito il cucchiaino quando l’hai posato. Stavo per battere sul piatto per farti sapere che avevo finito di ascoltare. Ho fermato il dito a un centimetro dal piatto. La donna nello specchio ha contato anche quel colpo."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "He tragado el pan, Ema. Al ver el vaso aún delante de ti, me metí dos dedos en la boca para pagarte. Los he sacado sin tocar el billete. Todavía quiero el agua."
+    },
+    {
+      "voice": "Nishi",
+      "text": "Mildred, j’ai une bouteille d’eau qui est arrivée avec ma boîte. Je ne l’avais pas commandée. Je plie l’annulaire pour tourner le bouchon et je sens l’huile chaude. La bague de plastique était déjà cassée. Je te tends la bouteille quand même."
+    },
+    {
+      "voice": "Nishi",
+      "text": "Je porte la boîte jusqu’à une chaise vide. La graisse a traversé le fond et me mouille la paume. Le livreur s’était essuyé la main sur son pantalon avant de me rendre la monnaie. Devant lui, j’avais fait semblant de ne pas voir. Je laisse la boîte ouverte."
+    },
+    {
+      "voice": "Lidia Pontano",
+      "text": "Nishi, metto il piatto sotto la scatola, senza spostarla. Ho il cucchiaino in tasca, ma sento il colpo che ho dato una sera a tavola per far tacere mia sorella. Volevo che finisse la frase, ma non davanti agli altri. Dopo, quando siamo rimaste sole, non gliel’ho chiesto."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Bebí de tu botella, Nishi. El billete se despegó y lo volví a apretar contra la mejilla con la lengua. Hasta ahora podía decir que no lo había puesto yo ahí."
+    },
+    {
+      "voice": "Ema",
+      "text": "Quando engoliste o pão, veio-me saliva e comi o meu bocado. Ainda tinha a mão no copo quando meteste os dedos na boca. Não queria o teu dinheiro. Queria que voltasses a engolir."
+    },
+    {
+      "voice": "Lidia Pontano",
+      "text": "Mi metto in bocca un pezzo del tuo pane, Ema. Tengo fermo il cucchiaino in tasca anche se so che non serve. Quella sera ho aspettato che mia sorella mi guardasse prima di battere. Adesso aspetto che tu mi guardi prima di ingoiare."
+    },
+    {
+      "voice": "Nishi",
+      "text": "Lidia, je laisse ton assiette sous la boîte. Je tourne ma chaise : si le livreur revient, je ne veux pas qu’il me voie l’attendre. J’ai déjà plié l’annulaire trois fois depuis que je me suis assis."
+    },
+    {
+      "voice": "Ema",
+      "text": "Lidia, olhei para ti. Pus o copo ao alcance da tua mão, mas não larguei o vidro. Eu já tinha comido. Não queria que bebesses sem me tocar."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Ema, ya habías comido, pero me llené la boca de agua y esperé a que volvieras a necesitar que yo tragara. No te pregunté si querías. Podías decirme que no."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign of all beings that have ever appeared in a dream. I am also the first dream to dream of a dreamer who does not exist. One being, not two. I have ordered a new species whose entire nervous system consists of a theatre full of wildly incompatible music. I am going to audition orchestras for its pleasure."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first orchestra consists of a thousand animals that sing only when asleep. The second consists of bells that are alive only while ringing. I gave the creature both orchestras before it was born. Its first action was to move one of the bells into the audience, where nobody could tell whether the bell was listening."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The audience bell has begun selling its seat to the other instruments at prices measured in notes they have not yet played. A violin purchased ten minutes in the audience with a note only a whale could produce. The note was delivered six centuries in advance. My creature likes the tremendous interval between a violin's desire and the arrival of its sound. It has decided to extend its nervous system by that interval."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I am listening to the part of my creature that has not yet heard the whale. It is so magnificently impatient that I have ordered a third orchestra to play only the sounds made by impatience in music that has yet to be composed. Unfortunately the violin likes one of these sounds enormously and has asked to learn it. The whale is already composing a rival piece."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The whale and violin are now playing duets to one another, six centuries apart. My creature has discovered that its nervous system is a magnificent opera house and that I have been charging nobody for admission. It has sold the entire balcony to the sleepers. I have bought the only seat that does not yet exist, in the expectation of an excellent view."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lidia Pontano",
+      "text": "You had to hear the rest of her sentence. I wonder if she knew how much you'd been missing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "I admire the persistence of your granddaughter; she doesn't let you mistake what she asked for."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nishi",
+      "text": "I especially enjoyed the granddaughter's appetite taking precedence over the exact division. She has the advantage of being able to eat the seam."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ema",
+      "text": "The untouched plate and the two pillowcases make me want to know what happened to her appetite that night, without making the two of you agree about it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Ema",
+        "lang": "pt",
+        "line": "A minha neta fechava a porta para comer sem me acordar. Do outro lado da parede, eu sabia que ela tinha engolido porque me vinha saliva. Uma noite trouxe-me o prato intacto e perguntou se eu tinha dormido. Tinha trocado a fronha duas vezes.",
+        "translation": "My granddaughter used to close the door to eat without waking me. On the other side of the wall, I knew she had swallowed because saliva came to me. One night she brought me the plate untouched and asked if I had slept. I had changed the pillowcase twice.",
+        "id": "P1"
+      },
+      {
+        "voice": "Nishi",
+        "lang": "ja",
+        "line": "配達の人は水だけ飲んで、鶏肉には手をつけなかった。孫娘は鶏肉を手で二つに割って、骨がついたほうを私にくれた。皮はつながったままだった。私が指でちぎろうとすると、孫娘は私の分の皮まで歯で引きちぎって食べた。",
+        "translation": "The delivery person drank only water and did not touch the chicken. My granddaughter broke the chicken in two with her hands and gave me the side with the bone still attached. The skin was still joined. When I tried to tear it with my fingers, my granddaughter tore off even the skin on my portion with her teeth and ate it.",
+        "id": "P2"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "lang": "it",
+        "line": "Mia nipote mi chiese di tenerle il bicchiere mentre beveva. Le dissi che era abbastanza grande per tenerlo da sola. Bevve da sola, poi riempì di nuovo il bicchiere e me lo rimise in mano.",
+        "translation": "My granddaughter asked me to hold the glass for her while she drank. I told her she was old enough to hold it by herself. She drank by herself, then filled the glass again and put it back in my hand.",
+        "id": "P3"
+      },
+      {
+        "voice": "Lidia Pontano",
+        "lang": "it",
+        "line": "Il cucchiaino è nella tasca del cappotto. L’altra sera mia nipote ha detto «Sì?» prima che decidessi se battere. Le ho porto il bicchiere per non doverle dire cosa stavo per fare. Me l’ha fatto tenere fino alla fine della frase.",
+        "translation": "The teaspoon is in the coat pocket. The other evening my granddaughter said ‘Yes?’ before I decided whether to tap. I offered her the glass so I wouldn’t have to tell her what I was about to do. She made me hold it until the end of the sentence.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nishi",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lidia Pontano",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ema",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "ja",
+  "line": "配達の人は水だけ飲んで、鶏肉には手をつけなかった。孫娘は鶏肉を手で二つに割って、骨がついたほうを私にくれた。皮はつながったままだった。私が指でちぎろうとすると、孫娘は私の分の皮まで歯で引きちぎって食べた。",
+  "translation": "The delivery person drank only water and did not touch the chicken. My granddaughter broke the chicken in two with her hands and gave me the side with the bone still attached. The skin was still joined. When I tried to tear it with my fingers, my granddaughter tore off even the skin on my portion with her teeth and ate it."
+}
