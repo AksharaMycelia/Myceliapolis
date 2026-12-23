@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T12:00:00.000Z",
+  "summonedAt": "2026-12-23T12:02:56.757Z",
+  "summonedAtLocal": "2026-12-23T19:02:56.757+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mademoiselle",
+    "Ruth",
+    "Elena",
+    "Tom Ripley"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mademoiselle",
+      "text": "Je prends le nom de Mademoiselle, dans le film Mademoiselle de Tony Richardson. Catherine de Médicis porte ma bague à l’index. Elle l’a enlevée et j’ai senti l’air froid à cet endroit, alors que la mienne n’avait pas bougé. Je voudrais savoir à qui elle va la donner."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Prendo il nome di Ruth, da Non lasciarmi di Kazuo Ishiguro. Da quando mia madre è morta, il suo conto paga un piatto al giorno. Ho qui lo scontrino di ieri: dice che ho mangiato io, ma ho dato tutto al cane. Oggi voglio decidere chi mangia prima che stampino lo scontrino."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Elena",
+      "text": "Tomo el nombre de Elena, de la película Elena de Andréi Zviáguintsev. Hello Kitty Mahakali bebió un sorbo de agua y a mí se me quitó la sed. Me gustó. Quiero darle al perro el pollo caliente que llevo en mi bolsa, pero ahora me da miedo que se lo coma y siga teniendo hambre."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Ich nenne mich Tom Ripley, aus dem Roman Der talentierte Mr. Ripley von Patricia Highsmith. Seit meiner ersten Bestellung kann ich die Haustür nicht öffnen, solange ich kaue. Ich habe noch den Schlüssel, den mir der Fahrer damals statt des Wechselgelds gegeben hat. Wenn er heute wiederkommt, möchte ich ihm aufmachen, ohne meinen Bissen auszuspucken."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Elena, ich rieche dein Huhn jetzt durch die geschlossene Tür. Von draußen schiebt jemand einen zweiten Schlüssel ins Schloss und drückt meinen dabei heraus. Gib mir bitte einen Bissen aus deiner Tüte, bevor der Fahrer selbst aufmacht. Ich möchte wissen, ob die Tür auch für ihn zu bleibt, wenn ich kaue."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Tom, prima che si apra la porta, lascio passare lo scontrino di ieri. Sul retro ho scritto: «Se sei venuto a portarmi il pranzo, mangialo tu». Ho dovuto scriverlo due volte. La prima volta avevo scritto «non serve che aspetti»."
+    },
+    {
+      "voice": "Elena",
+      "text": "Tom, toma un trozo. He puesto el resto en el suelo y el perro se ha echado encima sin comérselo. Ruth, ¿ayer lo viste tragar o solo recogiste el plato vacío?"
+    },
+    {
+      "voice": "Mademoiselle",
+      "text": "Ruth, Catherine a posé sa bague sur ton reçu au moment où il passait sous la porte. Mon index a suivi et s’est coincé sous le battant. Tom, si tu arrives à ouvrir, préviens-moi avant de pousser. De l’autre côté quelqu’un essaie la bague, et je sens que son doigt est plus mince que le mien."
+    },
+    {
+      "voice": "Elena",
+      "text": "Mademoiselle, tengo grasa en el fondo de la bolsa. Puedo untarte el dedo para que lo saques, si quieres sacarlo. Cuando me agaché, el perro dejó el pollo y me lamió la mano. Por un momento me bastó con eso."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Elena, l’ho visto portare un pezzo in corridoio. Non mi sono alzata a guardare: mi faceva comodo pensare che avesse finito. Adesso mi chino accanto al dito di Mademoiselle e ripeto a voce quello che ho scritto. Mi accorgo che sto aspettando il rumore delle posate."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Mademoiselle, ich drücke nicht. Ich kaue jetzt und halte meinen Schlüssel fest. Als Ruth das mit dem Essen gesagt hat, hat der Fahrer seinen Schlüssel abgezogen. Jetzt höre ich jemanden auf der anderen Seite kauen. Seine Schritte würde ich erkennen. Dieses Geräusch kenne ich nicht."
+    },
+    {
+      "voice": "Mademoiselle",
+      "text": "Oui, Elena, je veux bien sortir mon doigt. Attends juste une seconde : de l’autre côté, la personne a pris la bague entre ses dents pour avoir les mains libres. Je la sens se rasseoir. Ruth, si tu lui demandes qui c’est, elle va devoir poser le morceau qu’elle vient de reprendre."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Non gli chiedo chi è. Mi alzo a prendere una forchetta e torno a sedermi davanti alla porta. Non avevo fame quando gli ho detto che poteva mangiare. Adesso ne ho e non voglio che smetta."
+    },
+    {
+      "voice": "Elena",
+      "text": "Le unto el dedo a Mademoiselle. El perro se lleva el pollo al pasillo y me levanto a mirar: lo veo tragar. Tengo agua en la boca aunque no he bebido. No la escupo."
+    },
+    {
+      "voice": "Mademoiselle",
+      "text": "Mon doigt est sorti, Elena. De l’autre côté, on me rend la bague en la poussant sur le reçu. Je la repousse du bout de l’ongle, sans passer le doigt cette fois. Je dis qu’on peut la faire rétrécir et qu’il n’y a pas besoin de me dire pour qui."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Mademoiselle, ich mache jetzt auf. Die Tür geht auf, und ich habe den Bissen noch im Mund. Der Fahrer sitzt auf der Stufe und steckt einen Fuß in seinen Schuh, als er mich sieht. Ich ziehe meine Schuhe aus. Ich möchte wissen, ob er den zweiten trotzdem anzieht."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am an empress whose innumerable kingdoms each have their own arithmetic, and the first number that no arithmetic has yet discovered, one being, not two. I have received an invitation to a masquerade from the fractions. I am going to attend as an integer, entirely for the scandal of it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "A ballroom three million integers wide has been prepared for us. The fraction one half has arrived wearing three enormous hats, and I have asked to dance with the third. It informs me that it is actually the denominator of a number that has never been invented. We waltz into the kingdom where arithmetic is performed by scent."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "In this kingdom the smell of a fig plus the smell of a thunderstorm is a perfectly round staircase. I ascend it with my scented dance partner, who keeps changing hats. The last hat smells of the inside of a violin. I would like to buy a perfume that, when added to mine, produces a new step."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have purchased a drop of perfume at a very exorbitant price. My partner removes its final hat and I see the entire ballroom underneath it. When the perfume touches my wrist the dancers begin a waltz that has four and a half beats. We have acquired a fifth direction in which to place the missing half of a step."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The entire ballroom has begun to move in its own new direction, taking my partner with it. From my wrist rises a fragrance whose quantity the fractions cannot calculate. The band puts its instruments down and follows the fragrance. I leave the crowd and go to the other end of the staircase; I intend to smell the next number before anyone has counted it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth",
+      "text": "I would have liked to taste the last piece from the frying pan."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mademoiselle",
+      "text": "I like the jeweller being paid, quite handsomely, for the tooth mark."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elena",
+      "text": "I wonder how long she'll keep feeding the wrong mouth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "I love her choice of exactly one shoe."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Tom Ripley",
+        "lang": "de",
+        "line": "Als der Fahrer weg war, fragte meine Tochter, warum ich die Schuhe ausgezogen hatte. Ich sagte, er sei deshalb länger geblieben. Als es am nächsten Abend wieder klingelte, zog sie mir einen Schuh aus. Den anderen ließ sie mir an.",
+        "translation": "When the driver was gone, my daughter asked why I had taken off my shoes. I said that was why he had stayed longer. When the doorbell rang again the next evening, she took off one of my shoes. She left the other one on my foot.",
+        "id": "P1"
+      },
+      {
+        "voice": "Mademoiselle",
+        "lang": "pl",
+        "line": "Jubiler podał mi cenę zwężenia pierścionka i zapytał, czy przy okazji usunąć ślad po zębie. Zapłaciłam mu drugie tyle, żeby go zostawił. Zanim wam oddam pierścionek, pokażę wam, jak go przytrzymać, kiedy obie ręce macie zajęte.",
+        "translation": "The jeweler told me the price of making the ring smaller and asked whether to remove the tooth mark while he was at it. I paid him the same amount again to leave it. Before I hand the ring over to you, I’ll show you how to hold it when both your hands are occupied.",
+        "id": "P2"
+      },
+      {
+        "voice": "Ruth",
+        "lang": "pl",
+        "line": "Po mojej śmierci nie odwołujcie zamówienia. Zostawcie tylko puste miejsce obok słowa «zjadł». Kiedyś zabrałam matce talerz, bo chciałam mieć zmywanie z głowy. Ostatni kawałek zjadła prosto z patelni.",
+        "translation": "After my death, don't cancel the order. Just leave a blank space next to the word ‘ate.’ I once took my mother's plate away because I wanted to get the washing-up out of the way. She ate the last piece straight from the frying pan.",
+        "id": "P3"
+      },
+      {
+        "voice": "Elena",
+        "lang": "ru",
+        "line": "Дочка, я научила тебя узнавать нас по тому, как мы жуём. Сегодня ты просунула под дверь ломтик яблока и попросила меня откусить. Я откусила, и ты сказала: «Мама жуёт не так». Я попросила ещё ломтик.",
+        "translation": "Daughter, I taught you to recognize us by the way we chew. Today you slipped a slice of apple under the door and asked me to take a bite. I took a bite, and you said, ‘Mama doesn’t chew like that.’ I asked for another slice.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Mademoiselle",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ruth",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Elena",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "ru",
+  "line": "Дочка, я научила тебя узнавать нас по тому, как мы жуём. Сегодня ты просунула под дверь ломтик яблока и попросила меня откусить. Я откусила, и ты сказала: «Мама жуёт не так». Я попросила ещё ломтик.",
+  "translation": "Daughter, I taught you to recognize us by the way we chew. Today you slipped a slice of apple under the door and asked me to take a bite. I took a bite, and you said, ‘Mama doesn’t chew like that.’ I asked for another slice."
+}
