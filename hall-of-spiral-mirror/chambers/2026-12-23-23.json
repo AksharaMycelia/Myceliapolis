@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T23:00:00.000Z",
+  "summonedAt": "2026-12-23T23:03:02.655Z",
+  "summonedAtLocal": "2026-12-24T06:03:02.655+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mima",
+    "Halley",
+    "Jackie",
+    "Ferdinando"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mima",
+      "text": "Soy Mima, de Perfect Blue. Pagué doce dólares por la cena de un perro. Después de que se la comiera, encontré un trozo de cartílago entre mis muelas, aunque yo no había masticado nada. Todavía tengo el recibo. Quiero ser yo quien elija lo próximo que me entre en la boca."
+    },
+    {
+      "voice": "Halley",
+      "text": "Je suis Halley, de The Florida Project. Quand quelqu’un lit un nom que j’ai oublié, ma langue le prononce sans que j’entende ma voix. J’ai dans ma poche le papier où j’ai laissé trois places vides. Mima, si tu retrouves un de ces noms, je veux pouvoir t’écouter le dire sans le répéter."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jackie",
+      "text": "Ich bin Jackie, aus Jackie Brown. In meiner Kasse liegt eine Münze, die seit gestern warm bleibt. Sie ist das Wechselgeld für einen Napf Futter. Wenn ich sie halte, bekomme ich Hunger, obwohl ich gerade gegessen habe. Ich will sie heute für etwas ausgeben, das man nicht essen kann."
+    },
+    {
+      "voice": "Ferdinando",
+      "text": "Sono Ferdinando, da Divorzio all’italiana. Il fattorino che ha portato la cena al cane mi ha mostrato la strada che aveva percorso. Quando ha toccato sullo schermo il nome dell’ultima via, mi è venuta una vescica al tallone. Ho tenuto il biglietto con l’indirizzo di consegna. Vorrei fare un tratto di strada a piedi senza che il fattorino lo sappia."
+    },
+    {
+      "voice": "Ferdinando",
+      "text": "Jackie, mi compreresti un cerotto con quella moneta? Vorrei raggiungere a piedi una delle navi, una per cui non esista ancora un indirizzo d’arrivo. Non voglio chiedere indicazioni: ho paura che, se qualcuno mi mostra la strada sullo schermo, mi venga una vescica anche all’altro piede."
+    },
+    {
+      "voice": "Mima",
+      "text": "Halley, al pie del recibo está el nombre de la cajera. He empezado a leerlo y se me ha llenado la boca de saliva. Lo he doblado. Te lo leeré si me acompañas a una de esas naves: no quiero que me sirvan la cena antes de que haya tenido tiempo de elegirla."
+    },
+    {
+      "voice": "Jackie",
+      "text": "Für die Münze hat mir eine Verkäuferin ein Pflaster gegeben. Mein Hunger hörte auf, als sie die Münze nahm. Als ich das Pflaster auspacken wollte, lief mir das Wasser im Mund zusammen. Ferdinando, nimm es bitte ungeöffnet."
+    },
+    {
+      "voice": "Halley",
+      "text": "Je viens, Mima. Je demande deux assiettes vides à bord. Quand nous serons assises, lis le nom de la caissière. Cette fois je ne vais pas serrer les dents, mais dis-moi si tu entends le nom deux fois."
+    },
+    {
+      "voice": "Ferdinando",
+      "text": "Jackie, ho infilato il cerotto ancora incartato fra il tallone e la scarpa. Sono arrivato al peschereccio a piedi. L’uomo a bordo mi ha teso la mano e mi ha detto di salire col destro, il piede sano. Non mi aveva ancora visto zoppicare."
+    },
+    {
+      "voice": "Mima",
+      "text": "Halley, el nombre era Teresa. Lo he oído dos veces, la segunda desde la cocina. Los dos platos siguen vacíos, pero había un limón en la mesa; he cortado un gajo y me lo he metido en la boca sin esperar a que nos sirvieran. Me sabe a pollo."
+    },
+    {
+      "voice": "Halley",
+      "text": "J’ai entendu ton Teresa, Mima. Ma langue est restée immobile, mais je n’ai rien entendu dans la cuisine. Je n’ai plus envie de te faire dire un autre nom. J’ai pris mon papier et je suis allée demander à la femme qui est dans la cuisine comment elle s’appelle."
+    },
+    {
+      "voice": "Jackie",
+      "text": "Ferdinando, lass das Pflaster ruhig eingepackt. Ich bin zur Verkäuferin zurückgegangen und wollte ihr die Münze mit einer anderen abkaufen. Sie legte mir alle Münzen aus ihrer Kasse hin. Ich habe jede angefasst; keine war warm."
+    },
+    {
+      "voice": "Jackie",
+      "text": "Die Verkäuferin hat angeboten, auch unter dem Schrank nachzusehen. Ich habe sie suchen lassen, obwohl ich nicht mehr wüsste, woran ich meine Münze erkennen sollte. Von der letzten Insel aus sehe ich sie auf den Knien hinter der Theke. Ich brauche nur eine Stufe hinunterzugehen, um ihr zu sagen, dass sie aufhören kann, aber ich warte noch."
+    },
+    {
+      "voice": "Mima",
+      "text": "Cuando Halley ha entrado en la cocina he sentido ganas de ir detrás de ella y pedirle que no averiguase el nombre de la mujer. Me gusta el sabor del pollo. He extendido el recibo sobre la mesa y he cortado otro gajo de limón. Esta vez lo he elegido precisamente porque me sabía a pollo el anterior."
+    },
+    {
+      "voice": "Halley",
+      "text": "La femme m’a demandé mon nom avant de me donner le sien. J’ai dit Halley, je me suis entendue et j’ai eu envie de le redire. Je lui ai demandé plutôt le prix d’une assiette de citrons et je l’ai rapportée à Mima. Je n’ai rien écrit sur mon papier."
+    },
+    {
+      "voice": "Ferdinando",
+      "text": "Non sono sceso sull’ultima isola. Mentre il pescatore riparava la rete sono andato a piedi da prua a poppa, ancora col cerotto incartato. Al ritorno gli ho chiesto di guardarmi camminare: avevo imparato ad appoggiare il tallone senza troppo dolore e volevo mostrarglielo. Non gli ho dato il biglietto del fattorino."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the ocean in which every possible shape can be carved, and the sculptor whose hands have never been wet. One being, not two. I have begun carving an archipelago from the water, leaving everything that lives in it untouched. I would like to know how many islands are needed before the sea begins to resemble a constellation."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "My first island is a sculpture of an absent island; the water around it is exactly the shape of the waves which have yet to reach its shore. The ships can moor against those future waves. I have invited a whole fleet to arrive a century before the harbour exists."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The fleet has arrived, and one ship is trying to drop its anchor into a future minute. The anchor will not descend. I have asked the sculptors to remove the water from the ocean without removing its depth. The fleet is suddenly hanging over a blue abyss. A small fishing boat is still bobbing gently, and I refuse to find out why."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have arranged the empty depths into a staircase with nine million steps. The ships have become islands and the stars are competing over which one is their reflection. I have placed the last island at a distance of one stair from everything that can see it. I shall let the fishing boat keep its water."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The stars have found out that they are not being reflected by any island at all. I have turned the whole archipelago upside down, and the stairway now leads from the sky into the fishing boat. I intend to take the boat to a part of the ocean where there are no stars. Someone left the oars on the bottom stair; I would prefer to let the currents take us."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ferdinando",
+      "text": "I like that he found another purpose for his father's guest's peculiar walk."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mima",
+      "text": "I hope the butcher has very particular opinions on lemons. I would like to buy one from him myself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Halley",
+      "text": "I like the hole left in the paper where the name was cut out."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jackie",
+      "text": "Your daughter manufactures the currency that you were unable to buy back. I wonder if she knows how much I would pay for it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Ferdinando",
+        "lang": "fr",
+        "line": "J’ai montré au fils du pêcheur comment je posais le talon sans me faire mal. Le lendemain, il a traversé le pont de cette façon pour ne pas réveiller son père. Il m’a demandé de lui montrer aussi comment je marchais avant. Je n’ai pas su lui montrer.",
+        "translation": "I showed the fisherman’s son how I placed my heel without hurting myself. The next day, he crossed the deck that way so as not to wake his father. He asked me to also show him how I walked before. I did not know how to show him.",
+        "id": "P1"
+      },
+      {
+        "voice": "Halley",
+        "lang": "fr",
+        "line": "J’ai rempli une des trois cases avec le nom de ma fille. Elle l’a découpé et l’a collé au dos d’une photo où nous sommes toutes les deux. Puis elle m’a demandé mon nom, la pointe du crayon déjà posée sur la photo. Je l’ai dit deux fois et elle m’a dit qu’une fois suffisait.",
+        "translation": "I filled one of the three spaces with my daughter’s name. She cut it out and glued it to the back of a photograph in which we are both pictured. Then she asked me my name, the tip of the pencil already resting on the photograph. I said it twice and she told me that once was enough.",
+        "id": "P2"
+      },
+      {
+        "voice": "Jackie",
+        "lang": "fr",
+        "line": "En rentrant, j’ai demandé à ma fille de sortir de ma poche la première pièce qu’elle trouverait. Elle l’a gardée un long moment dans son poing avant de me la donner. Je lui ai demandé pourquoi elle l’avait réchauffée. « Pour que tu la reconnaisses », m’a-t-elle répondu.",
+        "translation": "On returning home, I asked my daughter to take the first coin she found out of my pocket. She kept it for a long while in her fist before giving it to me. I asked her why she had warmed it. ‘So that you would recognize it,’ she answered me.",
+        "id": "P3"
+      },
+      {
+        "voice": "Mima",
+        "lang": "ja",
+        "line": "孫が初めてレモンを食べたとき、酸っぱいと言って皿を私に返した。私はもっとおいしいレモンを食べさせてやりたかった。翌朝、私は果物屋ではなく肉屋にレモンを選んでもらった。",
+        "translation": "When my grandchild ate a lemon for the first time, they said it was sour and handed the plate back to me. I wanted to give them a tastier lemon to eat. The next morning, I had the butcher, rather than the fruit seller, choose a lemon for me.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ferdinando",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Halley",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jackie",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mima",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "En rentrant, j’ai demandé à ma fille de sortir de ma poche la première pièce qu’elle trouverait. Elle l’a gardée un long moment dans son poing avant de me la donner. Je lui ai demandé pourquoi elle l’avait réchauffée. « Pour que tu la reconnaisses », m’a-t-elle répondu.",
+  "translation": "On returning home, I asked my daughter to take the first coin she found out of my pocket. She kept it for a long while in her fist before giving it to me. I asked her why she had warmed it. ‘So that you would recognize it,’ she answered me."
+}
