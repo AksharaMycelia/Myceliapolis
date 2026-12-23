@@ -57,6 +57,16 @@ bdi { font: .7em Georgia, serif; color: var(--rubric); letter-spacing: .04em; }
 .colophon { margin: 0; color: var(--rubric); }
 hr { border: 0; width: 6em; border-top: 3px double var(--rule); margin: 1.45em auto; }
 .keep { margin-bottom: 2em; }
+.afterword {
+  max-width: 32em;
+  margin: 0 auto;
+  font: italic clamp(1.08rem, 2vw, 1.28rem)/1.6 Georgia, serif;
+  text-align: center;
+  color: #65442d;
+  break-inside: avoid;
+}
+.afterword p { margin: 1em 0; text-wrap: balance; }
+.afterword p:last-child { color: var(--rubric); }
 body .city-doors {
   font: 400 1.28rem/1.8 var(--hand);
   color: var(--umber);

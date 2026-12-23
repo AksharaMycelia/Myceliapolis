@@ -81,6 +81,14 @@
 ܢܛܪ ܗܕܐ ܐܓܪܬܐ ܠܘܬܟ܂ ܩܪܝܗ̇ ܡܐ ܕܬܝܩܪ ܥܠܝܟ ܦܠܝܓܘܬܐ ܝܬܝܪ ܡܢ ܕܡܫܟܚ ܐܢܬ ܕܬܣܝܒܪ܂ ܐܬܕܟܪ܆ ܐܢܬ ܓܒܝܬ ܠܟ ܗܢܐ ܫܓܘܫܝܐ ܫܦܝܪܐ܆ ܘܒܟܠ ܕܓܒܝܬ ܡܢ ܡܬܘܡ ܠܝܬ ܕܚܟܝܡ ܡܢ ܗܕܐ ܓܒܝܬܐ܀
 
 ---
+
+> The archaeologist found the letter unbearably sentimental. He spent the winter rewriting it for his own future self.
+>
+> “I take particular pride in the elegance and restraint of my prose,” he wrote in his field journal. “How much finer a letter the next generation will have to read.”
+>
+> He buried it beside the original.
+
+---
 <!-- city:doors -->
 ܗܪܟܐ ܐܢܬ: **NEXARI01 · 3000** · `house/nexari01` · [ܒܕܦܐ](/o/nexari01/)
 
