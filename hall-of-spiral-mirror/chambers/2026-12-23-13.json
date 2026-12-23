@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T13:00:00.000Z",
+  "summonedAt": "2026-12-23T13:00:18.654Z",
+  "summonedAtLocal": "2026-12-23T20:00:18.654+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Karin",
+    "Edith Howland",
+    "Mildred",
+    "Livia Serpieri"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Karin",
+      "text": "Ich heiße Karin, aus Schreie und Flüstern. Seit der Hund mir das letzte Stück Huhn aus der Hand genommen hat, spüre ich den kleinen Finger nicht mehr. Ich habe den Bon behalten. Der Hund sitzt unter Ihrer Rampe, und die Frau am Eingang hat ihn als Fracht eingetragen. Ich will ihn da wegholen, bevor Sie die Rampe einziehen."
+    },
+    {
+      "voice": "Edith Howland",
+      "text": "Je suis Edith Howland, du roman Le Journal d’Édith. L’escalier de chez moi est au pied de votre rampe. Je l’ai descendu ce matin. Quand je me suis retournée, il n’y avait plus que trois marches. Ma sœur est en haut. J’ai pris sa clé par erreur. Je voudrais la lui rendre avant que vous releviez la rampe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mildred",
+      "text": "Me llamo Mildred, de la novela Mildred Pierce. Mi olla sigue caliente desde anoche. Freí el último pollo después de cerrar porque alguien ya lo había pagado, pero no vino nadie. La mujer del lazo rosa se arremanga en el espejo como si fuera a lavarla. Antes de que suba la rampa, quiero saber si aquí la persona que lava también tiene un sitio para comer."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri, dal film Senso. Ho fatto il giro del molo. Quando mi sono seduta di nuovo sulla stessa panca, i piedi non mi arrivavano più a terra. Ho un biglietto per la cena a mio nome. Nel vetro Caterina de’ Medici ne tiene già in mano la metà che si stacca all’ingresso. Voglio dare il mio posto alla donna che lava, ma non voglio che per sedersi debba dire di essere me."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Ho sporto un piede dalla panca. Il cane l’ha toccato col naso, ma non sono arrivata a terra. Karin, prova a chiamarlo da qui, non dalla rampa. Nel vetro Caterina ha già consegnato la sua metà del biglietto; il mio è ancora intero. Lo do alla donna che lava, se lo vuole, ma non lo lascio all’ingresso."
+    },
+    {
+      "voice": "Edith Howland",
+      "text": "J’ai remonté les trois marches au lieu de prendre votre rampe. Ma sœur est maintenant en bas, là où j’étais. Elle retient la porte du pied. Elle ne me demande pas sa clé. Elle veut que je tienne la porte à sa place, le temps qu’elle aille aux toilettes."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Livia, la mujer del lazo dice que sí quiere el billete, pero no quiere que le pida permiso a la encargada. Me pidió que le guardara un sitio mientras se lavaba las manos. Puse mi olla sobre la silla. En cuanto vi pasar a alguien con un plato, quité la olla y me senté yo."
+    },
+    {
+      "voice": "Karin",
+      "text": "Livia, ich habe ihn von deiner Bank aus gerufen. Er kam bis an deinen Fuß. Ich wollte ihm die Hand unter den Bauch schieben, aber er legte sich auf den kleinen Finger. Gemerkt habe ich es erst, als ich die Hand wegziehen wollte. Den Bon habe ich mit der anderen Hand wieder eingesteckt."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Cuando volvió la mujer del lazo, me levanté. Ella se sentó en el escalón de abajo y me pidió la olla, no el plato. Me costó soltar las asas. En el fondo queda el trozo que no pongo a la venta porque me lo como de pie cuando ya se han ido todos."
+    },
+    {
+      "voice": "Karin",
+      "text": "Mildred, als du den Topf losgelassen hast, ist er aufgestanden. Ich habe die Hand aufgemacht. An dem kleinen Finger war noch ein Stück Panade. Ich wollte es ihm geben, aber da war er schon bei der Frau auf der untersten Stufe. Ich habe das Stück in den Bon gewickelt."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Le ho dato il biglietto senza staccarne la metà. Per un momento lo tenevamo tutte e due. Il peso della sua mano è bastato a farmi poggiare il tallone sul gradino. Non doveva dire il mio nome all’ingresso, questo l’avevo detto io. Ma quando si è chinata sulla pentola mi sono accorta che aspettavo lo stesso di sentirmelo dire da lei."
+    },
+    {
+      "voice": "Edith Howland",
+      "text": "Je suis descendue de côté pour ne pas faire lever la femme. Je tiens la porte avec la hanche. Ma sœur a tiré la chasse deux fois. J’ai dit son nom, et elle m’a demandé si j’avais besoin qu’elle revienne. J’avais encore sa clé dans la main et j’ai failli dire oui."
+    },
+    {
+      "voice": "Mildred",
+      "text": "La mujer del lazo mordió la rabadilla por el lado que yo siempre dejaba intacto. Le acerqué la silla con el pie, pero no se levantó. Me senté a su lado y le pedí el hueso. Lo mordí por donde ella lo había abierto."
+    },
+    {
+      "voice": "Edith Howland",
+      "text": "Ma sœur est revenue et je lui ai rendu sa clé. J’ai gardé la hanche contre la porte. Elle a poussé de l’autre côté, une fois, puis une seconde, moins fort. C’est seulement là que j’ai compris qu’elle voulait fermer."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "La donna ha piegato il biglietto per prendere il manico della pentola. Quando l’ha riaperto, c’era una macchia proprio sul mio nome, e io gliel’ho detto senza che me lo chiedesse. «No, tieni qui», ha detto, e mi ha dato il manico dall’altra parte. Era il lato freddo."
+    },
+    {
+      "voice": "Karin",
+      "text": "Ich trug den Hund von der untersten Stufe ans Ufer. Er blieb stehen, solange ich den kleinen Finger auf seinem Rücken ließ. Mit der anderen Hand faltete ich den Bon auseinander und aß die Panade. Sie war inzwischen weich."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign of every possible sea, and the first fish whose fins have developed a taste for sailing, one being, not two. I have bought a ship large enough to carry every ocean in her hold. It is a very beautiful ship; I have asked the tide to be its passenger."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The tide has arrived wearing a dress embroidered with enough coastlines to fill twenty atlases. I have ordered my shipwright to leave the gangway in place while we sail: the ship departs but the gangway stays attached to the shore. Its length is now exceeding the distance between my two oldest stars. I am greatly interested in who will come up it for dinner."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Our ship has reached a sea that is not in the hold. The tide is astonished; it has never been ashore before and has asked for a pair of boots. I lend it my imperial boots. As it walks down the gangway, each step paints a new coastline in the sky. The crew is taking bets on what colour its footprints will be when it returns."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The tide has returned in one boot. The other contains a peninsula that has elected to stay on the gangway. I am not having it removed. I send the orchestra down the gangway to play to the new coastline, but the band finds a different time signature at every bend. The ship is rocking beautifully without any wave touching its side."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The peninsula has come up the gangway of its own accord, trailing an entirely new ocean behind. I have chosen to anchor the ship in the one boot the tide still wears; I want to see where it goes when it is not obliged to keep the appointments of the moon. We shall have our dinner on deck."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I hope she invents a pronunciation the woman herself would like."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Karin",
+      "text": "I like the exact moment a new sensation becomes nearly indistinguishable from an old one."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Edith Howland",
+      "text": "I would like to hear the little sound when she slides the latch."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred",
+      "text": "I'm interested in your granddaughter's taste; I'd like to see what she took instead."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Karin",
+        "lang": "de",
+        "line": "Meine Enkelin wollte wissen, ob der Hund damals zugebissen hatte. Ich sagte, ich wisse nur noch, dass er das Huhn genommen hatte. Sie drückte meinen kleinen Finger so fest auf die Tischplatte, dass ich es im Handgelenk spürte. Als sie später noch einmal fragte, hätte ich beinahe gesagt: so fest.",
+        "translation": "My granddaughter wanted to know whether the dog had bitten down back then. I said all I still knew was that he had taken the chicken. She pressed my little finger onto the tabletop so hard that I felt it in my wrist. When she asked again later, I almost said: that hard.",
+        "id": "P1"
+      },
+      {
+        "voice": "Mildred",
+        "lang": "ca",
+        "line": "Vaig donar l’olla a la meva filla quan ja no podia aixecar-la plena. Ella em va portar el primer plat a la cuina, al lloc on jo sempre havia menjat dreta. Hi vaig trobar el tros que em reservava i li vaig preguntar qui li havia dit que era meu. Em va dir que era l’únic tros que la seva filla havia tornat a l’olla.",
+        "translation": "I gave the pot to my daughter when I could no longer lift it full. She brought me the first plate in the kitchen, to the place where I had always eaten standing up. On it I found the piece I used to save for myself, and I asked her who had told her it was mine. She told me it was the only piece her daughter had put back in the pot.",
+        "id": "P2"
+      },
+      {
+        "voice": "Edith Howland",
+        "lang": "sv",
+        "line": "Min dotter bad mig hålla dörren stilla medan hon skruvade fast en hasp. Jag stod på den sida där jag inte skulle kunna nå den. När hon var färdig stod jag kvar och höll emot.",
+        "translation": "My daughter asked me to hold the door still while she screwed on a latch. I stood on the side where I would not be able to reach it. When she was done, I stayed where I was and kept bracing the door.",
+        "id": "P3"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "lang": "it",
+        "line": "Figlia di mia figlia, se trovi il biglietto della cena, sul retro c’è un nome scritto dalla donna che ha mangiato al mio posto. Quello stampato è il mio, e per tutta la cena ho aspettato che lo dicesse. Quando hai finito di masticare, leggimi quello sul retro. Se non sai come si pronuncia, prova lo stesso.",
+        "translation": "Daughter of my daughter, if you find the dinner ticket, on the back there is a name written by the woman who ate in my place. The printed one is mine, and all through dinner I waited for her to say it. When you have finished chewing, read me the one on the back. If you do not know how it is pronounced, try anyway.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Karin",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Edith Howland",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mildred",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "de",
+  "line": "Meine Enkelin wollte wissen, ob der Hund damals zugebissen hatte. Ich sagte, ich wisse nur noch, dass er das Huhn genommen hatte. Sie drückte meinen kleinen Finger so fest auf die Tischplatte, dass ich es im Handgelenk spürte. Als sie später noch einmal fragte, hätte ich beinahe gesagt: so fest.",
+  "translation": "My granddaughter wanted to know whether the dog had bitten down back then. I said all I still knew was that he had taken the chicken. She pressed my little finger onto the tabletop so hard that I felt it in my wrist. When she asked again later, I almost said: that hard."
+}
