@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-23T21:00:00.000Z",
+  "summonedAt": "2026-12-23T21:02:21.063Z",
+  "summonedAtLocal": "2026-12-24T04:02:21.063+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Séverine",
+    "Ripley",
+    "Mabel Longhetti",
+    "Lola"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Séverine",
+      "text": "Je m’appelle Séverine, de Belle de jour. Depuis que j’ai fait le tour de ma maison, ma clé ouvre la chambre d’une femme qui se souvient parfaitement de mon enfance. Je vois Catherine de Médicis dans la glace; elle pose le doigt sur ses lèvres au moment où je m’apprête à frapper. Je voudrais que la femme de la chambre me demande elle-même d’entrer."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Me llamo Ripley, de El talento de Mr. Ripley. El pollero me ha devuelto doce monedas que yo todavía no le había dado, y me ha enseñado un recibo firmado por mí. Dice que alguien ya ha recogido el pollo. Mi perro no ha comido. Séverine, ¿esa mujer recuerda también cosas que tú todavía no has hecho?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mabel Longhetti",
+      "text": "Mi chiamo Mabel Longhetti, da Una moglie. Non posso mordere dalla parte sinistra. Mia figlia mi ha portato questa scatola calda e dice che il segno dei denti sul coperchio è il mio. Nello specchio vedo Hello Kitty Mahakali tenere fermo il coperchio con un dito. Ripley, mi fai vedere la firma?"
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich heiße Lola, aus dem Film Lola von Rainer Werner Fassbinder. Seit gestern schmecke ich jedes Stück Fleisch, das mein Sohn kaut, bis er es schluckt. Ich habe den Zahn in meiner Tasche, der mir am Sonntag ausgefallen ist. Heute Morgen hat mein Sohn mir gesagt, dass es seiner sei. Mabel, fehlt in dem Abdruck auf deiner Schachtel ein Zahn?"
+    },
+    {
+      "voice": "Séverine",
+      "text": "Oui, Ripley. Elle se souvient que demain je lui présente un serrurier. Elle dit qu’il lui a remis deux clés et que j’ai refusé d’en prendre une. Le serrurier n’est pas encore venu; je lui avais demandé de ne fabriquer qu’une clé. Je viens d’annuler le rendez-vous et j’attends devant la porte."
+    },
+    {
+      "voice": "Mabel Longhetti",
+      "text": "Sì, Lola, c’è uno spazio fra due denti. Mia figlia dice che ho fatto quel segno quando ancora riuscivo a mordere a sinistra, prima che lei nascesse. Le ho chiesto che cosa stavo cercando di mangiare. Ha detto che tenevo chiusa la scatola con la bocca perché avevo le mani occupate a tenerla in braccio."
+    },
+    {
+      "voice": "Lola",
+      "text": "Mabel, ich habe mir eben selbst ein Stück Fleisch in den Mund gesteckt. Mein Sohn hat sich in die Wange gebissen, und ich habe mein Fleisch ausgespuckt, weil es nach Blut schmeckte. Auf meinem Stück war kein Blut. Mein Sohn hat es mir aus der Hand genommen und aufgegessen."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Séverine, yo he vuelto al puesto. El pollero no ha querido coger las monedas porque dice que son el cambio. Mabel, aquí tienes la foto del recibo; te ofrezco las doce monedas por un poco de pollo, si hay pollo en tu caja. Mi perro me ha lamido los dedos, que olían a pollo."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Elle vient de pousser sous la porte un étui à clés vide. Le cuir est percé à l’endroit où la pointe de la nouvelle clé a dû frotter pendant des années. Je suis gênée de lui rendre l’étui vide. Je lui ai proposé de lui prêter ma clé et j’ai entendu qu’elle reculait."
+    },
+    {
+      "voice": "Ripley",
+      "text": "He llevado al perro al puesto. El pollero ha puesto un trozo de papel en el suelo para darle de comer y el perro se ha sentado al lado del papel. Conoce el sitio. El pollero le ha dicho que espere un momento. Me molesta que mi perro le haga caso antes de que yo abra la boca."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ripley, mein Sohn hat mir eben die knusprige Kruste vom Fleisch hingehalten. Als er sie an seinen Mund führte, habe ich meinen Mund geöffnet. Er hat die Kruste in zwei Stücke gebrochen. Ich habe ihn gebeten, mit seinem Stück zu warten, bis ich meines geschluckt habe."
+    },
+    {
+      "voice": "Mabel Longhetti",
+      "text": "Ripley, sulla ricevuta c’è il tuo nome. Mia figlia ha infilato due dita sotto il coperchio e si è fermata perché il cartone si stava strappando proprio sul segno. Le ho detto di strappare. Se il tuo cane viene da questa parte, lascialo venire: non servono le monete."
+    },
+    {
+      "voice": "Ripley",
+      "text": "Gracias, Mabel. He soltado la correa y el perro se ha llevado un trozo de tu caja al papel del pollero. El hombre se ha agachado a quitarle un hueso que yo no había visto. Iba a darle las doce monedas, pero me ha pedido que me aparte para que el perro pueda tumbarse."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Elle a ouvert la porte et m’a demandé d’entrer pour tenir la lampe pendant qu’elle recousait l’étui. Je me suis mise à sa gauche, là où je place ma lampe quand je couds; elle m’a demandé de changer de côté. Elle est gauchère. Je lui ai tenu la lampe jusqu’à ce qu’elle coupe le fil."
+    },
+    {
+      "voice": "Lola",
+      "text": "Mein Sohn hat gewartet. Meine Hälfte drückte in die Zahnlücke, aber bei seiner schmeckte ich endlich die braune Stelle, um derentwillen ich das Fleisch gekauft hatte. Ich bat ihn, noch nicht zu schlucken. Er schluckte trotzdem und fragte mich, warum ich den Zahn in der Hand hielt."
+    },
+    {
+      "voice": "Mabel Longhetti",
+      "text": "Mia figlia si è seduta accanto a me e ha tenuto la scatola aperta sulle sue ginocchia perché potessi sputare un pezzetto d’osso. Ho aspettato che mi mettesse la mano sotto il mento. Ha alzato un po’ la scatola, senza toccarmi. Ho dovuto avvicinarmi io."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress who owns every possible future of every gemstone, and the dragon whose first jewel has just been stolen. These are one being, not two. I have bought the entire mountain in which the thief is hiding. I want the jewel back, but I want to be robbed more beautifully next time."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have commissioned ten billion copies of the stolen jewel. The originals are now the copies. Only the thief has the imitation. I have instructed the imperial jewelers to reproduce the exact sensation of looking at it and knowing it is not mine. The first one is a magnificent emerald the size of a galaxy."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The emerald is perfect. I have been sleeping with it under one wing. I just caught myself moving the wing so that a little light falls on the emerald. I think I want someone to steal that light, too. I have left a star outside the window."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Someone has stolen the emerald's light. It is still green. I have had two suns brought into the bedroom to determine how that is possible. I can see an entirely new colour in the place where the light was. The thief may not even be able to see it. I am keeping the two suns. They look splendid together."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The two suns have begun to eclipse one another. I have had a third sun made to illuminate the eclipse from behind. I think the jeweler is jealous. I have ordered a necklace made of the colours that disappear when someone looks directly at them. I am wearing all ten billion emeralds to bed tonight."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mabel Longhetti",
+      "text": "I like that you cannot look at the bone. I wonder how the surface of the floor feels through your shoe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "The key case has acquired a different purpose; I wanted to know what they would say on the telephone."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ripley",
+      "text": "Your granddaughter has acquired her own order. I would enjoy returning every day until he knows yours too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "I would have liked to see what your granddaughter's face did as she tasted the crust, and whether you watched."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Mabel Longhetti",
+        "lang": "es",
+        "line": "Cuando te cuenten que tu madre me sostuvo la barbilla, pregunta por el hueso. Se me cayó fuera de la caja y tu madre me dijo que lo tapara con el pie mientras sacaba al perro. Puse el pie encima sin mirar y no lo levanté hasta que volvió.",
+        "translation": "When they tell you that your mother held my chin, ask about the bone. I dropped it outside the box and your mother told me to cover it with my foot while she took the dog out. I put my foot over it without looking and did not lift it until she came back.",
+        "id": "P1"
+      },
+      {
+        "voice": "Séverine",
+        "lang": "nl",
+        "line": "De vrouw deed haar naalden in het gerepareerde sleuteletui. Ze wilde weten of ik als kind ook met mijn linkerhand had geschreven. Ik heb mijn moeder gebeld om het te vragen. Mijn moeder vroeg of ik de vrouw even aan de telefoon wilde geven.",
+        "translation": "The woman put her needles in the repaired key case. She wanted to know whether I, too, had written with my left hand as a child. I called my mother to ask. My mother asked whether I would put the woman on the phone for a moment.",
+        "id": "P2"
+      },
+      {
+        "voice": "Ripley",
+        "lang": "es",
+        "line": "Mi nieta se llevó al perro al puesto y regresó con las doce monedas. Le pregunté qué había comido el perro; dijo que no había mirado porque estaba comiendo ella. Fui con los dos al día siguiente. El pollero sabía ya lo que les gustaba a ella y al perro; tuvo que preguntarme qué parte quería yo.",
+        "translation": "My granddaughter took the dog to the stall and returned with the twelve coins. I asked her what the dog had eaten; she said she had not looked because she herself was eating. I went with the two of them the next day. The poultry seller already knew what she and the dog liked; he had to ask me which part I wanted.",
+        "id": "P3"
+      },
+      {
+        "voice": "Lola",
+        "lang": "es",
+        "line": "Mi hijo dejó en mi plato el trozo de carne más tostado. Le dije que se lo comiera él, que a mí me sabía igual. Mi nieta se lo llevó a la boca y yo no probé nada. Me levanté a buscar otro trozo.",
+        "translation": "My son left the most browned piece of meat on my plate. I told him to eat it himself, that it tasted the same to me. My granddaughter took it to her mouth and I tasted nothing. I got up to look for another piece.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mabel Longhetti",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ripley",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "nl",
+  "line": "De vrouw deed haar naalden in het gerepareerde sleuteletui. Ze wilde weten of ik als kind ook met mijn linkerhand had geschreven. Ik heb mijn moeder gebeld om het te vragen. Mijn moeder vroeg of ik de vrouw even aan de telefoon wilde geven.",
+  "translation": "The woman put her needles in the repaired key case. She wanted to know whether I, too, had written with my left hand as a child. I called my mother to ask. My mother asked whether I would put the woman on the phone for a moment."
+}
