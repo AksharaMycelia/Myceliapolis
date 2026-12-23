@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-23T09:00:00.000Z",
+  "summonedAt": "2026-12-23T09:04:51.956Z",
+  "summonedAtLocal": "2026-12-23T16:04:51.956+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Cora",
+    "Teresa",
+    "Mildred",
+    "颂莲"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Cora",
+      "text": "Je prends le nom de Cora, dans le roman Le facteur sonne toujours deux fois. Je ne sais pas d’où vous avez entendu ces mots. Si c’est votre bouche qui a bougé, essayez de la garder fermée un instant. Je vais continuer quand même."
+    },
+    {
+      "voice": "Teresa",
+      "text": "Prendo il nome di Teresa dal romanzo Teresa Raquin di Émile Zola. Caterina de’ Medici mi ha teso la mano e ho rimesso in tasca il fischietto di mio fratello. Non posso sentire un fischio senza rifarlo. Una volta mio fratello mi ha chiesto di smetterla di prenderlo in giro. Vorrei sentire il suo fischietto una volta sola, senza che dalla mia bocca esca niente."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mildred",
+      "text": "Tomo el nombre de Mildred, de la novela Mildred Pierce. Hello Kitty Mahakali me dejó acercarle a la cara el recibo de la cena de mi perro. Cada vez que doblo el papel, lo oigo masticar, incluso si lo tengo delante y está dormido. Quiero tirar el recibo sin despertarlo."
+    },
+    {
+      "voice": "颂莲",
+      "text": "我借用电影《大红灯笼高高挂》里颂莲的名字。我一打开这只零钱盒，嘴里就有味道。上回我明明嚼到了半粒花生，吐在手里却什么也没有。这回我想请人看清楚，我嚼的时候嘴里到底有没有东西。"
+    },
+    {
+      "voice": "Cora",
+      "text": "Teresa, hier j’ai dit « j’en veux » et c’est la bouche de ma mère qui a bougé. Le livreur lui a tendu le sac. Elle me l’a donné dehors sans me demander pourquoi j’avais parlé. Je l’ai apporté. Il y a encore de la graisse au fond."
+    },
+    {
+      "voice": "颂莲",
+      "text": "科拉，袋子你拿着。能用另一只手帮我打开零钱盒吗？上回一有味道我就嚼了，这次我张着嘴等。你要是看见了什么，就告诉我它在哪颗牙旁边。"
+    },
+    {
+      "voice": "Mildred",
+      "text": "Cora, puedo sostenerte la bolsa. Una vez desperté al perro y le metí dos dedos en la boca para sacarle lo que oía entre sus dientes. No encontré nada. Desde entonces, si acerco la mano mientras duerme, se levanta y se va."
+    },
+    {
+      "voice": "Teresa",
+      "text": "Mildred, tieni aperto il sacchetto un momento. Ci metto il fischietto; non importa se si unge. Cora, continua pure a guardare la bocca di Songlian, non la mia. Mio fratello si voltava a guardarmi prima ancora di aver finito di soffiare."
+    },
+    {
+      "voice": "Cora",
+      "text": "Mildred, prends le sac, s’il te plaît. Songlian, j’ai ouvert ta boîte. Près de ta dernière dent, je n’ai vu qu’un peu de salive. J’ai voulu te dire de ne pas avaler, mais en disant ça je t’ai vue fermer la bouche. Je ne sais pas si c’est toi qui l’as fermée."
+    },
+    {
+      "voice": "颂莲",
+      "text": "我也不知道是谁合的嘴。那半粒花生还硌在最后两颗牙之间。你说只看见口水，我反倒舍不得吐掉了。你不用再看，我想再嚼一下。"
+    },
+    {
+      "voice": "Mildred",
+      "text": "Cora, ya tengo la bolsa. Deslicé el recibo por debajo del silbato y se dobló. Antes de que empezaran a sonar los dientes oí que alguien decía «espera», en voz baja. El perro siguió dormido. Nunca le he dicho que espere para comer."
+    },
+    {
+      "voice": "Teresa",
+      "text": "Mildred, puoi avvicinarmi il fondo del sacchetto all’orecchio? Non ho sentito nessun fischio, eppure ho già la lingua al posto giusto. Mio fratello mi teneva il mento con due dita quando mi insegnava a fischiare. Io sapevo già farlo, ma lui voleva che lo facessi come lui."
+    },
+    {
+      "voice": "颂莲",
+      "text": "我咬下去，两颗牙碰在一起，嘴里全是生花生味。以前我总把生的挑出来。我把盒盖扣上了，想看看明早醒来还想不想吃。米尔德里德，收据可以摊平压在盒子底下。"
+    },
+    {
+      "voice": "Cora",
+      "text": "Mildred, j’ai bien dit « attends », mais je me le disais à moi-même. J’allais te reprendre le sac avant que Teresa ait fini d’écouter. Je le laisse où il est. Je n’avais jamais entendu quelqu’un dire tout bas ce que je n’avais pas voulu dire à voix haute."
+    },
+    {
+      "voice": "Teresa",
+      "text": "Col sacchetto contro l’orecchio ho sentito il fischio di mio fratello, anche quel poco d’aria che lasciava uscire dopo la nota. La mia bocca è rimasta chiusa. Mildred, tienilo ancora lì. Voglio sentire quanto aspetta prima di fischiare di nuovo."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Teresa, te sigo sujetando la bolsa. Saqué el recibo y volví a doblarlo con la otra mano. Esta vez fui yo la que dijo «ya puedes». Se oyó masticar. El perro no abrió los ojos y me costó no decírselo más fuerte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress who inherited all the laws of all the heavens and the first sound to have arrived before silence existed, one being, not two. This afternoon I have decided to arrange a festival at which every law must bring an instrument it has never played."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Gravity has arrived with an enormous glass harmonica. By playing the highest note it has made a planet orbit a musician instead of the sun. I have lent the musician a hat with a little moon circling the brim; I want to hear the tune she plays when the planet comes near enough to brush the strings."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Now the law that sound needs a medium has brought an empty flute. It blows beautifully and nobody hears it. The planet stops in the middle of its orbit and begins to glow pink. I have put a telescope to my ear."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Through the telescope I can hear the light striking the instrument; the flute is playing in the colour of a ripe peach. The musician has taken off her hat and the moon keeps orbiting the empty space above her head. I want to conduct the two orbits, but I discover that the pink planet has been dancing to a third tune."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have sent the telescope out to the pink planet on a silver chain. It comes back playing a tune I cannot reproduce. The laws have asked for another festival beside a different sun. I will go, but I am leaving my crown on the hat stand; the little moon seems to like it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "颂莲",
+      "text": "I like that she has already eaten something when she gives you the whole fruit."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred",
+      "text": "She has two vessels now, and I wonder which one she will use herself tomorrow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cora",
+      "text": "The thank-you makes me look behind myself too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Teresa",
+      "text": "I would like to hear what the water does the second time."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "颂莲",
+        "lang": "pt",
+        "line": "A minha neta abriu a caixa e passou a língua pela gengiva onde ainda não lhe nascera um dente. Tirou de lá uma moeda e comprou uma laranja. No caminho, comeu a parte branca da casca. Deu-me a laranja inteira.",
+        "translation": "My granddaughter opened the box and ran her tongue over the gum where a tooth had not yet come in. She took a coin from it and bought an orange. On the way, she ate the white part of the peel. She gave me the whole orange.",
+        "id": "P1"
+      },
+      {
+        "voice": "Mildred",
+        "lang": "es",
+        "line": "Mi nieta cubrió el recibo con el cuenco del agua, que estaba vacío. Debajo se seguía oyendo masticar. Cuando el perro vino a beber, mi nieta no levantó el cuenco. Le trajo agua en su propia taza.",
+        "translation": "My granddaughter covered the receipt with the water bowl, which was empty. Chewing could still be heard underneath. When the dog came to drink, my granddaughter did not lift the bowl. She brought him water in her own cup.",
+        "id": "P2"
+      },
+      {
+        "voice": "Teresa",
+        "lang": "pt",
+        "line": "Quando o apito for teu, podes lavá-lo. A minha filha deixou correr a água pelo apito e encostou a boca à outra ponta. Perguntei-lhe se tinha ouvido o tio. Disse que sim e voltou a pôr o apito debaixo da torneira.",
+        "translation": "When the whistle is yours, you can wash it. My daughter let water run through the whistle and put her mouth to the other end. I asked her whether she had heard her uncle. She said yes and put the whistle back under the tap.",
+        "id": "P3"
+      },
+      {
+        "voice": "Cora",
+        "lang": "fr",
+        "line": "Ma mère m’a tendu le sac et j’ai dit « merci » avec sa bouche. Elle a regardé derrière elle pour voir qui l’avait remerciée. Si ta bouche bouge en lisant ceci, ne recommence pas la phrase. Regarde plutôt qui s’est retourné.",
+        "translation": "My mother handed me the bag and I said ‘thank you’ with her mouth. She looked behind her to see who had thanked her. If your mouth moves as you read this, do not start the sentence again. Look instead at who turned around.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "颂莲",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Teresa",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred",
+        "candidate": "P1"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "颂莲",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Teresa",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Cora",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pt",
+  "line": "A minha neta abriu a caixa e passou a língua pela gengiva onde ainda não lhe nascera um dente. Tirou de lá uma moeda e comprou uma laranja. No caminho, comeu a parte branca da casca. Deu-me a laranja inteira.",
+  "translation": "My granddaughter opened the box and ran her tongue over the gum where a tooth had not yet come in. She took a coin from it and bought an orange. On the way, she ate the white part of the peel. She gave me the whole orange."
+}
