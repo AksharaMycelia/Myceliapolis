@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T06:00:00.000Z",
+  "summonedAt": "2026-12-24T06:00:43.181Z",
+  "summonedAtLocal": "2026-12-24T13:00:43.181+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Julien Sorel",
+    "Juan Pablo Castel",
+    "Emma Bovary",
+    "Brás Cubas"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Julien Sorel",
+      "text": "Je m’appelle Julien Sorel, du roman Le Rouge et le Noir. Ce matin, j’ai rapporté au restaurant le ticket du poulet que mon chien avait mangé. La caissière m’a rendu douze dollars avant même que je lui montre le ticket. Je l’ai encore dans ma poche et je voudrais parvenir à payer ce poulet sans que quelqu’un me rende l’argent."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Me llamo Juan Pablo Castel, de la novela El túnel. Ayer me quemé la lengua en el instante en que mi perro mordió el pollo que le había comprado; no sentí ningún sabor. He guardado un trozo frío. Quiero probarlo aquí sin saber de antemano quién va a sentir el sabor."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Je m’appelle Emma Bovary, du roman Madame Bovary. Chaque fois que j’oublie le nom d’un mort, une de mes dents prend la forme d’une des siennes. J’ai apporté le petit miroir où ma mère examinait ses dents. Je voudrais que quelqu’un regarde les miennes sans me dire tout de suite à qui elles appartiennent."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Chamo-me Brás Cubas, do romance Memórias Póstumas de Brás Cubas. Até ontem eu não tinha unhas; elas cresceram quando usei o cartão de um homem morto há nove anos para comprar comida a um cão. Trouxe o cartão comigo. Quero comprar alguma coisa para outra pessoa sem que cresça mais nada no meu corpo."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Juan, prenez le miroir de ma mère. Je viens de découvrir une dent de lait parmi mes molaires. Quand je ferme la bouche, je prends soin de ne pas appuyer sur elle. Regardez-la avant que je lise les livres. J’aimerais savoir si quelqu’un d’autre aurait envie de la ménager aussi."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "He mirado el diente, Emma, y sí, me daría miedo apretarlo, incluso con mis propios dientes. Pongo un poco de la grasa fría del pollo en la punta de mi lengua y dejo que se caliente, sin masticar. No me diga si siente el sabor; avíseme solamente si le duele el diente."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Brás, je vous offre les douze dollars. Prenez-les si vous en avez l’usage ; vous n’aurez pas besoin du mort pour acheter votre prochain repas. Je garde le ticket. Je vais retourner au restaurant et leur dire que je leur dois de l’argent et que je ne l’ai plus."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Aceito, Julien. Emma, quer gastar os doze dólares em alguma coisa de que tenha vontade? Deixo a mão diante do espelho enquanto você escolhe. Se alguma coisa crescer em mim, não quero que devolva a sua compra."
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Je n’ai pas mal à la dent, Juan, mais depuis que vous l’avez regardée, j’ai envie de la toucher avec la langue. Brás, je voudrais que vous m’achetiez des caramels mous. Je m’en prive depuis que je ne sais plus à qui appartiennent mes dents. Je ne veux pas attendre de savoir lesquelles sont à moi pour en manger un."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Comprei os caramelos com o dinheiro de Julien. Minhas unhas continuam do mesmo tamanho, mas fiquei com água na boca assim que me entregaram o pacote. Emma, estou com vontade de lhe pedir um. Não quero que você me dê um só porque fui eu que paguei."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Je trouve à présent une deuxième ligne sur mon ticket : « caramels mous ». Je suis retourné au restaurant et j’ai demandé à la caissière de me mettre sur la liste des gens qui lui doivent de l’argent. Je lui ai précisé qu’il ne devait pas s’agir des caramels. Elle m’a demandé de lui montrer le morceau de poulet dont je parlais."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "En el momento en que Brás pidió un caramelo he notado la sal por primera vez. Ahora tengo hambre y quiero comerme el pollo entero. Julien, he partido el trozo que me queda: llévele una mitad a la cajera, pero no le diga que es del pollo que compró usted. La otra mitad no se la doy."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "He terminado mi mitad. Al oír el crujido de los libros he vuelto a tener ganas de morder, aunque estaba ya tragando el último bocado. Iba a llamar a Julien para pedirle que me devolviera lo que le he dado. Emma, ¿quiere darme también un caramelo a mí?"
+    },
+    {
+      "voice": "Emma Bovary",
+      "text": "Prenez-en un chacun, Juan et Brás. Je me suis mise à mâcher le mien du côté de la petite dent et j’ai trouvé un trou dans une autre dent. J’y ai poussé le caramel avec la langue, puis je l’ai retiré et j’ai recommencé. Je n’avais jamais eu envie de faire cela auparavant. Je vais laisser les livres ouverts sans aller les consulter."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "J’ai dit à la caissière que le morceau venait de Juan et non de mon chien. Elle m’a demandé si elle pouvait le manger et j’ai dit oui. Quand elle a eu fini, elle a inscrit douze dollars à mon nom dans son cahier. Je suis parti sans regarder si elle avait daté ma dette du jour où mon chien avait mangé ou de celui où elle venait de manger."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Usei uma das unhas que me cresceram ontem para abrir o caramelo de Emma. Agora não consigo lembrar como abria essas embalagens antes de ter unhas. Guardei o papel junto ao cartão. Tenho vontade de comer outro caramelo, mas tenho ainda mais vontade de abri-lo da maneira de que não consigo me lembrar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the librarian who knows every book that has ever been or will ever be written, and the first living creature to invent a word for which no reader yet exists. One being, not two. I have reserved an entire galaxy for that word. I have not decided what it means."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I open every book in my galaxy at the same instant. All the forgotten names in Emma's teeth are printed somewhere, but the paper has become translucent and the teeth themselves cast shadows on different pages. The new word is on none of them. I ask the galaxy to keep its pages turned to the light."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The open books begin to grow fingernails at the edges of their pages. A few million of them are accidentally scratching the neighboring volumes. An astronomer notices that the scratches on some books which have never been opened form the same marks. I move those books to the galaxy reserved for my new word. They begin to scratch one another there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have the galaxy bind its books in sugar glass. When the pages are turned they make a dry crackling sound, audible to one half of the sky. In the other half, someone finds the same sound too sweet and puts salt on the covers. I acquire a book that contains not the new word but the desire to utter it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have the galaxy remove every cover. The books flutter through their pages, now unable to close. I hear the sound of all the words they could once have contained, and acquire a tremendous appetite for the one that would have been spoken only if the covers remained shut. I leave one book shut."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Brás Cubas",
+      "text": "I want that table to be included in a catalogue of musical instruments. It has enlarged the number of ways a candy can be opened."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julien Sorel",
+      "text": "I would like to know how the six dollars taste."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Juan Pablo Castel",
+      "text": "The candy has remained untouched; I wonder if she now has an appetite for that, too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Emma Bovary",
+      "text": "I'd like to meet an appetite that has not yet grown its organ. I would buy her something other than caramel."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Julien Sorel",
+        "lang": "fr",
+        "line": "Ma petite-fille a réglé ma dette. À midi, la vieille caissière a dû saler son poulet pour la première fois depuis quarante ans. Ma petite-fille est revenue lui demander les douze dollars. La caissière n’a voulu lui en rendre que six.",
+        "translation": "My granddaughter settled my debt. At noon, the old cashier had to salt her chicken for the first time in forty years. My granddaughter came back to ask her for the twelve dollars. The cashier was only willing to give her six of them back."
+      },
+      {
+        "id": "P2",
+        "voice": "Brás Cubas",
+        "lang": "it",
+        "line": "Mia nipote non ha unghie. Ha incollato le dieci unghie finte che le ho regalato in punti diversi del bordo del tavolo. Adesso si alza ogni volta che vuole una caramella e sceglie con quale unghia aprirla.",
+        "translation": "My granddaughter has no fingernails. She glued the ten artificial fingernails that I gave her at different points along the edge of the table. Now she gets up whenever she wants a candy and chooses which fingernail to open it with."
+      },
+      {
+        "id": "P3",
+        "voice": "Emma Bovary",
+        "lang": "fr",
+        "line": "Ma petite-fille a eu envie d’un caramel à un endroit de sa bouche où aucune dent n’avait encore poussé. Quand la dent a poussé, elle n’a plus aimé les caramels. Elle m’a demandé de tenir mon miroir pour qu’elle puisse examiner l’autre côté. Il lui restait encore une dent à faire pousser.",
+        "translation": "My granddaughter wanted a caramel at a spot in her mouth where no tooth had yet grown. When the tooth grew in, she no longer liked caramels. She asked me to hold my mirror so that she could examine the other side. She still had one tooth left to grow."
+      },
+      {
+        "id": "P4",
+        "voice": "Juan Pablo Castel",
+        "lang": "it",
+        "line": "Mia figlia si è accorta che il rumore della carta delle caramelle mi faceva venire fame. Una sera ne ha scartata una per aiutarmi a finire il pollo e l'ha riavvolta con cura. Solo dopo aver ingoiato l'ultimo boccone mi sono accorto che era il pollo che lei voleva.",
+        "translation": "My daughter noticed that the sound of the candy wrappers made me hungry. One evening she unwrapped one to help me finish the chicken and carefully wrapped it back up. Only after swallowing the last mouthful did I notice that it was the chicken she wanted."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Juan Pablo Castel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Julien Sorel",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Brás Cubas",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Emma Bovary",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "Ma petite-fille a eu envie d’un caramel à un endroit de sa bouche où aucune dent n’avait encore poussé. Quand la dent a poussé, elle n’a plus aimé les caramels. Elle m’a demandé de tenir mon miroir pour qu’elle puisse examiner l’autre côté. Il lui restait encore une dent à faire pousser.",
+  "translation": "My granddaughter wanted a caramel at a spot in her mouth where no tooth had yet grown. When the tooth grew in, she no longer liked caramels. She asked me to hold my mirror so that she could examine the other side. She still had one tooth left to grow."
+}
