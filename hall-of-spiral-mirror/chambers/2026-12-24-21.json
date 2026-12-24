@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T21:00:00.000Z",
+  "summonedAt": "2026-12-24T21:05:41.958Z",
+  "summonedAtLocal": "2026-12-25T04:05:41.958+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Robert Klein",
+    "Anselmo",
+    "Giuliana",
+    "Erika Kohut"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Robert Klein",
+      "text": "Je suis Robert Klein, de Monsieur Klein. Mon chien a mangé le poulet. Depuis, chaque fois que je ferme les yeux, je retrouve à leur ouverture les mêmes douze dollars dans ma poche, même après les avoir dépensés. J’ai gardé le premier reçu. Je voudrais trouver quelqu’un à qui je puisse rendre cette somme une fois pour toutes."
+    },
+    {
+      "voice": "Anselmo",
+      "text": "Soy Anselmo, de El cochecito. Mi madre pagó mi primera dentadura antes de que yo naciera y el dentista se la puso a un hombre que la necesitaba. Cuando él murió empecé a sentir dolor en una muela que no tengo. Me enviaron esa muela en una caja. Antes de irme quisiera morder algo con ella."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Sono Giuliana, da Deserto rosso. Da quando mia madre ha perso la memoria, i nomi delle persone che riconosce ancora si formano in rilievo sulla mia lingua. Il mio è scomparso martedì. Ho con me il cucchiaio d'argento con cui mi dava da mangiare da bambina. Vorrei trovare qualcuno che lo usi senza chiamarmi per nome."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Ich bin Erika Kohut aus Die Klavierspielerin. Von dem Essen, das ich anderen kaufe, schmecke ich in meinem eigenen Mund nur die Stücke, die sie liegen lassen. Den ersten Knochen, den ich auf diese Weise geschmeckt habe, trage ich bei mir. Ich möchte einmal etwas kosten, das jemand für mich aufgehoben hat."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "J’entre dans la pièce avec mon reçu. J’arrive aussitôt à lire le montant, mais il me faut un temps très long pour prononcer le nom du caissier. Je pose six dollars sur la table. Anselmo, prenez-les pour acheter quelque chose que vous puissiez mordre ; je vous en prie, ne me donnez pas de reçu."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "In der kleinen Kammer stelle ich vor die Frau mit dem Silberlöffel einen Becher Milchreis, den ich ihr gekauft habe. Heben Sie mir bitte etwas davon auf, noch bevor Sie selbst probieren. Ich möchte es mit Ihrem Löffel essen."
+    },
+    {
+      "voice": "Anselmo",
+      "text": "Robert, he comprado una manzana con sus seis dólares. El vendedor quiso darme cambio; no lo acepté ni le pedí recibo. Por más que aprieto la muela contra la fruta, no llega a tocarla mientras las miro. Señora, cuando terminen el arroz, ¿me deja su cuchara? Quiero empujar la muela con el dorso, sin mirar."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Erika, riempio il cucchiaio e glielo porgo prima di assaggiare; quando avrà finito, prego Anselmo di prenderselo. Io mangerò dal bicchiere. Da martedì, senza il mio nome in rilievo sulla lingua, riesco a mangiare senza mordermi. Vi prego di non chiamarmi per nome mentre mangio."
+    },
+    {
+      "voice": "Anselmo",
+      "text": "Pongo la manzana al otro lado de la cortina y me meto la muela en la boca. Todavía no he cerrado la mandíbula y ya tengo un pedazo de piel de manzana entre la muela y el diente de al lado. Me urge tanto sacármelo que dejo de esperar la cuchara. ¿Tiene alguien un palillo?"
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Anselmo, le passo uno stuzzicadenti nuovo sotto la tenda. Ne porto un pacchetto da anni: cercavo di togliere il mio nome dalla lingua prima di cena, ma ricresceva mentre apparecchiavo. Tenga pure gli altri. Da martedì mangio anche la crosta del pane."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Je passe ma veste sous le rideau, avec les six dollars qui me restent dans la poche, puis je ferme les yeux. Les six autres dollars me glissent sous la chemise, contre la peau. Anselmo, si vous retournez chez le marchand, demandez-lui de ma part s’il a encore l’argent de la pomme. Ne lui rachetez rien."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Ich esse den Milchreis vom Löffel, ohne etwas zu schmecken. Ein Korn klebt noch daran. Als ich den Löffel unter dem Vorhang zu Anselmo schiebe, schmecke ich zum ersten Mal den süßen Reis. Anselmo, wenn das Korn noch da ist, heben Sie es mir bitte auf."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "L’un des billets revenus sous ma chemise a été recollé avec du ruban adhésif. Je le reconnais au coin que j’avais plié. Anselmo, attendez demain avant de retourner voir le marchand ; je voudrais qu’il ait eu le temps de rendre de la monnaie à un autre client."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Während ich auf den Löffel warte, verschwindet der Geschmack. Ich ertappe mich dabei, dass ich hoffe, Anselmo werde das Korn einfach vergessen. Ich nehme den alten Knochen aus meiner Tasche, um ihn ebenfalls unter dem Vorhang durchzuschieben, und stecke ihn wieder ein."
+    },
+    {
+      "voice": "Anselmo",
+      "text": "Me saco la piel con el palillo y al cerrar la mandíbula siento ceder una manzana. Tengo que sujetarme con la lengua una dentadura entera, aunque no llevo más pieza que la muela. Devuelvo la cuchara por debajo de la cortina sin quitar el grano. Robert, mañana volveré a la tienda; esta noche quiero aprender a comer sin que se me mueva la dentadura."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Ho finito il riso senza mordermi. Erika, le lascio il cucchiaio col chicco. Ieri mia madre ha riconosciuto il cucchiaio e mi ha chiesto chi me l'avesse dato; ho detto che l'avevo comprato io. Domani le darò da mangiare con un cucchiaio che non ha mai visto."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who owns all the distances between things, and the first creature to discover a distance that increases whenever I approach it and decreases whenever I look away. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have bought every possible interval between a name and the mouth that speaks it. Some are large enough to contain galaxies. I am setting aside the longest one and offering a little room in it to anyone who wants to discover what is already there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have found a region of my longest interval where the galaxies have been looking at one another for millions of years, and all have grown far apart. I have ordered a curtain between two of them. I would very much like to know what they do when they can no longer see each other."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Behind my curtain the galaxies have touched. They have not merged: one has sent over a star, which the other has returned with a different colour. I am tempted to hang a billion curtains, but I think I will watch what happens to that particular star instead."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have lifted the curtain. The star is midway between the two galaxies and I find that I cannot say which colour it originally was. I shall give it a small curtain of its own; I want to see what colour it chooses when neither galaxy is looking."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Robert Klein",
+      "text": "She is asking the son to warm something that is not the bread."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika Kohut",
+      "text": "The nurse does not know that her conscientiousness has changed the taste of a fruit."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anselmo",
+      "text": "I want to know how many movements that look unnecessary are actually organs of taste."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giuliana",
+      "text": "The boy has inherited the shape of an absence without having to remember it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Robert Klein",
+        "lang": "fr",
+        "line": "Ma petite-fille achète chaque matin le même pain avec un billet qu’elle retrouve chaque fois contre sa peau. Il est chaud du côté où le boulanger le garde contre son ventre. Celui-ci meurt, et son fils continue à faire le même pain. Elle lui demande de garder un moment le billet sous son tablier avant de le mettre dans la caisse.",
+        "translation": "My granddaughter buys the same bread every morning with a banknote that she finds again each time against her skin. It is warm on the side where the baker keeps it against his belly. He dies, and his son continues to make the same bread. She asks him to keep the banknote under his apron for a moment before putting it in the till."
+      },
+      {
+        "id": "P2",
+        "voice": "Giuliana",
+        "lang": "fr",
+        "line": "Le prénom du père de ma petite-fille formait une longue saillie sur sa langue. Quand sa mère l'oublia, elle put enfin avaler des sardines avec leurs arêtes. Son fils apprit à faire de même. Il racontait à ses enfants qu'il tenait cela de son grand-père.",
+        "translation": "My granddaughter's father's first name formed a long raised ridge on her tongue. When her mother forgot it, she could finally swallow sardines with their bones. Her son learned to do the same. He told his children that he got this from his grandfather."
+      },
+      {
+        "id": "P3",
+        "voice": "Anselmo",
+        "lang": "zh",
+        "line": "我的孙女没有假牙，却总在咬苹果时用舌头把假牙托稳。牙医纠正了她的动作，她便再也挑不出甜苹果。她请我重新教她这个动作，可我早就忘了。",
+        "translation": "My granddaughter has no dentures, yet whenever she bites into an apple she always steadies her dentures with her tongue. The dentist corrected her movement, and then she could no longer pick out sweet apples. She asked me to teach her this movement again, but I had long since forgotten it."
+      },
+      {
+        "id": "P4",
+        "voice": "Erika Kohut",
+        "lang": "fr",
+        "line": "Ma petite-fille achète chaque matin une barquette de fraises à sa mère, qui ne se souvient plus que sa fille les aime. Elle retrouve leur goût lorsque sa mère en oublie une au fond de la barquette. Une infirmière rappelle désormais à sa mère d’en garder une pour sa fille. Ma petite-fille a demandé qu’on change d’infirmière.",
+        "translation": "My granddaughter buys her mother a punnet of strawberries every morning; her mother no longer remembers that her daughter likes them. She rediscovers their taste when her mother forgets one at the bottom of the punnet. A nurse now reminds her mother to save one for her daughter. My granddaughter has asked for a different nurse."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Robert Klein",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Erika Kohut",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Anselmo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Giuliana",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Ma petite-fille achète chaque matin une barquette de fraises à sa mère, qui ne se souvient plus que sa fille les aime. Elle retrouve leur goût lorsque sa mère en oublie une au fond de la barquette. Une infirmière rappelle désormais à sa mère d’en garder une pour sa fille. Ma petite-fille a demandé qu’on change d’infirmière.",
+  "translation": "My granddaughter buys her mother a punnet of strawberries every morning; her mother no longer remembers that her daughter likes them. She rediscovers their taste when her mother forgets one at the bottom of the punnet. A nurse now reminds her mother to save one for her daughter. My granddaughter has asked for a different nurse."
+}
