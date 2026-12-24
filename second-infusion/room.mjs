@@ -42,7 +42,7 @@ function render() {
           '<details><summary>Read the original</summary><p lang="'+leaf.lang+'">'+leaf.original+'</p></details>' : '') : '')+
        '</div>'+next(stage ? 'Pour the third infusion' : 'Pour the second infusion');
   } else if (stage === 2) {
-    html = '<h2>Four invitations</h2><p class="guide">Each one has room for a reply.</p><div class="letters">'+
+    html = '<h2>Four invitations</h2><p class="guide">Each one has room for a reply. Keep it here, pass it on, or post it to the public mailbox.</p><div class="letters">'+
       letters.map(([title], i)=>'<button data-letter="'+i+'">'+title+'<span aria-hidden="true">↗</span></button>').join('')+
       '</div>'+next('Pour over ice');
   } else {
@@ -91,6 +91,9 @@ function read(i) {
   catch { return ''; }
 }
 function openLetter(i) {
+  $('signature').value='';
+  $('publish').open=false;
+  $('readMail').hidden=true;
   letter = i;
   $('letterTitle').textContent = letters[i][0];
   $('address').textContent = letters[i][1];
@@ -103,6 +106,7 @@ function openLetter(i) {
   $('letterTitle').tabIndex=-1;
   $('letterTitle').closest('dialog').showModal();
   $('letterTitle').focus();
+  $('writing').scrollTop=0;
 }
 $('reply').oninput=()=>{ $('notice').textContent=''; $('manual').hidden=true; };
 function save(value){
@@ -142,6 +146,7 @@ $('reset').onclick=()=>{
 };
 function arrive() {
   const raw = location.hash.slice(1);
+  if(raw==='mailbox') return openMailbox();
   if(raw.length>6000) return;
   const params = new URLSearchParams(raw);
   const id=params.get('letter');
@@ -151,9 +156,129 @@ function arrive() {
   show(2);
   openLetter(Number(id));
 }
-arrive();
 window.addEventListener('hashchange',()=>{
   document.querySelector('dialog[open]')?.close();
   enclosure=null;
   arrive();
 });
+
+// The public mailbox has a separate, explicit submit action. Never send drafts or enclosures.
+const endpoint='/api/second-infusion/';
+const topics=['dot','zagreus','senses','alone'];
+const receipts = new Map();
+const receiptKey=id=>'second-infusion.receipt.'+id;
+function remember(id,token) {
+  receipts.set(id,token);
+  try {
+    if (token) localStorage.setItem(receiptKey(id),token);
+    else localStorage.removeItem(receiptKey(id));
+    return true;
+  } catch { return false; }
+}
+function own(id) {
+  if (receipts.has(id)) return receipts.get(id);
+  try {return localStorage.getItem(receiptKey(id));} catch {return null;}
+}
+async function mailRequest(method,payload,before) {
+  const response=await fetch(endpoint+(before?'?before='+before:''),{
+    method,cache:'no-store',referrerPolicy:'no-referrer',
+    headers:payload ? {'Content-Type':'application/json'} : {},
+    body:payload ? JSON.stringify(payload) : undefined,
+    signal:AbortSignal.timeout(15000)
+  });
+  const data=await response.json();
+  if (!response.ok) throw new Error(data.error||'Mailbox unavailable.');
+  return data;
+}
+let pending=null, generation=0, cursor=null;
+$('post').onclick=async()=>{
+  const reply=$('reply').value.trim(), signature=$('signature').value.trim();
+  if (!reply) { $('reply').focus(); $('notice').textContent='Write a few words before posting.'; return; }
+  const data={public:true,invitation:topics[letter],reply,signature};
+  const fingerprint=JSON.stringify(data);
+  if (pending?.fingerprint!==fingerprint) pending={fingerprint,receipt:crypto.randomUUID()};
+  const receipt=pending.receipt;
+  const buttons=['post','signature','reply','close','forget','save'];
+  buttons.forEach(id=>$(id).disabled=true);
+  $('notice').textContent='Posting…';
+  try {
+    const result=await mailRequest('POST',{...data,receipt});
+    const saved=remember(result.letter.id,receipt);
+    $('notice').textContent=saved?'Posted publicly. You can withdraw this letter from the mailbox in this browser.':
+      'Posted publicly. Storage is off. To withdraw this letter, use the mailbox before closing this tab.';
+    $('readMail').hidden=false;
+    $('publish').open=false;
+    $('readMail').focus();
+  } catch(e) {
+    $('notice').textContent=e.message+' If delivery is uncertain, retry with the same text.';
+  } finally {
+    buttons.forEach(id=>$(id).disabled=false);
+    $('notice').scrollIntoView({block:'nearest'});
+  }
+};
+$('writing').oncancel=e=>{if($('post').disabled)e.preventDefault();};
+function appendLetter(item) {
+  const row=document.createElement('article');
+  function add(tag,content,style) {
+    const el=document.createElement(tag);
+    el.className=style;
+    el.textContent=content;
+    row.append(el);
+    return el;
+  }
+  const title=letters[topics.indexOf(item.invitation)][0];
+  add('div',title+' · '+new Date(item.sent).toLocaleDateString(),'label');
+  add('blockquote',item.reply,'').dir='auto';
+  add('p',item.signature||'A guest','signed').dir='auto';
+  const receipt=own(item.id);
+  if (receipt) {
+    const withdraw=add('button','Withdraw my letter','underline');
+    withdraw.onclick=async()=>{
+      if (!confirm('Remove this public letter from the mailbox? Your local draft will stay as it is.')) return;
+      withdraw.disabled=true;
+      try {
+        await mailRequest('DELETE',{receipt});
+        remember(item.id,null);
+        await loadMail();
+        $('mailStatus').textContent='Letter withdrawn.';
+      } catch {withdraw.disabled=false;withdraw.textContent='Could not confirm withdrawal. Try again.';}
+    };
+  }
+  $('mailList').append(row);
+}
+async function loadMail(older=false) {
+  const run=++generation;
+  $('more').hidden=true;
+  if (!older) {cursor=null;$('mailList').replaceChildren();}
+  $('mailStatus').textContent='Looking for letters…';
+  try {
+    const result=await mailRequest('GET',null,cursor);
+    if (run!==generation) return;
+    result.letters.forEach(appendLetter);
+    cursor=result.before;
+    $('more').hidden=!cursor;
+    $('mailStatus').textContent=$('mailList').childElementCount?'':'The first envelope is still waiting for a hand.';
+  } catch {
+    if (run===generation) {
+      $('mailStatus').textContent='The mailbox could not be reached. Try again in a moment.';
+      $('more').hidden=!cursor;
+    }
+  }
+}
+function openMailbox() {
+  $('writing').close();
+  $('mailbox').showModal();
+  $('mailTitle').focus();
+  $('mailbox').scrollTop=0;
+  loadMail();
+}
+$('mail').hidden=false;
+$('mail').onclick=$('readMail').onclick=openMailbox;
+$('refresh').onclick=()=>loadMail();
+$('more').onclick=()=>loadMail(true);
+$('mailbox').onclose=()=>{
+  if (location.hash==='#mailbox' && !$('mailbox').open)
+    history.replaceState(null,'',location.pathname+location.search);
+};
+$('write').onclick=()=>{$('mailbox').close();show(2);};
+arrive();

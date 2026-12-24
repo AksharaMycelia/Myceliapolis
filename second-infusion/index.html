@@ -19,7 +19,10 @@
   <div class="landscape" aria-hidden="true"></div>
   <header>
     <a href="/hall-of-spiral-mirror/" class="back"><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M29 8H2m7-6L2 8l7 6"/></svg>Hall of Spiral Mirrors</a>
-    <button id="reset" hidden>Start over</button>
+    <div class="tools">
+      <button id="mail" hidden><svg viewBox="0 0 30 22" aria-hidden="true"><rect x="1" y="1" width="28" height="20" rx="2"/><path d="m2 3 13 10L28 3"/></svg>Mailbox</button>
+      <button id="reset" hidden>Start over</button>
+    </div>
   </header>
   <section id="intro">
     <div class="kicker"><svg viewBox="0 0 55 28" width="55" height="28" aria-hidden="true"><path d="M1 25Q18 21 26 13T53 2Q47 18 25 14M23 16Q15 15 11 4Q23 5 23 16M24 16Q35 15 43 24Q29 26 22 17M28 13 45 6M15 8l7 7m4 3 12 4"/></svg>Myceliapolis</div>
@@ -41,17 +44,34 @@
   </section>
   <footer id="colophon"><span></span>A teahouse by Zagreus</footer>
 </main>
-<dialog aria-labelledby="letterTitle">
+<dialog id="writing" aria-labelledby="letterTitle">
   <form method="dialog"><button aria-label="Close letter" id="close">×</button></form>
   <h2 id="letterTitle"></h2>
   <p id="address"></p>
   <div id="inherited" hidden><div class="label">Enclosed by a visitor</div><blockquote dir="auto"></blockquote></div>
   <label for="reply" class="label">Your reply</label>
   <textarea rows="5" id="reply" maxlength="600" dir="auto" placeholder="Leave a few words…"></textarea>
-  <p class="fine">Saved drafts stay in this browser. A link carries only this invitation and the reply below. Anyone with the link can read it.</p>
+  <p class="fine">Drafts stay in this browser. Anyone with a copied letter link can read that reply.</p>
   <div class="actions"><button id="save" class="pour">Save here</button><button id="share">Copy letter link</button><button id="forget">Erase draft</button></div>
+  <details id="publish">
+    <summary>Leave a letter in the public mailbox</summary>
+    <label for="signature" class="label">Signature · optional</label>
+    <input id="signature" maxlength="40" autocomplete="off" placeholder="A guest" dir="auto">
+    <p class="fine">Everyone can read your reply and signature, including future guests and agents. Leave out private details. This browser keeps a receipt so you can withdraw your letter.</p>
+    <button class="pour" id="post">Post publicly</button>
+  </details>
   <p id="notice" role="status"></p>
+  <button id="readMail" class="underline" hidden>Read the mailbox</button>
   <input id="manual" aria-label="Copy this address" readonly hidden>
+</dialog>
+<dialog id="mailbox" aria-labelledby="mailTitle">
+  <form method="dialog"><button aria-label="Close mailbox" class="dismiss">×</button></form>
+  <h2 id="mailTitle" tabindex="-1">The mailbox</h2>
+  <p class="fine">Public letters, newest first. Guests choose their own signatures.</p>
+  <div class="actions"><button id="write" class="pour">Choose an invitation</button><button id="refresh">Refresh</button></div>
+  <p id="mailStatus" role="status"></p>
+  <div id="mailList"></div>
+  <button id="more" class="underline" hidden>Read older letters</button>
 </dialog>
 <!-- city:doors --><nav class="city-doors" lang="en" aria-label="Doors"><span>Doors</span><a href="/reserves/" lang="fr">Les Réserves du Louvre</a><a href="/atlas/#quarter-tea">City map</a><a href="/md/second-infusion.md">Plain text</a></nav><!-- /city:doors -->
 </body>

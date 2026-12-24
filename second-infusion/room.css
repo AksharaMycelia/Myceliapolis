@@ -104,3 +104,32 @@ blockquote{font-size:24px}
 @media(max-height:520px) and (min-width:761px){
 .landscape{background-size:cover,100% auto;background-position:50% 70%}
 }
+
+.tools,#mail{display:flex;align-items:center;gap:18px}
+#mail{gap:9px;text-shadow:0 1px 5px #000;font:11px/1.5 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+#mail svg{width:21px;color:var(--gold);stroke-width:1.6}
+.dismiss{position:absolute;right:4px;top:4px;width:44px;font-size:28px}
+#publish{border-top:1px solid #74492155;color:#29291f;padding-top:1em}
+#publish summary{cursor:pointer;font:18px/1.4 Georgia,serif}
+#post{margin-top:1.1em}
+dialog button:disabled{opacity:.6;cursor:wait}
+dialog .label{font-size:11px}
+#mailStatus{margin-top:1.2em;font-size:16px;color:var(--gold)}
+#mailList article{border-top:1px solid #74492155;padding-bottom:1em}
+#mailList blockquote{margin:12px 0;font-size:24px;white-space:pre-wrap}
+.signed{font-style:italic;overflow-wrap:anywhere;text-align:end;color:#613522}
+@media(max-width:540px){
+  #mail,.back,#reset{font-size:9px;letter-spacing:.055em}
+  #mail,.tools{gap:6px}
+  #reset{padding:0 7px}
+  #mail svg,.back svg{width:16px}
+  .back{max-width:42%}
+  dialog{padding:28px 20px}
+  dialog h2{font-size:34px}
+}
+dialog form[method="dialog"]{position:sticky;top:-36px;z-index:1}
+#close,.dismiss{background:#f4e7cbf5;border-radius:50%;top:0;right:calc(4px - clamp(22px,5vw,55px))}
+@media(max-width:540px){
+  dialog form[method="dialog"]{top:-28px}
+  #close,.dismiss{right:-19px}
+}

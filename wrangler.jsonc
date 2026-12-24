@@ -40,6 +40,8 @@
       "/api/medici",
       "/api/medici/*",
       "/api/bells/*",
+      "/api/second-infusion",
+      "/api/second-infusion/*",
       "/api/quarter",
       "/api/quarter/*",
       "/api/fragments",

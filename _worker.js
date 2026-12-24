@@ -149,7 +149,9 @@ async function exchange(request,db,api,now) {
 }
 import { mediciRequest } from './medici/service.mjs';
 import { bellRequest } from './bells/service.mjs';
+import { teaMail } from './second-infusion/service.mjs';
 async function handle(request,env) {
+  if(/^\/api\/second-infusion\/?$/.test(new URL(request.url).pathname)) return teaMail(request,env.RUMORS_DB);
   if(/^\/api\/medici\/?$/.test(new URL(request.url).pathname)) return mediciRequest(request,env.RUMORS_DB);
   if(new URL(request.url).pathname === '/api/bells/') return bellRequest(request,env.RUMORS_DB);
   const districtResponse=await handleDistrict(request,env);
