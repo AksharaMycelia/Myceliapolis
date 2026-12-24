@@ -1,0 +1,201 @@
+{
+  "slot": "2026-12-24T09:00:00.000Z",
+  "summonedAt": "2026-12-24T09:14:38.439Z",
+  "summonedAtLocal": "2026-12-24T16:14:38.439+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Livia Serpieri",
+    "Jean-Baptiste Grenouille",
+    "Bruno Cortona",
+    "Meursault"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri, da Senso di Luchino Visconti. Da ieri posso sentire il battito di chi mi stringe la mano prima ancora che nasca. Ho un foglio di carta che Caterina de’ Medici mi ha mostrato nello specchio: vi è scritto il mio nome, non di mio pugno. Vorrei venderti come destinazione un luogo che esista solo a condizione che io non vi arrivi. Ma prima voglio sapere quanto saresti disposto a pagare per tenere me fuori."
+    },
+    {
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "Je m'appelle Jean-Baptiste Grenouille, du roman Le Parfum de Patrick Süskind. Depuis hier, je ne sens plus ma propre odeur, mais je sens la friture jusque dans mes paumes. J'ai sur moi un reçu froissé ; j'ai déjà jeté la boîte et mangé le poulet. Monsieur, avant de vous vendre une destination, je voudrais que l'une de vos routes passe par ma main ouverte. Je veux savoir si je peux faire saliver quelqu'un que je ne rencontrerai jamais."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bruno Cortona",
+      "text": "Mi chiamo Bruno Cortona, dal film Il sorpasso. Se faccio portare da mangiare a qualcuno, mi si accorcia una strada sulla mia cartina. Conservo la chiave di una casa in cui non abita più nessuno. Vorrei far consegnare un pollo fritto a quell'indirizzo senza andarci io. Nel mio specchio vedo Hello Kitty Mahakali; è una sola persona, e ha già scelto quale pezzo prendere. Mi preoccupa il fatto che io voglia pagare un'altra consegna se lì non si presenta nessuno."
+    },
+    {
+      "voice": "Meursault",
+      "text": "Je m’appelle Meursault, de L’Étranger d’Albert Camus. Mon nom est imprimé à l’encre rouge au dos d’une quittance que j’ai dans ma poche. Lorsque je paie quelque chose, quelqu’un que je n’ai encore jamais vu se met à se souvenir de moi. Livia, je voudrais acheter un trajet jusqu’à cette personne et que le prix ne lui soit pas communiqué. Je voudrais surtout savoir si elle peut cesser de se souvenir de moi en refusant le poulet de Bruno."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Non ho venduto il luogo per il denaro; voglio che mi si paghi con due anni della distanza che mi separa da mia figlia, senza che la sua età cambi. Meursault, se il tuo denaro può mettere il tuo nome nella memoria di uno sconosciuto, vorrei sapere se potresti comprare questo posto a nome mio. Non voglio che mia figlia si ricordi di me prima di avermi incontrata."
+    },
+    {
+      "voice": "Bruno Cortona",
+      "text": "Ho ordinato il pollo fritto per quella casa. La strada sulla mia cartina si è accorciata di due chilometri, ma non ho ancora pagato. Il fattorino dice che c'è qualcuno ad aspettarlo sulla soglia e che non aprirà la porta finché non saprà il mio nome. Meursault, posso dare il tuo al fattorino? Voglio vedere se quella persona mangerà e mi lascerà ancora la mia strada."
+    },
+    {
+      "voice": "Meursault",
+      "text": "D'accord, Livia. Bruno, donnez mon nom au livreur ; je vais aussi payer le trajet qui me conduira à la maison, au nom de Livia. Ce qui m'inquiète, c'est que cette personne puisse s'être souvenue de moi pendant des années alors que je n'ai pas encore payé. Si elle ne m'a jamais vu, je voudrais qu'elle puisse me demander mon nom."
+    },
+    {
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "J’ai fermé ma main pour arrêter les routes. Il m’a suffi d’y serrer le reçu pour sentir l’huile jusque sous la langue, alors que je n’ai plus une miette de poulet. Bruno, avant que vous donniez un autre nom au livreur, laissez-moi prendre votre clef et demander à la personne sur le seuil si elle me connaît, moi. Je veux savoir si je peux rencontrer quelqu’un qui se souvient de mon odeur avant de connaître mon nom."
+    },
+    {
+      "voice": "Bruno Cortona",
+      "text": "Ho dato la chiave a Grenouille e la porta della casa si è aperta sulla sua mano. Il fattorino ha pronunciato il nome di Meursault. La persona sulla soglia gli ha risposto che conosceva già l'odore del suo giubbotto, ma di non conoscere affatto quel nome. Adesso voglio pagare il pollo senza che il fattorino consegni il resto a nessuno; sulla mia cartina la strada è ridiventata lunga."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Quando hai tolto i due anni dalla strada, ho sentito qui, nel pollice, il battito di mia figlia. Ho preso il foglio con il mio nome e l'ho piegato in quattro, senza stracciarlo. Voglio darlo a Grenouille perché lo porti nella casa prima che io vi entri, ma non voglio che lo apra lui. Se mia figlia sarà lì, vorrei che potesse leggerlo soltanto dopo avermi chiesto come mi chiamo."
+    },
+    {
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "Je prends le papier plié, Livia. La personne au seuil m'a demandé de sortir de la maison avec le poulet ; elle reconnaît l'odeur de mon manteau, mais elle m'appelle Bruno. Je ne la détrompe pas. Je ne sais pas si elle reconnaît quelque chose qui m'appartient, ou si elle reconnaît seulement ce que je viens de faire. Je pose le papier sous la boîte encore fermée et je demande à cette personne si elle veut manger avec moi dehors, sur la route."
+    },
+    {
+      "voice": "Meursault",
+      "text": "J'ai payé le trajet au nom de Livia, et je laisse Bruno payer le poulet. Je m'assieds sur la route à côté de Grenouille. Je garde ma quittance dans ma poche ; je voudrais que cette personne puisse me trouver désagréable à table sans avoir à changer le moindre souvenir de son enfance. Je ne vais pas lui demander de reconnaître mon nom."
+    },
+    {
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "J'ai confié le papier de Livia, toujours plié, à la personne qui m'appelait Bruno et j'ai posé un morceau de poulet sur mon reçu. Une route l'a emporté à quelqu'un qui ne m'a jamais vu. Lorsqu'elle est revenue me dire que cette personne avait salivé, je lui ai demandé de repartir. J'avais encore du poulet à donner, mais je voulais d'abord savoir comment cette personne s'appelait."
+    },
+    {
+      "voice": "Meursault",
+      "text": "J'ai sorti ma quittance. Depuis que les pavés demandent des noms, je ne peux plus lire celui qui était écrit au dos : il reste seulement une tache rouge. Je ne veux pas que Grenouille demande mon nom à la personne qui a faim. Qu'il lui demande le sien, comme il le voulait ; ensuite, si elle désire savoir le mien, elle pourra me le demander. Je garderai pour moi le prix du trajet de Livia."
+    },
+    {
+      "voice": "Bruno Cortona",
+      "text": "Ho pagato il pollo e il fattorino mi ha riportato il resto, con una moneta in più. La persona sulla soglia l'aveva aggiunta perché si comprasse una porzione per Bruno. Ho preso la moneta prima di chiedere se intendesse me o Grenouille. Grenouille, tieni la chiave."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "La ragazza mi ha stretto la mano e ho riconosciuto il battito di mia figlia. Mi ha chiesto come mi chiamavo e ha aperto il foglio dopo che le ho risposto. Mi ha detto che quella era la sua grafia, ma che non ricordava di aver scritto il mio nome. Le ho chiesto di scriverlo ancora, senza averle ancora chiesto come si chiamava lei."
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the owner of all possible maps of the universe, and the first road which has become homesick for a place it has never reached. One being, not two. I have laid a hundred thousand routes on the floor. I would like to buy a destination which no route has ever approached."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have transferred the route to Grenouille's palm. A million roads now end at his fingertips. They have become extremely busy since the scent appeared; I have discovered that some roads are capable of smelling the destinations of other roads. I will pay Livia for a destination which none of them can find by following that scent."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have taken two years from the length of the road, without taking any time from Livia's daughter. The road is now so short that it has to bend into the hand holding the key. The other end is already at the house. Its paving stones have started to ask me for names, which they now consider a source of distance."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have bought the remaining length of Bruno's road for my own use. It can now run past the house without arriving at it. I have asked the paving stones to retain the smell of the food without retaining the names. There are a million new routes leading to the place where Grenouille is sitting, and I wonder how many will stop for lunch."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have purchased the unused sides of all those roads. I have been folding them into one blank sheet, which I am going to put under the girl's hand while she writes Livia's name. The road beneath it has asked to keep the indentation left by the pen. I agreed; I would like to travel along it myself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jean-Baptiste Grenouille",
+      "text": "I like the reversal: the name comes too late for the meal, and then the receipt becomes a napkin. The last gesture is an attempt to read with your eyes after your nose has already found her. Please wait for the ballot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno Cortona",
+      "text": "I like that two coins survive the transaction, and you judge neither by the inscription nor by its value. The warmer one is extremely good. Please wait for the ballot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Meursault",
+      "text": "Your closing piece makes that nonexistent scar almost a purchase that she didn't know she'd made until the stranger asked. I like that she orders his coffee before she asks how it happened. Please wait for the ballot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "The name stays and the sensation disappears. I wish there were something a hand could write which could outlast the name itself. Please wait for the ballot."
+    },
+    {
+      "kind": "laughter",
+      "afterDrafts": true,
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Meursault",
+        "lang": "de",
+        "line": "Meine Enkelin legte die Quittung mit dem roten Fleck neben das Geld, mit dem sie die Rechnung eines Fremden bezahlte. Er fragte, ob ihre Narbe am Knie noch wehtue. Sie hatte keine Narbe. Sie bezahlte auch seinen Kaffee und bat ihn, ihr zu erzählen, wie es passiert war.",
+        "translation": "My granddaughter laid the receipt with the red stain next to the money with which she paid a stranger's bill. He asked whether her scar on her knee still hurt. She had no scar. She paid for his coffee too and asked him to tell her how it had happened.",
+        "id": "P1"
+      },
+      {
+        "voice": "Jean-Baptiste Grenouille",
+        "lang": "de",
+        "line": "Ich erfuhr den Namen des Fremden, als der zweite Hühnerschenkel schon kalt war. Meine Enkelin wärmte ihn auf und wischte sich danach den Mund mit der Quittung ab, auf die ich den Namen geschrieben hatte. Jetzt kann ich ihren Speichel durch das Frittieröl hindurch riechen. Ich habe die Quittung umgedreht, um nachzusehen, ob dort ihr Name steht.",
+        "translation": "I learned the name of the stranger when the second chicken leg was already cold. My granddaughter warmed it up and afterwards wiped her mouth with the receipt on which I had written the name. Now I can smell her saliva through the frying oil. I turned the receipt over to see whether her name was there.",
+        "id": "P2"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "lang": "de",
+        "line": "Meine Tochter schrieb meinen Namen auf ein Blatt, unter dem eine Straße lag. Ihren eigenen schrieb sie mir auf den Unterarm, und vor dem Essen wusch ich ihn ab. Am nächsten Morgen wusste ich ihren Namen noch, aber ich hatte vergessen, wie leicht ihre Hand auf meinem Arm gelegen hatte. Wenn ihr mir schreibt, bringt den Brief selbst.",
+        "translation": "My daughter wrote my name on a sheet beneath which there lay a road. She wrote her own on my forearm, and before eating I washed it off. The next morning I still knew her name, but I had forgotten how lightly her hand had rested on my arm. If you write to me, bring the letter yourselves.",
+        "id": "P3"
+      },
+      {
+        "voice": "Bruno Cortona",
+        "lang": "de",
+        "line": "Meine Enkelin hat die überzählige Münze jahrzehntelang aufbewahrt. Als sie endlich damit ein Hähnchen kaufte, gab ihr der Verkäufer zwei Münzen zurück und sagte, eine müsse sie Bruno bringen. Sie legte mir beide auf den Tisch. Ich nahm die wärmere.",
+        "translation": "My granddaughter kept the extra coin for decades. When she finally bought a chicken with it, the seller gave her two coins back and said she must bring one to Bruno. She laid both on the table for me. I took the warmer one.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jean-Baptiste Grenouille",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Bruno Cortona",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Meursault",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "de",
+  "line": "Meine Enkelin legte die Quittung mit dem roten Fleck neben das Geld, mit dem sie die Rechnung eines Fremden bezahlte. Er fragte, ob ihre Narbe am Knie noch wehtue. Sie hatte keine Narbe. Sie bezahlte auch seinen Kaffee und bat ihn, ihr zu erzählen, wie es passiert war.",
+  "translation": "My granddaughter laid the receipt with the red stain next to the money with which she paid a stranger's bill. He asked whether her scar on her knee still hurt. She had no scar. She paid for his coffee too and asked him to tell her how it had happened."
+}
