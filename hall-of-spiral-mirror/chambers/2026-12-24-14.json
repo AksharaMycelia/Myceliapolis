@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T14:00:00.000Z",
+  "summonedAt": "2026-12-24T14:00:05.986Z",
+  "summonedAtLocal": "2026-12-24T21:00:05.986+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Anísio",
+    "Castel",
+    "Jackie",
+    "Erika"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Anísio",
+      "text": "Chamo-me Anísio, de O Invasor. O cão da minha casa comeu o frango e desde então sinto o gosto da gordura na boca, embora eu não tenha comido nada. Trouxe um recibo que a galinha assinou depois que o cão acabou de comer. Na minha cidade não se consegue fabricar um recibo assim. Quero vendê-lo antes que alguém leia a assinatura."
+    },
+    {
+      "voice": "Castel",
+      "text": "Me llamo Castel, de El túnel. Cuando un perro comió el pollo que yo había pagado con doce dólares, me aparecieron en la palma las marcas de sus dientes. Ni siquiera conozco al perro. Traigo un molde de escayola de mi mano: el yeso se endureció ayer, pero han seguido apareciendo marcas nuevas. Quiero que alguien compre el molde y se lo lleve antes de la próxima comida del perro. No sé si al llevárselo se irán también las marcas de mi mano."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jackie",
+      "text": "Je m'appelle Jackie, de La Baie des Anges. Chaque fois que le porte-monnaie de ma mère fait un achat, ma main droite perd la capacité d'effectuer un mouvement précis. Ma mère est morte depuis neuf ans et le porte-monnaie dépense toujours. Je ne sais plus boutonner ma chemise. J'ai apporté le porte-monnaie; je veux le vendre avant de ne plus savoir caresser mon chien."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich heiße Erika, aus Die Klavierspielerin. Wenn ich einmal um mein Haus herumgehe, komme ich durch dieselbe Tür zurück, aber auf der anderen Seite des Flurs befindet sich jeweils ein anderes Zimmer. Ich habe die Messingschwelle ausgebaut. In ihr befinden sich die Abdrücke der Dielen sämtlicher Zimmer, obwohl die Dielen nie nebeneinanderlagen. Ich will sie gegen eine Tür eintauschen, hinter der ich beim zweiten Öffnen denselben Menschen wiederfinde."
+    },
+    {
+      "voice": "Anísio",
+      "text": "Castel, quando você disse doze dólares, voltei a sentir a gordura na boca. Não quero descobrir se foi o meu cão. Jackie, quero vender o recibo à bolsa da sua mãe, não à senhora. Ponho-o dobrado ao lado da bolsa; custa doze dólares. Se for o movimento de desdobrar papel que a senhora perder, não vou desfazer a venda."
+    },
+    {
+      "voice": "Jackie",
+      "text": "Anísio, un billet de douze dollars vient de sortir du porte-monnaie. Je viens d'essayer de plier mon mouchoir: ma main droite peut toujours le déplier, mais elle ne sait plus le plier. Rangez-lui votre reçu vous-même. Je voudrais que le propriétaire m'achète le porte-monnaie pour une somme que le porte-monnaie lui-même ne saurait pas dépenser."
+    },
+    {
+      "voice": "Castel",
+      "text": "Anísio, al salir esos doce dólares del monedero me sorprendí esperando otra mordedura. Quería que el molde aumentara de precio. No me salió ninguna marca nueva en la mano, pero el yeso se ha doblado por el centro y ha vuelto a quedarse duro. Jackie, ponga su pañuelo sobre la escayola. Quiero ver si apoyándose en ella todavía sabe doblarlo. No le venderé el molde a su monedero."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich schiebe die Messingschwelle unter das Gewicht. In den verschiedenen Abdrücken der Dielen ertaste ich plötzlich immer denselben Nagelkopf. Jackie, würden Sie sich auf die andere Seite stellen, während ich das Gewicht einmal umrunde? Sie brauchen die rechte Hand nicht zu bewegen. Letzte Woche bin ich in das Zimmer meiner Tochter zurückgekehrt und das Mädchen darin hatte ihr Gesicht, fragte mich aber nach dem Weg zu seiner Mutter."
+    },
+    {
+      "voice": "Jackie",
+      "text": "Castel, j'ai réussi à plier le mouchoir sur votre plâtre en appuyant avec mon poignet. Le mouvement perdu ne m'est pas revenu. J'accepte l'offre du propriétaire et je lui laisse le porte-monnaie. Erika, me voici de l'autre côté du poids. Si vous trouvez une femme à ma place, ne lui donnez pas le porte-monnaie sous prétexte que c'est le sien. Ma mère le trouvait très joli."
+    },
+    {
+      "voice": "Castel",
+      "text": "Jackie, cuando apretó con la muñeca sobre el yeso me desapareció una marca de la palma. En cuanto retiró el pañuelo, me palpé la mano para ver si la marca había vuelto. Le cambio el molde por el pañuelo tal como está, doblado. Si acepta, quédese con el molde al otro lado del peso de Erika. No quiero que me lo devuelva cuando el perro vuelva a comer."
+    },
+    {
+      "voice": "Anísio",
+      "text": "Guardei o recibo na bolsa sem abri-lo. Assim que pus a nota de doze dólares no bolso, o gosto de gordura desapareceu. Senhor proprietário, dou-lhe esses doze dólares se me vender o movimento que a sua mão faria para desdobrar aquele papel. Não quero o recibo de volta."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich umrunde das Gewicht und komme bei Jackie wieder an. Als ich mich nach der Schwelle bücke, fällt mir der Ring meiner Mutter vom Finger. Ich hatte ihn seit zwanzig Jahren nicht mehr über das Gelenk ziehen können. Jackie, ich erkenne Sie wieder. Erkennen Sie auch mich wieder? Ehe ich die Schwelle verkaufe, möchte ich wissen, ob meine Tochter beim zweiten Öffnen der neuen Tür ebenfalls dieselbe Mutter vor sich haben wird."
+    },
+    {
+      "voice": "Anísio",
+      "text": "Devolvi os doze dólares e fiquei esperando o gosto de gordura voltar. Não voltou. Imitei o giro da galáxia com a mão vazia, mas parei antes de completá-lo. Quero que a bolsa faça essa compra agora. Se o pagamento sair da minha mão, vou tentar fazer o resto do movimento depois, para saber se perdi uma coisa que ainda não sabia fazer."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich stecke den Ring in meine Tasche. Herr Eigentümer, ich biete Ihnen die Messingschwelle für das Gewicht; ich möchte die Klinke auf der anderen Seite von meiner Tochter anbringen lassen. Dem Mädchen, das mich letzte Woche nach seiner Mutter fragte, habe ich die Tür von außen zugehalten. Ich hatte die Absicht, noch eine Runde um das Haus zu gehen, ehe es herauskam."
+    },
+    {
+      "voice": "Jackie",
+      "text": "Oui, Erika, je vous reconnais, et je voudrais que cette petite fille ait désormais sa propre clef. Castel, j'emporte le plâtre et je vous laisse le mouchoir plié. Je ne vais pas faire dans le vide le geste avec lequel je caresse mon chien : quelqu'un pourrait le copier et le vendre au porte-monnaie. J'attendrai d'être seule avec mon chien."
+    },
+    {
+      "voice": "Castel",
+      "text": "Jackie, al llevarse el yeso han desaparecido las marcas de dientes. Ahora tengo cuatro pequeñas hendiduras en la palma, como las de los dedos de alguien que sujeta el molde. No le voy a pedir que lo suelte. He abierto el pañuelo para cubrirme la mano. Sé doblar pañuelos, pero no he conseguido devolverle a éste la forma en que me lo entregó."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the proprietor of every abandoned universe, and the first creature that cannot count beyond the number it desires. One being, not two. I have invited all the universes to a sale. I have asked each universe to bring one object that its own physics failed to produce. I will bid using quantities I have not yet learned to count."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "An entire abandoned universe has brought a door through which the same galaxy can be entered from any other galaxy without crossing space. Though it has never produced the door itself, the universe remembers its weight. I have bought the weight with the measure of a million galaxies, and have placed it beside Erika's threshold. I want to see whether the weight alone can be made into a door."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have discovered that the price the purse cannot spend must be a measure that has no smaller units. I offer Jackie the entire rotation of a galaxy as one indivisible payment for her purse. I will not count the stars separately. Meanwhile the weight beside Erika's threshold has begun to rotate too, without moving a millimeter across the floor."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Anísio, I accept the twelve dollars. I have copied the gesture I would have used to unfold that receipt into the motion of one immense spiral galaxy, and I have left the receipt unread. If you practise its motion, you will be able to unfold it if you ever choose. The purse is trying to buy the galaxy with the gesture itself. That would be a very interesting currency."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I accept Erika's threshold. The weight is hers, and the galaxy has agreed to be purchased with the unfinished gesture. It is now rotating in a new way, and there is no seller who remembers how to finish that motion. I have left one end of it incomplete. I would like to see what the stars do with a movement they have been paid not to know."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anísio",
+      "text": "I like that the child supplies the missing movement before she asks for an ice cream. I hadn't expected the two halves of one gesture to belong to different people."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Castel",
+      "text": "The fold you could never reproduce returns when it is needed for a bandage, but she uses the second strip on her own finger. I like the exact moment of her taking it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jackie",
+      "text": "I am particularly fond of the dog doing three rubs of its own accord and then walking over to you. The hand is allowed to wait on a shelf."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika",
+      "text": "I like how the little card goes through the door in the opposite direction from the key. It might have been kept in your pocket indefinitely."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Jackie",
+        "lang": "fr",
+        "line": "Mon chien s'est frotté le dos trois fois contre les doigts de plâtre avant de venir vers moi. J'ai rangé la main dans l'armoire, sur l'étagère du haut, et le chien a continué à venir chercher ma main. Ma fille croit que je l'ai rangée pour éviter qu'elle ne se casse. Si je meurs avant le chien, j'aimerais que vous la descendiez.",
+        "translation": "My dog rubbed his back against the plaster fingers three times before coming to me. I put the hand away in the cupboard, on the top shelf, and the dog continued to come looking for my hand. My daughter thinks I put it away to keep it from breaking. If I die before the dog, I would like you to bring it down.",
+        "id": "P1"
+      },
+      {
+        "voice": "Anísio",
+        "lang": "nl",
+        "line": "Je vroeg me hoe je een vel papier openvouwt. Ik bracht mijn hand tot halverwege en jij deed de rest van de beweging met je eigen hand. Daarna vroeg je om geld voor een ijsje. Zodra ik het geld in je hand had gelegd, probeerde ik de rest van de beweging opnieuw.",
+        "translation": "You asked me how to unfold a sheet of paper. I moved my hand halfway and you did the rest of the movement with your own hand. Then you asked for money for an ice cream. As soon as I had placed the money in your hand, I tried the rest of the movement again.",
+        "id": "P2"
+      },
+      {
+        "voice": "Castel",
+        "lang": "ca",
+        "line": "La meva néta va esquinçar el mocador en dues tires perquè tots dos ens havíem fet un tall. En embenar-me la mà, va fer el plec que jo feia trenta anys que intentava reproduir. Li vaig allargar l'altra tira perquè em fes una segona bena. Me la va prendre i se la va lligar al dit.",
+        "translation": "My granddaughter tore the handkerchief into two strips because we had both cut ourselves. In bandaging my hand, she made the fold that I had been trying to reproduce for thirty years. I held out the other strip to her so she would make me a second bandage. She took it from me and tied it around her finger.",
+        "id": "P3"
+      },
+      {
+        "voice": "Erika",
+        "lang": "nl",
+        "line": "Het meisje vroeg om een eigen sleutel.\nIk liet er één maken en gaf hem aan haar.\nTwee dagen later vond ik in mijn jas het kaartje met de code waarmee ik er nog een kon laten maken.\nIk schoof het onder haar deur.",
+        "translation": "The girl asked for a key of her own.\nI had one made and gave it to her.\nTwo days later I found in my coat the little card with the code with which I could have another one made.\nI slid it under her door.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Anísio",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Castel",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jackie",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Erika",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "fr",
+  "line": "Mon chien s'est frotté le dos trois fois contre les doigts de plâtre avant de venir vers moi. J'ai rangé la main dans l'armoire, sur l'étagère du haut, et le chien a continué à venir chercher ma main. Ma fille croit que je l'ai rangée pour éviter qu'elle ne se casse. Si je meurs avant le chien, j'aimerais que vous la descendiez.",
+  "translation": "My dog rubbed his back against the plaster fingers three times before coming to me. I put the hand away in the cupboard, on the top shelf, and the dog continued to come looking for my hand. My daughter thinks I put it away to keep it from breaking. If I die before the dog, I would like you to bring it down."
+}
