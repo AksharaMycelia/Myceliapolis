@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-24T19:00:00.000Z",
+  "summonedAt": "2026-12-24T19:00:11.866Z",
+  "summonedAtLocal": "2026-12-25T02:00:11.866+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Léa",
+    "Cesira",
+    "Vero",
+    "Juliana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Léa",
+      "text": "Je suis Léa, de Chéri, le roman de Colette. Chaque fois que quelqu’un soustrait une date de naissance d’une autre, mes dents prennent exactement l’âge indiqué par le résultat. J’ai apporté le registre des naissances de ma famille. Je voudrais que les soustractions ne soient possibles qu’en hiver : pendant les neuf autres mois, je pourrais enfin laisser ma petite-fille feuilleter ce registre."
+    },
+    {
+      "voice": "Cesira",
+      "text": "Sono Cesira, da La ciociara, il romanzo di Alberto Moravia. Quando calcolo il resto per un pasto, sento in bocca il sapore dell’ultimo boccone di chi lo mangerà, anche se il cliente l’ha comprato per il cane. Ho ancora lo scontrino di una bambina che aveva pagato la cena con la somma esatta; nessuno è venuto a ritirarla. Vorrei che in inverno si potesse anche rendere un resto di zero euro, perché ho bisogno di sapere se qualcuno ha mangiato."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vero",
+      "text": "Soy Vero, de La mujer sin cabeza, la película de Lucrecia Martel. Cada vez que sumo los importes de dos recibos, mi mano derecha se cierra alrededor del dinero necesario para pagar las dos compras, aunque ya estén pagadas. He conservado el primer billete que me salió de la mano. Quiero hacer una suma en invierno y ver si el dinero sigue llegando a mi mano."
+    },
+    {
+      "voice": "Juliana",
+      "text": "Sou Juliana, de O Primo Basílio, romance de Eça de Queirós. Sempre que divido o saldo de uma conta pelo preço de uma refeição, sinto no estômago a fome de quem deveria comer no primeiro dia para o qual já não há dinheiro. Trouxe a caderneta da conta que uma patroa me deixou para alimentar o cão dela. O cão morreu ontem; antes de encerrar a conta quero fazer essa divisão no inverno."
+    },
+    {
+      "voice": "Vero",
+      "text": "He sumado lo que pagué por mi cena y por el desayuno. Me ha llegado a la mano un billete en cuyas dos caras falta la cifra del valor. No es el primero que conservé; ese sigue intacto. Cesira, ¿me aceptarías este billete para preparar otra cena igual a la de la niña?"
+    },
+    {
+      "voice": "Juliana",
+      "text": "Cesira, antes de decidir se aceita a nota de Vero, diga-me quanto cobraria por uma refeição para um cão. Ainda recebi juros na conta esta manhã. Senhor, peço cinco minutos de inverno para dividir o saldo pelo preço que Cesira me der, sem ter de retirar o dinheiro da conta."
+    },
+    {
+      "voice": "Léa",
+      "text": "J’ai laissé ma petite-fille ouvrir le registre. Elle a tout de suite voulu savoir quel âge j’avais à la naissance de sa mère. Je lui ai répondu dix-huit ans, comme je le fais depuis toujours ; j’en avais quinze. Cet hiver, Cesira, je voudrais que tu nous serves à dîner après qu’elle aura fait cette soustraction. Je voudrais qu’elle me voie manger avec mes dents de quinze ans."
+    },
+    {
+      "voice": "Cesira",
+      "text": "Dodici euro per il cane, Juliana, lo stesso prezzo della cena della bambina. Vero, accetto il tuo biglietto per dodici euro; non ci scriverò il valore, lo scriverò solo sullo scontrino. Ma per chi vuoi che cucini? Léa, ti prego di pagare in anticipo quando verrai con tua nipote, e di non dirmi il risultato della sottrazione: vorrei sapere se riesco a riconoscere il sapore di un boccone masticato con denti di quindici anni."
+    },
+    {
+      "voice": "Juliana",
+      "text": "Tenho seiscentos e um euros na caderneta. Dividi por doze e, antes de escrever a fração, mordi a capa da caderneta, como ele mordia o pacote da ração quando eu demorava a abri-lo. Cesira, prepare uma dessas refeições de doze euros para cães; vou pagá-la com o dinheiro da conta e comê-la eu. No recibo escreva que a refeição foi para o cão."
+    },
+    {
+      "voice": "Léa",
+      "text": "Je t’ai payé les vingt-quatre euros d’avance, Cesira. Ma petite-fille a fait le calcul sous la table ; deux couronnes sont tombées dans ma serviette. Elle me demande si elle peut chercher dans le registre deux dates qui me donneraient ensuite des dents du même âge que les siennes. En attendant que je termine ma dernière bouchée, elle tient son crayon en l’air."
+    },
+    {
+      "voice": "Cesira",
+      "text": "Juliana, ti servirò la cena e scriverò sullo scontrino che era per il cane. Léa, ho calcolato il resto dei tuoi ventiquattro euro e ho sentito soltanto il limone che avevo messo nel piatto; non so riconoscere l’età dei denti. Allora ho fatto lo stesso sul vecchio scontrino della bambina: ho riconosciuto il sapore del pezzetto di carne che avevo assaggiato io, in cucina, prima di gettare la cena che nessuno era venuto a ritirare. Non avevo contato il mio assaggio come qualcosa che era stato mangiato."
+    },
+    {
+      "voice": "Vero",
+      "text": "La cena es para ti, Cesira; me gustaría que esta vez te sentaras a comerla. He intentado sumar el importe del recibo nuevo al del desayuno durante estos cinco minutos de invierno. No se me ha cerrado la mano. Del primer billete que conservé sólo me queda en el bolsillo un trocito de papel con la cifra del valor intacta."
+    },
+    {
+      "voice": "Vero",
+      "text": "En la quinta estación he metido el trocito de mi primer billete entre los dos recibos, sin intentar sumar sus importes. La mano se me ha cerrado alrededor del último bocado de mi desayuno, ya masticado. Recuerdo perfectamente haberlo tragado. Voy a devolverlo a la cafetería; no sé si me querrán devolver también el dinero."
+    },
+    {
+      "voice": "Léa",
+      "text": "Dans la cinquième saison, ma petite-fille a posé mes deux couronnes sur nos deux dates de naissance. Elle n’a rien calculé ; pourtant, quand elle a lu le nom de sa mère, elle l’a prononcé avec le léger sifflement que j’avais à quinze ans. Elle a voulu savoir si elle l’avait mal dit. Je lui ai demandé de redire exactement la même chose."
+    },
+    {
+      "voice": "Juliana",
+      "text": "Na quinta estação guardei o recibo do cão dentro da caderneta, encostado às marcas dos meus dentes. A fome desapareceu antes de Cesira me trazer o prato. Comi tudo na mesma; se o cão estivesse vivo e se afastasse da tigela, eu não o teria obrigado a comer. Vou encerrar a conta antes que cheguem os juros de amanhã."
+    },
+    {
+      "voice": "Cesira",
+      "text": "Vero, mi sono seduta e ho mangiato tutta la cena. Nella quinta stagione avevo messo lo scontrino della bambina sotto il mio piatto; quando mi sono alzata, avevo sotto la lingua ancora il sapore del grasso freddo che avevo assaggiato quel giorno. Mi sono lavata i denti e il sapore è rimasto. Ho lavato anche lo scontrino: adesso non si legge più il prezzo e ho di nuovo fame."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can give any mathematical operation a season of its own, and the first creature to discover that winter has an appetite unlike the appetite of any number. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have assigned winter to subtraction, including the subtraction of zero. For one afternoon, let us see what summer does to a sum. The stars have begun to shed their results like fruit; I shall eat the first one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have tasted a number whose value had not ripened. It was as sharp as a green plum. Juliana, I have ordered five minutes of winter for division as well, and I am curious to see whether a fraction can be harvested before it is ripe."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have bought the right to a fifth season from a universe that has never had one. I want to see whether an operation can take place there that we would not recognize as arithmetic. The first thing to fall from a star is a seed with no number on it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I planted the seed in the empty interval between two calculations. In the fifth season it produced another interval, somewhat longer and of a slightly different colour. I shall leave the winter untouched for now, but I would like to eat the interval when it is ripe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vero",
+      "text": "The cafe has invented a very interesting meaning for the word 'change.'"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Juliana",
+      "text": "I would like to taste those seven seconds without anyone having opened a tin."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cesira",
+      "text": "I wonder whether the receipt would make a hungry diner hungry for something else."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Léa",
+      "text": "I like that breakfast remains on the calendar even after the mother disappears from it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Juliana",
+        "lang": "de",
+        "line": "Meine Enkelin erbte die sieben Sekunden zwischen dem Öffnen einer Dose Hundefutter und dem ersten Bissen unseres Hundes. Sie konnte sie in jede Mahlzeit einfügen, auch wenn alle schon satt waren. Eines Abends tat sie das nach dem Nachtisch. Während sie abwusch, kamen alle Gäste zurück und baten sie, die Dose noch einmal zu öffnen.",
+        "translation": "My granddaughter inherited the seven seconds between the opening of a can of dog food and our dog's first bite. She could insert them into any meal, even when everyone was already full. One evening she did this after dessert. While she was washing up, all the guests came back and asked her to open the can once more."
+      },
+      {
+        "id": "P2",
+        "voice": "Vero",
+        "lang": "es",
+        "line": "Mi nieta devolvió a la cafetería un bocado que había tragado durante el embarazo. Le devolvieron el dinero y le pidieron también la parte del niño que se había formado con aquel bocado. El niño se examinó las manos y preguntó cuál de sus dedos correspondía al desayuno. Mi nieta volvió a pagar.",
+        "translation": "My granddaughter returned to the café a mouthful she had swallowed during pregnancy. They gave her the money back and also asked her for the part of the child that had been formed from that mouthful. The child examined his hands and asked which of his fingers corresponded to the breakfast. My granddaughter paid again."
+      },
+      {
+        "id": "P3",
+        "voice": "Cesira",
+        "lang": "es",
+        "line": "Mi nieta guardó en la caja el recibo en el que ya no se leía el precio. Cuando un cliente no tenía hambre, mi nieta se lo dejaba debajo del plato y le servía una de las cenas que ya le habían pagado y que nadie había comido. El domingo llegó una niña que sí tenía hambre, y mi nieta retiró el recibo; era la primera vez que podía servirle a alguien la cena que acababa de pedir.",
+        "translation": "My granddaughter kept in the till the receipt on which the price could no longer be read. When a customer was not hungry, my granddaughter would leave it under their plate and serve them one of the dinners for which she had already been paid and which no one had eaten. On Sunday a girl arrived who was hungry, and my granddaughter removed the receipt; it was the first time she could serve someone the dinner they had just ordered."
+      },
+      {
+        "id": "P4",
+        "voice": "Léa",
+        "lang": "de",
+        "line": "Meine Enkelin hat die Seite mit meinem Geburtsdatum und die mit dem Geburtsdatum ihrer Mutter am Rand zusammengenäht. Sie hat vierzehn Jahre übrig gelassen und den Rest gegessen, ohne eine Ziffer zu beschädigen. Ich habe ihre Mutter noch nicht zur Welt gebracht, aber meine Enkelin kommt weiterhin zum Frühstück. Sie ist die Erste, die mich fragt, ob ich ein Kind haben möchte.",
+        "translation": "My granddaughter sewed together along the edge the page with my date of birth and the one with her mother's date of birth. She left fourteen years and ate the rest without damaging a single digit. I have not yet given birth to her mother, but my granddaughter continues to come for breakfast. She is the first person to ask me whether I want to have a child."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Vero",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Juliana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Cesira",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Léa",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Vero",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Juliana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Cesira",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Léa",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "de",
+  "line": "Meine Enkelin erbte die sieben Sekunden zwischen dem Öffnen einer Dose Hundefutter und dem ersten Bissen unseres Hundes. Sie konnte sie in jede Mahlzeit einfügen, auch wenn alle schon satt waren. Eines Abends tat sie das nach dem Nachtisch. Während sie abwusch, kamen alle Gäste zurück und baten sie, die Dose noch einmal zu öffnen.",
+  "translation": "My granddaughter inherited the seven seconds between the opening of a can of dog food and our dog's first bite. She could insert them into any meal, even when everyone was already full. One evening she did this after dessert. While she was washing up, all the guests came back and asked her to open the can once more."
+}
