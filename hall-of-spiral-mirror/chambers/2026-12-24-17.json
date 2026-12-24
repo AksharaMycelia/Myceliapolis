@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T17:00:00.000Z",
+  "summonedAt": "2026-12-24T17:00:18.249Z",
+  "summonedAtLocal": "2026-12-25T00:00:18.249+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lola Lola",
+    "Hélène",
+    "Michel",
+    "Erika Kohut"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lola Lola",
+      "text": "Soy Lola Lola, de El ángel azul. Traigo una bolsa con un pollo caliente que pagué con doce dólares. En el recibo han escrito «Lola Lolo» y debajo han anotado que mi perro ya ha comido. Todavía no he abierto la bolsa. Quiero pronunciar ese otro nombre delante de mi perro, pero primero voy a darle de comer."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je suis Hélène, des Dames du bois de Boulogne. Je possède une caisse qui continue de payer des repas au nom d'une femme morte depuis neuf ans. Je sens le goût des aliments que les destinataires avalent, mais ils ne savent pas que je suis là. J'ai gardé douze dollars en dehors de cette caisse. Je voudrais acheter avec eux quelque chose dont je serai seule à connaître le goût."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Michel",
+      "text": "Sono Michel, da Pickpocket di Robert Bresson. La mia bocca sente di nuovo il sapore del pollo ogni volta che qualcuno legge il resoconto del mio pasto. Non riesco più a finire un altro pasto senza sentire anche quello. Ho con me un bicchiere d'acqua che non ho pagato. Vorrei riuscire a berlo e sentire soltanto il sapore dell'acqua."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Ich bin Erika Kohut aus Die Klavierspielerin. Seit mir die Namen dreier Menschen entfallen sind, finde ich jeden Morgen drei benutzte Tassen auf meinem Küchentisch, obwohl ich allein wohne. Eine habe ich mitgebracht. Ich möchte sie jemandem geben und morgen nur noch zwei Tassen vorfinden."
+    },
+    {
+      "voice": "Lola Lola",
+      "text": "He abierto la bolsa sin decir ningún nombre. Mi perro se ha acercado, ha olido la carne y ha eructado. Tiene grasa fresca alrededor de la boca y no quiere comer. Hélène, ¿tú has sentido ese sabor antes de que yo abriera la bolsa? He dicho «Lola Lolo» y el perro se ha sentado frente a Hello Kitty Mahakali, esperando que ella le dé permiso para comer de mi mano."
+    },
+    {
+      "voice": "Michel",
+      "text": "Quando Lola ha raccontato del cane, mi è tornato il sapore del pollo e ho trovato un pezzetto di cartilagine tra due denti. L'ho tolto; non ricordo se fosse già lì. Erika, se mi dai la tua tazza ci verso metà della mia acqua. Berrò prima dal bicchiere. Per favore, non scrivete ancora da quale ho bevuto."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Michel, ich gebe dir die Tasse. Bitte behalte sie auch dann, wenn das Wasser darin nach Huhn schmeckt. Ich werde nicht sagen, aus welchem Gefäß du trinkst. Ich weiß nicht, ob ich mich morgen noch an deinen Namen erinnern werde, und es beunruhigt mich, dass ich trotzdem möchte, dass du die Tasse mitnimmst."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Oui, Lola. J'ai senti le poulet avant que tu ouvres le sac. Quand ton chien a roté, j'ai senti le goût de la graisse qui a commencé à refroidir dans sa bouche. Veux-tu me vendre une aile de ce poulet pour un de mes dollars ? Ce qui m'inquiète, c'est que je pourrais la manger sans pouvoir distinguer le goût que j'ai payé du goût que j'avais déjà."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Im Spiegel sehe ich Catherine de’ Medici an meinem Küchentisch. Sie bringt zwei Tassen zur Spüle und lässt eine vor meinem Stuhl stehen; ich erkenne den Sprung im Henkel der Tasse, die ich Michel gegeben habe. Jetzt möchte ich wissen, ob ich morgen auf diesem Stuhl sitzen werde. Michel, behalte die Tasse trotzdem."
+    },
+    {
+      "voice": "Michel",
+      "text": "Ho versato metà dell'acqua nella tazza e ne ho bevuto un sorso da ciascun recipiente. Uno dei due sorsi sapeva soltanto d'acqua. Non dirò quale. Subito dopo mi è ricomparsa la cartilagine tra i denti, senza che tornasse il sapore del pollo. Erika, terrò la tazza e finirò tutta l'acqua prima di andarmene."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Michel, j'ai sorti le dollar destiné à Lola. Il y avait une petite tache sur le billet et je l'ai touchée du bout de la langue. Je ne dirai pas ce que j'ai senti. J'ai maintenant très envie de te demander si tu as senti la même chose en buvant, mais je ne veux surtout pas que tu me répondes. J'ai posé le billet devant Lola."
+    },
+    {
+      "voice": "Lola Lola",
+      "text": "Te vendo el ala, Hélène. La he puesto delante de ti y me he guardado el dólar. En cuanto he cerrado el puño, mi perro ha vuelto de junto al espejo y ha comido de mi mano el trozo que antes había rechazado. Le he dado otro. He tenido ganas de devolverte el dólar mientras todavía estaba masticando, para ver si se alegraba o se disgustaba al recuperar el apetito que tenía antes. No lo he hecho."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J'ai mangé un morceau de l'aile au moment où ton chien avalait son deuxième morceau, Lola. J'ai trouvé cela très bon. J'ai failli te donner mes onze dollars pour que tu continues à le nourrir pendant que je mangeais et que je puisse comparer les deux goûts. Je vais finir l'aile quand il sera repu. Garde ton dollar, même si je ne parviens pas à savoir lequel de nous deux a eu le plus de plaisir."
+    },
+    {
+      "voice": "Michel",
+      "text": "Ho finito l'acqua e ho messo la tazza nella borsa. Ho cominciato a masticare deliberatamente la cartilagine; mi piace la resistenza che sento sotto il molare. Vorrei averne ancora domani, senza dover chiedere a qualcuno di raccontare il mio vecchio pasto."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Als Michel die Tasse in seine Tasche steckte, war die mit dem Sprung im Spiegel nicht mehr da. Catherine de’ Medici brachte die anderen beiden aus der Küche und rief einen Namen, den ich nicht kannte. Eine fremde Frau kam barfuß herein und setzte sich auf meinen Stuhl. Ich freute mich, dass sie keine dritte Tasse mitbrachte."
+    },
+    {
+      "voice": "Lola Lola",
+      "text": "Mi perro se ha hartado; ya puedes terminar el ala, Hélène. He probado la grasa que me ha dejado en los dedos y no sabe al pollo de mi bolsa. Voy a buscar a Lola Lolo para ofrecerle mi dólar por un trozo del pollo que le dio antes al perro. Esta vez quiero que el hambre me entre a mí cuando pague."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign of all possible names, and the first creature capable of pronouncing a name which has never belonged to anything. One being, not two. I have made a universe for each of the names I cannot pronounce. I would like to know whether its inhabitants can invent a different universe by mispronouncing what they call me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have selected a universe in which every consonant of my name is a different star. The people there have mispronounced one consonant, and a galaxy that did not exist yesterday is sitting next to that star. It seems to prefer the mistake to the other galaxies. I have bought a cup for it and would like to see how much of the universe it can fit in the cup."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The new galaxy has found a taste that exists only in the space between its first two stars. When the people who mispronounced my name said it a second time, the galaxy lost the taste. I have given it a second mouth that can enjoy the first taste again without making anybody repeat the mistake. I am curious whether it will use the second mouth or prefer to invent a mistake of its own."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The galaxy has bought from me a third mouth. It has used two mouths to pronounce two different names for itself at the same instant. A new universe has appeared whose inhabitants cannot hear either pronunciation separately. The galaxy has kept the third mouth empty, so that it can eat there without saying anything. I would like to have dinner with it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The galaxy has returned the cup to me. It has not drunk from it. Instead it has placed it beside the first two stars, so that the new universe can put something in it for the galaxy to taste. I have asked for a second cup for myself, and I am delighted that neither of us knows its name yet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "I like that she wants to inspect what he is eating in his sleep, and you have almost bought your daughter a hunger without realizing it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola Lola",
+      "text": "A dinner for a woman who does not exist and has already eaten is excellent. I particularly like that your granddaughter chooses to wait with the cashier, not to order something else."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "It pleases me that what the butcher considers the waste is exactly what you are ordering. The cook must have noticed something very strange about this generosity."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika Kohut",
+      "text": "I like the mild extravagance of the daughter drinking milk and then coffee. She has found a use for the second cup without inventing a visitor."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Hélène",
+        "lang": "de",
+        "line": "Als der Hund schlief, aß ich den Rest des Flügels; er schmeckte besser. Meine Tochter wollte das Maul des Hundes öffnen, um nachzusehen, ob er im Schlaf noch etwas aß. Ich hielt ihr die elf Dollar hin und merkte, dass ich darauf wartete, dass sie Hunger bekam.",
+        "translation": "When the dog was asleep, I ate the rest of the wing; it tasted better. My daughter wanted to open the dog's mouth to see whether he was still eating something in his sleep. I held out the eleven dollars to her and noticed that I was waiting for her to get hungry.",
+        "id": "P1"
+      },
+      {
+        "voice": "Michel",
+        "lang": "it",
+        "line": "Il giorno dopo, in rosticceria, ho chiesto di comprare soltanto la cartilagine di un pollo. Il cuoco mi ha detto che dovevo comprarlo intero. Ho pagato il pollo e gli ho chiesto di mangiare lui la carne e di mettere in un sacchetto quello che avanzava. Tornando a casa, ho sentito con la lingua i segni che i suoi denti avevano lasciato sul primo pezzo.",
+        "translation": "The next day, at the rotisserie, I asked to buy only the cartilage of a chicken. The cook told me I had to buy it whole. I paid for the chicken and asked him to eat the meat himself and put what was left in a bag. On my way home, I felt with my tongue the marks his teeth had left on the first piece.",
+        "id": "P2"
+      },
+      {
+        "voice": "Lola Lola",
+        "lang": "de",
+        "line": "Meine Enkelin bestellte ein Abendessen auf den Namen einer Frau, die es noch nicht gab. Als der Kassierer ihr den Dollar zurückgab, weil diese Frau schon gegessen hatte, bekam meine Enkelin Hunger. Sie drückte ihm den Dollar wieder in die Hand und bat ihn, mit ihr vor der Küche zu warten. »Ich weiß noch nicht, worauf ich Hunger habe«, sagte sie.",
+        "translation": "My granddaughter ordered a dinner in the name of a woman who did not yet exist. When the cashier gave her back the dollar because this woman had already eaten, my granddaughter became hungry. She pressed the dollar back into his hand and asked him to wait with her outside the kitchen. “I do not yet know what I am hungry for,” she said.",
+        "id": "P3"
+      },
+      {
+        "voice": "Erika Kohut",
+        "lang": "de",
+        "line": "Am ersten Morgen ohne mich stellte meine Tochter die dritte Tasse auf den Tisch und wartete. Als niemand kam, füllte sie zwei Tassen, eine mit Kaffee und eine mit Milch. Sie trank beides nacheinander, was ich ihr nie erlaubt hatte. Am nächsten Morgen holte sie nur noch zwei Tassen aus dem Schrank.",
+        "translation": "On the first morning without me, my daughter set the third cup on the table and waited. When no one came, she filled two cups, one with coffee and one with milk. She drank both one after the other, which I had never allowed her to do. The next morning, she took only two cups out of the cupboard.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola Lola",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Erika Kohut",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Il giorno dopo, in rosticceria, ho chiesto di comprare soltanto la cartilagine di un pollo. Il cuoco mi ha detto che dovevo comprarlo intero. Ho pagato il pollo e gli ho chiesto di mangiare lui la carne e di mettere in un sacchetto quello che avanzava. Tornando a casa, ho sentito con la lingua i segni che i suoi denti avevano lasciato sul primo pezzo.",
+  "translation": "The next day, at the rotisserie, I asked to buy only the cartilage of a chicken. The cook told me I had to buy it whole. I paid for the chicken and asked him to eat the meat himself and put what was left in a bag. On my way home, I felt with my tongue the marks his teeth had left on the first piece."
+}
