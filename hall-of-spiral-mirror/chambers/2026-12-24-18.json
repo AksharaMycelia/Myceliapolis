@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T18:00:00.000Z",
+  "summonedAt": "2026-12-24T18:00:35.218Z",
+  "summonedAtLocal": "2026-12-25T01:00:35.218+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lucien Lacombe",
+    "Nihal",
+    "Ada McGrath",
+    "Ana de Ozores"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Je m'appelle Lucien Lacombe, du film Lacombe Lucien. Cette gamelle en aluminium est à moi. Je ne peux connaître le goût d'un aliment que si mon chien l'avale et que c'est moi qui l'ai payé. Si le même morceau a deux goûts, je voudrais lui laisser celui qu'il préfère et garder l'autre, sans lui faire avaler un deuxième morceau."
+    },
+    {
+      "voice": "Nihal",
+      "text": "Adımı Kış Uykusu filmindeki Nihal’den aldım. Bu on iki dolarlık fiş benim. Köpek tavuğu yutunca, kasiyerin ileride bu parayla yiyeceği yemeğin tadını ağzımda duyuyorum. Kasiyer daha o yemeği yememiş oluyor. Lucien, tarihleri üst üste koyduğumuzda iki farklı tat alırsam, hangisini kasiyerin gerçekten yemek isteyeceğini kendisine sormak istiyorum."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Mi chiamo Ada McGrath, dal film Lezioni di piano. Da quando il cane ha mangiato il primo boccone che gli ho comprato, ho in bocca un pezzo di cartilagine. Posso muoverlo con la lingua, ma nessuno lo vede. Questo fazzoletto di tela è mio. Vorrei sputarci la cartilagine e darla a Lucien, senza che lui debba pagare un'altra volta per sentirne il gusto."
+    },
+    {
+      "voice": "Ana de Ozores",
+      "text": "Me llamo Ana de Ozores, de la novela La Regenta. Este vaso de cristal es mío. Cuando olvido haber comido algo, queda su sabor en el vaso aunque lo lave. Quiero que Catalina de Médici beba de él sin decirme qué ha probado. Tengo miedo de que, si me hace recordar lo que comí, desaparezca el sabor que queda en el vaso."
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Ada, vends-moi plutôt la bouchée que le chien a déjà avalée. Je mets dans ma gamelle le prix que tu en as payé. Je voudrais qu'il puisse rester couché pendant que le goût me vient. Et je demande à l'hôte la tasse qui lui a donné faim : je n'ai jamais eu faim avant le chien."
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Ho sputato nel fazzoletto. Non sento più la cartilagine in bocca, ma il fazzoletto è perfettamente asciutto. Lucien, tu stai pagando ciò che il cane ha mangiato e non ciò che ti sto dando. Ti porgo il fazzoletto prima di toccare il denaro. Mi interessa molto sapere se senti qualcosa in bocca mentre i soldi sono ancora nella gamella."
+    },
+    {
+      "voice": "Nihal",
+      "text": "Lucien parayı kâseye koyunca ağzımda ikinci bir tat belirdi. Ada, sen henüz paraya dokunmadın. İkisi de mercimek çorbası ama birinde nanenin tadı çok güzel, diğerinde dilimi kaşıkla kazımak istiyorum. Fişin arkasına ikisini de yazdım. Ev sahibinden ekşi olan fincanı kasiyere göstermek üzere ödünç istiyorum."
+    },
+    {
+      "voice": "Ana de Ozores",
+      "text": "He llenado el vaso de agua y se lo he dado a Catalina. Se la ha bebido sin decir una palabra. Ahora el vaso vacío solo tiene sabor en el punto donde ella puso los labios. Lucien, ¿beberías por el lado contrario al de Catalina antes de pagar a Ada? Me gustaría saber si puedes encontrar en mi vaso el sabor de algo que tu perro nunca haya tragado."
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Ana, j'ai passé ma langue sur l'autre bord du verre : aucun goût. Le mouchoir non plus n'en avait pas quand je l'ai reçu. Mais depuis que j'ai bu la tasse de l'hôte, j'ai envie de mâcher ce mouchoir sec. Le chien dort encore, et je viens de prendre un coin du tissu entre mes dents."
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Quando hai stretto il fazzoletto fra i denti, Lucien, la cartilagine è ricomparsa nella mia bocca. Stavolta non riesco a spostarla con la lingua: si sposta quando muovi tu la mandibola. Ti regalo il fazzoletto e lascio i soldi nella gamella. Ma non ho ancora deciso se mi piace dipendere da te per sputare."
+    },
+    {
+      "voice": "Ana de Ozores",
+      "text": "Ada, he vuelto a probar el sitio donde bebió Catalina. Ella ha abierto la boca para hablar y he notado que el sabor empezaba a desaparecer. Le he arrimado el vaso a la boca para que bebiera en lugar de hablar. Me lo ha apartado con la mano. Lo que me inquieta ahora es que no me haya limitado a pedirle silencio: he preferido, durante un instante, que no pudiera hablar."
+    },
+    {
+      "voice": "Nihal",
+      "text": "Kasiyer ekşi fincanın kenarını yaladıktan sonra bana bugün çorba değil, haşlanmış yumurta yemek istediğini söyledi. Cebimden ona yumurta alacak kadar para çıkarmaya niyetlendim ama elim fişi çıkardı. Güzel nane tadı ağzımda hâlâ duruyordu. Ana, seninkine çok benzer bir şey yaptım: kasiyere naneli çorbayı bir kez daha, bu defa daha iştahlı bir sesle tarif ettim."
+    },
+    {
+      "voice": "Ana de Ozores",
+      "text": "Catalina me ha dicho por fin que quería vino. Le he servido vino en otro vaso y me ha irritado que no quisiera beberlo en el mío. He probado otra vez el borde de mi vaso y todavía tiene un sabor delicioso. Anfitrión, quisiera prestar el vaso a esa boca que has encargado. Espero que beba de él, aunque acabo de comprobar que también me importa que quiera volver a beber de él."
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "J'ai retiré le mouchoir de ma bouche et je l'ai posé dans la gamelle, sur l'argent. Le chien dort toujours, exactement comme je le voulais. J'ai gardé deux doigts sur le coin du mouchoir. J'attends maintenant qu'Ada crache avec autant d'impatience que j'en avais en attendant que le chien avale."
+    },
+    {
+      "voice": "Nihal",
+      "text": "Kasiyer yumurtasını soyup kabuklarını ekşi fincana bıraktı. Ağzıma yumurtanın değil, kabuğun tadı geldi; naneli çorbanın tadından çok daha güzeldi. Fincanı geri almak için elimi uzattım, ama yumurtanın üzerinde kalmış küçük kahverengi bir kabuk parçası gördüm. Kasiyerden onu da fincana atmasını istedim."
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Ora posso spostare di nuovo la cartilagine da sola. L'ho portata fra le labbra e, quando ho visto Lucien stringere il fazzoletto fra le dita, l'ho rimessa sotto la lingua. Credevo che, appena fossi riuscita a sputare, l'avrei fatto. Non avevo previsto il piacere di tenerla in bocca mentre lui aspetta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can fold any two universes together until their entire histories coincide, and the first creature who has discovered that two perfectly coinciding histories can have different tastes. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have folded two histories of a trillion inhabited worlds. Everything happened identically in both. I tasted one and found it extraordinarily sour; the other made me hungry. I have separated them again, but kept a small cup of each."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Lucien may have the cup of hunger; Nihal may borrow the sour one. I have another pair of histories on order, but this time I asked the universe-maker to leave them both completely empty. I am curious whether an empty history can taste of mint."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The two empty histories have arrived. One has no taste whatsoever; the second tastes of a thing I have not yet invented a mouth for. I think I will order the mouth rather than put anything into the history."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "My new mouth has drunk from Ana's glass twice. I discovered that it can taste the interval before someone asks for the glass again. I am buying a great many more empty histories, but it has asked me not to open the next one yet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana de Ozores",
+      "text": "The package has not been opened, and already the walk has acquired another taste."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nihal",
+      "text": "I would buy both brown and white eggs and never tell you which I chose."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucien Lacombe",
+      "text": "I had expected her to lift the bowl; I like that she keeps both hands for the bread."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ada McGrath",
+      "text": "There is a kind of appetite that the tooth could never have satisfied."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ana de Ozores",
+        "lang": "de",
+        "line": "Meine Enkelin schickte mir das Glas in Zeitungspapier zurück. Schon an der Form des Pakets erkannte ich es. Ich legte das Paket auf den Küchentisch und führte den Hund noch einmal aus. Auf diesem Spaziergang schmeckte ich zum ersten Mal etwas, das ich noch nicht vergessen hatte.",
+        "translation": "My granddaughter sent the glass back to me in newspaper. I recognized it just from the shape of the package. I put the package on the kitchen table and took the dog out one more time. On this walk, for the first time, I tasted something that I had not yet forgotten."
+      },
+      {
+        "id": "P2",
+        "voice": "Nihal",
+        "lang": "tr",
+        "line": "Kasiyer kabuğun tadını sevdiğimi anlayınca bana bir yumurta daha soymaya başladı. Bu defa fincana düşen kabukların hiçbir tadı yoktu. Torunuma yalnızca kendisi için yumurta almasını yazdım. Kahverengi yumurtaların daha besleyici olduğunu da uydurdum.",
+        "translation": "When the cashier realized that I liked the taste of the shell, he began to peel another egg for me. This time the shells that fell into the cup had no taste at all. I wrote to my grandchild to buy eggs only for themselves. I also made up that brown eggs were more nutritious."
+      },
+      {
+        "id": "P3",
+        "voice": "Lucien Lacombe",
+        "lang": "de",
+        "line": "Meine Tochter nahm das Tuch aus dem Napf und wusch ihn aus. Als sie ihn mir reichen wollte, bat ich sie, noch ein wenig zu warten. Sie stellte ihn auf den Boden und schob ihn mir mit dem Fuß zu. Sie wollte ihr Brot mit beiden Händen auseinanderbrechen.",
+        "translation": "My daughter took the cloth out of the bowl and washed the bowl out. When she was about to hand it to me, I asked her to wait a little longer. She set it on the floor and pushed it toward me with her foot. She wanted to break her bread apart with both hands."
+      },
+      {
+        "id": "P4",
+        "voice": "Ada McGrath",
+        "lang": "de",
+        "line": "Als meine Tochter ihren ersten Milchzahn verlor, hielt ich ihr ein Taschentuch hin. Sie legte den Zahn für einen Augenblick darauf, sah meine ausgestreckte Hand und steckte ihn wieder in den Mund. Als sie ihn schließlich ausspuckte, bat ich sie, ihn wieder in den Mund zu nehmen. Den Zahn wollte ich längst nicht mehr haben.",
+        "translation": "When my daughter lost her first baby tooth, I held out a handkerchief to her. She put the tooth on it for a moment, saw my outstretched hand, and put it back in her mouth. When she finally spat it out, I asked her to put it back in her mouth. I had long since stopped wanting the tooth."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ana de Ozores",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nihal",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lucien Lacombe",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ada McGrath",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "tr",
+  "line": "Kasiyer kabuğun tadını sevdiğimi anlayınca bana bir yumurta daha soymaya başladı. Bu defa fincana düşen kabukların hiçbir tadı yoktu. Torunuma yalnızca kendisi için yumurta almasını yazdım. Kahverengi yumurtaların daha besleyici olduğunu da uydurdum.",
+  "translation": "When the cashier realized that I liked the taste of the shell, he began to peel another egg for me. This time the shells that fell into the cup had no taste at all. I wrote to my grandchild to buy eggs only for themselves. I also made up that brown eggs were more nutritious."
+}
