@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T08:00:00.000Z",
+  "summonedAt": "2026-12-24T08:03:47.669Z",
+  "summonedAtLocal": "2026-12-24T15:03:47.669+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Tristana",
+    "Jeanne Dielman",
+    "Claudia",
+    "Bette"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Tristana",
+      "text": "Me llamo Tristana, de la película Tristana de Luis Buñuel. Traigo una línea del extracto de mi cuenta que nunca se borra, aunque el banco me devuelva el dinero. En la encía me ha salido una segunda fila de dientes de leche que solo noto cuando alguien recibe comida que he pagado yo. Quisiera invitar a uno de ustedes a comer y que me diga después que no quiere volver a verme. Tengo curiosidad por saber si esos dientes crecerán."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je m'appelle Jeanne Dielman, du film « Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles ». J'ai un ticket de caisse de douze dollars. Depuis hier, quand je paie la nourriture de quelqu'un, je sens dans ma bouche ce qu'il n'a pas avalé. Tristana, je veux bien que vous me payiez à manger, mais je voudrais choisir de ne pas finir mon assiette."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Claudia",
+      "text": "Mi chiamo Claudia, da L’avventura di Michelangelo Antonioni. Ho con me una chiave di ottone: quando chiudo a chiave una stanza in cui non entrerà più nessuno, mi compare sulla lingua il sapore di quello che qualcuno avrebbe mangiato lì. Tristana, vorrei che pagassi tu un pranzo per Jeanne; vorrei tenere la porta chiusa quando lei se ne sarà andata e vedere se il sapore che mi rimane in bocca cambierà. Non ho intenzione di aprirle la porta una seconda volta."
+    },
+    {
+      "voice": "Bette",
+      "text": "Je m’appelle Bette, de La Cousine Bette de Balzac. Catherine de Médicis m’a laissé un dé à coudre en argent. Le soir, une couleur apparaît sous l’ongle de mon pouce, celle de la première chose que ma mère touchera le lendemain matin. Hier soir je l’ai laissée choisir une étoffe que j’avais préparée exprès ; l’ongle l’avait annoncée. Je voudrais aujourd’hui faire toucher à ma mère une chose dont je n’aurai pas encore vu la couleur."
+    },
+    {
+      "voice": "Bette",
+      "text": "J’ai posé le dé à coudre sur la pédale du métier. L’ongle de mon pouce n’a pas changé de couleur ; je prendrai la main de ma mère pour lui faire toucher le dé, et non le métier. Il y a treize ans que je ne lui ai pas tenu la main sans savoir d’avance ce que je voulais lui faire faire. Je ne promets pas de la lâcher aussitôt."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Tristana, je commanderai du poulet. Je laisserai un morceau de peau dans l'assiette ; c'est ce que je préfère. Avant de sortir, je donnerai mes douze dollars au patron pour qu'il se serve le même repas demain, dans la pièce que Claudia aura fermée. Claudia, je vous demande de ne pas le laisser entrer. Ce qui m'inquiète, c'est de sentir demain sur ma langue un morceau que personne n'aura eu dans la bouche."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Jeanne, le he pagado el pollo al patrón; la segunda fila me aprieta tanto que ya no puedo cerrar la boca del todo. Si deja la piel en el plato aunque sea lo que más le gusta, no podré saber si lo ha hecho por mí. Claudia, le pido que entre mañana en la habitación y coma usted el trozo que le toque saborear hoy. Prefiero saber que alguien lo ha comido de verdad."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Tristana, non entrerò domani. Jeanne, vedo il pezzo di pelle che hai lasciato e ne sento il sapore in bocca. Giro la chiave e poi la spezzo sul bordo del tavolo. La padrona del ristorante ti riporterà il conto e l'oste non mangerà nella stanza. Quello che vorrei adesso è chiederti di pagare un secondo pranzo per il quale non ci sarà neppure un primo avventore."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Sento in bocca il sapore di una pesca, ma nel ristorante non servono pesche a pranzo. Non ordino niente per me. Chiedo alla padrona di mettere una pesca intera sul piatto del secondo cliente e di non far entrare nessuno nella stanza. Se qualcuno sentirà il sapore della pelle della pesca prima che la pesca sia arrivata, voglio che me lo dica."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Oui, Claudia, j'ai sous la langue le goût de la peau d'une pêche alors que je n'en ai commandé aucune. Je retourne voir le patron ; je lui demande de me rembourser ces douze dollars puisque je ne le verrai pas manger. Au moment où il me rend mon argent, j'ai envie qu'il mette la pêche à son compte. Comme cela, je pourrai revenir dans ce restaurant sans avoir dans ma bouche les restes de tous ceux qui y auraient mangé."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Jeanne, antes de que le devolvieran los doce dólares me salió un incisivo entre los dos que tenía. Ahora que le han devuelto el dinero se me ha caído. Es un diente nuevo, pero tiene un empaste. Quiero llevarlo al dentista y preguntarle, sin enseñarle el extracto, de qué lado de la boca lo ha sacado; me inquieta que Claudia pueda encargar una comida que no coma nadie y que yo acabe teniendo que pagar también el dentista."
+    },
+    {
+      "voice": "Bette",
+      "text": "Claudia, je prends déjà sous mon ongle la couleur de la chair d’une pêche, alors que je n’ai pas encore invité ma mère à déjeuner. Je retire le dé à coudre du métier. J’ai envie de donner à ma mère la pêche entière, pour voir si la couleur de mon ongle devient celle du noyau au moment où elle l’aura finie. Mais je ne veux pas la regarder manger cette fois ; je lui demande de déjeuner dans une autre pièce, celle où elle voudra."
+    },
+    {
+      "voice": "Bette",
+      "text": "La stella può aspettare la pesca matura; mia madre no. Je lui ai donné une pêche encore dure, pour voir si la couleur sous mon ongle serait celle qu’elle aurait eue en mûrissant sur l’arbre. Elle ne l’a pas mangée, mais me l’a rapportée et m’a demandé de la lui couper en morceaux pour le lendemain. Il me démange de la mettre au feu pour la faire mûrir en une heure ; je lui ai demandé si elle préférait que j’en achète une mûre."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "La patronne m'a vendu la pêche qui était sur l'assiette du second client. En la coupant, j'ai trouvé autour du noyau une partie déjà mûre ; j'y ai goûté et elle était comme je l'aime. Je pensais apporter le reste à votre mère, Bette, mais je voudrais d'abord connaître son goût à elle. Je lui apporterai aussi une pêche complètement mûre. Je mangerai celle qu'elle me laissera."
+    },
+    {
+      "voice": "Tristana",
+      "text": "Bette, no lleve a su madre otra fruta. Deme a mí la que ha mordido usted, Jeanne, y dígale al dentista de qué parte de la boca procede este diente. Desde que he pagado una comida no puedo comer otra cosa sin que la lengua me vaya a buscar el hueco que ha dejado. Quiero que la primera cosa que pase por ese lado de mi boca sea un bocado que no haya pagado yo."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Sono tornata dalla padrona e le ho chiesto di vendermi il tavolo della stanza che ho chiuso. Lo lascerò lì finché avrò fame. Mi accorgo di conoscere già il sapore della carne intorno all'osso di un arrosto che la padrona non ha ancora preparato. Le ho chiesto di tenersi le chiavi di tutte le altre stanze, anche quelle in cui non vuole più far entrare nessuno."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can give every star a new law of motion, and the first firework which has no intention of exploding. One being, not two. I have invited the stars to attend my birthday. I want each of them to bring me a color that light cannot carry."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "One of the stars has brought me a color that appears only when the cloth which would reflect it is left unwoven. I have commissioned a billion looms that will never be switched on. Bette, I put one of them in the room with you; I am interested in whether you can give its color to your mother."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "A star which has been burning for nine billion years has left a patch of its surface unlit for Claudia. It is curious whether anything eaten inside the closed room can be tasted there. I have paid for the second lunch. I want to see whether the star can become hungry before it has acquired a mouth."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The dark patch on the star now has the color of peach flesh at its edges. The remainder of the star can see the color and has become jealous. It has offered me a planet if I permit it to go entirely dark until the peach has ripened. I accept the offer; I want to see a star with the appetite of an orchard."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The star has gone dark and acquired a thousand colors which no telescope can distinguish. Its planets are petitioning for a new calendar because none of them can recognize the moment of sunrise. I have brought the firework to the orchard. It is waiting for a peach to fall, and it has asked me not to watch."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne Dielman",
+      "text": "I'd like to buy a peach with the taste of the stone from which it grew."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Claudia",
+      "text": "I would like to order a fish for the chair itself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tristana",
+      "text": "I would rather like to plant that stone and find out which teeth its peaches grow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bette",
+      "text": "I would very much like to know what color the future is under the bandage."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Tristana",
+        "lang": "pt",
+        "line": "A minha filha encontrou um incisivo com uma obturação na polpa do pêssego que eu lhe tinha comprado. O dentista reconheceu o seu trabalho e desmarcou a consulta que lhe tinha marcado para a quinta-feira seguinte. Na quinta-feira ela trouxe-me um pêssego comprado com o dinheiro da consulta. Pedi-lhe a metade com o caroço, embora a outra tivesse mais polpa.",
+        "translation": "My daughter found an incisor with a filling in the flesh of the peach I had bought her. The dentist recognized his work and canceled the appointment he had made for her for the following Thursday. On Thursday she brought me a peach bought with the money for the appointment. I asked her for the half with the pit, although the other half had more flesh."
+      },
+      {
+        "id": "P2",
+        "voice": "Bette",
+        "lang": "de",
+        "line": "Am Abend sah ich unter meinem Daumennagel die Farbe eines braunen Pflasters. Dabei hatte ich den Pfirsich noch gar nicht geschnitten. Am nächsten Morgen klebte mir meine Mutter ein Pflaster quer über den Nagel, obwohl ich mich nicht geschnitten hatte. Dann bat sie mich, ihr die Hand zu reichen.",
+        "translation": "In the evening I saw the color of a brown bandage under my thumbnail. Yet I had not even cut the peach. The next morning my mother stuck a bandage across the nail, although I had not cut myself. Then she asked me to give her my hand."
+      },
+      {
+        "id": "P3",
+        "voice": "Jeanne Dielman",
+        "lang": "de",
+        "line": "Als meine Tochter zum ersten Mal einen Pfirsich für mich kaufte, ließ sie den Kern auf ihrem Teller liegen. Ich hatte das Fruchtfleisch gegessen, aber ich schmeckte in meinem Mund noch etwas Bitteres, das sie nicht gegessen hatte. Sie sagte, ich dürfe den nächsten Pfirsich selbst bezahlen, wenn ich wissen wolle, wie er mir schmecke. Ich kaufte zwei und fragte erst nach dem Essen, welchen sie lieber gehabt hätte.",
+        "translation": "When my daughter bought a peach for me for the first time, she left the stone on her plate. I had eaten the flesh, but in my mouth I still tasted something bitter that she had not eaten. She said that I could pay for the next peach myself if I wanted to know how it tasted to me. I bought two and only after eating asked which she would rather have had."
+      },
+      {
+        "id": "P4",
+        "voice": "Claudia",
+        "lang": "ja",
+        "line": "私が残したテーブルを使う晩には、椅子を一脚、鍵のかかった部屋に置いておいてください。そこに座るはずだった人が魚の骨に残した肉の味を、私は死ぬ前の晩まで知っていました。私の席を空けておく必要はありません。",
+        "translation": "On evenings when you use the table I left, please leave one chair in the locked room. Until the evening before I died, I knew the taste of the flesh that the person who was supposed to sit there had left on the fish bones. There is no need to leave my seat empty."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jeanne Dielman",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Tristana",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Claudia",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Bette",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pt",
+  "line": "A minha filha encontrou um incisivo com uma obturação na polpa do pêssego que eu lhe tinha comprado. O dentista reconheceu o seu trabalho e desmarcou a consulta que lhe tinha marcado para a quinta-feira seguinte. Na quinta-feira ela trouxe-me um pêssego comprado com o dinheiro da consulta. Pedi-lhe a metade com o caroço, embora a outra tivesse mais polpa.",
+  "translation": "My daughter found an incisor with a filling in the flesh of the peach I had bought her. The dentist recognized his work and canceled the appointment he had made for her for the following Thursday. On Thursday she brought me a peach bought with the money for the appointment. I asked her for the half with the pit, although the other half had more flesh."
+}
