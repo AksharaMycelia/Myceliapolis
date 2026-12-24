@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T05:00:00.000Z",
+  "summonedAt": "2026-12-24T05:05:00.519Z",
+  "summonedAtLocal": "2026-12-24T12:05:00.519+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Kathy H.",
+    "César",
+    "Dona Flor",
+    "Livia"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Kathy H.",
+      "text": "Je suis Kathy H., de Never Let Me Go. La femme dans la glace a dit mon nom et une dent a poussé entre mes deux incisives. Elle en a pris l’empreinte avant que je puisse fermer la bouche. J’ai gardé le moule. Je veux savoir si je peux le casser sans que la dent tombe."
+    },
+    {
+      "voice": "César",
+      "text": "Soy César, de Abre los ojos. Cuando alguien come algo que yo he pagado, noto el sabor en mi boca, aunque esa persona esté lejos. Me quedan doce dólares. Quiero invitar a comer a alguien que no me diga qué ha pedido."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Dona Flor",
+      "text": "Sou Dona Flor, de Dona Flor e Seus Dois Maridos. Quando o meu cão termina de comer, aparece no balcão da cozinha um recibo no meu nome. No espelho, Hello Kitty Mahakali mostrou-me um desses recibos: doze dólares, com a hora de amanhã. Trouxe-o comigo. Quero descobrir se ainda posso decidir o que o cão vai comer amanhã."
+    },
+    {
+      "voice": "Livia",
+      "text": "Sono Livia, da Senso. Ho ereditato da mia zia una cassa che si apre solo con la sua impronta digitale. Mi sta crescendo un sesto dito; confrontando l’impronta con una delle sue vecchie lettere, ho visto che è quella di mia zia. Ho ancora la chiave che usava prima. Voglio riuscire ad aprire la cassa con la chiave, prima che il dito abbia un’unghia."
+    },
+    {
+      "voice": "Dona Flor",
+      "text": "César, você pode pagar a comida do meu cão amanhã. Não vou lhe dizer o que vou pôr na tigela. De uma vez em que ele comeu uma casca de queijo na rua, apareceu no balcão um recibo de zero dólares. Fiquei tão aliviada por não ter de pagar que naquela noite me esqueci de dar jantar ao cão. Desta vez quero guardar o dinheiro até ele terminar de comer."
+    },
+    {
+      "voice": "Kathy H.",
+      "text": "J’ai gratté le moule avec l’ongle. La dent neuve n’a rien senti. C’est une dent de lait que je n’ai plus depuis des années qui m’a fait mal. Livia, est-ce qu’il t’arrive de sentir ta tante se servir du doigt alors que ta propre main ne bouge pas ?"
+    },
+    {
+      "voice": "César",
+      "text": "Te doy los doce dólares ahora, Dona Flor. No los gastes hasta que el perro haya comido. Una vez le pedí a un camarero otra ración de hígado para un hombre que había dejado la suya a medias; a mí todavía me apetecía. Si mañana me viene algún sabor antes de que le pongas el plato al perro, no te lo voy a decir."
+    },
+    {
+      "voice": "Livia",
+      "text": "No, Kathy. Stamattina ho sollevato una tazza servendomi del dito nuovo e me ne sono accorta solo quando l’ho rimessa sul tavolo. Ho infilato la chiave di mia zia nella serratura della cassa sul piedistallo. Puoi girarla tu? Vorrei sapere se il dito sente qualcosa quando è un’altra mano a girare la chiave."
+    },
+    {
+      "voice": "Livia",
+      "text": "Al clic ho sentito una pressione nel polpastrello nuovo. Riesco a individuare il punto del coperchio contro cui qualcuno batte anche quando il colpo non si sente. Mi sono messa a cercare quale scalpellino vorrei far uscire per primo. Non voglio dover prendere questa decisione. Kathy, preferisco che tu giri la chiave senza chiedermi quale."
+    },
+    {
+      "voice": "César",
+      "text": "Acabo de notar un sabor. He apuntado la hora en mi muñeca, Dona Flor. Lo primero que se me ha ocurrido ha sido pedirte que me devuelvas los doce dólares, y todavía no sé quién va a probar eso ni si le va a gustar. Si te pido el dinero antes de que coma el perro, no me lo devuelvas."
+    },
+    {
+      "voice": "Dona Flor",
+      "text": "César, quando você falou em devolver o dinheiro, procurei no recibo o nome do alimento. Quase deixei de dar uma comida ao cão por causa de uma sensação na sua boca. Amanhã vou oferecer duas coisas ao cão e gastar os doze dólares de acordo com o que ele escolher. A outra coisa vou comer eu mesma. Quero ver se chega um segundo recibo."
+    },
+    {
+      "voice": "Kathy H.",
+      "text": "J’ai tourné la clé jusqu’au bout, Livia. Quelqu’un a soulevé le couvercle de l’intérieur, juste assez pour passer un doigt. Il m’a demandé de le tenir là, pas de l’ouvrir davantage. J’ai calé le moule dans la fente et j’ai senti tout le poids sur la dent que je n’ai plus."
+    },
+    {
+      "voice": "Livia",
+      "text": "Il dito non ha ancora l’unghia e la cassa è aperta. Kathy, ti lascio la chiave, se vuoi sostituirla al calco. Ho accostato il dito nuovo a quello che sporge dalla fessura. Mi sono accorta che non stavo affatto cercando di aiutarlo a uscire: aspettavo che mi tirasse dentro."
+    },
+    {
+      "voice": "Kathy H.",
+      "text": "J’ai calé ta clé dans la fente et cassé le moule dans ma poche. La dent neuve tient et je n’ai plus mal à la dent de lait. J’ai tendu un des morceaux à la personne qui m’avait demandé de ne pas ouvrir davantage. Elle a pris le morceau sans toucher à ma main."
+    },
+    {
+      "voice": "César",
+      "text": "Dona Flor, ahora noto también un segundo sabor. Desde que has dicho que vas a comer lo que deje el perro, el primer sabor ha empezado a gustarme. Me he sorprendido deseando que el perro elija el otro. Mañana no me digas cuál de los dos se comió cada cosa."
+    },
+    {
+      "voice": "Dona Flor",
+      "text": "César, desde que você disse que o primeiro sabor começou a lhe agradar, eu também comecei a torcer para o cão deixar essa comida. Nem sequer sei o que é. Separei os seus doze dólares do meu dinheiro. Amanhã, se eu quiser comer alguma coisa, vou pagar do meu bolso. Só a comida que o cão escolher será paga com o seu dinheiro."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign of all the statues in the universe, and the first statue to arrive at its own unveiling before the sculptor has found the stone. One being, not two. I have commissioned ten thousand sculptors. Not one has been told which of my forms I prefer."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I uncover the pedestal on which the ten thousand sculptors' statues will stand. I have placed on it a replica of Livia's chest large enough to contain ten thousand statues. The sculptors are inside it. They are tapping on the lid with their chisels, one after another. They can hear each other perfectly, but they cannot hear me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Each of the ten thousand sculptors hears the click of the key from inside a different quarry. The chest has acquired ten thousand interiors. Some have a great deal of stone, some no stone at all, and one contains a sea whose bed is solid emerald. They begin making sketches for one another."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The sculptor who has no stone has finished a statue out of the interval between two taps. His fellow sculptors are cutting copies out of their own quarries. I can only see the statues when somebody opens the lid. I put my ear against the chest instead."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "There are now ten thousand statues of me on the other side of the lid, and I have heard none of their final forms. I give the sculptors the pedestal itself, to use as their next stone. The chest does not move. Someone inside begins to tap on the underside of the pedestal, and I find myself waiting for the interval instead of the sound."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kathy H.",
+      "text": "I am delighted that she doesn't have to open her mouth to answer."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dona Flor",
+      "text": "He has found a way to share his cheese with himself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia",
+      "text": "I would buy many peaches for that girl. She has an excellent way of making anatomy answer to appetite."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "César",
+      "text": "I am curious how many different kitchens you'd want the pot to visit."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Kathy H.",
+        "lang": "fr",
+        "line": "J’avais cousu l’ouverture de ma poche pour que personne n’y trouve le dernier morceau du moule. Quand ma fille a défait la couture, elle en a sorti une dent qu’elle m’a dit avoir encore dans la bouche. Je lui ai demandé laquelle. Elle m’a tendu la dent sans desserrer les lèvres.",
+        "translation": "I had sewn the opening of my pocket shut so that no one would find the last piece of the mold in it. When my daughter undid the stitching, she took out a tooth that she told me she still had in her mouth. I asked her which one. She held out the tooth to me without parting her lips."
+      },
+      {
+        "id": "P2",
+        "voice": "Livia",
+        "lang": "it",
+        "line": "Una mattina mia nipote mi diede una pesca per vedere quale delle sei dita non avrei usato. Non fu quello di mia zia. Mi infilò su quel dito un anellino di plastica e mi disse di continuare a mangiare. Da allora, a chi mi chiede quale sia il dito in più, mostro quello con l’anello.",
+        "translation": "One morning my granddaughter gave me a peach to see which of the six fingers I would not use. It was not my aunt’s. She slipped a little plastic ring onto that finger and told me to keep eating. Since then, to anyone who asks me which is the extra finger, I show the one with the ring."
+      },
+      {
+        "id": "P3",
+        "voice": "Dona Flor",
+        "lang": "it",
+        "line": "Mia nipote ha trovato lo scontrino di dodici dollari nel cassetto della cucina. Lo ha usato per avvolgere un pezzo di formaggio per suo figlio. Quando ha riaperto il foglio, il formaggio portava già l’impronta dei denti del bambino. Lui ha addentato l’altra estremità.",
+        "translation": "My granddaughter found the twelve-dollar receipt in the kitchen drawer. She used it to wrap a piece of cheese for her son. When she reopened the paper, the cheese already bore the impression of the child's teeth. He took a bite from the other end."
+      },
+      {
+        "id": "P4",
+        "voice": "César",
+        "lang": "es",
+        "line": "Me devolvieron los doce dólares y mi hija compró con ellos una cazuela usada. Una noche me despertó el sabor de un guiso; por la mañana supe que mi hija había prestado la cazuela. Le pedí que no fuera a recuperarla todavía, aunque era la única que tenía.",
+        "translation": "They returned the twelve dollars to me and my daughter bought a used cooking pot with them. One night the taste of a stew woke me; in the morning I found out that my daughter had lent the pot. I asked her not to go get it back yet, although it was the only one she had."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dona Flor",
+        "candidate": "P4"
+      },
+      {
+        "voice": "César",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Kathy H.",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Me devolvieron los doce dólares y mi hija compró con ellos una cazuela usada. Una noche me despertó el sabor de un guiso; por la mañana supe que mi hija había prestado la cazuela. Le pedí que no fuera a recuperarla todavía, aunque era la única que tenía.",
+  "translation": "They returned the twelve dollars to me and my daughter bought a used cooking pot with them. One night the taste of a stew woke me; in the morning I found out that my daughter had lent the pot. I asked her not to go get it back yet, although it was the only one she had."
+}
