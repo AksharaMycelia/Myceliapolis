@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T03:00:00.000Z",
+  "summonedAt": "2026-12-24T03:06:12.387Z",
+  "summonedAtLocal": "2026-12-24T10:06:12.387+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Yvon",
+    "Giulia",
+    "Gloria",
+    "Traps"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Yvon",
+      "text": "Je m'appelle Yvon, de L'Argent de Robert Bresson. J'ai sur moi le reçu du poulet que mon chien a mangé hier. Ce matin les douze dollars sont revenus sur mon compte sans que le chien ait de nouveau faim. Je voudrais voir la gamelle de mon chien le jour où il l'aura usée jusqu'à la percer."
+    },
+    {
+      "voice": "Giulia",
+      "text": "Mi chiamo Giulia, da I pugni in tasca di Marco Bellocchio. Ho in tasca un cristallo che conserva anche le cose che ho dimenticato. Da stamattina non ricordo i nomi delle mie tre sorelle. Vorrei fare un’offerta per un biglietto d’auguri che un giorno avranno firmato tutte e tre: voglio essere in grado di riconoscere le loro calligrafie senza aver bisogno dei nomi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gloria",
+      "text": "Me llamo Gloria, de ¿Qué he hecho yo para merecer esto? de Pedro Almodóvar. Tengo una ampolla en el paladar por una sopa que todavía no ha cocinado nadie. Traigo la cucharita con la que daba de comer a mi hijo. Quiero pujar por el cuenco donde servirán esa sopa: esta vez quiero tomarla después de haberla dejado enfriar."
+    },
+    {
+      "voice": "Traps",
+      "text": "Ich heiße Alfredo Traps, aus Friedrich Dürrenmatts Die Panne. Seit gestern ist auf meinem Sparbuch der Lohn für zwanzig Jahre Fabrikarbeit eingetragen. An meinem rechten Daumen habe ich eine dicke Schwiele, die ich vorgestern noch nicht hatte. Ich möchte das Werkzeug ersteigern, an dem ich gearbeitet haben soll. Ich hoffe, es trägt die Spuren einer anderen Hand."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Ofrezco por el fósil caliente la ampolla que tengo en el paladar. No sé adónde va a parar lo que se paga aquí, así que pido que me enseñen en qué cuerpo aparece. La cucharita me la quedo para la sopa."
+    },
+    {
+      "voice": "Giulia",
+      "text": "Metto il cristallo sul tavolo. Per il fossile offro uno dei tre nomi che contiene, ma il cristallo lo rivoglio indietro. Vorrei che il nome fosse consegnato all’ultimo individuo ancora vivo di quella specie. Mi dà fastidio il pensiero che possa servirsene per chiamare qualcuno e che io mi volti."
+    },
+    {
+      "voice": "Traps",
+      "text": "Ich lege mein Sparbuch auf den Tisch und biete den ersten Tageslohn. Sollte ein anderer dafür gearbeitet haben, will ich ihm den Betrag später ersetzen. Ich möchte den warmen Knochen einmal mit meiner rechten Hand aufnehmen. Es wäre mir unangenehm, wenn meine Finger sofort wüssten, wie man ihn benutzt."
+    },
+    {
+      "voice": "Yvon",
+      "text": "Je mets les douze dollars sur la table et je garde le reçu. Je voudrais que l'argent parvienne à l'individu qui a demandé qu'on vende le fossile encore chaud. Si les dollars reviennent demain sur mon compte, je veux savoir s'ils restent aussi à sa disposition. Je serais incapable de m'empêcher de les remettre sur la table une troisième fois."
+    },
+    {
+      "voice": "Gloria",
+      "text": "He tocado el fósil con el borde de mi cucharita. La cucharita se ha abollado y yo sigo teniendo la ampolla. Si eso cuenta como perder, mi segunda regla será que se pueda seguir jugando con lo que se ha perdido. Traps, ¿podría enderezarme la cucharita sin borrar las marcas de los dientes de mi hijo?"
+    },
+    {
+      "voice": "Giulia",
+      "text": "Riprendo il cristallo. Se ho perso uno dei nomi, non me ne sono accorta. Yvon, mi presti il tuo scontrino? Vorrei che voi tre scriveste la stessa parola sul retro senza che io veda chi scrive. Se riconosco la grafia di una delle mie sorelle, vi prego di non dirmi subito di chi è la mano."
+    },
+    {
+      "voice": "Traps",
+      "text": "Gloria, ich drücke die Delle mit dem Daumen gegen die glatte Seite des Knochens. Die Zahnabdrücke am Stiel sind noch da. Nachdem ich dir den Löffel zurückgegeben habe, strecke ich sofort wieder die leere Hand aus, als gäbe es noch einen Löffel zu richten. Giulia, ich schreibe das Wort gern, aber mit links. Meine rechte Hand ist mir im Augenblick zu geübt."
+    },
+    {
+      "voice": "Yvon",
+      "text": "Giulia, je te prête mon reçu. Choisis le mot et je l'écrirai de la main droite. Si tu reconnais l'écriture d'une de tes sœurs, tu pourras découper le mot pour le garder. Je suis déjà en train de regarder au recto à quel endroit nous pourrions écrire pour ne pas abîmer la date du repas de mon chien."
+    },
+    {
+      "voice": "Traps",
+      "text": "Beim Umdrehen des Knochens entdecke ich eine zweite glatt geriebene Stelle, die ich mit keinem meiner Finger erreiche, wenn ich ihn zum Richten des Löffels halte. Ich lege ihn mit dieser Stelle nach oben ins gegrabene Loch. Wer ihn das nächste Mal ausgräbt, soll sie zuerst berühren. Meine rechte Hand ist noch immer ausgestreckt; ich stecke ihr mein Sparbuch hinein."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Gracias, Traps. Giulia, escribiré en el recibo la palabra que elijas. En el hueco junto al fósil encuentro el cuenco que quería, con la sopa ya seca. Le echo un poco de agua, remuevo con mi cucharita y me la tomo: está fría y sabe mucho peor de lo que me había imaginado al quemarme. Devuelvo el cuenco a la tierra, pero no la sopa."
+    },
+    {
+      "voice": "Giulia",
+      "text": "Scelgo la parola «oggi». Quando mi ridanno lo scontrino, in una delle tre parole riconosco il modo in cui facevo le g a sette anni. Cercavo la scrittura di una delle mie sorelle e ho trovato la mia. Yvon, riprenditi lo scontrino intero: non sono più sicura che ritagliare la parola sia diverso dal portare via qualcosa a chi l’ha scritta."
+    },
+    {
+      "voice": "Yvon",
+      "text": "Je trouve enfin la gamelle percée, mais le métal est usé du côté que je frotte en la lavant, pas du côté que mon chien lèche. Je relis les trois « oggi » au dos du reçu que Giulia m'a rendu. Je remets la gamelle en terre avec le reçu entier dedans. Je voudrais maintenant enchérir sur une gamelle encore sale."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the historian who has witnessed the entire future, and the first fossil of a species that has not yet decided whether to exist. One being, not two. I have opened an auction for the finest antiques from futures which have not happened. The bidders are the inhabitants of those futures. I shall not tell them which auctions they won."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first lot is a collection of three billion fossils from a species which will be extinct before it finishes evolving. None of the fossils are identical. At the request of the species itself I have begun the auction with one fossil still warm. Place whatever you wish on the bidding table; nobody is obliged to offer money."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The fossil has acquired four different histories, none of which agrees with the species' anatomy. The auctioneer has received a very interesting telegram from its future zoologists: they believe the fossil is an instrument for playing a game. I have requested the rules, and have been told that the second rule will be invented by the first player to lose."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The zoologists have begun playing with the second rule and have already invented three thousand new forms of loss. One of them has lost his future and is playing with it. The extinct species has sent another telegram requesting that its fossils be placed back in the ground, in the pattern of the game. I have ordered the excavation to begin in reverse."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The fossils have all been returned to the earth. The zoologists have excavated the rules instead, and the first warm fossil has been found playing in the garden. I have bought the entire garden to preserve the afternoon in which nobody knows who has won. The thing I bid was my knowledge of the result."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria",
+      "text": "I am delighted that you have decided to have the soup hot after all. I wonder if you will recognize the temperature."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Yvon",
+      "text": "I very much like the third order and the salt. I hope you made a fourth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Traps",
+      "text": "I am curious what your hand might do if she put a completely straight pin in it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giulia",
+      "text": "I like that the dates might accumulate on the paper without anyone knowing which hand wrote the first word."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Giulia",
+        "lang": "it",
+        "line": "Quando troverai la gamella bucata, sfila lo scontrino senza strapparlo. In una delle tre parole sul retro riconobbi la mia grafia da bambina, ma non fui io a scriverla. Se ne riconosci una tua, scrivi sul davanti, accanto alla data del pasto di quel cane, la data dell’ultimo pasto del tuo.",
+        "translation": "When you find the bowl with a hole in it, slide the receipt out without tearing it. In one of the three words on the back I recognized my handwriting as a child, but it was not I who wrote it. If you recognize one of your own, write on the front, beside the date of that dog's meal, the date of your own dog's most recent meal.",
+        "id": "P1"
+      },
+      {
+        "voice": "Traps",
+        "lang": "nl",
+        "line": "Mijn dochter nam het spaarboekje uit mijn nog altijd uitgestoken hand en legde er haar kromme haarspeld in. Ik had de speld al rechtgebogen toen ze zei dat ze hem zelf zo krom had gemaakt. Ze nam hem terug en boog hem om haar eigen duim. Ik wachtte nog een tijdje met mijn hand open.",
+        "translation": "My daughter took the savings book out of my still outstretched hand and put her bent hairpin in it. I had already straightened the pin when she said that she herself had bent it that way. She took it back and bent it around her own thumb. I waited a little longer with my hand open.",
+        "id": "P2"
+      },
+      {
+        "voice": "Yvon",
+        "lang": "nl",
+        "line": "Als je die twaalf dollar ooit op je rekening terugvindt, hoef je niet te bestellen wat ik voor mijn hond kocht. Na zijn dood at ik de kip zelf, en pas bij mijn derde bestelling durfde ik om meer zout te vragen. Ik had die kip al honderden keren geroken en wist nog niet hoe ik die zelf het liefst at.",
+        "translation": "If you ever find those twelve dollars back in your account, you need not order what I bought for my dog. After his death I ate the chicken myself, and only with my third order did I dare to ask for more salt. I had smelled that chicken hundreds of times already and still did not know how I myself preferred to eat it.",
+        "id": "P3"
+      },
+      {
+        "voice": "Gloria",
+        "lang": "ca",
+        "line": "Em vaig cremar amb la teva sopa molt abans que l'aprenguessis a fer. Avui n'he tastat una cullerada freda i no m'ha agradat gens. Quan me'n facis, serveix-me-la calenta.",
+        "translation": "I burned myself with your soup long before you learned to make it. Today I tasted a cold spoonful of it and didn't like it at all. When you make me some, serve it to me hot.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Giulia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Traps",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Yvon",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "ca",
+  "line": "Em vaig cremar amb la teva sopa molt abans que l'aprenguessis a fer. Avui n'he tastat una cullerada freda i no m'ha agradat gens. Quan me'n facis, serveix-me-la calenta.",
+  "translation": "I burned myself with your soup long before you learned to make it. Today I tasted a cold spoonful of it and didn't like it at all. When you make me some, serve it to me hot."
+}
