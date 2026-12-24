@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T00:00:00.000Z",
+  "summonedAt": "2026-12-24T00:00:52.238Z",
+  "summonedAtLocal": "2026-12-24T07:00:52.238+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Nicole Horner",
+    "Guida Gusmão",
+    "Nino Sarratore",
+    "Paulina Escobar"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Nicole Horner",
+      "text": "J’ai pris le nom de Nicole Horner, du film Les Diaboliques. J’ai dans ma poche le reçu d’un repas qu’on ne m’a pas livré. J’ai une brûlure au palais, au même endroit qu’hier, mais aujourd’hui je n’ai encore rien mangé. Si le banquet arrive, je voudrais servir la première assiette."
+    },
+    {
+      "voice": "Guida Gusmão",
+      "text": "Tomei o nome de Guida Gusmão, do filme A Vida Invisível. Tenho o cartão bancário que minha mãe me deixou. Quando compro comida com ele, o dinheiro só sai da conta depois que a minha cadela engole. Nicole, gostaria que você servisse a ela alguma coisa que minha mãe se recusava a comprar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nino Sarratore",
+      "text": "Ho preso il nome di Nino Sarratore, da L’amica geniale. Nello specchio Hello Kitty Mahakali mi ha mostrato le mani del cuoco di ieri. Il mio cane ha ancora addosso l’odore di quelle mani, anche dopo che l’ho lavato. Ho qui il grembiule del cuoco e vorrei restituirglielo senza che nessuno gli chieda di cucinare. Guida, se la tua cagna non ingoia, chi paga il cuoco?"
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "He tomado el nombre de Paulina Escobar, de La muerte y la doncella. Traigo una copa que graba en su base el nombre de cada desconocido que bebe de ella, aunque esa persona nunca haya tenido nombre. Ayer un hombre rompió conmigo porque el nombre que apareció era el de su hermano. Nino, si viene el cocinero, quiero que beba de mi copa sin que aparezca nada."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Uno de los camareros me ha pedido agua. Le he preguntado su nombre antes de darle la copa, para que no beba como un desconocido. Dice que su madre todavía no sabe que va a tener un hijo. Le he dejado beber y ahora me pide que no dé la vuelta a la copa, ni siquiera cuando él se haya marchado."
+    },
+    {
+      "voice": "Guida Gusmão",
+      "text": "Nino, pago do meu bolso. Uma vez paguei e, três dias depois, a conta da minha mãe também foi debitada: a cadela tinha desenterrado o pedaço de carne. Nicole, minha mãe comprava filé para si e só dava as aparas à cadela. Se houver filé neste banquete, pode pôr um pedaço no chão, sem usar o primeiro prato?"
+    },
+    {
+      "voice": "Nino Sarratore",
+      "text": "Grazie, Guida. Ho chiesto a un cameriere dove si siede il cuoco per mangiare. Mi ha chiesto se il cuoco era invitato. Gli ho dato la mia sedia da portargli. Il grembiule glielo restituisco io, quando lo vedo seduto."
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "J’ai posé un morceau de filet par terre pour la chienne. J’ai servi le reste sur la première assiette, à la place que Nino a donnée au cuisinier. J’ai demandé au serveur de ne pas lui dire ce que l’assiette allait décider. J’ai peur qu’il se force à finir."
+    },
+    {
+      "voice": "Nino Sarratore",
+      "text": "Ho restituito il grembiule al cuoco mentre era seduto. L’ha piegato con la parte sporca all’interno e se l’è messo in tasca. Mi ha chiesto se poteva portare a casa il resto della carne. Gli ho portato della carta per avvolgerla; mi stava già venendo da chiedergli di restare finché arrivavano gli astronomi."
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "Quand le cuisinier a cessé de mâcher, je n’ai plus senti ma brûlure. J’allais lui demander de reprendre une bouchée pour voir si elle revenait. Je lui ai tenu ouvert le papier que Nino lui avait apporté."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Le he explicado al cocinero lo que hace mi copa antes de darle agua. Para que dejáramos de ser desconocidos, me ha pedido que le cuente algo de mí. Le he contado que el hombre que ayer no quiso volver a verme me había prestado dinero y que aún se lo debía. El cocinero ha bebido sin decirme nada de sí mismo; si hay un nombre nuevo en el fondo, no pienso mirarlo."
+    },
+    {
+      "voice": "Guida Gusmão",
+      "text": "Obrigada, Nicole. A cadela engoliu o filé e o dinheiro saiu da conta. Agora ela está procurando as aparas debaixo da cadeira do cozinheiro. Segurei a coleira; não quero que os astrônomos a encontrem comendo aparas pelo chão."
+    },
+    {
+      "voice": "Guida Gusmão",
+      "text": "Pedi que servissem as aparas à presidente no segundo prato. O garçom não quis aceitar meu cartão porque aquela carne já tinha sido paga; mandei pesar as aparas mesmo assim. A cadela não está olhando para o prato: continua cheirando o lugar do tapete de onde ele as tirou."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Un astrónomo ha encontrado polvo de vidrio bajo mi copa. Le he preguntado si con ese polvo puede averiguar si se ha grabado un segundo nombre sin mirar la base; dice que para calcularlo le hace falta el primer nombre. He pedido a otro camarero que me busque al muchacho que bebió antes que el cocinero. Me ha preguntado cómo se llama."
+    },
+    {
+      "voice": "Nicole Horner",
+      "text": "Un astronome m’a offert de l’argent pour mon reçu. Je lui ai expliqué qu’il concernait un repas qui n’avait jamais été livré ; il m’a répondu que c’était la date qui l’intéressait. Je le lui ai vendu. Avec cet argent, j’ai acheté du pain, et j’en ai déjà mangé un morceau pendant que le serveur cherchait de quoi imprimer le nouveau reçu."
+    },
+    {
+      "voice": "Nino Sarratore",
+      "text": "Gli astronomi volevano comprargli il grembiule. Il cuoco gliel’ha fatto annusare da vicino, poi se l’è rimesso in tasca. Mi ha chiesto di tenere fermo il mio cane solo finché non fosse uscito col suo cartoccio. Quando l’ho lasciato andare, è salito sulla sedia del cuoco invece di corrergli dietro."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the owner of every interval between every pair of events, and a birthday that has never occurred. One being, not two. I have ordered an enormous banquet at precisely the interval between the beginning of one universe and the beginning of another. Neither universe has been informed."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first course is being served in a dining room larger than either universe. I have appointed a billion unborn guests as waiters. Nicole, you may serve the first plate. The plate shall decide on which side of its surface the first universe is allowed to begin."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The first universe has begun beneath the plate. Its astronomers are reporting a white porcelain sky and an extraordinary smell. The cook is still chewing. I have asked a delegation of its astronomers to attend the banquet and have set out a plate on which the second universe may make an entirely different decision."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The delegation of astronomers has arrived, and they have observed the crumbs on the carpet with more interest than the universe above them. I have commissioned a new celestial atlas of the undersides of banquet chairs. The second universe is still refusing to begin. I have ordered another course and invited the dog to chair the astronomical society."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The second universe has started under the cook's empty chair. To my delight, the chair is now what astronomers in both universes call the north star. The dog has occupied it. I have asked all the musicians to leave and commissioned a thousand different birthdays for the chair, each on a different day. I have no intention of blowing out the candles."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina Escobar",
+      "text": "I would like to hear the boy attempt it, even though he cannot see the glass."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nino Sarratore",
+      "text": "I am fond of the chairs that evade the astronomers. I wonder what part of the house the chair's shadow falls across."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nicole Horner",
+      "text": "I think I would rather serve the minty soup than the one actually eaten. The wrong taste is delightful."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Guida Gusmão",
+      "text": "I like the card becoming an implement in the act of paying. I wonder whether it becomes thinner."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Nino Sarratore",
+        "lang": "ca",
+        "line": "La filla del cuiner va demanar una cadira com la del seu pare i li van dir que només en tenien de les que no surten als mapes. En va comprar una, però a casa ja no hi cabia el cistell de la roba. Va posar el cistell a terra. Quan el seu pare va arribar, no va haver d’apartar res per seure.",
+        "translation": "The cook’s daughter asked for a chair like her father’s and they told her they only had the kind that don't appear on maps. She bought one, but at home there was no longer room for the laundry basket. She put the basket on the floor. When her father arrived, he didn’t have to move anything aside to sit down.",
+        "id": "P1"
+      },
+      {
+        "voice": "Nicole Horner",
+        "lang": "pl",
+        "line": "W muzeum wnuczka znalazła mój paragon za obiad, którego mi nie przyniesiono. Z tym paragonem poszła do restauracji i podano jej zupę. Wieczorem po raz pierwszy poczułam jej smak: miętowy. Dopiero następnego dnia wnuczka mi powiedziała, że o tej porze myła już zęby.",
+        "translation": "In the museum my granddaughter found my receipt for a meal that they had not brought me. She went to the restaurant with that receipt and was served soup. In the evening I tasted it for the first time: minty. Only the next day did my granddaughter tell me that at that time she was already brushing her teeth.",
+        "id": "P2"
+      },
+      {
+        "voice": "Paulina Escobar",
+        "lang": "ru",
+        "line": "Моя правнучка отнесла бокал к стекольщику и попросила стереть все имена. Она ждала на улице, а сын остался у прилавка, пока мастер читал надписи вслух. По дороге домой мальчик спросил, можно ли ему взять себе имя, которое мастер не сумел произнести. К тому времени его уже стёрли.",
+        "translation": "My great-granddaughter took the glass to a glassworker and asked him to erase all the names. She waited on the street, while her son stayed at the counter as the craftsman read the inscriptions aloud. On the way home, the boy asked whether he could take for himself the name that the craftsman had been unable to pronounce. By then it had already been erased.",
+        "id": "P3"
+      },
+      {
+        "voice": "Guida Gusmão",
+        "lang": "pt",
+        "line": "Quando minha filha herdou o cartão, a cadela já não tinha dentes. Minha filha raspou a gordura seca do tapete com a borda do cartão, e a cadela comeu. O saldo chegou a zero antes de elas terminarem. Minha filha continuou raspando.",
+        "translation": "When my daughter inherited the card, the female dog no longer had teeth. My daughter scraped the dried fat off the carpet with the edge of the card, and the female dog ate it. The balance reached zero before they were finished. My daughter kept scraping.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nicole Horner",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Paulina Escobar",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Guida Gusmão",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nino Sarratore",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pl",
+  "line": "W muzeum wnuczka znalazła mój paragon za obiad, którego mi nie przyniesiono. Z tym paragonem poszła do restauracji i podano jej zupę. Wieczorem po raz pierwszy poczułam jej smak: miętowy. Dopiero następnego dnia wnuczka mi powiedziała, że o tej porze myła już zęby.",
+  "translation": "In the museum my granddaughter found my receipt for a meal that they had not brought me. She went to the restaurant with that receipt and was served soup. In the evening I tasted it for the first time: minty. Only the next day did my granddaughter tell me that at that time she was already brushing her teeth."
+}
