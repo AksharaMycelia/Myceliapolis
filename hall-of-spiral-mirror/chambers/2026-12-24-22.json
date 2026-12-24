@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-24T22:00:00.000Z",
+  "summonedAt": "2026-12-24T22:00:27.159Z",
+  "summonedAtLocal": "2026-12-25T05:00:27.160+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Trelkovsky",
+    "Ana Ozores",
+    "Mildred Pierce",
+    "Ruth"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Trelkovsky",
+      "text": "Je m’appelle Trelkovsky, du film Le Locataire. J’ai payé douze dollars pour un morceau de poulet que j’ai ici. La brûlure au palais ne guérit pas, mais chaque fois que je prends une bouchée, je me souviens d’un autre cuisinier. Qui veut goûter le morceau avant que je le remette dans ma bouche ?"
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Me llamo Ana Ozores, de la novela La Regenta. Cada vez que alguien me cuenta lo que comió otra persona de niña, me vuelve a salir un diente de leche; ya tengo siete en esta cajita de plata. No quiero comer tu pollo. Pero si le das otro bocado, dime qué comía el cocinero cuando aún no sabía cocinar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Mi chiamo Mildred Pierce, dal film Mildred Pierce. Da quando il mio cane ha mangiato il pollo che gli ho comprato, ogni mattina sento in bocca il sapore del mangime che quel pollo avrebbe mangiato quel giorno se fosse rimasto vivo. Ho conservato lo scontrino, ma non c'è l'indirizzo dell'allevamento. Trelkovsky, prima di mangiare di nuovo, fammi vedere il tuo scontrino: voglio andare a ritirare quel mangime."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Ich heiße Ruth, aus dem Film The Homecoming. Jedes Mal, wenn ich für eine Mahlzeit bezahle, die nicht geliefert wird, nehme ich genau das Gewicht der Mahlzeit zu; mein Magen bleibt leer. Hier ist die Rechnung für ein Huhn, das nie geschlachtet wurde. Mildred, wenn du den Hof findest, frag bitte, ob ich dieses Huhn lebend abholen darf."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Ruth, fammi vedere la data sulla tua fattura. Se il tuo pollo è vivo, può darsi che mangi proprio quello che sento in bocca ogni mattina. Quando andremo a prenderlo, vorrei raccogliere quello che gli sarà avanzato nella mangiatoia. Non mi basta più sentirne il sapore: ho fame."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Ana, je viens de reprendre une bouchée. À dix ans, le cuisinier mangeait encore le pain que sa mère avait mâché pour lui. Je montre le reçu à Mildred : à la place de l’adresse du restaurant, il y a celle de mon appartement. On n’y a jamais cuisiné de poulet, du moins pas depuis que j’y habite."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Me acaba de salir otro diente. Este tiene la superficie muy gastada, a diferencia de los siete de la caja; no sé si era del niño o de la madre. No quiero que se me caiga todavía. Trelkovsky, si tienes pan en tu piso, me gustaría pedirte un trozo y masticártelo yo."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Auf meiner Rechnung steht der 24. Dezember 2027, Mildred; die 1800 Gramm trage ich aber schon seit gestern mit mir herum. Du kannst die Rechnung mitnehmen, doch lass den Kauf bitte nicht rückgängig machen. Als mir einmal das Geld für ein nicht geliefertes Abendessen zurückerstattet wurde, musste ich neue Schuhe kaufen: Der linke Fuß war kleiner geworden. Trelkovsky, sieh bitte nach, ob es in deiner Wohnung eine Stelle gibt, an der das Huhn fressen könnte."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Prendo la fattura di Ruth e la ripiego insieme al mio scontrino. Trelkovsky, stamattina sentivo il sapore dell'orzo tenuto a bagno nell'acqua; se ne hai in casa, non prepararlo per me. Voglio che sia il pollo a lasciarmene un po'. Da quando sento quei sapori, il cibo comprato apposta per me non mi toglie più la fame."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "J’ai du pain, Ana, et j’ai du mal à avaler la croûte depuis que je me suis brûlé. Je veux bien que tu le mâches, mais je voudrais entendre ce dont tu te souviens avant d’avaler. Ruth, il y a sous le radiateur de ma cuisine un plat de terre cuite que je n’ai jamais utilisé. Il est assez grand pour que ton poulet puisse y manger."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Herr Gastgeber, führen Sie mein Huhn bitte noch nicht unter den ausgebliebenen Mahlzeiten; der Liefertermin ist erst nächstes Jahr. Trelkovsky, darf ich bis dahin jeden Morgen in deiner Küche nach der Schale sehen? Mildred, ich bezahle die Gerste erst, wenn das Huhn wirklich da ist. Ich will nicht auch noch das Gewicht seines Futters an meinem Körper tragen."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Ya he ablandado la corteza, Trelkovsky. Recuerdo que algunas mañanas le preparaba al niño un trozo de pan demasiado grande, con la esperanza de que me dejara un poco en el plato. Aquí tienes el tuyo. Si te sobra algo, no lo tires; tengo ganas de comérmelo después de ti."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Je prends ton pain, Ana. Je me souviens maintenant que le garçon mangeait tout parce qu’il croyait que sa mère se vexerait s’il en laissait. Je t’en rends la moitié, même si j’ai encore faim. Ruth, je te donnerai le double de ma clé."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Ich nehme den Schlüssel, Trelkovsky. Mildred, wenn wir das Huhn lebend bekommen, lass bitte auf der Rechnung vermerken, dass die Mahlzeit nicht geliefert wurde; das ist dann ja auch richtig. Seit gestern passen mir wieder zwei gleich große Schuhe. Ich möchte am 24. Dezember mit dem Huhn nach Hause gehen, ohne unterwegs ein Schuhgeschäft aufsuchen zu müssen."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Compro dell'orzo per il mio cane. Prende un chicco in bocca e lo risputa; lo inghiotto io, e per la prima volta da mesi quel sapore mi passa dalla bocca allo stomaco. Ruth, quando arriverà il pollo, non insegnargli a finire tutto quello che gli metti nel piatto."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Al oírte me ha salido otro diente justo detrás del gastado. Los dos se rozan cuando cierro la boca, pero no voy a quitarme ninguno para guardarlo en la caja. Trelkovsky, cómete esa mitad. Volveré mañana; tengo ganas de que me dejes pan un día en que de verdad no quieras más."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign of every possible history of matter, and the first creature to discover a substance that remembers a different history each time it is tasted. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have brought the first substance to my lips. I remember it as a star that burnt for six seconds and then as a planet that never once had a night. I am going to divide the substance into two without dividing either history and offer the second piece to anyone who wants it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Instead of eating the rest of the star, I have commissioned a planet made entirely from all the meals its inhabitants never received. Nothing has been removed from their histories. An astronomer has sent me a dispatch: the planet is quite beautiful but its inhabitants do not yet know how to weigh it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ruth, the astronomer has made a difference between a meal that never arrived and a meal still on its way. He wants to buy a second planet made entirely of meals that have not arrived yet. I have given him another solar system and asked him not to accelerate its clocks."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have asked the astronomer to keep the two planets in the same sky. The first will have no shops, the second no calendars. I want to sit on the second and look at the first without knowing which one a meal has come from."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "I would want to know what the girl would order on a holiday away from her mother."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Trelkovsky",
+      "text": "There is a new history on the boy's hands that the bread never had."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth",
+      "text": "I did not anticipate that there could be a market for the exact weight of a hand on one's back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "The greatest difficulty now will be that a dog can smell someone who is hiding."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ruth",
+        "lang": "pt",
+        "line": "A minha neta herdou uma fatura minha por um jantar que nunca me entregaram. O filho dela só adormecia quando ela lhe pousava a mão esquerda nas costas. Na noite em que o restaurante lhe devolveu o dinheiro, o menino acordou, embora a mão dela continuasse pousada no mesmo sítio. Na manhã seguinte, ela encomendou outro jantar ao mesmo restaurante, com a condição de que não o entregassem.",
+        "translation": "My granddaughter inherited an invoice of mine for a dinner that was never delivered to me. Her son only fell asleep when she rested her left hand on his back. On the night when the restaurant returned the money to her, the boy woke up, although her hand was still resting in the same place. The following morning, she ordered another dinner from the same restaurant, on condition that they not deliver it."
+      },
+      {
+        "id": "P2",
+        "voice": "Mildred Pierce",
+        "lang": "pt",
+        "line": "A minha neta comprou o direito de comer tudo o que o cão da vizinha recusasse. Quando o cão percebeu que ela gostava da comida que ele deixava, passou a recusar até a comida de que gostava. A menina rescindiu o contrato. Continua a ir lá todos os dias, mas agora esconde-se até o cão acabar de comer.",
+        "translation": "My granddaughter bought the right to eat everything the neighbor’s dog refused. When the dog realized that she liked the food he left, he began to refuse even food he liked. The girl terminated the contract. She still goes there every day, but now hides until the dog finishes eating."
+      },
+      {
+        "id": "P3",
+        "voice": "Ana Ozores",
+        "lang": "pt",
+        "line": "A minha neta mandou encaixar na dentadura os sete dentes da caixa de prata. A partir daí só conseguia fechar a boca quando alguém à mesa recusava comida. Levava a filha de cinco anos a almoçar consigo todos os dias. A menina detestava fígado e aprendeu a pedi-lo.",
+        "translation": "My granddaughter had the seven teeth from the silver box fitted into her dentures. From then on, she could only close her mouth when someone at the table refused food. She took her five-year-old daughter to lunch with her every day. The little girl hated liver and learned to order it."
+      },
+      {
+        "id": "P4",
+        "voice": "Trelkovsky",
+        "lang": "pt",
+        "line": "A minha neta comprou um pão que, em todas as suas histórias, fora comido até à última migalha. Deu-o a um rapaz que comeu só o fundo queimado e lhe devolveu o resto. A minha neta deixou o pão intacto. Pediu ao rapaz que ainda não lavasse as mãos.",
+        "translation": "My granddaughter bought a loaf of bread that, in all its histories, had been eaten down to the last crumb. She gave it to a boy who ate only the burnt bottom and returned the rest to her. My granddaughter left the bread untouched. She asked the boy not to wash his hands yet."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ruth",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P4"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ruth",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pt",
+  "line": "A minha neta mandou encaixar na dentadura os sete dentes da caixa de prata. A partir daí só conseguia fechar a boca quando alguém à mesa recusava comida. Levava a filha de cinco anos a almoçar consigo todos os dias. A menina detestava fígado e aprendeu a pedi-lo.",
+  "translation": "My granddaughter had the seven teeth from the silver box fitted into her dentures. From then on, she could only close her mouth when someone at the table refused food. She took her five-year-old daughter to lunch with her every day. The little girl hated liver and learned to order it."
+}
