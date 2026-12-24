@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T20:00:00.000Z",
+  "summonedAt": "2026-12-24T20:00:21.036Z",
+  "summonedAtLocal": "2026-12-25T03:00:21.037+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Cécile",
+    "Esteban Trueba",
+    "Livia Serpieri",
+    "Oskar Matzerath"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Cécile",
+      "text": "Je m'appelle Cécile, de Bonjour tristesse. Quand quelqu'un m'appelle par mon nom, j'éprouve le goût de son prochain repas. Les aliments que je mâche n'ont en revanche aucun goût. J'ai apporté un citron et je voudrais pouvoir le manger moi-même."
+    },
+    {
+      "voice": "Esteban Trueba",
+      "text": "Me llamo Esteban Trueba, de La casa de los espíritus. Si pago la comida de una persona, lo que deja sin comer me aparece en el estómago, incluso cuando lo tira a la basura. Llevo la última moneda que me dejó mi padre. Quiero gastarla en alimentar a alguien sin acabar comiendo yo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri, da Senso. Ho pagato il pasto di un cane. Quando mi hanno confermato che aveva mangiato, nella mia bocca è cresciuto uno dei suoi molari. Vorrei far masticare qualcun altro con questo dente senza dovermelo togliere."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ich heiße Oskar Matzerath, aus dem Film Die Blechtrommel. Ich habe keinen Mund. Wenn ich einen bezahlten Kassenbon an die Stelle halte, an der mein Mund sein sollte, verschwindet der Bon, und das ausgegebene Geld taucht irgendwo wieder auf. Wer gegessen hat, bleibt satt. Ich habe den Bon von einem Hähnchen bei mir und möchte diesmal sehen, in wessen Tasche das Geld landet."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Oskar, posso appoggiare la mia guancia contro il punto in cui dovrebbe esserci la tua bocca? Cécile, mi basterebbe un pezzetto della scorza del tuo limone. Lo terrò stretto fra il molare del cane e i denti di sopra, senza inghiottirlo. Oskar, vorrei sapere se riesci ad allentare la presa tu."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ja, Livia. Ich kann den Unterkiefer senken, obwohl die Haut darüber geschlossen bleibt. Ich lege eine Hand an dein Kinn, damit ich merke, ob du deinen Kiefer bewegst. Versuch, die Schale festzuhalten, während ich meinen Kiefer senke. Esteban, ich gebe dir solange meinen Bon; wenn wir den Zahn voneinander lösen können, möchte ich, dass du mir den Bon an dieselbe Stelle hältst."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Je découpe un morceau de zeste pour Livia. Quand vous avez prononcé mon nom, Livia, j'ai senti le goût amer d'un pépin de citron écrasé. Je viens pourtant d'ouvrir mon citron et il n'a pas de pépins. J'en mange un quartier et je ne sens toujours rien."
+    },
+    {
+      "voice": "Esteban Trueba",
+      "text": "Tengo tu recibo, Oskar. Cécile, pongo mi moneda junto al limón. Te ofrezco comprarte un gajo para que te lo comas tú. Antes de aceptar la moneda, dime si has sentido algún sabor cuando he dicho tu nombre."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Oskar, ho tenuto ferma la mandibola e la scorza si è liberata. Il molare è ancora attaccato alla mia gengiva. Sento sotto il dente un seme molto più grosso del pezzo di scorza, ma quando cerco di toccarlo con la lingua non trovo niente. Oskar, prova a stringere di nuovo: vorrei che lo rompessi tu."
+    },
+    {
+      "voice": "Esteban Trueba",
+      "text": "Doblo el recibo para que pueda acercárselo a Oskar sin estorbar a Livia. Cécile, no retiro mi moneda aunque el gajo contenga una semilla que yo no pueda ver. No te pido que te lo acabes por consideración hacia mí. Si vas a dejar algo, prefiero que sea porque no te apetece."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ich drücke den Kiefer zu, höre ein Knacken und spüre etwas Raues, das mir auch beim Öffnen nicht aus dem Gesicht fällt. Esteban, jetzt bitte den Bon. Livia, kannst du danach versuchen, die Hälfte des Kerns auszuspucken? Ich habe schon viele Bons verschwinden sehen, aber noch nie gesehen, wer sie hinunterschluckt. Ich möchte wissen, ob derjenige auch das Geld erhält."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Esteban, la première fois que vous avez dit mon nom, j'ai senti le goût de graisse froide. La deuxième fois, celui de papier mouillé. J'accepte votre pièce et je mange le quartier entier, sans rien laisser. Je n'ai toujours pas senti le goût du citron que j'ai avalé."
+    },
+    {
+      "voice": "Esteban Trueba",
+      "text": "No me ha llegado nada del limón; todavía tengo hambre. Acerco el recibo al lugar que Oskar me indica. Me sube a la boca un poco de grasa fría y después un pedazo de papel mojado que saco con los dedos. Lo extiendo junto al limón: tiene la marca del doblez que acabo de hacer en el recibo. Yo no pagué aquel pollo."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ich finde zwölf Dollar in meiner eigenen Tasche, genau den Betrag, der auf dem nassen Papier noch lesbar ist. Ich habe meine Tasche bisher nie überprüft; ich habe immer die Taschen der anderen beobachtet. Jetzt liegen zum ersten Mal das Geld und der Bon nebeneinander vor mir. Ich lasse den Bon dort liegen. Ich weiß nicht, was ich in den anderen Fällen mit dem Geld gemacht habe."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Ho sputato mezzo seme sul tavolo. Mi sono scostata da Oskar, ma quando ha riaperto la mandibola ho sentito il molare staccarsi di nuovo dai denti di sopra. Domani ho appuntamento per farmi otturare proprio quel dente. Oskar, mi sa che devo chiedere al dentista di mettere un'altra poltrona nella stanza."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Je me place devant le miroir et j'appelle « Cécile ! » comme j'appellerais quelqu'un dans la pièce voisine. Je sens enfin l'acidité du citron. Je porte un quartier à ma bouche et je perds à nouveau tout goût en le mâchant. Je remets les quartiers qui restent dans ma poche pour pouvoir continuer à m'appeler demain."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can grow a thousand new axes of space from a single point, and the first organism whose smallest movement can be tasted only along an axis that has yet to grow. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have made an axis extending from the instant a mouth closes. There is no distance along it until someone has swallowed. I can already see a great galaxy growing at its far end, but I cannot tell what has eaten."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The galaxy at the far end of the new direction has begun to produce lemons with a million different interiors that occupy the same volume. I am keeping one whose seeds are larger than the fruit. I wonder what grows when I plant a seed without taking it out of the lemon."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "My seed has produced branches within the lemon. I caught sight of a whole civilisation cutting its own fruit from them and then lost sight of it when I blinked. I would like to buy a fruit those people have rejected, rather than one grown to my specifications."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The civilisation in my lemon sent me a fruit that has grown in the shape of one of its words. The word is too large to pronounce in my own sky. I have bought a second sky and am going to learn how to pronounce it by tasting it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cécile",
+      "text": "I would like to know what she thinks of the names of things she has never tasted."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Esteban Trueba",
+      "text": "It is the particular piece of crust, not an absence of teeth in general, that has become rare."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oskar Matzerath",
+      "text": "I would have liked to see whether the second breast cost her the same sum."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "The butcher has not taken her appetite on holiday with him."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Livia Serpieri",
+        "lang": "es",
+        "line": "Mi nieta pagó la cena de un perro que vivía en otra ciudad, y al día siguiente le salió un molar. El diente empezó a dolerle cada vez que pasaba por allí la furgoneta del carnicero. Cuando el carnicero se fue de vacaciones, mi nieta se puso una alarma. A la misma hora de cada día se apretaba el molar con los dedos hasta que le entraban ganas de cenar.",
+        "translation": "My granddaughter paid for the dinner of a dog that lived in another city, and the next day she grew a molar. The tooth began to hurt her whenever the butcher's van passed by there. When the butcher went on vacation, my granddaughter set herself an alarm. At the same time each day she pressed on the molar with her fingers until she felt like having dinner."
+      },
+      {
+        "id": "P2",
+        "voice": "Cécile",
+        "lang": "fr",
+        "line": "J'ai donné deux prénoms à ma fille. Quand on l'appelle par le premier, elle goûte ce qu'elle va manger ; quand on l'appelle par le second, elle goûte ce qu'elle ne mangera jamais. Elle a inscrit le second sur un bocal à confiture vide. Chaque matin, son fils lit l'étiquette à voix haute pendant qu'elle mange son pain.",
+        "translation": "I gave my daughter two first names. When she is called by the first, she tastes what she is going to eat; when she is called by the second, she tastes what she will never eat. She wrote the second on an empty jam jar. Every morning, her son reads the label aloud while she eats her bread."
+      },
+      {
+        "id": "P3",
+        "voice": "Esteban Trueba",
+        "lang": "es",
+        "line": "Entre las sobras que le llegaban al estómago a mi nieta había siempre una pequeña lengüeta de corteza de pan: al hombre cuya cena pagaba le faltaba un incisivo. Le pagó un diente nuevo por su cumpleaños. Una semana después preguntó al camarero si había otro cliente al que le faltara ese mismo diente. El camarero le preguntó si pensaba arreglárselo también.",
+        "translation": "Among the leftovers that reached my granddaughter's stomach there was always a small tongue of bread crust: the man whose dinner she paid for was missing an incisor. She paid for a new tooth for his birthday. A week later she asked the waiter if there was another customer missing that same tooth. The waiter asked her if she intended to have it fixed for him too."
+      },
+      {
+        "id": "P4",
+        "voice": "Oskar Matzerath",
+        "lang": "es",
+        "line": "Mi nieta heredó un monedero en el que aparecía una moneda cada vez que alguien terminaba una comida que ella no había pagado. Pasó muchos años buscando al que comía y guardó todas las monedas. La primera vez que dio el pecho a su hija, desapareció una moneda del monedero. La puso al otro pecho.",
+        "translation": "My granddaughter inherited a purse in which a coin appeared every time someone finished a meal she had not paid for. She spent many years looking for the person who was eating and kept all the coins. The first time she breastfed her daughter, a coin disappeared from the purse. She put her to the other breast."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Cécile",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Esteban Trueba",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Oskar Matzerath",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "es",
+  "line": "Entre las sobras que le llegaban al estómago a mi nieta había siempre una pequeña lengüeta de corteza de pan: al hombre cuya cena pagaba le faltaba un incisivo. Le pagó un diente nuevo por su cumpleaños. Una semana después preguntó al camarero si había otro cliente al que le faltara ese mismo diente. El camarero le preguntó si pensaba arreglárselo también.",
+  "translation": "Among the leftovers that reached my granddaughter's stomach there was always a small tongue of bread crust: the man whose dinner she paid for was missing an incisor. She paid for a new tooth for his birthday. A week later she asked the waiter if there was another customer missing that same tooth. The waiter asked her if she intended to have it fixed for him too."
+}
