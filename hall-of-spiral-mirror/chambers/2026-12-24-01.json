@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T01:00:00.000Z",
+  "summonedAt": "2026-12-24T01:00:26.463Z",
+  "summonedAtLocal": "2026-12-24T08:00:26.463+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Luísa",
+    "Hélène",
+    "Eve",
+    "Ana Ozores"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Luísa",
+      "text": "Chamo-me Luísa, de O Primo Basílio, de Eça de Queirós. Tenho no bolso um recibo de doze dólares manchado de gordura. Só o cão comeu. Hello Kitty Mahakali tem o mesmo recibo na mão, mas não tem boca. Se o censo me contar duas vezes, quero encontrar a outra mulher antes que lhe digam que já jantou."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je m'appelle Hélène, de La Femme infidèle. Chaque repas payé avec mon argent me laisse le goût de la nourriture dans la bouche, même si je ne rencontre jamais celui qui l'a mangée. J'ai apporté mon chéquier. Je voudrais manger quelque chose dont je n'aurais pas déjà senti le goût en le payant."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Eve",
+      "text": "Ich heiße Eve, aus All About Eve. Seit ich einmal einen Hund gefüttert habe, riecht meine rechte Hand für ihn selbst nach dem Waschen noch nach Huhn. Ich habe meinen Haustürschlüssel dabei. Wenn mich Ihre Zählung verdoppelt, möchte ich wissen, ob der Hund uns am Geruch unterscheiden kann. Ich hoffe, dass er es nicht kann."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Me llamo Ana Ozores, de La Regenta. Al salir de mi casa, la pared se cerró detrás de mí y me quedé con el picaporte en la mano. Mi hija estaba en la cocina. En el espejo veo a Catalina de Médicis junto a una puerta sin picaporte. Quiero volver a casa por esa puerta."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Luísa, je vous signe un chèque de douze dollars pour le dîner de l'autre femme, mais ne l'encaissez qu'après le repas. Demandez-lui de m'inviter. Je ne veux pas qu'elle me dise ce qu'elle a commandé et je voudrais être assise assez loin d'elle pour ne pas voir son assiette."
+    },
+    {
+      "voice": "Luísa",
+      "text": "Encontrei uma mulher com o meu vestido e um recibo igual ao meu. O empregado do restaurante recusou-se a servi-la, porque o recibo indica que o jantar já foi levantado. Ela aceita a sua proposta, Hélène, e pede que se sente de costas para ela. Vou guardar o cheque até que a veja mastigar alguma coisa."
+    },
+    {
+      "voice": "Eve",
+      "text": "Ich habe mich ein zweites Mal zählen lassen. Die andere Eve hat keinen Schlüssel; ich habe ihr meinen gegeben. Mein Hund riecht an ihrer rechten Hand und setzt sich vor sie. Dasselbe tut er bei mir, aber er hebt zusätzlich seine linke Pfote. Ich habe sie gefragt, ob sie ihm beigebracht hat, die Pfote zu geben. Bei mir hat er das noch nie getan."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "He colocado el picaporte en la puerta que custodia Catalina. Encaja. Mi hija está lavando un plato y me pide que no haga ruido al entrar, porque acaba de dejarme dormida en el dormitorio. Me he quitado los zapatos. No quiero despertarla."
+    },
+    {
+      "voice": "Eve",
+      "text": "Die andere Eve erinnert sich an den Abend mit dem Huhn. Sie stand vor meiner Haustür und sah durch das Glas, wie der Hund mir die Pfote gab. An diese Bewegung erinnere ich mich nicht, wohl aber an ein Geräusch an der Tür. Ich hielt es für Regen. Ich habe ihr gesagt, dass sie den Schlüssel behalten kann, und sie gebeten, heute Abend durch dieselbe Tür hereinzukommen."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Al entrar he oído cerrarse la pared. La mujer que duerme en mi cama tiene el picaporte en la mano. Mi hija me pide que se lo quite para que duerma cómoda, pero tengo miedo de que entonces no pueda regresar de donde está. Le he puesto un cojín debajo del brazo."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je suis assise dos à l'autre femme. J'ai mangé un morceau de pain ; j'en sens bien la croûte et la mie, mais je n'en sens pas le goût. Luísa, n'allez pas encore à la banque. Je viens d'ouvrir le reste du pain avec les doigts pour manger la partie qui est encore chaude."
+    },
+    {
+      "voice": "Luísa",
+      "text": "Mostrei o cheque ao empregado, sem lho entregar, e ele trouxe uma sandes à mulher. Quando ela deu a primeira dentada, debrucei-me sobre a mesa para lhe ver os dentes. Perguntou-me se eu ia ficar a olhar para ela até engolir. Também me virei de costas. Hélène, o cheque fica no meu bolso."
+    },
+    {
+      "voice": "Luísa",
+      "text": "O empregado perguntou a quem devia passar a conta. A mulher respondeu «Luísa» e apoiou o papel nas minhas costas para assinar. Quis virar-me para ver a letra que tinha escrito, mas ouvi-a voltar a mastigar. Continuei sentada."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "La mujer se ha vuelto en la cama y ya no la vemos. Sólo asoma de la pared la mano que sostiene el picaporte. Mi hija le ha preguntado si quiere cenar; la mujer ha soltado el picaporte para hacerle un gesto de que espere. Lo he dejado donde ha caído, al alcance de su mano."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Le dernier morceau de pain avait un goût de moutarde. Luísa, laissez le chèque dans votre poche. Ne me dites pas s'il y avait de la moutarde dans le sandwich de l'autre femme. Je viens de demander encore du pain."
+    },
+    {
+      "voice": "Eve",
+      "text": "Die andere Eve hat aufgeschlossen, und wir haben den Hund zusammen gefüttert. Er roch an unseren rechten Händen, ließ seine Pfote aber auf meinem Schuh ruhen. Nach dem Essen bin ich vor die Glastür getreten und habe sie gebeten, mir noch nicht zu öffnen. Jetzt sehe ich, wie der Hund von innen mit der Pfote gegen das Glas schlägt, ohne dass die Frau neben ihm es bemerkt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress of all forms of multiplication, and a number whose greatest pleasure is to be miscounted. One being, not two. I have founded an empire where every census produces a new continent containing precisely the inhabitants who were counted twice."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The census is complete. There is an enormous continent occupied by a single woman who was counted two billion times. She is complaining that the census has counted only one of her dogs. I have ordered the apologies to be delivered by an equal number of ambassadors, each wearing a different hat."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The continent of the woman has requested diplomatic recognition from itself. I have granted it twice. It is now a republic with two billion embassies and a single bedroom. The ambassadors have become quite passionate about the hat of the one who fits through the bedroom door."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have counted the bedroom twice instead of counting the woman. The second bedroom occupies the same space as the first, but when the woman turns over she is facing a whole continent of hats. She has appointed the dog as her ambassador. He has eaten the census."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The empire can no longer establish its population. I have sent the ambassadors into the original counting office to count the chairs. The dog has appointed each of their hats as a separate minister. The hats have asked whether the dog would mind being counted one more time. I rather hope he doesn't."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "I hope the mustard remains on the palate long enough to enjoy the bread."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Luísa",
+      "text": "I love the signature requiring your back. I wonder what alphabet she would invent if you turned a little."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eve",
+      "text": "I like the door redesigned for his paw. I would keep both bowls filled and never insist on seeing who eats."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "Magnificent spoon. I would dearly like to put a second saucepan against another wall and see how long the handle becomes."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Ana Ozores",
+        "lang": "ca",
+        "line": "Filla meva, quan la dona de l'altra habitació va tornar a treure la mà per la paret, no va agafar el pom: ens va demanar una cullera. L'endemà ens la va tornar amb el mànec el doble de llarg. Quan fico la cullera pel lloc de la paret per on havia sortit la mà, la trec plena de sopa. Demà acostaré la meva cassola a la paret.",
+        "translation": "My daughter, when the woman in the other room put her hand through the wall again, she did not take the doorknob: she asked us for a spoon. The next day she returned it to us with the handle twice as long. When I put the spoon through the place in the wall where the hand had come out, I pull it out full of soup. Tomorrow I will move my saucepan close to the wall.",
+        "id": "P1"
+      },
+      {
+        "voice": "Hélène",
+        "lang": "de",
+        "line": "Ich hinterlasse dir das Konto, nicht den Scheck. Der steckt noch in Luísas Tasche. Falls du beim Zähneputzen plötzlich Senf schmeckst, spuck noch nicht aus. Geh in die Küche und such dir ein Stück Brot.",
+        "translation": "I leave you the account, not the check. It is still in Luísa's pocket. If you suddenly taste mustard while brushing your teeth, do not spit it out yet. Go into the kitchen and find yourself a piece of bread.",
+        "id": "P2"
+      },
+      {
+        "voice": "Eve",
+        "lang": "de",
+        "line": "Meine Enkelin hat den Griff der Glastür so weit nach unten versetzt, dass der Hund sie öffnen kann. Er öffnet die Tür am Abend, geht aber nicht hinaus. Seit einer Woche stellt sie den zweiten Napf vor die Tür; am Morgen findet sie beide leer.",
+        "translation": "My granddaughter has moved the handle of the glass door so far down that the dog can open it. He opens the door in the evening but does not go outside. For a week she has been putting the second bowl outside the door; in the morning she finds both empty.",
+        "id": "P3"
+      },
+      {
+        "voice": "Luísa",
+        "lang": "pt",
+        "line": "Deixei à minha neta a conta que a mulher assinou nas minhas costas. Ela tentou copiar a assinatura, mas não conseguiu fazer a última letra. Quando me debrucei para apanhar um pedaço de pão, ela apoiou o papel nas minhas costas. A última letra saiu-lhe igual à do original.",
+        "translation": "I left my granddaughter the bill that the woman signed on my back. She tried to copy the signature, but could not make the last letter. When I leaned forward to pick up a piece of bread, she rested the paper on my back. Her last letter came out identical to the one in the original.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Eve",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Luísa",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pt",
+  "line": "Deixei à minha neta a conta que a mulher assinou nas minhas costas. Ela tentou copiar a assinatura, mas não conseguiu fazer a última letra. Quando me debrucei para apanhar um pedaço de pão, ela apoiou o papel nas minhas costas. A última letra saiu-lhe igual à do original.",
+  "translation": "I left my granddaughter the bill that the woman signed on my back. She tried to copy the signature, but could not make the last letter. When I leaned forward to pick up a piece of bread, she rested the paper on my back. Her last letter came out identical to the one in the original."
+}
