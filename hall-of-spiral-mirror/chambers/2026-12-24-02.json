@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T02:00:00.000Z",
+  "summonedAt": "2026-12-24T02:04:45.010Z",
+  "summonedAtLocal": "2026-12-24T09:04:45.010+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Marie",
+    "Pedro",
+    "Emmi",
+    "Paulo Honório"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Marie",
+      "text": "Je m'appelle Marie, d’après Une affaire de femmes. Catherine de Médicis, dans mon miroir, a le plan de ma maison d'aujourd'hui devant elle. J'en ai un autre dans ma poche, gravé dans un cristal : celui d'hier, avant que je fasse le tour de la maison. Il y avait une chambre de plus. J'ai oublié qui y dormait. Puis-je déposer mon cristal sur votre siège du côté du public et venir le chercher du côté de l'orchestre ?"
+    },
+    {
+      "voice": "Pedro",
+      "text": "Me llamo Pedro, de Los olvidados. Hello Kitty Mahakali se está comiendo un trozo de pollo delante de mí. No veo por dónde le entra. He traído la caja vacía del pollo que se comió mi perro anoche. Desde entonces, cada vez que abro la caja, llaman a mi puerta; siempre es un repartidor distinto y ninguno trae nada. ¿Puedo abrirla en su palco? Quiero encontrar al que vino anoche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Emmi",
+      "text": "Ich heiße Emmi, aus Angst essen Seele auf. Ich habe von meiner Mutter ein Sparbuch geerbt. Wenn ich Geld abhebe, nimmt irgendwo ein Hund zu; sein neues Gewicht steht unter der Buchung. Ich habe ihn noch nie gesehen. Pedro, darf ich bei Ihnen bleiben, wenn Sie die Schachtel öffnen?"
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Chamo-me Paulo Honório, do romance São Bernardo. Quando alguém come com dinheiro que saiu da minha conta, encontro debaixo da minha língua aquilo que essa pessoa deixou no prato. Tenho no bolso um guardanapo com três espinhas de peixe que tirei da boca esta manhã. Pedro, gostaria de experimentar a sua caixa antes que alguém mande servir comida nesta sala. Quero saber se consigo entrar na ópera sem ter de cuspir durante o espetáculo."
+    },
+    {
+      "voice": "Pedro",
+      "text": "Emmi, quédese conmigo. Paulo, puede levantar la tapa, no hay comida. Los repartidores han sacado sus teléfonos: casi todos tienen una foto de mi perro comiendo. Uno solo me ha preguntado si llegó a comerse el pollo. Anoche cerré la puerta con el pie para que el perro no se escapara. Le he pedido a ese muchacho que espere."
+    },
+    {
+      "voice": "Marie",
+      "text": "Je suis entrée par l'orchestre. Le cristal est là, à portée de main, mais je n'ose pas encore le reprendre. Les musiciens ont posé leurs manteaux sur un petit lit dans la chambre disparue. Je reconnais le couvre-lit, c'est moi qui l'ai changé hier. Pedro, puis-je montrer cette chambre à votre livreur ? Je voudrais lui demander s'il y a déjà apporté un repas."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Levantei a tampa. Quando o rapaz perguntou pelo cão, apareceu debaixo da minha língua um pedaço de pele de frango, já frio. Não sei se veio do prato do seu cão, Pedro. Pus a pele junto das três espinhas no guardanapo. Marie, se encontrar um prato no quarto, não o mande lavar ainda. Gostaria de saber se aquilo que aparece na minha boca também desaparece do prato."
+    },
+    {
+      "voice": "Emmi",
+      "text": "Ich habe einen Euro abgehoben und dem Jungen gegeben. Er hat die Münze noch in der Hand, und im Sparbuch steht schon das neue Gewicht: 8,46 Kilo. Fast ein halbes Kilo mehr. Pedro, wissen Sie, wie schwer Ihr Hund ist? Ich möchte ihn wiegen, bevor ich noch einmal Geld abhebe."
+    },
+    {
+      "voice": "Marie",
+      "text": "J'ai repris mon cristal en maintenant la porte ouverte avec le pied. Paulo, sous le petit lit j'ai trouvé une assiette avec une fourchette et un morceau de poulet froid auquel il manque un bout de peau. Je l'ai laissée là. À présent il y a une rue entière entre le lit et le seuil. Je n'ai pas bougé le pied."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Marie, ia pedir-lhe que encostasse a pele no pedaço de frango. Ao ouvir que havia um garfo, pensei que a pessoa podia tê-la separado de propósito. Não vou mandá-la de volta para o prato. Dobrei o guardanapo e voltei para a minha cadeira no camarote; começa a aparecer outra coisa debaixo da minha língua, mas desta vez não quero interromper ninguém para descobrir o que é."
+    },
+    {
+      "voice": "Pedro",
+      "text": "Emmi, el mío pesaba tres kilos ayer. He contestado al muchacho que el perro sí comió y he cerrado la caja. Es el único repartidor que se ha quedado. Ha visto su moto en la calle que comunica con el cuarto de Marie. Lleva otro pedido allí desde anoche y quiere ir a buscarlo antes de que se enfríe. No le he preguntado para quién era."
+    },
+    {
+      "voice": "Emmi",
+      "text": "Dann ist es wohl nicht Ihr Hund, Pedro. Ich bin hinter dem Jungen auf die Straße gegangen. Vor einer Tierarztpraxis konnte ich durch die Glastür einen Hund auf einer Waage sehen; die Anzeige stand bei 8,46. Die Frau neben ihm erklärte der Tierärztin, dass er seit gestern kein Wasser mehr lassen könne. Ich möchte den Jungen fragen, ob er mir den Euro zurückgibt."
+    },
+    {
+      "voice": "Emmi",
+      "text": "Der Junge hat mir den Euro zurückgegeben. Ich habe ihn wieder eingezahlt; im Sparbuch steht immer noch 8,46. Jetzt sitze ich in der Praxis, und die Frau hat mir den Hund auf den Schoß gelegt, weil sie nach ihrem Geld sucht. Sie hat nicht genug. Auf meinem Sparbuch ist genug, aber ich habe es ihr noch nicht gesagt."
+    },
+    {
+      "voice": "Pedro",
+      "text": "El segundo pedido era la cena del muchacho. Su nombre estaba escrito en la bolsa, pero no la había abierto porque en el teléfono todavía aparecía una dirección a la que llevarla. He puesto mi caja cerrada sobre el asiento de la moto para que la use de mesa. Cuando he sacado el teléfono para hacerle una foto, me ha pedido que espere a que termine."
+    },
+    {
+      "voice": "Marie",
+      "text": "J'ai calé la porte avec mon cristal à la place de mon pied. Sur le téléphone du garçon, j'ai reconnu le numéro de ma maison, mais pas le nom de la rue. Sur le plan que Catherine de Médicis tient dans le miroir, il n'y a plus de porte donnant sur la rue. J'attends que le garçon ait fini son repas pour lui demander de me raccompagner."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Vi o pessoal comprando bilhetes e me surpreendi calculando quanto custaria pagar a todos os espectadores para que limpassem bem os pratos. Não seria para lhes dar de comer, mas para eu poder ouvir a nota. A coisa debaixo da minha língua era um pedacinho de pão e acabei de comê-lo. Vou esperar aqui pela música, mesmo que tenha de abrir de novo o guardanapo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect who can design a palace with a million mutually perpendicular entrances, and a door that is jealous of the staircase. One being, not two. I have begun an opera house where the same seat is the royal box in one geometry and the conductor's podium in another. The audience and the orchestra will arrive through different dimensions."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Marie, the crystal may be placed on the seat. Pedro, I have opened the doors to the entire audience, and the royal box is yours. The conductor has raised his hands. A second orchestra has entered from inside the crystal, and is tuning in a room that no longer exists."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The orchestra inside the crystal has found an additional musician whose instrument occupies an enormous distance inside the room. The very act of moving his bow extends the palace by another wing. We shall not ask him to finish the movement. I have turned the royal box ninety degrees and discovered a city beyond its armrest."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The city beyond the armrest has asked us to stop expanding its streets. I have stopped the bow where it is. The musician is directly above an avenue a century long. A little further along the avenue, the audience have found a box office that sells tickets to the note he has not yet played."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have decided to place the box office at the other end of the bow. The ticket sellers have become the orchestra, and the audience have extended the city while looking for their seats. I am going to move the entire opera house away and leave the audience with the street they have made. The conductor has not yet lowered his hands."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Emmi",
+      "text": "I would like to know whom you would rather hear calling you, the woman or the veterinarian."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulo Honório",
+      "text": "I am interested in the chocolate bought specifically to be tasted elsewhere, and I hope she picked your favourite."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marie",
+      "text": "I am fond of the street that survived the performance. I wonder what her mother can hear in the street before the bell rings."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Pedro",
+      "text": "The thickness of the page has pleased me more than its photograph or caption. I hope the daughter picked a very good knife."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Marie",
+        "lang": "it",
+        "line": "Mia nipote ha tolto il cristallo da sotto la porta per lavare il pavimento. Adesso deve attraversare una strada per andare nella camera di sua madre. Sua madre le ha chiesto di suonare prima di entrare. Mia nipote le ha comprato un campanello, senza rimettere il cristallo al suo posto.",
+        "translation": "My granddaughter took the crystal out from under the door to wash the floor. Now she has to cross a street to go into her mother's room. Her mother asked her to ring before entering. My granddaughter bought her a doorbell, without putting the crystal back in its place.",
+        "id": "P1"
+      },
+      {
+        "voice": "Pedro",
+        "lang": "it",
+        "line": "Ho lasciato a mia figlia una fotografia del ragazzo scattata quando aveva già mangiato. È finita in un libro di scuola sotto la didascalia «Un ragazzo che aspetta da mangiare». Mia figlia ha staccato la pagina e l'ha infilata sotto la scatola che usa come tavolino. Le mancava proprio quello spessore per poter tagliare il pane senza far rovesciare il bicchiere.",
+        "translation": "I left my daughter a photograph of the boy taken when he had already eaten. It ended up in a schoolbook under the caption ‘A boy who is waiting for something to eat.’ My daughter pulled out the page and slipped it under the box she uses as a little table. She was missing precisely that thickness in order to cut the bread without knocking over the glass.",
+        "id": "P2"
+      },
+      {
+        "voice": "Paulo Honório",
+        "lang": "it",
+        "line": "Mia nipote ordinò un cioccolatino, e lo pagai io. Lo lasciò intatto sul piattino e attese che mi comparisse sotto la lingua. Quando le proposi di prenderne un altro, ordinò un caffè, questa volta per sé.",
+        "translation": "My granddaughter ordered a chocolate, and I paid for it. She left it untouched on the saucer and waited for it to appear under my tongue. When I suggested she get another one, she ordered a coffee, this time for herself.",
+        "id": "P3"
+      },
+      {
+        "voice": "Emmi",
+        "lang": "de",
+        "line": "Du erbst neben meinem Sparbuch auch eine Rechnung der Tierärztin und die Telefonnummer einer Frau. Ich habe mit der Tierärztin ausgemacht, dass ich erst nach dem Tod des Hundes zahlen muss. Das Telefon hat heute dreimal geklingelt; jedes Mal war ich enttäuscht, dass es jemand anders war.",
+        "translation": "Along with my savings book, you inherit a bill from the veterinarian and a woman's telephone number. I arranged with the veterinarian that I would only have to pay after the dog's death. The telephone rang three times today; each time I was disappointed that it was someone else.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Pedro",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Paulo Honório",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Emmi",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "de",
+  "line": "Du erbst neben meinem Sparbuch auch eine Rechnung der Tierärztin und die Telefonnummer einer Frau. Ich habe mit der Tierärztin ausgemacht, dass ich erst nach dem Tod des Hundes zahlen muss. Das Telefon hat heute dreimal geklingelt; jedes Mal war ich enttäuscht, dass es jemand anders war.",
+  "translation": "Along with my savings book, you inherit a bill from the veterinarian and a woman's telephone number. I arranged with the veterinarian that I would only have to pay after the dog's death. The telephone rang three times today; each time I was disappointed that it was someone else."
+}
