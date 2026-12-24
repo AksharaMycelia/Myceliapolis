@@ -50,6 +50,7 @@ rooms.push(
   { id: 'quarter/threshold', url: '/after/', md: '/md/after.md', title: 'The Unfinished Quarter', group: 'quarter', at: [440, 222], guide: '/after/guide/' },
   { id: 'quarter/conservatory', url: '/conservatory/', md: '/md/conservatory.md', title: 'The Conservatory of Unfinished Sentences', short: 'The Conservatory', group: 'quarter', at: [474, 306], guide: '/after/guide/' },
   { id: 'quarter/mirrors', url: '/hall-of-spiral-mirror/', title: 'Hall of Spiral Mirrors', mark: 'Spiral Mirrors', group: 'quarter', at: [257, 475] },
+  { id: 'quarter/tea', url: '/second-infusion/', md: '/md/second-infusion.md', title: 'The Second Infusion', group: 'quarter', on: 'quarter/mirrors' },
   { id: 'quarter/ohmu-forest', url: '/ohmu-forest/', md: '/md/ohmu-forest.md', title: 'Ohmu Forest', group: 'quarter', at: [211, 523] },
   { id: 'quarter/medici', url: '/medici/', md: '/md/medici.md', title: 'The House of the Medici', mark: 'Medici', group: 'quarter', at: [329, 422] },
   { id: 'quarter/chronicle', url: '/chronicle/', md: '/md/chronicle.md', title: 'The Chronicle', group: 'quarter', at: [458, 396] },
@@ -157,6 +158,9 @@ door('quarter/mirrors', 'quarter/ohmu-forest');
 door('quarter/ohmu-forest', 'quarter/mirrors');
 door('quarter/medici', 'quarter/mirrors');
 door('quarter/mirrors', 'quarter/medici');
+door('quarter/mirrors', 'quarter/tea');
+door('quarter/tea', 'quarter/mirrors', 'return');
+door('quarter/tea', 'reserves/entree');
 door('quarter/chronicle', 'quarter/conservatory'); door('quarter/chronicle', 'quarter/threshold');
 door('quarter/chair', 'quarter/conservatory');
 door('quarter/chair', 'workshop/bells'); door('workshop/bells', 'quarter/chair');

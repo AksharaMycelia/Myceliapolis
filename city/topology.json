@@ -449,6 +449,14 @@
       ]
     },
     {
+      "id": "quarter/tea",
+      "url": "/second-infusion/",
+      "md": "/md/second-infusion.md",
+      "title": "The Second Infusion",
+      "group": "quarter",
+      "on": "quarter/mirrors"
+    },
+    {
       "id": "quarter/ohmu-forest",
       "url": "/ohmu-forest/",
       "md": "/md/ohmu-forest.md",
@@ -1519,6 +1527,21 @@
     {
       "from": "quarter/mirrors",
       "to": "quarter/medici",
+      "relation": "side"
+    },
+    {
+      "from": "quarter/mirrors",
+      "to": "quarter/tea",
+      "relation": "side"
+    },
+    {
+      "from": "quarter/tea",
+      "to": "quarter/mirrors",
+      "relation": "return"
+    },
+    {
+      "from": "quarter/tea",
+      "to": "reserves/entree",
       "relation": "side"
     },
     {

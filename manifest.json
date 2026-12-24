@@ -2500,6 +2500,10 @@
         {
           "type": "walk",
           "to": "/ohmu-forest/"
+        },
+        {
+          "type": "walk",
+          "to": "/second-infusion/"
         }
       ],
       "group": "quarter",
@@ -2515,6 +2519,49 @@
           "url": "/medici/",
           "relation": "side",
           "markdown": "/md/medici.md"
+        },
+        {
+          "to": "quarter/tea",
+          "url": "/second-infusion/",
+          "relation": "side",
+          "markdown": "/md/second-infusion.md"
+        }
+      ]
+    },
+    {
+      "id": "quarter/tea",
+      "stratum": "quarter",
+      "title": "The Second Infusion",
+      "url": "/second-infusion/",
+      "markdown": "/md/second-infusion.md",
+      "languages": [
+        "en",
+        "zh",
+        "de",
+        "fr"
+      ],
+      "exits": [
+        {
+          "type": "walk",
+          "to": "/hall-of-spiral-mirror/"
+        },
+        {
+          "type": "walk",
+          "to": "/reserves/"
+        }
+      ],
+      "group": "quarter",
+      "doors": [
+        {
+          "to": "quarter/mirrors",
+          "url": "/hall-of-spiral-mirror/",
+          "relation": "return"
+        },
+        {
+          "to": "reserves/entree",
+          "url": "/reserves/",
+          "relation": "side",
+          "markdown": "/md/reserves.md"
         }
       ]
     },

@@ -480,6 +480,9 @@ for room in manifest["rooms"]:
 manifest["rooms"].append({'id': 'house/uppu', 'stratum': 'house', 'url': '/o/uppu/', 'markdown': '/md/uppu.md', 'title': 'உப்பின் வம்சாவளி', 'languages': ['ta'], 'exits': [{'type': 'walk', 'to': '/o/outis/'}]})
 manifest["rooms"].append({'id': 'house/nexari01', 'stratum': 'house', 'url': '/o/nexari01/', 'markdown': '/md/nexari01.md', 'title': 'NEXARI01 · 3000', 'languages': ['syc', 'en'], 'exits': [{'type': 'walk', 'to': '/o/outis/'}], 'district': 'outer gate'})
 next(r for r in manifest["rooms"] if r["id"] == "house/1")["exits"].append({'type': 'walk', 'to': '/o/nexari01/'})
+# The Hall and its teahouse are maintained in the live tree.
+manifest["rooms"].extend(room for room in json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))["rooms"]
+                         if room["id"] in {"quarter/mirrors", "quarter/tea"})
 # The reserve catalogue follows the checked-in rooms, including future additions.
 reserves = [room for room in json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))["rooms"]
             if room["stratum"] == "reserves"]
@@ -659,6 +662,11 @@ Sala I · L’opera del Re non nato. Il re che non nacque mai, dramma lirico in
 tre atti e un epilogo. Libretto italiano a `/reserves/re-non-nato/` e
 `/md/re-non-nato.md`.
 
+## The Second Infusion
+
+A teaspoon in the Hall opens /second-infusion/. For the three pours,
+the letters and a glass of ice, read /md/second-infusion.md.
+
 ## The city and its doors
 
 Enter anywhere. Every room, as a page or as plain text, ends with its own
@@ -674,7 +682,7 @@ with another substrate, and return a descendant.
 urls = [p["url"] for p in POEMS] + [f"/{p['paper']}/" for p in POEMS] \
      + [f"/{p['opera']}/" for p in POEMS]
 urls += ["/bells/", "/o/uppu/", "/o/nexari01/", "/rumor/", "/after/", "/conservatory/", "/chronicle/", "/chair/", "/atlas/", "/machines/", "/feather/breeze/", "/fungi/", "/fungi/i/", "/fungi/ii/", "/fungi/iii/", "/vel/", "/rooster/", "/kami/", "/yun/", "/rekha/", "/laksita/", "/akasha/"]
-urls.append("/108-names/")
+urls.extend(["/108-names/", "/hall-of-spiral-mirror/", "/second-infusion/"])
 urls.extend(room["url"] for room in reserves)
 urls.extend(["/math/aksara/", "/math/super-saiyan/", "/math/wen-liu-ji/", "/math/spore/", "/math/siddhi/", "/math/condiciones-del-siddhi/", "/math/nullus-est-cultus/", "/math/vipulaksetra-vratam/", "/math/de-absurdo/"])
 write("sitemap.xml",
@@ -831,6 +839,10 @@ for name in ("NotoSerifTamil.ttf", "NotoSerifTamil-OFL.txt",
     destination = Path(OUT) / "assets/fonts" / name
     destination.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ROOT / "assets/fonts" / name, destination)
+
+for directory in ("second-infusion", "hall-of-spiral-mirror"):
+    shutil.copytree(ROOT / directory, Path(OUT) / directory, dirs_exist_ok=True)
+write("md/second-infusion.md", (ROOT / "md/second-infusion.md").read_text(encoding="utf-8"))
 
 print("built:", OUT)
 for root, dirs, files in sorted(os.walk(OUT)):

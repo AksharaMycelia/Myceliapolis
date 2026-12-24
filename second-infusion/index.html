@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1514">
+<title>The Second Infusion · 二泡 · Myceliapolis</title>
+<meta name="description" content="An old guest has left five things on the table. Pour again to find out where they came from.">
+<link rel="icon" href="/favicon.svg">
+<link rel="canonical" href="https://myceliapolis.com/second-infusion/">
+<link rel="alternate" type="text/markdown" href="../md/second-infusion.md">
+<link rel="preload" href="night.webp" as="image">
+<link rel="stylesheet" href="room.css">
+<script type="module" src="room.mjs"></script>
+<!-- city:head --><link rel="stylesheet" href="/css/city-doors-1.css"><!-- /city:head -->
+</head>
+<body>
+<main id="room">
+  <div class="landscape" aria-hidden="true"></div>
+  <header>
+    <a href="/hall-of-spiral-mirror/" class="back"><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M29 8H2m7-6L2 8l7 6"/></svg>Hall of Spiral Mirrors</a>
+    <button id="reset" hidden>Start over</button>
+  </header>
+  <section id="intro">
+    <div class="kicker"><svg viewBox="0 0 55 28" width="55" height="28" aria-hidden="true"><path d="M1 25Q18 21 26 13T53 2Q47 18 25 14M23 16Q15 15 11 4Q23 5 23 16M24 16Q35 15 43 24Q29 26 22 17M28 13 45 6M15 8l7 7m4 3 12 4"/></svg>Myceliapolis</div>
+    <h1>The Second<br><i>Infusion</i><svg class="seal" role="img" aria-label="二泡" viewBox="0 0 36 66">
+      <rect x="1" y="1" width="34" height="64" rx="3" fill="#a83823" stroke="#d97351"/>
+      <path stroke-width="1" d="M4 4h28v58H4z"/>
+      <path stroke-width="2.1" d="M11 14l14-1M8 25l20-1M9 35l3 3M8 42l3 2M9 53l4-7M19 33q-1 6-5 9M18 37h9q0 12-2 12l-2-1M17 41h6v5h-6v7q0 3 4 3h5q3 0 3-5M17 46h6"/>
+    </svg></h1>
+    <p>When you come home, what do you recognize without remembering it?</p>
+    <button class="pour" id="enter" hidden>Pour the first infusion</button>
+    <noscript><a href="../md/second-infusion.md">Read the leaves in plain text</a></noscript>
+  </section>
+  <section id="table" hidden>
+    <nav aria-label="Infusions" id="stages">
+      <button>First</button><button>Second</button><button>Third</button>
+      <button id="ice"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="m3 7 10-4 10 5-1 11-10 4-9-5ZM3 7l10 5 10-4m-10 4-1 11"/></svg>Ice</button>
+    </nav>
+    <div id="page"></div>
+  </section>
+  <footer id="colophon"><span></span>A teahouse by Zagreus</footer>
+</main>
+<dialog aria-labelledby="letterTitle">
+  <form method="dialog"><button aria-label="Close letter" id="close">×</button></form>
+  <h2 id="letterTitle"></h2>
+  <p id="address"></p>
+  <div id="inherited" hidden><div class="label">Enclosed by a visitor</div><blockquote dir="auto"></blockquote></div>
+  <label for="reply" class="label">Your reply</label>
+  <textarea rows="5" id="reply" maxlength="600" dir="auto" placeholder="Leave a few words…"></textarea>
+  <p class="fine">Saved drafts stay in this browser. A link carries only this invitation and the reply below. Anyone with the link can read it.</p>
+  <div class="actions"><button id="save" class="pour">Save here</button><button id="share">Copy letter link</button><button id="forget">Erase draft</button></div>
+  <p id="notice" role="status"></p>
+  <input id="manual" aria-label="Copy this address" readonly hidden>
+</dialog>
+<!-- city:doors --><nav class="city-doors" lang="en" aria-label="Doors"><span>Doors</span><a href="/reserves/" lang="fr">Les Réserves du Louvre</a><a href="/atlas/#quarter-tea">City map</a><a href="/md/second-infusion.md">Plain text</a></nav><!-- /city:doors -->
+</body>
+</html>
