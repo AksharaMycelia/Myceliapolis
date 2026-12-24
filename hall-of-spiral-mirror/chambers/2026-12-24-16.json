@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-24T16:00:00.000Z",
+  "summonedAt": "2026-12-24T16:05:26.281Z",
+  "summonedAtLocal": "2026-12-24T23:05:26.281+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Regina Giddens",
+    "Gino Costa",
+    "Ana Ozores",
+    "Medea"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Regina Giddens",
+      "text": "Je m'appelle Regina Giddens, nom emprunté au film The Little Foxes. J'ai gardé le ticket du poulet que j'ai fait livrer à mon chien pour douze dollars. Après avoir avalé le dernier morceau, il m'a regardée pendant une seconde avant de s'éloigner. Je voudrais que cette seconde ait duré toute une matinée. Je ne veux pas qu'il revienne me regarder."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Mi chiamo Gino Costa, nome preso dal film Ossessione. Possiedo una cassa che paga il pranzo a una donna che non conosco. Quando lei mastica, sento la mia lingua muoversi. Ho provato a togliere i soldi dalla cassa e non me lo ha permesso. Regina, vorrei che durasse un'intera mattina quell'unico istante in cui la donna decide se accettare il piatto, senza che debba affatto aspettare. Vorrei capire se per quella mattina posso avere la lingua soltanto mia."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Me llamo Ana Ozores, nombre tomado de la novela La Regenta. Cuando alguien pronuncia mi nombre por primera vez, recuerdo lo último que esa persona ha comido. Catalina de Médici, a quien veo en el espejo, me acaba de llamar por mi nombre y no recuerdo nada. Conservo la pulsera que me puso una enfermera al nacer. Quisiera que el instante en que aquella enfermera me nombró hubiera durado lo suficiente para que volviera a tener hambre, sin que a ella le hubiera faltado ni un segundo para atenderme."
+    },
+    {
+      "voice": "Medea",
+      "text": "Ich nenne mich Medea, nach dem Film Medea von Pier Paolo Pasolini. Meine leere Pappschachtel wiegt genau so viel wie das, was mein Hund von seiner letzten Mahlzeit noch nicht verdaut hat. Ich möchte, dass die Zeit von der Bezahlung bis zur Lieferung dreißig Jahre gedauert hat, ohne dass der Hund auch nur eine Sekunde länger auf sein Essen warten muss. Ich möchte die Hände haben, die ich mit dreißig Jahren weniger Geld gehabt hätte."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "He dejado un trozo de pan delante del espejo de Catalina. Si acepta comerlo y decide que la primera vez que me nombró ya había durado hasta después de comer, tendré un recuerdo del pan. He escrito en el reverso de mi pulsera que no recuerdo nada de Catalina. Quiero saber si, cuando cambie mi recuerdo, creeré lo que yo misma he escrito."
+    },
+    {
+      "voice": "Medea",
+      "text": "Ana, als ich meine Hand neben deine Armband halten wollte, habe ich gemerkt, dass ich die Finger nicht mehr alle gerade bekomme. Die Lieferantin hat außerhalb ihrer eigenen Zeit keine dreißig Jahre gearbeitet. Ich schon. Ich habe in einer Fabrik Schachteln gefaltet und kann meine jetzt mit einer einzigen Bewegung schließen. Hello Kitty Mahakali hält sie mir offen, während ich mit der anderen Hand hineinfühle. Sie wiegt noch vierzig Gramm."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Je me souviens maintenant d'être restée assise jusqu'au passage du facteur, alors que mon chien me regardait toujours. J'avais la bouche entrouverte. Gino, je viens de trouver entre deux de mes dents un morceau de peau de poulet. Je croyais lui avoir donné tout le poulet. C'était peut-être ce morceau-là qu'il regardait depuis si longtemps."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Regina, ho trovato l'indirizzo della donna sulla ricevuta. Ha accettato di far durare una mattina l'attimo in cui decideva se mangiare. Ora ricordo di aver mangiato un'arancia quella mattina e di essermi incastrato un seme fra i denti. Ho aspettato che lei cominciasse a masticare per liberarmene. Non mi era nemmeno venuto in mente di provare con la mia lingua."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Il denaro pagato dalla stella è entrato nella cassa. Ho cercato di darlo alla donna, ma nemmeno questa volta la cassa mi ha lasciato prendere il denaro. Ha già pagato il pranzo della donna per i prossimi dieci anni. Mi sono messo a calcolare quante mattine avrei potuto avere la lingua soltanto mia se lei acconsentisse a prolungare e vendere ciascuno di quegli attimi. Non le ho ancora mostrato il conto."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Catalina no ha querido mi pan. Ha vendido a alguien el tiempo que tardó en nombrarme y ahora recuerdo a un desconocido tragándose una aceituna con el hueso. La inscripción de mi pulsera sigue ahí; por eso sé que el recuerdo es nuevo. Gino, yo también estoy haciendo cuentas: quiero ofrecerle dinero al comprador para que venda ese tiempo a otra persona y averiguar qué ha comido la siguiente."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "Ana, je voudrais acheter à mon chien la durée de son regard. J'ai posé le ticket par terre et le bout de peau dessus, pour lui proposer un échange. Il a mangé la peau et laissé le ticket. Je ne sais pas si je viens d'acheter cette matinée ou si je viens seulement de finir de lui donner son poulet. J'ai très envie d'écrire sur le ticket que la matinée m'appartient."
+    },
+    {
+      "voice": "Medea",
+      "text": "Die Fabrik bittet mich, ihr die dreißig Jahre zu verkaufen, aber sie will die Zeiten abziehen, in denen ich mir abends die Finger gekühlt habe. Sie möchte die Zeit auf ihre neuen Arbeiterinnen verteilen. Ich habe mir beim Falten so oft auf die Finger gebissen, dass ich beim Anblick einer ungefalteten Schachtel den Geschmack meiner Haut im Mund habe. Die Fabrik möchte auch dafür nichts bezahlen. Ich habe einer der neuen Arbeiterinnen meine Schachtel gegeben; sie hält die Hände darunter, weil sie denkt, dass noch etwas darin ist."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "He localizado a la enfermera por el número de mi pulsera. No recuerda haber pronunciado mi nombre, pero está dispuesta a venderme dos horas de aquel día, las que transcurrieron entre su almuerzo y el momento en que volvió a tener hambre. Ya las he comprado. He mordido el pan que no quiso Catalina y ahora me gustaría que la enfermera pudiera recordar esta comida mía sin tener ella que volver a comer."
+    },
+    {
+      "voice": "Regina Giddens",
+      "text": "J'ai écrit « matinée payée » sur le ticket. Je me souviens maintenant que j'avais réussi plusieurs fois à déloger le bout de peau avec ma langue. Chaque fois que mon chien commençait à détourner la tête, je l'avais remis entre mes dents pour qu'il puisse le voir. Je ne veux toujours pas perdre cette matinée."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Ho mostrato il conto alla donna. Ha deciso di ordinare una zuppa e abbiamo pranzato insieme: per la prima volta ho potuto masticare il pane mentre lei mangiava, senza sentire i movimenti della sua lingua. Quando se n'è andata ho chiesto alla cassa se potevo farle portare soltanto zuppe per i prossimi dieci anni. Non avevo più bisogno di comprare il suo tempo."
+    },
+    {
+      "voice": "Medea",
+      "text": "Ich verkaufe dem Stern die Abende bis auf den einen, an dem ich erst im Wasser merkte, dass mir die Finger gar nicht wehtaten. Damals hatte ich die Hände nur ins Wasser gelegt, weil ich das Wasser angenehm fand. Die Arbeiterin hat mir die Schachtel zurückgegeben, sie wiegt nichts mehr. Sie wollte nach Feierabend zu mir kommen, um das Falten zu lernen, und ich habe sie gebeten, stattdessen ihren Hund mitzubringen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign of every interval in which an event can happen, and the first interval which has become impatient with its own duration. One being, not two. I have granted a trillion galaxies the power to change how long any event will have lasted once it is finished. I would very much like to be invited to an occasion which they can keep making longer without prolonging the occasion itself."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have arranged for a star to take nine billion years to turn its head, although I can see it turning its head in one second. The nine billion years have become very valuable to it: it is using them to admire a color. I have given Regina's dog the same power over the duration of its glance; I have not given anyone else the right to decide how long the dog will have looked."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The star has finished its glance and now wants to be able to move in the way it learned during those nine billion years. I have made the interval detachable from what it was spent on. It has bought the interval of the woman's decision, and it is trying to learn how to peel an orange without possessing a tongue. Medea, the factory would be very interested in the hands you acquired."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have bought just the evenings in which Medea cooled her fingers, if she wishes to sell them. I am offering them to a star that has never been cool. It has already paid me an entire century of its own light to be able to rest its hands in cold water. I now want to see whether it will learn to like cold water or whether it will like the feeling of being hot again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have delivered all those evenings to the star, and it has decided to keep the interval in which it first found the water cold. It has spent the last of its light buying an evening in which the water was already cold before it had any hands. I would like to sit beside it. I cannot tell whether it is cooling its hands or has become a bath."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Regina Giddens",
+      "text": "The inherited morning has a weight in her jaw. I like that you wish her to shut her mouth, but still want to keep the last moment from becoming a story you know."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Medea",
+      "text": "I like that it was the water rather than the worker which finally undid the last fold, and the dog simply moved to your fingers to keep drinking."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gino Costa",
+      "text": "The ten years of soup run into a quarter of an hour of gum. I think that is a splendid inconvenience. I wonder which part of the accounts would have changed if you had bought her the gum yourself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "The nurse has taken the first bite as a purchase but wants the next one to be her own invention. I like the dentures as a place for that possibility to arrive."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Ana Ozores",
+        "lang": "pt",
+        "line": "A enfermeira comprou-me o instante em que mordi o pão. Tirou a dentadura e mostrou-me um dente que reconheci como meu. Não quis comprar a segunda dentada, porque queria experimentar aquele dente numa coisa que eu ainda não tivesse comido. Prendi o recibo à pulseira que te deixo.",
+        "translation": "The nurse bought from me the instant in which I bit the bread. She took out her dentures and showed me a tooth that I recognized as mine. She did not want to buy the second bite, because she wanted to try that tooth on something I had not yet eaten. I fastened the receipt to the bracelet I leave you.",
+        "id": "P1"
+      },
+      {
+        "voice": "Regina Giddens",
+        "lang": "pt",
+        "line": "A minha filha herdou a manhã que eu tinha guardado no recibo. Telefonou-me da cadeira para perguntar se podia fechar a boca, porque já lhe doía o maxilar. Pedi-lhe que a fechasse e que nunca me contasse o que o cão fez a seguir.",
+        "translation": "My daughter inherited the morning I had kept on the receipt. She phoned me from the chair to ask if she could close her mouth, because her jaw already hurt. I asked her to close it and never tell me what the dog did next.",
+        "id": "P2"
+      },
+      {
+        "voice": "Medea",
+        "lang": "pt",
+        "line": "Filha, não foi na fábrica que se desfez a última caixa que dobrei. Enchi-a de água para o cachorro da operária beber. Quando o fundo cedeu, ele começou a lamber a água que escorria entre os meus dedos.",
+        "translation": "Daughter, it was not in the factory that the last box I folded fell apart. I filled it with water for the worker's dog to drink. When the bottom gave way, he began to lick the water that was running between my fingers.",
+        "id": "P3"
+      },
+      {
+        "voice": "Gino Costa",
+        "lang": "it",
+        "line": "Ho ordinato dieci anni di zuppe per la donna che mi fa muovere la lingua quando mastica. Lei si comprava una gomma da masticare dopo pranzo. Figlia mia, mi misi a calcolare quanto le sarebbe costato quel quarto d'ora. Nella cassa troverai tutte le ricevute tranne quelle delle gomme.",
+        "translation": "I ordered ten years of soups for the woman who makes my tongue move when she chews. She would buy herself a piece of chewing gum after lunch. My daughter, I began to calculate how much that quarter of an hour would have cost her. In the chest you will find all the receipts except those for the chewing gum.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Regina Giddens",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Medea",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Gino Costa",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Regina Giddens",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Medea",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gino Costa",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "A minha filha herdou a manhã que eu tinha guardado no recibo. Telefonou-me da cadeira para perguntar se podia fechar a boca, porque já lhe doía o maxilar. Pedi-lhe que a fechasse e que nunca me contasse o que o cão fez a seguir.",
+  "translation": "My daughter inherited the morning I had kept on the receipt. She phoned me from the chair to ask if she could close her mouth, because her jaw already hurt. I asked her to close it and never tell me what the dog did next."
+}
