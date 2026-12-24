@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T04:00:00.000Z",
+  "summonedAt": "2026-12-24T04:04:36.080Z",
+  "summonedAtLocal": "2026-12-24T11:04:36.080+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Cécile",
+    "Nastassja",
+    "Livia",
+    "Gloria"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Cécile",
+      "text": "Je suis Cécile, de Bonjour tristesse. J'ai trois anciennes cicatrices sur le ventre dont je ne connais pas l'origine. Catherine de Médicis, dans ma glace, vient de me montrer trois endroits vides dans mon livret de famille. Je voudrais essayer une fin dans laquelle trois enfants me reconnaissent, sans que personne leur ait dit d'avance qui je suis."
+    },
+    {
+      "voice": "Nastassja",
+      "text": "Ich bin Nastassja Filippowna aus dem Roman Der Idiot. Meine linke Hand wird warm, wenn jemand etwas isst, das mit meinem Geld bezahlt wurde. Ich habe noch einen einzigen Geldschein. Ich suche ein Ende, in dem ich ihn jemandem geben kann, ohne je zu erfahren, wem das Essen geschmeckt hat. Cécile, ich würde gern wissen, ob du auch mit deinen Kindern essen möchtest, wenn sie dich nicht erkennen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Livia",
+      "text": "Mi chiamo Livia, da Senso. Quando firmo la ricevuta di un pasto, perdo il ricordo del suo sapore. Conservo in tasca la ricevuta di un pranzo di vent'anni fa: è l'unica che non ho firmato e ricordo ancora il sapore della carne. Nastassja, vorrei mangiare qualcosa che tu hai pagato, ma non voglio lasciarti la mia firma."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Soy Gloria, de ¿Qué he hecho yo para merecer esto? En mi cocina hay una puerta cuyo cerrojo se descorre cada vez que mi perro traga un bocado que yo he pagado. En el espejo acabo de ver a Hello Kitty Mahakali al otro lado de esa puerta. Tengo doce dólares en el bolsillo y quiero darle de cenar al perro sin que se descorra el cerrojo."
+    },
+    {
+      "voice": "Nastassja",
+      "text": "Livia, ich schenke dir den Schein. Ich möchte auch nicht wissen, ob du ihn ausgibst. Ich drehe mich um. Gloria, seit die Sänger erschienen sind, habe ich Lust bekommen, den Hund selbst zu füttern, um zu sehen, welche von unseren beiden Wirkungen eintritt. Mich erschreckt, dass ich diesen Versuch auch machen würde, wenn der Hund schon satt wäre."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Oui, Nastassja, je mangerais avec eux. J'ai trouvé au fond du vestiaire une petite chemise dont le col a été repris à la main avec le même point que celui dont j'use encore pour mes propres vêtements. Je l'ai posée sur une chaise. Je m'aperçois que j'aurais envie de servir à l'enfant qui prendrait cette chaise une meilleure part qu'aux deux autres."
+    },
+    {
+      "voice": "Livia",
+      "text": "Prendo la banconota e la piego intorno alla vecchia ricevuta. Gloria, compriamo due pezzi di carne diversi con questi soldi e lasciamo che il cane scelga per primo. Avevo pensato di ordinare lo stesso piatto di vent'anni fa, ma ho paura di mangiarlo di nuovo, anche senza firmare. Se scoprissi che non mi piace più, non saprei che farmene della ricevuta."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Compra tú los dos trozos, Livia. No te devolveré el dinero; no quiero averiguar si pagar dentro de veinte años puede abrir el cerrojo hoy. Desde que sé que hay seis millones de personas de rodillas detrás de la puerta, el cerrojo me gusta mucho más. Ya he pensado en qué cosas podría pedirles antes de dejar que se levanten."
+    },
+    {
+      "voice": "Livia",
+      "text": "Compro del pollo e del vitello. Non firmo la ricevuta nuova. Invece di usare due disegni delle corone come piatti, metto il pollo sulla ricevuta nuova e il vitello su quella di vent'anni fa. La carta vecchia ha già assorbito un po' di succo; mi accorgo che vorrei che il cane lasciasse un'altra macchia proprio nel posto dove manca la mia firma."
+    },
+    {
+      "voice": "Nastassja",
+      "text": "Ich dachte, es würde genügen, mich umzudrehen. Aber ich achte jetzt genauer als sonst auf meine linke Hand. Ich fülle eine Tasse mit heißem Wasser und halte sie mit beiden Händen fest, damit ich nicht merke, wann der Hund frisst. Cécile, darf ich mich auf einen anderen Stuhl an deinem Tisch setzen? Ich selbst habe noch nichts gegessen."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Assieds-toi, Nastassja. Il y a du pain sur ma table. Je l'avais coupé en trois en laissant une part nettement plus grosse que les autres, mais je veux maintenant te donner celle-là plutôt que d'attendre l'arrivée des enfants. Je commence à me demander si j'avais besoin qu'ils soient trois pour pouvoir en préférer un."
+    },
+    {
+      "voice": "Gloria",
+      "text": "El perro se come el pollo, lame el jugo que ha quedado en el recibo viejo y se echa; el cerrojo no se mueve. Cécile, te doy mis doce dólares si eliges a uno de los cantantes al que pediré que se levante mientras los demás siguen de rodillas. No quiero que me digas de antemano a quién elegirías. Me gustaría que te costara elegirlo."
+    },
+    {
+      "voice": "Livia",
+      "text": "Il vitello che il cane mi ha lasciato è ormai freddo. Prima di mandare giù il boccone firmo la ricevuta di vent'anni fa, nel punto che il cane ha leccato. Non so più se la carne che ho in bocca è migliore o peggiore di quella di allora. Lascio la ricevuta nuova senza firma e chiedo a Cécile un po' di sale."
+    },
+    {
+      "voice": "Gloria",
+      "text": "Dejo los doce dólares sobre la mesa de Cécile. Mi perro se ha dormido encima del extremo del manto del tenor. Le pido a Cécile que espere a que despierte para elegir al cantante. Me tranquiliza poder decir ahora que mantengo a seis millones de personas de rodillas para que duerma bien un perro."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Je passe le sel à Livia. Gloria, je glisse les douze dollars dans mon livret de famille, à la première ligne vide. J'attendrai que le chien se réveille. Je viens de commencer à chercher, parmi les chanteurs, des raisons qui me permettraient d'en préférer un, alors que je ne voulais pas que les enfants aient de raison particulière de me reconnaître, moi."
+    },
+    {
+      "voice": "Nastassja",
+      "text": "Ich lasse die Tasse los und esse das große Stück Brot. Cécile, ich möchte dich um einen Dollar aus deinem Familienbuch bitten. Nicht weil ich noch Hunger habe, sondern weil ich noch einmal für das Essen eines anderen bezahlen und genau merken möchte, wann meine linke Hand warm wird. Ich habe mein letztes Geld verschenkt, um endlich nicht mehr aufpassen zu müssen, und vermisse jetzt das Aufpassen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who owns every possible ending of every opera, and the first audience member ever to arrive after the curtain fell. One being, not two. Tonight I am opening the royal wardrobe of endings. Try anything on."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I take the ending of a coronation opera and hang it over Gloria's door. Six million singers are already kneeling on the other side; the crown will be bestowed as soon as the lock opens. I give Cécile the entire wardrobe of the royal children, including their old clothes. None has a label."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The six million have begun to compete to design the crown. I give the dog a place on the judging panel, at the level of the floor, and have the entire assembly bring its designs down to that height. Gloria, the bolt is still yours."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I open the wardrobe from the far side. Every costume from every coronation ever staged falls on the kneeling singers. They find they can swap costumes but cannot swap their singing voices. One young tenor puts on the mantle woven for the end of an opera about a star that abdicates. The mantle sweeps across the floor for a light-year. He likes it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I take off the costume of the last spectator. Under it I have been wearing the very same star's mantle. I don't ask Gloria to open the door. I sit beside the tenor on the other side and wait until the dog wakes. I have a great appetite to hear what he can sing while kneeling."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nastassja",
+      "text": "Three winters of exquisite knitting for a hand which wants something other than warmth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cécile",
+      "text": "I like that the rolls have been baked precisely alike, and still neither of you knows which one is valuable."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gloria",
+      "text": "I want to know if he sings anyway. His knees seem to have received the better commission."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia",
+      "text": "The name and the flavor are passing on different routes; I would take a bite of the apple."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Livia",
+        "lang": "it",
+        "line": "Mia nipote ha imparato a scrivere il mio nome copiandolo dalla ricevuta che avevo firmato. Le ho dato anche quella senza firma per esercitarsi, mentre mangiava una mela. Io ricordo ancora il sapore del vitello; lei ha in mano mezza mela e mi chiede se è dolce.",
+        "translation": "My granddaughter learned to write my name by copying it from the receipt I had signed. I gave her the unsigned one too, to practice on, while she was eating an apple. I still remember the taste of the veal; she is holding half an apple and asks me whether it is sweet."
+      },
+      {
+        "id": "P2",
+        "voice": "Gloria",
+        "lang": "es",
+        "line": "Mi nieta hizo arrancar la losa donde el tenor había estado arrodillado y la puso junto a la nevera. El cuenco del agua del perro cabía en uno de los huecos que habían dejado sus rodillas, pero el cuenco de la comida no cabía en el otro. Mi nieta mandó llamar al tenor para que ensanchara el hueco. Le dijo que esta vez no hacía falta que cantara.",
+        "translation": "My granddaughter had the slab where the tenor had been kneeling pulled up and put it next to the refrigerator. The dog's water bowl fit in one of the hollows his knees had left, but the food bowl did not fit in the other. My granddaughter sent for the tenor to widen the hollow. She told him that this time there was no need for him to sing."
+      },
+      {
+        "id": "P3",
+        "voice": "Nastassja",
+        "lang": "ru",
+        "line": "Я оставила тебе левую варежку, которую мне связала внучка. Когда я давала ей деньги на обед, она первым делом надевала на меня эту варежку. Едва внучка выходила за дверь, я снимала варежку, чтобы почувствовать, в какую минуту она начнёт есть. Внучка три зимы переделывала её, думая, что не угадала с размером.",
+        "translation": "I left you the left mitten that my granddaughter knitted for me. When I gave her money for lunch, the first thing she did was put this mitten on me. As soon as my granddaughter went out the door, I would take the mitten off so as to feel at what minute she would begin to eat. My granddaughter remade it for three winters, thinking that she had not guessed the size correctly."
+      },
+      {
+        "id": "P4",
+        "voice": "Cécile",
+        "lang": "es",
+        "line": "Mi nieta encontró los once dólares en mi libro de familia y compró doce panecillos iguales. Me preguntó cuál quería yo. Le pedí el que había pensado comerse ella. Me contestó que aún no lo había elegido.",
+        "translation": "My granddaughter found the eleven dollars in my family record book and bought twelve identical bread rolls. She asked me which one I wanted. I asked her for the one she had intended to eat herself. She replied that she had not chosen it yet."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Cécile",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nastassja",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Gloria",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "ru",
+  "line": "Я оставила тебе левую варежку, которую мне связала внучка. Когда я давала ей деньги на обед, она первым делом надевала на меня эту варежку. Едва внучка выходила за дверь, я снимала варежку, чтобы почувствовать, в какую минуту она начнёт есть. Внучка три зимы переделывала её, думая, что не угадала с размером.",
+  "translation": "I left you the left mitten that my granddaughter knitted for me. When I gave her money for lunch, the first thing she did was put this mitten on me. As soon as my granddaughter went out the door, I would take the mitten off so as to feel at what minute she would begin to eat. My granddaughter remade it for three winters, thinking that she had not guessed the size correctly."
+}
