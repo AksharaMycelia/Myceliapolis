@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T13:00:00.000Z",
+  "summonedAt": "2026-12-24T13:04:02.299Z",
+  "summonedAtLocal": "2026-12-24T20:04:02.299+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Livia",
+    "Rosetta",
+    "Hire",
+    "Nana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Livia",
+      "text": "Mi chiamo Livia, da Senso. Sulla lastra di vetro che ho con me c’è l’impronta della mia mano sinistra. Riconosco la cicatrice al centro del palmo, ma nell’impronta manca l’indice. Il mio indice è intatto. Nello specchio vedo Caterina de’ Medici e vorrei chiederle di posare la sua mano sull’altro lato della lastra, senza dover cambiare prima nessuna delle nostre due mani."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Me llamo Rosetta, de Rosetta. Acabo de comer; tengo grasa entre los dientes y ya no tengo hambre. Pero el recuerdo de haber pedido, esperado y comido se lo ha llevado otra persona. Tengo el recibo. Quiero invitar a esa persona a comer y sentarme a su lado. No quiero que me cuente cómo fue mi comida."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hire",
+      "text": "Je m’appelle Hire, de Monsieur Hire. Hier j’ai cassé un morceau de molaire en mangeant la croûte de mon pain. Le boulanger a annulé la vente et m’a rendu mon argent. Le pain est redevenu entier, mais il manque toujours le morceau de ma dent. J’ai racheté ce pain et je l’ai apporté ici. Je voudrais que quelqu’un en mange avec moi, en sachant ce que le boulanger ne sait pas."
+    },
+    {
+      "voice": "Nana",
+      "text": "Chamo-me Nana, de Vivre sa vie. Trouxe a caixa vazia do frango que dei ao meu cão. Os doze dólares que gastei estão novamente no meu bolso; o cão continua satisfeito. No espelho vejo Hello Kitty Mahakali. Quero comprar outra coisa com as mesmas notas sem que o meu cão volte a ter fome."
+    },
+    {
+      "voice": "Nana",
+      "text": "Hire, vendes-me um pedaço desse pão? Pago-te com as mesmas notas. Mas agora quero saber se, depois de eu comer, o padeiro ainda pode desfazer a venda que te fez ontem e decidir quais as consequências que conserva na minha boca. Ele não precisou sequer de me conhecer para me vender indiretamente o pão."
+    },
+    {
+      "voice": "Livia",
+      "text": "Hire, spezzane un pezzo e posalo sulla lastra. Lo prenderò con la sinistra; voglio offrirne un po’ a Caterina. Se il fornaio dovrà decidere quali conseguenze conservare quando annulla la tua vendita, gli chiedo di lasciarmi l’indice. Mi dà fastidio doverglielo chiedere: quell’uomo non mi ha mai vista e io non gli devo denaro."
+    },
+    {
+      "voice": "Hire",
+      "text": "Nana, je prends les douze dollars. Je coupe un morceau pour toi et j’en pose un autre sur la vitre de Livia. Je garde le quignon. Pendant que je vous écoutais, je n’ai pas cessé de penser que je pourrais peut-être demander au boulanger de me rendre ma dent au moment où l’une de vous aurait la bouche pleine."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Hire, ¿qué vas a hacer si el panadero te devuelve la muela y te quita también el recuerdo de haber deseado recuperarla mientras Nana comía? A mí no me gustaría que me devolviese el recuerdo de mi comida sin consultar a quien lo tiene. Nana, mira la hora que figura en mi recibo. Si la reconoces, no hace falta que me expliques nada. Tengo dinero para que nos sirvan dos platos."
+    },
+    {
+      "voice": "Hire",
+      "text": "Rosetta, je crois que je serais soulagé de perdre aussi ce souvenir. Je mange la mie de mon quignon et j’en laisse la croûte près des billets. J’écris sur l’un des billets : « Attendre qu’elles aient commencé à manger. » Je me rends compte que si je le retrouvais demain sans me souvenir de vous, je pourrais attendre devant une autre table."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "No quiero comprar la hora que figura en el recibo, ni siquiera si el soberano me la ofrece gratis. Hire, voy a sentarme a la mesa y pedir dos platos. Me inquieta que la persona que recuerda mi comida pueda haber visto a alguien que le gustó mientras esperaba a que le sirviesen. Si le compro esa hora, quizá me quede yo con las ganas de volver a ver a alguien a quien nunca he visto."
+    },
+    {
+      "voice": "Nana",
+      "text": "Rosetta, reconheço a hora; está impressa também na minha caixa. Sento-me contigo. O meu cão dorme debaixo da cadeira e eu já tenho o pão na boca. Hire, se pedires agora ao padeiro que te devolva o dente, não quero acordar o cão e oferecer-lhe comida só para descobrir o que aconteceu."
+    },
+    {
+      "voice": "Livia",
+      "text": "Caterina ha posato la mano dall’altro lato della lastra e poi l’ha tolta per prendere il pane. È rimasta anche la sua impronta. Da qui, il suo indice completa la mia vecchia impronta. Hire, sul retro del tuo biglietto vorrei scrivere che il fornaio non deve restituire nessun dito alla proprietaria di questa lastra. Se gli mostrassi il vetro da lontano, non vedrebbe neppure due mani."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Nana, me he alegrado al verte sentarte, y ahora no sé si reconoces mi comida o solamente la hora. Me inquieta haber dejado de necesitar que seas esa persona. He pedido que nos sirvan un plato distinto a cada una, porque tengo muchas ganas de probar lo que comas tú. Si después de comer te apetece nadar, quiero ir contigo."
+    },
+    {
+      "voice": "Livia",
+      "text": "Rosetta, vengo anch’io. Caterina ha tenuto asciutto il retro della lastra mentre lasciavo che l’onda lavasse via la mia vecchia impronta. Lei vuole tenersi la costa. Le ho dato il vetro e sono entrata in acqua; non le ho neppure chiesto di aspettare che avessi controllato se avevo ancora la cicatrice nel palmo."
+    },
+    {
+      "voice": "Nana",
+      "text": "O meu cão acorda quando me levanto, passa pela caixa sem a cheirar e vai para junto da água. No espelho, Hello Kitty Mahakali lambe a gordura do fundo da caixa. Estive prestes a dizer-lhe que já não havia nada ali. Rosetta, vou nadar contigo; deixo-lhe a caixa."
+    },
+    {
+      "voice": "Hire",
+      "text": "J’écris au verso du billet ce que Livia avait demandé. En écrivant « la propriétaire de la vitre », je regarde Caterina qui tient maintenant la vitre, et je ne change pas un mot. Je vais m’asseoir au bord de l’eau et j’y trempe ma croûte. Je peux maintenant la mâcher du côté de ma molaire cassée, mais j’ai encore envie de téléphoner au boulanger."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who owns every possible reversal of time, and the first thing in existence that enjoys becoming older. One being, not two. I have built a second universe in which the past is technically possible but has become unfashionable. I want to visit both universes without having to choose which one of them I belong to."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have sold the entire past of one planet and kept its present. Its inhabitants can still show me their scars, but the market has no injuries for sale. I have lent Hire's baker a little of that planet's time. When he reverses a transaction now, he may choose which of its consequences to keep."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The planet I sold has bought back one hour at a price I would never have expected: it offered me the entire history of its oceans in exchange. I gave it the hour. Its inhabitants are astonished to find they now have a childhood with no sea, but a sea in which they can swim. I have held onto the hour's market price. I would like to see whether a single dinner can be worth more."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have placed the whole former coastline of that ocean on the back of Livia's glass. The sea itself bought an extra hour from me and did not use it to recover the coastline. It used the hour to make a wave exactly the height of the combined hands on the glass. Now it is waiting for somebody to go swimming."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The sea has offered me the hour back because it likes the people in the water and would rather keep them for another hour. I have given it all the tides it could ever use without exchanging a single memory. I have kept one of the oceans that never existed and asked it to go swimming with me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nana",
+      "text": "This is excellent: you asked for hunger and they sold you dinner. I particularly like the customer lodging a complaint with a mouth full of the wrong purchase."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "The swimsuit pocket is a surprisingly good place to keep an old dinner. I like that your daughter has acquired a gesture before acquiring a certainty about whose hand she is holding."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia",
+      "text": "My favourite part is that the returned finger has an immediate use and that Catherine cares more about another piece of bread than the history of the hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hire",
+      "text": "A tooth as change from the baker is wonderful, and I like that its taste outlasts the meal while the old intention on the banknote is never mentioned."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Hire",
+        "lang": "nl",
+        "line": "Mijn kleindochter betaalde de bakker met het bankbiljet dat ze in mijn jas had gevonden. Als wisselgeld kreeg ze het afgebroken stuk van mijn kies. Ze hield het stukje onder haar tong tot haar dochters begonnen te eten. Het smaakte naar zout en lag er nog toen ze de borden afruimde.",
+        "translation": "My granddaughter paid the baker with the banknote she had found in my coat. As change she received the broken-off piece of my molar. She held the little piece under her tongue until her daughters began to eat. It tasted of salt and was still there when she cleared the plates.",
+        "id": "P1"
+      },
+      {
+        "voice": "Nana",
+        "lang": "es",
+        "line": "Mi nieta llevó la caja al restaurante para comprar la hora anterior a la cena del perro. Le cobraron doce dólares y salió con la boca llena de pollo. Volvió a entrar para decirles que quería el hambre que había tenido el perro, no su cena. Se lo tuvo que escribir en el recibo porque no quería escupir el pollo.",
+        "translation": "My granddaughter took the box to the restaurant to buy the hour before the dog's dinner. They charged her twelve dollars and she left with her mouth full of chicken. She went back inside to tell them that she wanted the hunger the dog had had, not its dinner. She had to write it on the receipt for them because she didn't want to spit out the chicken.",
+        "id": "P2"
+      },
+      {
+        "voice": "Rosetta",
+        "lang": "es",
+        "line": "Mi hija encontró mi recibo en el bolsillo de su bañador nuevo. Recordaba una cena junto al agua y a una mujer a quien le daba vergüenza pedir ayuda para entrar en el mar. Este verano, cuando fuimos juntas a la playa, me cogió de la mano antes de que yo se lo pidiera. No le pregunté a cuál de las dos mujeres recordaba.",
+        "translation": "My daughter found my receipt in the pocket of her new swimsuit. She remembered a dinner by the water and a woman who was embarrassed to ask for help getting into the sea. This summer, when we went to the beach together, she took my hand before I asked her to. I did not ask her which of the two women she remembered.",
+        "id": "P3"
+      },
+      {
+        "voice": "Livia",
+        "lang": "es",
+        "line": "Hija, si encuentras el vidrio en casa de Catalina, pregúntale por dónde se entra al mar, no por dónde entré yo. Cuando salí le quité con la uña del índice una miga de pan que tenía pegada al labio. Me pidió que le trajera otro pedazo.",
+        "translation": "Daughter, if you find the glass at Catherine’s house, ask her where one enters the sea, not where I entered. When I came out, I removed with the nail of my index finger a crumb of bread that she had stuck to her lip. She asked me to bring her another piece.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Nana",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Hire",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "es",
+  "line": "Mi nieta llevó la caja al restaurante para comprar la hora anterior a la cena del perro. Le cobraron doce dólares y salió con la boca llena de pollo. Volvió a entrar para decirles que quería el hambre que había tenido el perro, no su cena. Se lo tuvo que escribir en el recibo porque no quería escupir el pollo.",
+  "translation": "My granddaughter took the box to the restaurant to buy the hour before the dog's dinner. They charged her twelve dollars and she left with her mouth full of chicken. She went back inside to tell them that she wanted the hunger the dog had had, not its dinner. She had to write it on the receipt for them because she didn't want to spit out the chicken."
+}
