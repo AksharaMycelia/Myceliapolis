@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T23:00:00.000Z",
+  "summonedAt": "2026-12-24T23:05:49.058Z",
+  "summonedAtLocal": "2026-12-25T06:05:49.058+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Thérèse Raquin",
+    "Morel",
+    "Livia Serpieri",
+    "Barrett"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Je m'appelle Thérèse Raquin, du roman d'Émile Zola. J'ai apporté l'acte qui me donne la tutelle d'une fillette dont le prénom a été laissé en blanc. Tant que cette case reste vide, les dents définitives qui devraient lui pousser poussent dans ma bouche. Elle m'a demandé de lui rendre le document. Je voudrais pouvoir le lui remettre sans devoir choisir son prénom."
+    },
+    {
+      "voice": "Morel",
+      "text": "Me llamo Morel, de La invención de Morel, de Adolfo Bioy Casares. Tengo un recibo de doce dólares que acredita que un perro cenó. Cada vez que otra persona comprueba que el recibo es auténtico, siento durante un minuto el hambre que tenía aquel perro antes de comer. Quiero conservar ese minuto sin tener que convencer a nadie más de que el perro comió."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri, da Senso di Luchino Visconti. Mia madre è morta lasciando i soldi per far lavare il mio corpo dopo la mia morte. La mia pelle ha già l'odore del sapone che useranno, anche se non l'ho mai comprato. Ho portato il mio sapone: prima di uscire vorrei riuscire a sentirne l'odore sulle mie mani."
+    },
+    {
+      "voice": "Barrett",
+      "text": "Ich heiße Barrett, aus dem Film The Servant. Seit ich das Abendessen für einen fremden Hund bezahlt habe, kann ich mit der rechten Hand nur Münzen ertasten, die ich irgendwann ausgeben werde. Ich habe eine Münze dabei, die ich seit damals bei mir trage und mit dieser Hand noch nie gefühlt habe. Bevor wir auseinandergehen, möchte ich ihr Gewicht in der rechten Hand spüren, ohne sie dafür ausgeben zu müssen."
+    },
+    {
+      "voice": "Morel",
+      "text": "Durante aquel minuto el perro no sabía que iba a comer. Yo, cada vez que recupero su hambre, sé que ya comió. Si me promete que podrá recuperar intacto el minuto que me presta, también sabré de antemano cómo termina este. Préstemelo sin esa garantía, pero si para hacerlo tiene que decidir ahora dónde se formará la estrella, prefiero no recibirlo."
+    },
+    {
+      "voice": "Barrett",
+      "text": "Morel, legen Sie während dieser Minute Ihre Quittung auf meine rechte Hand, wenn Sie wollen. Ich lege meine Münze darauf, nicht um Ihnen etwas abzukaufen. Ich habe die Münze schon einmal in Papier gewickelt und nur das Papier gespürt. Ihre Quittung ist von einer Ausgabe übriggeblieben, die schon erfolgt ist."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Barrett, j'ai moi aussi un reçu, agrafé à l'acte. Hier, le dentiste m'a retiré une vieille molaire pour faire de la place à une dent de la petite. J'ai signé le consentement de la patiente et celui de la tutrice. C'est le compte de l'enfant qui a été débité. Je détache le reçu et le pose près de celui de Morel: il n'était pas à moi."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mia madre non ha scelto il sapone. Ha lasciato alla donna che mi laverà il denaro per comprarlo. Quando oggi mi lavo con il mio, l'acqua che mi scorre dalle mani ne prende l'odore, la pelle no. Barrett, quando avrà finito con la moneta, vuole passarmi questo sapone sulle mani? Da quando è morta mia madre me le sono sempre lavate da sola."
+    },
+    {
+      "voice": "Morel",
+      "text": "El minuto que me han prestado huele a moneda, no a pollo. Barrett, pongo el recibo en su mano derecha, como me pidió. Antes de que usted deposite la moneda encima, ya tengo unas ganas extraordinarias de que la gaste. No me apetece ningún alimento."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Adesso anch'io sento odore di moneta, ma soltanto sul palmo delle mani. Sul dorso c'è ancora l'altro odore. Sposto il mio sapone lontano dalle due ricevute: non lo vendo. Barrett, se accetta di lavarmi, cominci dal dorso della sinistra."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Morel, je connais cette envie: chaque fois que la petite ouvre son porte-monnaie, je lui trouve quelque chose à acheter, même si je n'en ai aucun besoin. Livia, me donneriez-vous un peu de l'eau avec laquelle Barrett vous aura lavé les mains? En bas de l'acte, mon nom est écrit à l'encre. Je voudrais essayer de l'effacer sans mouiller la case réservée à la petite."
+    },
+    {
+      "voice": "Barrett",
+      "text": "Ich lege die Münze auf die Quittung und spüre zum ersten Mal ihr Gewicht. Ich fürchte, Morel braucht jetzt nur noch einen Verkäufer zu finden. Morel, ziehen Sie bitte das Papier vorsichtig unter der Münze weg, ohne die Münze anzufassen. Mit meiner linken Hand seife ich Livias linken Handrücken ein; das Wasser fange ich für Thérèse in einem Glas auf."
+    },
+    {
+      "voice": "Thérèse Raquin",
+      "text": "Je trempe le bas de l'acte dans le verre: l'encre part, mais les lettres de ma signature restent en creux dans le papier. Je remets le document à la petite qui m'attend près de la porte, sans toucher à la case vide. Elle me ramène jusqu'à la table pour reprendre le reçu du dentiste. Elle me demande d'ouvrir la bouche; elle veut compter ce qu'elle a payé."
+    },
+    {
+      "voice": "Morel",
+      "text": "Retiro el recibo de debajo de la moneda sin tocarla. Junto a los doce dólares no figura el nombre de quien pagó. Tengo muchas ganas de escribir allí el nombre de Barrett y pedirle la moneda a cuenta de la cena que el perro ya comió. Doblo el papel por ese sitio y me lo guardo; lo que siento no ha cesado."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Barrett mi ha insaponato soltanto il dorso della sinistra, ma adesso anche la destra ha l'odore del mio sapone. Rimetto il pezzo in tasca. Ho voglia di tornare a casa e consumarlo tutto lavandomi. Non voglio che la donna che mi laverà da morta si trovi già il sapone pronto."
+    },
+    {
+      "voice": "Barrett",
+      "text": "Jetzt, da Morel die Quittung fortgenommen hat, spüre ich die Münze immer noch. Ich stecke sie mit der linken Hand in die Tasche und ihr Gewicht bleibt in meiner leeren Rechten. Zum Abschied strecke ich Morel die linke Hand entgegen. Ich weiß nicht mehr, was ich ihm mit der rechten geben würde."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can move every instant of a billion futures to any point in the past, and the first creature who has acquired a taste for the particular interval during which nothing has decided to happen. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have found a minute that belongs to a galaxy which has not yet decided where to form its first star. I have brought that minute here, without the galaxy. I would like to lend it to Morel, but I do not yet know if a minute can be spent without spending what it contains."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Morel, here is your minute. I have no guarantee that it will return to me. I have bought another hundred million minutes from galaxies that have yet to produce stars, and I have hired someone to arrange them by scent rather than by length."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The hundred million minutes have arrived in a single bottle. I uncorked it and found the scent changes whenever somebody chooses to keep something. I have put it on the table without a price. I am not certain which minutes I will smell if nobody uncorks it again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The bottle has acquired a new fragrance while still corked. I shall leave it there. I have found another empty bottle of precisely the same volume, but it weighs slightly less."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I would like to see how that perfume smells after the girl spends her own money."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Thérèse Raquin",
+      "text": "Next time she may ask for something much harder than an almond."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Morel",
+      "text": "I would love to see the baker give her some completely unfamiliar thing as change."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barrett",
+      "text": "I find the glove that was never sold more delightful than an entire treasury. I want to try it on."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Morel",
+        "lang": "it",
+        "line": "Il fornaio si fidava di mia nipote e non contava più le monete che lei gli dava. Il pane aveva lo stesso sapore, ma lei smise di avere fame. Una mattina si presentò con una manciata di bottoni e gli chiese di contarli senza dirle prima se li avrebbe accettati. Nell'attesa mangiò la crosta che le era rimasta in tasca.",
+        "translation": "The baker trusted my granddaughter and no longer counted the coins she gave him. The bread tasted the same, but she stopped being hungry. One morning she showed up with a handful of buttons and asked him to count them without telling her beforehand whether he would accept them. While waiting she ate the crust that was left in her pocket."
+      },
+      {
+        "id": "P2",
+        "voice": "Thérèse Raquin",
+        "lang": "it",
+        "line": "Sul palato di mia nipote compaiono le impronte dei denti di chiunque mangi a sue spese. Con il suo primo stipendio mi ha comprato un sacchetto di mandorle. Ne ho mangiata una; mi ha chiesto di mangiarne un'altra perché con la punta della lingua non riusciva a trovare l'impronta del mio incisivo storto.",
+        "translation": "On the palate of my granddaughter appear the impressions of the teeth of anyone who eats at her expense. With her first salary she bought me a bag of almonds. I ate one; she asked me to eat another because with the tip of her tongue she could not find the impression of my crooked incisor."
+      },
+      {
+        "id": "P3",
+        "voice": "Barrett",
+        "lang": "it",
+        "line": "Mia nipote fa la guantaia. A un uomo che veniva a provare lo stesso guanto destro da quindici anni, senza decidersi a comprarlo, ne regalò infine uno identico. L'uomo tornò il giorno dopo perché il guanto ricevuto in regalo non aveva più il peso di quello rimasto in bottega. Ora viene a provarli entrambi.",
+        "translation": "My granddaughter is a glove maker. To a man who had been coming to try on the same right-hand glove for fifteen years without making up his mind to buy it, she finally gave an identical one. The man came back the next day because the glove received as a gift no longer had the weight of the one left in the shop. Now he comes to try both on."
+      },
+      {
+        "id": "P4",
+        "voice": "Livia Serpieri",
+        "lang": "it",
+        "line": "Quando morì mia nonna, con i soldi che aveva lasciato per farsi lavare comprai il sapone meno caro. Con quel che avanzava comprai un profumo per mia figlia. La sera riconobbi l'odore delle mani di mia nonna sulla guancia della bambina. La bambina, da quel giorno, prima di lavarsi il viso mi chiede quanto è avanzato.",
+        "translation": "When my grandmother died, with the money she had left to have herself washed, I bought the least expensive soap. With what was left over, I bought a perfume for my daughter. In the evening I recognized the smell of my grandmother's hands on the little girl's cheek. From that day on, before washing her face, the little girl asks me how much was left over."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Thérèse Raquin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Morel",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Barrett",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Sul palato di mia nipote compaiono le impronte dei denti di chiunque mangi a sue spese. Con il suo primo stipendio mi ha comprato un sacchetto di mandorle. Ne ho mangiata una; mi ha chiesto di mangiarne un'altra perché con la punta della lingua non riusciva a trovare l'impronta del mio incisivo storto.",
+  "translation": "On the palate of my granddaughter appear the impressions of the teeth of anyone who eats at her expense. With her first salary she bought me a bag of almonds. I ate one; she asked me to eat another because with the tip of her tongue she could not find the impression of my crooked incisor."
+}
