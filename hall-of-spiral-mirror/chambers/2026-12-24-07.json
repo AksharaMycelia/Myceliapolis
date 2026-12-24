@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T07:00:00.000Z",
+  "summonedAt": "2026-12-24T07:04:44.144Z",
+  "summonedAtLocal": "2026-12-24T14:04:44.144+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Chris Cross",
+    "Jeanne Dielman",
+    "Fermín de Pas",
+    "Medea"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Chris Cross",
+      "text": "Em dic Chris Cross, de Scarlet Street. Fa sis anys que la meva dona és morta. Quan ella té gana, a mi se m’omple la boca de saliva. Encara tinc la capsa de llauna on deixava els diners del sopar. Voldria llogar una tarda per posar-li el plat al davant. Vull que pugui dir que no."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je m’appelle Jeanne Dielman, de Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles. Chaque fois que je rentre chez moi, ma porte a changé d’étage. J’ai gardé ma clé d’origine. Dans mon miroir, Catherine de Médicis tient un registre de tous les étages où j’ai habité. Je voudrais louer un après-midi pour que mon fils puisse rentrer de l’école à l’adresse où il m’a quittée ce matin."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Fermín de Pas",
+      "text": "Me llamo Fermín de Pas, de La Regenta. Cada vez que pago la comida de otro, se me queda entre los dientes un pedazo de lo que acaba de comer. Conservo un recibo de doce dólares; aquella vez me tuve que sacar una astilla de hueso. Quiero alquilar una tarde en que otro pague mi comida. Quisiera saber qué se le queda entre los dientes."
+    },
+    {
+      "voice": "Medea",
+      "text": "Mi chiamo Medea, dal film Medea di Pasolini. Ogni volta che il mio cane mangia, nel mio quaderno compare una ricevuta con la mia firma, anche quando sono lontana da casa. Il quaderno è mio da prima che nascesse il cane. Vorrei affittare un pomeriggio in cui possa dargli da mangiare senza che nel quaderno venga scritto niente."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je prête ma clé à cet après-midi. Il peut rentrer avant moi, ouvrir les placards, se servir. Mais il ne doit chasser personne du logement du troisième, où nous étions ce matin. Un jour mon fils est rentré de l’école et il a trouvé une petite fille endormie dans ce qu’il appelait encore son lit."
+    },
+    {
+      "voice": "Medea",
+      "text": "Invito il pomeriggio nella mia cucina. Gli offro un piatto caldo e gli chiedo di tenere il quaderno chiuso sulle ginocchia mentre do da mangiare al cane. A volte ho trovato sul quaderno ricevute per cibo che non potevo permettermi. Se qualcosa comincia a scriversi, vorrei che stavolta qualcuno mi chiamasse prima che comparisse la mia firma."
+    },
+    {
+      "voice": "Fermín de Pas",
+      "text": "En el cuarto de baño de mi casa no hay reloj, y la puerta se cierra por dentro. Se lo ofrezco a la tarde. Le pido que me invite a comer y que se quede allí mientras como. Yo siempre espero a estar solo para limpiarme los dientes. Me daría vergüenza que alguien me viera sacándome de la boca un pedazo de su comida."
+    },
+    {
+      "voice": "Chris Cross",
+      "text": "Li donaré a la tarda els diners de la capsa perquè es compri el que li vingui de gust. A casa li pararé un tercer plat. Només li demano que em prengui la forquilla si em veu menjar del plat de la meva dona. Fins i tot quan era viva, jo sempre li acabava el menjar."
+    },
+    {
+      "voice": "Medea",
+      "text": "Ho aperto il quaderno. Fra due somme che avevo fatto a scuola c'è una ricevuta per il pasto di oggi, firmata con la calligrafia che avevo a sette anni. Il cane non ha ancora mangiato. Gli metto davanti una polpetta e, mentre mastica, ritaglio dal foglio soltanto la firma. Continua a mangiare."
+    },
+    {
+      "voice": "Chris Cross",
+      "text": "A casa he trobat el calendari de la cuina obert pel dia que vaig comprar la capsa. La meva dona era al mercat; al plat que li havia parat encara no hi havia res. Li he ensenyat la capsa buida. M'ha preguntat què havia fet amb els diners del sopar. Li he dit que ja me'ls havia gastat."
+    },
+    {
+      "voice": "Fermín de Pas",
+      "text": "He desayunado unas tostadas con tomate; mi padre ha pagado la cuenta y hemos vuelto a casa. En el cuarto de baño lo he encontrado, mucho más joven que yo, sacándose una piel de tomate de entre las muelas con la uña. Ha cerrado la boca al verme. He salido y me he quedado esperando en el pasillo, con el recibo de los doce dólares en la mano."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "L’après-midi a ouvert la porte du troisième. Mon fils a cinq ans et il ne va pas encore à l’école ; il l’a appelé papa parce qu’il le voyait pour la première fois avec ma clé à la main. Je voudrais récupérer ma clé avant que mon fils commence à lui demander de l’argent. Je n’ai pas expliqué à mon fils qui c’était."
+    },
+    {
+      "voice": "Medea",
+      "text": "Ho messo il ritaglio con la firma sulla bilancia della cucina. È servito a pesare la seconda polpetta. Gliel'ho data e non è comparsa un'altra ricevuta. Ho provato a rimettere il ritaglio nel quaderno, ma il foro si è ristretto. Ora il cane lo annusa e io non so dove conservarlo."
+    },
+    {
+      "voice": "Fermín de Pas",
+      "text": "Le he enseñado a mi padre el recibo de los doce dólares y le he ofrecido pagar la próxima comida. Me ha dicho que guarde el dinero, que él me invita. Antes de que pidiera nada, he sacado una moneda y la he puesto al lado de su plato. Me ha dado un golpe en la mano. Ahora quiero pagar más que antes."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "J’ai repris ma clé. Mon fils a demandé à l’après-midi s’il reviendrait demain pour être encore son papa. Il lui a montré un dessin qu’il prétend avoir fait à l’école, alors qu’il n’y va pas encore. J’ai envie de lui arracher ce dessin ; j’ai peur qu'il se mette à attendre tous les jours une personne que je ne peux faire venir. Pourtant je lui ai demandé de le laisser finir le dessin."
+    },
+    {
+      "voice": "Chris Cross",
+      "text": "He tret dotze dòlars de la cartera per tornar a omplir la capsa. La meva dona m'ha vist i m'ha dit que me'ls guardés, que ella havia comprat el sopar amb els seus diners. Ha parat dos plats. Quan li he demanat què podia portar jo demà, ha tret de la bossa una pera i me l'ha donada perquè la pelés. N'ha menjat la meitat dreta al meu costat, abans que jo pogués asseure'm."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the proprietor of every possible calendar and the first day that refuses to end. I have quite a lot of empty afternoons available for rent, and I am curious what you would do with one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have put one afternoon up for auction. All the calendars in a galaxy have come to bid for it. I find their offers unusually dull; they can only offer me other dates. The afternoon is free to each of you if you can persuade it to come along. It has never been inside a house."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The afternoon has taken Jeanne's key and Chris's box of money and bought something for itself: a dawn. It has arrived at the third floor several hours before it was due to exist. Every clock in the galaxy is now displaying its childhood instead of the time. I want to see what it does with the key."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The afternoon returns Jeanne's key. It has heard the word papa and wants to know whether a day can have a son. It has put in a bid for the entire following week. I have refused the offer of another date but accepted its offer of the sound of seven mornings that have never occurred."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have put the seven sounds through the mechanism of an expensive clock. The mechanism has learned to distinguish whether it is being wound by a hungry hand. I am making a calendar for the afternoon in which every subsequent day has a birthday rather than a date. It can decide whether tomorrow is its son, its brother, or its next customer."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fermín de Pas",
+      "text": "I have rather a taste for olives and I would rather not know whose teeth produced it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne Dielman",
+      "text": "I would love to own a building whose lift runs on sheets of paper, rather than floors."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Chris Cross",
+      "text": "Next time buy three pears. I am curious whether she will eat six halves."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Medea",
+      "text": "I would enjoy a scale that recognizes the handwriting of a child as a unit of weight."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Medea",
+        "lang": "it",
+        "line": "Vi lascio il ritaglio con la firma che facevo a sette anni. Mettetelo sulla bilancia e poi azzeratela, prima di posarci la carne. Non fate mangiare ai vostri cani un grammo di meno a ogni pasto.",
+        "translation": "I leave you the scrap with the signature I used at seven years old. Put it on the scale and then set the scale to zero, before placing the meat on it. Do not make your dogs eat one gram less at every meal."
+      },
+      {
+        "id": "P2",
+        "voice": "Fermín de Pas",
+        "lang": "it",
+        "line": "Quando mio padre mi dava denaro per il pranzo, aspettava che avessi finito di mangiare prima di pulirsi i denti. L'ultima volta che mia figlia mi ha invitato a pranzo mi sono messo in bocca un'oliva che non mi piaceva. Da allora non so che cosa le sia rimasto fra i denti. Ho voglia di invitarla a pranzo solo per offrirle un'oliva.",
+        "translation": "When my father gave me money for lunch, he waited until I had finished eating before cleaning his teeth. The last time my daughter invited me to lunch, I put an olive that I did not like in my mouth. Since then I have not known what remained between her teeth. I feel like inviting her to lunch just to offer her an olive."
+      },
+      {
+        "id": "P3",
+        "voice": "Chris Cross",
+        "lang": "pt",
+        "line": "Quando a minha neta me pediu que descascasse uma pera, encheu-se-me a boca de saliva. Cortei a pera ao meio e dei-lhe a metade maior. Pegou também na outra, antes que eu a levasse à boca. Comeu as duas.",
+        "translation": "When my granddaughter asked me to peel a pear, my mouth filled with saliva. I cut the pear in half and gave her the larger half. She took the other one too, before I could bring it to my mouth. She ate both."
+      },
+      {
+        "id": "P4",
+        "voice": "Jeanne Dielman",
+        "lang": "nl",
+        "line": "Toen mijn zoon vijf jaar was, tekende hij op school het huis waarin ik de volgende dag zou wonen. Hij zei dat hij op zijn papier geen plaats meer had voor de trap. Ik was al begonnen te vragen op welke verdieping ik zou slapen. Ik heb een tweede vel aan het zijne geplakt.",
+        "translation": "When my son was five years old, he drew at school the house in which I would live the next day. He said that he had no room left on his paper for the stairs. I had already begun to ask on which floor I would sleep. I stuck a second sheet to his."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Chris Cross",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Fermín de Pas",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Medea",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jeanne Dielman",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Quando mio padre mi dava denaro per il pranzo, aspettava che avessi finito di mangiare prima di pulirsi i denti. L'ultima volta che mia figlia mi ha invitato a pranzo mi sono messo in bocca un'oliva che non mi piaceva. Da allora non so che cosa le sia rimasto fra i denti. Ho voglia di invitarla a pranzo solo per offrirle un'oliva.",
+  "translation": "When my father gave me money for lunch, he waited until I had finished eating before cleaning his teeth. The last time my daughter invited me to lunch, I put an olive that I did not like in my mouth. Since then I have not known what remained between her teeth. I feel like inviting her to lunch just to offer her an olive."
+}
