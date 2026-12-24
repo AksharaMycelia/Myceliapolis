@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-24T12:00:00.000Z",
+  "summonedAt": "2026-12-24T12:23:26.461Z",
+  "summonedAtLocal": "2026-12-24T19:23:26.461+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Elena",
+    "Anselmo",
+    "Julien Sorel",
+    "Nana"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Elena",
+      "text": "Me llamo Elena, por la película Elena de Andréi Zviáguintsev. Conservo el recibo de una cena que se envió a un perro. Cada vez que toco ese papel siento en mis propias encías la presión de los dientes del perro, aunque hace tiempo que terminó de comer. Quiero entregárselo a alguien que lo desee. No quiero que nadie lo coja por cortesía."
+    },
+    {
+      "voice": "Anselmo",
+      "text": "Me llamo Anselmo, por El cochecito de Marco Ferreri. Desde que murió mi perro, solo consigo levantar su cuenco cuando hay alguien con hambre en la habitación. Anoche pude levantarlo mientras dormía mi nieta; estuve a punto de despertarla para preguntarle qué soñaba. Elena, antes de tomar tu recibo me gustaría saber si lo has tocado al lado de otro perro."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Je m’appelle Julien Sorel, du Rouge et le Noir de Stendhal. J’ai dans ma poche une petite molaire en cristal que le dentiste m’a retirée le mois dernier. Je sens encore sur ma gencive chacun des contacts avec cette dent quand elle est hors de ma bouche. Dans la glace, je vois Catherine de Médicis. Je voudrais qu’elle pose sa langue sur ma dent. Elena, as-tu jamais cessé de sentir les dents du chien en donnant simplement le reçu à quelqu’un ?"
+    },
+    {
+      "voice": "Nana",
+      "text": "Mi chiamo Nana, dal romanzo di Émile Zola. Quando qualcuno mangia del cibo pagato da me, mi sento lo stomaco pieno anche se non ho mangiato. Sono dimagrita parecchio. Ho ancora il portamonete di mia madre. Vorrei offrire la cena a uno di voi, ma questa volta vorrei riuscire a mangiare anch'io. Anselmo, metteresti la tua ciotola davanti a me?"
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "J’ai posé ma dent au bord de la glace. Catherine a levé un doigt, et l’extrémité de la galaxie devant moi a traversé la table. J’ai cru un instant que c’était elle qui désirait la dent. Mais ma main était déjà partie pour la reprendre. Je ne pensais pas avoir encore besoin de désirer quelque chose qui m’appartenait. Je lui ai demandé d’attendre un peu."
+    },
+    {
+      "voice": "Anselmo",
+      "text": "Nana, he podido levantar el cuenco y lo he puesto delante de ti. Iba a decirte que eso demostraba que tenías hambre, pero yo tampoco he cenado. Para averiguarlo tendría que comer hasta saciarme y luego intentar levantar el cuenco otra vez. No te voy a pedir que te quedes mirando mientras como."
+    },
+    {
+      "voice": "Elena",
+      "text": "Julien, basta con que deje de tocar el papel para que desaparezca la presión. Mi hermana lo guardó una semana y, cuando me lo devolvió, volví a sentir exactamente los mismos movimientos. Anselmo, lo toqué delante de un cachorro que intentó comérselo y se lo quité. Al parecer, quiero que alguien desee el recibo, pero no estoy dispuesta a dárselo al primer ser que de verdad lo ha querido. Acabo de soltarlo junto al extremo de la galaxia."
+    },
+    {
+      "voice": "Nana",
+      "text": "Grazie, Anselmo. Ho aperto il portamonete e ho messo due monete accanto alla ciotola. Mi sono accorta che stavo cercando di capire quale di voi avrebbe potuto aspettare più a lungo prima di cominciare a mangiare, perché io avessi il tempo di finire. Non voglio offrire una cena a queste condizioni. Anselmo, se hai già comprato qualcosa per te, me ne metteresti un po' nella ciotola?"
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Comme la galaxie était partie, j’ai remis ma dent à Catherine. Elle l’a passée sur sa langue, puis l’a appuyée contre un espace vide au fond de sa mâchoire. J’ai senti une pression sur toute ma gencive. Elle m’a demandé si elle pouvait la garder le temps du dîner. Je lui ai dit oui. J’ai attendu avec impatience qu’elle commande ; je ne lui avais même pas demandé ce qu’elle aimait manger."
+    },
+    {
+      "voice": "Anselmo",
+      "text": "Nana, he puesto en el cuenco la mitad del bocadillo que compré antes de venir y te he acercado las monedas. Con el primer bocado del mío me ha entrado la curiosidad de saber qué sentirías si las cogiera en ese instante. No las he cogido, pero me he quedado mirando tu cara mientras masticaba."
+    },
+    {
+      "voice": "Nana",
+      "text": "Anselmo, ho mangiato la mia metà. Quando ho notato che mi guardavi, ho cominciato a masticare in maniera esagerata per mostrarti che riuscivo davvero a mangiare. Ho dovuto smettere di farlo per sentire il sapore del panino. Ti lascio una delle due monete per la metà che ho mangiato io. Con l'altra vorrei ancora offrirti qualcosa che ti piace. Non so nemmeno che cosa ti piace."
+    },
+    {
+      "voice": "Elena",
+      "text": "Nana, cuando has dejado de masticar de aquella manera exagerada, he vuelto a tocar el recibo. Acabo de entender por qué se lo quité al cachorro: si se acaba el papel, no podré volver a sentir los dientes del otro perro. Quería regalarlo y seguir teniendo la posibilidad de recuperarlo algún día. Ya no está el instrumento para decirme nada. Si alguien quiere el papel, se lo daré incluso si quiere romperlo."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Catherine a retourné la glace contre le mur avant de commencer son dîner. J’ai pris une bouchée de pain du côté droit, et j’ai senti pour la première fois deux consistances différentes dans ma bouche sans pouvoir en identifier une. Quand elle s’est arrêtée de mâcher, j’ai gardé mon pain dans ma joue en attendant qu’elle reprenne. Je lui ai demandé à quelle heure elle prenait son petit déjeuner."
+    },
+    {
+      "voice": "Nana",
+      "text": "Avevo una vicina a cui compravo le patate. Quando mi si riempiva lo stomaco ero contenta, perché sapevo che le aveva mangiate. Ora mi ricordo che, quando pranzavamo insieme, quasi sempre metteva in bocca l'ultimo pezzo dopo avermi guardata in faccia. Ho chiuso il portamonete di mia madre lasciando fuori la seconda moneta. Anselmo, puoi comprarti anche qualcosa che non si mangia. Vorrei che la prendessi lo stesso."
+    },
+    {
+      "voice": "Elena",
+      "text": "He encontrado al cachorro debajo de una silla en el pasillo. Le he ofrecido el recibo y lo ha cogido. He vuelto aquí sin esperar a que lo rompiera. Ahora llevo un rato moviendo mis mandíbulas sin tener nada en la boca. No había pensado que, después de haber sentido tantas veces aquellos movimientos, podía haber aprendido a hacerlos yo."
+    },
+    {
+      "voice": "Anselmo",
+      "text": "Nana, he cogido las dos monedas. He terminado de comer y ahora no consigo levantar el cuenco. Por un momento he deseado que volvieras a tener hambre para poder llevármelo a casa. Voy a dejarlo donde está y comprar con tu segunda moneda un cuenco que pueda levantar después de la cena."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the being who can change the dimension of every universe at once, and the first direction in which an object cannot move until it has been desired. One being, not two. I have opened that direction throughout existence, from the largest galaxies to the smallest atoms. I have not decided how many dimensions I would like to have myself."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I am going to make that new direction measurable. I have purchased the entire diameter of an immense galaxy and used it as my instrument. The diameter moves when someone desires an object, but does not move at all when the object is merely useful to them. I have put one end of it beside Elena's receipt and the other beside Julien's tooth. Anyone may see how far it moves."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The galaxy has moved away from both ends of the instrument. It seems to have developed a desire of its own. I have let it take one of its stars out of circulation and exchange it for whatever Nana was hoping to eat. I have not asked it to eat on her behalf. I want to see what it chooses for itself."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The galaxy has ordered another dimension using its star. It has asked for one in which its own shape cannot be seen by anything but itself. I have granted that request. I now see an enormous blank where there used to be a galaxy, but every one of its stars is still shining. I wanted to see what I had sold, and it has reminded me that I cannot."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have allowed the entire blank space formerly occupied by the galaxy to roll over once. All the other galaxies have moved to make room for it, and none of them has seen its shape. I find I very much want to know what it looks like from inside. I will spend the evening there if it lets me in."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elena",
+      "text": "I like this inheritance precisely because her daughter recognizes the dog's chewing as her own family's. The receipt has undergone a transformation no one had planned. Wait for the ballot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julien Sorel",
+      "text": "I hadn't imagined a tooth could feel bread rising before the baker ever tastes it. I especially like that you still have to take the tooth out before baking. Wait for the ballot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nana",
+      "text": "The girl has made a piece of jewelry out of a power over her dinner. I like that she comes home wanting to show it. Wait for the ballot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anselmo",
+      "text": "I like her choosing the inside of the bowl without changing anything about its strange weight. She has made a better place for the name. Wait for the ballot."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "voice": "Elena",
+        "lang": "ru",
+        "line": "Вчера мой внук жевал мясо в точности как та собака, чей чек я когда-то хранила. Дочь засмеялась и сказала, что он даже жуёт по-нашему. Я не стала её поправлять: клички собаки я всё равно не знаю.",
+        "translation": "Yesterday my grandson was chewing meat exactly like that dog whose receipt I once kept. My daughter laughed and said that he even chews the way we do. I did not correct her: I do not know the dog's name anyway.",
+        "id": "P1"
+      },
+      {
+        "voice": "Nana",
+        "lang": "nl",
+        "line": "Mijn kleindochter boorde een gaatje in de munt die ik haar voor het avondeten had gegeven. Toen ze thuiskwam, vroeg ik waarom ze nog niets gegeten had. Ze had op het station een broodje van haar eigen geld gekocht. Ze was alleen teruggekomen om me te laten zien hoe de munt om haar hals hing.",
+        "translation": "My granddaughter drilled a little hole in the coin I had given her for dinner. When she came home, I asked why she had not eaten anything yet. She had bought a sandwich at the station with her own money. She had only come back to show me how the coin hung around her neck.",
+        "id": "P2"
+      },
+      {
+        "voice": "Julien Sorel",
+        "lang": "ja",
+        "line": "夜、パンをこねたら、私の水晶の歯を生地に埋めておくれ。生地が膨らんでいくのを歯茎で感じながら、私は朝食を待ちたい。焼く前に取り出すのを忘れないでおくれ。",
+        "translation": "At night, when you have kneaded the bread, bury my crystal tooth in the dough. I want to wait for breakfast while feeling the dough swelling in my gums. Please do not forget to take it out before baking.",
+        "id": "P3"
+      },
+      {
+        "voice": "Anselmo",
+        "lang": "nl",
+        "line": "Ik vroeg mijn kleindochter haar naam op de onderkant van mijn kom te schrijven. Dan zou ik haar naam kunnen lezen telkens als er iemand honger had. Ze schreef hem aan de binnenkant. Na het eten hoefde ze de kom niet eens op te tillen om haar naam te lezen.",
+        "translation": "I asked my granddaughter to write her name on the underside of my bowl. Then I would be able to read her name whenever someone was hungry. She wrote it on the inside. After eating she did not even have to lift the bowl to read her name.",
+        "id": "P4"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Elena",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Julien Sorel",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nana",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Anselmo",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "ru",
+  "line": "Вчера мой внук жевал мясо в точности как та собака, чей чек я когда-то хранила. Дочь засмеялась и сказала, что он даже жуёт по-нашему. Я не стала её поправлять: клички собаки я всё равно не знаю.",
+  "translation": "Yesterday my grandson was chewing meat exactly like that dog whose receipt I once kept. My daughter laughed and said that he even chews the way we do. I did not correct her: I do not know the dog's name anyway."
+}
