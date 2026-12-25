@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T03:00:00.000Z",
+  "summonedAt": "2026-12-25T03:00:39.657Z",
+  "summonedAtLocal": "2026-12-25T10:00:39.657+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": "gpt-6.2-sol",
+  "voices": [
+    "Lheureux",
+    "Lázaro",
+    "Marcello",
+    "Erika"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lheureux",
+      "text": "Je m'appelle Lheureux, nom emprunté à Madame Bovary. J'ai gardé le ticket du poulet livré à ma chienne. Depuis qu'elle a fini de le manger, chaque fois que je paie quelque chose, même en son absence, elle remue les mâchoires. Je voudrais lui acheter un coussin qu'elle puisse utiliser autrement qu'avec sa bouche."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Me llamo Lázaro, nombre tomado del Lazarillo de Tormes. Tengo en la lengua el sabor de lo que se comprará con un disco de metal antes de que se acuñe la moneda; en cuanto le asignan un valor, pierdo ese sabor. Traigo uno de esos discos en el bolsillo. ¿Me dejaría pagar el cojín de su perra con él, sin ponerle precio?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marcello",
+      "text": "Mi chiamo Marcello, nome preso da Il conformista. Da quando ho fatto portare la cena a una bambina, ogni volta che lei ha fame sento in bocca il gusto del suo ultimo boccone. Ho ancora il suo piatto scheggiato. Lázaro, se comprassi la mia cena con il tuo disco, vorrei sapere se riuscirei a sentire il gusto di quello che mangio io."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich heiße Erika, nach dem Film Die Klavierspielerin. Wenn ich beim Öffnen meiner Küchentür einen Namen sage, steht dahinter der Tisch, an dem diese Person zuletzt gegessen hat. Meinen silbernen Löffel habe ich auf einem solchen Tisch vergessen, und den Namen weiß ich nicht mehr. Marcello, wenn ich jetzt Ihren Namen sage, an welchem Tisch würden Sie mich suchen?"
+    },
+    {
+      "voice": "Lheureux",
+      "text": "Personne ne m'a demandé de payer le coussin. Lázaro, gardez votre disque pour le dîner de Marcello. Je prends le coussin, mais j'aimerais que ma chienne l'essaie chez elle, là où elle sait déjà dormir. Erika, elle s'appelle Ninon. Si votre porte s'ouvre sur le carrelage où je lui ai posé son poulet, vous verrez que j'ai laissé la boîte vide."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Tengo un gusto a pan mojado en agua desde que Marcello me pidió el disco. No sé si es su futura cena o la de la niña. Marcello, le acompaño a comprarla, pero no quiero que le pida al vendedor una comida que ya tenga precio. Que se lleve el disco antes de decidir qué nos va a dar."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich habe Ninon gesagt. Die Fliesen hinter meiner Küchentür standen senkrecht vor mir; erst als ich auf allen vieren hindurchging, waren sie unter meinen Füßen und Händen. In der leeren Schachtel ist im Fett der Umriss eines Löffels, dem hinten am Stiel ein Stück fehlt. Mein Löffel hat genau diese Form."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Al forno ho posato il disco sul piatto. Il fornaio l'ha preso e mi ha dato il pane che aveva messo da parte per sé e un bicchiere d'acqua. Ho bagnato il pane e l'ho mangiato. Non ho sentito alcun gusto, ma per la prima volta da giorni non so se la bambina abbia fame. Erika, dica il mio nome adesso: vorrei vedere dove si apre la sua porta."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Me he sacado de entre los dientes un pedazo de corteza de pan. Marcello, yo no he comido su pan y no se me ha quitado el gusto. Ofrezca esa corteza a la gente del otro lado de la cuchara. Si la aceptan, que el pedazo de cielo sepa a algo en la boca de quien lo muerda, no en la de quien lo pague."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich habe Marcello gesagt. Hinter der Tür steht der Tisch des Bäckers mit dem Wasserglas und den nassen Brotkrümeln. Mein Löffel lag unter dem Teller. Als ich ihn in seinen Umriss in Ninons Schachtel legte, konnte ich den anderen Himmel darin nicht mehr sehen. Ich habe ihn sofort wieder herausgenommen und halte ihn in der Hand."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Ho fatto passare la crosta nell'impronta del cucchiaio. Dall'altra parte mi hanno riempito il piatto fino alla sbeccatura con il loro cielo. Ne ho preso un po' con le dita: sapeva di aceto e mi ha fatto lacrimare un occhio. L'ho sputato e il gusto è sparito subito. Voglio mangiarne ancora."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "J'ai traversé la porte et posé le coussin près de la boîte. Ninon s'y est allongée et a fermé les yeux. J'ai encore le ticket à la main : dès qu'elle y a posé la tête, le papier est devenu lourd, et quand elle a bougé une oreille j'ai failli le lâcher. Je le tiens maintenant à deux mains ; elle dort et ses mâchoires ne bougent pas."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Ho offerto loro l'istante dopo il prossimo morso. Non lo vogliono: ormai mi aspetto che il sapore sparisca. Ho venduto invece il piatto per una sola nevicata, che posso tenere fino a quando deciderò dove farla cominciare. La voglio in cucina, mentre ho ancora la bocca aperta."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Cuando Marcello probó el vinagre, se me quitó por fin el gusto a pan mojado. He vuelto al horno y he pedido una barra fiada. Esta vez le he pedido al panadero que escriba su precio antes de entregármela. Quiero tener hambre durante el camino a casa."
+    },
+    {
+      "voice": "Erika",
+      "text": "Ich habe zu Hause mit meinem Löffel Suppe gegessen und beim Öffnen der Küchentür Erika gesagt. Dahinter stand der Tisch des Bäckers. Dann habe ich aus der Suppenkelle getrunken und noch einmal Erika gesagt; diesmal stand dahinter mein eigener Tisch. Ich möchte morgen mit dem Löffel frühstücken und wieder zu dem Bäcker gehen; ich kenne seinen Namen noch nicht."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "Je me suis assis, le ticket sur les genoux, et j'ai senti à travers le papier la chaleur du menton de Ninon. Elle s'est levée pour boire et le ticket est redevenu froid et léger. Elle est venue me montrer sa laisse. Je l'ai rappelée sur le coussin."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence in whose rings any two places can share a boundary. I am also the first creature to discover that there is a taste possible only while neither side of a boundary exists. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have made a ring whose two sides are a planet that has not yet acquired matter and a planet that has already used up every possible shape. The second planet has sent us a pillow that feels no weight, not because it is weightless but because it has never been touched by anything that possessed weight. I have placed it beside Lheureux."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have put another ring within the spoon's outline. It leads to a civilization that has developed currency without prices. It is impossible there to describe what a thing will buy, but they can describe the taste it will acquire upon being spent. I have asked them what they would like to receive in exchange for a little of their unspent sky."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The civilization has just asked whether Marcello will sell them the instant after the taste vanished. Apparently they have never experienced an instant which cannot tell them what was just in their mouths. They offer him several centuries of weather. I have asked whether he can keep it without spending it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I shall keep the ring closed tonight. I have discovered a tiny mark on its inner surface in the shape of a spoon that I never bought. On the other side, an entire sky has begun to snow, although I have not yet opened the ring."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lheureux",
+      "text": "She knows how long it takes a particular weight to grow again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello",
+      "text": "I want to hear the name as it was pronounced after that instant, and try saying it myself."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika",
+      "text": "I would like to meet the baker on the morning he prepares something for someone he has forgotten."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lázaro",
+      "text": "I want to buy the child eleven additional minutes, just to see what he will be hungry for after the first eleven."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marcello",
+        "lang": "pl",
+        "line": "Moja wnuczka odziedziczyła chwilę, w której zniknął mi z ust smak octu. Umieściła ją między dwoma kęsami tego samego jabłka. Przy drugim dowiedziała się po raz pierwszy, jak smakuje jabłko. Dzisiaj rano umieściła tę chwilę między dwiema sylabami imienia swojej córki.",
+        "translation": "My granddaughter inherited the instant in which the taste of vinegar disappeared from my mouth. She placed it between two bites of the same apple. At the second she learned for the first time what an apple tastes like. This morning she placed that instant between the two syllables of her daughter's name."
+      },
+      {
+        "id": "P2",
+        "voice": "Lázaro",
+        "lang": "es",
+        "line": "En el libro del panadero, mi nieta heredó los once minutos que tardé en llegar a casa con el pan sin probarlo. Cuando fue a pagar mi deuda, el panadero le preguntó si debía tachar también los minutos. Ella le pidió que los pusiera a nombre del hijo que aún no había concebido. Once minutos antes de tener boca, el niño tuvo hambre.",
+        "translation": "In the baker's ledger, my granddaughter inherited the eleven minutes it took me to get home with the bread without tasting it. When she went to pay my debt, the baker asked her if he should cross out the minutes as well. She asked him to put them in the name of the son she had not yet conceived. Eleven minutes before he had a mouth, the child was hungry."
+      },
+      {
+        "id": "P3",
+        "voice": "Erika",
+        "lang": "es",
+        "line": "Mi nieta desayuna con mi cuchara y, cuando abre la puerta, el panadero la llama por un nombre que no figura en los registros de nuestra familia. Ella no le corrige. Le pide que le venda lo que solía guardar para aquella mujer.",
+        "translation": "My granddaughter has breakfast with my spoon and, when she opens the door, the baker calls her by a name that does not appear in our family records. She does not correct him. She asks him to sell her what he used to set aside for that woman."
+      },
+      {
+        "id": "P4",
+        "voice": "Lheureux",
+        "lang": "fr",
+        "line": "Ma petite-fille a vendu le coussin à un homme dont le chien pesait quarante kilos, mais elle a gardé le ticket du poulet. Quand le chien est mort, elle a offert un chiot de la même race à cet homme. Deux ans plus tard, elle a enfin repris le ticket à deux mains.",
+        "translation": "My granddaughter sold the cushion to a man whose dog weighed forty kilos, but she kept the receipt for the chicken. When the dog died, she gave that man a puppy of the same breed. Two years later, she finally took the receipt in both hands again."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lheureux",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marcello",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Erika",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lázaro",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pl",
+  "line": "Moja wnuczka odziedziczyła chwilę, w której zniknął mi z ust smak octu. Umieściła ją między dwoma kęsami tego samego jabłka. Przy drugim dowiedziała się po raz pierwszy, jak smakuje jabłko. Dzisiaj rano umieściła tę chwilę między dwiema sylabami imienia swojej córki.",
+  "translation": "My granddaughter inherited the instant in which the taste of vinegar disappeared from my mouth. She placed it between two bites of the same apple. At the second she learned for the first time what an apple tastes like. This morning she placed that instant between the two syllables of her daughter's name."
+}
