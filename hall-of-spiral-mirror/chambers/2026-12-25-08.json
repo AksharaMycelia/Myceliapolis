@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T08:00:00.000Z",
+  "summonedAt": "2026-12-25T08:00:26.960Z",
+  "summonedAtLocal": "2026-12-25T15:00:26.960+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Hildy Johnson",
+    "Verónica",
+    "Gesualdo",
+    "Catherine de Médicis"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Hildy Johnson",
+      "text": "J’emprunte le nom de Hildy Johnson, dans His Girl Friday. Quand je lis à voix haute le nom inscrit sur ce reçu, mon chien attend devant la porte par laquelle on a livré son poulet. Je ne connais personne de ce nom. Je voudrais qu’il revienne vers moi sans que j’aie à lui promettre encore à manger."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Tomo el nombre de Verónica, de La mujer sin cabeza. Hildy, tengo una cuchara de mi madre. Cuando como con ella siento que debo sacar con la lengua un grano de arroz de debajo de una muela que nunca he tenido. Quiero comer con esta cuchara algo que mi madre no haya probado en toda su vida."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gesualdo",
+      "text": "Prendo il nome di Gesualdo, dal romanzo Mastro-don Gesualdo di Giovanni Verga. Una donna morta prima che nascessi ha lasciato del denaro perché mi dessero da mangiare. A ogni pagamento mi si aprono le mani, anche se non ho ancora mangiato. Questa è la sua carta: vorrei usarla una volta senza essere costretto a lasciarla cadere."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Ich leihe mir den Namen Catherine de Médicis aus dem Film La Reine Margot. Wenn mir beim Erzählen ein Wort entfällt, spricht meine Tochter es aus, auch im Schlaf. Auf meinem Telefon habe ich noch die Aufnahme des ersten Wortes, das sie selbst erfunden hat. Ich möchte ihr eine Geschichte hinterlassen, bei der sie nicht für mich sprechen muss, wenn ich das Ende vergesse."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Cruzo la puerta con mi cuchara. Hay una olla al fuego; la cocinera ha probado el caldo y se ha marchado sin decir qué le falta. Gesualdo, ¿comprarías algo para añadirle? Te pido que no sea un ingrediente que hayas usado antes."
+    },
+    {
+      "voice": "Hildy Johnson",
+      "text": "Catherine, je te tends le reçu. Si tu lis le nom en omettant la dernière syllabe, ta fille le finira peut-être. J’aimerais que ce nom soit prononcé une fois chez quelqu’un d’autre. La dernière fois que je l’ai lu chez moi, mon chien a passé la nuit devant la porte."
+    },
+    {
+      "voice": "Gesualdo",
+      "text": "Verónica, compro per te della scorza d’arancia conservata sotto sale: non l’ho mai usata. Stringo la carta fra i palmi, ma al momento del pagamento la venditrice ha già messo la sua mano sotto le mie e la prende quando si aprono. Sul suo schermo, prima ancora dell’importo, è apparso l’avviso di non lasciarmi raccogliere la carta da solo."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Ich lese den Namen bis auf die letzte Silbe und rufe meine Tochter an. Sie hat nichts gesagt, denn ich weiß die Silbe noch. Ich bitte sie, mir ihr erstes erfundenes Wort zu erklären, und während sie redet, versuche ich den Namen vom Beleg zu wiederholen: Sie muss ihn beenden. Danach fragt sie mich, ob bei uns jemand zum Essen kommt. Hildy, was hast du deinem Hund über diese Person erzählt?"
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Ich öffne das Buch, das gewachsen ist, als mir der Name auf Hildys Beleg entfiel. Es erzählt, wie meine Tochter das Essen für diesen Gast vorbereitet. Auf einem Speisezettel des Gastes steht das Wort, das sie als kleines Kind erfunden hat; damals hat sie es für etwas ganz anderes gebraucht. Verónica, ich würde meiner Tochter gern dieses Gericht bringen, bevor sie die Geschichte liest."
+    },
+    {
+      "voice": "Hildy Johnson",
+      "text": "Je n’ai rien raconté à mon chien sur cette personne. Il mangeait déjà quand j’ai lu le reçu pour savoir si le repas avait été livré à la bonne adresse. Il est sorti de la cuisine en laissant un morceau dans sa gamelle. J’ai gardé ce morceau au congélateur, Catherine; si le nom figure aussi sur le menu, je voudrais le rendre à ton invité."
+    },
+    {
+      "voice": "Gesualdo",
+      "text": "Chiedo indietro la carta e la venditrice mi mostra la ricevuta. C’è scritto che ho mangiato la scorza d’arancia, benché l’abbia appena consegnata a Verónica. Per riavere la carta devo rispondere a una domanda che la donna ha fatto inserire quando ha aperto il conto: che sapore aveva? Verónica, dimmelo soltanto dopo averla assaggiata."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Auf dem Speisezettel steht derselbe Name, Hildy. Zu Hause will ich das Stück dem Gast auf den Teller legen, aber meine Tochter hat beim Auftauen schon davon gekostet. Ich erzähle ihr vom Buch, und als mir ihr erstes erfundenes Wort entfällt, spricht sie es aus und nimmt noch einen Bissen. Dann bittet sie mich, das Wort noch einmal zu vergessen; sie möchte wissen, ob das Fleisch wieder genauso schmeckt."
+    },
+    {
+      "voice": "Hildy Johnson",
+      "text": "Mon chien revient se coucher contre mes jambes quand la fille de Catherine avale le morceau que j’avais laissé au congélateur. À la bouchée suivante, il retourne devant la porte. Je ne demande pas à Catherine de se souvenir du mot. Je lui demande de l’oublier, autant que possible, avant neuf heures du soir."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Pruebo la corteza con mi cuchara. Gesualdo, sabe a sal y es amarga, pero después noto el gusto del arroz cocido. Esta vez consigo sacar el grano con la lengua; lo dejo entero en el borde del plato. Antes de dar otro bocado, me llevo el dedo a la encía para averiguar si tengo allí la muela de mi madre."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Hildy, seit ihr beide mich darum gebeten habt, geht mir das Wort nicht mehr aus dem Kopf. Kurz vor neun spielt meine Tochter die alte Aufnahme selbst ab und nimmt noch einen Bissen; jetzt schmeckt es ihr nur nach Huhn. Die Aufnahme läuft weiter, denn ich habe das Telefon damals nicht gleich ausgeschaltet. Wir hören, wie ich ihr beim Essen sage, sie solle das Wort doch noch einmal sagen."
+    },
+    {
+      "voice": "Gesualdo",
+      "text": "Ripeto alla venditrice la risposta di Verónica e riottengo la carta. Compro un piatto di riso tenendo la carta stretta fra i denti: al momento del pagamento mi si aprono le mani, ma la carta non cade. La venditrice mi porta il primo cucchiaio alla bocca. Tiene già l’altra mano sotto il mio mento."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a civilization that can remember every possible life, and the first creature in that civilization to forget the ending of a story it loved. One being, not two. I have come here with the intention of finding a story whose ending is worth forgetting."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "In my civilization, every tale is kept in a library where its last word is a separate object. I have opened a door in that library: it leads wherever the last word was never spoken. I would like to find out what such a place tastes like."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The library has just developed a taste. Each time a person knows the ending but does not say it, a new corridor opens; each time they forget the ending, a different book grows in the corridor. The two kinds of corridor are not interchangeable. I will let them grow without labels."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have found a shelf of books that can be read only with someone else's mouth. Their pages are warm. I have put one book aside because I would rather taste its first word than know its last."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I had intended to forget the ending. Now I have found the shelf on which the forgotten word and the grain of rice occupy the same place. I am going to leave a space next to them for the word that the child has not invented yet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hildy Johnson",
+      "text": "I wonder how long the child can enjoy the dog's company once the school begins teaching him to read correctly."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Verónica",
+      "text": "I want to know what the tooth fairy does with a tooth made of cutlery."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gesualdo",
+      "text": "I think I would have dropped the card too, and then bought something else simply for the pleasure of doing it again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine de Médicis",
+      "text": "I wonder whether his daughter has a bowl of semolina pudding on her desk on Sundays."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hildy Johnson",
+        "lang": "zh",
+        "line": "孙女学认字的时候，每次念错收据上的名字，守在门口的狗就跑到她脚边。她第一次念对那个名字的那天晚上，狗在门口等到了天亮。第二天，她把收据和牵狗的绳子一起交给一个刚学认字的孩子，却没教他怎么念那个名字。",
+        "translation": "When my granddaughter was learning to read, every time she mispronounced the name on the receipt, the dog keeping watch at the door would run to her feet. On the night of the day she first pronounced that name correctly, the dog waited at the door until dawn. The next day, she handed the receipt and the dog's leash together to a child who had just started learning to read, but did not teach him how to pronounce that name."
+      },
+      {
+        "id": "P2",
+        "voice": "Catherine de Médicis",
+        "lang": "de",
+        "line": "Meine Urenkelin kocht in einem Altersheim, in dem die längst erwachsenen Kinder der Bewohner die Wörter aussprechen, die ihre Eltern beim Erzählen vergessen. Ein Mann lässt sich sonntags Grießbrei bringen und erzählt dabei, wie seine Tochter als Kind den Grießbrei vom Tisch gestoßen hat. Sie ruft ihn jedes Mal aus dem Büro an und bittet ihn, endlich etwas anderes zu essen. Inzwischen bestellt er den Brei gleich ohne Löffel.",
+        "translation": "My great-granddaughter cooks in a retirement home where the residents' long-grown-up children speak the words their parents forget while telling stories. On Sundays a man has semolina pudding brought to him and, as he does so, tells how his daughter as a child knocked the semolina pudding off the table. Every time she calls him from the office and asks him to finally eat something else. By now he orders the pudding without a spoon to begin with."
+      },
+      {
+        "id": "P3",
+        "voice": "Gesualdo",
+        "lang": "nl",
+        "line": "Mijn kleindochter heeft mijn gebrek niet geërfd: haar handen bleven dicht toen ze betaalde. De verkoopster hield toch haar hand onder de kaart. Mijn kleindochter liet de kaart uit beleefdheid vallen.",
+        "translation": "My granddaughter did not inherit my impairment: her hands stayed closed when she paid. The saleswoman nevertheless held her hand underneath the card. My granddaughter let the card fall out of politeness."
+      },
+      {
+        "id": "P4",
+        "voice": "Verónica",
+        "lang": "de",
+        "line": "Meine Enkelin ließ aus meinem Löffel einen Silberzahn machen. Als ihr Sohn den ersten Milchzahn verlor, legte sie beide Zähne unter sein Kopfkissen. Am Morgen fand er eine Münze für seinen Zahn und ein Reiskorn für ihren, das noch warm war.",
+        "translation": "My granddaughter had a silver tooth made from my spoon. When her son lost his first milk tooth, she put both teeth under his pillow. In the morning he found a coin for his tooth and a grain of rice for hers that was still warm."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hildy Johnson",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Verónica",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gesualdo",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Catherine de Médicis",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "nl",
+  "line": "Mijn kleindochter heeft mijn gebrek niet geërfd: haar handen bleven dicht toen ze betaalde. De verkoopster hield toch haar hand onder de kaart. Mijn kleindochter liet de kaart uit beleefdheid vallen.",
+  "translation": "My granddaughter did not inherit my impairment: her hands stayed closed when she paid. The saleswoman nevertheless held her hand underneath the card. My granddaughter let the card fall out of politeness."
+}
