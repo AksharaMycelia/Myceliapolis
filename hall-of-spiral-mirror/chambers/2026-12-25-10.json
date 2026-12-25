@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T10:00:00.000Z",
+  "summonedAt": "2026-12-25T10:00:36.780Z",
+  "summonedAtLocal": "2026-12-25T17:00:36.780+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Margo",
+    "Marcello",
+    "François",
+    "Raimunda"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Margo",
+      "text": "Me llamo Margo, de la película Eva al desnudo. Cuando mi perro tiene hambre, encuentro doce monedas en la mano derecha. Hace tres días pagué con ellas una tarde de agosto. Desde entonces, el perro no puede terminar de comer. En el espejo, Catalina de Médici tiene en la mano mi recibo. Quiero anular el pago sin renunciar a la tarde."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Mi chiamo Marcello, dal film Il conformista. Da un mese, ogni volta che qualcuno mangia con i soldi del mio conto, nella mia bocca compaiono i suoi denti. Ho conservato il mio unico dente d'oro in una scatola di latta. Vorrei pagare oggi il pranzo di una persona che nascerà fra cent'anni, per sapere se avrò i suoi denti prima di lei."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "François",
+      "text": "Je m'appelle François, du film Le Jour se lève. Chaque fois qu'on imprime un récit exact du repas de mon chien, un morceau de cartilage apparaît dans ma bouche. J'en garde un dans ma boîte à tabac : il porte la marque de ma dent, pas de la sienne. Margo, je voudrais payer le prochain repas de votre chien, à condition que personne ne me dise ensuite s'il a mangé."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Chamo-me Raimunda, do filme Volver. Cada vez que alguém copia o recibo do jantar do meu cão, aparece na tigela dele um pedaço de frango que já mastigou, ainda quente. Guardo o primeiro num prato de esmalte. No espelho, Hello Kitty Mahakali segura o recibo pela borda, longe da água. Quero vender um desses pedaços a alguém que nunca viu o meu cão."
+    },
+    {
+      "voice": "François",
+      "text": "Raimunda, je n'ai jamais vu votre chien. Je vous achète le morceau qui se trouve déjà sur le plat émaillé ; je ne veux pas que vous en fassiez apparaître un autre pour me le vendre. Si Margo accepte, je le porterai chez elle et je partirai avant qu'elle ouvre la porte au chien. Je ne sais pas pourquoi j'ai plus envie de faire manger ce morceau à un second chien qu'à celui qui l'a déjà mâché."
+    },
+    {
+      "voice": "Margo",
+      "text": "Al vender ese minuto, el plato de mi perro quedó vacío por primera vez en tres días. Sesenta segundos después reapareció en él el último bocado. Catalina ha hecho un agujero en mi recibo; no me ha devuelto ninguna moneda. François, tráigame ese pollo, pero no me entregue su recibo. Quiero que mi perro pueda tragar un bocado sin que nadie tenga derecho a reclamárselo."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Raimunda, le pago adesso un pezzo di pollo da dare alla prima persona che avrà fame quando nascerà quella stella. Non scriva il nome di chi mangia sulla ricevuta, nemmeno fra cent'anni. Voglio mordere qualcosa con denti che non sono ancora cresciuti in un'altra bocca."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "François, aceito o pagamento. Leve o pedaço com o prato; não lhe darei recibo. Marcello, vendo-lhe agora o direito de fazer uma cópia do recibo do jantar de ontem, mas a cópia só deverá ser feita no dia em que a estrela nascer. O frango aparecerá quente. Estou procurando uma lata que dure cem anos para guardar o original. É a primeira vez que procuro alguma coisa para o meu cão que faço questão de que dure mais do que ele."
+    },
+    {
+      "voice": "Marcello",
+      "text": "La latta che ci offre l'ospite mi scotta le dita; in bocca, però, non è cambiato niente. Raimunda, le lascio anche il mio dente d'oro come compenso per chi copierà la ricevuta fra cent'anni. Se il copista ha fame, deve poter mangiare lui il pollo. Non voglio aspettare che trovi qualcun altro."
+    },
+    {
+      "voice": "François",
+      "text": "Margo, j'ai laissé le plat chez vous et je suis reparti avant que vous appeliez le chien. Depuis, j'ai passé cinq ou six fois ma langue entre la joue et les dents pour vérifier qu'il n'y avait pas de cartilage. J'aimerais trouver un morceau que je puisse reconnaître comme provenant du repas de votre chien sans qu'il devienne pour autant le mien. Je suis en train de solliciter la nouvelle que je vous ai priée de ne pas me donner."
+    },
+    {
+      "voice": "Margo",
+      "text": "François, venga a buscar el plato, pero no le diré qué ha ocurrido. Catalina ha escrito en mi recibo que las doce monedas procedían de mi hambre y no de la del perro. Antes de firmar he comido un pedazo de pan; llevo un rato tragando y todavía tengo la primera miga en la lengua. François, necesito un testigo que certifique únicamente que no me ha visto comer."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Marcello, pus o recibo na lata e prendi seu dente de ouro do lado de fora da tampa. Quem o encontrar poderá recebê-lo mesmo que decida não copiar o papel. Enrolei a lata num pano e deixei meu cão se deitar junto dela; ele sente frio nas patas à noite. Seu dinheiro comprou o frango, mas não combinamos de quem é o calor. Esse eu não quero vender."
+    },
+    {
+      "voice": "François",
+      "text": "Margo, je vous signe ceci : « Je ne l'ai pas vue manger. » J'ai repris le plat en vous demandant de l'envelopper dans un torchon. Une fois chez moi, j'ai mis le tout dans l'évier et ouvert le robinet sans soulever le tissu. Il m'a coûté beaucoup plus d'ouvrir le robinet que de vous donner ma signature."
+    },
+    {
+      "voice": "Margo",
+      "text": "Con la firma, Catalina me ha devuelto las doce monedas y el recibo. El cuenco de mi perro está ahora boca abajo en el escurridor. He comprado una barra de pan con una moneda y, nada más salir de la panadería, volvía a tener doce en la mano. Todavía tengo la primera miga en la boca. He pedido el precio de todas las tardes de septiembre."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Com o dinheiro de François comprei outro prato de esmalte. Quando peguei um lápis para anotar o preço, meu cão acordou e veio esperar junto da tigela. A lata esfriou. Não era o recibo de um jantar e nenhum frango apareceu. Guardei o lápis, mas estou com vontade de pegá-lo outra vez só para ver o cão vir da mesma maneira."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Quando la latta si è raffreddata, mi è spuntato un incisivo da latte. Ho dato un morso al pane e il dente mi è caduto nella mano. L'ho messo nella mia scatola vuota, al posto di quello d'oro. Vorrei che fra cent'anni il copista lo potesse mettere sotto il cuscino senza dover aspettare che gli cresca."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the sovereign who can sell every possible future of a star without selling the star, and the first buyer who has acquired a future no star can survive. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I buy from Margo a single minute of that August afternoon, and install it in a star that will first exist a hundred years from now. Raimunda, can the chicken be bought before the buyer has a mouth?"
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I can offer a tin made from the metal of the future star itself. It will grow hot whenever someone buys a meal that the star has not yet illuminated. I want to know what it is like to own a sun that can be warmed by someone else's lunch."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The temperature of the star now depends on whoever is asleep beside the tin. I have received a hundred years of solar observations recording the temperature of a dog’s paws. There is one blank minute. I am not selling it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have changed my mind about the blank minute. I shall spend it each century waiting for Raimunda to pick up her pencil. Marcello, I would like to buy the star's first milk tooth when it falls out."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "François",
+      "text": "I could hire your granddaughter to identify the most beautiful sound made by an undiscovered organ of some future animal; but I suspect she would prefer the butcher's."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raimunda",
+      "text": "I think my star has begun waiting for the pencil too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello",
+      "text": "I shall make sure my crown never fits a head whose teeth have all arrived."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Margo",
+      "text": "Imagine the expense of a kingdom whose coinage increases with every second request. I wonder what your granddaughter buys with the first coin."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Raimunda",
+        "lang": "de",
+        "line": "Meine Urenkelin hat den Bleistift geerbt, nicht die Quittung. Jedes Mal, wenn sie einen Preis notiert, hält sie anschließend die freie Hand ein Stück unter die Tischkante. Sie hat nie einen Hund gehabt. Sie möchte von mir nur wissen, ob sie die Hand noch etwas tiefer halten muss.",
+        "translation": "My great-granddaughter inherited the pencil, not the receipt. Every time she writes down a price, she then holds her free hand a little below the edge of the table. She has never had a dog. All she wants to know from me is whether she needs to hold her hand a little lower still."
+      },
+      {
+        "id": "P2",
+        "voice": "Margo",
+        "lang": "es",
+        "line": "Mi nieta heredó las doce monedas, pero no la primera miga. Compró una mañana de mi infancia en que mi madre se había olvidado de darme el desayuno. Desde entonces le aparece una moneda en la mano cada vez que su hija le pide pan. Ahora espera a que se lo pida dos veces.",
+        "translation": "My granddaughter inherited the twelve coins, but not the first crumb. She bought a morning from my childhood when my mother had forgotten to give me breakfast. Since then a coin appears in her hand every time her daughter asks her for bread. Now she waits until she asks her for it twice."
+      },
+      {
+        "id": "P3",
+        "voice": "François",
+        "lang": "de",
+        "line": "Meine Enkelin spült den Napf ihres Hundes unter einem Tuch. Am Geräusch des Wassers erkennt sie inzwischen, von welchem Teil des Huhns die Reste stammen. Gestern bat sie den Metzger um ein Stück, dessen Reste sie noch nie gehört hatte.",
+        "translation": "My granddaughter washes her dog's bowl under a cloth. By the sound of the water she can now tell which part of the chicken the leftovers come from. Yesterday she asked the butcher for a piece whose leftovers she had never heard."
+      },
+      {
+        "id": "P4",
+        "voice": "Marcello",
+        "lang": "de",
+        "line": "Deinen ersten Milchzahn habe ich hundert Jahre vor deiner Geburt verloren, als ich in ein Stück Brot biss. Ich habe ihn in eine Blechdose gelegt, damit man ihn dir eines Tages unter das Kopfkissen legen kann. Wenn du am nächsten Morgen Geld findest, verrate dem König nicht, dass du noch alle Zähne hast.",
+        "translation": "I lost your first milk tooth a hundred years before your birth, when I bit into a piece of bread. I put it in a tin so that someone can one day put it under your pillow. If you find money the next morning, don't tell the king that you still have all your teeth."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "François",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Marcello",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Margo",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Meine Enkelin spült den Napf ihres Hundes unter einem Tuch. Am Geräusch des Wassers erkennt sie inzwischen, von welchem Teil des Huhns die Reste stammen. Gestern bat sie den Metzger um ein Stück, dessen Reste sie noch nie gehört hatte.",
+  "translation": "My granddaughter washes her dog's bowl under a cloth. By the sound of the water she can now tell which part of the chicken the leftovers come from. Yesterday she asked the butcher for a piece whose leftovers she had never heard."
+}
