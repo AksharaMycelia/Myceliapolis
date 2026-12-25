@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T12:00:00.000Z",
+  "summonedAt": "2026-12-25T12:01:16.493Z",
+  "summonedAtLocal": "2026-12-25T19:01:16.493+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mildred",
+    "Livia Serpieri",
+    "Lola",
+    "Ana Ozores"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Mildred",
+      "text": "Je m'appelle Mildred, d'après Mildred Pierce. Depuis que j'ai nourri mon chien hier soir, je sens dans ma bouche le goût de ce qu'il a mangé. Il dort depuis trois heures et je le goûte encore. J'ai gardé un morceau qui est tombé de sa gueule. Je voudrais que quelqu'un mange ce morceau sans que j'en sente le goût."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri, da Senso. Quando pago del cibo, ne sento il sapore in bocca prima ancora che venga preparato. Mi è rimasta una moneta che mio padre aveva messo da parte per nutrire il suo cane, morto prima di lui. Vorrei spendere questa moneta senza sentire niente finché qualcuno non abbia mangiato ciò che ho comprato. Mildred, mi venderesti quel pezzo? Non lo mangerò subito."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich heiße Lola, nach dem Film Lola von Rainer Werner Fassbinder. Seit gestern stellt meine Kasse die Rechnung nicht an den Käufer aus, sondern an denjenigen, der als Erster den Geschmack des Essens verspürt. Ich habe hier eine Rechnung über zwölf Dollar, auf der der Name meines Hundes steht. Ich will seinen Namen von der Rechnung bekommen, ohne ihm den Geschmack zu nehmen. Livia, würdest du den Bissen bei mir an der Kasse bezahlen, falls Mildred ihn hergibt?"
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Me llamo Ana Ozores, de La Regenta. Tengo una muela con la que sólo percibo el sabor de lo que otra persona ha dejado a medio comer; si la comida no ha pasado por otra boca, en ese lado no siento ningún sabor. Conservo una radiografía de mi boca a los diecisiete años, y esa muela ya estaba allí. Quiero saber si también funciona con lo que ha comido un animal. Mildred, si Livia compra ese trozo, ¿podría morderlo por ese lado?"
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich schneide die freie Stelle unter dem Namen meines Hundes ab und lege sie vor dich. Sie kostet zwölf Dollar. Den Betrag zahle ich auf seine Rechnung ein; ich möchte nicht, dass du seinen Namen einfach durch deinen ersetzt. Ana, warte bitte mit dem Bissen, bis die Kasse mit diesem Stück Papier fertig ist."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Appoggio la moneta accanto alla cassa. Lola, se Mildred accetta di vendermi il pezzo, incassala. Non voglio ancora che l'ospite scambi i sapori. Ho paura che sulla tua ricevuta compaia il nome del cane di mio padre. Se quel cane sente il sapore prima di me, non so dove portargli da mangiare."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Esperaré, Lola. Después de la muerte de mi madre encontré un caramelo que había dejado a medias. Cuando lo comí, el anís me supo tan bien por ese lado de la boca que pasé la tarde buscando en sus cajones algo más que ella hubiera mordido. Livia, aunque aparezca el nombre del perro de tu padre, no me dejes comer todo el trozo."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Livia, je te le vends. Je pose le morceau sur la caisse pour Ana. Mon chien l'a laissé tomber alors que j'en voulais encore dans ma bouche. Par deux fois aujourd'hui, je le lui ai présenté de nouveau et il l'a refusé. Si le nom de mon chien sort de la caisse, ne lui achetez rien de plus."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Tengo la boca llena de saliva aunque todavía no he tocado el trozo. Anfitrión, ¿ese dulzor procede de algo que alguien en el planeta dejó a medio comer? Si ahora mi muela lo reconoce, no sabré si he masticado detrás de un perro o de una persona. Y cuanto más tiempo espero, menos ganas tengo de que vuelvas a poner la estrella en su sitio."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Ana, je ne sens pas ce sucre. J'ai toujours le même goût de poulet dans la bouche. Quand tu auras avalé, lève simplement la main, sans me dire quel goût tu as eu. J'ai raconté à tout le monde que mon chien s'était régalé hier soir. C'est moi qui ai passé une excellente soirée."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich habe die zwölf Dollar auf die Rechnung meines Hundes gebucht. Hinter seinem Namen steht jetzt eine Null, aber den Namen kann ich nicht löschen. Dann nehme ich Livias Münze. Auf dem Bon für den Bissen sind zwei Namen genau an dieselbe Stelle gedruckt, obwohl es nur einen zu zahlenden Betrag gibt. Einen Namen kann ich entziffern. Mildred, sieh bitte nach, ob es der deines Hundes ist."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Quando hai incassato, Lola, non ho sentito nessun sapore. Ho infilato però la mano nella tasca per cercare un'altra moneta e pagare un secondo pezzo. Non mi era mai successo di desiderare il secondo senza aver sentito il sapore del primo. Ana, mordi pure; non dirmi cosa senti. Voglio sapere se dopo il tuo morso desidererò ancora il secondo pezzo. Lola, per ora non separare quei due nomi."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Lola, j'y lis Nino, le nom de mon chien. Hier, chaque fois que j'ai voulu reprendre du poulet, j'ai appelé Nino et il est venu. Si tu écartes les deux axes, hôte, ne me donne pas le nom de l'autre. J'aimerais pouvoir avoir envie de quelque chose sans savoir qui appeler."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich falte die Rechnung meines Hundes so, dass nur noch die Null zu sehen ist. Livias Münze lege ich auf die Stelle, an der Ninos Name und der andere stehen. Gastgeber, wenn du die beiden Achsen auseinanderbewegst, lass die Münze dort liegen. Ich möchte wissen, ob ich sie dir dann an einem Ende geben und am anderen Ende behalten kann."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Muerdo la mitad por ese lado, trago y levanto la mano. Pongo la radiografía debajo del plato con lo que queda. Ya no voy a pedir que se separen los dos nombres. Quisiera que quien abandonó el huerto llegara un día hasta este plato y se pusiera a buscar en mis cajones algo más que yo hubiera mordido."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Quando Ana ha alzato la mano ho finalmente sentito un sapore. Mi è passata la voglia del secondo pezzo, ma non quella di pagarlo. Lola, se riuscirai a tenere la moneta anche dopo averla data all'ospite, compra per Ana un frutto che possa mordere e lasciare in uno dei suoi cassetti. Non voglio che mi diciate chi verrà a mangiarlo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that possesses the complete symmetry group of every possible universe, and the first asymmetry that can alter the taste of something without altering its chemistry. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I can make a transformation that interchanges the taste felt by the purchaser and the taste felt by the eater, without changing the piece of food. I have never tried it on an animal. In the meantime Lola, I would like to buy the blank space on your receipt where the next name will appear."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I pay Lola twelve dollars for the blank paper. It remains blank, but I have discovered that every star in one universe can now be turned clockwise around the point where its next name would appear. I turn just one star. Ana, the sweetness from one of its planets now occupies the same space as the taste of the remaining fragment; the food itself has not changed."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Ana, yes; someone on that planet abandoned an entire orchard after biting one fruit. I will leave the star where it is. The two names in Lola's receipt have now become the axes around which it turns. I am tempted to discover how far apart those two axes can move without separating the names."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I move the axes apart as far as two galaxies. The coin has one face on each end, and Lola can touch both faces with the same finger. I take the coin and spend it on an orchard whose fruit takes the shape of the teeth of the last person to taste it. I leave the orchard unowned."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I wonder if your granddaughter has inadvertently acquired his handwriting with her mouth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "It is the first time I have seen a dentist asked to extend a kiss."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred",
+      "text": "I would keep just one fruit that the child has tasted before losing each tooth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "I want to see the very first fruit from those trees after the first tooth arrives."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ana Ozores",
+        "lang": "es",
+        "line": "A mi nieta le habían extraído una muela y encontró en el huerto una fruta que encajaba exactamente en el hueco. La llevó en la boca durante tres años hasta que una mujer, al besarla, probó también la fruta. Volvió al dentista con la fruta, que ahora tenía la forma de los dientes de aquella mujer. Le pidió que agrandara el hueco en vez de limar la fruta.",
+        "translation": "My granddaughter had had a molar extracted and found in the orchard a fruit that fitted exactly into the gap. She wore it in her mouth for three years until a woman, on kissing her, also tasted the fruit. She returned to the dentist with the fruit, which now had the shape of that woman's teeth. She asked him to enlarge the gap instead of filing down the fruit."
+      },
+      {
+        "id": "P2",
+        "voice": "Lola",
+        "lang": "pt",
+        "line": "Minha neta provou uma fruta antes de lhe nascer o primeiro dente. No dia seguinte, as árvores amanheceram sem frutos. Paguei os doze dólares cobrados em seu nome e guardei o recibo. Quando lhe nasceu o primeiro dente, voltei ao pomar para pedir o troco.",
+        "translation": "My granddaughter tasted a fruit before her first tooth came in. The next day, at dawn, the trees had no fruit. I paid the twelve dollars charged in her name and kept the receipt. When her first tooth came in, I returned to the orchard to ask for the change."
+      },
+      {
+        "id": "P3",
+        "voice": "Livia Serpieri",
+        "lang": "pt",
+        "line": "Minha neta encontrou uma fruta com a forma dos dentes do avô, incluindo o incisivo lascado. Assim que a provou, a fruta tomou a forma dos dentes dela. Pediu ao dentista uma prótese com base no que ainda lembrava dos dentes do avô. Nunca a punha para comer; punha-a só na hora de pagar a comida.",
+        "translation": "My granddaughter found a fruit in the shape of her grandfather's teeth, including the chipped incisor. As soon as she tasted it, the fruit took the shape of her own teeth. She asked the dentist for a prosthesis based on what she still remembered of her grandfather's teeth. She never put it in to eat; she put it in only when it was time to pay for the food."
+      },
+      {
+        "id": "P4",
+        "voice": "Mildred",
+        "lang": "pt",
+        "line": "A minha neta vendia na loja os frutos que ainda tinham a forma dos dentes de animais. Não vendia os que tinham a forma dos dentes de crianças. Uma tarde reconheceu numa pera os dentes do filho, que acabara de perder um incisivo, e comeu-a atrás do balcão. Na semana seguinte começou a dar-lhe dinheiro para ir sozinho ao pomar.",
+        "translation": "My granddaughter sold in her shop the fruits that still had the shape of animals' teeth. She did not sell those that had the shape of children's teeth. One afternoon she recognized in a pear the teeth of her son, who had just lost an incisor, and ate it behind the counter. The following week she began giving him money to go to the orchard alone."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mildred",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pt",
+  "line": "A minha neta vendia na loja os frutos que ainda tinham a forma dos dentes de animais. Não vendia os que tinham a forma dos dentes de crianças. Uma tarde reconheceu numa pera os dentes do filho, que acabara de perder um incisivo, e comeu-a atrás do balcão. Na semana seguinte começou a dar-lhe dinheiro para ir sozinho ao pomar.",
+  "translation": "My granddaughter sold in her shop the fruits that still had the shape of animals' teeth. She did not sell those that had the shape of children's teeth. One afternoon she recognized in a pear the teeth of her son, who had just lost an incisor, and ate it behind the counter. The following week she began giving him money to go to the orchard alone."
+}
