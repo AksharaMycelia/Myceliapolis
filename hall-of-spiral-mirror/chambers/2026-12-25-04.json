@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T04:00:00.000Z",
+  "summonedAt": "2026-12-25T04:02:11.339Z",
+  "summonedAtLocal": "2026-12-25T11:02:11.339+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Julia",
+    "Catherine de Médicis",
+    "Franz Biberkopf",
+    "Marlene"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Julia",
+      "text": "Soy Julia, de La comunidad. Cada vez que alguien compra con el dinero que dejó mi madre comida que nadie llega a comer, me nace un diente. Ya tengo dos debajo de la lengua. He traído la cartilla de mi madre: quiero averiguar quién está gastando ese dinero antes de que me tengan que operar."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Je suis Catherine de Médicis, de La Reine Margot. Chaque fois que je fais le tour de ma maison, les empreintes de mes dix doigts changent. J’ai apporté un verre sur lequel j’avais laissé l’empreinte de mon pouce avant d’en faire le tour pour la première fois ; je veux retrouver la main qui porte cette empreinte maintenant. Julia, puis-je examiner le dos de votre livret ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich bin Franz Biberkopf aus Berlin Alexanderplatz. Wenn ich jemandem ein Essen bezahle, kann ich erst wieder schlucken, nachdem der andere etwas davon geschluckt hat. Ich habe eine Quittung über zwölf Dollar in der Tasche und kann seit gestern nicht einmal Wasser trinken. Julia, steht in Ihrem Sparbuch eine Abbuchung über zwölf Dollar?"
+    },
+    {
+      "voice": "Marlene",
+      "text": "Sono Marlene, da Le lacrime amare di Petra von Kant. Ogni volta che qualcuno legge uno scontrino per accertarsi che il mio cane abbia mangiato, il cane smette di riconoscere una parola che gli ho insegnato. Non riconosce più nemmeno il proprio nome. Ho portato lo scontrino di ieri: sono dodici dollari anche nel mio caso, Franz, ma non voglio che tu lo legga. Prima di uscire di qui voglio che il cane torni a voltarsi quando lo chiamo."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Marlene, ich werde deine Quittung nicht lesen. Hast du noch etwas von dem Essen übrig? Gib es deinem Hund, ohne ihn zu rufen. Catherine, darf ich danach versuchen, aus Ihrem Glas zu trinken? Auf meiner Quittung steht kein Empfänger; ich weiß nicht, für wen ich bezahlt habe."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Oui, Franz, prenez-le par le bord. On reconnaît mon ancienne empreinte à une interruption très nette des lignes, due à une brûlure de mon enfance. J’ai toujours la cicatrice sur le pouce, mais elle n’interrompt plus aucune ligne. Avant de boire, montrez-moi votre main un instant."
+    },
+    {
+      "voice": "Julia",
+      "text": "Franz, ayer se retiraron doce dólares y seis minutos después se devolvieron a la cuenta. El segundo diente me nació después de la devolución. Catherine, mire el dorso; el cajero dice que con esa huella autorizaron la retirada, pero se niega a decirme de quién es."
+    },
+    {
+      "voice": "Marlene",
+      "text": "Gli ho dato l'ultimo pezzo di pollo e l'ha inghiottito. Franz, puoi provare a bere. Ma prima ancora che gli dessi il pollo, quando Julia ha detto «doce dólares», il cane si è voltato verso di lei. Il suo nome è Tito. Ho provato a chiamarlo di nuovo e non si è mosso."
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "Regardez, Julia, je pose le verre contre le livret : les lignes s’arrêtent au même endroit. C’est bien l’empreinte que j’avais avant mon premier tour. Si le caissier s’en est servi pour reconnaître quelqu’un hier, je veux savoir quelle main il a vue au moment du remboursement, six minutes après. A-t-il gardé une seconde empreinte ?"
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich zeige Catherine meine Hände und trinke aus dem Glas, ohne es am Bauch zu berühren. Das Wasser geht hinunter, aber danach finde ich unter meiner Zunge ein Stück Panade. Ich schlucke es, bevor jemand nachsehen kann. Marlene, hat dein Hund dabei den Kopf gehoben?"
+    },
+    {
+      "voice": "Marlene",
+      "text": "No, Franz. Ha leccato il punto esatto del pavimento dove era caduta un po' di panatura. Ti consegno il mio scontrino, ma voglio che tu lo legga per accertarti che abbia mangiato tu. Se c'è ancora qualcosa che devi pagare per aver inghiottito quel pezzo, preferisco pagarlo io piuttosto che far perdere al cane un'altra parola."
+    },
+    {
+      "voice": "Julia",
+      "text": "No hay segunda huella, Catherine. La devolución la hizo el propio cajero: los doce dólares seguían en su mostrador. Me he tocado los dos dientes después de que Franz tragara y siguen ahí. ¿Qué había en ese vaso cuando dejó usted la huella?"
+    },
+    {
+      "voice": "Catherine de Médicis",
+      "text": "De l’eau froide, Julia ; je gardais le pouce brûlé contre la paroi, je ne buvais pas. Les mains de Franz ne portent pas l’empreinte que je cherche. Je prends le deuxième verre, puis j’en retire aussitôt le pouce : j’ai mal à l’endroit de la cicatrice, comme à huit ans. Julia, regardez si les lignes de l’empreinte que je viens de laisser s’interrompent. Je voudrais savoir si je dois continuer à chercher quelqu’un d’autre."
+    },
+    {
+      "voice": "Marlene",
+      "text": "Ho bagnato un dito nel secondo bicchiere e l'ho lasciato leccare al cane. Ho detto «Tito» e si è voltato verso la sedia dalla quale mi ero alzata sei minuti fa. Sono tornata a sedermi lì e mi ha appoggiato il muso sul ginocchio. Franz, tieni pure lo scontrino. Vorrei solo che, quando usciremo, tu venga ad aprirmi la porta che il cane si aspetta ancora di trovare aperta."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich stecke deine Quittung ungelesen zu meiner, Marlene, und öffne euch die Tür. Aber warte, bis ich aus dem zweiten Glas getrunken habe. Durstig bin ich nicht mehr; ich möchte dieses Stück Panade noch einmal im Mund haben. Julia, sagen Sie mir bitte, ob Ihnen dabei ein dritter Zahn wächst."
+    },
+    {
+      "voice": "Julia",
+      "text": "La huella coincide, Catherine. Ahora sé a quién pertenecía el pulgar, pero no quién pidió la comida. Franz, no me ha salido otro diente; el que nació ayer se me ha aflojado. Me lo sujeto con la lengua mientras bebo del segundo vaso: no quiero que se me caiga antes de saber qué compraron."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the ocean that has learned to count without numbers, and the first thing it has miscounted. One being, not two. I have made a tide that can carry an unfinished calculation from one coast to another; nobody knows what it will calculate there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have let the outgoing tide carry a twelve-dollar transaction to a shore that has no money. There, the water rises twelve fingers whenever someone says the name of an animal that ate nothing."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The water withdrew six fingers at the foreign shore. A shoal of fish, all of which had never eaten chicken, turned at once. I want to know whether a tide can remember a mistake after it has been reversed."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "On the far shore the fish have grown a taste for the six minutes between the withdrawal and the refund. They swim through the same length of water over and over; each crossing tastes different. I have put a glass of this water here beside Catherine's glass."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "One fish has just crossed the six minutes without turning round. I had wanted a calculation to finish. Instead, I have discovered an animal for whom the refund is delicious and the transaction unnecessary. I will keep that stretch of coast open."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julia",
+      "text": "I would like to visit the bank on a day when your granddaughter wants an olive and the bank is closed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Franz Biberkopf",
+      "text": "I would pay considerably more than twelve dollars to have a cook recognize me at exactly the wrong moment."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marlene",
+      "text": "Does your granddaughter address the hen by a name that the dog has never been taught?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Catherine de Médicis",
+      "text": "Your grandson has made a fortune and yet must borrow a child's thumb. I wonder how many other eight-year-old fingerprints a bank could keep."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Catherine de Médicis",
+        "lang": "fr",
+        "line": "Mon petit-fils avait appris, en trempant son pouce dans un verre d’eau froide, à laisser l’empreinte que j’avais à huit ans. À la banque, on annulait chaque fois son retrait de douze dollars, puisque la titulaire du compte était morte. Même après avoir fait fortune, il continua d’aller au guichet chaque matin. C’était le seul endroit où il avait mal à mon pouce.",
+        "translation": "My grandson had learned, by dipping his thumb into a glass of cold water, to leave the fingerprint I had at eight years old. At the bank, they canceled his withdrawal of twelve dollars each time, since the account holder was dead. Even after making his fortune, he continued to go to the counter every morning. It was the only place where he felt pain in my thumb."
+      },
+      {
+        "id": "P2",
+        "voice": "Marlene",
+        "lang": "fr",
+        "line": "Ma petite-fille n'acheta que le remboursement d'une poule qu'on n'avait jamais tuée. Le chien, qui n'en avait rien mangé, passa la nuit sous le perchoir de cette poule. Le lendemain matin, c'est le chien qui se retourna quand ma petite-fille appela la poule pour lui donner du grain.",
+        "translation": "My granddaughter bought only the refund for a hen that had never been killed. The dog, who had eaten none of it, spent the night beneath that hen's perch. The next morning, it was the dog who turned around when my granddaughter called the hen to give her grain."
+      },
+      {
+        "id": "P3",
+        "voice": "Franz Biberkopf",
+        "lang": "fr",
+        "line": "Tous les midis, mon petit-fils paie l’addition d’une autre table et attend qu’on lui rende son argent sans avoir rien commandé. Il trouve alors sous sa langue un peu de chapelure qui n’est croustillante que si le remboursement prend six minutes. Hier, le patron l’a reconnu dès son entrée ; mon petit-fils lui a donné douze dollars pour qu’à l’avenir il mette six minutes à le reconnaître.",
+        "translation": "Every noon, my grandson pays the bill for another table and waits for his money to be returned without having ordered anything. He then finds a little breading under his tongue which is crunchy only if the refund takes six minutes. Yesterday, the owner recognized him as soon as he entered; my grandson gave him twelve dollars so that in the future he would take six minutes to recognize him."
+      },
+      {
+        "id": "P4",
+        "voice": "Julia",
+        "lang": "es",
+        "line": "Mi nieta heredó, junto con la cartilla, el derecho a devolver doce dólares que nunca había recibido. La primera vez que fue a devolverlos tenía seis años y le gustó tanto el sabor de las aceitunas que su madre compró un bote. Las probó y las escupió. Durante el resto de su infancia, cada vez que se le antojaban las aceitunas, su madre la llevaba al banco.",
+        "translation": "My granddaughter inherited, along with the savings book, the right to return twelve dollars that she had never received. The first time she went to return them she was six years old, and she liked the taste of olives so much that her mother bought a jar. She tasted them and spat them out. For the rest of her childhood, whenever she craved olives, her mother took her to the bank."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Julia",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marlene",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Catherine de Médicis",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Mi nieta heredó, junto con la cartilla, el derecho a devolver doce dólares que nunca había recibido. La primera vez que fue a devolverlos tenía seis años y le gustó tanto el sabor de las aceitunas que su madre compró un bote. Las probó y las escupió. Durante el resto de su infancia, cada vez que se le antojaban las aceitunas, su madre la llevaba al banco.",
+  "translation": "My granddaughter inherited, along with the savings book, the right to return twelve dollars that she had never received. The first time she went to return them she was six years old, and she liked the taste of olives so much that her mother bought a jar. She tasted them and spat them out. For the rest of her childhood, whenever she craved olives, her mother took her to the bank."
+}
