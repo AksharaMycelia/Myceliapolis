@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T09:00:00.000Z",
+  "summonedAt": "2026-12-25T09:01:03.261Z",
+  "summonedAtLocal": "2026-12-25T16:01:03.261+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Cécile",
+    "Mildred Pierce",
+    "Ana Ozores",
+    "Oskar Matzerath"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Cécile",
+      "text": "Je m’appelle Cécile, de Bonjour tristesse. J’ai oublié le nom de la femme que je vois dans le miroir. Je passe ma langue sur mon palais. Les lettres de son nom y sont apparues en relief, comme tous les mots que j’oublie. Elles disparaîtront dès que quelqu’un d’autre prononcera ce nom. Je presse ma petite tablette de cire contre mon palais, puis je la range sans la regarder. Puis-je entrer dans le trésor sans qu’on me dise le nom des objets ?"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Mi chiamo Mildred Pierce, dal film omonimo. Ho in tasca lo scontrino dell'ultimo pollo che ho comprato per il mio cane. Ogni volta che qualcuno legge il prezzo su quello scontrino, nel mio stomaco arriva la stessa quantità di carne che ha mangiato il cane. Non ne sento mai il sapore. Cécile, non pronuncerò il nome di chi vedo nello specchio. Vorrei trovare nel tesoro qualcosa che mi permetta di arrivare a tavola affamata."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Me llamo Ana Ozores, de La Regenta. Traigo una caja de hojalata que perteneció a mi madre. Cada vez que saco una moneda de ella y la gasto, me entregan lo que quiso comprar con esa moneda su dueño anterior, aunque lleve muerto muchos años. He comprado ya dos pares de zapatos de la talla de mi madre. Quisiera gastar una moneda en el tesoro y recibir algo que nadie hubiera querido antes que yo."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ich heiße Oskar Matzerath, aus Die Blechtrommel. Wenn jemand behauptet, ich sei nicht dabei gewesen, liegt der letzte Bissen, den ich dort gegessen habe, wieder unzerkaut in meinem Mund. In meiner Jackentasche steckt ein Hühnerknochen. Ich habe ihn heute schon dreimal abgenagt. Mildred, wenn Sie drinnen etwas essen, würde ich mich gern dazusetzen. Sie brauchen hinterher nicht zuzugeben, dass ich da war."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Oskar, venga a mangiare con me. Le propongo però un ultimo boccone insolito: il mio scontrino, piegato, senza che lei legga il prezzo. Non voglio distruggerlo, è l'unica prova che ho dato da mangiare al cane. Se avessi bisogno di riaverlo, potrei dire che lei non è stato a tavola con me. Quando le torna in bocca un boccone, può sputarlo intero e consegnarlo a qualcuno?"
+    },
+    {
+      "voice": "Cécile",
+      "text": "Je prends sur la table un objet de la taille d’une dent, dont je ne trouve pas l’usage. Je viens d’inventer un mot pour lui, sans le dire. Je voudrais être la première personne à oublier ce mot. Ana, vous avez l’air de vouloir acheter quelque chose qui n’a jamais appartenu à personne. Si vous achetez cet objet, voulez-vous bien me le rapporter demain, même si je ne vous le réclame pas ? Je tiens à ne pas avoir besoin de me souvenir de son nom."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Cécile, se lo devolveré mañana si logro comprarlo. Le pongo una moneda de mi caja en la mano. Acéptela como suya, no se la estoy prestando. Mientras la tenga, desee recuperar ese objeto y luego démela para que yo pueda pagar con ella. Usted será entonces la dueña anterior de la moneda y me entregarán lo que usted había querido. Nunca hasta hoy se me había ocurrido que podía privar a un muerto de una compra haciéndole a alguien un regalo."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ich kann ihn im Ganzen ausspucken. Ich schlucke den gefalteten Zettel und lege meinen Hühnerknochen auf den Tisch. Sagen Sie, Sie hätten allein gegessen, Mildred. Wenn ich Ihnen den Zettel zurückgeben kann, stecken Sie ihn bitte ein, bevor Sie es ein zweites Mal sagen. Ich möchte wissen, ob Sie danach zwei Zettel haben und ob beide funktionieren."
+    },
+    {
+      "voice": "Cécile",
+      "text": "J’accepte la pièce que m’a donnée Ana et je la glisse derrière ma tablette de cire. Puis je sors du trésor : je n’arrive pas à désirer retrouver cet objet tant que je l’ai sous les yeux. Ana, je vous rendrai la pièce dès que j’aurai envie de rentrer. Je ne veux pas lire les reliefs de la pièce de l’empereur. J’ai déjà dans la bouche des mots que j’ai oubliés ; je ne veux pas y ajouter ceux que je n’ai pas encore prononcés."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Tomo la moneda del emperador sin intentar meterla en la caja. Me quedo junto a la puerta para esperar a Cécile. Lo curioso es que ya no tengo ganas de pagar con la moneda nueva: tengo ganas de ser su dueña anterior. Mi madre consiguió que muchos años después de su muerte yo recibiera unos zapatos que no podía ponerme. Quisiera saber si alguna vez me gustará algo tanto como para querer hacerle eso mismo a una desconocida."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ana, gestern sagte meine Nachbarin, sie sei im Gasthaus allein am Tisch gewesen. Ich legte das Fleisch, das mir daraufhin in den Mund kam, auf diesen Knochen und hielt ihn ihrem Hund hin. Die beiden tiefen Kerben stammen von seinen Zähnen. Ich würde der Nachbarin gern Geld dafür geben, dass sie diesen Satz jedes Mal sagt, wenn ihr Hund Hunger hat. Wenn ich mit diesem Wunsch eine Münze hinterließe, müssten Sie dann eines Tages hören, dass Sie nicht mit am Tisch waren, oder dass ich nicht mit am Tisch war?"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Ho mangiato da sola, Oskar. Quando mi renderà lo scontrino lo metterò in tasca e ripeterò la frase. Non voglio, però, che leggiamo i prezzi per sapere se funzionano entrambi. Ana, se otterremo un secondo foglio, vorrei affidarlo a lei. Mi è venuto in mente che a novant'anni potrei dover telefonare a una sconosciuta e chiederle di leggere dodici dollari perché non riesco più a cucinarmi la cena. Non so se vorrei che quella sconosciuta lo facesse ogni sera senza chiedermi niente, come facevo io col cane."
+    },
+    {
+      "voice": "Oskar Matzerath",
+      "text": "Ich spucke den gefalteten Zettel aus und gebe ihn Mildred. Mildred, warten Sie mit dem zweiten Satz, bis Sie mich eines Tages wirklich wieder an Ihrem Tisch haben wollen. Ich stecke den Knochen ein und gehe hinaus; wenn ich den Zettel dann im Mund habe, werde ich ihn Ana bringen. Ich hoffe, ich werde an diesem Tag auch Hunger haben."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Metto lo scontrino in tasca. Chiedo al mercante di vendermi due posti a tavola, anche se il prezzo sarà bassissimo: Oskar è appena uscito e ho già voglia che torni. Vorrei offrirgli un pezzo di pollo prima di dirgli che il secondo scontrino non mi serve ancora. Non pronuncio la frase: forse lui avrà voglia di mangiare con me molto più tardi di quanto io ne abbia voglia adesso."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Je suis revenue quand je me suis demandé si Ana m’attendait encore à la porte. Que le marchand compte ces minutes-là. J’ai sur le palais une nouvelle rangée de lettres, mais je ne vais pas en prendre l’empreinte. Je rends à Ana la pièce que j’avais rangée derrière ma tablette. Madame, si le marchand vous remet autre chose que le petit objet, ne faites pas rectifier l’achat. Apportez-moi ce que vous aurez reçu, et restez un peu chez moi demain."
+    },
+    {
+      "voice": "Ana Ozores",
+      "text": "Pago al mercader con la moneda que Cécile me acaba de devolver. Me entrega una fotografía de la puerta del tesoro tomada un minuto antes de que ella volviera. No aparezco en ella, aunque he estado esperando aquí todo este tiempo. Cécile, mañana le llevaré esa fotografía, incluso si al verla usted cree que me fui. Guardo la caja de hojalata y sigo sosteniendo la moneda nueva en la mano: ya no estoy tan segura de querer dejarle a una desconocida algo con lo que pueda desmentir mi vida."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the emperor of a universe in which every object has been manufactured to satisfy a wish, and the first object for which no wish had yet been made. One being, not two. I have just opened the doors of the imperial treasury."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Cécile, the objects on the left have no names yet. I have placed them on a table for anyone to handle. There is an empty coin mould in the treasury; I have never filled it, because I do not know what might be worth buying with its first coin."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have filled the mould with the intention that Cécile has not yet formed. The coin has come out with two reliefs on one side and no other side at all. Ana, you may have it. I am not sure that there is a way to keep it in a box."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "There is now a long queue of objects in the treasury waiting for a person to want them again. Ana's coin has begun to grow a third relief, but I will not look at it. I have hired a merchant to keep a stall where the price is always the interval between a person leaving and wanting to return."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "An hour ago the treasury contained only things made to satisfy desires. I am going to keep the two coins apart. One has bought a photograph in which somebody's absence is visible; the other has acquired an owner who is still deciding whether she wants to be remembered."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cécile",
+      "text": "I would like to buy the row of writing from the dentist, if he has collected the dust."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oskar Matzerath",
+      "text": "I wonder whether he prefers to eat a plum from that tree or to hear again that you were absent."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "I would put a second plate of skin on the table without a receipt."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana Ozores",
+      "text": "I would like to own a table whose size is determined by two cups that are no longer there."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Oskar Matzerath",
+        "lang": "de",
+        "line": "Meine Tochter zeigte ihrem Sohn einmal ein Foto, auf dem sie allein an einem Tisch saß. Als er sagte, ich sei bei diesem Essen nicht dabei gewesen, hatte er plötzlich ein Stück Pflaumenkuchen im Mund. Auf dem Foto waren alle Teller schon abgeräumt. Er hat mich gebeten, ihm den Baum zu zeigen, von dem die Pflaumen gepflückt wurden.",
+        "translation": "My daughter once showed her son a photograph in which she was sitting alone at a table. When he said that I had not been there at this meal, he suddenly had a piece of plum cake in his mouth. In the photograph all the plates had already been cleared away. He asked me to show him the tree from which the plums were picked."
+      },
+      {
+        "id": "P2",
+        "voice": "Mildred Pierce",
+        "lang": "de",
+        "line": "Als ich nicht mehr sprechen konnte, legte meine Enkelin die alte Quittung neben meinen Teller. Eines Abends deutete ich auf die knusprige Hühnerhaut auf ihrem Teller; sie las daraufhin ein zweites Mal den Preis. Sie wartete, bis ich aufgehört hatte, auf ihren Teller zu zeigen. Dann steckte sie sich die Haut in den Mund und war froh, dass ich endlich satt war.",
+        "translation": "When I could no longer speak, my granddaughter put the old receipt next to my plate. One evening I pointed to the crispy chicken skin on her plate; thereupon she read the price a second time. She waited until I had stopped pointing at her plate. Then she put the skin into her mouth and was glad that I was finally full."
+      },
+      {
+        "id": "P3",
+        "voice": "Cécile",
+        "lang": "zh",
+        "line": "我把蜡板留给了外孙女，她请牙医把板上的字原样做在假牙的腭侧。她吃梨时嫌有一行字硌舌头，便花钱让牙医把那一行磨平。那是她出生之前我给她取的名字。",
+        "translation": "I left the wax tablet to my maternal granddaughter, and she asked the dentist to reproduce the writing from the tablet exactly on the palate side of her dentures. While eating a pear, she found that one row of writing hurt her tongue, so she paid the dentist to grind that row flat. That was the name I had given her before she was born."
+      },
+      {
+        "id": "P4",
+        "voice": "Ana Ozores",
+        "lang": "de",
+        "line": "Meine Enkelin kaufte mit meiner letzten Münze ein Foto des Tisches, an dem ich immer auf sie gewartet hatte. Weil ich auf dem Foto nicht zu sehen war, vergrößerte sie es, bis sie die feuchten Abdrücke von zwei Tassen auf der Tischplatte erkennen konnte. Sie maß den Abstand und sägte ihren eigenen Tisch so klein, dass darauf nie zwei Tassen weiter auseinander stehen konnten.",
+        "translation": "With my last coin, my granddaughter bought a photograph of the table at which I had always waited for her. Because I could not be seen in the photograph, she enlarged it until she could make out the wet marks left by two cups on the tabletop. She measured the distance and sawed her own table down so small that on it two cups could never stand farther apart."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Cécile",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Oskar Matzerath",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ana Ozores",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "zh",
+  "line": "我把蜡板留给了外孙女，她请牙医把板上的字原样做在假牙的腭侧。她吃梨时嫌有一行字硌舌头，便花钱让牙医把那一行磨平。那是她出生之前我给她取的名字。",
+  "translation": "I left the wax tablet to my maternal granddaughter, and she asked the dentist to reproduce the writing from the tablet exactly on the palate side of her dentures. While eating a pear, she found that one row of writing hurt her tongue, so she paid the dentist to grind that row flat. That was the name I had given her before she was born."
+}
