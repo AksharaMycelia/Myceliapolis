@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-25T06:00:00.000Z",
+  "summonedAt": "2026-12-25T06:06:13.414Z",
+  "summonedAtLocal": "2026-12-25T13:06:13.414+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Cora",
+    "Justine",
+    "Livia Serpieri",
+    "Paulo Honório"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Cora",
+      "text": "Je m'appelle Cora, du film Le facteur sonne toujours deux fois. Dans mon miroir, Hello Kitty Mahakali est derrière un comptoir. Hier soir, mon chien a mangé le poulet que j'avais commandé; ce matin, ma couronne dentaire était dans sa bouche, parfaitement scellée à l'une de ses dents. J'ai encore le ticket de caisse, et je voudrais acheter son prochain repas sans perdre une autre partie de mon corps."
+    },
+    {
+      "voice": "Justine",
+      "text": "Me llamo Justine, de la película Melancolía. Cada vez que se entrega uno de los pedidos de comida que un hombre dejó programados antes de morir, se forma un hueso nuevo en mi cuerpo. Llevo su tarjeta y todavía funciona. Quiero hacer la primera compra que él no haya ordenado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri, dal film Senso. Nel mio specchio vedo Caterina de’ Medici. Quando appoggio al muro la lastra di cristallo che porto, si apre una porta su una stanza in cui ho vissuto ma di cui non conservo più alcun ricordo. Ieri ho trovato una cucina con due piatti di minestra; oggi sono ancora caldi. Vorrei cenare lì con la persona per cui era stato preparato il secondo piatto."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Chamo-me Paulo Honório, do romance São Bernardo. Quando outra pessoa come alguma coisa que paguei, a próxima frase que digo sai com a voz dela. Conservo uma fita com a única gravação que tenho da minha voz, feita antes de pagar a primeira refeição. Gostaria que um de vocês me pagasse um jantar: quero ouvir minha voz na boca de outra pessoa e saber se ainda a reconheço."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Paulo, ti pago la cena al ristorante. In cambio ti chiedo di pagare il secondo piatto di minestra nella mia cucina, senza mangiarlo; possiamo lasciare i soldi accanto alla pentola. Io aspetterò seduta davanti al primo piatto. Se il secondo si svuota senza che io riconosca il commensale, ti chiederò di parlare. Ho paura di sentire la mia stessa voce."
+    },
+    {
+      "voice": "Cora",
+      "text": "Justine, veux-tu commander le prochain poulet de mon chien avec cette carte? Tu garderas le nouveau ticket, et je te donnerai douze dollars après qu'il aura mangé. J'avais pensé demander la même chose à Paulo, mais je ne voudrais pas l'entendre gémir comme mon chien. J'espère que le remboursement ne fera pas tomber une autre de mes dents une fois le repas terminé."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Livia, aceito. Ponho o dinheiro ao lado da panela e, depois que o prato se esvaziar, direi meu nome uma única vez. Leve a fita, mas não a ouça antes. Cora, já paguei a comida de um cachorro e, quando tentei falar, ninguém à mesa me ouviu; o cachorro acordou no quarto ao lado."
+    },
+    {
+      "voice": "Justine",
+      "text": "Cora, no me devuelvas los doce dólares. He pedido el pollo deshuesado y le he dicho al cocinero que me guarde todos los huesos que retire. En el recibo he firmado por primera vez con mi nombre. Cuando coma el perro, quisiera comprobar si estos huesos siguen sobre la mesa y cuántas costillas tengo."
+    },
+    {
+      "voice": "Justine",
+      "text": "Al palparme no encuentro la costilla que sobra en una de las sombras. Cora, puedes darle el pollo al perro. Me descubro deseando que deje una parte sin comer: por primera vez tengo dos formas posibles de mi cuerpo y no quiero que el apetito del perro elija entre ellas."
+    },
+    {
+      "voice": "Cora",
+      "text": "J'ai mis un morceau de poulet de côté avant de lui donner le reste. Il a fini son assiette, et j'ai senti avec la langue que ma couronne était revenue à sa place. Je viens de soulever sa babine: il porte toujours la même couronne. Je voulais donner douze dollars à Justine pour le poulet; maintenant j'aimerais savoir combien elle me demanderait pour la dent."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Paulo, ho pagato il tuo conto. Nella cucina ho mangiato dal mio piatto, ma a ogni cucchiaiata diminuiva soltanto la minestra nel piatto pagato da te, davanti alla sedia vuota. Ho continuato fino a svuotarlo; il mio è ancora pieno e io non ho più fame. Pronuncia il tuo nome."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "— Paulo Honório.\n\nOuvi uma voz de criança, e minha língua não conseguiu pronunciar o r de Honório. A primeira frase da fita é também o meu nome. Livia, gostaria de ouvi-la com você antes de perguntar se reconheceu a voz de quem acabou de jantar."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Paulo, dopo aver ascoltato il nastro ho detto il tuo nome; dalla mia bocca è uscita esattamente la voce della registrazione. Il bambino invece non l'ho riconosciuto. Tornata in cucina, ho infilato la mano sotto la credenza e ne ho tirato fuori un cuscino senza ricordare di averlo mai visto. L'ho sistemato sulla sedia vuota e le ho messo davanti il piatto ancora pieno. Voglio aspettare che qualcuno si sieda abbastanza in alto da poter usare il cucchiaio."
+    },
+    {
+      "voice": "Cora",
+      "text": "J'ai laissé le dernier morceau de poulet sur la table pour Justine, puis j'ai payé au comptoir le repas de demain. Sur le ticket, j'ai fait inscrire le nom du chien. Ma couronne porte une petite rayure que j'ai faite un jour en décapsulant une bouteille; je ne chercherai pas cette rayure dans sa bouche. Je me connais: si je découvre que c'est lui qui a l'original, j'aurai envie de le lui reprendre."
+    },
+    {
+      "voice": "Paulo Honório",
+      "text": "Livia, reconheci a minha voz em sua boca e, embora você tivesse pronunciado o meu nome corretamente, tive vontade de corrigi-la. Deixo a fita na cozinha. Paguei também uma segunda porção para a criança. Quando ela acabar de comê-la, gostaria que escolhesse a palavra mais difícil que sabe e me pedisse para dizê-la."
+    },
+    {
+      "voice": "Justine",
+      "text": "Cora, no me debes nada por la corona. He comido el trozo que me dejaste y no falta ninguno de los huesos del pollo. Al levantarme, la sombra de la costilla sobrante se ha quedado sentada: me llevo el recibo y le dejo la tarjeta. Antes de dejarla he programado un pedido de pollo deshuesado para mañana; ni siquiera sé si tiene dientes."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the space in which every possible star may be born, and the first star that has acquired a preference for a particular sky. One being, not two. I have left this sky empty for the occasion."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have a sky in which a star can lend its light to another star for a single evening. I have never seen what the sky looks like to the star that borrowed the light. Paulo, if you find someone to pay for your dinner, I would like to listen."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have temporarily given a star the light of a star whose light had never before been seen. For the first time I can see two shadows cast by one object, each corresponding to a different source of light. One shadow has an extra rib."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "One of the stars has sent me back the light it borrowed. It has kept the shadow. I did not know that a shadow was something a star could desire. The sky is now full of dark shapes with no bodies to cast them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have not filled the sky with stars after all. I am going to keep the shadow that has remained at the table. There is a point in the sky that can receive light without yet having anything to illuminate. I have bought it a chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cora",
+      "text": "I would like to buy the veterinarian a second crown and see whether he can recognize the scratch without knowing which dog it belongs to."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I am fond of the fact that the trousers do not fit anyone anyone knows, yet the stain fits them perfectly."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulo Honório",
+      "text": "I will have to learn to call a star without making a sound; your granddaughter may be able to teach me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Justine",
+      "text": "I would be tempted to buy tomorrow's shoes before buying dinner again."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Justine",
+        "lang": "ca",
+        "line": "Una nena va heretar una targeta que només funcionava quan comprava menjar per a algú que encara no havia nascut. Va pagar-se el sopar i el tiquet duia la data de l'endemà. L'endemà al matí, tota la roba li anava gran menys les sabates. Va tornar a pagar-se el sopar amb la mateixa targeta.",
+        "translation": "A girl inherited a card that only worked when she bought food for someone who had not yet been born. She paid for her own dinner and the receipt bore the next day's date. The next morning, all her clothes were too big for her except her shoes. She paid for her own dinner again with the same card."
+      },
+      {
+        "id": "P2",
+        "voice": "Cora",
+        "lang": "pt",
+        "line": "Minha neta herdou duas coroas de porcelana com o mesmo risco e guardou uma para o cão que ainda não tinha. Quando finalmente adotou um, o veterinário elogiou a dentição. Ela pediu que ele examinasse os dentes mais uma vez. Naquela noite, ao abrir o estojo da coroa, desejou pela primeira vez que o cão envelhecesse depressa.",
+        "translation": "My granddaughter inherited two porcelain crowns with the same scratch and kept one for the dog she did not yet have. When she finally adopted one, the veterinarian praised its teeth. She asked him to examine the teeth once more. That night, upon opening the crown's case, she wished for the first time that the dog would grow old quickly."
+      },
+      {
+        "id": "P3",
+        "voice": "Livia Serpieri",
+        "lang": "it",
+        "line": "Mia nipote fece rifoderare il vecchio cuscino della cucina; nella stoffa erano rimaste le impronte di due natiche e la sarta ne ricavò le misure per confezionare un paio di pantaloni. Non andavano bene a nessuno in casa, perciò mia nipote li posò sulla sedia al posto del cuscino. Quella sera il secondo piatto rimase pieno, ma sul ginocchio destro dei pantaloni comparve una macchia di minestra.",
+        "translation": "My granddaughter had the old kitchen cushion re-covered; the imprints of two buttocks had remained in the fabric, and the seamstress obtained the measurements from them to make a pair of trousers. They did not fit anyone in the house, so my granddaughter laid them on the chair in place of the cushion. That evening the second plate remained full, but a soup stain appeared on the right knee of the trousers."
+      },
+      {
+        "id": "P4",
+        "voice": "Paulo Honório",
+        "lang": "pt",
+        "line": "Minha neta pagava o jantar de desconhecidos para dizer seu próprio nome com vozes diferentes. Uma noite, sua língua fez um movimento que não produziu som nenhum. Deu à filha esse movimento como nome. Hoje, para chamá-la para jantar, primeiro tiramos tudo da boca.",
+        "translation": "My granddaughter used to pay for strangers’ dinner in order to say her own name in different voices. One night, her tongue made a movement that produced no sound at all. She gave her daughter that movement as a name. Today, to call her to dinner, we first take everything out of our mouths."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Cora",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Paulo Honório",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Justine",
+        "candidate": "P2"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Cora",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Paulo Honório",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Justine",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pt",
+  "line": "Minha neta pagava o jantar de desconhecidos para dizer seu próprio nome com vozes diferentes. Uma noite, sua língua fez um movimento que não produziu som nenhum. Deu à filha esse movimento como nome. Hoje, para chamá-la para jantar, primeiro tiramos tudo da boca.",
+  "translation": "My granddaughter used to pay for strangers’ dinner in order to say her own name in different voices. One night, her tongue made a movement that produced no sound at all. She gave her daughter that movement as a name. Today, to call her to dinner, we first take everything out of our mouths."
+}
