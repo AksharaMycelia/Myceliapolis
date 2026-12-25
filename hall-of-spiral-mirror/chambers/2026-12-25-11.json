@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T11:00:00.000Z",
+  "summonedAt": "2026-12-25T11:02:18.106Z",
+  "summonedAtLocal": "2026-12-25T18:02:18.106+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lidia",
+    "Popaul",
+    "Nina",
+    "Bento Santiago"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Lidia",
+      "text": "Sono Lidia, da La notte. Ho ancora la chiave della cassa di mia madre. Ogni volta che ingoio qualcosa che non mi piace, nella cassa compare abbastanza denaro per comprare un pollo. Succede anche adesso che lei è morta. Voglio vedere il cielo di quando mangio una cosa che piaceva a lei e che a me non è mai piaciuta."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Je suis Popaul, du film Le Boucher. Chaque fois que mon chien termine son repas, j’ai dans la bouche le goût exact de ce qu’il laisse dans sa gamelle. Depuis trois jours, j’ai le même goût alors qu’il ne laisse plus rien. J’ai apporté sa gamelle : je voudrais l’emporter sous le ciel où il réclame ce morceau absent."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nina",
+      "text": "Soy Nina, de Cisne negro. Llevo un cristal en el lugar de una muela. Cuando olvido una comida, el cristal conserva su sabor. Desde hace tres días conserva también el sabor de tres alimentos que nunca he comido. La señora que veo en el espejo me ofrece una copa, pero no pienso probarla hasta averiguar de cuál de esos tres alimentos puedo tener hambre."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Sou Bento Santiago, de Dom Casmurro. Desde que comprei a primeira refeição para um cachorro, só produzo saliva enquanto algum animal mastiga comida que eu paguei. Tenho comigo a moeda que recebi de troco naquele dia. Quero ver o céu em que posso me sentar à mesa sem primeiro pagar pela comida de outro animal."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Ne changez pas encore mon ciel. Je reconnais le goût qui me reste depuis trois jours : celui d’une pièce de cuivre qu’on a gardée longtemps sur la langue. Pourtant la gamelle est en porcelaine. Bento, si vous me prêtez votre pièce, je voudrais la mettre sous la gamelle, à un endroit où le chien ne pourra ni la voir ni la lécher."
+    },
+    {
+      "voice": "Lidia",
+      "text": "Popaul, la mia chiave è di ottone. Puoi fare la prova anche con quella, ma poi mi serve ancora. Mia madre mi lasciava il petto del pollo e diceva che il fegato era il suo pezzo preferito. Non l'ho mai vista comprare un fegato senza comprare anche un pollo. Astronomo, nel mio cielo vorrei la costellazione dell'appetito che aveva mia madre quando mangiava il fegato da sola."
+    },
+    {
+      "voice": "Nina",
+      "text": "Lidia, cuando has dicho que tu madre te dejaba la pechuga, he reconocido uno de los tres sabores de mi muela: hígado de pollo. Me han entrado ganas de comerlo. Si abres la caja, ¿puedes comprarme un hígado suelto? Quiero pagarte yo la diferencia si cuesta más que la porción que toca a un pollo entero."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Popaul, pode pôr a moeda debaixo da tigela. Depois me diga que gosto ela tem; nunca consegui prová-la num dia em que eu não tivesse comprado comida para alguém. Lidia, gostaria de me sentar à mesa com Nina quando ela comer o fígado comprado com o dinheiro da sua caixa. O que me incomoda não é pagar, é ter de ouvir os dentes dos outros para saber se já posso começar o meu almoço."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Je glisse la pièce de Bento sous la gamelle. Le goût disparaît et j’éprouve aussitôt l’envie de soulever la gamelle pour la reprendre. Astronome, je voudrais une étoile du ciel où, après avoir fini son dîner, c’est mon chien qui éprouverait cette envie et retournerait sa gamelle, sans connaître ni la couleur ni le goût de la pièce."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Popaul, deixe a moeda onde está. Gostaria de recebê-la de volta do chão, achada pelo cachorro, em vez de recebê-la da mão de um vendedor. Astrônomo, troque uma estrela do meu céu por uma que acenda quando um animal termina uma refeição que eu não paguei. Quero começar o meu almoço depois que outra boca já se fechou."
+    },
+    {
+      "voice": "Lidia",
+      "text": "Nina, apro la cassa. Prendi il denaro, comprati un solo fegato, per te, e tieni il resto. Se ti avanza qualcosa, vorrei mangiarlo io, ma non lasciarmene apposta. Astronomo, del colore della stella più piccola parliamo dopo che lei avrà mangiato."
+    },
+    {
+      "voice": "Nina",
+      "text": "He comprado un hígado suelto con el dinero de Lidia y me lo he comido entero. Era exactamente el sabor de mi muela. El cristal ha conservado el color, pero el sabor ha desaparecido. Ahora no quiero otro hígado. Quiero volver a la carnicería y comprarle a Lidia la pechuga del mismo pollo. Astrónomo, si quieres el color, te lo vendo por el precio de esa pechuga."
+    },
+    {
+      "voice": "Popaul",
+      "text": "Mon ciel n’a pas changé, mais mon chien a retourné la gamelle. Il laisse la pièce par terre et regarde la main de Bento. Je lui donne un autre morceau de poulet : il l’avale et vient se rasseoir devant la même main. C’est la première fois que je ne peux pas faire cesser ce qu’il réclame en lui donnant à manger."
+    },
+    {
+      "voice": "Lidia",
+      "text": "Quando hai comprato il fegato ho visto la costellazione, Nina. Quando hai finito di mangiare ho guardato nella cassa: era vuota. Accetto il petto, ma adesso voglio chiedere al macellaio di vendermi un pezzetto di fegato a credito. Posso lasciargli la chiave in pegno e pagarlo appena l'avrò ingoiato."
+    },
+    {
+      "voice": "Nina",
+      "text": "Ya tienes la pechuga, Lidia. No he pagado el hígado que quieres pedir a crédito. Al recibir el cambio del carnicero he reconocido el segundo sabor de mi muela: es el de una de las monedas que me ha dado. He ido a ponérmela en la boca, pero me ha dado miedo saciarme. La he guardado en el bolsillo; el sabor sigue en el cristal."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Apanhei a moeda do chão, Popaul. Quando Nina terminou de mastigar, consegui salivar sem ter pago a refeição de ninguém. Mostrei ao cachorro a minha mão vazia e comecei a comer um pedaço de pão. Ele continuou olhando para a mão; agora sou eu que adio a última mordida, porque não quero que ele vá embora quando eu acabar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the astronomer who has discovered a different sky for every possible appetite, and the first creature that is hungry for the difference between two skies. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have brought four entire skies, not pictures of them. In Nina's sky every star has the colour of an untried food, and in Bento's each star shines when an animal chews. I will trade one constellation with another, but I shall leave the remaining skies untouched until you ask."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Lidia, I put the constellation of your mother's appetite into your sky. It is visible only in daylight, and only when somebody else buys a liver without buying the chicken. Nina's crystal has turned the colour of its smallest star. I would like to buy the colour without buying the taste."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I accept Nina's price. Daylight turns the colour of that crystal everywhere except in Lidia's sky. Bento, your new star comes on the instant Nina stops chewing. I shall keep my eyes closed for a moment; I want to see whether I can miss a colour I just bought."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I opened my eyes and found the new colour disappointing. I closed them again and wanted it back. Nina, I would like to commission a fifth sky whose stars become invisible the moment somebody says their names. I may spend the rest of tonight looking at it with my eyes closed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Popaul",
+      "text": "I think I too would prefer the missing star to the entire catalogue of stars returned to me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lidia",
+      "text": "The second liver may be a luxury that consists entirely of not liking its smell."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nina",
+      "text": "I hope the boy has lined his shoe with a colour she cannot buy."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bento Santiago",
+      "text": "I wonder if he had ever wanted to pay for anything after the meal was over."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Bento Santiago",
+        "lang": "sv",
+        "line": "Min sondotter ärvde kopparmyntet som hunden hittade under skålen. Hon gav det till en granne för att han skulle hålla henne i handen medan hon åt. Han kom tillbaka med myntet nästa kväll, när hon redan hade ätit, och ville betala för att få hålla hennes hand igen.",
+        "translation": "My son's daughter inherited the copper coin that the dog found under the bowl. She gave it to a neighbor so that he would hold her hand while she ate. He came back with the coin the next evening, when she had already eaten, and wanted to pay to hold her hand again."
+      },
+      {
+        "id": "P2",
+        "voice": "Lidia",
+        "lang": "fr",
+        "line": "Mon petit-fils voulait acheter un poulet avec son propre argent. Sa mère lui a servi un foie et, comme il le trouvait délicieux, aucune pièce n'est tombée dans la caisse. Elle lui en a servi tous les jours jusqu'à ce qu'il se plaigne de ne plus pouvoir en supporter l'odeur. Le lendemain il en a commandé deux.",
+        "translation": "My grandson wanted to buy a chicken with his own money. His mother served him a liver and, as he found it delicious, not a single coin fell into the cashbox. She served him one every day until he complained that he could no longer bear its smell. The next day he ordered two."
+      },
+      {
+        "id": "P3",
+        "voice": "Nina",
+        "lang": "es",
+        "line": "Mi nieta heredó la moneda que nunca me puse en la boca.\nSe la dio a un niño para que se comprara pan y, en cuanto él la gastó, dejó de sentir el sabor del metal.\nLe pidió que le enseñara las monedas del cambio.\nLa única que le apetecía probar era la que el niño había escondido dentro de un zapato y decía no tener.",
+        "translation": "My granddaughter inherited the coin that I never put in my mouth.\nShe gave it to a child so that he could buy himself bread, and as soon as he spent it, she stopped tasting the metal.\nShe asked him to show her the coins he had received in change.\nThe only one she felt like tasting was the one the child had hidden inside a shoe and said he did not have."
+      },
+      {
+        "id": "P4",
+        "voice": "Popaul",
+        "lang": "fr",
+        "line": "Chaque fois qu’elle achetait un poulet, ma petite-fille demandait au boucher de garder un centime de sa monnaie. Elle en gardait le goût dans la bouche après le dîner. Lorsque la veuve du boucher lui a rendu les centimes accumulés pendant vingt ans, ma petite-fille les a comptés sur le comptoir. Il en manquait un ; elle est rentrée chez elle soulagée.",
+        "translation": "Every time she bought a chicken, my granddaughter asked the butcher to keep one cent of her change. She kept its taste in her mouth after dinner. When the butcher’s widow returned to her the cents accumulated over twenty years, my granddaughter counted them on the counter. One was missing; she went home relieved."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Popaul",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lidia",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nina",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bento Santiago",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Chaque fois qu’elle achetait un poulet, ma petite-fille demandait au boucher de garder un centime de sa monnaie. Elle en gardait le goût dans la bouche après le dîner. Lorsque la veuve du boucher lui a rendu les centimes accumulés pendant vingt ans, ma petite-fille les a comptés sur le comptoir. Il en manquait un ; elle est rentrée chez elle soulagée.",
+  "translation": "Every time she bought a chicken, my granddaughter asked the butcher to keep one cent of her change. She kept its taste in her mouth after dinner. When the butcher’s widow returned to her the cents accumulated over twenty years, my granddaughter counted them on the counter. One was missing; she went home relieved."
+}
