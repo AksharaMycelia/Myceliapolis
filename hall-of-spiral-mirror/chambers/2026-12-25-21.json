@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T21:00:00.000Z",
+  "summonedAt": "2026-12-25T21:00:37.468Z",
+  "summonedAtLocal": "2026-12-26T04:00:37.468+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Maria Braun",
+    "Leo Colston",
+    "Livia",
+    "Bärlach"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Maria Braun",
+      "text": "Je suis Maria Braun, du film Le Mariage de Maria Braun. Un compte était ouvert à mon nom avant que j'aie un corps. Aujourd'hui encore, les colis expédiés à ce nom me parviennent même si je n'ai donné aucune adresse. J'ai conservé un bordereau d'expédition prépayé sur lequel manque le nom du destinataire. Puis-je inscrire le nom de votre oiseau avant que vous lui ayez donné un corps ? Je voudrais voir où arrive le colis."
+    },
+    {
+      "voice": "Leo Colston",
+      "text": "Soy Leo Colston, de la novela The Go-Between. Cuando alguien abre un paquete que he entregado, mi mano derecha reproduce involuntariamente sus movimientos, aunque esté en otro lugar. Tengo una caja de madera sin bisagras visibles que nunca he podido abrir. Maria, quisiera llevar yo su envío al pájaro. Tal vez mi mano haga entonces algún movimiento que me permita abrir mi caja sin romperla."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Livia",
+      "text": "Sono Livia, dal film Senso. Ogni volta che qualcuno esegue un mio ordine, una piccola zona della pelle della mia mano sinistra perde sensibilità per sempre, anche se non so chi abbia eseguito il lavoro. Ho un anello di ferro al mignolo: il dito si è gonfiato e non sento più quanto l'anello stringa. Vorrei liberare il dito senza perdere un'altra zona di sensibilità. Leo, sarei curiosa di tenere il mio mignolo vicino alla sua mano nel momento in cui il destinatario apre il pacco."
+    },
+    {
+      "voice": "Bärlach",
+      "text": "Ich bin Bärlach, aus dem Roman Der Richter und sein Henker. Wenn jemand einen Satz vorliest, unter dem meine Unterschrift steht, erinnere ich mich danach an die darin beschriebene Handlung als etwas, das ich selbst erlebt habe. Ich habe einen leeren Bogen Papier, den ich noch zu Lebzeiten meiner Mutter unterschrieben habe. Ich möchte, dass jemand einen ganz gewöhnlichen Nachmittag mit ihr darauf beschreibt und mir vorliest. Ich kann mich an unsere letzte Begegnung im Krankenhaus erinnern, aber nicht mehr an ihre Stimme."
+    },
+    {
+      "voice": "Livia",
+      "text": "Mi sono sorpresa a voler scrivere sul foglio di Bärlach la frase: «Ieri ho tolto a una donna un anello di ferro da un dito gonfio». Forse oggi le sue mani saprebbero già come fare. Ma lui conserverebbe quel ricordo anche dopo la mia partenza e avrebbe perduto il foglio che teneva per sua madre. Mi sono accorta che stavo cercando soprattutto di ottenere quel foglio, non di conoscere lui. Per ora tengo la mano sinistra aperta vicino a Leo."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "J'inscris Septima sur le bordereau et je laisse la case de l'adresse vide. Il y a dans mon paquet une enveloppe timbrée, également sans adresse. Je n'ai pas mis de lettre dedans : c'est l'enveloppe de Septima, pas une invitation à me répondre. Leo, je vous confie le paquet. N'ajoutez pas d'adresse, même si aucun des sept vents ne vous mène à l'endroit indiqué par notre hôte. Je n'ai pas payé pour une destination, j'ai payé pour que cela parvienne à Septima."
+    },
+    {
+      "voice": "Leo Colston",
+      "text": "He dejado el envío donde se encuentran los seis vientos. Mi mano derecha empezó a empujar hacia fuera con el dorso de los nudillos y a buscar un borde con las uñas. Son los movimientos que haría para abrir una caja estando dentro de ella. El papel del envío sigue intacto. Livia, no acerque todavía el anillo: nunca había sentido esos movimientos y no sé cuánta fuerza hará mi mano. He puesto mi propia caja en el suelo; por primera vez me he preguntado si podría estar cerrada por dentro."
+    },
+    {
+      "voice": "Bärlach",
+      "text": "Livia, ich weiß nicht, ob ich nach Ihrem Satz geschickter wäre. Ich wäre aber überzeugt, den Ring schon einmal erfolgreich abgenommen zu haben; vielleicht würde ich gerade deshalb fester an Ihrem Finger ziehen. Für den Nachmittag mit meiner Mutter wünsche ich mir nur eines: Sie soll über etwas reden, das mit mir nichts zu tun hat. Ihren genauen Wortlaut will ich vorher nicht kennen."
+    },
+    {
+      "voice": "Livia",
+      "text": "Leo, ho ritirato il mignolo. Non voglio che lei si trovi con il mio dito stretto nella mano senza poter decidere come muoverla. Bärlach, mi porga il foglio. Ho pensato a qualcosa che potrebbe interessare a sua madre e che non riguarda né lei né me. Mi accorgo che per la prima volta sto dando un ordine di cui desidero eseguire io stessa la parte più lunga del lavoro. Quando mi porgerà il foglio perderò un'altra zona di sensibilità; questa volta voglio continuare a tenere proprio quella mano sotto la carta mentre scrivo con la destra."
+    },
+    {
+      "voice": "Leo Colston",
+      "text": "Livia, mientras tenía usted el dedo cerca, yo también estaba deseando averiguar qué podía hacer mi mano con él. No habría arriesgado ninguno de mis dedos. Ya no logro reproducir voluntariamente el movimiento que abrió ese hueco en el viento; he probado varias veces contra mi caja. La he puesto de canto, junto a mis pies, por si hay alguien dentro que no tenga fuerzas para levantar una tapa pesada. Sigo queriendo abrirla, pero preferiría que el próximo golpe viniera de dentro."
+    },
+    {
+      "voice": "Bärlach",
+      "text": "Livia, ich reiche Ihnen das Blatt. Sie haben mir gesagt, was das für Ihre linke Hand bedeutet. Trotzdem habe ich im Augenblick viel mehr Angst davor, dass Ihnen beim Schreiben nichts einfällt. Wenn Sie vorlesen, werde ich mit dem Rücken zu Ihnen sitzen; ich möchte nicht sehen, wie sich Ihr Mund bewegt."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Leo, votre main m'inquiète davantage que le changement du vent. J'aimerais rencontrer un des livreurs qui s'occupaient de mes colis avant ma naissance. Faisait-il déjà des gestes que je reconnaîtrais aujourd'hui comme les miens ? Je ne vais pas réclamer le paquet de Septima sous prétexte que le papier est encore intact. Il se peut qu'au moment de réclamer une de mes premières livraisons, on m'aurait arraché quelque chose dont je me sers aujourd'hui pour ouvrir une boîte."
+    },
+    {
+      "voice": "Bärlach",
+      "text": "Ich sitze mit dem Rücken zu Livia. Seit dem Tod meiner Mutter habe ich Hunderte von Papieren unterschrieben. Auf jedem hätte ich mir einen Satz über sie vorlesen lassen können, aber nur diesen Bogen hatte ich schon unterschrieben, als sie noch lebte. Jetzt ertappe ich mich dabei, dass ich auf eine angenehme Stimme hoffe. Ich weiß nicht, was ich tun werde, wenn ich mich an eine Stimme erinnere, die ich nicht gern höre."
+    },
+    {
+      "voice": "Leo Colston",
+      "text": "He oído el golpe en la madera mientras el séptimo viento daba la vuelta. Una tabla se ha deslizado y he podido abrir mi caja sin romper nada. En la cara interior hay cuatro marcas de uñas; las distancias entre ellas coinciden con las de mis dedos, pero la última marca empieza en dirección contraria a las otras tres. Llevo un rato intentando colocar así la mano y no lo consigo. Maria, si encuentra a uno de aquellos carteros, quisiera estar presente cuando usted y él se enseñen las manos."
+    },
+    {
+      "voice": "Livia",
+      "text": "Quando Bärlach mi ha porto il foglio, il polpastrello del pollice sinistro ha smesso di sentire. Ho continuato a premerlo sul bordo della carta sempre più forte, benché vedessi che la stavo piegando. Ho scritto sopra la firma e adesso leggo: «Quel pomeriggio mia madre rimise tre volte lo stesso disco e disse: “Questo pianista copre sempre il clarinetto.”» Ho cercato di spianare il foglio prima di posarlo alla destra di Bärlach; la piega è rimasta. Ho ancora l'anello al dito."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Oui, Leo. Je voudrais surtout que ce livreur me montre un mouvement que ma main ne saurait pas encore faire. J'avais écrit Septima à l'extérieur pour que vous puissiez lire le nom, vous, le livreur ; je n'avais pas pensé qu'il pourrait être nécessaire de l'écrire à l'intérieur pour que Septima le lise. Je ne vais pas le réinscrire sur le papier extérieur. J'aimerais que la poste laisse le compte ouvert jusqu'au jour où quelqu'un lui présentera l'enveloppe timbrée que j'ai mise dans le paquet."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the mathematician who has classified every symmetry, and also the first creature that has discovered it likes asymmetrical wings. One being, not two. I have built a sky for a bird with six wings on the left and one on the right. It is still an empty sky; I want to see how the wind moves before the bird arrives."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "There is a place where six distinct winds meet without mixing. A seventh wind circles around the place but never reaches it. I shall call the bird Septima. Maria, you may send your parcel there. Leo, I want to see whether the wind changes even before there is a bird to receive it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "One of the six winds has begun to curl inward around the parcel. A wing-shaped opening has appeared in that wind at the place where Leo's hand pushed. I had intended to put the six wings on one animal. Now I am tempted to leave the seventh wind entirely independent of the bird; I have seen it make a very beautiful spiral all by itself."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The six winds have become quite quiet. The seventh has carried the unopened parcel all the way around them; I can still read Septima's name, but the lettering is now on the inside of the paper. I have not sent a bird after it. I shall follow the solitary wind for another circuit, just to find out whether the sky has a shape when viewed from there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have finished the circuit. Viewed from the seventh wind, the other six form a single broad sheet, turning like a piece of paper folded at a corner. I have abandoned my design for the bird's outline. I shall leave the name inside the parcel and the sky open. The wind has begun to carry me in a direction that I did not include in my drawings."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "I hope the pupil receives the film before the pianist's first finger has formed; I want to see how he holds his hand on the keyboard."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia",
+      "text": "I want her to make the first fold in the sky I found on my last circuit."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leo Colston",
+      "text": "I would like to accompany her with a flute on which I cannot reach a different hole."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bärlach",
+      "text": "I want to hear them play once with the piano behind the audience and the clarinet in front."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Leo Colston",
+        "lang": "es",
+        "line": "Mi nieta hizo una flauta con la tabla y dejó el cuarto agujero fuera del alcance de sus dedos. Para tocar cierta nota acercaba la flauta a la persona que tuviera al lado y le pedía que tapase ese agujero. La nota que más le gustaba era la que sonaba cuando el otro retiraba el dedo demasiado pronto.",
+        "translation": "My granddaughter made a flute out of the board and left the fourth hole beyond the reach of her fingers. To play a certain note, she would bring the flute toward whoever was beside her and ask them to cover that hole. The note she liked most was the one that sounded when the other person removed their finger too soon."
+      },
+      {
+        "id": "P2",
+        "voice": "Maria Braun",
+        "lang": "es",
+        "line": "Mi nieta, profesora de piano, encontró en el archivo de Correos una película de su primer cartero, rodada siete años antes de que ella naciera. En ella, el hombre hacía con el pulgar un movimiento que mi nieta nunca había conseguido hacer. Envió la película a su próximo alumno, cuyo nombre ya conocía, aunque todavía no tuviera manos. Por primera vez no supo si debía cobrar la clase o pagarla.",
+        "translation": "My granddaughter, a piano teacher, found in the postal archive a film of her first postman, shot seven years before she was born. In it, the man made a movement with his thumb that my granddaughter had never managed to make. She sent the film to her next pupil, whose name she already knew, although he did not yet have hands. For the first time she did not know whether she ought to charge for the lesson or pay for it."
+      },
+      {
+        "id": "P3",
+        "voice": "Bärlach",
+        "lang": "zh",
+        "line": "我终于记起了母亲的声音，此后却一直在寻找那张唱片。孙女收集了许多唱片，我把能听清单簧管的都还给了她。她学会吹单簧管后，带回来一位钢琴师，请我听他们合奏。直到那天我才发现，我其实喜欢听母亲嫌太响的钢琴。",
+        "translation": "I finally remembered my mother's voice, but from then on I kept looking for that record. My granddaughter collected many records, and I returned to her all those on which one could hear the clarinet clearly. After she learned to play the clarinet, she brought back a pianist and asked me to listen to them play together. It was not until that day that I discovered that I actually liked listening to the piano that my mother thought was too loud."
+      },
+      {
+        "id": "P4",
+        "voice": "Livia",
+        "lang": "es",
+        "line": "Mi nieta me pidió que le enseñara a hacer un avión de papel. Copió también el pliegue que yo hacía sin querer con el pulgar insensible, y su avión volvió y se posó sobre la mesa. Pasó años haciendo aviones que volvían desde distancias cada vez mayores. El último que me enseñó no regresaba hacia la mano que lo había lanzado, sino hacia la mano que había hecho el primer pliegue.",
+        "translation": "My granddaughter asked me to teach her how to make a paper airplane. She also copied the fold that I made unintentionally with my numb thumb, and her airplane came back and landed on the table. She spent years making airplanes that returned from ever greater distances. The last one she showed me did not return toward the hand that had thrown it, but toward the hand that had made the first fold."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Leo Colston",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Bärlach",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "zh",
+  "line": "我终于记起了母亲的声音，此后却一直在寻找那张唱片。孙女收集了许多唱片，我把能听清单簧管的都还给了她。她学会吹单簧管后，带回来一位钢琴师，请我听他们合奏。直到那天我才发现，我其实喜欢听母亲嫌太响的钢琴。",
+  "translation": "I finally remembered my mother's voice, but from then on I kept looking for that record. My granddaughter collected many records, and I returned to her all those on which one could hear the clarinet clearly. After she learned to play the clarinet, she brought back a pianist and asked me to listen to them play together. It was not until that day that I discovered that I actually liked listening to the piano that my mother thought was too loud."
+}
