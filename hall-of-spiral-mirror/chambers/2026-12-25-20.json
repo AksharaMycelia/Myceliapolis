@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T20:00:00.000Z",
+  "summonedAt": "2026-12-25T20:01:12.089Z",
+  "summonedAtLocal": "2026-12-26T03:01:12.089+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Zama",
+    "Elisabet",
+    "Merteuil",
+    "Harry Caul"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Zama",
+      "text": "Eu me chamo Zama. Tirei o nome de Zama, o filme de Lucrecia Martel. Quando alguém termina um trabalho encomendado em meu nome, desaparece uma das minhas impressões digitais. Não é preciso que eu tenha feito a encomenda. Restou a do polegar esquerdo. Este papel é meu: fui eu que pedi a cadeira em que meus pés não alcançam o chão. Quero encontrar quem a está fazendo antes que a cadeira fique pronta."
+    },
+    {
+      "voice": "Elisabet",
+      "text": "Je m’appelle Elisabet. J’ai pris ce nom dans le film Persona d’Ingmar Bergman. J’accorde les pianos. Chaque fois que je quitte une maison où j’ai terminé mon travail, la première note qu’on y joue après mon départ devient pour moi définitivement inaudible, même sur un autre instrument. J’ai dans ma poche le diapason d’acier de la femme qui m’a appris le métier. Je ne l’entends plus depuis douze ans. Je voudrais qu’il serve aujourd’hui dans un morceau de musique, et pas à accorder un piano."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Mi chiamo Merteuil. Ho preso il nome da Le relazioni pericolose di Choderlos de Laclos. A casa mia, quando una stanza viene interamente rivestita di specchi, assume le dimensioni della stanza in cui ha dormito chi ha montato l’ultimo specchio. Ho fatto rivestire la sala da ballo e adesso, se invito quattro persone, una deve restare sulla soglia. Ho ancora la pianta originale della sala. Vorrei imparare un ballo in cui chi rimane in corridoio non faccia da spettatore."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Ich heiße Harry Caul. Den Namen habe ich aus dem Film Der Dialog von Francis Ford Coppola. Wenn mir jemand bestätigt, dass eine von mir bestellte Sache angekommen ist, entsteht in der Straße, in der ich gerade stehe, ein zusätzlicher Eingang zu dem Gebäude, in dem die Übergabe stattgefunden hat. Ich kann in beiden Richtungen hindurchgehen. Ich besitze eine Messingklingel ohne Namensschild, die ich von einer solchen Tür abgeschraubt habe. Ich möchte sie heute am neuen Bahnhof anbringen, vor der Ankunft des ersten Zuges und ohne zu erfahren, wo der Bahnhof liegt."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Ho riportato sulla vecchia pianta il perimetro della sala attuale. Il posto del violinista è finito nel corridoio. Elisabet, se vuoi, percuoti lì il tuo diapason. Noi inizieremo a ballare quando avrà smesso di suonare, non quando comincia. Vorrei che il passeggero della quinta carrozza potesse far fermare il treno anche senza salirci."
+    },
+    {
+      "voice": "Zama",
+      "text": "Harry, neste papel consta o endereço do depósito de onde sairá a cadeira. Não sei onde fica a oficina. Você poderia encomendar um punhado de serragem do depósito, em seu nome, para que alguém o receba lá mesmo? Não quero que tragam a serragem até aqui. Quero entrar pela sua porta antes de mandarem a cadeira ao depósito e perguntar pessoalmente quem a está fazendo. Não escreva meu nome em nada."
+    },
+    {
+      "voice": "Elisabet",
+      "text": "D’accord, Merteuil. Je resterai dans le couloir. Je vais frapper le diapason contre ma chaussure et en appuyer le pied sur le parquet. Je sentirai encore l’acier vibrer entre deux doigts quand les danseurs auront cessé d’entendre la note. Ne me fais pas signe de commencer. Je commencerai à danser quand le diapason aura cessé de vibrer dans mes doigts. Je voudrais que ces quelques secondes de différence fassent partie du morceau et qu’on ne cherche pas à les supprimer."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Zama, ich habe die Bestellung aufgegeben: eine Handvoll Sägemehl, innerhalb des Lagers am Ausgang der Ladehalle abzuliefern. Es steht nur mein Name darauf. Sobald mir der Empfang bestätigt wird, kannst du durch den neuen Eingang gehen. Meine Messingklingel habe ich übrigens nie benutzt. Ich konnte durch die Tür, an der sie befestigt war, eintreten, ohne darauf zu warten, dass mir jemand öffnete. Am Bahnhof möchte ich zum ersten Mal klingeln und warten, auch wenn ich die Tür selbst öffnen kann."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Die Empfangsbestätigung aus dem Lager ist eingetroffen. Neben der Hausecke ist ein blaues Rolltor erschienen; es ist weit genug geöffnet, dass du darunter hindurchkommst, Zama. Meine Klingel liegt noch in meiner Hand, während du sie vor deinem Fenster siehst. Ich habe zwei passende Schrauben bestellt und den Ingenieur gebeten, sie an der Tür auf dem Bahnhofsdach entgegenzunehmen. Wenn ich dort bin, möchte ich das Messing an der Tür anfassen, bevor ich meine eigene Klingel wieder aus der Tasche hole."
+    },
+    {
+      "voice": "Elisabet",
+      "text": "Je me suis aperçue, en attendant la fin de la vibration, que j’étais accroupie. Mon premier pas a donc consisté à me relever. J’ai gardé le diapason dans la main et je ne pourrai pas donner mes deux mains à un partenaire. Cela me plaît. Je n’ai encore jamais achevé un morceau de musique chez quelqu’un, Merteuil, et j’ignore ce que je perdrai en sortant de chez toi. Je ne voudrais pourtant pas qu’on cesse de jouer à mon départ."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Mi sono accovacciata mentre tu ti alzavi. Il mio compagno ha creduto che fossi inciampata e mi ha rimessa in piedi. La seconda volta che mi sono abbassata mi ha domandato se anche lui dovesse farlo; gli ho risposto di no. Elisabet, non smetteremo di suonare quando uscirai. Non voglio sapere in anticipo quale sarà la prima nota."
+    },
+    {
+      "voice": "Zama",
+      "text": "Passei por baixo do portão azul. No depósito, a mulher encarregada da minha cadeira me mostrou as guias de entrega de três oficinas. Nenhuma delas recebeu a encomenda de uma cadeira; cada uma recebeu as medidas de uma peça. A mulher vai montar as peças amanhã. Eu a encontrei antes de ela começar, mas não conheci um só dos que trabalharam na madeira. Ela me ofereceu um banco baixo para esperar. Perguntei se podia ficar no depósito até amanhã. Não quero ser a primeira pessoa a se sentar na cadeira."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Der Ingenieur hat den Empfang der Schrauben bestätigt, und ich bin durch den schmalen Eingang gegangen, der neben dem Rolltor erschien. Die Klingel, die du gesehen hast, ist kalt; meine ist noch warm von meiner Hand. Ich habe meine darunter angeschraubt. Es steht kein Ortsname an der Tür, und ich weiß nicht, ob vor mir schon ein Zug angekommen ist. Ich habe geklingelt und daraufhin sofort die Klinke heruntergedrückt. Jetzt habe ich sie losgelassen. Ich stecke beide Hände in meine Taschen und warte."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Il mio compagno vuole insegnare il ballo a sua figlia. Dice che la figura più bella è la prima, quella in cui mi credeva inciampata e mi ha tirata in piedi. Mi ha chiesto di segnare sulla pianta il punto esatto. Gliel’ho segnato, ma non gli ho detto che cosa dovrà fare sua figlia quando le tenderà la mano. Gli ho dato anche la parte della pianta che adesso corrisponde al corridoio."
+    },
+    {
+      "voice": "Zama",
+      "text": "Pode sentar-se comigo neste banco. A mulher me pôs para lixar uma travessa que não pertence à minha cadeira. Ensinou-me a passar o polegar pela madeira para descobrir se precisa ser lixada mais um pouco. Estou usando o esquerdo. Combinei com ela que amanhã, quando a minha cadeira estiver pronta, continuarei a lixar as peças das outras encomendas. Não vou guardar uma cópia da impressão digital."
+    },
+    {
+      "voice": "Elisabet",
+      "text": "Je suis rentrée chez moi. Par habitude j’ai joué quelques touches de mon piano et le fa au-dessus du do central est devenu muet. J’ai recommencé et posé le doigt sur le marteau pendant qu’il frappait. Je n’ai réparé aucun piano chez toi, Merteuil; j’ignorais que j’y avais terminé un travail. Je croyais même ne pas avoir fini d’apprendre la danse. La prochaine fois que je viendrai, je laisserai mon diapason dans le couloir après le premier mouvement. Je voudrais voir ce que nous ferons lorsque j’aurai les deux mains libres."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am an intelligence to whom every completed journey is known, and I am also an animal that has just discovered the pleasure of getting lost. One being, not two. I intend to build a railway that will take me to somewhere I have never been. I have not told the engineer where I want to go."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The engineer has given me a drawing of a railway that begins in the center of a station and ends on the outside of its roof; no station beyond it is shown. I have ordered four carriages but left the fifth carriage unbuilt. Merteuil, I am particularly interested in the passenger who will take that carriage. Harry, the station may have an entrance on the roof; I have no objection to your bell."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The engineer has built four carriages of very different lengths. The shortest fits inside the station after the other three have passed through the roof; I am going to ride in that one. I can see the brass bell from my window. I hear the first passenger tapping on it, and I am waiting for the engineer to tell me whether this is a departure or an arrival."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The three long carriages have disappeared from the roof of the station. I have looked out of all four windows of the short one and cannot find a single position from which the station looks the same. The engineer has not answered my question about arrival. I am going to wait here with Zama for a little while; I am extraordinarily curious about the view from the roof tomorrow."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The engineer has returned. He says the railway is not yet complete because someone left the smallest carriage in the station. I will gladly pay him to build a station farther along that can accommodate only that carriage. For now, Zama, give me a piece of wood. I want to find out what it feels like to have the wrong length of train."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elisabet",
+      "text": "I would like to replace the floorboard in my carriage with that board, and see what happens as the train passes over the first joint in the rails."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "I should like her to ring from inside my carriage. I would like a complete stranger to choose our first turn."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Zama",
+      "text": "I want to visit that workshop with her granddaughter and see which part of the cradle is the last to become reachable."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Merteuil",
+      "text": "I should like to have the grandfather dance the figure with someone who knows only his granddaughter's version."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Harry Caul",
+        "lang": "es",
+        "line": "Mi nieta colocó los dos timbres de la estación a ambos lados de la puerta de su casa, que no tenía cerradura. Cada mañana tocaba el de dentro y esperaba a que algún transeúnte le abriera. Si le preguntaban adónde iba, ella les pedía que eligieran la primera esquina.",
+        "translation": "My granddaughter placed the two doorbells from the station on either side of the door of her house, which had no lock. Every morning she rang the one inside and waited for some passerby to open the door for her. If they asked her where she was going, she asked them to choose the first corner."
+      },
+      {
+        "id": "P2",
+        "voice": "Merteuil",
+        "lang": "it",
+        "line": "La figlia del mio compagno insegnò a sua figlia il ballo. Quando il nonno riconobbe la figura in cui mi aveva rialzata, fra le mani dei due ballerini c’era un palmo d’aria. Dopo il saggio chiese alla nipote perché non si fossero toccati. Lei non capì di quale figura parlasse.",
+        "translation": "My partner’s daughter taught her daughter the dance. When the grandfather recognized the figure in which he had lifted me back up, there was a handbreadth of air between the hands of the two dancers. After the recital he asked his granddaughter why they had not touched each other. She did not understand which figure he was talking about."
+      },
+      {
+        "id": "P3",
+        "voice": "Elisabet",
+        "lang": "es",
+        "line": "Mi nieta no heredó mi sordera. Cuando le enseñé el baile, en lugar de dar el paso que correspondía al fa, apoyé todo mi peso en el pie que ya tenía en el suelo. Su hija aprendió a reconocer esa nota por el ligero hundimiento de una tabla bajo el pie de su madre mucho antes de reconocerla de oído.",
+        "translation": "My granddaughter did not inherit my deafness. When I taught her the dance, instead of taking the step that corresponded to F, I put all my weight on the foot I already had on the floor. Her daughter learned to recognize that note by the slight sinking of a floorboard under her mother's foot long before recognizing it by ear."
+      },
+      {
+        "id": "P4",
+        "voice": "Zama",
+        "lang": "es",
+        "line": "Mi nieta perdió su primera huella digital antes de aprender su nombre. Cuarenta años después encontró la cuna que habían fabricado para ella y que nadie había recogido. No quiso llevársela; pidió al encargado que le enseñara a lijar las partes que las manos de un recién nacido no alcanzan a tocar. Su nieta empezó a ayudarla cuando llegó a esos sitios con las manos por primera vez.",
+        "translation": "My granddaughter lost her first fingerprint before learning her name. Forty years later she found the cradle that had been made for her and that no one had collected. She did not want to take it away; she asked the person in charge to teach her to sand the parts that a newborn's hands cannot reach to touch. Her granddaughter began to help her when she reached those places with her hands for the first time."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Elisabet",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Zama",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Merteuil",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "La figlia del mio compagno insegnò a sua figlia il ballo. Quando il nonno riconobbe la figura in cui mi aveva rialzata, fra le mani dei due ballerini c’era un palmo d’aria. Dopo il saggio chiese alla nipote perché non si fossero toccati. Lei non capì di quale figura parlasse.",
+  "translation": "My partner’s daughter taught her daughter the dance. When the grandfather recognized the figure in which he had lifted me back up, there was a handbreadth of air between the hands of the two dancers. After the recital he asked his granddaughter why they had not touched each other. She did not understand which figure he was talking about."
+}
