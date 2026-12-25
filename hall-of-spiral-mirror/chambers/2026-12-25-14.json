@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T14:00:00.000Z",
+  "summonedAt": "2026-12-25T14:01:01.113Z",
+  "summonedAtLocal": "2026-12-25T21:01:01.113+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Marie",
+    "Livia",
+    "Mildred",
+    "Lola"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Marie",
+      "text": "Je m’appelle Marie, d’Une affaire de femmes. J’ai gardé un os du poulet que mon chien a mangé. Chaque fois qu’un autre client paie dans le même restaurant, de la chair fraîche se forme autour de cet os. Je le conserve depuis onze ans. Je voudrais l’enterrer dans un endroit où il puisse enfin pourrir."
+    },
+    {
+      "voice": "Livia",
+      "text": "Mi chiamo Livia, da Senso. Ogni volta che faccio il giro completo di una casa, torno davanti alla stessa porta: la mia chiave funziona ancora, ma chi abita dentro non mi conosce. Mia madre stava finendo la minestra quando sono uscita per l'ultimo giro. Ho ancora la chiave; vorrei trovare qualcuno disposto a entrare al mio posto e a vedere chi c'è a tavola."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mildred",
+      "text": "Me llamo Mildred, de Mildred Pierce. Desde aquella cena del perro, cada vez que alguien come algo que he pagado yo, se me queda un trozo de su comida entre los dientes. No puedo tragármelo hasta que esa persona termina de masticar. Me quedan doce dólares del primer dinero que conseguí. Quisiera invitar a uno de ustedes a comer una naranja; hace años que sólo consigo probar el pollo."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich heiße Lola, aus Der blaue Engel. Jedes Mal, wenn jemand etwas isst, das aus dem Nachlass meines Vaters bezahlt wurde, ist hinterher weniger Asche in seiner Urne. Ich habe die Urne bei mir und noch vier Mark von meinem Vater. Ich möchte mit dem Rest jemanden satt machen, der ihn nicht gekannt hat."
+    },
+    {
+      "voice": "Lola",
+      "text": "Mildred, ich esse gern Ihre Orange, wenn ich Ihnen anschließend ein Essen bezahlen darf. Die Asche reicht nicht mehr aus, um den Boden der Urne vollständig zu bedecken. Ich verspreche Ihnen, erst nachzusehen, wenn Sie mit dem Essen fertig sind."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Lola, trato hecho. Pago los doce dólares por la primera naranja que aparezca aquí. No dejes ningún gajo para más tarde; una vez pasé toda una noche con un trozo de pollo en la boca porque un hombre se quedó dormido mientras comía. Después puedes invitarme a pan con mantequilla. Puedes abrir la urna mientras como; no me pidas que me dé prisa."
+    },
+    {
+      "voice": "Livia",
+      "text": "Vengo, ma non vorrei che la scala facesse il giro della nuvola. Marie, posso lasciarti la mia chiave mentre saliamo? Dietro la casa c'era un orto; se chi ci abita ti dà il permesso, potresti provare a seppellirci l'osso. Prima di andare nell'orto, per favore, guarda se a tavola c'è ancora una donna che mangia la minestra."
+    },
+    {
+      "voice": "Marie",
+      "text": "Livia, je prends ta clé. Je frapperai d’abord. Si la femme me refuse son jardin, je ne ferai pas le tour de la maison pour obtenir une réponse différente d’une autre femme. J’ai déjà conservé cet os onze ans, je peux attendre encore le temps d’une soupe."
+    },
+    {
+      "voice": "Lola",
+      "text": "Gärtner, wenn der Baum schon eine Orange trägt, lassen Sie Mildred bitte dafür bezahlen. Schenken Sie sie ihr nicht. Ich würde auch eine unreife Orange essen. Mildred, ich werde Ihnen nicht vorher sagen, wie sie schmeckt; erzählen Sie es mir, wenn ich fertig bin."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Jardinero, véndame esa naranja por mis doce dólares, si el árbol tiene una. Lola, puedes comerla arriba; me quedaré aquí debajo y cerraré los ojos. Si después encuentro una pepita entre los dientes, me la voy a guardar. No le pido al jardinero que me dé otra procedente del árbol: quiero ésa."
+    },
+    {
+      "voice": "Livia",
+      "text": "Marie, non ti ho detto il nome di mia madre. Se trovi una donna che non mi conosce, non cercare di spiegarle chi sono: non vorrei che al prossimo incontro mi riconoscesse soltanto perché tu le hai parlato di me. Giardiniere, resterò sulla nuvola mentre giri la scala. Non so se stare sopra una scala che gira conti come aver fatto un giro a piedi."
+    },
+    {
+      "voice": "Marie",
+      "text": "Livia, il y a bien une femme à table. Elle mange sa soupe avec une cuillère en bois. Je ne lui ai pas parlé de toi. Elle m’a permis d’enterrer l’os à côté de son persil, mais elle m’a prévenue qu’elle ne pourrait empêcher le prochain occupant de le déterrer. J’ai creusé le trou."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Lola, aquí tienes la naranja. Cómela tan despacio como quieras, mientras no dejes un gajo para mañana. No me digas si te gusta mucho: acabo de gastar todo mi dinero y me darían unos celos terribles si empezaras a comprarlas por tu cuenta."
+    },
+    {
+      "voice": "Lola",
+      "text": "Mildred, ich habe alle Schnitze gegessen und einen Kern in meine Hand gespuckt. Ich werde ihn Ihnen nicht geben. Marie, könntest du die Frau am Tisch fragen, ob sie mir für meine vier Mark Brot und Butter verkauft? Ich möchte nicht, dass sie eine Portion mehr auf den Teller legt, nur weil du ihr von der Urne erzählst."
+    },
+    {
+      "voice": "Marie",
+      "text": "Lola, elle accepte de te vendre une tranche de pain et du beurre pour tes quatre marks, mais elle veut que tu viennes lui remettre l’argent toi-même. En mettant l’os dans le trou, j’ai vu pour la première fois trois asticots dans la chair. Je les ai recouverts de terre avec l’os. Livia, je viens te rendre la clé ; je ne veux pas l’avoir sur moi au moment du prochain paiement au restaurant."
+    },
+    {
+      "voice": "Livia",
+      "text": "Marie, quel cucchiaio di legno era mio: l'avevo lasciato a tavola prima di uscire. Riprendo la chiave, ma busserò come hai fatto tu. Le chiederò di restituirmi il cucchiaio; se mi dirà che è suo, avrò di nuovo voglia di fare il giro della casa. Aspetterò almeno che non resti più niente da mangiare per quei tre vermi."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that can construct an inhabitable universe in each of a million dimensions, and the first gardener with an entirely unreasonable preference for a particular shade of violet. One being, not two. I am planting a garden inside the space between two successive eclipses, because I want to see violet snow there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first violet snow began to fall, but from the ground into the air. It accumulated on the underside of the cloud. I am building a staircase to the cloud because I want to walk uphill through the snow. Livia, would you care to accompany me? Bring your key if you wish."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Livia, the staircase is straight. We have reached the cloud and found that the violet snow is pale blue from above. I prefer the view from beneath it. I am going to turn the staircase upside down, not the cloud. I have also found a small orange tree growing on the cloud; I will leave it here for now."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "There is one orange. I sell it to Mildred for twelve dollars and leave the tree alone. Livia, I have inverted the staircase without moving the cloud. I am surprised to discover that I much prefer the violet snow seen through your footprints to the snow itself. I shall stay here a little longer while the snow fills them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The footprints have filled in. I made one more turn of the staircase and they appeared again, but in pale blue, not violet. I was about to correct the colour. Instead I have started laying out a second garden exclusively for this blue. Livia, you can come back without making a circuit of the cloud; I shall be here."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia",
+      "text": "I will leave the gate of the blue garden where it is, but you may alter its path."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marie",
+      "text": "I wonder which of the three your daughter would recognize first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred",
+      "text": "The orange tree has put out a new leaf. I have no intention of selling it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "I like the fact that the inside of the lid still exists when she cannot see it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Mildred",
+        "lang": "it",
+        "line": "Mia nipote portò dal dentista il seme che avevo sputato dopo aver comprato quell’arancia. Si fece rifare un dente con una cavità in cui il seme potesse stare. Prima di offrire della frutta a qualcuno, lo toglie: ha paura di sputare il seme sbagliato.",
+        "translation": "My granddaughter took to the dentist the seed I had spat out after buying that orange. She had a tooth remade with a cavity in which the seed could fit. Before offering fruit to anyone, she takes it out: she is afraid of spitting out the wrong seed."
+      },
+      {
+        "id": "P2",
+        "voice": "Marie",
+        "lang": "it",
+        "line": "Quando il ristorante chiuse per ferie, mia nipote trovò tre pupe sotto il prezzemolo. Telefonò alla cuoca e pagò in anticipo il primo pollo che sarebbe stato venduto alla riapertura. L’indomani scavò di nuovo e trovò tre larve nella carne fresca. Aveva promesso a sua figlia di non lasciarne morire nessuna.",
+        "translation": "When the restaurant closed for the holidays, my granddaughter found three pupae under the parsley. She telephoned the cook and paid in advance for the first chicken that would be sold upon reopening. The next day she dug again and found three larvae in the fresh flesh. She had promised her daughter not to let any of them die."
+      },
+      {
+        "id": "P3",
+        "voice": "Livia",
+        "lang": "it",
+        "line": "Mia nipote fece più volte il giro della casa finché trovò una donna che friggeva il pollo proprio come piaceva a lei. Un giorno la donna la mandò dal macellaio. Mia nipote completò senza accorgersene un altro giro della casa, e al ritorno una sconosciuta le chiese che cosa facesse in cucina con un pollo crudo. Da allora sceglie prima il macellaio, poi la madre.",
+        "translation": "My granddaughter went around the house several times until she found a woman who fried chicken just the way she liked it. One day the woman sent her to the butcher. Without realizing it, my granddaughter completed another circuit around the house, and on her return a stranger asked her what she was doing in the kitchen with a raw chicken. Since then she chooses the butcher first, then the mother."
+      },
+      {
+        "id": "P4",
+        "voice": "Lola",
+        "lang": "nl",
+        "line": "Mijn kleindochter gebruikte de lege urn als spaarpot. Op de buitenkant van het deksel stond de naam van mijn vader; aan de binnenkant had ik na het eten de naam van Mildred geschreven. Mijn kleindochter draaide het deksel om en boorde er een gleuf in. De naam van haar overgrootvader zag zij alleen wanneer zij geld uitgaf.",
+        "translation": "My granddaughter used the empty urn as a money box. On the outside of the lid was my father's name; on the inside I had written Mildred's name after the meal. My granddaughter turned the lid over and drilled a slot in it. She saw her great-grandfather's name only when she spent money."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marie",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Quando il ristorante chiuse per ferie, mia nipote trovò tre pupe sotto il prezzemolo. Telefonò alla cuoca e pagò in anticipo il primo pollo che sarebbe stato venduto alla riapertura. L’indomani scavò di nuovo e trovò tre larve nella carne fresca. Aveva promesso a sua figlia di non lasciarne morire nessuna.",
+  "translation": "When the restaurant closed for the holidays, my granddaughter found three pupae under the parsley. She telephoned the cook and paid in advance for the first chicken that would be sold upon reopening. The next day she dug again and found three larvae in the fresh flesh. She had promised her daughter not to let any of them die."
+}
