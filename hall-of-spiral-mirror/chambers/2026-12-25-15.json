@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T15:00:00.000Z",
+  "summonedAt": "2026-12-25T15:01:04.196Z",
+  "summonedAtLocal": "2026-12-25T22:01:04.196+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Merteuil",
+    "Clélia",
+    "Kien",
+    "Conchita"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Merteuil",
+      "text": "Je m’appelle Merteuil, d’après Les Liaisons dangereuses. On ne peut se souvenir de mon visage que dans les pièces où je suis déjà entrée. Je possède une petite miniature sur ivoire qui me ressemble, même lorsque je l’envoie ailleurs. Je voudrais qu’on me donne une adresse où quelqu’un pourrait me reconnaître sans que j’aie à m’y rendre d’abord."
+    },
+    {
+      "voice": "Clélia",
+      "text": "Mi chiamo Clélia, dalla Certosa di Parma di Stendhal. Nella mia città si apre un nuovo corridoio quando qualcuno torna in un edificio portando qualcosa che ha raccolto fuori. Il corridoio dell'ospedale è ancora lì, anche se l'ospedale è stato demolito. Mia madre vi era tornata con una foglia di platano attaccata alla scarpa. Ho ancora quella foglia. Vorrei buttarla via senza far sparire il corridoio: la gente lo usa per attraversare tutto l'isolato. Merteuil, sulla parete è rimasto anche il vecchio numero civico."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Kien",
+      "text": "Ich heiße Kien, nach Elias Canettis Roman Die Blendung. Bei mir nimmt eine bestellte Sache schon ab dem Augenblick ihrer Bezahlung ihren Platz ein, auch wenn sie noch nicht hergestellt worden ist. Meine Mutter hat vor einunddreißig Jahren ein Bett für mich bezahlt; der Tischler ist gestorben. Ich habe die Quittung. In meinem Schlafzimmer kann ich seitdem eine Fläche von zwei mal einem Meter nicht betreten. Ich möchte heute Nacht dort schlafen, ohne dass mir jemand das Bett liefert."
+    },
+    {
+      "voice": "Conchita",
+      "text": "Me llamo Conchita, por Ese oscuro objeto del deseo. En mi ciudad, cuando terminamos una obra entre varias personas, sólo una de ellas puede recordar cómo era ese sitio antes de empezar. Conservo un álbum de fotografías de mi calle antes de que instalaran el tranvía; los demás ven los raíles hasta en las fotos que saqué de niña. Estoy harta de que me llamen al terminar las obras para preguntar qué había allí. Arquitecto, ¿podríamos dibujar juntos el terreno de su torre antes de que deje de estar vacío?"
+    },
+    {
+      "voice": "Kien",
+      "text": "Die Fläche ist nicht für jeden unzugänglich. Meine Nachbarin hat einmal einen Stuhl mitten daraufgestellt und sich hingesetzt. Als sie aufstand und mir ihren Platz anbot, kam ich nicht mehr an den Stuhl heran. Clélia, wenn ich aus deinem Krankenhauskorridor in mein Schlafzimmer käme, würde ich dann als Besucher gelten? Ich könnte die Zimmertür von innen abschließen, sobald ich dort wäre."
+    },
+    {
+      "voice": "Clélia",
+      "text": "Kien, da noi chi apre un corridoio non diventa per questo il proprietario del corridoio. Potresti uscire di casa, raccogliere un sassolino e rientrare in camera da letto: forse il nuovo ingresso sarebbe accessibile anche a te. Ma non ti basterebbe più chiudere a chiave la porta della camera. Architetto, il vecchio corridoio dell'ospedale potrebbe cominciare esattamente dov'è adesso e finire accanto alla sua torre? Non vorrei toglierlo alla gente che lo usa oggi."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Clélia, j’aimerais envoyer ma miniature à ce numéro. Ma fille a loué sa première chambre et s’est bien gardée de m’en donner l’adresse. Je comprends fort bien pourquoi elle désire pouvoir oublier mes traits. J’aimerais pourtant qu’elle puisse s’en souvenir un jour sans m’avoir ouvert sa porte."
+    },
+    {
+      "voice": "Conchita",
+      "text": "He dibujado la planta con la zona desigual junto al borde corto y he dejado libre la franja para Clélia. Quiero añadir algo que nunca ponemos en los planos: las marcas de los zapatos en el sitio donde usted se detuvo para dibujar los alzados. Cuando juntemos nuestros dibujos habremos terminado una obra entre los dos. Si es usted quien conserva entonces el recuerdo del terreno, no me lo cuente; me gustaría haber hecho un dibujo sin tener que ser además la persona a la que consultan sobre lo que había antes."
+    },
+    {
+      "voice": "Clélia",
+      "text": "Merteuil, spediscila. La metterò su un ripiano all'ingresso nuovo, con il viso rivolto verso il muro, così chi passa può decidere se girarla. Mia madre quella foglia l'aveva staccata dalla scarpa e lasciata cadere senza nemmeno guardarla. L'ho raccolta io. Architetto, mi lasci un cestino all'estremità nuova del corridoio. Finora, al momento di buttare la foglia, mi chiedevo sempre se avrei fatto sparire anche il posto in cui l'avevo buttata."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Clélia, le revers de la miniature porte le prénom de ma fille. Je l’y avais fait graver quand elle était petite. Si tu poses le portrait comme tu viens de le proposer, elle lira son propre prénom avant d’avoir décidé si elle veut regarder le visage de la dame. L’ivoirier va me prendre cher pour l’effacer, mais je te l’enverrai sans cette inscription."
+    },
+    {
+      "voice": "Conchita",
+      "text": "Me ha vuelto a tocar recordar. Sé muy bien de qué color eran aquellas dos hendiduras en la tierra. Voy a colorear una con el lápiz azul con que numero las páginas de mi álbum. No había nada azul en el terreno. Arquitecto, le pido que conserve esa mancha en nuestra copia del plano, porque me gusta cómo ha quedado."
+    },
+    {
+      "voice": "Kien",
+      "text": "Merteuil, auf meiner Quittung steht in der Handschrift meiner Mutter nicht mein Name, sondern „für meinen Sohn“. Ich habe keine andere Zeile von ihr mehr. Clélia, ich bin mit einem Kiesel zurückgekehrt. Vom Treppenhaus führt jetzt tatsächlich ein Durchgang auf die Fläche, und ich kann mich dort hinlegen. Als ich meine Straßenschuhe auszog, befand ich mich wieder daneben. Ich werde heute Nacht in den Schuhen schlafen. Ich muss den Leuten nur noch sagen, dass sie mir nicht aus Höflichkeit den Durchgang überlassen sollen."
+    },
+    {
+      "voice": "Clélia",
+      "text": "Ho rovesciato la busta nel cestino. La foglia si era ridotta quasi tutta in polvere. È passato un uomo in bicicletta, dall'imbocco dell'ospedale fino alla torre, mentre mi pulivo le dita. L'addetto alle pulizie mi ha chiesto se questo cestino si potrà svuotare insieme agli altri. Gli ho detto di sì. Non gli ho lasciato il mio numero di telefono."
+    },
+    {
+      "voice": "Conchita",
+      "text": "Me he sentado al lado del cesto de Clélia. Desde aquí tampoco me gusta la torre, pero me gustan los dos barrotes de la barandilla que se recortan contra la parte azul. He empezado a dibujarlos en la primera página en blanco del álbum. Arquitecto, cuando descarte otras vistas, dígame dónde estaba de pie; me gustaría llenar las páginas que me quedan con dibujos hechos desde esos sitios."
+    },
+    {
+      "voice": "Kien",
+      "text": "Vorhin bin ich in den Schuhen auf der Fläche eingeschlafen. Ein Mann mit einem Fahrrad hat mich geweckt, weil er nicht vorbeikam. Er verlangte, dass ich mich auf die Seite drehe. Das habe ich getan. Es war das erste Mal, dass ich von den zwei bezahlten Quadratmetern jemand anderem einen Teil überlassen konnte."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "J’ai expédié la miniature à l’ancien numéro de l’hôpital. En me la rendant, l’ivoirier m’a proposé d’en faire des copies en porcelaine. Je lui ai demandé le prix de mille exemplaires, puis si chacun serait assez léger pour tenir dans une enveloppe ordinaire. Le devis est encore dans ma poche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect of a city whose streets connect all imaginable spatial dimensions, and the first building that refuses to have an inside. One being, not two. I have commissioned a tower that will be beautiful from just one point of view, and I have neglected to decide where that point is."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Conchita, yes. The site is a rectangle with a single patch of uneven ground. I will draw its elevations but I would like you to draw its plan. Clélia, I am particularly interested in the corridor that survived its hospital. I am going to leave a space alongside my tower large enough for it, whether or not you bring it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I lay my elevation on your plan, Conchita. I cannot remember whether the patch of ground had been uneven. I can still see the marks you drew. Clélia, I will build a second end for the corridor without moving the first. From that end of the corridor my tower looks distinctly ugly, which is excellent news: at least I have eliminated one point of view."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The blue mark is magnificent. I have built the corresponding part of the tower exactly that colour, even though it ruins my previous elevation. There is a wastebasket at the new end of Clélia's corridor. I shall try looking at the tower from the height of the basket's rim. I have not managed to make that view beautiful either."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Conchita, I have drawn small circles on your plan to mark the views I rejected. I still haven't found the one I wanted. I do not wish to commission a more successful tower tonight; I want to see your album first. The two bars against the blue are far more interesting to me now than my elevation."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Merteuil",
+      "text": "Had the tailor kept only that inch of collar, I would still have wanted to see its folds."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Clélia",
+      "text": "I would like to see the street that the garbage truck leaves behind last."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Conchita",
+      "text": "I shall keep the back of that drawing facing the light."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kien",
+      "text": "I would like to commission a surveyor experienced in measuring the space left by dreams."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Clélia",
+        "lang": "nl",
+        "line": "Mijn kleindochter bestuurt 's nachts de vuilniswagen. Sommige straten verhuizen mee met wat ze uit de vuilnisbakken haalt. Ze heeft twee stadsplattegronden gekregen, waarvan er één alleen klopt als de wagen leeg is. Op zondag gaat ze met die kaart wandelen: ze vindt die stad mooier.",
+        "translation": "My granddaughter drives the garbage truck at night. Some streets move along with what she takes out of the trash bins. She has been given two city maps, one of which is correct only when the truck is empty. On Sundays she goes walking with that map: she finds that city more beautiful."
+      },
+      {
+        "id": "P2",
+        "voice": "Conchita",
+        "lang": "zh",
+        "line": "我的孙女请一个孩子替她按住纸，好在风里画那座塔。画完以后，只有那个孩子还记得她下第一笔时天上有几朵云。她没问他有几朵，只送给他一支从来没用过的紫色铅笔。孩子在画纸背面画了一片没有云的天。",
+        "translation": "My granddaughter asked a child to hold down the paper for her so that she could draw that tower in the wind. When the drawing was finished, only that child could still remember how many clouds were in the sky when she made the first stroke. She did not ask him how many there were; she simply gave him a purple pencil that had never been used. The child drew a stretch of sky without clouds on the back of the drawing paper."
+      },
+      {
+        "id": "P3",
+        "voice": "Kien",
+        "lang": "nl",
+        "line": "Mijn kleindochter verkocht aan de gemeente de halve vierkante meter die vrijkwam wanneer ze zich in haar slaap op haar zij draaide. De landmeter trok ’s nachts met krijt een streep langs haar rug. Van de opbrengst kocht ze een mooie wollen deken. Toen de deken diezelfde nacht op de openbare weg gleed, moest ze eerst haar schoenen aantrekken om hem op te rapen.",
+        "translation": "My granddaughter sold the municipality the half square meter that became available whenever she turned onto her side in her sleep. The surveyor drew a chalk line along her back at night. With the proceeds she bought a lovely woollen blanket. When the blanket slid onto the public road that same night, she had to put her shoes on first to pick it up."
+      },
+      {
+        "id": "P4",
+        "voice": "Merteuil",
+        "lang": "zh",
+        "line": "孙女在旧货店买下一块印着我面孔的瓷片，因为她喜欢女人衣领上的褶皱。裁缝认出了这种褶皱，从柜子里取出我当年画像时穿的那件衣服。她穿着它回到自己的房间，把领口改低了一寸，始终没能想起我的脸。",
+        "translation": "My granddaughter bought a piece of porcelain printed with my face in a second-hand shop because she liked the folds in the woman's collar. The tailor recognized this kind of fold and took from a cupboard the garment I had worn when my portrait was painted. Wearing it, she went back to her own room and lowered the neckline by an inch, never managing to recall my face."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Merteuil",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Clélia",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Conchita",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kien",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "zh",
+  "line": "孙女在旧货店买下一块印着我面孔的瓷片，因为她喜欢女人衣领上的褶皱。裁缝认出了这种褶皱，从柜子里取出我当年画像时穿的那件衣服。她穿着它回到自己的房间，把领口改低了一寸，始终没能想起我的脸。",
+  "translation": "My granddaughter bought a piece of porcelain printed with my face in a second-hand shop because she liked the folds in the woman's collar. The tailor recognized this kind of fold and took from a cupboard the garment I had worn when my portrait was painted. Wearing it, she went back to her own room and lowered the neckline by an inch, never managing to recall my face."
+}
