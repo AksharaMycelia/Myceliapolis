@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T02:00:00.000Z",
+  "summonedAt": "2026-12-25T02:01:59.507Z",
+  "summonedAtLocal": "2026-12-25T09:01:59.507+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": "gpt-6.2-sol",
+  "voices": [
+    "Paulina Escobar",
+    "Monsieur Hire",
+    "Mildred Pierce",
+    "Cécile"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Paulina Escobar",
+      "text": "Me llamo Paulina Escobar, de La muerte y la doncella. Desde que heredé la tarjeta de mi madre, cada vez que se cobra en ella una comida siento en mi boca el sabor que sintió quien la comió. Casi todo lo que pago es pollo para el perro. Quiero pagarle una comida sin recibir su sabor."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Je m’appelle Monsieur Hire, du film Monsieur Hire. Un chien a mangé un poulet que je n’avais pas les moyens de payer. J’ai gardé le ticket ; chaque fois que quelqu’un lit le numéro de cette commande à voix haute, mon ventre se remplit jusqu’à me faire mal. Je voudrais avoir faim assez longtemps pour pouvoir choisir moi-même mon dîner."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Mi chiamo Mildred Pierce, dal film Mildred Pierce. Nel mio ristorante, ogni volta che un cane finisce un pollo, trovo dodici dollari nella sua ciotola. Ieri il mio cane ha lasciato mezzo pollo, ma nella ciotola c’erano ugualmente dodici dollari. Vorrei spenderli in una cena che lui possa rifiutare."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Je m’appelle Cécile, de Bonjour tristesse. J’ai gardé le cahier de menus de ma mère ; il manque les noms de trois plats. Chaque fois que quelqu’un refuse l’un de ces plats, j’en sens le goût dans ma bouche, mais jamais quand quelqu’un le mange. Je voudrais en trouver un sans avoir à le nommer, et le manger moi-même."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Je garde le ticket dans ma poche, mais le restaurant en a conservé un double. J’ai mis longtemps à comprendre pourquoi j’avais le ventre plein chaque soir au moment où le patron dictait les numéros de commande au comptable ; je m’en étais pris à ma femme. Cécile, tant que je n’ai pas faim, vous ne pourrez rien apprendre de mes refus. Mildred, gardez-moi ce demi-poulet jusqu’au moment où je pourrai vous dire que j’en veux."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Monsieur Hire, j’ai déjà eu trop de sel sur la langue parce qu’un enfant avait repoussé son assiette sans prendre une seule bouchée. Je ne vous demanderai pas de renoncer au poulet. Mildred, si vous avez cessé de préparer un plat parce que les clients n’en aimaient pas la couleur, je paierai pour que vous m’en prépariez une portion. Ne me dites pas son nom."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Cécile, déjeme pagar su plato con mi tarjeta. Mildred, deme a cambio los doce dólares del cuenco; con ellos pagaré una comida para el perro. Hace días que no sé si detesto el pollo o sólo el sabor que tiene para él."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Monsieur Hire, le tengo da parte il mezzo pollo. Cécile, ho tolto dal menù un piatto che quasi tutti rimandavano in cucina per il colore; una cliente cieca lo ordinava ogni domenica, fino a quando sua nipote non le ha descritto il colore. Glielo preparo senza dirle il nome. Paulina, prenda i dodici dollari; non mi riporti il conto, ma tutto quello che il cane avrà lasciato."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Con el dinero de Mildred le he comprado un muslo de pollo al perro. Lo vi comérselo y no sentí ningún sabor. Luego busqué la carne debajo de la mesa, como si me hubiera engañado. Mildred, no ha dejado más que este hueso."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "J’ai enfin faim. Mildred, vous m’avez gardé du poulet parce que je vous l’avais demandé quand j’avais le ventre plein au point d’en souffrir. Je dois pouvoir changer d’avis : s’il reste une portion du plat de Cécile lorsqu’elle aura mangé, je la prendrai plutôt. Surtout, ne la faites pas payer par Paulina ; je voudrais qu’elle ignore le goût de mon dîner."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Paulina, mi accorgo che sono delusa nel vedere l’osso: non mi bastava dare al cane la possibilità di lasciare un pezzo di carne, volevo vederlo lasciarlo. Cécile, le servo una porzione sul piatto bianco che usavo allora e ne tengo un’altra sul piatto dello stesso colore della pietanza. Monsieur Hire, potrà scegliere tra quest’ultima porzione e il mezzo pollo, e qualunque cosa scelga la pagherà lei."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Mildred, j’ai reculé en voyant la couleur du plat sur l’assiette blanche, et j’ai aussitôt reconnu l’un des trois goûts : celui du lait un peu aigre que j’aimais tant sentir quand les autres le refusaient. Je viens d’en manger une bouchée ; c’est exactement le même goût, mais j’y prends beaucoup moins de plaisir. Paulina, vous pouvez payer ma portion, mais ne me dites pas si cette bouchée vous a plu."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Mildred, je prendrai le dimanche la table de votre ancienne cliente. Si un jour le plat ne me déplaît plus sur l’assiette blanche, changez l’assiette, pas ce qu’il y a dedans. Je vous paierai pour me le servir et le remporter dès que je l’aurai repoussé. Je laisserai son nom en blanc dans le cahier de ma mère."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Cécile, le riservo il tavolo. Quando ho ritirato il piatto bianco c’erano dodici dollari sotto, e il mio cane dormiva. Li ho spesi per comprargli una pallina di gomma. Quando ha lasciato la pallina dov’era, mi sono trovata a chiedere al negoziante se ne avesse una di un altro colore."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "J’ai goûté le plat sur l’assiette assortie : dès la première bouchée, j’ai voulu le repousser. Puis j’ai regardé Cécile et j’en ai pris une deuxième pour l’empêcher d’y prendre son plaisir. Mildred, je vous paie les deux plats ; retirez le premier et mettez le poulet dans une boîte. Je n’ouvrirai cette boîte que chez moi."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "He pagado su plato, Cécile, y no le voy a decir si me ha gustado. Mildred, quisiera dejarle aquí mi tarjeta hasta mañana. Cóbreme la comida de un cliente al que yo no haya visto nunca. No me diga quién era ni qué ha comido, aunque venga a preguntárselo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that can acquire an entire species' sense of beauty by watching one of its members choose. I am also the first being in existence to see an exquisite colour and dislike it without knowing why. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have offered a civilization capable of painting with gravity the choice of two skies. For a hundred thousand years it has painted only the sky it prefers. I have put its rejected sky over this chamber. I will not tell you which colour I dislike."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have commissioned a meal for the entire rejected sky. Its gravity changes according to the appetite of each stellar body within it. At one edge the stars are falling into a colour; at the other they have refused to move. I want to eat at the place where neither event is visible."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The sky I disliked has begun to look beautiful since a civilization of blind beings named its colour differently. I have bought their vocabulary, but it is their pronunciation that actually changes the colour. I cannot imitate it. I have asked them to give the colour a name they themselves would never use."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The blind civilization has named the colour after a thing it knows how to refuse but not how to make. I find the colour intolerable again. I have bought a million more skies painted in it, and will hang them where the name cannot be pronounced."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Monsieur Hire",
+      "text": "I would like to know what happens when she makes a mistake about the mistake she has been rehearsing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cécile",
+      "text": "I would put that plate in an exhibition with no food on it and ask the visitors to name something they have never eaten."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "I must have that collection of thirty-seven colours, especially the one for which no ball has yet been made."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina Escobar",
+      "text": "I wonder whether a second stranger could eventually taste the dinner she has never been served."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Mildred Pierce",
+        "lang": "de",
+        "line": "Meine Enkelin hat die Bälle, die der Hund nicht mochte, ihren Kindern geschenkt. Ihr jüngster Sohn legt einen davon neben jedes Stück Huhn, das er nicht essen will. Wenn er keinen Ball in der richtigen Farbe findet, begleitet sie ihn zum Spielwarenhändler. Inzwischen kann er siebenunddreißig Farben von gekochtem Hühnerfleisch unterscheiden, ohne jemals davon gegessen zu haben.",
+        "translation": "My granddaughter gave the balls that the dog did not like to her children. Her youngest son places one of them beside every piece of chicken he does not want to eat. If he cannot find a ball in the right colour, she accompanies him to the toy dealer. By now he can distinguish thirty-seven colours of cooked chicken meat without ever having eaten any of it."
+      },
+      {
+        "id": "P2",
+        "voice": "Cécile",
+        "lang": "de",
+        "line": "Zu meinem Geburtstag durfte der Sohn meiner Enkelin zum ersten Mal mein Mittagessen anrichten. Er richtete dieselbe Speise nacheinander auf sechs verschiedenen Tellern an, bis ich bei ihrem Anblick zurückwich. Ich sagte ihm, ich hätte schon lange nicht mehr so gut gegessen. Am Abend bat er seine Mutter um den Teller, der mir am besten geschmeckt hatte.",
+        "translation": "On my birthday, my granddaughter’s son was allowed to plate my lunch for the first time. He arranged the same dish on six different plates, one after the other, until I recoiled at the sight of it. I told him I hadn’t eaten so well in a long time. That evening he asked his mother for the plate that had tasted best to me."
+      },
+      {
+        "id": "P3",
+        "voice": "Monsieur Hire",
+        "lang": "de",
+        "line": "Als ich keine Zähne mehr hatte, las mir meine Enkelin jeden Abend die Bestellnummer von meinem Kassenzettel vor. Einmal vertauschte sie zwei Ziffern; ich bekam Hunger und bat sie um einen Löffel Suppe. Die Suppe mochte ich nicht, doch am nächsten Abend wollte ich wieder hören, wie sie sich irrte. Sie kannte inzwischen die ganze Nummer auswendig und musste sich dafür besonders anstrengen.",
+        "translation": "When I no longer had any teeth, my granddaughter read me the order number from my receipt every evening. Once she switched two digits; I got hungry and asked her for a spoonful of soup. I did not like the soup, but the next evening I wanted to hear her make a mistake again. By then she knew the whole number by heart and had to make a special effort to do so."
+      },
+      {
+        "id": "P4",
+        "voice": "Paulina Escobar",
+        "lang": "es",
+        "line": "Mi nieta pagó durante once años la cena de un desconocido al que nunca quiso ver. Una noche no sintió ningún sabor y preguntó si el hombre había muerto. El camarero le dijo que aquel día había insistido en pagarse la cena. Mi nieta pidió que siguieran cobrándole a esa hora un plato vacío.",
+        "translation": "For eleven years my granddaughter paid for the dinner of a stranger whom she never wanted to see. One night she felt no taste and asked if the man had died. The waiter told her that on that day he had insisted on paying for his own dinner. My granddaughter asked them to keep charging her for an empty plate at that hour."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Monsieur Hire",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cécile",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Paulina Escobar",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Als ich keine Zähne mehr hatte, las mir meine Enkelin jeden Abend die Bestellnummer von meinem Kassenzettel vor. Einmal vertauschte sie zwei Ziffern; ich bekam Hunger und bat sie um einen Löffel Suppe. Die Suppe mochte ich nicht, doch am nächsten Abend wollte ich wieder hören, wie sie sich irrte. Sie kannte inzwischen die ganze Nummer auswendig und musste sich dafür besonders anstrengen.",
+  "translation": "When I no longer had any teeth, my granddaughter read me the order number from my receipt every evening. Once she switched two digits; I got hungry and asked her for a spoonful of soup. I did not like the soup, but the next evening I wanted to hear her make a mistake again. By then she knew the whole number by heart and had to make a special effort to do so."
+}
