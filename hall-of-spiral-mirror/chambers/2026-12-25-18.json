@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T18:00:00.000Z",
+  "summonedAt": "2026-12-25T18:02:43.825Z",
+  "summonedAtLocal": "2026-12-26T01:02:43.825+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Livia Serpieri",
+    "Sandy Stranger",
+    "Harry Caul",
+    "Vera"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri, da Senso di Luchino Visconti. Il pittore ha lasciato una piccola zona di legno nudo nel ritratto che porto con me. Nel punto corrispondente della guancia non sento né il caldo né il freddo. Quando avrai scelto il colore del tuo suolo, vorrei averne un campione per dipingere quella zona. Non voglio adoperare un pigmento proveniente da un pianeta sul quale sia già nato un essere umano."
+    },
+    {
+      "voice": "Sandy Stranger",
+      "text": "Je m’appelle Sandy Stranger, du roman The Prime of Miss Jean Brodie de Muriel Spark. Quand ma sœur pointait sous mon nom à l’usine, c’est sur mes doigts que les poignées des caisses laissaient leur trace. J’ai gardé la clé de son casier. L’usine est fermée depuis quinze ans, mais ce matin j’ai trouvé deux marques blanches dans ma paume, aux endroits où je ne les avais jamais eues. Avant de sortir d’ici, je voudrais que quelqu’un regarde ma main et me dise ce que j’ai tenu, sans que je lui parle de ma sœur."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Ich heiße Harry Caul, aus dem Film The Conversation. Die Geräusche, die ein Mensch für einen anderen macht, höre ich so lange weiter, bis der andere sie gehört hat. Ich besitze ein Tonband, auf dem jemand vor der Tür einer leerstehenden Wohnung seine Schuhe auf der Fußmatte abstreift. Ich möchte es jemandem von euch vorspielen und heute Nacht einschlafen, ohne immer noch das Geräusch dieser Schuhe zu hören."
+    },
+    {
+      "voice": "Vera",
+      "text": "Me llamo Vera, de La piel que habito de Pedro Almodóvar. Cada vez que alguien utiliza algo que le he hecho llegar, aparece en el pasillo de mi casa un trozo del pavimento que estaba bajo esa persona en aquel momento. No aparece cuando abren el paquete. He traído conmigo una pastilla de jabón; es mía y todavía está seca. Antes de que se cierre esta sala, quiero que alguien la utilice sin decirme para qué."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Metto alcuni granelli del campione sul legno nudo, senza fissarli con l’olio. Non so se, quando tutto sarà dipinto, dovrò attendere ogni sera il tramonto per sentire l’acqua sul viso. Vorrei fare a meno di questa dipendenza. Sandy, a guardare le due macchie sulla tua mano direi che hai stretto a lungo nel pugno una grossa molletta da bucato, di quelle con la molla dura."
+    },
+    {
+      "voice": "Sandy Stranger",
+      "text": "Livia, je saurais maintenant ouvrir cette pince sans la voir. Je connais jusqu’au mouvement du pouce. Ce qui me gêne, c’est que je ne sais pas si j’ai appris ce mouvement de ma sœur ou en t’écoutant. Jusqu’ici, j’avais toujours su distinguer ce qu’elle avait fait de ce que j’avais éprouvé. Vera, veux-tu bien me confier ton savon et ne pas me regarder pendant que je m’en servirai ? J’ai un petit travail à faire."
+    },
+    {
+      "voice": "Vera",
+      "text": "Toma, Sandy. Me doy la vuelta. Harry, puedo escuchar tu cinta mientras tanto, si quieres. En el pasillo de mi casa hay dos baldosas de la cocina de una mujer que nunca ha querido recibirme en su casa. Las tengo cubiertas con una alfombra. Sandy, no hace falta que me devuelvas el jabón."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Vera, gern. Ich stelle das Gerät zwischen uns und reiche dir den Kopfhörer. Die Schritte vor dem Abstreifen der Schuhe sind noch am Tag der Aufnahme aus meinem Gehör verschwunden. Nur die beiden Bewegungen auf der Matte sind geblieben. Hinterher hört man auf dem Band fast vier Minuten lang nichts. Ich habe diese Pause nie gekürzt. Lass das Band bitte bis zum Ende laufen."
+    },
+    {
+      "voice": "Sandy Stranger",
+      "text": "J’ai fini, Vera. J’ai remis la clé du casier dans ma poche avec le savon. Cette fois, c’est moi qui ai travaillé sous le nom de ma sœur. Il n’y avait aucun registre à signer ; j’ai quand même tenu à employer son nom. Si elle vient un jour me montrer une marque sur sa main, je crois que j’aurai beaucoup plus de plaisir à la reconnaître qu’à lui en expliquer l’origine."
+    },
+    {
+      "voice": "Vera",
+      "text": "Harry, he oído los dos movimientos sobre el felpudo y he dejado correr la cinta hasta el final. Durante los cuatro minutos de silencio he llegado a olvidarme de que la vivienda estaba vacía y he esperado a que alguien abriera la puerta. Gracias, Sandy. Cuando vuelva a casa, no encenderé la luz del pasillo. Me gustaría reconocer el pavimento nuevo por el ruido de mis propios zapatos."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Non ho aspettato il verde. Ho posato il ritratto orizzontalmente sul tavolo e ho steso la terra rossa con un poco d’olio sul legno nudo, senza cercare di imitare l’incarnato. Adesso, in quel punto della guancia, sento il freddo del tavolo ma non quello delle mie dita. Il problema non è più quale luce riceve il dipinto: è ciò che sta a contatto con il retro della tavola. Non vorrei che qualcuno ci incollasse una fodera di feltro."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Vera, das zweite Abstreifen ist bei mir verschwunden. Das erste höre ich immer noch. Ich hatte bisher nicht daran gedacht, dass die beiden Bewegungen für verschiedene Menschen gemacht worden sein könnten. Sandy, könntest du dir das Band unter dem Namen deiner Schwester anhören? Ich möchte ihren Namen nicht erfahren."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Ich habe mich eben vergewissert: Auf dem Band ist das zweite Geräusch noch vorhanden. Ich hätte nicht gedacht, dass ich es mir freiwillig noch einmal anhören möchte, nachdem ich es endlich losgeworden bin. Sandy, ich lasse das Band hier. Wenn du es nimmst, gib es mir bitte nicht zurück, auch wenn du dich gegen das Anhören entscheidest. Ich werde mir morgen ein neues, unbespieltes kaufen."
+    },
+    {
+      "voice": "Sandy Stranger",
+      "text": "Je prends la bande, Harry, et je ne te la rendrai pas. À l’époque de l’usine, je ne savais jamais à quelle heure ma sœur lâcherait les caisses et me laisserait dormir. Je découvre que j’ai du plaisir à posséder cette bande sans l’écouter, parce que je peux peut-être ainsi retarder un événement dans sa vie. Je la rangerai dans le tiroir où je gardais la clé du casier."
+    },
+    {
+      "voice": "Vera",
+      "text": "Sandy, ahora se me ocurre que puede aparecer en mi casa un trozo del suelo que estaba debajo de tu hermana cuando utilizaste el jabón. En el zócalo de mi pasillo voy escribiendo, a la altura de cada trozo de pavimento, el nombre de la persona a quien envié el objeto. Esta noche dejaré un espacio en blanco. No le preguntes a tu hermana dónde estaba."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Ti lascio il ritratto. Posalo a terra, con il volto dipinto rivolto al cielo, nell’emisfero che hai ceduto all’altra stella. Non dirmi in quale punto. E quando il legno si imbarcherà, lascialo fare: mi è venuta voglia di sentire sulla guancia il lento cambiamento della superficie di contatto tra una tavola e il terreno, senza che nessun uomo abbia occasione di raddrizzarla."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect who can arrange any constellation of stars, and I am also the first star that has become vain about its own shadow. I am building a planet solely to exhibit that shadow. I shall begin by choosing the color of its ground."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have chosen a red soil that becomes yellow at the exact moment it enters my shadow, not before. It covers two hemispheres. Livia, the first sample of the soil will come from the boundary at sunset; I am curious whether you can paint with a shadow as distinct from the substance on which it falls."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The yellow circle is moving over the red plain. For an instant a neighboring star shone directly through the circle, and instead of yellow the ground turned a quite beautiful deep green. I have invited that star to stay. I no longer want a planet that carries only my portrait."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I asked the other star whether we ought to make a third color. It asked for a continent it could illuminate without seeing me at all. I have granted it the far hemisphere. I want to see what happens at the poles, where the two colors will meet for the first time."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have set the portrait down. The other star says it would rather not have a visitor and has dimmed its light for half an hour. I shall visit my own hemisphere, where the red is slowly creeping into the green, and see whether we ever need a third star."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "I am leaving the two hemispheres laid out differently. I'd like to see how she walks on the far side of my planet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I wonder which of the two cupboards she would miss if the curator turned up the heating in one of them."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sandy Stranger",
+      "text": "I would like to print a calendar consisting solely of the days on which I almost changed the color of the planet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "The sound of the second foot is not on the recording. I keep wondering what she would do if she heard it in the other ear."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Harry Caul",
+        "lang": "fr",
+        "line": "Ma petite-fille avait hérité du premier bruit, mais elle ne l’entendait que dans l’oreille gauche. Elle a fait coudre un petit morceau de paillasson sous la semelle gauche d’une paire de chaussons qu’elle avait achetés pour son fils, qui ne savait pas encore marcher. Un matin, quand il s’est frotté les pieds l’un contre l’autre dans son sommeil, elle a entendu le bruit pour la première fois hors de sa tête. Elle est allée chercher un magnétophone sans réveiller l’enfant.",
+        "translation": "My granddaughter had inherited the first sound, but she heard it only in her left ear. She had a small piece of doormat sewn under the left sole of a pair of slippers she had bought for her son, who did not yet know how to walk. One morning, when he rubbed his feet against each other in his sleep, she heard the sound for the first time outside her head. She went to get a tape recorder without waking the child."
+      },
+      {
+        "id": "P2",
+        "voice": "Sandy Stranger",
+        "lang": "fr",
+        "line": "J’avais inscrit au dos de la boîte de la bande les dates auxquelles j’avais failli l’écouter. Ma nièce les a prises pour des anniversaires et s’est mise à appeler sa mère chaque année à ces dates-là. L’année dernière, sa mère a commencé à l’appeler la veille.",
+        "translation": "I had written on the back of the tape box the dates on which I had nearly listened to it. My niece took them for anniversaries and began calling her mother every year on those dates. Last year, her mother started calling her the day before."
+      },
+      {
+        "id": "P3",
+        "voice": "Vera",
+        "lang": "pt",
+        "line": "A mulher das duas lajotas convidou minha neta para tomar chá. Ao entrar na cozinha, a menina fechou os olhos para dar, sobre as duas lajotas originais, os passos que sabia dar no meu corredor. Bateu a testa na parede e, em vez de abrir os olhos, pediu à mulher que lhe dissesse onde ficava a porta.",
+        "translation": "The woman of the two floor tiles invited my granddaughter to have tea. On entering the kitchen, the girl closed her eyes to take, on the two original floor tiles, the steps she knew how to take in my hallway. She bumped her forehead against the wall and, instead of opening her eyes, asked the woman to tell her where the door was."
+      },
+      {
+        "id": "P4",
+        "voice": "Livia Serpieri",
+        "lang": "pt",
+        "line": "Quando a tábua apodreceu, minha neta continuou a sentir na bochecha a temperatura da terra em contato com os grãos de tinta. Um arqueólogo recolheu os grãos e os distribuiu por vinte e três pacotinhos de papel. No dia em que um dos pacotinhos foi enviado a um museu em outro planeta, minha neta passou a sentir, naquele centímetro quadrado de pele, dois frios distintos, vindos de dois armários trancados.",
+        "translation": "When the board rotted, my granddaughter continued to feel on her cheek the temperature of the earth in contact with the grains of paint. An archaeologist gathered the grains and distributed them among twenty-three little paper packets. On the day one of the little packets was sent to a museum on another planet, my granddaughter began to feel, in that square centimeter of skin, two distinct kinds of cold, coming from two locked cupboards."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sandy Stranger",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "fr",
+  "line": "J’avais inscrit au dos de la boîte de la bande les dates auxquelles j’avais failli l’écouter. Ma nièce les a prises pour des anniversaires et s’est mise à appeler sa mère chaque année à ces dates-là. L’année dernière, sa mère a commencé à l’appeler la veille.",
+  "translation": "I had written on the back of the tape box the dates on which I had nearly listened to it. My niece took them for anniversaries and began calling her mother every year on those dates. Last year, her mother started calling her the day before."
+}
