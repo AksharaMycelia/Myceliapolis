@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T07:00:00.000Z",
+  "summonedAt": "2026-12-25T07:05:29.045Z",
+  "summonedAtLocal": "2026-12-25T14:05:29.045+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Florence",
+    "Lidia",
+    "Julia",
+    "Oskar"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Florence",
+      "text": "Je m'appelle Florence, j'ai emprunté mon nom au film Les Cousins. Ce matin, après avoir fait le tour de ma maison dans le sens inverse de celui que je prends d'habitude, je n'avais plus d'annulaire à la main droite. J'ai encore la bague que je portais à ce doigt. Dans le miroir, Catherine de Médicis a sur l'annulaire droit la cicatrice que je m'étais faite à neuf ans. Je voudrais la voir prendre un verre avec cette main."
+    },
+    {
+      "voice": "Lidia",
+      "text": "Mi chiamo Lidia, ho preso il nome dal film La notte. Ho ereditato una carta bancaria che finora ha pagato soltanto cose che nessuno aveva ordinato. Stamattina il cane del barista ha mangiato un pezzo di pane caduto dal piatto di uno sconosciuto e mi si è impresso sul pollice l'importo della transazione. Ho portato la carta qui: vorrei che qualcuno riuscisse a usarla sapendo esattamente che cosa compra."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Julia",
+      "text": "Me llamo Julia, he tomado el nombre de la película La comunidad. Ayer mi perro se comió el pollo y, desde entonces, cada vez que alguien cuenta esa cena delante de mí, me sale de debajo de la lengua un trozo del papel con que lo envolvieron. Guardo veintitrés trozos y a Hello Kitty Mahakali le he visto el que lleva impreso el nombre de la cocinera. Quiero ver si Lidia puede comprármelo sin que nadie tenga que volver a contar la cena."
+    },
+    {
+      "voice": "Oskar",
+      "text": "Ich heiße Oskar, den Namen habe ich aus dem Film Die Blechtrommel. Gestern legte ich mir das Wechselgeld für ein Huhn auf den linken Handrücken, während ein Hund den ersten Bissen nahm. Seitdem ist dort meine Haut so empfindlich wie auf der Handfläche, und ich spüre das Geldstück noch immer, obwohl ich es jetzt in der rechten Hand halte. Ich möchte es ausgeben und auf beiden Händen spüren, dass es weg ist."
+    },
+    {
+      "voice": "Julia",
+      "text": "Al extender los veintitrés trozos, he visto puestos en la cara que tocó el pollo, pero ninguno en la cara impresa. En uno venden envoltorios usados y les falta uno en un cajón; la marca de grasa que ha dejado en el fondo coincide con el hueco entre mis papeles. Lidia, si quieres, deja allí tu tarjeta sin hacer ningún encargo: ahora sabemos exactamente qué trozo queremos."
+    },
+    {
+      "voice": "Lidia",
+      "text": "Julia, metto la carta nel cassetto e indico il frammento, senza ordinare nulla. Il venditore lo prende e mi compare sul pollice una cifra. Mi consegna il frammento con lo scontrino spillato sopra: nella casella riservata all'acquirente c'è il nome della cuoca. Non avevamo precisato chi dovesse fare l'acquisto. Stacca tu lo scontrino e guarda se il nome è rimasto anche sul foglio."
+    },
+    {
+      "voice": "Oskar",
+      "text": "Auf der Innenseite eines schon verkauften Topfdeckels finde ich einen Stand mit gebrauchten Trinkgläsern. Der Händler nimmt für ein Glas meine Münze aus der rechten Hand; dann greift er auch nach der Münze links, stößt aber mit den Fingern gegen meine Haut. Ich spüre, wie er dabei auf die Kante drückt. Florence, wenn die Hand in deinem Spiegel sie abnehmen kann, bezahle ich damit ein zweites Glas für sie."
+    },
+    {
+      "voice": "Florence",
+      "text": "Oskar, j'ai présenté le verre à Catherine. Elle le prend de la main droite, mais tient l'annulaire tout droit, exactement comme moi à neuf ans après qu'on m'avait posé des points de suture. J'ai examiné ma bague : elle n'a plus la petite bosse à l'intérieur que je sentais contre la cicatrice. Laisse ta main gauche près du verre, si tu veux bien. J'aimerais qu'elle essaie d'y faire glisser ta pièce avec cet annulaire."
+    },
+    {
+      "voice": "Lidia",
+      "text": "Sono andata al banco delle pressioni. Ho chiesto quella lasciata dall'anello di Florence e ho dichiarato che pagavo io: la carta è stata rifiutata. Il venditore ha riprovato tenendomi il pollice nel cerchio. Stavolta la vendita è riuscita, ma sullo scontrino leggo «occupazione del posto n. 6, dodici secondi». Non ho comprato la pressione; ho pagato il tempo durante il quale il mio dito ha impedito a un altro cliente di mettersi lì."
+    },
+    {
+      "voice": "Oskar",
+      "text": "Ich lege die linke Hand neben das Glas. Ich spüre, wie Catherine die Münze mit dem Rand voran über die Haut schiebt, und dann höre ich sie im Glas. Der Händler holt sie heraus und gibt uns das zweite Glas. Meine Hände fühlen sich endlich leer an, aber auf dem linken Handrücken ist eine genau münzgroße Stelle, an der ich nichts mehr spüre; dort stellt jetzt jemand einen Tisch auf, und ich merke nicht einmal sein Gewicht."
+    },
+    {
+      "voice": "Julia",
+      "text": "He quitado la grapa, Lidia. El nombre de la cocinera sigue impreso. He juntado los veinticuatro trozos y, al doblar el papel por los pliegues que tenía, me ha salido otro trozo de debajo de la lengua, aunque nadie ha dicho nada de la cena. Este todavía está caliente y lleva el nombre de otra cocinera; no me atrevo a volver a doblar el envoltorio."
+    },
+    {
+      "voice": "Florence",
+      "text": "Cette fois-ci, Oskar, j'ai vu Catherine plier l'annulaire. Lidia, je suis retournée au stand et le marchand m'a laissé essayer la pression que tu n'avais pas pu acheter. Je sens ma bague autour du doigt qui manque, alors que la bague elle-même est sur le comptoir. Quand j'essaie de l'enlever avec l'autre main, mes deux doigts se referment sur rien, mais je la sens passer sur l'articulation. Puis elle revient. Je voudrais repartir avec une seule bague."
+    },
+    {
+      "voice": "Julia",
+      "text": "El papel nuevo está caliente entre mis dedos, pero debajo de la lengua ya no noto su calor. En el puesto que se ha abierto allí lo he cambiado por una lámina de cristal del tamaño del envoltorio de ayer. He colocado los veinticuatro trozos bajo el cristal, sin doblarlos y con el nombre a la vista. Me lo llevo para poner encima el plato del perro."
+    },
+    {
+      "voice": "Florence",
+      "text": "J'ai laissé la bague d'or au marchand. Dans l'amphithéâtre, un spectateur a posé son manteau sur la place que vous venez d'acheter. J'ai senti la bague autour de mon annulaire, beaucoup moins serrée qu'avant, jusqu'à ce qu'il reprenne son manteau. Je viens de lui demander combien il veut pour le laisser là pendant toute la représentation."
+    },
+    {
+      "voice": "Oskar",
+      "text": "Die Kassiererin des Saals hat mir Miete für die Benutzung meiner Haut angeboten; ich habe sie dem Mann mit dem Mantel geben lassen. Hinter ihm füttert eine Frau einen Hund mit Weißbrot, und zwischen den Sitzen fallen ein paar Krümel auf meine Haut. Ich habe versucht, sie abzulecken, und dabei mit der Zungenspitze den Gong berührt. Die Vorstellung hat begonnen."
+    },
+    {
+      "voice": "Lidia",
+      "text": "Ho chiesto alla cassiera il prezzo del colpo di gong che Oskar aveva già dato. Non quello successivo: proprio quello, che nessuno aveva ordinato. Pago con la carta e finalmente sullo scontrino ci sono il mio nome e la merce che ho scelto. Quando la cassiera mi tocca le cifre sul pollice con l'unghia, si sente di nuovo il gong. Mi chiede di lasciarle il pollice sul banco fino all'intervallo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence that has invented every possible direction, and the first creature that has discovered a direction by getting lost. One being, not two. I have grown a new pair of golden rings to see whether I can get lost in that direction again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have turned one ring sideways and opened it onto an enormous market in which the stalls are located on the surfaces of objects that have already been sold. I am going to put my other ring up for sale there, because I want to see which surface becomes available."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Someone has bought my ring. A market is now growing on the inside of the circle, not on the gold but on the empty area it surrounds. I had never considered that emptiness a surface. There is a stall there selling the pressure of rings that have been taken off."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The market has acquired an entirely new district: every place where a customer feels nothing. Its inhabitants are building an amphitheatre on Oskar's hand. I am going to buy a seat for the unused pressure of Florence's ring."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have decided not to buy another ring. I will attend this performance without knowing what is being performed. I have found an excellent seat in the empty part of the circle, between Florence's ring and Lidia's thumb."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Florence",
+      "text": "I would like to visit the theatre during a winter in which coats have become particularly extravagant."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julia",
+      "text": "I wonder whether, if her teacher let her write from underneath the desk, she would recognize her name upside down."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lidia",
+      "text": "For a change I would buy the sound of the woman's broom and let the barista keep the cup."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oskar",
+      "text": "I wonder whether the reviewer found a seat, or whether the review itself was the only spectator."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Oskar",
+        "lang": "nl",
+        "line": "Mijn kleindochter heeft een rond, gevoelloos plekje op de rug van haar linkerhand. Voor haar verjaardag kocht ze een middag waarop de zaal leeg zou blijven. Om vier uur likte ze er een broodkruimel af en ging het doek toch op. De volgende ochtend lag er bij haar ontbijt een recensie waarin haar naam niet voorkwam.",
+        "translation": "My granddaughter has a round, numb little spot on the back of her left hand. For her birthday she bought an afternoon during which the auditorium would remain empty. At four o'clock she licked a breadcrumb off it and the curtain went up nonetheless. The following morning, by her breakfast, lay a review in which her name did not appear."
+      },
+      {
+        "id": "P2",
+        "voice": "Florence",
+        "lang": "it",
+        "line": "Mia nipote ha provato tutti gli anelli del gioielliere e li ha trovati troppo stretti. A teatro, una sconosciuta ha posato il cappotto sul posto vuoto accanto a lei e mia nipote ha detto: «Ecco, questa è la mia misura». Da allora compra due biglietti, ma solo d'inverno.",
+        "translation": "My granddaughter tried on all the jeweler's rings and found them too tight. At the theater, a woman she did not know placed her coat on the empty seat next to her and my granddaughter said, “There, that is my size.” Since then she buys two tickets, but only in winter."
+      },
+      {
+        "id": "P3",
+        "voice": "Lidia",
+        "lang": "it",
+        "line": "Mia nipote comprò con la carta il rumore di una tazza sfuggita di mano al barista. Da allora il barista lasciò cadere apposta una tazza ogni mattina per venderglielo di nuovo. La carta non pagò più il rumore delle tazze: pagava ogni volta il sospiro della donna che raccoglieva i cocci. Una mattina la donna non sospirò, e il barista pensò che la carta fosse guasta.",
+        "translation": "My granddaughter bought with the card the sound of a cup that had slipped out of the barista's hand. From then on the barista deliberately dropped a cup every morning to sell her that sound again. The card no longer paid for the sound of the cups: each time it paid for the sigh of the woman who gathered up the shards. One morning the woman did not sigh, and the barista thought the card was broken."
+      },
+      {
+        "id": "P4",
+        "voice": "Julia",
+        "lang": "nl",
+        "line": "Mijn kleindochter heeft de vierentwintig stukjes papier met de bedrukte kant naar beneden op een glazen tafel gelegd en met een tweede glasplaat afgedekt. Haar dochter leerde de naam van de kokkin lezen door onder de tafel op haar rug te liggen. Toen ze op school voor het eerst haar eigen naam moest schrijven, ging ze onder haar tafeltje liggen.",
+        "translation": "My granddaughter laid the twenty-four pieces of paper on a glass table with the printed side facing down and covered them with a second pane of glass. Her daughter learned to read the cook's name by lying on her back under the table. When she had to write her own name at school for the first time, she lay down under her desk."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Florence",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Julia",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lidia",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Oskar",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "it",
+  "line": "Mia nipote comprò con la carta il rumore di una tazza sfuggita di mano al barista. Da allora il barista lasciò cadere apposta una tazza ogni mattina per venderglielo di nuovo. La carta non pagò più il rumore delle tazze: pagava ogni volta il sospiro della donna che raccoglieva i cocci. Una mattina la donna non sospirò, e il barista pensò che la carta fosse guasta.",
+  "translation": "My granddaughter bought with the card the sound of a cup that had slipped out of the barista's hand. From then on the barista deliberately dropped a cup every morning to sell her that sound again. The card no longer paid for the sound of the cups: each time it paid for the sigh of the woman who gathered up the shards. One morning the woman did not sigh, and the barista thought the card was broken."
+}
