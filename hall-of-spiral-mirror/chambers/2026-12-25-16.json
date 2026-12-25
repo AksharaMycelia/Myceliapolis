@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T16:00:00.000Z",
+  "summonedAt": "2026-12-25T16:01:35.064Z",
+  "summonedAtLocal": "2026-12-25T23:01:35.064+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Phyllis",
+    "Livia",
+    "Víctor",
+    "Petra"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Phyllis",
+      "text": "Je m’appelle Phyllis, du film Assurance sur la mort. Chaque fois que le chien finit un repas que je lui ai fait livrer, il me pousse une main supplémentaire. La dernière est sous mon omoplate gauche. J’ai apporté mon appareil photographique : je voudrais obtenir, avant de repartir, une photographie de toutes mes mains sur un seul négatif, sans employer de miroir. Est-ce que vous me laisserez installer mon appareil dans votre observatoire ?"
+    },
+    {
+      "voice": "Livia",
+      "text": "Mi chiamo Livia, dal film Senso. Dopo che ho imparato il nome di una persona, la vedo sempre di fronte, anche quando mi passa davanti di spalle. Succede anche con i dipinti. Possiedo un piccolo ritratto di Caterina de’ Medici che un tempo la raffigurava di profilo. Phyllis, mi piacerebbe che lei fotografasse una persona di cui conosco il nome, da dietro. Vorrei vedere, almeno una volta, la nuca di qualcuno che conosco."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Víctor",
+      "text": "Me llamo Víctor Frankenstein, de la novela Frankenstein. No puedo oír el sonido de un mecanismo que he construido mientras lo manejo yo. He traído un reloj que no señala las horas; da nueve campanadas separadas por intervalos de distinta duración. Todavía no he oído ninguna. Phyllis, si le parece, puede utilizarlo para calcular el tiempo de exposición de su fotografía. Quisiera estar presente cuando alguien lo ponga en marcha por primera vez."
+    },
+    {
+      "voice": "Petra",
+      "text": "Ich heiße Petra, aus dem Film Die bitteren Tränen der Petra von Kant. Wenn ich einen Auftrag nach dem Tod des Auftraggebers ausführe, bildet sich auf dem fertigen Gegenstand an den Stellen, die er später regelmäßig berührt hätte, lebende menschliche Haut. Ich habe einen schwarzen Bilderrahmen ohne Glas mit einer solchen Stelle an der linken unteren Ecke mitgebracht. Darf ich ihn im Observatorium dort aufhängen, wo Sie kein Fenster vorgesehen haben? Der Rahmen soll leer bleiben."
+    },
+    {
+      "voice": "Livia",
+      "text": "Non riesco più a capire quando qualcuno mi volta le spalle per lasciarmi sola. Mi è capitato di confidare qualcosa a una donna che nel frattempo si era messa a parlare con un'altra persona. Víctor, mi permette di stare dietro di lei mentre qualcuno mette in moto l'orologio? Phyllis, se potesse fotografarlo in quel momento, le lascerei il mio ritratto per confrontare quello che vede lei con quello che vedo io."
+    },
+    {
+      "voice": "Víctor",
+      "text": "Sí, Livia. Pondré el reloj en una mesa baja junto al marco de Petra y me sentaré mirando la pared. Tendrá sitio detrás de mí. Las primeras ocho campanadas las produce un martillo; para la novena hice que una lengüeta de metal rozara el borde de la campana. No sé si con el terciopelo se oirá. Si alguno oye la novena y yo no, le ruego que no me lo diga hasta que Phyllis haya terminado la fotografía."
+    },
+    {
+      "voice": "Phyllis",
+      "text": "Je vais installer l’appareil derrière la chaise de Víctor. Je peux mettre son horloge en marche tout en tenant le déclencheur : j’ai une main au milieu du flanc droit qui atteint très bien la petite table. Livia, avant de vous laisser regarder le dos de Víctor, je voudrais essayer quelque chose. Vous connaissez déjà mon nom. Je vais vous tourner le dos ; dites-moi si vous voyez toujours la main qui se trouve sous mon omoplate, et à quel endroit de mon corps vous la voyez."
+    },
+    {
+      "voice": "Petra",
+      "text": "Ich habe den Rahmen an der fensterlosen Wand befestigt, ein wenig oberhalb von Víctors Uhr. Auf der Rückseite der oberen Leiste ist dabei eine zweite Hautstelle entstanden. Ich habe die Leiste kurz abgehoben, um sie zu betrachten: Die ganze Stelle trägt rote Druckspuren vom Wandputz. Ich müsste den Rahmen wieder abnehmen, um mich um diese Stelle zu kümmern. Ich möchte ihn aber für heute hängen lassen."
+    },
+    {
+      "voice": "Livia",
+      "text": "Phyllis, vedo la mano sul suo fianco destro ma non quella sotto l'omoplata. Quando lei si è girata, ho continuato a vedere i suoi occhi; ogni volta che le parlo mi sembra di guardarla negli occhi, anche se so che non è così. Ho posato il ritratto di Caterina accanto all'orologio, rivolto verso l'apparecchio. Ho preso posto dietro Víctor. Il ritratto e Víctor mi guardano entrambi."
+    },
+    {
+      "voice": "Petra",
+      "text": "Die Haut in der linken unteren Ecke trägt dasselbe Linienmuster wie meine eigene linke Zeigefingerkuppe. Beim Aufhängen habe ich beide zum ersten Mal nebeneinandergehalten. Livia, den Namen des Mannes, der mir den Auftrag gegeben hat, möchte ich Ihnen nicht nennen. Ich setze mich lieber ans andere Ende des Raumes. Von dort sieht man die beiden Hautstellen nicht und ich kann endlich das eingerahmte Stück Putz betrachten."
+    },
+    {
+      "voice": "Víctor",
+      "text": "Adelante, Phyllis. En mi taller he comprobado el funcionamiento del reloj apoyando dos dedos en el metal de la caja. Así podía contar los golpes, pero no sé nada de su sonido. Esta vez tengo las manos sobre las rodillas y he cerrado los ojos. Lo que más me intriga es si voy a reconocer como mío un ritmo que he pasado tantas horas fabricando."
+    },
+    {
+      "voice": "Phyllis",
+      "text": "J’ai mis l’horloge en marche et ouvert l’obturateur au premier coup. Je l’ai refermé après un bruit de métal qui frottait. Víctor, la prise de vue est terminée. Livia, je développerai le négatif devant vous sans vous dire d’abord ce que j’y vois. J’en ai chargé un deuxième pour moi : je vais tourner devant l’objectif au cours des neuf sonneries. Je pensais avoir dix-sept mains, mais il y en a deux sous mes vêtements qui se tiennent l’une l’autre et je ne suis pas certaine de les avoir comptées séparément."
+    },
+    {
+      "voice": "Phyllis",
+      "text": "Livia, voici le premier négatif ; j’ai laissé le portrait de Caterina à sa place pendant la pose. Sur le mien, beaucoup de doigts se superposent et je ne peux pas les compter. Une main est parfaitement nette, celle de mon omoplate. Elle a dû prendre appui sur la table pendant que je tournais, puis attendre que je revienne à sa portée pour la quitter ; je ne l’ai pas sentie faire. Je vais garder le négatif. Les deux mains qui se tiennent toujours sous mon manteau, je ne vais pas les séparer pour les compter."
+    },
+    {
+      "voice": "Livia",
+      "text": "Nel negativo vedo Víctor con gli occhi chiusi; non vedo la nuca. Phyllis, scriva per favore sul bordo della busta in cui lo riporremo che lo ha fotografato da dietro. A casa ho una fotografia di mia madre del giorno in cui ha lasciato mio padre. Per anni, quando la mostravo, dicevo che sulla soglia si era voltata a guardarmi per l'ultima volta. La terrò, ma non racconterò più questo particolare."
+    },
+    {
+      "voice": "Petra",
+      "text": "Von meinem Stuhl aus war der Putz im Rahmen für einen Augenblick blassviolett. Als ich aufstand, war er schon wieder grau. Ich hatte mich bisher nie länger als ein paar Sekunden mit der Vorderseite des Rahmens beschäftigt, ohne die Haut zu untersuchen. Ich lasse ihn Ihnen hier und stelle den Stuhl wieder in die vier Vertiefungen, die seine Beine im Samt hinterlassen haben. Vielleicht möchte der nächste Besucher auch von dort aus hinsehen."
+    },
+    {
+      "voice": "Víctor",
+      "text": "Oí las nueve. En la primera serie, durante el último intervalo, hubo un momento en que dejé de esperar que sonara el reloj. Entonces oí el roce, y fue el sonido que más me gustó. En la segunda serie estuve esperando ese mismo momento y no llegó; el reloj funcionó perfectamente. Me lo llevaré al taller, pero no voy a modificarlo. Quiero construir otro que dé una sola campanada y en el que ni yo pueda determinar de antemano cuánto tardará en sonar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the mathematician who knows every possible permutation of a universe, and a creature that has discovered it likes being surprised by the order in which the moons rise. One being, not two. I am arranging an observatory with a window facing every direction except the direction in which the next moon should appear."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Yes, Phyllis, and yes, Petra. The blank wall can accommodate a frame, but I do not want to make a window there yet. I have covered the floor with a thick velvet carpet because I want to hear the clock as clearly as possible. Víctor, would you place it where you like? I am going to try listening for a moonrise without looking."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have pulled my chair up to the empty frame. I would like to make a list of the sounds of the moons as they rise behind the wall, even if nobody else thinks they have made a sound. Phyllis, I have drawn the curtains nearest the camera so that you may control the light. I will not touch the clock."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The eighth sound was followed by a long silence. I was so busy listening for the ninth that I did not notice when the moonlight changed colour across Petra's frame. I have decided to keep the observatory in its present arrangement for a while. I have no desire to know which moon it was."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I sit in the four depressions Petra has left in the velvet. I still cannot determine which moon I heard; I have not made a list. Víctor, I would be pleased to install your next clock here, provided it never tells me the time. I shall not build a second observatory until I have heard it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia",
+      "text": "I would exhibit the drawing of the hairpin before exhibiting the photograph."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Petra",
+      "text": "I will have the carpenter leave the three centimeters of wood beside the bench; I want to see what the next visitor does with them."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Víctor",
+      "text": "I would rather hear the boy's instrument once than learn how the original bell was built."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Phyllis",
+      "text": "I hope the tailor makes the glove out of something that preserves the warmth of one hand for the other."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Víctor",
+        "lang": "de",
+        "line": "Meine Enkelin baute eine Uhr, die nur einmal läuten konnte. Vier Jahre nach dem Schlag kam ein Junge in ihre Werkstatt und bat sie, das Geräusch zu wiederholen; was er beschrieb, konnte unmöglich das Geräusch ihrer Glocke sein. Sie baute ihm ein Instrument, das genau so klang, wie er es beschrieben hatte. Es hatte keine Glocke.",
+        "translation": "My granddaughter built a clock that could ring only once. Four years after the strike, a boy came into her workshop and asked her to repeat the sound; what he described could not possibly have been the sound of her bell. She built him an instrument that sounded exactly as he had described it. It had no bell."
+      },
+      {
+        "id": "P2",
+        "voice": "Livia",
+        "lang": "de",
+        "line": "Auf der Fotografie vom Tag der Abreise meiner Mutter sah meine Enkelin an deren Hinterkopf eine Haarnadel und zeichnete sie für mich. Vierzig Jahre lang hatte ich geglaubt, ich hätte diese Nadel als Kind verloren. Schreibt die Namen der Toten erst zu ihren Bildern, wenn ihr gezeichnet habt, was ihr ohne diese Namen sehen konntet.",
+        "translation": "In the photograph from the day of my mother’s departure, my granddaughter saw a hairpin at the back of her head and drew it for me. For forty years I had believed I had lost that pin as a child. Write the names of the dead next to their pictures only after you have drawn what you were able to see without those names."
+      },
+      {
+        "id": "P3",
+        "voice": "Phyllis",
+        "lang": "de",
+        "line": "Meine Enkelin ließ sich für die beiden Hände, die sich auf ihrem Rücken hielten, einen Handschuh nähen. Der Schneider bat sie, die Hände zu trennen, damit er Maß nehmen könne. Am nächsten Morgen brachte sie ihm den Abdruck der ineinander verschränkten Hände in Ton.",
+        "translation": "My granddaughter had a glove made for the two hands that held each other on her back. The tailor asked her to separate the hands so that he could take their measurements. The next morning she brought him the impression of the interlaced hands in clay."
+      },
+      {
+        "id": "P4",
+        "voice": "Petra",
+        "lang": "de",
+        "line": "Meine Enkelin restauriert Gemälde, ohne ihre Oberfläche zu berühren. Um das Violett eines alten Bildes wiederherzustellen, hat sie im Museum drei Zentimeter von den Beinen einer Sitzbank abgesägt. Eine Besucherin legte sich danach ihren gefalteten Mantel unter, weil ihr das frühere Grau besser gefiel.",
+        "translation": "My granddaughter restores paintings without touching their surface. To restore the violet of an old picture, she sawed three centimeters off the legs of a bench in the museum. A visitor then put her folded coat beneath herself because she liked the previous gray better."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Petra",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Víctor",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Phyllis",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "de",
+  "line": "Meine Enkelin restauriert Gemälde, ohne ihre Oberfläche zu berühren. Um das Violett eines alten Bildes wiederherzustellen, hat sie im Museum drei Zentimeter von den Beinen einer Sitzbank abgesägt. Eine Besucherin legte sich danach ihren gefalteten Mantel unter, weil ihr das frühere Grau besser gefiel.",
+  "translation": "My granddaughter restores paintings without touching their surface. To restore the violet of an old picture, she sawed three centimeters off the legs of a bench in the museum. A visitor then put her folded coat beneath herself because she liked the previous gray better."
+}
