@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T05:00:00.000Z",
+  "summonedAt": "2026-12-25T05:00:02.530Z",
+  "summonedAtLocal": "2026-12-25T12:00:02.530+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Augusto",
+    "Hélène",
+    "Adela",
+    "Marcello"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Augusto",
+      "text": "Mi chiamo Augusto. Ho preso il nome dal film Il bidone. Ho lo scontrino di dodici dollari per un pasto che il mio cane sta ancora digerendo. Non so da dove siano venuti quei soldi. Voglio uscire dal bosco senza dover pagare di nuovo, anche se lascerai cadere la foglia sulla quale il conto risultava saldato."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je m'appelle Hélène. J'ai pris ce nom dans le film La Femme infidèle. Chez moi, une pièce s'ajoute à la maison chaque fois que mon fils rentre à pied. J'ai encore la petite balance sur laquelle je l'ai pesé à sa naissance. Je voudrais que tu laisses tomber la géométrie qui agrandit ma maison, mais sans que mon fils oublie le chemin du retour."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Adela",
+      "text": "Me llamo Adela. He tomado el nombre de La casa de Bernarda Alba. Cada vez que alguien aprende mi nombre, le brota de la encía uno de los dientes que perdió mi madre. Tengo su última muela en el bolsillo. Catalina de Médici acaba de decir mi nombre en el espejo. Quiero salir de aquí con esa muela todavía en el bolsillo."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Chamo-me Marcello. Tirei o nome do filme Il conformista. Sempre que apresento uma prova de que o meu cão comeu, fico saciado sem ter comido nada. Já perdi seis quilos. Trouxe a tampa do balde, onde estão as marcas dos dentes dele. Acabei de mostrá-la ao ser do meu espelho e perdi a fome. Quero conservar essa prova e voltar a poder jantar."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Mostrei de novo a tampa, desta vez à árvore. Abriu-se outra divisão, embora eu já não tivesse fome nenhuma para perder. Gostaria de saber de quem foi a fome que diminuiu desta vez. Trouxe comigo um pão. Ainda não consegui dar-lhe uma dentada."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Marcello, depuis quelque temps mon fils rentre avec son goûter intact. Je range ce qu'il rapporte dans les pièces nouvelles; la première est presque pleine. Je peux te prêter ma balance, mais ne viens pas avec ton couvercle. C'est déjà assez difficile pour moi de ne pas confondre ce que j'ai donné à manger à mon fils avec ce qu'il a mangé."
+    },
+    {
+      "voice": "Adela",
+      "text": "La muela sigue en mi bolsillo. Catalina mastica sin tener nada en la boca y reconozco el ruido que hacía mi madre con una de sus piezas de oro. Marcello, antes de que pruebes el pan, ¿puedes pasarte la lengua por las encías y decirme si tienes algún diente más?"
+    },
+    {
+      "voice": "Augusto",
+      "text": "Marcello, avevo fame quando hai mostrato il coperchio all'albero. Adesso non ne ho più. Sullo scontrino risulta una sola porzione, e non ne ho assaggiato nemmeno un boccone. Temo che in qualche parte di questo bosco il ristoratore possa esigere il pagamento di due pasti perché ci sono due corpi sazi."
+    },
+    {
+      "voice": "Augusto",
+      "text": "Ho scritto sul retro dello scontrino: «Augusto. Ho perso la fame senza mangiare.» Sul davanti c’è soltanto il nome del ristorante. Adesso vorrei cancellare la mia annotazione. Per dichiarare che non devo altri soldi, forse ho dato per la prima volta al ristoratore il nome di una persona a cui chiederli."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Passei a língua pelas gengivas, Adela. Tenho os mesmos dentes, mas falta uma das marcas na tampa. Deixei-a virada para baixo junto à árvore. Hélène, empresta-nos a balança: quero dividir o pão com Augusto e só voltar a pesá-lo depois de termos realmente engolido alguma coisa."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Voici ma balance, Marcello. Je pesais mon fils avant et après la tétée. Un soir, j'ai refusé de lui redonner le sein parce que la différence de poids était celle que le médecin m'avait prescrite, alors qu'il pleurait encore. Ne me donne pas le poids du pain après votre repas avant qu'Augusto et toi m'ayez dit, chacun, si vous en voulez encore."
+    },
+    {
+      "voice": "Adela",
+      "text": "Hélène, le he preguntado a Catalina si quería que le pidiese un poco de pan y me ha dicho que no. Cuando mi madre empezó a comer menos porque le dolían las encías, yo le mojaba el pan en leche y se lo ponía delante de todos modos. Acabo de meter la mano en el bolsillo. Catalina no me ha pedido una muela."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Hélène, engoli o meu pedaço de pão, mas não quero mais. Mordi um fruto verde do pomar e fui à procura de outro mais verde ainda. Fui buscar a tampa para não sujar a roupa com o sumo; virei as marcas dos dentes do meu cão para baixo e pedi sal a Augusto."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je vous laisse la balance. Je viens de goûter un des biscuits que mon fils avait rapportés et je m'aperçois que je les préfère un peu rassis. Architecte, laisse à mon fils le chemin du retour et à moi seulement la première pièce nouvelle; je vais y mettre une chaise. Quand il n'y aura plus de biscuits à mon goût, j'irai en demander moi-même à l'épicier."
+    },
+    {
+      "voice": "Adela",
+      "text": "He partido uno de los frutos verdes: no tiene hueso y la muela de mi madre encaja en el sitio que ocuparía. He sacado la muela y me la he vuelto a guardar. Catalina me ha pedido el fruto abierto y ha metido la lengua en el hueco. Ahora quiere otro con el hueco más estrecho, aunque el fruto sea más grande."
+    },
+    {
+      "voice": "Augusto",
+      "text": "Marcello, ti ho passato il sale versandolo sul retro dello scontrino. Hélène, ho inghiottito il pane e ne voglio ancora, ma soltanto la mollica con cui ho raccolto il sale rimasto sul mio nome. Ho continuato a raccoglierlo finché la scritta a matita è sparita. Sul davanti si legge ancora «PAGATO»."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect of a forest in which every leaf is a different possible mathematics, and the first leaf to grow a tree that the architect cannot describe. One being, not two. Every autumn I must decide which mathematics to let fall."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have separated one branch into a forest of its own. In it, every new room measures exactly the distance by which somebody's appetite has diminished. The oldest tree in that forest has started to grow inward."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The new forest has no notion of counting bodies. It measures every disappearance of hunger by growing a leaf the size of the lost distance. The largest leaf on the tree now bears the impression of a tooth. I intend to wait until it has fallen before finding out whose."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The leaf has fallen. The hole is shaped like a tooth, but the tree has just grown a whole orchard from the hole, and all the fruit is unripe. I will not weigh it yet. I am curious whether the forest can invent a season in which fruit is wanted before it is ripe."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Hélène, the road stays. I will let the branches that produce rooms fall, except the first. As for Catherine, an entire orchard is now cultivating cavities of different widths for her tongue. I have not yet found a mathematics for the difference she prefers."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Augusto",
+      "text": "I would like to taste two signatures made by the same hand, one before the waiter has been paid and one afterward."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello",
+      "text": "The porcelain tooth strikes me as an extraordinarily fine utensil. I wonder whether she can lend it to someone whose first mango has yet to be eaten."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "I would like to order the biscuit your granddaughter had not desired, without telling the baker which she desired."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Adela",
+      "text": "I would like to buy one plum from each year of your granddaughter's life. I do not know which of them I would prefer."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hélène",
+        "lang": "fr",
+        "line": "Ma petite-fille m'a rapporté deux biscuits identiques qui avaient passé la journée dans la même poche. Elle avait eu envie de manger l'un toute la journée, mais pas l'autre. Je les ai distingués les yeux fermés. Je n'ai jamais réussi à expliquer à mon épicier lequel je voulais.",
+        "translation": "My granddaughter brought me back two identical biscuits that had spent the day in the same pocket. She had wanted to eat one of them all day, but not the other. I told them apart with my eyes closed. I never managed to explain to my grocer which one I wanted."
+      },
+      {
+        "id": "P2",
+        "voice": "Adela",
+        "lang": "fr",
+        "line": "Ma petite-fille fait évider des prunes aux dimensions du creux qu’avait laissé sa première dent de lait. Sa fille, qui n’en a encore perdu aucune, les préfère à toutes les autres. Le jour où sa première dent est tombée, elle a emporté une prune chez le dentiste pour lui montrer la forme que devait avoir sa gencive.",
+        "translation": "My granddaughter has plums hollowed out to the dimensions of the cavity that her first baby tooth had left. Her daughter, who has not yet lost a single one, prefers them to all the others. The day her first tooth fell out, she took a plum to the dentist to show him the shape her gum was supposed to have."
+      },
+      {
+        "id": "P3",
+        "voice": "Augusto",
+        "lang": "it",
+        "line": "Mia nipote fa firmare al cameriere, a matita, il retro dello scontrino. A casa cancella la firma con pane e sale. Domenica scorsa il nome era lo stesso, ma il sapore era diverso. È tornata al ristorante per conoscere la persona che le aveva dato da mangiare.",
+        "translation": "My granddaughter has the waiter sign, in pencil, the back of the receipt. At home she erases the signature with bread and salt. Last Sunday the name was the same, but the taste was different. She went back to the restaurant to meet the person who had given her something to eat."
+      },
+      {
+        "id": "P4",
+        "voice": "Marcello",
+        "lang": "pt",
+        "line": "A minha neta deixou de gostar de manga verde quando lhe caiu o último dente de leite. Mandou fazer uma cópia desse dente em porcelana. Antes de comer a manga, rompe-lhe a casca com a cópia que segura na mão; depois come-a com os dentes que tem na boca.",
+        "translation": "My granddaughter stopped liking green mango when her last milk tooth fell out. She had a copy of that tooth made in porcelain. Before eating the mango, she breaks its skin with the copy she holds in her hand; then she eats it with the teeth she has in her mouth."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Augusto",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marcello",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Adela",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "fr",
+  "line": "Ma petite-fille fait évider des prunes aux dimensions du creux qu’avait laissé sa première dent de lait. Sa fille, qui n’en a encore perdu aucune, les préfère à toutes les autres. Le jour où sa première dent est tombée, elle a emporté une prune chez le dentiste pour lui montrer la forme que devait avoir sa gencive.",
+  "translation": "My granddaughter has plums hollowed out to the dimensions of the cavity that her first baby tooth had left. Her daughter, who has not yet lost a single one, prefers them to all the others. The day her first tooth fell out, she took a plum to the dentist to show him the shape her gum was supposed to have."
+}
