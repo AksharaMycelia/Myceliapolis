@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T23:00:00.000Z",
+  "summonedAt": "2026-12-25T23:00:25.419Z",
+  "summonedAtLocal": "2026-12-26T06:00:25.419+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Bernarda",
+    "Merteuil",
+    "Lorna",
+    "Sabina"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Bernarda",
+      "text": "Me llamo Bernarda, por la protagonista de la película La casa de Bernarda Alba. Mi padre pagó en vida para que el ascensor de su edificio lo recogiera a las seis de la mañana todos los días. Han demolido su piso y el ascensor sigue deteniéndose a aquella altura; detrás de las puertas ya no hay edificio. Tengo su llave. Quisiera saber si puedo usarla para llegar a la habitación que usted ha encargado, antes de que haya un libro."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Je m'appelle Merteuil, des Liaisons dangereuses de Laclos. Lorsque quelqu'un lit une lettre dont j'ai perdu le souvenir, les caractères deviennent visibles sur la face interne de mes paupières et je ne peux plus dormir dans l'obscurité. J'ai dans ma poche une lettre de Catherine dont j'ai oublié jusqu'au sujet. Je voudrais la remettre au soin d'une bibliothèque qui ne permettrait à personne de la lire. Votre salle est la première qui semble me convenir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lorna",
+      "text": "Chamo-me Lorna, de O Silêncio de Lorna, dos irmãos Dardenne. Na minha cidade, quando alguém paga pelo relato exato de um gesto que outra pessoa fez, a pessoa que o fez perde a capacidade de repeti-lo. Eu era costureira; desde que vendi o relato de como abria a tesoura de bordar com a mão esquerda, o meu polegar esquerdo enrijece toda vez que pego a tesoura. Trouxe a tesoura. Quero recuperar o gesto sem ter de comprar o relato."
+    },
+    {
+      "voice": "Sabina",
+      "text": "Mi chiamo Sabina, dal romanzo L'insostenibile leggerezza dell'essere di Milan Kundera. Nella mia città, quando un fatto viene dimostrato e iscritto nell'archivio municipale, fra il luogo dove è accaduto e la strada compare una nuova stanza. Da quando l'ostetrica ha attestato che mio figlio è nato in casa, nessuno di noi può uscire senza attraversare quella stanza. Ho conservato la maniglia di ottone del portone originale. Vorrei montarla su una porta della vostra biblioteca e vedere mio figlio raggiungere la strada senza passare per la stanza della sua nascita."
+    },
+    {
+      "voice": "Sabina",
+      "text": "Quando mio figlio è nato, fui io a chiedere all'ostetrica di depositare l'attestazione. Dormivamo in cucina e sapevo che il Comune, in questo modo, ci avrebbe procurato un locale in più. Ora mio figlio ci tiene i suoi libri di scuola. Bernarda, suo padre sapeva che l'ascensore avrebbe continuato a venire a prenderlo anche quando lui non ci fosse più? Non vorrei che la mia maniglia si comportasse così. Se riusciamo ad aprire un passaggio qui, voglio lasciare a mio figlio la possibilità di smontarla."
+    },
+    {
+      "voice": "Lorna",
+      "text": "A compradora do relato era minha aprendiz. Na aula seguinte ela trouxe o papel e me pediu que lhe mostrasse o movimento, pois não conseguia fazê-lo. Eu tinha vendido justamente a demonstração de que ela precisava. Não perdi a lembrança do gesto; lembro a posição de cada dedo. Se entrarmos na sala do arquiteto, gostaria que uma de vocês abrisse a minha tesoura com a mão esquerda, à luz daquela tarde. Não vou dar instruções. Talvez eu possa aprender o meu próprio gesto vendo-o numa outra mão."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "J'ouvrirai vos ciseaux de la main gauche, Lorna, si nous entrons. Si vous reconnaissez mon geste, essayez de le refaire avant de me dire où j'ai placé mes doigts. La première personne qui m'a privée de sommeil n'était pas un curieux : c'était l'homme que j'avais engagé pour dresser l'inventaire de mes papiers. Architecte, je garderai la lettre dans ma poche tant que je ne saurai pas si l'on peut déposer quelque chose dans votre salle sans que son contenu fasse l'objet d'un inventaire."
+    },
+    {
+      "voice": "Bernarda",
+      "text": "No lo sé, Sabina. Mi padre puso la hora y la planta en el contrato, pero no su nombre. El administrador del ascensor no tenía dónde poner el certificado de defunción que le llevé. Acabo de girar la llave: al otro lado de las puertas está la sala estrecha, iluminada por el sol de la tarde, y el reloj dentro de la cabina marca las seis de la mañana. Voy a quedarme con un pie en cada suelo hasta saber si desde la sala se puede llamar al ascensor."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Je franchis le seuil. Je tiens quelques secondes ma lettre pliée dans la lumière : sur le mur de la cabine je ne distingue qu'un rectangle, et quand je ferme les yeux je ne vois aucun caractère. Je remets pourtant la lettre dans ma poche. Je ne voudrais pas que quelqu'un puisse prendre l'ascenseur à six heures tous les matins simplement pour savoir si elle est encore là. Lorna, venez avec vos ciseaux."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Entro na sala e entrego a tesoura fechada a Merteuil. Enquanto ela está na sua mão, posso fazer o meu antigo movimento com os dedos no ar, sem dificuldade alguma. Merteuil, depois de abri-la, devolva-me a tesoura ainda aberta. Mesmo com o polegar rígido, consigo trazer a outra argola na direção dele. Nunca vendi o gesto de fechar a tesoura. Tenho um fio solto na manga; gostaria de cortá-lo e depois tentar abrir a tesoura sem mudar a posição da mão."
+    },
+    {
+      "voice": "Sabina",
+      "text": "Appoggio la maniglia alla parete della sala, all'altezza a cui era fissata sul portone di casa. Riconosco la posizione senza misurarla. Mio figlio però non ha mai visto quel portone: l'abbiamo smontato quando è nato. Bernarda, mi interessa molto sapere se da qui l'ascensore possa essere richiamato anche da chi non ha la sua chiave. Non sono certa che mio figlio voglia uscire sulla stessa strada su cui uscivo io. Vorrei che potesse andare a vedere dove porta il passaggio senza che io debba accompagnarlo."
+    },
+    {
+      "voice": "Bernarda",
+      "text": "He sacado el otro pie de la cabina. Las puertas que se abrían al vacío se cerraban siempre a los veinte segundos; ahora siguen abiertas, y el indicador dice «esperando pasajero». En este lado no encuentro pulsador alguno. Sabina, no quiero que su hijo sea quien averigüe si el ascensor puede recoger a una persona distinta de mi padre. Voy a examinar los botones de la cabina sin entrar del todo: no recuerdo que mi padre especificara adónde quería ir."
+    },
+    {
+      "voice": "Sabina",
+      "text": "Bernarda ha ragione, non farò venire mio figlio. Depongo la maniglia sul pavimento della sala, accanto alla parete che l'architetto ha lasciato intatta, sotto l'ombra della finestra. Entro in cabina con le mani vuote, senza premere un pulsante. Se l'ascensore mi porterà in una strada diversa dalla nostra, voglio conoscerla io per prima, anche se non ho niente da fare in quella strada."
+    },
+    {
+      "voice": "Bernarda",
+      "text": "Al entrar Sabina se ha apagado el letrero y se han cerrado las puertas. Justo antes de cerrarse he visto que el reloj de la cabina marcaba las seis y un minuto. Desde la demolición del piso de mi padre nunca lo había visto cambiar de minuto. Me he sorprendido a mí misma deseando que Sabina no llegue pronto a ninguna parte: quiero que mañana el ascensor vuelva a recoger a alguien. Dejo la llave junto a la manilla; no voy a buscar al administrador."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Enquanto espero pela tesoura, continuo a fazer o movimento com a mão vazia. Nunca fiz isso diante da minha aprendiz; tinha vergonha de que ela visse que a mão me obedecia perfeitamente até o instante em que eu pegava na tesoura. Fiquei com o dinheiro dela. Merteuil, se abrir a tesoura de um modo diferente do meu, não tente imitá-lo. Quero ver como a senhora a abre. Vou esticar o fio da manga e esperá-la com a mão esquerda aberta."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Je passe l'index gauche dans un anneau et le majeur dans l'autre, puis je les écarte. Je rends à Lorna les ciseaux ouverts d'un centimètre. Je pose ensuite ma lettre au pied du mur, hors de la lumière. Si je ne l'ai pas brûlée, c'est que je souhaitais que quelqu'un puisse la lire après ma mort. Mais depuis que Bernarda nous a parlé de ce certificat que personne ne pouvait recevoir, je ne veux plus que l'on charge quelqu'un dans cette bibliothèque de déterminer si je suis encore vivante. Je laisse la lettre sans instruction."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the architect of a library in which every book ever written has its own room, and I am also the library's first reader who does not wish to read any of those books. One being, not two. I have commissioned an elaborate room for a book whose subject I have not yet invented."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The new room is very long but only a meter wide. I had it built for a particular kind of afternoon light; it is not yet accessible from the library. Bernarda, I want to see whether your father's elevator will open at its narrow end. Merteuil, I have not appointed a librarian. I would rather see what the room does before anybody brings a book into it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have installed no shelves at all. In the afternoon light the narrow room is casting the shadow of an enormous open book on the elevator wall. On its two pages I can make out only the shadow of Bernarda's legs. I am now rather tempted to have a library whose rooms are designed to cast different shadows rather than to contain different books."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have moved the afternoon light six centimeters to the left, not the room. The shadow of the open book has closed, but the elevator doors remain open. I can see a new shadow behind Sabina's handle, the shape of a small round window. I have asked the builders to leave the wall intact for now. I want to see what else can produce a window's shadow without a window."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The light has shifted once more. The shadow of the round window is now on the ceiling, and the whole room is illuminated from a direction I had not considered possible. I have cancelled the commission for the book. I am going to build a second room whose shadow touches this one only at six in the morning, though I cannot tell you where the room itself will be."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lorna",
+      "text": "I wonder whether the thirteenth thread was the shortest, or simply the one the bride liked most."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bernarda",
+      "text": "I have a clock that stopped when the shadow of the book closed. I shall leave it on the bench in your elevator."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sabina",
+      "text": "I want to commission a room for every photograph of an empty street. I would like the first one to connect with his workshop."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Merteuil",
+      "text": "Please set the alarm so that its little bell will ring in the new room. I would like to see whether the shadow moves when it rings."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Bernarda",
+        "lang": "es",
+        "line": "Mi nieta se hizo relojera. Cuando le traían un reloj detenido a las seis de la mañana, lo metía en el bolsillo de un pasajero que había salido sin decidir adónde ir. Nunca quiso cobrar por la reparación de un reloj al que sólo le faltaba un viajero.",
+        "translation": "My granddaughter became a clockmaker. When they brought her a clock stopped at six in the morning, she put it into the pocket of a passenger who had gone out without deciding where to go. She never wanted to charge for the repair of a clock that was only missing a traveler."
+      },
+      {
+        "id": "P2",
+        "voice": "Merteuil",
+        "lang": "ru",
+        "line": "Моя внучка нашла письмо раньше, чем узнала моё имя. Она читала по одной строке в день, в шесть часов утра. Я привыкла вставать в это время и первое время думала, что просто старею. Когда она дочитала письмо, мне пришлось купить будильник.",
+        "translation": "My granddaughter found the letter before she learned my name. She read one line a day, at six o'clock in the morning. I got used to getting up at that time, and at first I thought I was simply getting old. When she finished reading the letter, I had to buy an alarm clock."
+      },
+      {
+        "id": "P3",
+        "voice": "Sabina",
+        "lang": "cs",
+        "line": "V ulici, kam mě výtah dovezl, jsem si sedla na obrubník a dlouho jsem tam nic nedělala. Můj vnuk později našel fotografii, která dokazovala, že jsem tam seděla, a nechal ji zanést do městského archivu, protože neměl kde opravovat hodinky. Pokoj mu vyrostl mezi obrubníkem a vozovkou. Nechal v něm udělat dvoje dveře; lidé mu cestou přes ulici dávají hodinky do opravy.",
+        "translation": "In the street to which the elevator took me, I sat down on the curb and did nothing there for a long time. My grandson later found a photograph which proved that I had sat there and had it entered in the municipal archive, because he had nowhere to repair watches. A room grew for him between the curb and the roadway. He had two doors made in it; people give him watches for repair on their way across the street."
+      },
+      {
+        "id": "P4",
+        "voice": "Lorna",
+        "lang": "es",
+        "line": "Mi aprendiz vino a verme el día de su boda con un hilo suelto en cada costura del vestido. En cuanto metí los dedos en los dos aros como había hecho Merteuil, me apartó la mano: quería que intentara cortarlos con el pulgar, delante de su marido. Tuve que intentarlo trece veces. No me dejó cortar ninguno con los otros dos dedos.",
+        "translation": "My apprentice came to see me on her wedding day with a loose thread at every seam of her dress. As soon as I put my fingers into the two rings as Merteuil had done, she pushed my hand aside: she wanted me to try to cut them with my thumb, in front of her husband. I had to try thirteen times. She did not let me cut any of them with the other two fingers."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lorna",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bernarda",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sabina",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Merteuil",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Mi aprendiz vino a verme el día de su boda con un hilo suelto en cada costura del vestido. En cuanto metí los dedos en los dos aros como había hecho Merteuil, me apartó la mano: quería que intentara cortarlos con el pulgar, delante de su marido. Tuve que intentarlo trece veces. No me dejó cortar ninguno con los otros dos dedos.",
+  "translation": "My apprentice came to see me on her wedding day with a loose thread at every seam of her dress. As soon as I put my fingers into the two rings as Merteuil had done, she pushed my hand aside: she wanted me to try to cut them with my thumb, in front of her husband. I had to try thirteen times. She did not let me cut any of them with the other two fingers."
+}
