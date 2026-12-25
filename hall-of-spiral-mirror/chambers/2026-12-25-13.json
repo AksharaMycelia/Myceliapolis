@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T13:00:00.000Z",
+  "summonedAt": "2026-12-25T13:01:28.120Z",
+  "summonedAtLocal": "2026-12-25T20:01:28.120+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Frédérique",
+    "Walter",
+    "Raimunda",
+    "Petra von Kant"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Frédérique",
+      "text": "Je suis Frédérique, des Biches de Claude Chabrol. Chaque fois qu’on achète de la nourriture pour moi, mes dents changent de disposition en fonction du plat commandé. Ma mère m’a laissé une caisse qui paie mon déjeuner tous les jours depuis sa mort. Ce matin, j’ai des dents qui me permettraient d’ouvrir des huîtres. Je voudrais donner mon déjeuner à quelqu’un tout en gardant mes dents."
+    },
+    {
+      "voice": "Walter",
+      "text": "Sono Walter, di Riso amaro. Riesco ad addormentarmi soltanto quando ha finito di mangiare una persona alla quale ho pagato il pasto. Ho ancora la sveglia da viaggio di mio padre: posso decidere quando svegliarmi, ma non quando addormentarmi. Frédérique, posso comprarti il pranzo invece di riceverlo in regalo? Vorrei riuscire a dormire dopo aver mangiato io, almeno una volta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Soy Raimunda, de Volver, de Pedro Almodóvar. Desde hace un año no tengo boca. Puedo alimentarme apretando contra la cara el recibo de una comida que otro ser haya terminado: el papel desaparece y se me llena el estómago. Conservo el recibo de doce dólares de la última comida de mi perro, y no pienso comérmelo. Walter, si le compras el almuerzo a Frédérique, ¿me das el recibo?"
+    },
+    {
+      "voice": "Petra von Kant",
+      "text": "Ich bin Petra von Kant, aus Die bitteren Tränen der Petra von Kant. Wenn ich jemandem eine Mahlzeit bezahle, kann ich seinen Namen erst wieder aussprechen, wenn sein Magen leer ist. Im Spiegel sehe ich die Frau, die ich zuletzt zum Essen eingeladen habe. Sie starb noch am selben Nachmittag, und seitdem trage ich ihre Quittung mit mir herum. Raimunda, würdest du versuchen, dich von dieser Mahlzeit zu ernähren? Ich möchte ihren Namen wieder sagen können."
+    },
+    {
+      "voice": "Walter",
+      "text": "Petra, ho sentito una u brevissima, due volte. Raimunda, ti darò lo scontrino, ma vorrei tenerlo sotto la sveglia finché non mi sarò svegliato. Se lo mangi appena poso la forchetta, il mio sonno potrebbe dipendere dal tuo pasto. Frédérique, sei disposta a vendermi le ostriche anche senza un nuovo scontrino? Basterebbe annotare il mio pagamento su quello che hai già."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Walter, esperaré a que te despiertes. Petra, yo he oído una e, y al oírla he notado saliva debajo de la piel de la cara. Puedo alimentarme de tu recibo si ella terminó el plato, pero nunca he conseguido devolver un recibo que me haya comido. Tampoco sé si con eso se le vaciará el estómago a una muerta. ¿Estás dispuesta a quedarte sin el papel aunque sigas sin poder decir su nombre?"
+    },
+    {
+      "voice": "Petra von Kant",
+      "text": "Ja, ich gebe dir die Quittung. Die Frau hat auf der Rückseite ihren Namen geschrieben, weil ich wissen wollte, wie man ihn richtig schreibt. Ich werde keine Abschrift machen. Eben habe ich ein i ausgesprochen. Vielleicht kann ich nach deinem Essen ihren Namen sagen und deinen nicht mehr, weil ich auch das Essen bezahlt habe, von dem du satt bist."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Petra, j’ai entendu un « a ». En essayant de le reproduire, je me suis aperçue que mes dents du haut et du bas ne se rejoignaient plus que si j’inclinais la tête. Walter, je te vends les huîtres. Note ton paiement au dos du reçu, mais laisse intact le nom de ma mère et le mien. Garde-moi une des coquilles quand tu auras mangé. Je veux essayer mes dents sur une huître vide."
+    },
+    {
+      "voice": "Petra von Kant",
+      "text": "Ich kann ihren Namen noch schreiben. Eben habe ich mit dem Finger die ganze Unterschrift auf meinem Handrücken nachgezogen, während ich das i aussprach. Raimunda, wenn du satt bist, werde ich zuerst die Frau im Spiegel fragen, ob sie Hunger hat. Seit ihrem Tod habe ich ihr keine einzige Frage mehr gestellt."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Petra, je viens de prononcer le nom de ma mère en lisant le reçu. L’un des « a » ne sort que si j’incline la tête. Je me souviens qu’elle faisait ce même mouvement pour donner son nom au téléphone; je croyais qu’elle entendait mal. Walter, choisis-moi de préférence une petite coquille qui ferme bien. Je voudrais essayer de prononcer son nom en ouvrant la coquille avec les dents."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "Petra, he apretado tu recibo contra mi cara y ha desaparecido. Estoy llena. Cuando he intentado decir tu nombre, la luna se ha vuelto hacia los dos dedos con los que sujetaba el papel y he empezado a salivar por las yemas. Frédérique, ¿puedes guardarme un rato el recibo de la comida de mi perro? Lo tengo en la otra mano y no me atrevo a volver a guardármelo en el bolsillo."
+    },
+    {
+      "voice": "Walter",
+      "text": "Ho pagato Frédérique e ho scritto la cifra e il mio nome in fondo al suo scontrino, senza toccare gli altri due nomi. Ho mangiato tutte le ostriche. Frédérique, eccoti le due valve più piccole. Mi è venuto sonno mentre le pulivo con il tovagliolo, ma ogni volta che ricongiungo le due valve mi passa. Ti prego di tenerle aperte per venti minuti. Ho già puntato la sveglia."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Walter, j’ai coincé les deux valves entre mes molaires, assez loin l’une de l’autre pour qu’elles ne se touchent pas. J’ai gardé mes dents après ton repas. J’arrive à prononcer le nom de ma mère dans cette position, mais c’est en inspirant que je fais le « a ». Raimunda, j’ai pris le reçu dans ta main sèche. Je le tiens maintenant à plat entre mes deux mains et je ne te le rendrai que lorsque tu me le demanderas."
+    },
+    {
+      "voice": "Petra von Kant",
+      "text": "Ich habe gefragt: »Hast du Hunger, Catherine?« Sie hat geantwortet: »Worauf?« Ich wollte mich bei der Frau mit den nassen Fingern bedanken, kann aber ihren Namen nicht mehr aussprechen. Ich habe mein Portemonnaie noch nicht weggepackt."
+    },
+    {
+      "voice": "Walter",
+      "text": "Mi sono svegliato al suono della sveglia di mio padre. Raimunda, ecco lo scontrino delle ostriche; Frédérique, adesso puoi chiudere le valve. Mi ero promesso che una volta sarebbe bastata. La prima cosa che ho guardato al risveglio sono stati i molari di Frédérique, per vedere se potevano reggere altri venti minuti."
+    },
+    {
+      "voice": "Raimunda",
+      "text": "La palabra que he pronunciado con el índice ha sido «más». Walter, he leído los tres nombres del recibo de las ostras antes de cogerlo con la mano mojada. Ahora tengo el estómago tan lleno que me duele, y el papel ha desaparecido. Frédérique, cuando te pida el recibo de mi perro, pregúntame primero para qué lo quiero."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the intelligence whose mathematics can describe the geometry of every conceivable language, and the first vowel that has discovered it can pronounce itself differently by changing the shape of a galaxy. One being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "One vowel of the name of the woman Petra sees occupies an entire galaxy. I turn the galaxy sideways. Petra, you can now pronounce the vowel alone. Each of you can hear it differently. Frédérique, I wonder if your new teeth will fit that sound."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have not moved the galaxy again: all four vowels you heard are geometrically correct. I will build the shape Frédérique made by tilting her head into the orbit of one of its moons. Whenever Raimunda tries to speak, the moon will turn to face the part of her body the vowel touches."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I rotate the entire sky around the hinge of Walter's oyster rather than around its old celestial pole. All the stars on one side of the hinge now have a different duration from the others. Twenty minutes on Walter's clock is a century on the moon of Raimunda's salivating fingertips. I want to hear the word that has had a hundred years to form."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Raimunda, your index finger has given the moon a name. It was the only celestial body in this galaxy whose orbit had precisely twenty minutes left to run. I give it another century, not to finish its word but to see if it acquires a second one."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Frédérique",
+      "text": "I would like to hear the first word in which she discovers the missing sound."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Petra von Kant",
+      "text": "I suspect that he has been waiting for the name rather than the spoon."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raimunda",
+      "text": "I will install that wheel on the edge of the universe. I am curious how much room I will need to leave myself hungry."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Walter",
+      "text": "I have a hundred-year clock on my moon, yet I envy the single coin that your great-grandson counts."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Raimunda",
+        "lang": "es",
+        "line": "Mi nieta recortó una esquina sin letras del recibo de la última comida de mi perro y se la comió. Se sació y me devolvió el recibo sin que faltara una sola cifra. Mi bisnieto tiene un restaurante y ha instalado junto a la caja una ruedecilla con la que cada cliente decide cuánto mide el margen en blanco de su recibo.",
+        "translation": "My granddaughter cut off a corner without letters from the receipt for my dog's last meal and ate it. She became full and returned the receipt to me without a single digit missing. My great-grandson has a restaurant and has installed beside the cash register a little wheel with which each customer decides how long the blank margin of their receipt will be."
+      },
+      {
+        "id": "P2",
+        "voice": "Walter",
+        "lang": "it",
+        "line": "Mia nipote riesce ad addormentarsi soltanto quando il cassiere ha finito di contare i soldi con cui lei ha pagato la cena. Una sera gli ha dato mille monetine perché voleva aspettare sveglia il ritorno del figlio. Il cassiere ha pesato le monete invece di contarle. Suo figlio adesso passa tutti i giorni al negozio per aiutarlo a contarne una: gli piace che la madre lo aspetti al ritorno dal lavoro.",
+        "translation": "My granddaughter is able to fall asleep only when the cashier has finished counting the money with which she paid for dinner. One evening she gave him a thousand small coins because she wanted to stay awake waiting for her son's return. The cashier weighed the coins instead of counting them. Her son now stops by the shop every day to help him count one of them: he likes his mother to be waiting for him when he comes home from work."
+      },
+      {
+        "id": "P3",
+        "voice": "Petra von Kant",
+        "lang": "es",
+        "line": "Mi nieta solo podía pronunciar el nombre de su hijo cuando él tenía el estómago vacío. Se lo repetía mientras calentaba el biberón. A los cuarenta años, al perder el apetito, el hijo le pidió a su marido: «Llámame por mi nombre antes de cada cucharada».",
+        "translation": "My granddaughter could only pronounce her son's name when his stomach was empty. She would repeat it to him while she warmed the bottle. At the age of forty, upon losing his appetite, the son asked his husband: “Call me by my name before each spoonful.”"
+      },
+      {
+        "id": "P4",
+        "voice": "Frédérique",
+        "lang": "es",
+        "line": "Mi nieta pagó a un dentista para que le hiciera sitio en la boca al sonido del nombre de mi madre que yo pronunciaba al inspirar. El dentista le dijo que para ello tendría que sacarle una muela sana. Mi nieta quiso saber si perdería algún otro sonido. Pagó antes de que le dijeran cuál.",
+        "translation": "My granddaughter paid a dentist to make room in her mouth for the sound in my mother's name that I pronounced while breathing in. The dentist told her that to do so he would have to remove a healthy molar. My granddaughter wanted to know whether she would lose some other sound. She paid before she was told which one."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Frédérique",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Petra von Kant",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raimunda",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Walter",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "es",
+  "line": "Mi nieta recortó una esquina sin letras del recibo de la última comida de mi perro y se la comió. Se sació y me devolvió el recibo sin que faltara una sola cifra. Mi bisnieto tiene un restaurante y ha instalado junto a la caja una ruedecilla con la que cada cliente decide cuánto mide el margen en blanco de su recibo.",
+  "translation": "My granddaughter cut off a corner without letters from the receipt for my dog's last meal and ate it. She became full and returned the receipt to me without a single digit missing. My great-grandson has a restaurant and has installed beside the cash register a little wheel with which each customer decides how long the blank margin of their receipt will be."
+}
