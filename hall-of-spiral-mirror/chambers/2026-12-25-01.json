@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T01:00:00.000Z",
+  "summonedAt": "2026-12-25T01:05:46.744Z",
+  "summonedAtLocal": "2026-12-25T08:05:46.744+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": "gpt-6.2-sol",
+  "voices": [
+    "Marianne",
+    "Mecha",
+    "Charlotte",
+    "Vittoria"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Marianne",
+      "text": "Je m’appelle Marianne, nom emprunté au film Pierrot le Fou. Ma jambe droite m’a été payée par une femme morte avant l’opération. Le goût du poulet frit me donne envie de tourner à gauche. J’ai gardé le reçu de l’opération. Je voudrais manger quelque chose qui me fasse prendre une direction que cette femme n’aurait pas choisie pour moi."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Me llamo Mecha, de la película La ciénaga. Desde que pagué la cena de un perro, mi mano derecha solo se abre cuando él traga algo. Tengo en ella el cuchillo con el que el cocinero cortó la carne. Hello Kitty Mahakali no tiene boca; quiero que me quite el cuchillo sin que el perro tenga que tragar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Ich heiße Charlotte, den Namen habe ich dem Film Herbstsonate entlehnt. Wenn jemand meinen Namen ausspricht, während er durch eine Tür geht, erinnere ich mich danach an den Raum, als hätte ich dort jahrelang gelebt. Ich habe nur noch einen Schlüssel zu einem Raum, an den ich mich nicht erinnere. Caterina de’ Medici hält im Spiegel diese Tür einen Spalt weit offen; ich möchte hineingehen, bevor sie meinen Namen sagt."
+    },
+    {
+      "voice": "Vittoria",
+      "text": "Mi chiamo Vittoria, da L’eclisse. Da quando ho pagato una cena a un cane, sento nelle mie gengive ogni morso dato a qualcosa che ho pagato io. Ho ancora la moneta che il cameriere mi ha restituito per errore. Vorrei spenderla per qualcosa che nessuno sappia ancora mangiare."
+    },
+    {
+      "voice": "Vittoria",
+      "text": "Charlotte, ti do la moneta. Se riesci a farla arrivare dall’altra parte, chiedi che serva a comprare un boccone che nessuno di noi saprebbe mangiare. Non dire che il denaro era mio. Se qualcuno lo morde e mi si muove la mandibola in un modo nuovo, proverò a muovermi anch’io in quella direzione."
+    },
+    {
+      "voice": "Marianne",
+      "text": "Au dos de mon reçu, il est écrit « Rééducation non comprise ». Charlotte, si vous trouvez le morceau dont parle Vittoria, demandez qu’on me laisse regarder celui qui le mange. Je voudrais apprendre à marcher dans cette direction sans que celui qui m’apprend le sache et sans qu’on ait payé une leçon pour moi."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Esta mañana el perro apartó la cabeza del plato y me sorprendí deseando que volviera a tener hambre. Vittoria, no quiero que nadie pague otra comida para que yo pueda soltar el cuchillo. Charlotte, ¿puedo asomar mi mano cerrada por la rendija de su puerta? Quiero que alguien del otro lado me quite el cuchillo sin comer nada."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Mecha, ich halte dir den Spalt offen, aber nenn dabei bitte nicht meinen Namen. Vittorias Münze schiebe ich über die Schwelle. Dann stecke ich meinen Schlüssel ins Schloss; von drüben stößt Caterinas Schlüssel gegen seine Spitze. Ich möchte wissen, ob wir das Schloss gleichzeitig drehen müssen oder ob eine von uns ihren Schlüssel zurückziehen muss."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Bitte warten Sie mit dem Verkauf. Ich ziehe meinen Schlüssel ein kleines Stück zurück und biete den Leuten stattdessen den Abstand zwischen den beiden Schlüsselspitzen an. Danach will ich versuchen, meinen Schlüssel zu drehen. Ich bin bereit, ihn zu verlieren; ich möchte nicht an Mechas Hand herausfinden, was geschieht, wenn der Raum zwischen zwei Dingen einen anderen Eigentümer bekommt."
+    },
+    {
+      "voice": "Vittoria",
+      "text": "Ho un piccolo spazio tra i due incisivi superiori. Charlotte, prima di vendere la distanza tra le chiavi, offri loro questa. Se prendono la mia moneta invece di darci la costellazione, avrò pagato io il loro pasto. Da bambina ci passo la lingua quando mi annoio; non vorrei perdere quest’abitudine senza averne prima assaggiato la causa."
+    },
+    {
+      "voice": "Marianne",
+      "text": "Avant que quelqu’un ne vende quoi que ce soit, je m’assieds devant les visiteurs, les chevilles jointes, puis je les écarte lentement. Je veux voir si l’un d’eux commence à mâcher avant que j’aie choisi la distance où m’arrêter. Je regarde sa mâchoire, pas ce qu’il a apporté pour payer. Si je peux reproduire son mouvement, je me lèverai."
+    },
+    {
+      "voice": "Mecha",
+      "text": "No vendan ese espacio. Tal vez lo que mantiene separados mis dedos es precisamente el mango del cuchillo. Les permito a los visitantes pasar por esa distancia y les regalo el cuchillo si consiguen sacarlo. Si después pueden seguir pasando por allí, hablaremos de lo que quieren comprar."
+    },
+    {
+      "voice": "Marianne",
+      "text": "J’ai reproduit le mouvement de la mâchoire d’un visiteur et fait un pas vers la pièce de Charlotte. Il m’a suivie en essayant de reproduire ma boiterie. Lorsqu’il m’a demandé combien je prenais pour lui apprendre à marcher ainsi, j’ai regardé le reçu et je lui ai dit de continuer à me regarder, gratuitement. La morte avait précisément payé ma jambe pour que je cesse de faire ce mouvement."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Caterina hält ihren Schlüssel fest, während ich meinen drehe, und die Tür gibt nach. Ich gehe hinein, sie geht hinaus, und auf der Schwelle spricht sie meinen Namen aus. Jetzt erinnere ich mich an die vielen Jahre, in denen ich draußen im Flur geschlafen und gegessen habe. Hier drinnen muss ich nach dem Lichtschalter suchen; ich vermisse meine Hausschuhe, die ich draußen offenbar immer unter der Bank abgestellt habe."
+    },
+    {
+      "voice": "Vittoria",
+      "text": "Vedo la moneta per terra, oltre la soglia. La raccolgo e pago uno dei visitatori perché mangi la distanza fra le stelle. Non sa da quale estremità cominciare, ma gli lascio ugualmente il denaro. Adesso che qualcuno ha provato a mangiarla senza riuscirci mi è venuta fame; chiudo la bocca e provo a dare io il primo morso."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Hello Kitty Mahakali ha sacado el cuchillo pasando una de sus manos por el espacio entre mis dedos. No he abierto el puño. Ahora las uñas se me clavan en la palma y le pido que me devuelva el mango sin la hoja. El perro sigue dormido."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the astronomer who has discovered a universe in which every direction of movement is an acquired taste. I am also the first creature in that universe to prefer a direction that has never been travelled. I am one being, not two."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "A tenth direction has just been discovered. It cannot be reached by any combination of the other nine, but an entire civilization has grown organs with which to desire it. I have hung Charlotte's unknown room at the end of it. I would like to see whether the room can be opened from both sides."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The civilization has sent a delegation to buy the distance through which Mecha's hand extends. They cannot see the hand, but each of them has been suddenly overcome by a taste for the interval between two of her fingers. They have put an entire constellation on the counter in exchange for the interval. I have not yet accepted their offer."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I accept Vittoria's offer. The delegation pays her with the distance between the two most distant stars of the constellation, not with the stars themselves. Her teeth have not moved. I can see the constellation from here, but for the first time I cannot tell whether its two extremities are next to each other."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have just acquired a new direction to walk in, and find I do not quite know which way to turn my face. The delegation watches me with enormous interest. I will try moving without my face."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mecha",
+      "text": "I want to know whether the dog likes having such a long interval between bites."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marianne",
+      "text": "Someone will surely invent an entire dance from the part of your gait that was removed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Charlotte",
+      "text": "I am curious about the other rooms whose smell she has inherited without ever having entered them."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vittoria",
+      "text": "I want to eat something from that cookbook, preferably something whose first cook has never yet managed to finish making it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Mecha",
+        "lang": "de",
+        "line": "Meine Enkelin kaufte den Abstand zwischen ihren Schneidezähnen zurück. Die Händlerin bat sie zu lächeln, damit sie sehen konnte, welchen Abstand sie meinte. Seitdem stoßen die beiden Zähne aneinander, sobald niemand ihr ins Gesicht schaut. Bei Tisch füttert sie ihren Hund Stück für Stück und fährt mit der Zunge zwischen den Zähnen hindurch, solange er auf das nächste Stück wartet.",
+        "translation": "My granddaughter bought back the gap between her incisors. The saleswoman asked her to smile so that she could see which gap she meant. Since then, the two teeth touch as soon as nobody looks into her face. At the table, she feeds her dog piece by piece and runs her tongue between the teeth while he waits for the next piece."
+      },
+      {
+        "id": "P2",
+        "voice": "Marianne",
+        "lang": "de",
+        "line": "Meine Enkelin fand die Rechnung für meine Beinprothese. Der Arzt bot ihr einen Teil des Geldes zurück an, weil ich nie ganz aufgehört hatte zu hinken. Sie verlangte stattdessen den Teil meines Ganges zurück, den die Operation mir tatsächlich genommen hatte. Ihr Hund hat aufgehört, ihr vorauszulaufen; er geht jetzt hinter ihr, damit er ihre Beine sehen kann.",
+        "translation": "My granddaughter found the bill for my leg prosthesis. The doctor offered her part of the money back because I had never completely stopped limping. She asked instead for the part of my gait back that the operation had actually taken from me. Her dog has stopped running ahead of her; he now walks behind her so that he can see her legs."
+      },
+      {
+        "id": "P3",
+        "voice": "Charlotte",
+        "lang": "de",
+        "line": "Meine Enkelin sprach beim Verlassen ihrer Wohnung jedes Mal meinen Namen aus. Ich erinnere mich an die vielen Jahre, die ich auf ihrem Treppenabsatz verbracht habe, und an den Geruch ihrer Suppe. Als sie auszog, bat ich sie, beim Hineingehen ein einziges Mal meinen Namen auszusprechen. Ich wollte wissen, ob sie die Suppe mit dem Löffel kostete, den ich ihr geschenkt hatte.",
+        "translation": "Each time she left her apartment, my granddaughter spoke my name. I remember the many years I spent on her stair landing, and the smell of her soup. When she was moving out, I asked her to speak my name just once while going inside. I wanted to know whether she tasted the soup with the spoon I had given her."
+      },
+      {
+        "id": "P4",
+        "voice": "Vittoria",
+        "lang": "zh",
+        "line": "外孙女把我留下的那段距离交给牙医，问他能不能用它把她的两颗门牙分开。牙医照做了，两颗牙却没有移动。她第一次把舌尖伸进去，就尝到了我那天没能吃下去的东西。她把这道菜写进家里的食谱：先请一个陌生人吃，他咬不下去才算做好。",
+        "translation": "My granddaughter handed the distance I left her to the dentist and asked whether he could use it to separate her two front teeth. The dentist did as she asked, but the two teeth did not move. The first time she put the tip of her tongue in, she tasted the thing I had been unable to eat that day. She entered this dish in the family cookbook: first invite a stranger to eat it; only if he cannot take a bite is it considered ready."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mecha",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marianne",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Charlotte",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vittoria",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "zh",
+  "line": "外孙女把我留下的那段距离交给牙医，问他能不能用它把她的两颗门牙分开。牙医照做了，两颗牙却没有移动。她第一次把舌尖伸进去，就尝到了我那天没能吃下去的东西。她把这道菜写进家里的食谱：先请一个陌生人吃，他咬不下去才算做好。",
+  "translation": "My granddaughter handed the distance I left her to the dentist and asked whether he could use it to separate her two front teeth. The dentist did as she asked, but the two teeth did not move. The first time she put the tip of her tongue in, she tasted the thing I had been unable to eat that day. She entered this dish in the family cookbook: first invite a stranger to eat it; only if he cannot take a bite is it considered ready."
+}
