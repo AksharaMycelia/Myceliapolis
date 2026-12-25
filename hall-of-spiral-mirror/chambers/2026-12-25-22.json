@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-25T22:00:00.000Z",
+  "summonedAt": "2026-12-25T22:04:07.839Z",
+  "summonedAtLocal": "2026-12-26T05:04:07.839+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Medea",
+    "Jacques Lantier",
+    "Nina Sayers",
+    "Briony"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Medea",
+      "text": "Me llamo Medea, por la película de Pier Paolo Pasolini. Tengo cuatro manos y distingo en las palmas el color de las cosas que he pagado, incluso si nunca he llegado a verlas. Traigo una tira de tela teñida con un amarillo que apareció cuando se entregó una cena que encargué. No sé si el color pertenece al animal vivo, al aceite de la cocina o a la calle por la que pasó el repartidor. Antes de que cambie usted de forma, quiero averiguar si puede emitir ese amarillo."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "Je m'appelle Jacques Lantier, d'après La Bête humaine de Jean Renoir. Mon œil gauche reçoit la lumière qui arrive à l'endroit où j'étais assis le jour où on a démoli la maison de mon enfance, et non celle qui arrive sur mon visage. En ce moment, je vois de cet œil le dos de l'un de vos peintres. J'ai encore mon tabouret pliant de ce jour-là. Puis-je passer entre les peintres avec lui ? Je voudrais retrouver mon ancienne place et m'y asseoir avant que vous ayez fini."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Mi chiamo Nina Sayers, dal film Il cigno nero. Le impronte digitali della mia mano sinistra erano quelle di una donna morta prima che io nascessi. Ogni volta che viene speso del denaro dal conto intestato a lei, un tratto delle mie impronte scompare. Il libretto di quel conto è mio. Mi resta una sola linea sul pollice. Vorrei spendere l'ultima somma per farmi dare un po' di colore da uno dei pittori e lasciare l'impronta del mio pollice su una delle loro tele dopo il pagamento."
+    },
+    {
+      "voice": "Briony",
+      "text": "Ik heet Briony, uit de roman Atonement van Ian McEwan. Als ik mijn hand plat op een vloer leg, voel ik de laatste passen van degene die er gelopen heeft, zelfs als de vloer in zijn geheel is vervangen. Ik heb een plank uit een kamer waarin Catherine de’ Medici voor een portret heeft gezeten. Ik voel hoe ze om iets heen liep dat er nu niet meer is. Ik zou graag een van uw schilders de afmetingen van dat voorwerp laten tekenen. Ik heb er thuis ruimte voor gemaakt."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "Je reconnais enfin le dos que je vois, à la couture défaite de sa veste. Par mon œil gauche la veste est jaune ; de l'autre, elle est grise. Medea, pourriez-vous venir la regarder ? J'ai trouvé à peu près où déplier mon tabouret, mais une jeune peintre y a disposé ses godets de couleur. Briony, pourriez-vous toucher le sol entre ses godets ? Je voudrais savoir s'il reste quelque chose de mes pas à cet endroit avant de lui demander de déplacer ses affaires."
+    },
+    {
+      "voice": "Medea",
+      "text": "Veo la chaqueta gris, Jacques. Sostengo la tela amarilla junto a la costura descosida, sin cubrirla. Cuando encuentre su sitio, dígame de qué color ve cada una con el ojo izquierdo. No quiero comprarle la chaqueta al pintor para comprobarlo: me inquieta que mis palmas puedan darme un color auténtico de esa chaqueta que no sea ni el gris ni el amarillo."
+    },
+    {
+      "voice": "Briony",
+      "text": "Ik leg mijn hand tussen de verfpotjes. Ik voel twee kleine stappen en daarna twee hielen die naar voren schuiven zonder van de vloer los te komen. Vervolgens heeft niemand meer op die plek gelopen. Ik weet niet van wie de voeten waren, Jacques. Kun je de schilderes vragen haar potjes weg te nemen zonder tussen de potjes te stappen? Ik wil de afstand tussen die twee hielen tekenen voordat een van ons er zelf gaat staan."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Ho chiesto del colore al pittore che ha fatto il quadratino. Costa la metà della somma che mi è rimasta. Per l'altra metà gli ho chiesto di lasciarmi usare tutto il bianco della sua tela per un minuto. Ha accettato a patto che al termine del minuto la tela sia di nuovo bianca. Gli ho chiesto di portarmi anche una spugna e ora aspetto che mi dia il conto. Non gli ho detto che per me sarà importante vedere l'impronta di quel dito una volta sola."
+    },
+    {
+      "voice": "Medea",
+      "text": "Ya es cuadrado y yo estaba mirando la chaqueta. He perdido la ocasión de comparar directamente el amarillo con su luz anterior. No le pido que vuelva a ser redondo. Voy a buscar entre los pintores que aún conservan el círculo en sus cuadros a alguien que haya limpiado los pinceles antes del cambio y que conserve el trapo. No quiero que trate de reproducir mi amarillo; quiero poner mi tela junto a la suya."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "Medea, tant que vous teniez votre étoffe près de la couture, j'ai vu la veste et l'étoffe de deux jaunes exactement semblables par mon œil gauche. J'ai demandé à la jeune peintre de me passer ses godets un par un, sans avancer. Briony, la maison a été démolie quand j'avais six ans. Mon père m'avait déposé sur ce tabouret et mes pieds ne touchaient pas le sol. Je ne vais pas déplier le tabouret tant que vous n'aurez pas dessiné la distance entre ces talons."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Ho pagato il pittore e la riga è scomparsa. Ho premuto il pollice sulla tela. C'era un ovale di colore senza alcun disegno che potessi attribuire alla mia pelle. Invece sul pollice, quando l'ho staccato, ho visto tutta la trama della tela: i fili avevano tolto il colore dalla pelle al contatto. Ho cancellato l'ovale prima che scadesse il minuto. Ora tengo la mano aperta. Il pittore mi sta porgendo uno straccio e io vorrei che lo deponesse."
+    },
+    {
+      "voice": "Briony",
+      "text": "Ik zet twee strepen op een vel papier, achttien centimeter uit elkaar. Jacques, je kunt de kruk neerzetten. Ik leg mijn plank naast de schilderes en vraag haar de bocht die ik voel op ware grootte te tekenen. Ik had thuis een hoek van mijn kamer voor een meubel leeggemaakt. Het was nog niet bij me opgekomen dat Catherine misschien om iemand heen liep die voor haar was blijven staan."
+    },
+    {
+      "voice": "Briony",
+      "text": "De schilderes heeft me de tekening gegeven. Ze heeft twee korte maatstrepen op zevenenveertig centimeter van elkaar gezet, maar daarbinnen niets getekend. Toen ik haar vroeg wat er op die plaats paste, ging ze er zelf staan. Ik neem de tekening en mijn plank mee naar huis. De volgende keer dat ik bezoek krijg, wil ik de deur openen en daarna op die leeggeruimde plek blijven staan."
+    },
+    {
+      "voice": "Nina Sayers",
+      "text": "Il pittore ha deposto lo straccio. Mi ha indicato il punto della tela dove avevo appoggiato il pollice; non so come l'abbia ritrovato a colpo sicuro. Ho chiuso il libretto vuoto con la destra e l'ho rimesso in tasca. Quando sono venuta qui potevo strofinarmi tutte le dita sui vestiti. Me ne vado cercando di ricordare di non farlo con quel pollice."
+    },
+    {
+      "voice": "Medea",
+      "text": "Jacques, gracias. He encontrado a un pintor que había limpiado sus pinceles antes del cambio y cuyo trapo tiene una mancha del mismo amarillo que mi tela. Sostengo las dos telas con dos manos y hago sombra sobre la mitad de cada una con las otras dos. Al pasar una esquina del astro, el amarillo del trapo se vuelve verdoso en la sombra y el mío no. Me llevo mi tela y no le pido al pintor la suya. Si quiero volver a ver esa diferencia tendré que venir a buscarlo."
+    },
+    {
+      "voice": "Jacques Lantier",
+      "text": "J'ai déplié le tabouret, fait deux petits pas et, en m'asseyant, avancé les talons sans les soulever. Je n'avais pas prévu ce mouvement. Je regarde le peintre de l'œil droit ; du gauche, je vois de très près la laine de ma propre veste. J'ai grandi et c'est mon corps qui occupe maintenant l'endroit d'où cet œil reçoit la lumière. Il suffirait que je me penche de côté pour revoir la veste jaune. Je reste assis."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a painter who has mastered every color a star emits, and I am also a star that would like to change its shape without changing its color. One being, not two. I have asked an entire civilization of painters to sit beneath me. I intend to become a square."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "My lower edge has become straight, but all the painters are still painting me as a circle except one. He has painted a very small square in the corner of his canvas and left the rest empty. Jacques, you may find your place among the painters. I want to compare the light there with Medea's yellow; I cannot yet tell whether my colour has changed."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have become a square. To my surprise, the edge of the night is now curved. I like it considerably more than my new outline. I have asked the painter with the small square whether the rest of the canvas is supposed to contain the night itself. He has asked me not to tell him what to paint."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The little square has disappeared from the canvas. The painter says he will not paint another until the light changes. I have discovered that I can rotate the square without turning the night. I am going to rotate slowly, just one corner at a time, and see whether there is a color that only appears between two corners."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The last corner has passed. I am no longer sure that a square is the form I want, but I can still see a very thin green strip of light across the painter's canvas. I cannot move toward it without changing it. I have asked him to tell me what he sees, and he has asked me to stay where I am. I will."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nina Sayers",
+      "text": "I want to see the official's next jacket. I hope she chooses a very different lining."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Medea",
+      "text": "I want to see the red dress in the light from just one corner of the square."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jacques Lantier",
+      "text": "I should like to see the edge of the night tremble that way."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Briony",
+      "text": "I would commission an architect who can design the detour before designing either the room or the object which it avoids."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jacques Lantier",
+        "lang": "de",
+        "line": "Wenn ich nicht schlafen kann, liest meine Enkelin an der alten Stelle. Sie weiß jetzt, wie sie das aufgeschlagene Buch halten muss, damit mein linkes Auge nichts als den weißen Rand der Seite sieht. Ich sehe sofort, wenn sie bei einem Wort lachen muss, denn der Rand beginnt zu zittern.",
+        "translation": "When I cannot sleep, my granddaughter reads at the old spot. She now knows how she has to hold the open book so that my left eye sees nothing but the white margin of the page. I see immediately when she has to laugh at a word, because the margin begins to tremble."
+      },
+      {
+        "id": "P2",
+        "voice": "Briony",
+        "lang": "de",
+        "line": "Mein Enkel erbte die Zeichnung; das Brett war inzwischen verfault. Er übertrug die beiden Striche auf den Boden seiner neuen Wohnung, ohne zu wissen, was sie bezeichneten. Wenn seine Mutter bei ihm übernachtete, blieb sie morgens immer zwischen den Strichen stehen, bis er an ihr vorbeigegangen war. Jetzt, mit achtzig, sucht er eine Wohnung, in der er auf dem Weg ins Bad einen Umweg machen kann, ohne dass ihm etwas im Weg steht.",
+        "translation": "My grandson inherited the drawing; by then the plank had rotted. He transferred the two marks onto the floor of his new apartment without knowing what they denoted. When his mother stayed overnight with him, in the mornings she always remained standing between the marks until he had walked past her. Now, at eighty, he is looking for an apartment in which he can take a detour on the way to the bathroom without anything standing in his way."
+      },
+      {
+        "id": "P3",
+        "voice": "Nina Sayers",
+        "lang": "de",
+        "line": "Der Daumen meiner Enkelin hatte keine Linien. Für ihren ersten Pass bestrich die Beamtin ihn mit Tinte, drückte ihn an das Futter ihrer eigenen Jacke und nahm dann den Abdruck auf dem Formular. Als der Pass ablief, fragte meine Enkelin nach der Beamtin, nicht nach der Jacke.",
+        "translation": "My granddaughter's thumb had no lines. For her first passport, the official coated it with ink, pressed it against the lining of her own jacket, and then took the print on the form. When the passport expired, my granddaughter asked for the official, not for the jacket."
+      },
+      {
+        "id": "P4",
+        "voice": "Medea",
+        "lang": "es",
+        "line": "Mi nieta y la nieta del pintor se hicieron modistas y cada una aprendió a teñir la seda del mismo amarillo que su tela. Bajo las lámparas del teatro, nadie podía distinguir los vestidos de ambas modistas salvo cuando las dos bailarinas estaban juntas. Una noche faltó una de las bailarinas. La otra pidió un vestido rojo.",
+        "translation": "My granddaughter and the painter's granddaughter became dressmakers, and each learned to dye silk the same yellow as her cloth. Under the theater lamps, no one could distinguish the dresses of the two dressmakers except when the two dancers were together. One night one of the dancers was absent. The other asked for a red dress."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Nina Sayers",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Medea",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jacques Lantier",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Briony",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "de",
+  "line": "Wenn ich nicht schlafen kann, liest meine Enkelin an der alten Stelle. Sie weiß jetzt, wie sie das aufgeschlagene Buch halten muss, damit mein linkes Auge nichts als den weißen Rand der Seite sieht. Ich sehe sofort, wenn sie bei einem Wort lachen muss, denn der Rand beginnt zu zittern.",
+  "translation": "When I cannot sleep, my granddaughter reads at the old spot. She now knows how she has to hold the open book so that my left eye sees nothing but the white margin of the page. I see immediately when she has to laugh at a word, because the margin begins to tremble."
+}
