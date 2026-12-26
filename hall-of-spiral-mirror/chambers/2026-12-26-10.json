@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-26T10:00:00.000Z",
+  "summonedAt": "2026-12-26T10:04:20.405Z",
+  "summonedAtLocal": "2026-12-26T17:04:20.405+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Cora",
+    "Trelkovsky",
+    "Wanda",
+    "Maria Braun"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Cora",
+      "text": "Me llamo Cora, de El cartero siempre llama dos veces. En mi hombro derecho hay veinte varillas que accionan los dedos; al doblar el codo hago avanzar una tira de tarjetas perforadas. Puedo escoger la tira, pero una vez que he doblado el codo no puedo detener el movimiento de la mano. He traído mi tira de tarjetas, cosidas con hilo blanco. Quiero retirar una de ellas sin desatar las demás, porque no sé qué harán mis dedos cuando las varillas lleguen al lugar de una tarjeta que no está."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Je m’appelle Trelkovsky, du film Le Locataire. Sous l’eau, mes pieds traversent le rocher partout où personne n’a encore inscrit sa profondeur. Les crabes qui se déplacent sur ce même rocher ne tombent pas. J’ai apporté mon carnet de sondages, à qui il ne reste qu’une seule ligne vierge. Je voudrais y inscrire une profondeur fausse et essayer de m’y tenir debout."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Wanda",
+      "text": "Chamo-me Wanda, do filme Wanda, de Barbara Loden. Tenho um pedaço de teia dentro do antebraço esquerdo. Sinto uma mosca mexer-se nele quando dobro o pulso. Sempre que alguém examina alguma coisa debaixo da minha pele com uma lupa, aquilo deixa de se mexer para sempre, mesmo depois de afastada a lente. Trouxe a lupa de bolso do meu pai. Quero ver os olhos da mosca sem perder a sensação dos seus movimentos."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich heiße Maria Braun, aus dem Film Die Ehe der Maria Braun. Wenn jemand bei uns einen Gegenstand verliert, wird die Stelle seiner Haut, die den Gegenstand zuletzt berührt hat, taub. Erst bei der Abholung im Fundbüro kommt das Gefühl zurück. Zwei Finger meiner rechten Hand sind seit fünfzehn Jahren taub. Ich habe den Abholschein für einen Regenschirm, dessen Griff ich nicht mehr beschreiben kann. Ich möchte, dass jemand anders den Schein einlöst."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Cora, ich lege den Abholschein neben deine Karten, aber nicht auf sie. Du kannst ihn nehmen; du brauchst mir den Schirm nach der Abholung nicht zu bringen. Ich möchte den Schirm gar nicht sehen. Wenn ein kleines Kind mich an diesen beiden Fingern festhält, merke ich nicht, wann es mich loslässt. Ich muss immer hinsehen."
+    },
+    {
+      "voice": "Wanda",
+      "text": "Maria, pode pousar os dois dedos que não sente sobre o meu pulso? Talvez consiga ver na minha cara quando a mosca começa a mexer-se. O meu pai costumava examinar-me a pele; lembro-me muito bem de ver a cara dele por cima da lupa, mas nunca vi o que ele estava a ver. Deixo a lupa aberta ao seu lado. Ainda não a use."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Il y a des crabes sur un rocher situé à plus de trois mille mètres sous la surface. Je le vois et je ne peux pas y poser le pied. J’écris « 1 mètre » sur la dernière ligne de mon carnet, en face des coordonnées du rocher. Maria, voulez-vous garder le carnet ouvert pendant que j’essaie de trouver le sol avec mon pied ? Je ne veux pas avoir la possibilité de corriger moi-même le chiffre si j’ai peur."
+    },
+    {
+      "voice": "Cora",
+      "text": "Maria, me guardo el resguardo en el bolsillo izquierdo. No te traeré el paraguas. He empezado a arrancar el cartón de una de mis tarjetas con la uña, dejando los trozos por los que pasa el hilo blanco. Tengo que conservar también los dos bordes que empuja el mecanismo; de lo contrario, al doblar el codo entraría directamente la tarjeta siguiente. Cuando recoja el paraguas, me gustaría que su mango fuera lo primero que tocara mi mano derecha al pasar por ese hueco. Nunca he dejado avanzar las veinte varillas a la vez."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Je laisse le carnet ouvert. À un mètre sous la surface, je me tiens sur le pied gauche. Je sens un petit gravier rouler sous mon talon. J’ai baissé la main pour le retirer et j’ai pu toucher mon talon par-dessous sans rien rencontrer d’autre que de l’eau. Le gravier me fait de plus en plus mal. Je ne veux pas soulever le pied avant que quelqu’un ait vu comment j’étais debout."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich halte das Heft mit der linken Hand offen und lege die beiden tauben Finger auf Wandas Handgelenk. Trelkovsky, ich habe gesehen, wie du unter deine Ferse gegriffen hast; den kleinen Stein selbst habe ich nicht gesehen. Du brauchst den Fuß meinetwegen nicht länger unten zu lassen. Wanda, währenddessen konnte ich dein Gesicht nicht sehen. Ich weiß nicht einmal, wie fest ich gerade mit meinen Fingern auf deinen Arm drücke. Tut es weh?"
+    },
+    {
+      "voice": "Cora",
+      "text": "He recogido el paraguas, Maria; ya no tengo el resguardo. No voy a describirte el mango. He hecho avanzar el hueco y he dejado reposar el mango sobre los dedos extendidos de la mano derecha. El peso del paraguas ha doblado un poco dos dedos y he visto retroceder dos varillas por el hombro. Hasta hoy nunca había visto una sola varilla moverse en ese sentido. Tengo el codo doblado y puedo cambiar la postura de la mano sin que avance la tira, siempre que utilice la otra mano para mover los dedos."
+    },
+    {
+      "voice": "Wanda",
+      "text": "Não dói, Maria. Mantive o pulso imóvel e senti a mosca mexer-se precisamente quando um dos seus dedos escorregou sobre a minha pele. Cora, eu também nunca tinha pensado que o movimento pudesse vir de fora. Não me lembro de sentir a mosca mexer-se uma só vez sem que alguém me tocasse ou eu dobrasse o pulso. O meu pai pode já tê-la examinado quando eu era pequena. Nunca lhe perguntei."
+    },
+    {
+      "voice": "Cora",
+      "text": "Wanda, cuando alguien me daba la mano, yo tampoco miraba nunca las varillas del hombro. He dejado el paraguas en el suelo y he apoyado la mano derecha abierta sobre la mesa. No quiero que pase la tarjeta siguiente; quiero poder dar la mano a alguien y que esa persona pueda moverme los dedos. Esta noche dormiré vestida si no consigo sacar el brazo de la manga sin hacer avanzar la tira."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Als Cora den Schirm abholte, spürte ich plötzlich Wandas Haut. Meine beiden Finger zitterten; ich hatte das Zittern vorher nicht bemerkt. Ich lasse den Schirm hinter mir liegen. Cora, ich lege jetzt meine Hand in deine und beuge mit der Linken deine beiden Finger um die meinen. Sag mir, wann ich sie wieder strecken soll. Ich möchte nicht für uns beide entscheiden, wie lange du mich festhältst."
+    },
+    {
+      "voice": "Wanda",
+      "text": "Quando Maria retirou a mão, peguei na lupa do meu pai. Vejo os dois olhos da mosca e um fio que passa muito perto de um deles. Dobro o pulso antes de afastar a lente: a pele desliza por cima dos olhos, mas eles não mudam de posição em relação ao fio. Fecho a lupa. Continuo a sentir aquilo que sempre senti. Não quero que ninguém me toque naquele sítio esta noite."
+    },
+    {
+      "voice": "Trelkovsky",
+      "text": "Merci, Maria. J’enlève mon pied. Il y a un grain de pierre enfoncé dans le talon; je l’en retire avec l’ongle et cette fois je peux le sentir entre le pouce et l’index. Je le dépose dans mon carnet, à côté du chiffre, et je referme les pages. Je n’avais voulu qu’un endroit où me tenir debout. Je compte maintenant acheter un carnet beaucoup plus épais."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am an empress who has never lost a game of billiards and the first ball ever made that prefers to stay on the table. One being, not two. Today I commissioned a billiard table as wide as a city square, with ninety-six legs. I have not bought the pockets yet. Please do not wait for me to finish my game."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have finally acquired six pockets, each large enough for a tram. I put them on the ceiling instead of around the rim. I am now practicing my shot quite unsuccessfully: a ball that leaves the table takes one of the ninety-six legs with it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I find that I enjoy watching the legs ascend more than watching the balls. I replace the cue with a long feather and begin a game against my reflection; the reflection is playing on the green underside. I have offered it half the legs if it can show me a stroke I have never made."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "My reflection has knocked a leg off the table without touching a single ball. I find this much more interesting than winning. I have brought a carpenter in to fit the leg back, but at a slight angle; my reflection's future shot will now be different from mine."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The table is now running about the room on the remaining legs. I have paid my reflection its prize and intend to commission a much smaller table that can be carried by a single ball. I shall not put a border around it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cora",
+      "text": "I would like to commission a coat that can be completely removed while shaking somebody's hand."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "I wonder what she would select from an auction of things that nobody has ever lost."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Trelkovsky",
+      "text": "I shall leave a little seawater underneath the table for the crab."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Wanda",
+      "text": "The eyes seem so much more peculiar to have chosen than the wings."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Cora",
+        "lang": "de",
+        "line": "Ich ließ mir an jedes Kleid vom rechten Handgelenk bis zum Halsausschnitt einen Verschluss nähen, den ich mit der linken Hand öffnen konnte. Meine Enkelin hat keine Stäbe in der Schulter, aber der Verschluss ist geblieben. Sie findet es unhöflich, jemandem die Hand zu entziehen, nur weil man sich umziehen will.",
+        "translation": "I had a fastening sewn onto every dress from the right wrist to the neckline, which I could open with my left hand. My granddaughter has no rods in her shoulder, but the fastening has remained. She finds it impolite to withdraw one's hand from someone just because one wants to change clothes."
+      },
+      {
+        "id": "P2",
+        "voice": "Wanda",
+        "lang": "pt",
+        "line": "A minha neta nasceu sem nada debaixo da pele, mas sentia a mosca sempre que dobrava o pulso. Aos dezassete anos apanhou uma mosca viva e levou-a a um cirurgião: queria que houvesse no braço alguma coisa capaz de se mexer sem a sua ajuda. A mosca morreu dentro do frasco enquanto a minha neta esperava pela consulta. Quando o cirurgião a chamou, ela pediu-lhe que lhe pusesse debaixo da pele só os olhos.",
+        "translation": "My granddaughter was born with nothing beneath her skin, but she felt the fly whenever she bent her wrist. At seventeen she caught a live fly and took it to a surgeon: she wanted there to be something in her arm capable of moving without her help. The fly died inside the jar while my granddaughter waited for her appointment. When the surgeon called her, she asked him to put only the eyes beneath her skin."
+      },
+      {
+        "id": "P3",
+        "voice": "Maria Braun",
+        "lang": "de",
+        "line": "Meine Enkelin arbeitet im Fundbüro. Eine Frau, die sich nicht mehr erinnern konnte, was sie verloren hatte, kam mit ihrer kleinen Tochter, und meine Enkelin gab die Fundstücke der Reihe nach an Fremde aus. Beim zweiten Regenschirm zog die Frau ihre Hand aus der Hand des Kindes. Sie bat meine Enkelin um etwas, das sie verlieren könnte.",
+        "translation": "My granddaughter works in the lost property office. A woman who could no longer remember what she had lost came with her little daughter, and my granddaughter handed out the lost items one by one to strangers. At the second umbrella the woman withdrew her hand from the child's hand. She asked my granddaughter for something she could lose."
+      },
+      {
+        "id": "P4",
+        "voice": "Trelkovsky",
+        "lang": "ru",
+        "line": "Моя внучка проложила себе дорожку в двадцати сантиметрах под поверхностью моря, приписав эту глубину сотне точек на карте дна. После первой прогулки она вынула из пятки живого крабика. Она попросила меня вернуть его матери. Я нашёл в тетради место, откуда мы его взяли, и прочёл ей единственную глубину, которую знал: двадцать сантиметров.",
+        "translation": "My granddaughter laid out a path for herself twenty centimeters below the surface of the sea, assigning that depth to a hundred points on the map of the seabed. After her first walk she took a live little crab out of her heel. She asked me to return it to its mother. I found in the notebook the place we had taken it from, and read her the only depth I knew: twenty centimeters."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Cora",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Wanda",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cora",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Trelkovsky",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Wanda",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "ru",
+  "line": "Моя внучка проложила себе дорожку в двадцати сантиметрах под поверхностью моря, приписав эту глубину сотне точек на карте дна. После первой прогулки она вынула из пятки живого крабика. Она попросила меня вернуть его матери. Я нашёл в тетради место, откуда мы его взяли, и прочёл ей единственную глубину, которую знал: двадцать сантиметров.",
+  "translation": "My granddaughter laid out a path for herself twenty centimeters below the surface of the sea, assigning that depth to a hundred points on the map of the seabed. After her first walk she took a live little crab out of her heel. She asked me to return it to its mother. I found in the notebook the place we had taken it from, and read her the only depth I knew: twenty centimeters."
+}
