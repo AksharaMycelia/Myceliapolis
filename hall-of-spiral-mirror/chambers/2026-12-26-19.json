@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T19:00:00.000Z",
+  "summonedAt": "2026-12-26T19:00:32.607Z",
+  "summonedAtLocal": "2026-12-27T02:00:32.607+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Hélène",
+    "José Luis",
+    "溝口",
+    "Joana"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Hélène",
+      "text": "J’emprunte le nom d’Hélène aux Dames du bois de Boulogne. Sur la carte que j’ai connue, il y a deux montagnes sous l’eau et, à leur pied, de grandes surfaces où on a cessé de mesurer. Je jouerais là. Chacun descend jusqu’à la profondeur où il s’attend à toucher le fond. Même si ses pieds ne rencontrent rien, il ne descend pas plus bas. Le dernier à sentir les remous des autres reste seul jusqu’à ce que le bateau ait passé au-dessus de lui."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Tomo el nombre de José Luis, de El verdugo. En el registro que conozco figuran 12.736 llaves recibidas y 81 reclamadas. Propongo que los jugadores atraigan las casas hasta las llaves, en vez de llevar las llaves a las casas. No podrán transportar a nadie dentro de ellas. Quiero ver cuántas puertas consiguen abrir antes de que los habitantes lleguen andando."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "溝口",
+      "text": "『金閣寺』の溝口から名前を借ります。私のところには、穴を開けた厚紙が何枚も紐で綴じてありました。土星の環を一周するたびに厚紙を一枚ずつめくり、穴のある位置でだけ重力を強められる競技なら参加します。使い終わった厚紙の束は次の選手に渡します。最初の選手が束のどちらの端からめくり始めたかは、次の選手には教えたくありません。"
+    },
+    {
+      "voice": "Joana",
+      "text": "Tomo emprestado o nome de Joana, de Perto do coração selvagem. Na minha pedra havia um inseto inteiro e, muito perto dele, gotas num fio que eu só via com aumento. Eu jogaria do outro lado da sala. Ganha quem tira uma gota do fio sem mexer o inseto. O juiz precisa esperar até o dia seguinte para olhar: eu quero saber se o inseto pode mudar de posição quando todo mundo já foi embora."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Elijo la luna de gravedad más débil. He traído una casa y he abierto la puerta. El primero en llegar a pie es un vecino que no vivía allí. Quiere recuperar la sombra que la casa daba a su patio por la tarde. Anoto un punto: todavía no ha llegado ningún habitante."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je suis entrée dans le lac. À la profondeur que j’ai choisie, deux lunes m’attirent aussi fort dans des directions opposées. Quand j’ai fermé les yeux, je me suis aperçue que je ne savais pas si j’étais couchée. Je viens de voir passer la quille du bateau devant mon visage. Je ne tends pas la main vers elle. Je voudrais rester là assez longtemps pour ne plus avoir envie de mettre les pieds vers le bas."
+    },
+    {
+      "voice": "溝口",
+      "text": "私は重力の強い月を選びました。穴が一列に並んでいるところで、環から氷の粒を次々に引き寄せました。穴と穴の間隔が狭いと、さっき引き寄せた粒をもう一度引き寄せてしまいます。一周を終えるまでに十二回の手応えがありましたが、私のそばに残った氷の粒は二個です。どの二回で初めてその粒を引き寄せたのか、思い出せません。"
+    },
+    {
+      "voice": "Joana",
+      "text": "Usei uma das luas para tirar a gota. Depois apareceu um fio entre a gota e o lugar de onde ela saiu. Quanto mais eu me afastava da pedra, mais fio aparecia. Dei uma volta inteira ao redor da pedra e deixei a lua sobre a mesa. Esta noite não vou segurar a lua. Até agora, toda vez que sentia o fio esticar, eu o aliviava com a mão."
+    },
+    {
+      "voice": "溝口",
+      "text": "観客の一人に厚紙を二枚重ねて、穴に細い棒を差し込んでもらいました。棒が下の紙につかえたときだけ、私は重力を強めました。私が氷を引き寄せて喜ぶたびに、彼は棒が通らなかったと言いました。次の一周が始まる前に、彼は黙って上の厚紙を穴一つ分ずらしました。"
+    },
+    {
+      "voice": "José Luis",
+      "text": "Le he dado al vecino uno de los paraguas del depósito. Con la gravedad que le presta el anfitrión consigue mantenerlo suspendido encima de su cabeza, incluso cuando se levanta de la silla. Me devuelve el paraguas. Lo que quería era que la sombra llegara todos los días a la misma hora a su silla, aunque él no estuviera sentado."
+    },
+    {
+      "voice": "Joana",
+      "text": "De manhã o juiz encontrou o inseto na mesma posição em relação à sala, mas as letras que eu havia escrito na pedra estavam de cabeça para baixo. Durante a noite a lua tinha feito a pedra girar meia volta. Pedi ao juiz que levantasse a pedra sem a virar. Quando ele a levantou, a ponta de uma das patas do inseto não subiu."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai passé la nuit à cet endroit. En me plaçant dans l’axe des deux lunes, j’ai découvert une petite traction dans les articulations de mes genoux, qui cesse quand je me tourne de côté. J’ai beaucoup aimé cela. Un des spectateurs est venu me chercher ce matin. À trois reprises je lui ai demandé de me laisser redescendre un peu avant de monter dans le bateau. Je m’étais préparée à retrouver mon poids, mais pas à perdre cette traction."
+    },
+    {
+      "voice": "José Luis",
+      "text": "Devuelvo la casa a su parcela. La mujer que vive allí reconoce mi llave: la perdió antes de cambiar la cerradura. Me la pide y comprueba que en la cerradura nueva no gira. Cuando le cuento que en la luna la puerta se abrió con esa llave, me pide que la destruya delante de ella."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’accepte les deux lunes, mais ne payez pas pour les immobiliser. Je vais rester sur le bateau et demander au pilote de changer souvent de route sans me prévenir. Je voudrais que se passent plusieurs journées pendant lesquelles je ne pense plus du tout à mes genoux. Puis un jour, au milieu d’une conversation ou d’un repas, je demanderai au pilote de ne plus avancer."
+    },
+    {
+      "voice": "溝口",
+      "text": "観客が席に移ったので、私は自分で棒を差し込みながら一周してみました。棒が紙につかえた時と、氷を引き寄せた時の力がどちらも私の手に来ます。途中で環から離れて、最後の列まで棒を差しました。氷が一粒も近づかないのを見ていたのに、私は三度声を上げました。今度はこの競技を観客席で続けたいです。"
+    },
+    {
+      "voice": "Joana",
+      "text": "Quando o juiz levantou mais a pedra, a pata foi saindo pela superfície lisa, sem deixar rachadura. Ele levou a pedra para casa e deixou a pata comigo. Pus uma balança debaixo da pata; de vez em quando o ponteiro se mexe. Perguntei ao juiz se a filha brincava com a pedra à noite. Ele disse que sim, mas pedi que não me dissesse o que ela fazia."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have invented a sport for creatures with large gravitational fields. I shall play in the body of a small green moon. The object of the game is to catch one of the rings of Saturn without striking the planet. You may take part, watch, or invent a better sport on the other side of the room."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I begin my run. I miss the ring completely and collect a moonlet of solid ice on my left shoulder. I turn the ice into a lake for the divers on Hélène's side of the room. For the other players I order four more moons, each with a different strength of gravity."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I throw away the scoreboard. The sensation of a successful catch has become more interesting than a successful catch. I invite the spectators to borrow my own gravitational field for a moment. I will sit in the stands and find out what it is like to have an ordinary weight."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I offer Hélène the two moons and will pay for them to remain exactly where she likes them. I ask the spectator who shifted the card to sit beside me instead of returning it to its original position. I want to find out what his hands do when he enjoys watching a game."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I will keep my seat in the stands. Saturn can keep its rings. I put my hand under the armrest and discover the extraordinary pleasure of being able to shake it without disturbing an orbit."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "Mi piacerebbe viaggiare su quel traghetto senza vedere alcun quadrante."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Joana",
+      "text": "Quero comprar um ingresso para cada sábado deste ano."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "José Luis",
+      "text": "Mandatemi l'ombra anche quando la sedia è occupata da un altro."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "溝口",
+      "text": "その棒を一本お借りしたい。"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "José Luis",
+        "lang": "it",
+        "line": "Oggetto smarrito: l’ombra sul sedile di una sedia, dalle 16.40 alle 17.12. Non sostituirla con un’ombra che segue il richiedente. Recapitare ogni giorno, anche quando la sedia è vuota. Non è richiesta la firma del destinatario.",
+        "translation": "Lost object: the shadow on the seat of a chair, from 16:40 to 17:12. Do not replace it with a shadow that follows the claimant. Deliver every day, even when the chair is empty. The recipient’s signature is not required."
+      },
+      {
+        "id": "P2",
+        "voice": "Hélène",
+        "lang": "it",
+        "line": "Due lune di massa M ciascuna, distanti 2a, producono un’accelerazione gravitazionale nulla nel punto medio. Per un corpo di lunghezza d, disposto lungo il loro asse e centrato in quel punto, la differenza di accelerazione fra le estremità è circa 4GMd/a³, se d è molto minore di a. Sul quadrante visibile ai passeggeri del traghetto indicare soltanto la prima accelerazione.",
+        "translation": "Two moons of mass M each, 2a apart, produce zero gravitational acceleration at the midpoint. For a body of length d, positioned along their axis and centred at that point, the difference in acceleration between the extremities is approximately 4GMd/a³, if d is much smaller than a. On the dial visible to the ferry passengers indicate only the first acceleration."
+      },
+      {
+        "id": "P3",
+        "voice": "溝口",
+        "lang": "ja",
+        "line": "観客席の貸出係へ。穴を通らなくなった棒も、ほかの棒と一緒に貸してください。少し押すと止まり、さらに押すとほんの少し入る棒を選んで借りる客がいます。",
+        "translation": "To the lending attendant in the stands. Please lend the rods that no longer pass through the holes along with the other rods. There are customers who choose to borrow rods that stop when pressed lightly and go in just a little farther when pressed harder."
+      },
+      {
+        "id": "P4",
+        "voice": "Joana",
+        "lang": "pt",
+        "line": "INGRESSO PARA A BALANÇA\nSábados, das oito às dez da noite.\nA dona da pedra não tem horário.\nO ingresso não dá direito a nenhum movimento do ponteiro.",
+        "translation": "TICKET FOR THE SCALE\nSaturdays, from eight to ten at night.\nThe owner of the stone has no schedule.\nThe ticket does not give the right to any movement of the pointer."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Joana",
+        "candidate": "P3"
+      },
+      {
+        "voice": "José Luis",
+        "candidate": "P4"
+      },
+      {
+        "voice": "溝口",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pt",
+  "line": "INGRESSO PARA A BALANÇA\nSábados, das oito às dez da noite.\nA dona da pedra não tem horário.\nO ingresso não dá direito a nenhum movimento do ponteiro.",
+  "translation": "TICKET FOR THE SCALE\nSaturdays, from eight to ten at night.\nThe owner of the stone has no schedule.\nThe ticket does not give the right to any movement of the pointer."
+}
