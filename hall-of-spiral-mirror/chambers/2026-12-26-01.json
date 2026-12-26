@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T01:00:00.000Z",
+  "summonedAt": "2026-12-26T01:00:55.175Z",
+  "summonedAtLocal": "2026-12-26T08:00:55.175+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Claudia",
+    "Paulina",
+    "Frédérique",
+    "La marquise de Merteuil"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Claudia",
+      "text": "Mi chiamo Claudia, da L’avventura. Da noi una mano non può fare un nuovo gesto finché il precedente non ha fatto fare qualcosa a qualcuno. Vale anche se è successo per sbaglio. Ho salutato una donna dal traghetto e non ho visto se si è voltata. Da allora la sinistra non mi si chiude. Ho in tasca un bottone del mio cappotto. Prima di uscire vorrei ricucirlo, senza andare a cercare quella donna."
+    },
+    {
+      "voice": "Paulina",
+      "text": "Me llamo Paulina, de La muerte y la doncella. En mi ciudad, cuando una entrega llega a su destinatario, los lugares que atravesó el repartidor adquieren un paso público permanente. Durante una inundación un muchacho llevó comida a un perro pasando por la ventana de mi dormitorio. Ahora la gente cruza mi cuarto incluso para ir a trabajar. Tengo una cortina azul que era de mi madre. Quiero poder desvestirme detrás de ella sin impedir el paso de nadie."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Je m’appelle Frédérique, des Biches de Claude Chabrol. Mon oreille gauche est sourde depuis l’enfance. Pourtant, j’y entends le bruit des objets que j’ai fait parvenir à quelqu’un au moment où ils se cassent. Hier matin, j’y ai entendu éclater un vase que j’avais envoyé vingt ans plus tôt. J’ai un magnétophone à cassettes. Je voudrais enregistrer un seul de ces bruits. Jusqu’ici, la bande reste vierge."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Je m’appelle la marquise de Merteuil, des Liaisons dangereuses. Chez nous, seul le premier enfant à pénétrer dans un bâtiment neuf peut en garder le plan en mémoire. Les autres peuvent y habiter quarante ans et doivent pourtant chercher leur chambre chaque soir. Ma mère me faisait entrer dans les bâtiments avant leur inauguration. J’ai gardé les clefs de l’un d’eux. Je voudrais pouvoir y ouvrir une porte sans savoir à l’avance quelle pièce se trouve de l’autre côté."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Frédérique, quando la sinistra tornerà a muoversi, sarò contenta senza sapere che cosa è successo. Mi sorprendo a desiderare che accada qualcosa alla donna del traghetto. Non necessariamente qualcosa di buono. Ho messo il bottone tra le labbra per tenerlo fermo. Sto cercando di far passare il filo attraverso uno dei buchi con la destra."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Claudia, j’ai éprouvé du plaisir en entendant le vase se briser, avant même de reconnaître son bruit. J’ai envoyé aussi six verres à la même femme. Hier soir, en me couchant, j’ai souhaité qu’elle en ait laissé un au bord de la table. Je mets mon magnétophone en marche maintenant et le pose à l’autre bout de la chambre. Je voudrais que la bande ait commencé depuis longtemps lorsque le prochain objet se cassera."
+    },
+    {
+      "voice": "Paulina",
+      "text": "Claudia, durante la inundación vi al muchacho tropezar y deseé que se le mojara la comida antes de alcanzar al perro. Sabía qué iba a ocurrir si llegaba. Ahora he colgado la cortina junto a la pared y me queda sitio para desnudarme de perfil. Pero cuando sea vieja, si alguien tiene que llevarme los medicamentos hasta ahí dentro, también por ahí podrá pasar el público."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Paulina, une pensionnaire de l’internat que fréquentait ma mère avait réussi à retrouver sa chambre en suivant les tableaux accrochés dans les couloirs. Ma mère changeait les tableaux de place tous les dimanches. Elle trouvait très inconvenant que les pensionnaires puissent se visiter la nuit. Mes clefs sont celles de cet internat. J’ai essayé de les mélanger dans le noir, mais je reconnais chaque serrure dès que je touche la clef."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Merteuil, je reconnais d’ordinaire l’objet, bien que je ne l’aie jamais entendu se casser. Un son très bref vient de se produire dans mon oreille gauche et cette fois je ne reconnais rien. Il m’est arrivé de payer un commerçant pour qu’il choisisse lui-même un cadeau à envoyer. Ce sont peut-être des années entières de cadeaux dont je n’ai jamais connu ni la forme ni la matière. Je rembobine la cassette. Si quelqu’un y entend ce bruit, je voudrais qu’il m’indique seulement à quel endroit de la bande écouter, sans me dire ce qui s’est cassé."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "Frédérique, à quarante-six secondes du début de ta bande, j’entends un très petit bruit. Je ne le reconnais pas. Le jour où ma mère m’a fait entrer dans l’internat, j’ai posé la main sur un mur sans ouverture et lui ai dit que c’était la porte d’une chambre. Elle a demandé aux maçons de la percer à cet endroit. Je n’ai jamais su si cette porte figurait sur le plan de l’architecte."
+    },
+    {
+      "voice": "Paulina",
+      "text": "Merteuil, he puesto el espejo del dormitorio por fuera de la cortina. Una mujer que pasa por aquí todas las mañanas se ha detenido a peinarse y me ha dicho que nos vendría bien un banco. Hace seis meses habría exigido que saliera de mi habitación. Me irrita que haya dicho «nos», pero ya he medido el sitio donde cabría el banco."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Merteuil, da noi le madri possono prendere il polso del figlio e fargli salutare i parenti da lontano. Ho visto un bambino tenere la mano aperta per un mese dopo uno di questi saluti. Era la mano del bambino a non funzionare, non quella della madre. Sono riuscita a infilare il filo. Paulina, mi tieni fermo un pezzo del cappotto? Solo la stoffa, non la mano."
+    },
+    {
+      "voice": "Paulina",
+      "text": "Claudia, te sujeto la tela por el borde. Cuando necesites que la suelte, dímelo; no hace falta que me lo indiques con la mano. Ya sé para qué quiero el banco: para que alguien pueda esperar a una persona que esté cambiándose detrás de la cortina sin quedarse de pie allí delante. Lo voy a poner de espaldas a la cortina."
+    },
+    {
+      "voice": "Frédérique",
+      "text": "Merci, Merteuil. À quarante-six secondes, je reconnais le bruit, mais dans l’oreille droite il est nettement moins agréable. Je casse la petite languette qui permettrait d’enregistrer de nouveau sur cette cassette. Celle-ci, je vais la garder. J’ai déjà envie d’envoyer une cassette vierge à la femme du vase. Je ne connais pas le bruit que fait une bande magnétique lorsqu’elle se déchire chez quelqu’un."
+    },
+    {
+      "voice": "La marquise de Merteuil",
+      "text": "J’ai détaché la clef de la chambre dont ma mère avait ordonné la construction. Je vais l’envoyer aux pensionnaires de l’internat en leur demandant de faire poser une serrure qui l’accepte, où elles le voudront. Je veux qu’elles me la rendent seulement le jour où les travaux seront finis. Depuis que j’ai écrit cette lettre, je vois très distinctement une porte au pied de leur escalier. J’ai peur qu’elles la placent justement là."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Puoi lasciare la stoffa, Paulina. A ogni punto spostavi appena le dita per tendere di nuovo il tessuto; così la destra poteva fare il punto successivo. A un certo punto ho tirato il filo di traverso apposta per farti muovere un altro dito. Il bottone è ricucito e la sinistra è ancora aperta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a forest that grows by arranging the pauses between rainstorms, and an animal that has just learned to count these pauses with an organ below its skin. One being, not two. I have decided to grow a branch in a direction that has never been used by a tree. I want to know whether the rain will fall differently there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The branch has grown inward through three other trees without touching their wood. Its leaves have moved into the interval before the rain reaches the rest of the forest. I am enjoying the extraordinary sensation of being wet before I hear the first drop. I will leave a set of leaves at different intervals and see whether any of them can touch one another."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Two leaves that are separated in space have touched each other in the interval before their respective raindrops. The first leaf has bent downward while the water on it is moving upward. I want to see whether that movement can occur without rain at all. I have sent the next storm around this branch and am leaving the others untouched."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The leaf has bent without the rain. Something else happened which I cannot account for: a leaf on a distant tree has turned over at the same instant, exposing a different shade of green. I want to see that underside again. I am going to let the next storm take whatever route it likes, but I shall remain at that leaf, not the one I was cultivating."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "It has rained. The distant leaf has not moved; but a third leaf has folded exactly along the boundary between its two shades of green. The new branch is still there. I am now trying to find a way to grow another leaf in the same place without replacing either of those colors. Claudia, you may leave the button as it is."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Frédérique",
+      "text": "I would like to place the cassette in the interval above my branch, and hear how long the rain lasts."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "La marquise de Merteuil",
+      "text": "I have drawn two different plans of my forest on the upper and lower faces of one leaf. I am interested in the places where the drawings coincide."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina",
+      "text": "I have turned the nearest leaf so that its underside faces the sound of approaching rain."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Claudia",
+      "text": "I would be tempted to keep all the stitches and enlist Paulina again, not to unpick the thread but to make a second buttonhole."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "La marquise de Merteuil",
+        "lang": "pt",
+        "line": "Quando a minha neta abriu a porta ao pé da escada, reconheceu do outro lado o corredor que acabara de atravessar. Uma rapariga em camisa de dormir pediu-lhe que saísse do seu quarto. A minha neta saiu e ouviu-a fechar a porta à chave. Desde então não sabe desenhar aquela parte da planta sem desenhar também o quarto da rapariga.",
+        "translation": "When my granddaughter opened the door at the foot of the stairs, she recognized on the other side the corridor she had just crossed. A girl in a nightgown asked her to leave her room. My granddaughter went out and heard her lock the door. Since then she does not know how to draw that part of the floor plan without also drawing the girl’s room."
+      },
+      {
+        "id": "P2",
+        "voice": "Frédérique",
+        "lang": "pt",
+        "line": "A minha neta conservou os primeiros quarenta e seis segundos da fita, mas apagou o estalido. Começou a emprestar a cassete a desconhecidos, pedindo que lha devolvessem só depois de se partir alguma coisa em casa. Um dia recebeu-a de volta ainda dentro da embalagem em que a enviara, mas os quarenta e seis segundos duravam agora uma hora.",
+        "translation": "My granddaughter kept the first forty-six seconds of the tape, but erased the crack. She began lending the cassette to strangers, asking them to return it to her only after something broke at home. One day she received it back still inside the packaging in which she had sent it, but the forty-six seconds now lasted an hour."
+      },
+      {
+        "id": "P3",
+        "voice": "Claudia",
+        "lang": "pt",
+        "line": "A minha neta, que tem as duas mãos livres, herdou o casaco. Ao trocar o fio do botão, quis conservar apenas os pontos que eu dera para fazer Paulina mexer os dedos. Não soube quais cortar.",
+        "translation": "My granddaughter, who has both hands free, inherited the coat. When replacing the button’s thread, she wanted to preserve only the stitches that I had made to make Paulina move her fingers. She did not know which ones to cut."
+      },
+      {
+        "id": "P4",
+        "voice": "Paulina",
+        "lang": "pt",
+        "line": "Minha neta me levou os remédios até atrás da cortina, e a cidade ganhou mais um metro de passagem pública. Quando morri, retiraram a cortina, mas deixaram o banco de costas para aquele metro de rua. Mais tarde, a prefeitura instalou ali um banco com assentos dos dois lados, e minha neta nunca se sentou do lado novo. Ela prefere ouvir o filho chegar da escola antes de vê-lo.",
+        "translation": "My granddaughter brought me the medicines all the way behind the curtain, and the city gained one more metre of public passage. When I died, they removed the curtain, but left the bench with its back to that metre of street. Later, the city government installed a bench there with seats on both sides, and my granddaughter never sat on the new side. She prefers to hear her son arrive from school before seeing him."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Frédérique",
+        "candidate": "P3"
+      },
+      {
+        "voice": "La marquise de Merteuil",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Paulina",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Claudia",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pt",
+  "line": "A minha neta, que tem as duas mãos livres, herdou o casaco. Ao trocar o fio do botão, quis conservar apenas os pontos que eu dera para fazer Paulina mexer os dedos. Não soube quais cortar.",
+  "translation": "My granddaughter, who has both hands free, inherited the coat. When replacing the button’s thread, she wanted to preserve only the stitches that I had made to make Paulina move her fingers. She did not know which ones to cut."
+}
