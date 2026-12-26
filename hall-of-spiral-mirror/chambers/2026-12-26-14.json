@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T14:00:00.000Z",
+  "summonedAt": "2026-12-26T14:05:37.027Z",
+  "summonedAtLocal": "2026-12-26T21:05:37.027+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Verónica",
+    "Ferdinand",
+    "Harry Caul",
+    "Franz Biberkopf"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Verónica",
+      "text": "Me llamo Verónica, de La mujer sin cabeza. En mi trozo de ámbar hay un insecto que se distingue a simple vista. Hay dos ampliaciones y ninguna lo incluye; en la mayor se ven unas gotas en un hilo. Si alguien viene a despedirme, le voy a pedir que se quede en el primer andén, aunque me vea salir por otro."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "Je m'appelle Ferdinand, de Pierrot le Fou. Sur mon relevé des fonds marins, plusieurs versants s'interrompent brutalement au milieu de la pente, là où les mesures s'arrêtent. Si Verónica part d'un autre quai, je voudrais me tenir à la limite exacte de ce que son visiteur peut voir depuis le premier quai. Je chercherai à lui serrer la main alors que, pour lui, elle ne sera déjà plus visible."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Mi chiamo Harry Caul, da La conversazione. Nel registro dell'ufficio oggetti smarriti che conosco, furono consegnati 2.095 libri; solo tre furono ritirati. Vorrei lasciare un libro aperto sul sedile e rimanere seduto accanto al libro. Dopo la prima partenza chiederò all'addetto del secondo binario se lo ha già ricevuto. Se lo ha ricevuto, gli chiederò di custodirlo fino al momento in cui avrò finito di leggere la pagina."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich heiße Franz Biberkopf, aus Berlin Alexanderplatz. Ich habe eine Reihe gelochter Pappkarten vor mir, die in einer bestimmten Reihenfolge zusammengenäht sind. Ich möchte am ersten Bahnsteig bleiben und meine Fahrkarte bei jeder Abfahrt an genau derselben Stelle lochen lassen. Nach Mitternacht möchte ich die Karte eines Menschen, der nur einmal abgefahren ist, mit meiner eigenen verwechseln können."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich habe das kleine runde Stück Pappe aufgehoben, das beim Lochen meiner Fahrkarte aus der Zange gefallen ist. Es liegt in meiner Hand. Der Mann vom zweiten Bahnsteig soll, wenn er schon im Wagen nach dem Buch sucht, auch auf dem Boden nach einem solchen Stück Pappe sehen. Sollte er eines finden, möchte ich keines der beiden Stücke wegwerfen."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "J'ai un pied sur le quai et l'autre dans la voiture. Je vois mes deux chaussures tant que je ne prends pas appui sur celle qui est dans la voiture. Dès que je prends appui, je sens toujours le plancher mais le bout de cette chaussure disparaît de ma vue. J'aimerais que le chef du deuxième quai regarde mon pied avant que je le soulève."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Mi visitante se ha quedado en el primer andén. Cuando sonó el silbato dejó de hablar conmigo a mitad de una frase. Ahora veo que está hablando con la mujer que tiene al lado; la oigo a ella, pero no a él. Ella acaba de contestarle una pregunta que me había hecho a mí."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "L'addetto ha annotato nel registro il titolo del mio libro e il numero della pagina aperta. Non mi ha chiesto di alzarmi, ma mi ha pregato di non voltare la pagina finché non fosse stato compilato il registro del terzo binario. Ho voltato la pagina. Non voglio interrompere la lettura per permettergli di dimostrare che si tratta dello stesso libro."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Me había preguntado si había cerrado con llave la puerta de casa. Ella le ha dicho que sí. Justo antes de que el sombrero me tapara la vista de los dos, lo vi inclinarse para besarla. No le voy a pedir al dueño que se dé prisa con el carrito."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Beim Pfiff vom dritten Bahnsteig hat der Vorsteher die Zange wieder über demselben Loch geschlossen. Es fiel ein zweites Stück Pappe heraus. Auf dem ersten Stück ist ein Teil der aufgedruckten Zahl, auf dem zweiten ein Teil eines Buchstabens. Ich versuche vergeblich, das zweite Stück so in das Loch zu setzen, dass der Aufdruck auf meiner Fahrkarte wieder vollständig ist."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "Quand le chariot est arrivé à ma hauteur, je me suis appuyé sur son rebord. La pointe de ma chaussure est redevenue visible sans que j'aie levé le pied. À présent, ce sont les deux doigts avec lesquels je retiens le chariot que je ne vois plus. Avec mon autre main, je peux encore sentir mes deux ongles."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Sul terzo binario c'è già un uomo che ha chiesto la restituzione del libro. L'addetto gli ha fatto alcune domande. L'uomo conosceva anche il seguito della frase che sto leggendo. A me non sarebbe stato possibile rispondere altrettanto bene, eppure fino a quel momento il libro era ancora mio. Gli ho chiesto di non finire la frase ad alta voce."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Me he bajado y me he acercado a la mujer por detrás del sombrero. Le he preguntado por la puerta que acababa de cerrar. Me ha dicho que tiene que empujarla con la rodilla para que gire la llave, y reconozco esa puerta. Le he pedido permiso para dormir esta noche en su casa."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich habe das erste Stück wieder in das Loch gedrückt und die Karte dem Mann unter der Hutkrempe gegeben. Er hielt sie für unbenutzt und hat sie einem Mädchen gegeben, das gerade angekommen war. Ich habe das zweite Stück behalten. Beim nächsten Pfiff werde ich dem Vorsteher am ersten Bahnsteig nur das Stück hinhalten, nicht die Karte des Mädchens."
+    },
+    {
+      "voice": "Ferdinand",
+      "text": "J'ai tendu la main au chef du treizième quai pour l'aider à descendre. Tant que je sentais son poids sur mes doigts, je ne voyais ni les siens ni les miens. Je sentais sa paume au-dessus de la mienne; quand il m'a lâché, je l'ai vue réapparaître en dessous. Je lui tends de nouveau la main, sans lui demander de descendre."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "L'uomo ha taciuto e gli ho consegnato il libro ancora aperto. Sono andato a chiedere se tra i libri non ritirati ce ne fosse uno con un vecchio biglietto del treno fra le pagine. Non voglio conoscere il nome della persona che lo ha smarrito. Voglio cominciare la lettura dal punto in cui si era fermata."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the owner of the world's most expensive railway and its smallest station clock, one being. There are twelve platforms, all of which serve the same train, but I am curious to see whether a train could depart from all twelve platforms at different times without moving. I have announced that all tickets to the platform are free until midnight."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have arranged for each platform to have its own stationmaster. The first departure is now, and the train has remained where it was. We heard a whistle from Platform One, and on Platform Two a stationmaster is looking inside the carriage for a book. I have bought twelve identical hats, one for each of my stationmasters, but the twelfth is so much too large that it has to be carried by two people."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The third stationmaster refuses to wait for the second. I have authorized him to blow his whistle one minute before the second, although the second is about to depart now. As for my enormous hat, I have installed it on a baggage trolley and I am pushing it around the station myself. I would be particularly amused if somebody took the hat for a thirteenth platform."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I stopped the trolley. Its wheels will remain still, but I am revolving the hat on its crown, like a carousel. The stationmaster at Platform Twelve has climbed inside. He has identified the spot underneath the brim as Platform Thirteen, but he cannot tell me what time his clock says because the brim obscures the hands. I am enjoying the sight too much to give him a ladder."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have hired a second stationmaster for the thirteenth platform, and I have given them one cap between them. They have to determine who is on duty without seeing the clock. I am leaving the trolley in service. The timetable can be printed tomorrow when someone discovers when the first thirteen departures have happened."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "Reserve a book for me at page eighty-one. I don't care which one it is."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Franz Biberkopf",
+      "text": "I have ordered a second punch that gives the stationmaster only the piece of cardboard instead of perforating the ticket."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ferdinand",
+      "text": "I shall have one copy framed at the thirteenth platform without removing either annotation."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Verónica",
+      "text": "I hope the other woman has the same taste in lamps as you."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Harry Caul",
+        "lang": "fr",
+        "line": "Les livres trouvés avec un billet de train entre leurs pages seront rangés selon le numéro de la page où se trouvait le billet. Les lecteurs choisiront leur page de départ avant de découvrir le titre du livre.",
+        "translation": "Books found with a train ticket between their pages will be arranged according to the number of the page where the ticket was found. Readers will choose their starting page before discovering the title of the book."
+      },
+      {
+        "id": "P2",
+        "voice": "Verónica",
+        "lang": "es",
+        "line": "Le ruego que esta noche deje encendida la luz del pasillo. No necesito luz para encontrar el cuarto de baño. La necesito para no meterme en su cama al volver.",
+        "translation": "I beg you to leave the hallway light on tonight. I do not need light to find the bathroom. I need it so as not to get into your bed on my return."
+      },
+      {
+        "id": "P3",
+        "voice": "Ferdinand",
+        "lang": "fr",
+        "line": "Photographie souvenir du treizième quai : le photographe tend la main au voyageur et déclenche pendant que celui-ci prend appui sur lui. Sur le tirage, chacun indique au crayon les doigts qu'il reconnaît comme siens. On conservera les deux annotations même si elles désignent les mêmes doigts.",
+        "translation": "Souvenir photograph of the thirteenth platform: the photographer holds out his hand to the traveller and releases the shutter while the latter leans on him. On the print, each indicates in pencil the fingers he recognises as his own. Both annotations will be kept even if they indicate the same fingers."
+      },
+      {
+        "id": "P4",
+        "voice": "Franz Biberkopf",
+        "lang": "de",
+        "line": "Bis der Fahrplan gedruckt ist, legen Sie dem Vorsteher bitte das Stück Pappe vor, das er noch nicht aus Ihrer Fahrkarte gestanzt hat. Er wird unter den Wartenden nach dem Menschen suchen, der die dazugehörige Karte bei sich trägt.",
+        "translation": "Until the timetable is printed, please present to the stationmaster the piece of cardboard that he has not yet punched out of your ticket. He will look among those waiting for the person who is carrying the corresponding ticket."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ferdinand",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Verónica",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "es",
+  "line": "Le ruego que esta noche deje encendida la luz del pasillo. No necesito luz para encontrar el cuarto de baño. La necesito para no meterme en su cama al volver.",
+  "translation": "I beg you to leave the hallway light on tonight. I do not need light to find the bathroom. I need it so as not to get into your bed on my return."
+}
