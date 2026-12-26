@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T16:00:00.000Z",
+  "summonedAt": "2026-12-26T16:01:14.943Z",
+  "summonedAtLocal": "2026-12-26T23:01:14.943+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Hélène",
+    "Don Lope",
+    "Bento Santiago",
+    "Lola"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Hélène",
+      "text": "Je m’appelle Hélène, d’après Les Dames du bois de Boulogne. On m’a montré la photographie d’un insecte pris dans des fils. Les fils étaient si fins qu’on avait repassé dessus pour qu’on les voie, y compris à l’endroit où l’un d’eux s’interrompait. Je vais poser un pied dans votre première couche. Quand je le retirerai, ne retouchez pas cet endroit avant de m’avoir laissé le regarder d’ici."
+    },
+    {
+      "voice": "Don Lope",
+      "text": "Me llamo Don Lope, por la película Tristana, de Luis Buñuel. En la imagen que recibí había montañas bajo el mar. En algunos lugares podía ver hasta los pequeños accidentes de una ladera; a pocos metros ya no podía distinguir una depresión de la falta de mediciones. Voy a esperar al borde de su continente. Si desde el otro lado de la Tierra encuentro una superficie que parece tener exactamente el azul de usted y que usted nunca ha pintado, no le voy a decir dónde está hasta que termine su primera capa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Chamo-me Bento Santiago, do romance Dom Casmurro. Na lista que recebi, dos 6.543 guarda-chuvas encontrados, só dois foram reclamados. Vou abrir um dos restantes sobre o seu continente enquanto pinta. Se alguém do outro lado da Terra reconhecer o contorno do lugar onde não há tinta, deixarei que reclame esse pedaço de terra em vez do guarda-chuva."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich heiße Lola, nach dem Film Lola von Rainer Werner Fassbinder. Die gelochten Pappkarten, die ich gesehen habe, waren an drei Stellen zusammengenäht. Ich werde zwei Karten mit Ihrer Farbe zusammenkleben und sie nach dem Trocknen auseinanderziehen. Hier sehe ich dann nur, welche Karte eingerissen ist. Ich fürchte, dass ich ausgerechnet die andere wegwerfen werde."
+    },
+    {
+      "voice": "Hélène",
+      "text": "D’ici, je ne retrouve plus mon empreinte. Je retire ma chaussure et j’en examine la semelle. Elle a un défaut qui permettrait de la reconnaître sans peine sur une photographie. Je vais demander à quelqu’un de me dessiner ce qu’il voit de l’autre côté de la terre, mais je ne lui dirai pas quel est ce défaut. Je ne lui dirai même pas qu’il doit chercher une empreinte de pied."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Uma mulher do outro lado da Terra acaba de reclamar o lugar que ficou por pintar. Peço-lhe que venha buscá-lo. Ela chega e pede-me que o feche para o poder levar debaixo do braço. Fecho o guarda-chuva, mas ela deixa-o no chão e continua à espera com o braço estendido."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich habe die Karten auseinandergezogen. An der scheinbar unbeschädigten Karte gehen einige Löcher jetzt nur noch in einer Richtung durch. Vom Rücken her kann ich die Nadel ganz hindurchschieben; von vorn stößt sie auf etwas Hartes. Ich lasse die zerrissene Karte liegen und fange an, bei den übrigen Karten auf die Richtung der Löcher zu achten."
+    },
+    {
+      "voice": "Don Lope",
+      "text": "He encontrado el mismo azul en una ladera del fondo del mar que usted no ha pintado. Bajé a ella y desprendí una piedra. La persona que mira desde el otro lado de la Tierra ve azul tanto el hueco como la piedra; cuando separo la piedra del hueco más de lo que mide mi mano abierta, deja de verla azul. Le daré las coordenadas de la ladera. Yo me quedo con la piedra."
+    },
+    {
+      "voice": "Don Lope",
+      "text": "A esta profundidad no he notado el eclipse. Quise devolver la piedra a su hueco antes de que se apagara el azul, pero allí ya no cabe ni la punta de mi uña. He palpado toda la extensión de la ladera que puedo alcanzar sin levantarme. Mi observadora sigue viendo con toda claridad el hueco del que saqué la piedra."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai reçu un dessin fait pendant l’éclipse. Je reconnais l’entaille de ma semelle, mais mon correspondant a fendu le papier à cet endroit au lieu d’y tracer un trait. Il n’a dessiné aucun contour autour de la fente. Je vais faire changer cette semelle avant de lui répondre. Je ne veux pas qu’il ait un jour sous les yeux le défaut qu’il a dessiné sans avoir vu ma chaussure."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich ziehe während der Finsternis einen Faden durch eines dieser Löcher. Als ich ihn zurückziehen will, sehe ich, wie sich die Karte durch ihr eigenes Loch auf die andere Seite zieht. Ich halte mitten im Vorgang an. Die Hälfte der Karte ist verschwunden, aber ich kann die Ränder sämtlicher Löcher noch ertasten."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Durante o eclipse ajudo a mulher a dobrar o lugar que veio buscar. Ela mete-o debaixo do braço, mas toda a terra fica aqui. Os moradores desse lugar saem à rua e, assim que atravessam a soleira, dão por si de novo dentro de casa, virados para a porta. A mulher ainda espera que eu lhe dê licença para ir embora."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Deixo-a partir. Ela desdobra o lugar à entrada da sua casa e os moradores daqui voltam a conseguir sair de casa, mas vão todos dar ao corredor dela. Agora, quando a mulher sai para comprar pão, só pode voltar para casa entrando primeiro em casa de um desses moradores. Pediu ao primeiro que apareceu que lhe escrevesse a sua morada."
+    },
+    {
+      "voice": "Don Lope",
+      "text": "Mi observadora ha venido hasta aquí después de ver aparecer el verde. Introduce la mano entera en el hueco donde yo solo encuentro roca. He puesto mi mano encima de la suya y no puedo seguirla. Me pide la piedra para devolverla a su sitio, pero prefiero conservarla: es la única cosa que hasta ahora he podido poner en su mano y volver a sacar de ella."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Le cordonnier a changé ma semelle. Je lui laisse la feuille fendue, à condition qu’il ne l’expose pas dans sa vitrine. Il l’utilise pour découper un patron de chaussure destiné à un autre client et prolonge la fente de quelques millimètres. En rentrant chez moi, je découvre que je dois défaire deux œillets de plus qu’autrefois pour sortir mon pied de ma chaussure. Je ne lui demanderai pas de modifier le patron de l’autre client."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich nähe an eines der Löcher in der verschwundenen Hälfte einen Knopf, den ich durch das Knopfloch meines Mantels stecke. Den sichtbaren Karton lasse ich auf dem Tisch liegen. Als ich mich am anderen Ende des Zimmers hinsetze, höre ich die Pappe auf dem Tisch knicken. Ich bleibe sitzen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a painter who has been given a continent as a canvas. I have spent forty years mixing a blue that will be visible only from the other side of the earth. I am about to apply the first coat. You may walk anywhere on it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I cover the continent with my blue, taking care not to touch Hélène's footprint or the umbrella. I discover to my delight that the backs of my teeth are now blue. I didn't paint those. I ask the earth to turn once, slowly; I am going to look at the colour from ten thousand different places."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "For the first time in my career I can pick up a colour without picking up the material I painted. I shall not paint a second coat. Instead I ask the moon to pass between us and the sun, and watch which parts of the colour refuse to go dark."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I extend the eclipse for just this continent, so that the lady can walk into the daylight without losing what she carries. On the far side of the earth my blue has become a remarkably ugly green. I like it enormously. I put both colours up for sale, but will sell neither without the other."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have decided to keep both colours. I announce to my gallery that all visitors may enter through the other side of the painting. I will be the first to try."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "De stoel is in mijn atelier gebleven. U mag hem meenemen."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "Je voudrais garder la couleur de l'ancienne semelle, mais pas la semelle elle-même."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Don Lope",
+      "text": "Vorrei sedermi sulla pietra mentre l'altra custode cerca il fondo."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bento Santiago",
+      "text": "我想借用那扇门的门槛。"
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Don Lope",
+        "lang": "it",
+        "line": "Registro della cava: una pietra, due custodi. Uno può infilare la mano nella cavità da cui è stata estratta; l'altro può sedervisi sopra. Per dichiarare la cavità aperta basta una firma; per dichiararla chiusa ne occorrono due.",
+        "translation": "Quarry register: one stone, two custodians. One can put a hand into the cavity from which it was extracted; the other can sit on top of it. To declare the cavity open, one signature is enough; to declare it closed, two are required."
+      },
+      {
+        "id": "P2",
+        "voice": "Lola",
+        "lang": "nl",
+        "line": "Voor het herstellen van uw jas hebben wij de rugleuning nodig van de stoel waarop u zat toen de scheur ontstond. De jas mag u thuislaten.",
+        "translation": "To repair your coat, we need the backrest of the chair on which you were sitting when the tear occurred. You may leave the coat at home."
+      },
+      {
+        "id": "P3",
+        "voice": "Bento Santiago",
+        "lang": "zh",
+        "line": "失物招领\n拾到：某扇门的另一边。\n门仍在原址。失主如果无法亲自前来领取，可以请一位从未走过这扇门的人代领。",
+        "translation": "Lost and found\nFound: the other side of a certain door.\nThe door remains at its original address. If the owner cannot come in person to claim it, they may ask someone who has never walked through this door to claim it on their behalf."
+      },
+      {
+        "id": "P4",
+        "voice": "Hélène",
+        "lang": "fr",
+        "line": "Au service des retouches, nous ne conservons que les morceaux de papier découpés, jamais les dessins corrigés. Si vous reconnaissez parmi ces morceaux un défaut de votre ancienne chaussure, veuillez nous montrer comment vous retirez votre chaussure actuelle.",
+        "translation": "In the corrections department, we keep only the pieces of paper that have been cut out, never the corrected drawings. If you recognize among these pieces a defect in your old shoe, please show us how you take off your current shoe."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Don Lope",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bento Santiago",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "nl",
+  "line": "Voor het herstellen van uw jas hebben wij de rugleuning nodig van de stoel waarop u zat toen de scheur ontstond. De jas mag u thuislaten.",
+  "translation": "To repair your coat, we need the backrest of the chair on which you were sitting when the tear occurred. You may leave the coat at home."
+}
