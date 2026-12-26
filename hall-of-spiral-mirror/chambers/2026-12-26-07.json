@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T07:00:00.000Z",
+  "summonedAt": "2026-12-26T07:05:24.733Z",
+  "summonedAtLocal": "2026-12-26T14:05:24.733+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Irene",
+    "Veda",
+    "Barrett",
+    "Verónica"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Irene",
+      "text": "Mi chiamo Irene, da Europa ’51. Nel mio occhio destro, il rosso che vedo sott’acqua indica la profondità, non il colore degli oggetti. Ho portato una lastra trasparente sulla quale abbiamo inciso le quote di un fondale; l’incisione si interrompe lungo un bordo irregolare, dove non siamo riusciti a misurare. Guardo il giardino attraverso la lastra. Vorrei vedere una radice crescere da una parte all’altra di quel bordo, senza aggiungere una sola misura alla lastra."
+    },
+    {
+      "voice": "Veda",
+      "text": "Me llamo Veda, de la película Mildred Pierce. Cuando unas gafas llevan un año en nuestro depósito sin que nadie las reclame, al mirar por ellas veo lo que está viendo en ese instante la persona que las perdió. Me he quedado con unas de montura azul; ayer vi a su dueña probarse unas nuevas frente a un espejo. Coloco las gafas azules sobre la mesa, con los cristales hacia el jardín. Quiero conseguir que esa mujer vea este jardín desde su casa. No quiero pedirle que venga a buscar las gafas."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Barrett",
+      "text": "Je m’appelle Barrett, du film The Servant. Lorsque je superpose deux cartons perforés, la lumière qui traverse deux trous superposés me montre ce qui occupera demain l’endroit que je regarde. J’ai apporté mon jeu de cartons cousus avec du fil blanc. Certaines paires de trous se rejoignent seulement si je tords les cartons au risque de les déchirer. Je voudrais trouver deux manières différentes de plier ce jeu pour voir la même branche du jardin, mais à des étapes différentes de sa croissance."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Ich heiße Verónica, aus dem Film La mujer sin cabeza. Wenn ich durch Bernstein sehe, kann ich nur dort scharf stellen, wo etwas darin eingeschlossen ist. In meiner Platte steckt eine Mücke; durch den freien Rand kann ich nicht einmal meine eigene Hand erkennen. Ich halte die Platte so, dass die Mücke vor einem kahlen Zweig liegt. Durch den freien Rand möchte ich ein Tier sehen und ihm zusehen, bis es von selbst aus dem Bild läuft."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Seit der Garten gedreht worden ist, sehe ich neben der eingeschlossenen Mücke eine kleine Spinne auf dem Zweig. Sie läuft auf den freien Teil des Bernsteins zu. Ich könnte meine Platte nachführen, halte sie aber still. Veda, kannst du von der Seite zusehen? Sag mir bitte nur, ob die Spinne sich noch bewegt, wenn ich sie nicht mehr sehe, nicht wohin sie läuft."
+    },
+    {
+      "voice": "Veda",
+      "text": "Sí, Verónica, sigue moviéndose. Sostengo sólo uno de mis cristales delante del ojo izquierdo. Veo las manos de la mujer sobre el mantel de su casa. En el mantel hay una franja de nieve que reconozco de debajo de esta mesa. La mujer la frota con la palma, se mira la mano seca y prueba a frotar con la otra. Le estoy haciendo dudar de sus manos cuando lo único que quería era enseñarle el jardín."
+    },
+    {
+      "voice": "Irene",
+      "text": "Dopo che il giardino è stato girato, una radice sottile spunta dalla terra sul lato che abbiamo rilevato. Vedo la sua ombra al di là dell’ultima incisione. Se allontano la lastra dall’occhio, l’ombra attraversa il bordo anche nel senso inverso, mentre la radice non si muove affatto. Appoggio la lastra contro il tavolo per non poter più ottenere il risultato che desidero muovendo la mano. Veda, la donna ha visto qualcuno deporre la neve sulla tovaglia, o l’ha scoperta già lì?"
+    },
+    {
+      "voice": "Barrett",
+      "text": "Depuis que le jardin a été tourné, j’ai réussi à voir la même branche dans deux trous. Je la reconnais à une petite blessure en forme de V dans l’écorce. Dans un trou, je vois le bourgeon fermé. Dans l’autre, je vois l’endroit où il devrait se trouver, avec une tache plus claire sur l’écorce. Je ne sais pas si je vois la branche avant l’apparition du bourgeon ou après sa chute. Irene, si tu regardes la branche maintenant, sans ta plaque, est-ce qu’elle porte déjà un bourgeon au-dessus de cette blessure ?"
+    },
+    {
+      "voice": "Veda",
+      "text": "Irene, la nieve ya estaba allí cuando me puse el cristal. He sacado el otro cristal de la montura azul y lo he puesto debajo del vaso del esqueje. Ahora veo por el primero que la mujer ha descubierto un tallo en el fondo de su propio vaso de agua. Lo ha levantado hasta la altura de sus ojos y he visto reflejado en el fondo mi ojo izquierdo. He bajado las gafas. Quiero que ella vea el jardín; no que se entere de que llevo meses viendo su casa."
+    },
+    {
+      "voice": "Barrett",
+      "text": "Je retrouve les deux images en pliant mes cartons, mais je n’arrive plus à plier le jeu à mi-chemin entre les deux positions. Mon pouce se retrouve de l’autre côté du carton sans que j’aie senti passer le bord. Je viens d’essayer très lentement : le bord est toujours intact et je ne sais pas où est passé le mouvement de ma main. Je pose le jeu à côté du verre. Je n’ai pas envie de prendre le morceau qui grandit dans l’eau avant de savoir ce que je ferais de ce mouvement si on me le rendait."
+    },
+    {
+      "voice": "Irene",
+      "text": "Barrett, senza la lastra vedo un germoglio sopra la V, ma è appiattito contro la corteccia; se lo guardo dall’altra parte del ramo non lo vedo più. La punta della mia radice intanto è arrivata esattamente sotto l’ultima incisione e quella linea me la nasconde. Potresti guardarla di profilo, senza i tuoi cartoni? Non voglio soltanto sapere dove arriverà la punta. Vorrei sapere se, mentre attraverso il vetro non la vedo, resta attaccata al resto della radice."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Ich halte die Bernsteinplatte an das Glas, um zu sehen, ob der Zweig einen Spinnfaden mitgebracht hat. In einem Stück der Platte, durch das ich bisher nichts scharf sehen konnte, erscheint tatsächlich ein feiner Faden. Ich ziehe die Platte zurück, und er bewegt sich mit ihr. Veda, danke für deine Antwort. Jetzt wüsste ich gern, ob dieser Faden schon in meinem Bernstein war, bevor du die Spinne hast weglaufen sehen."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Ich halte die Platte vor die Ansicht unter dem Tisch, die du mir dort gelassen hast. An der Stelle mit dem Faden sehe ich die Spinne wieder; im freien Teil des Bernsteins bleibt von ihr nur noch ein dunkler Fleck, der weiterwandert, bis auch er außerhalb der Platte ist. Ich weiß nicht, ob der Fleck noch dieselbe Spinne war. Normalerweise markiere ich auf dem Bernstein jede Stelle, an der ich scharf sehen kann, mit einem kleinen Strich. Den Faden zeichne ich diesmal nicht ein."
+    },
+    {
+      "voice": "Barrett",
+      "text": "Irene, je me suis baissé pour regarder ta racine de profil dans la vue sous la table. Je vois la pointe s’allonger derrière l’incision ; elle reste attachée par une partie très mince au reste de la racine. Je suis monté sur l’échelle. Au plafond, le bourgeon au-dessus de la V est toujours plaqué contre l’écorce, comme tu l’as vu. Dans la vue qui est restée en bas, je le vois en relief sans regarder par un seul trou. J’ai cherché une marche d’où je pourrais voir les deux à la fois et je n’en trouve pas. Je laisse mes cartons sur la table pour ne pas recommencer à déplacer une image jusqu’à ce qu’elle coïncide avec l’autre."
+    },
+    {
+      "voice": "Veda",
+      "text": "Verónica, vi moverse las patas de la araña, pero no vi ningún hilo. He puesto el cristal suelto sobre la vista del jardín que ha quedado debajo de la mesa. Por el cristal de la montura veo que la mujer ha acercado su vaso a la ventana; ahora se distingue todo el jardín en el agua. Acaba de buscar en su teléfono el horario de nuestro depósito. Si reclama las gafas, los cristales dejarán de funcionar así. Dejo el cristal suelto aquí y me llevo la montura con el otro. Si la mujer viene, pienso decirle que no hemos encontrado el par completo."
+    },
+    {
+      "voice": "Irene",
+      "text": "Grazie, Barrett. Salgo a vedere il giardino al soffitto, ma lassù non so riconoscere la mia radice: è il bordo dell’incisione che mi permetteva di identificarla, non la sua forma. Tornata sotto il tavolo, vedo per la prima volta il tratto cresciuto oltre l’incisione; è abbastanza lungo da poterlo prendere tra due dita. Rinuncio a misurarne la lunghezza. Lascio qui la lastra, fissata al tavolo, e quando riprenderò il lavoro sul fondale dovrò trovare un modo di chiedere agli altri rilevatori un tratto di costa che non compare su nessuna delle nostre carte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a maker of lenses to whom the whole earth is a transparent block, and I am the little opaque inclusion that spoils every lens I make. One being, not two. I have set a transparent table in the hall, and beneath it a garden that remains in winter until somebody looks through an object they have brought."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Under each of your objects the snow has begun to melt in a different direction: I lift the whole garden and turn it sideways without moving the snow, because I want to know whether its first flower will have a front or a back."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have taken a cutting of the branch without cutting the branch: the cutting is exactly the interval between Barrett’s two views. I put it in a glass of water on the table; the water level rises as though something were growing down into it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have removed the garden from beneath the table and installed it against the ceiling. Where the garden was, I have left the four separate views of it exactly in place; I shall hang a little ladder between the roots in the ceiling and their shadows under the table, and see where its rungs first begin to wear."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The lowest two rungs are worn smooth on their undersides, though nobody climbed that way. I shall keep this ladder in its present position and make a second one from lenses with no front and no back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Barrett",
+      "text": "I would like a seat close enough to see the spots on her nails; I hope the puppeteer leaves enough space between her gestures."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Verónica",
+      "text": "I shall listen for the bell rather than turn the amber around."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Veda",
+      "text": "I wonder whether the new glasses can keep an appointment even if the garden cannot."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene",
+      "text": "One of my lenses may be ground with a notebook that never opens."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Irene",
+        "lang": "fr",
+        "line": "Ma petite-fille découvrit en mer un haut-fond qui disparaissait chaque fois qu’elle achevait son relevé. À son troisième passage, elle demanda à son frère de noter la dernière profondeur dans un carnet sans jamais lui donner le chiffre. Ils s’y donnaient rendez-vous tous les étés. Après la mort de son frère, elle demanda à son neveu de rester à terre avec le carnet pendant qu’elle allait y pêcher.",
+        "translation": "My granddaughter discovered a shoal at sea that disappeared each time she completed her survey. On her third pass, she asked her brother to write the last depth in a notebook without ever giving her the number. They met there every summer. After her brother’s death, she asked her nephew to remain ashore with the notebook while she went fishing there."
+      },
+      {
+        "id": "P2",
+        "voice": "Veda",
+        "lang": "pt",
+        "line": "Uma mulher trouxe ao balcão da minha neta os óculos que acabara de comprar e pediu que fossem registados como perdidos. Aos domingos queria ver outro jardim no fundo do copo de água. A minha neta perguntou-lhe em que dias da semana e a que horas admitia que os funcionários lhe vissem a casa.",
+        "translation": "A woman brought the glasses she had just bought to my granddaughter’s counter and asked for them to be registered as lost. On Sundays she wanted to see a different garden at the bottom of her glass of water. My granddaughter asked her on which days of the week and at what hours she would allow the employees to see her home."
+      },
+      {
+        "id": "P3",
+        "voice": "Barrett",
+        "lang": "fr",
+        "line": "Ma petite-fille fabrique des marionnettes. Elle a trouvé au fond du verre le mouvement que mon pouce ne savait plus faire. Elle l’a donné à la main gauche d’une dame en bois. Au début de la pièce, pendant que la dame ôte son gant, on a le temps de voir les petites taches peintes sur ses ongles.",
+        "translation": "My granddaughter makes puppets. She found at the bottom of the glass the movement my thumb no longer knew how to make. She gave it to the left hand of a wooden lady. At the beginning of the play, while the lady removes her glove, there is time to see the little spots painted on her fingernails."
+      },
+      {
+        "id": "P4",
+        "voice": "Verónica",
+        "lang": "zh",
+        "line": "我孙女把琥珀上没刻线的那一角切下来，嵌在幼儿园的门上。放学时她站在门里，看见孩子们一个接一个消失在琥珀的边缘；次日早晨她站在同一处等孩子们来上学，看见的却仍然是一排远去的后脑勺。她给门装了一只铃，只有孩子进门的时候才响。",
+        "translation": "My granddaughter cut off the corner of the amber that had no engraved lines and set it into the door of a kindergarten. At dismissal she stood inside the door and saw the children disappear one after another at the edge of the amber; the next morning she stood in the same place waiting for the children to come to school, but what she saw was still a row of receding backs of heads. She fitted the door with a bell that rang only when children came in."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Barrett",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Verónica",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Veda",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "Ma petite-fille fabrique des marionnettes. Elle a trouvé au fond du verre le mouvement que mon pouce ne savait plus faire. Elle l’a donné à la main gauche d’une dame en bois. Au début de la pièce, pendant que la dame ôte son gant, on a le temps de voir les petites taches peintes sur ses ongles.",
+  "translation": "My granddaughter makes puppets. She found at the bottom of the glass the movement my thumb no longer knew how to make. She gave it to the left hand of a wooden lady. At the beginning of the play, while the lady removes her glove, there is time to see the little spots painted on her fingernails."
+}
