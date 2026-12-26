@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T13:00:00.000Z",
+  "summonedAt": "2026-12-26T13:00:50.019Z",
+  "summonedAtLocal": "2026-12-26T20:00:50.019+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Scottie",
+    "Hester",
+    "Julien Sorel",
+    "Georgina"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Scottie",
+      "text": "Sono Scottie. Ho preso il nome da Vertigo. Vedo benissimo il pavimento dove qualcuno ha già messo un piede, anche dopo che l’ha tolto. Il resto mi appare liscio allo stesso modo, anche dove non riesco a capire se c’è davvero un pavimento. Non vorrei che il primo a ballare fosse anche il primo a scoprirlo."
+    },
+    {
+      "voice": "Hester",
+      "text": "Soy Hester. Tomé el nombre de The Deep Blue Sea. En el lugar de una de las sillas veo un insecto de lado. Una raya negra le cruza una pata, pero al agacharme veo que la raya está mucho más cerca de mí que el insecto. Quisiera ver qué tiene agarrado con esa pata. Para verlo bien tendría que poner el ojo donde tú quieres comprobar si se puede poner el pie."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Je suis Julien Sorel. J'ai emprunté le nom au Rouge et le Noir. J'ai déroulé à terre deux cartons percés de trous et cousus ensemble. Quand je pose le pied sur le premier, le second se soulève. Mais si je rencontre un trou avec le bout de ma chaussure, le second carton ne se soulève pas et je reste tout de même debout. J'aimerais savoir si quelqu'un me regarde danser alors que moi, je ne sens pas le poids de mon corps."
+    },
+    {
+      "voice": "Georgina",
+      "text": "Ich bin Georgina. Den Namen habe ich aus The Cook, the Thief, His Wife & Her Lover. Sobald ich an der Stelle vorbeikomme, wo einer der Stühle stand, spüre ich in meiner rechten Hand das Gewicht eines zusammengefalteten Regenschirms. Die Hand ist leer. Ich werde das Gewicht nur los, wenn ich mich hinsetze, die Hand neben mich lege und wieder aufstehe. Das geht auch ohne Stuhl. Wenn ich hier mit jemandem tanze, möchte ich ihm sagen können, ob ich gerade seine Hand halte oder bloß das Gewicht von etwas spüre, das jemand anderes hat liegen lassen."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "J'ai laissé mes chaussures à trois mètres de la grande paire et je suis retourné sur les cartons pieds nus. Les trous sont assez petits pour que seul le bout du gros orteil puisse y entrer. Je peux avancer tout le pied en passant par l'un de ces trous sans soulever le carton suivant. Scottie, ne me montre pas où tu vois le sol. Dis-moi seulement si la surface que tu vois s'est agrandie depuis que j'ai quitté mes chaussures."
+    },
+    {
+      "voice": "Scottie",
+      "text": "No, Julien. Da quando sei scalzo non si è aggiunta altra superficie. Nelle impronte delle tue scarpe vedo ora persino i sassolini che erano rimasti attaccati alle suole, ma non distinguo il posto dove sei arrivato. Preferisco che tu continui. Se ti chiedessi di fermarti per sapere dove sei, non saprei mai perché prima non ti vedevo."
+    },
+    {
+      "voice": "Georgina",
+      "text": "Ich habe mich an die alte Stelle gesetzt, den Schirm abgelegt und dabei meinen rechten Schuh ausgezogen. Beim Aufstehen spürte ich den Schuh immer noch am Fuß. Ich sehe ihn dort liegen, und ich kann sogar das Futter sehen, wo sonst meine Ferse ist. Beim Gehen spüre ich darunter keinen wechselnden Druck mehr. Ich möchte nicht, dass mir jemand den Schuh nachträgt. Ich will erst wissen, ob ich auf diese Weise auch im Sitzen noch das Gehen spüren kann."
+    },
+    {
+      "voice": "Hester",
+      "text": "Me he tumbado de lado junto a uno de mis zapatos. Lo que el insecto tiene agarrado parece ser el extremo de otra pata. Veo dónde se tocan las dos, pero para ver de qué cuerpo sale la segunda pata tengo que desplazar un poco la cabeza y entonces dejo de ver el contacto. Llevo un rato haciendo ese movimiento tan corto. Todavía no sé cuántos insectos estoy mirando."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "Je fais maintenant défiler les cartons sous mes pieds qui restent au même endroit. Suivant la disposition des trous, je sens tout le poids de mon corps sur le pied gauche, puis sur le droit, ou sur aucun des deux. Cela me suffit pour avoir envie de continuer à danser. Je ne veux pas encore regarder dans les miroirs de la reine. Pour le moment je tiens à ne pas savoir si mes genoux bougent."
+    },
+    {
+      "voice": "Hester",
+      "text": "Me he acercado a uno de los zapatos grandes. En su espejo veo las dos patas separadas y en el suelo las sigo viendo juntas. Ahora tengo las dos vistas a la vez sin tener que mover la cabeza. Estoy intentando ponerme en pie sin perder ninguna de las dos. He descubierto que puedo enderezar la espalda bastante más de lo que creía si mantengo la mandíbula casi pegada al zapato."
+    },
+    {
+      "voice": "Georgina",
+      "text": "Ich sitze wieder und habe drei Finger in den ausgezogenen Schuh gesteckt. Ich lasse ihn mit der Hand über den Boden gehen. Dabei spüre ich an der rechten Fußsohle wieder den wechselnden Druck. Als ich im Schuh die Finger spreizte, spürte ich drei meiner Zehen auseinandergehen; ich sah nach, und die Zehen lagen still nebeneinander. Ich versuche jetzt, mit dem linken Fuß den Takt der Hand aufzunehmen, ohne mit der Hand den Takt des Fußes aufzunehmen."
+    },
+    {
+      "voice": "Scottie",
+      "text": "Ho messo un piede nudo nell’impronta lasciata dalla mia scarpa. Spostando il peso dal tallone alle dita vedo aumentare di molto la profondità di tutte le irregolarità dell’impronta. Sotto il tallone vedo un avvallamento di mezzo metro, eppure sento ancora il pavimento contro la pelle. Sto imparando a non sollevare il tallone quando vedo il pavimento allontanarsi da esso."
+    },
+    {
+      "voice": "Julien Sorel",
+      "text": "J'ai trouvé une suite de trous où je ne parviens pas à passer d'un pied à l'autre : je dois faire un mouvement du pied droit pendant que j'ai encore tout mon poids dessus. J'ai essayé de percer un trou supplémentaire pour y parvenir. Puis j'ai préféré remettre de côté les cartons intacts. Je voudrais les garder pour quelqu'un dont je ne connais pas encore la façon de se tenir debout."
+    },
+    {
+      "voice": "Scottie",
+      "text": "Ho fatto mezzo giro senza staccare il tallone. L’avvallamento mi è parso girare più in fretta del mio corpo. Quando mi sono fermato, sul fondo ho continuato a vedere gli stessi tre sassolini passarmi davanti a intervalli regolari. Ho provato a sedermi: li vedo ancora dalla posizione in cui sono. Mi piacerebbe ritornare qui domani senza dover rifare il mezzo giro per avere qualcosa che mi accompagni mentre ballo."
+    },
+    {
+      "voice": "Georgina",
+      "text": "Ich habe mir den rechten Schuh wieder angezogen. Im Stehen fällt es mir viel leichter, mit den Fingern einen anderen Takt zu klopfen als mit dem Fuß. Jetzt spüre ich dabei aber nur noch die Finger und nicht mehr die drei Zehen. Ich habe den Schuh wieder ausgezogen und an die Stelle des fehlenden Stuhls gestellt. Wenn morgen jemand im Saal die verlorenen Sachen einsammelt, möchte ich ihn nicht zurückhaben. Ich konnte so lange mit diesem Schuh gehen und wusste nicht, dass ich etwas anderes damit tun konnte."
+    },
+    {
+      "voice": "Hester",
+      "text": "No he conseguido ponerme de pie. Sí he podido pasar las dos piernas de un lado del zapato al otro sin dejar de ver las patas del insecto en el suelo y en el espejo. He necesitado apoyar un codo en el lugar donde un instante antes tenía el talón. Quisiera bailar mañana sin repetir ese movimiento y sin dejar de mirar lo mismo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a queen who has had the eastern half of the moon carved into a ballroom, and the moon's uncarved half, one being. It is a holiday. I have abandoned the court, taken four chairs out of the room, and come back to see how people will dance when there is no orchestra."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have stepped into the ballroom with two pairs of shoes, one pair fitted to my feet and one pair much too large. I want to see what a dance would look like if the shoes, rather than the dancers, were required to maintain the distance of three metres. I have left the extra pair in the middle of the floor."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have danced half a turn with my feet standing still and watched the far edge of the moon come round the window. I am going to put two mirrors in the shoes I left in the middle, solely because I like seeing the ballroom from ankle height. I will not move the shoes. Hester, you could look in one if you wished."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have removed my own shoes. I tried dancing with them by moving the moon under both pairs, but it was very boring: whenever I looked out the window the landscape always repeated the same movement. I am now learning Georgina's two rhythms. I can make the eastern half turn at a different rate from the western half, but I keep accidentally copying her fingers with my toes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I will leave both halves rotating as they are. I have instructed the court to postpone the official holiday until the day on which the two halves happen to coincide again. No one should wait for that day before dancing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hester",
+      "text": "The court has no authority to tell her that."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georgina",
+      "text": "I will pay the clerk for as long as the shoe is dancing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Scottie",
+      "text": "I shall commission a broom with a transparent handle so I can watch the angle without interrupting the cleaner."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Julien Sorel",
+      "text": "I am going to put your cards at the entrance to the ballroom myself."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hester",
+        "lang": "es",
+        "line": "Para enseñarle este baile a una niña que mida la mitad que yo, dejen el espejo a la misma altura. No le digan que yo no conseguí ponerme de pie.",
+        "translation": "To teach this dance to a girl who is half as tall as I am, leave the mirror at the same height. Do not tell her that I was unable to stand up."
+      },
+      {
+        "id": "P2",
+        "voice": "Julien Sorel",
+        "lang": "fr",
+        "line": "Cartons de danse à emporter. Une suite de trous correspond à un pas que je n'ai pas réussi à faire. Je ne l'ai pas signalée, car je ne veux pas qu'un enfant apprenne en arrivant que ce pas est difficile.",
+        "translation": "Dance cards to take away. A sequence of holes corresponds to a step that I did not manage to do. I have not marked it, because I do not want a child to learn on arriving that this step is difficult."
+      },
+      {
+        "id": "P3",
+        "voice": "Scottie",
+        "lang": "sv",
+        "line": "Till den som städar salen: Tre småstenar kretsar under mitt skoavtryck. Om du lyckas sopa upp dem, visa nästa danslärare i vilken vinkel du höll kvastskaftet. Småstenarna behöver du inte spara.",
+        "translation": "To the person who cleans the hall: Three pebbles are revolving beneath my shoeprint. If you manage to sweep them up, show the next dance teacher at what angle you held the broom handle. You do not need to keep the pebbles."
+      },
+      {
+        "id": "P4",
+        "voice": "Georgina",
+        "lang": "de",
+        "line": "Fundstück: ein rechter Schuh. Die Eigentümerin tanzt noch darin, obwohl sie ihn nicht trägt. Abholung frühestens nach ihrem letzten Schritt. Wir wissen nicht, wie wir diesen feststellen sollen.",
+        "translation": "Found item: one right shoe. The owner is still dancing in it, although she is not wearing it. Collection no earlier than after her last step. We do not know how we are to ascertain that step."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hester",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Georgina",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Scottie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Julien Sorel",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "sv",
+  "line": "Till den som städar salen: Tre småstenar kretsar under mitt skoavtryck. Om du lyckas sopa upp dem, visa nästa danslärare i vilken vinkel du höll kvastskaftet. Småstenarna behöver du inte spara.",
+  "translation": "To the person who cleans the hall: Three pebbles are revolving beneath my shoeprint. If you manage to sweep them up, show the next dance teacher at what angle you held the broom handle. You do not need to keep the pebbles."
+}
