@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T22:00:00.000Z",
+  "summonedAt": "2026-12-26T22:02:06.448Z",
+  "summonedAtLocal": "2026-12-27T05:02:06.448+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Robert Ledgard",
+    "Marcello Clerici",
+    "Verónica",
+    "Sophie"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Robert Ledgard",
+      "text": "Me llamo Robert Ledgard, de La piel que habito. Tengo un fragmento de ámbar en el que una pata resulta visible a simple vista, pero necesito otra escala para ver lo que la sujeta. Me gustaría que dieras una cuchilla a esa criatura antes de enseñarle el hielo. Quiero saber si puede aprender a distinguir dos lugares de su cuerpo que están a punto de tocar una superficie que todavía no percibe."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Je m'appelle Marcello Clerici, du Conformiste. J'ai vu deux montagnes dont on a fait un relevé sous la mer. Là où cessent les mesures, il y a encore une surface, beaucoup plus lisse que les montagnes. Je voudrais que la créature apprenne à s'arrêter à cet endroit précis, alors que mes propres patins continueraient sans difficulté. Je ne sais pas pourquoi je veux qu'elle puisse sentir une différence que je ne sens pas moi-même."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Verónica",
+      "text": "Me llamo Verónica, de La mujer sin cabeza. En el depósito de objetos perdidos que conozco se recogieron 1.291 piezas de calzado en un año; sólo se reclamaron seis. No marcaría los patines con el nombre de la criatura. Si pierde uno, quisiera estar presente cuando tenga que distinguirlo entre cien patines por el desgaste que le ha causado su propio pie."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Ich heiße Sophie, aus La Cérémonie. Ich kenne miteinander vernähte Lochkarten, bei denen hinter einem Loch oft eine ungelochte Stelle liegt. Ich möchte die beiden Schlittschuhe so verbinden, dass stets eine Kufe vom Eis abgehoben wird, sobald die andere es berührt. Lass das Wesen eine Weile so fahren. Wenn wir die Verbindung lösen, möchte ich wissen, ob es überhaupt merkt, dass es zum ersten Mal auf beiden Kufen steht."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Je voudrais peser la créature pendant votre course. Je peux installer une balance sous chacune des deux glaces, mais les deux mesures seront séparées par le temps nécessaire à la formation d'une mer. Il se pourrait que je lise zéro sur les deux balances si la créature a simplement transféré son poids au bon moment. Et pourtant j'aurais très peur qu'elle me heurte."
+    },
+    {
+      "voice": "Verónica",
+      "text": "Voy a salir por la puerta que da a una época en que ese mar ya está formado. Si encuentro uno de los patines abandonado en la orilla, no se lo devolveré todavía a nadie. Primero quisiera levantarlo unos centímetros y que me dijeras si la criatura se cae durante vuestra carrera. Necesito saber si tengo delante un objeto perdido."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Verónica, heb ihn ruhig an. Aber ich möchte dabei die Verbindung zwischen den beiden Kufen in der Hand halten. Wenn du den Schlittschuh anhebst und wieder absetzt, dauert das für dich ein paar Sekunden. Was geschieht, wenn bei mir zwischen diesen beiden Bewegungen Millionen Jahre vergehen? Ich habe Angst, dass ich zu Lebzeiten nicht mehr aufhören kann, deinen Schlittschuh festzuhalten."
+    },
+    {
+      "voice": "Robert Ledgard",
+      "text": "Sophie, yo cortaría la unión a un centímetro de tus dedos antes de que Verónica levantara el patín. Te dejaría el extremo que estás sujetando. Me inquietaría descubrir que la criatura sigue teniendo dificultades para mover una pierna y que puede moverla por fin cuando tú abres la mano para tirar ese trocito a la basura."
+    },
+    {
+      "voice": "Robert Ledgard",
+      "text": "Quiero verla quitarse los patines. Pondría un solo banco que no pueda trasladarse a otra época, y le pediría que se sentara y me enseñara las plantas de los dos pies al mismo tiempo. En mi fragmento de ámbar puedo examinar todas las patas de un animal en la misma fecha. Espero no tener que hacer lo mismo con tu criatura."
+    },
+    {
+      "voice": "Verónica",
+      "text": "En mi depósito no existe un formulario en que un objeto pueda declarar lo que ha perdido. Voy a sentar a la meta en el lugar de los reclamantes y a enseñarle los patines que nadie ha venido a recoger. Si reconoce alguno, no sé qué pregunta hacerle para comprobar que es suyo. Nunca ha sentido el contacto que me serviría para verificarlo."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Gardien, ne fais pas refaire la glace avant la prochaine course. J'aimerais suivre un patineur ordinaire sur cette patinoire. S'il trébuche à plusieurs reprises là où je n'arrive à relever aucune trace, je ferai le relevé de ses chutes. Je voudrais pouvoir montrer à la ligne d'arrivée le trajet de la créature sans envoyer d'autres patineurs à l'hôpital."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Robert, ich habe dir die Verbindung durchschneiden lassen. Ich konnte das kurze Stück auf den Boden fallen lassen, aber ich kann den Daumen nicht von der Stelle wegbewegen, an der er darauf gedrückt hat. Das Rennen ist schon vorbei. Ich hätte jetzt gern einen Handschuh, damit ich nicht mehr zusehen muss, ob sich der Daumen endlich bewegt."
+    },
+    {
+      "voice": "Robert Ledgard",
+      "text": "Sophie, te traeré una manopla muy ancha. No quiero que te acostumbres a meter el pulgar en un sitio hecho a la medida de su posición actual. Tampoco le dibujaré una marca en la piel al animal largo para saber cuánto se ha desplazado. Me gustaría verlo quedarse dormido de cansancio mientras los espectadores aún discuten si ha empezado a moverse."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Robert, ich ziehe deinen Fäustling an, lege die Hand auf das lange Tier und lasse mich von ihm mitnehmen. Wenn ich dich morgen bitte, mir den Mantel zuzuknöpfen, möchte ich, dass du es tust, ohne mir vorher den Fäustling auszuziehen."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Sophie, je veux bien t'accompagner. Je garde un pied sur l'animal et l'autre sur la glace. Au bout de quelques minutes, je me rends compte que mes genoux ont travaillé différemment, mais que la distance entre mes pieds n'a jamais changé. J'ai peur de retirer le pied que je crois avoir posé sur la glace. Il faut que j'apprenne à descendre avant que nous allions plus loin."
+    },
+    {
+      "voice": "Verónica",
+      "text": "He llevado al depósito los dos patines que ha rechazado el animal. Pasado cierto tiempo podemos disponer de los objetos que nadie reclama; no tenemos en cuenta si alguien los ha rechazado expresamente. A él le preguntaré si me permite dárselos a otro. Si se niega, los dejaré ocupar sitio en el estante; quiero saber cómo reaccionará el encargado cuando el depósito esté lleno de cosas que nadie ha aceptado y que tampoco podemos entregar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the keeper of a menagerie whose gates open into every age of the universe. Today I have decided to teach a creature that has never seen a surface how to skate. The ice extends from here to the first star."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I give it two enormous blades, each of which can ride a different astronomical epoch. It is already skating, but I have discovered that one blade is standing on the ice of a sea not yet formed. I am going to race it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I lose the race. The creature can leap from a period of history to another so rapidly that there is no continuous trace on any of the ice. I have brought the finish line back from the end of the universe, and it is furiously complaining that nobody has touched it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have turned the finish line into a long thin animal in its own right. It wants to learn to skate too. It refuses both skates and tries to slide sideways along itself; the spectators can no longer agree on the end of the race."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I buy the finish animal its own unmeasured rink. It is a frozen lake circling an entire galaxy, but it can enter from only one point. I sit beside it and refuse to start the next race."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "I have ordered trousers in three pieces for a customer who hasn't come into the room yet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "I will have one coat made without any distinction between the hands it must admit."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Verónica",
+      "text": "I shall bring the shelf to the lake; the animal has a surprisingly long reach."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Robert Ledgard",
+      "text": "I was about to employ someone to measure the distance it has moved. I have sent him home."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Robert Ledgard",
+        "lang": "it",
+        "line": "La pista è chiusa al pubblico. L’animale si è addormentato con una parte del corpo ancora fuori dal cancello. Le uniche tracce che abbiamo trovato sul ghiaccio sono quelle di chi ha cercato di spostare quella parte.",
+        "translation": "The rink is closed to the public. The animal has fallen asleep with part of its body still outside the gate. The only traces we have found on the ice are those of whoever tried to move that part."
+      },
+      {
+        "id": "P2",
+        "voice": "Verónica",
+        "lang": "it",
+        "line": "Scheda per un paio di pattini mai indossati:\nProprietario: nessuno.\nDiritto di impedirne il ritiro: dell'animale che li ha rifiutati.\nIl rifiuto resta valido anche se l'animale non torna.",
+        "translation": "Record for a pair of skates never worn:\nOwner: no one.\nRight to prevent their collection: held by the animal that refused them.\nThe refusal remains valid even if the animal does not return."
+      },
+      {
+        "id": "P3",
+        "voice": "Marcello Clerici",
+        "lang": "it",
+        "line": "Ho aperto una sartoria all'ingresso. Misuro una gamba prima del giro e l'altra dopo. Ho smesso di cucire insieme le due gambe dei pantaloni da quando un cliente mi ha riportato quella destra dicendomi che la sinistra lo teneva ancora sulla pista.",
+        "translation": "I have opened a tailor's shop at the entrance. I measure one leg before the circuit and the other afterward. I have stopped sewing the two trouser legs together since a customer brought me back the right one, telling me that the left one was still keeping him on the rink."
+      },
+      {
+        "id": "P4",
+        "voice": "Sophie",
+        "lang": "de",
+        "line": "Bitte mach die Knopflöcher so groß, dass man den Mantel auch mit Fäustlingen zuknöpfen kann. Wir wissen noch nicht, wer von uns beiden im nächsten Winter Hilfe braucht.",
+        "translation": "Please make the buttonholes large enough that the coat can be buttoned up even while wearing mittens. We do not yet know which of the two of us will need help next winter."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Verónica",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Robert Ledgard",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Scheda per un paio di pattini mai indossati:\nProprietario: nessuno.\nDiritto di impedirne il ritiro: dell'animale che li ha rifiutati.\nIl rifiuto resta valido anche se l'animale non torna.",
+  "translation": "Record for a pair of skates never worn:\nOwner: no one.\nRight to prevent their collection: held by the animal that refused them.\nThe refusal remains valid even if the animal does not return."
+}
