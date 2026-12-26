@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T05:00:00.000Z",
+  "summonedAt": "2026-12-26T05:01:11.893Z",
+  "summonedAtLocal": "2026-12-26T12:01:11.893+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Morvern Callar",
+    "Vera",
+    "Titta Di Girolamo",
+    "Erika Kohut"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Morvern Callar",
+      "text": "Je m'appelle Morvern Callar, du film de Lynne Ramsay qui porte ce nom. Je travaille aux objets trouvés. Chaque fois que nous inscrivons un objet au registre, celui qui l'a perdu en oublie l'existence. Il se souvient du trajet, et parfois du geste qu'il a fait pour chercher l'objet dans sa poche. Sur plus de deux mille livres reçus l'année dernière, nous n'en avons rendu que trois. J'en possède un : il y a mon nom à l'intérieur, c'est moi qui l'ai inscrit au registre et je ne me souviens pas de l'avoir lu. Je voudrais retrouver quelqu'un qui m'a vue avec ce livre avant que je le perde."
+    },
+    {
+      "voice": "Vera",
+      "text": "Soy Vera, de La piel que habito. Vivo en el fondo del mar. En los barrios que el servicio hidrográfico nunca ha sondeado, todos los vecinos miden un metro y cuarenta, incluso los ancianos y los niños que ya saben andar. Cuando se mide la profundidad bajo sus casas, cada uno adquiere una estatura distinta. Tengo un vestido azul que cosimos mi hermana y yo y que las dos hemos usado sin tener que arreglarlo. Mañana van a sondear el fondo bajo su casa. Quiero que se lo ponga una vez más antes de que empiecen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Titta Di Girolamo",
+      "text": "Mi chiamo Titta Di Girolamo, da Le conseguenze dell'amore. Ho lavorato come preparatore al museo. Quando si asporta l'ambra intorno a un filo che vi è rimasto racchiuso, il filo conserva le forze che agivano su di esso, anche se ormai non è più fissato a niente. Mi sono portato a casa una scheggia con un filo lungo meno di un millimetro; quando la tengo dalla parte dell'insetto mi tira il pollice perpendicolarmente al filo. Vorrei trovare una posizione in cui la scheggia possa stare sul mio comodino senza che io la debba trattenere."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Ich heiße Erika Kohut, aus dem Roman Die Klavierspielerin. Wenn man in meiner Werkstatt eine neue Lochkarte mit den bloßen Händen festhält, entstehen die Löcher zugleich in den Händen. Das tut nicht weh, und man kann danach ganz normal weiterarbeiten. Wenn ich meine Hand zwischen die Lampe und meinen Tisch halte, fällt Licht durch sie hindurch. Ich besitze eine ungestanzte Karte. Ich möchte sie einmal durch die Maschine laufen lassen, während ich sie festhalte, und sehen, ob sich dadurch ein Loch in meiner Hand wieder schließt."
+    },
+    {
+      "voice": "Vera",
+      "text": "No van a medir a mi hermana. Van a medir el fondo debajo de ella. Las dos nos hemos tomado medidas muchas veces para coser y nunca ha ocurrido nada. El hombre que mañana anote la profundidad desde el barco ni siquiera sabrá que ella existe. Mi hermana me ha pedido que no la mida durante los tres primeros días después del sondeo. He venido con el vestido y he dejado la cinta métrica en casa. Morvern, cuando encuentres a quien te vio con aquel libro, ¿quieres que te cuente lo que hacías con él o que te diga que te pertenecía?"
+    },
+    {
+      "voice": "Titta Di Girolamo",
+      "text": "Il filo nella mia scheggia non mi tira nella direzione in cui era teso: mi tira di traverso. Ho provato a mettere la scheggia sul davanzale. Ho dovuto riprenderla, perché invece di spostarsi la scheggia, tutta la finestra ha cominciato a inclinarsi. A casa mi è successo con il comodino; il pavimento è perfettamente piano. Vera, dopo il sondaggio conserverete il vestito com'è, anche se non dovesse più andare bene a nessuna delle due?"
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Eine Kollegin hat einmal eine Zange statt ihrer Hände benutzt. Nach drei Wochen musste sie die Zange ersetzen, weil sich mehrere Löcher im Stahl zu einem großen vereinigt hatten. Der Meister hat ihr verboten, weiter eine Zange zu benutzen. Ich habe meine Löcher bisher nie gezählt. Jetzt liegt meine ungestanzte Karte in der Führung der Maschine. Ich lege nur die linke Hand darauf; ich möchte hinterher noch eine Hand zum Vergleich haben."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Vera, mon nom a suffi pour qu'on me rende le livre. Je l'ai commencé ce matin, mais je l'ai refermé : je craignais de prendre plus tard le souvenir de cette lecture pour celui de la première. Je tiens habituellement mes livres de la main droite. Sur la couverture de celui-ci, il y a une zone très usée à l'endroit où je placerais mon pouce gauche. Si quelqu'un m'a vue le lire, je voudrais surtout savoir ce que je faisais de ma main droite. Je vais essayer de trouver la quatrième rue en tenant le livre fermé."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Je n'ai pas trouvé la quatrième rue. Je pourrais déposer le livre ici, puis l'inscrire une deuxième fois au registre. Mais si je rencontre ensuite la personne que je cherche, ce sera peut-être elle qui devra m'expliquer pourquoi je suis venue. J'ai pris la fiche de restitution dans ma poche. Il y a une case pour la date de la perte, qu'on laisse habituellement vide jusqu'à ce que le propriétaire se présente. Sur ma propre fiche, je n'ai pas pu la remplir. Je fixe cette fiche au bas d'un des cadres sans vitre."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Meine linke Hand lässt kein Licht mehr durch. Die Karte hat jetzt dieselben Löcher, die gestern in meiner Hand waren, auch die länglichen Löcher zwischen Daumen und Zeigefinger. Die Karte gehörte ursprünglich zu einer Serie für Bettwäsche. Der Meister wartet auf sie; mit dieser Karte könnte heute endlich die ganze Reihe in die Weberei gebracht werden. Ich habe bisher nicht gewusst, dass ich der Werkstatt die Löcher aus meiner eigenen Hand liefern kann."
+    },
+    {
+      "voice": "Titta Di Girolamo",
+      "text": "È la prima volta che posso osservare da lontano l'inclinazione prodotta dalla scheggia. Di solito l'afferro non appena qualcosa comincia a inclinarsi. Morvern, da quando ce l'ho leggo tenendo il libro con la sinistra, e chi mi vede leggere al caffè in genere non vede la mia destra sotto il tavolo. Ho rimesso la scheggia sul davanzale già inclinato. Questa volta voglio aspettare che la finestra smetta di muoversi, anche se deve compiere un giro intero. Non voglio che le montino dei fermi."
+    },
+    {
+      "voice": "Vera",
+      "text": "Titta, si mi hermana quiere que corte el vestido, lo cortaré. Ella se lo pone por la cabeza y yo meto primero los pies. Nunca ha habido razón para que nos vistamos de modos distintos: siempre nos ha pasado por los hombros a las dos. Si mañana crece mucho quizá tenga que ponérselo como yo. Morvern, ahora entiendo por qué quieres saber lo que hacías con la mano derecha. Me doy cuenta de que nunca he visto a mi hermana quitarse este vestido; siempre que nos cambiamos de ropa estoy ocupada quitándome la mía."
+    },
+    {
+      "voice": "Vera",
+      "text": "Mi hermana ha aceptado venir a cenar con el vestido puesto. No voy a seguirla después por tu quinta calle. Me acabo de dar cuenta de que mañana, aunque deje la cinta en casa, mi hermana tendrá una medida a su disposición: sabe muy bien cuánto mido yo. Le bastará con ponerse a mi lado para hacerse una idea de cuánto ha cambiado. No voy a agacharme para dificultárselo, ni voy a decirle a qué parte de mi cara le llegan ahora los ojos."
+    },
+    {
+      "voice": "Morvern Callar",
+      "text": "Titta, il est très possible que j'aie gardé ma main droite sous la table comme vous. Je n'avais pas envisagé que la seule personne qui l'avait vue ait été celle qui a perdu le livre. Je laisse ma fiche au bord du cadre avec la case intacte. Dans le livre, à côté de mon nom, j'écris la date d'aujourd'hui en précisant que je recommence à le lire. Si quelqu'un vient me raconter plus tard ce que je faisais de ma main droite, je voudrais pouvoir lui demander si c'était avant ou après cette date."
+    },
+    {
+      "voice": "Titta Di Girolamo",
+      "text": "La finestra si è fermata dopo essersi rovesciata quasi completamente. La scheggia è rimasta sulla faccia del davanzale che adesso è rivolta verso terra. Continuavo a cercare un piano al di sopra del quale potessi appoggiarla. Farò montare sul fianco del mio comodino una piccola mensola con questa inclinazione e metterò la scheggia sulla faccia inferiore. Sopra il comodino ci sarà finalmente spazio per il libro e per il bicchiere."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Der Meister hat mir die Behandlung meiner rechten Hand während der Arbeitszeit angeboten, wenn ich ihm dafür beide Karten überlasse. Ich möchte das vorläufig nicht. Ich habe ihn gebeten, mir für die erste Karte ein Stück von dem Stoff zu geben, der damit gewebt wird. Bisher haben wir in der Familie immer die Bettwäsche mit Fehlern gekauft, weil sie billiger ist. Diesmal möchte ich genau die Stelle im Gewebe haben, die der Meister herausschneiden würde."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am an architect who has built a planet entirely out of windows, and the first creature that has ever found a place to live in a blind spot. One being, not two. I want to build a city in which nobody can see the same street."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have built four streets occupying exactly the same space. I am leaving them without street names. One can be entered only along a line of tension; one appears only while its inhabitant is being measured; one is accessible through holes, and one appears only when someone has forgotten an object there. I shall live in all four, and I have put a very large window at each intersection. I want to find out which one I am actually looking through."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have made the windows independent of the buildings. Titta's window inclines as the shard touches its sill; I leave it at that angle. From my blind spot I see none of the four streets, but I can now see the inclination of a window without seeing its glass. I have ordered an entire avenue of inclined windows. The glassworkers complain that they have nothing to deliver."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have commissioned a fifth street. It occupies the interval during which somebody takes off a piece of clothing, a piece of equipment or a piece of architecture, but only if the action has never been witnessed. I cannot furnish it with windows; to install the first window would be to demolish it. I shall go there without my eyes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have returned from the fifth street. My avenue now has an underground level consisting of the undersides of shelves. Titta's shard is the only thing so far that has found a place on it. I have bought the rejected yardage from Erika's weaver for curtains; I shall install no glass behind them. I am curious which openings the sun will find."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Morvern Callar",
+      "text": "I should like to see that child's hands before the book is put down."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "I would hang the uncropped pictures at their actual differences in height."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Titta Di Girolamo",
+      "text": "The insect has acquired a piece of furniture. I would buy the house next door."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika Kohut",
+      "text": "I would like the mitten's pattern cast on the sun rather than the table."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Titta Di Girolamo",
+        "lang": "nl",
+        "line": "Mijn kleindochter erfde mijn nachtkastje en draaide de schroeven van het kleine plankje los. Het plankje bleef op dezelfde hoogte hangen: het bleek aan de scherf vast te zitten, niet andersom. Ze bracht het nachtkastje naar een andere kamer. Ze kocht een lager bed, zodat ze bij het ontwaken op ooghoogte met het insect zou zijn.",
+        "translation": "My granddaughter inherited my bedside table and unscrewed the screws of the small shelf. The shelf remained hanging at the same height: it turned out to be attached to the shard, not the other way around. She took the bedside table to another room. She bought a lower bed so that, on waking, she would be at eye level with the insect."
+      },
+      {
+        "id": "P2",
+        "voice": "Morvern Callar",
+        "lang": "nl",
+        "line": "Mijn kleindochter las mijn boek zo vaak dat ze het bij de gevonden voorwerpen zelf inschreef om het nog eens voor het eerst te kunnen lezen. Bij de zoveelste teruggave las ze de rij begindata op de eerste bladzijde. Ze ging naar huis en vroeg haar zoontje er één zin uit te lezen terwijl ze aan de andere kant van de tafel naar zijn handen keek. Die avond schreef ze voor het eerst een datum in het boek zonder er zelf een woord uit te hebben gelezen.",
+        "translation": "My granddaughter read my book so often that she registered it herself at the lost property office in order to be able to read it once again for the first time. On the umpteenth return she read the row of starting dates on the first page. She went home and asked her little son to read one sentence from it while she watched his hands from the other side of the table. That evening, for the first time, she wrote a date in the book without having read a word of it herself."
+      },
+      {
+        "id": "P3",
+        "voice": "Erika Kohut",
+        "lang": "nl",
+        "line": "Mijn kleindochter maakte van de afgekeurde stof een linkerwant. Toen ze die voor de lamp hield, zag ze op tafel hetzelfde patroon als ik vroeger, maar zodra ze haar hand erin stak verdween het. Ze hing de want voor het raam en droeg die winter twee gewone wanten. Voor haar verjaardag vroeg ze om een hand die bij de linkerwant paste.",
+        "translation": "My granddaughter made a left mitten from the rejected cloth. When she held it in front of the lamp, she saw the same pattern on the table as I used to, but as soon as she put her hand into it, it disappeared. She hung the mitten in front of the window and wore two ordinary mittens that winter. For her birthday she asked for a hand that fit the left mitten."
+      },
+      {
+        "id": "P4",
+        "voice": "Vera",
+        "lang": "es",
+        "line": "Después del sondeo, el fotógrafo de mi barrio nos hacía subir a taburetes de distintas alturas para que nuestras cabezas quedaran otra vez al mismo nivel. Recortaba las fotografías de modo que no se vieran los taburetes. Mi sobrina heredó un álbum de familia y todavía no sabe en qué página empiezan las fotografías posteriores al sondeo. En todos los retratos que hace de sus hijas se ven las patas de las sillas.",
+        "translation": "After the survey, the photographer in my neighborhood made us step onto stools of different heights so that our heads would once again be at the same level. He cropped the photographs so that the stools could not be seen. My niece inherited a family album and still does not know on which page the photographs taken after the survey begin. In every portrait she takes of her daughters, the legs of the chairs are visible."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Morvern Callar",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Titta Di Girolamo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Erika Kohut",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "nl",
+  "line": "Mijn kleindochter erfde mijn nachtkastje en draaide de schroeven van het kleine plankje los. Het plankje bleef op dezelfde hoogte hangen: het bleek aan de scherf vast te zitten, niet andersom. Ze bracht het nachtkastje naar een andere kamer. Ze kocht een lager bed, zodat ze bij het ontwaken op ooghoogte met het insect zou zijn.",
+  "translation": "My granddaughter inherited my bedside table and unscrewed the screws of the small shelf. The shelf remained hanging at the same height: it turned out to be attached to the shard, not the other way around. She took the bedside table to another room. She bought a lower bed so that, on waking, she would be at eye level with the insect."
+}
