@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T15:00:00.000Z",
+  "summonedAt": "2026-12-26T15:01:18.382Z",
+  "summonedAtLocal": "2026-12-26T22:01:18.382+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Marlow",
+    "Lacenaire",
+    "Marcello Clerici",
+    "Hermila"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Marlow",
+      "text": "Soy Marlow, de El corazón de las tinieblas. Tenía un mapa del fondo del mar en el que se distinguía exactamente dónde había dejado de medir el barco: al otro lado, el terreno parecía liso aunque nadie sabía cómo era. Podía pasar el dedo de una zona a otra sin notar la diferencia. Antes de que mueva un planeta, quisiera sentarme en una butaca que todavía no conste en el plano del teatro."
+    },
+    {
+      "voice": "Lacenaire",
+      "text": "Je m’appelle Lacenaire, des Enfants du paradis. J’ai cousu des cartons perforés bout à bout pour un métier. Un jour j’en ai recousu un à l’envers. Le client n’a rien remarqué sur le tissu, mais l’ouvrière a découvert au revers un dessin qu’elle n’avait pas voulu faire. Elle s’est mise à chercher ce même dessin dans ses anciens ouvrages. Je voudrais pouvoir regarder sous la scène pendant qu’on déplace la planète."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Sono Marcello Clerici, da Il conformista. Lavoravo in un ufficio degli oggetti smarriti. In un anno abbiamo ricevuto 2.095 libri e ne abbiamo restituiti tre. Un uomo veniva ogni settimana a chiedere se qualcuno avesse ritirato il libro che aveva trovato sul treno. Non voleva prenderlo; voleva sapere a chi l'aveva restituito. Non avevamo un registro in cui figurassero le sue visite. Prima di sedermi vorrei sapere se il direttore d'orchestra ha restituito il suo biglietto."
+    },
+    {
+      "voice": "Hermila",
+      "text": "Sou Hermila, de O Céu de Suely. Tenho um pedaço de âmbar em que ficaram presos alguns insetos e vários fios muito finos. Não sei se o fio diante da cabeça de um dos insetos chegou a prendê-lo. Posso vê-los juntos, mas nenhuma ampliação me mostrou qual deles se moveu por último. Antes de o senhor tocar no planeta, gostaria de encostar a ponta de um dedo nele. Faço questão de retirar o dedo primeiro."
+    },
+    {
+      "voice": "Lacenaire",
+      "text": "Sous le plancher je ne vois aucune planète. Je vois des marteaux qui frappent les lattes, et l’un d’eux continue de monter mais n’atteint plus le bois. Je glisse un morceau de carton entre sa tête et la latte. Je voudrais savoir s’il peut encore laisser une marque sur le carton sans rétablir le son que nous venons de perdre."
+    },
+    {
+      "voice": "Hermila",
+      "text": "O planeta já estava no braço da poltrona quando estendi a mão. Antes de tocá-lo, vi nele a minha impressão digital; reconheci o pequeno corte que fiz ontem e que interrompe duas linhas. Retirei a mão sem encostar. Não quero que limpem a superfície. Se aquele risco no âmbar estiver no mesmo estado, talvez o inseto nunca tenha chegado a tocar no fio."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Non prendo il biglietto dall'anello. All'ufficio chiedevamo a chi veniva a ritirare un oggetto di descriverlo prima che potesse vederlo. Vado nel corridoio tra la sala e l'uscita, da dove non vedo l'orchestra. Se qualcuno viene a cercare la nota che non ha sentito, gli chiederò di cantarmela."
+    },
+    {
+      "voice": "Marlow",
+      "text": "He desplazado la butaca un palmo. En el suelo han quedado a la vista las cuatro marcas de sus patas y, debajo de una de ellas, un número. Una mujer de la fila de al lado ha reconocido el número de su entrada y se ha puesto de pie. El otro brazo de mi butaca todavía conserva el calor de su mano. Le dejo sitio; no sé dónde me había sentado ella hasta ahora."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Una donna è uscita dalla sala dicendo che le mancava la prima nota del glissando. Me l'ha cantata. Un uomo ha fatto lo stesso con l'ultima nota: per me erano identiche. Ho aperto due pratiche. Se nel secondo teatro verrà suonata quella nota, vorrei mandare soltanto la donna e aspettare qui il ritorno dell'uomo, che non sa ancora che esiste un altro teatro."
+    },
+    {
+      "voice": "Hermila",
+      "text": "Depois que o auditório girou pude ver a impressão de perfil. Há um espaço entre ela e a superfície do planeta. Passei uma tira de papel por esse espaço sem encontrar resistência. Depois encostei a tira na linha escura que reconheci como minha e o papel se dobrou. Na minha coleção de âmbar tenho vários fios em cuja extremidade não vejo nenhum corpo. Vou ter de rever essas peças."
+    },
+    {
+      "voice": "Marlow",
+      "text": "Me levanté en cuanto empezó a girar la sala, para que la mujer pudiera pasar. He visto cómo atravesaba toda la fila, pidiendo permiso a cada espectador. Al llegar a mí se ha quedado esperando; tenía que dar un paso de costado como habían hecho los demás. La música ya había terminado cuando por fin me ha visto levantarme. En el segundo teatro prefiero que conserven la distancia entre las filas y no el número de butacas."
+    },
+    {
+      "voice": "Lacenaire",
+      "text": "Le marteau a maintenu mon carton en place pendant que les lattes glissaient dessus. Les têtes des clous du plancher y ont laissé une suite de petites perforations. Je voudrais essayer ce carton dans le métier de l’ouvrière que j’ai connue. J’ignore si le menuisier qui a posé ce plancher vient de produire un dessin de tissu, et j’ignore surtout quand il l’a produit."
+    },
+    {
+      "voice": "Hermila",
+      "text": "No segundo teatro vi um menino sentado numa dobra do tecido que se conservava aberta sem nenhum suporte visível. Ele tinha os pés suspensos acima do chão e a mãe tentava fazê-lo descer. Pensei em segurar o tecido para ela, mas o menino se apoiou num ponto que ainda estava a um palmo da minha mão. Fiquei imóvel. Ele conseguiu descer sozinho; agora não sei se posso afastar a mão sem que a próxima criança caia."
+    },
+    {
+      "voice": "Lacenaire",
+      "text": "J’accepte. Je laisse les trous du carton déterminer dans quel ordre les planètes soulèvent les fils pour tisser une pièce neuve au bord de ce grand manteau. Le poids des gens assis dans les plis retient certains fils et je décide de ne pas les couper. À la fin du tour, la pièce neuve ne se détache pas du manteau. Je voulais l’offrir au menuisier; je vais devoir l’inviter à venir la voir ici."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "La donna è tornata dal secondo teatro e mi ha cantato la nota che aveva ritrovato. L'uomo le ha chiesto di aspettare che arrivasse in fondo al glissando e di cantarla di nuovo accanto a lui. Non sono riuscito a distinguere quale delle due voci abbia emesso l'ultimo suono. L'uomo ha chiuso la pratica. La donna mi ha chiesto di tenerla informata nel caso in cui un giorno quell'uomo venisse a consegnare qualcosa."
+    },
+    {
+      "voice": "Marlow",
+      "text": "Me he sentado en un pliegue donde no veía a ningún otro espectador. Un hombre que está mucho más arriba me ha pedido que recogiera los pies. Al hacerlo he visto que la tela le dejaba sitio para meter los suyos. Ya no me pide permiso: noto la presión de sus talones a través de mis zapatos y me aparto. Acabo de preguntarle a la acomodadora si puedo reservar mañana el mismo pliegue sin reservar también el de ese hombre. No sabe si vendrá."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the owner of a theatre whose orchestra consists of the planets. I have dismissed the conductor. I wish to hear what happens when I move one planet by hand. There is a seat beside mine."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The conductor has left his ticket in a planet's ring. I take the planet with the smallest diameter out of the orchestra and place it on the armrest of the unnumbered seat. Hermila, touch it first if you like. I am curious whether a note can be played without knowing where its instrument is."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I turn the entire auditorium around the armrest, leaving the little planet still. Every other planet continues its passage through the orchestra. The people in the stalls hear a magnificent glissando; I hear a very short flat note and decide I prefer it. I buy a second theatre so that it may be played there all evening."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The second theatre has an orchestra but no stage. It is entirely filled by a single coat of fabric hanging from the ceiling; the folds accommodate an audience of three hundred thousand. I offer tonight's orchestra to Lacenaire for the duration of one revolution of the original theatre."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have bought the coat. Tomorrow I will wear it outside the theatre. I have no intention of evicting its audience."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hermila",
+      "text": "Je ne ferai pas photographier votre hésitation. Je laisse la doublure du manteau ouverte."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marlow",
+      "text": "Ich habe den Schuhmacher gebeten, heute Abend im Mantel Platz zu nehmen."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lacenaire",
+      "text": "Je souhaite être présent à la première retouche."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "Vorrei sapere se posso depositare la descrizione di una cosa che ho già perduto senza volerlo."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marcello Clerici",
+        "lang": "it",
+        "line": "Allo sportello degli oggetti smarriti si può depositare la descrizione di una cosa che si desidera perdere. Se un giorno qualcuno la consegnerà, vi comunicheremo soltanto il nome di chi l'ha trovata.",
+        "translation": "At the lost property counter one may deposit the description of a thing one wishes to lose. If one day someone hands it in, we will tell you only the name of the person who found it."
+      },
+      {
+        "id": "P2",
+        "voice": "Hermila",
+        "lang": "de",
+        "line": "Für das Museum genügt ein Foto meiner Hand in dieser Stellung. Wenn das Theater den Jungen morgen ohne mich hinuntersteigen lassen will, braucht es eine Frau, die sich noch nicht entschieden hat, ob sie ihm helfen soll.",
+        "translation": "For the museum, a photograph of my hand in this position is sufficient. If the theatre wants to let the boy climb down without me tomorrow, it needs a woman who has not yet decided whether she should help him."
+      },
+      {
+        "id": "P3",
+        "voice": "Lacenaire",
+        "lang": "fr",
+        "line": "À l’ouvrière chargée des retouches : si un fil résiste, adressez-vous d’abord aux gens qui le retiennent. Il se peut qu’ils soient tous assis loin de l’accroc.",
+        "translation": "To the worker responsible for alterations: if a thread resists, first speak to the people holding it back. They may all be seated far from the tear."
+      },
+      {
+        "id": "P4",
+        "voice": "Marlow",
+        "lang": "de",
+        "line": "Ich habe den Schuster gebeten, die Sohle dort dünner zu machen, wo ich den anderen Mann spüre. Er fragte, an welchem Schuh. Ich wusste nur, dass es die linke Ferse des anderen Mannes war.",
+        "translation": "I asked the shoemaker to make the sole thinner where I feel the other man. He asked on which shoe. I knew only that it was the other man's left heel."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hermila",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marlow",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lacenaire",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "de",
+  "line": "Ich habe den Schuster gebeten, die Sohle dort dünner zu machen, wo ich den anderen Mann spüre. Er fragte, an welchem Schuh. Ich wusste nur, dass es die linke Ferse des anderen Mannes war.",
+  "translation": "I asked the shoemaker to make the sole thinner where I feel the other man. He asked on which shoe. I knew only that it was the other man's left heel."
+}
