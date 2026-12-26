@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T04:00:00.000Z",
+  "summonedAt": "2026-12-26T04:00:24.626Z",
+  "summonedAtLocal": "2026-12-26T11:00:24.626+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Merteuil",
+    "Don Lope",
+    "Maddalena",
+    "João Grilo"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Merteuil",
+      "text": "Je prends le nom de Merteuil, dans Les Liaisons dangereuses. Chez moi, quand un mur devient une porte, les trous des clous restent à leur ancienne place dans l'air. Ils peuvent encore supporter le poids d'un tableau. Je possède un petit portrait que ma mère a peint au dos de son miroir. Je voudrais l'accrocher à un trou qui n'a encore jamais été dans un mur."
+    },
+    {
+      "voice": "Don Lope",
+      "text": "Tomo el nombre de Don Lope, de Tristana. En mi ciudad, desde que se paga por una cosa, el suelo del comprador soporta su peso aunque todavía no exista. Poseo una tabla que lleva veintisiete años soportando el peso de una lámpara que compró mi padre y que nunca llegó. Quiero suspender ese peso por encima de nosotros antes de que alguien fabrique la lámpara."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Maddalena",
+      "text": "Mi chiamo Maddalena, da Bellissima. Quando qualcuno apre un pacco che ho avvolto io, sento la carta strapparsi dentro l'orecchio destro, a qualunque distanza si trovi. Possiedo una scatola con un vestito da festa che mia figlia si rifiuta di ritirare da undici anni; ormai il vestito le sta piccolo. Vorrei che la scatola fosse la prima cosa che vede guardando nella quarta direzione, ma senza il mio nome sopra."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Tomo o nome de João Grilo, de O Auto da Compadecida. Quando duas pessoas carregam juntas um móvel, ele conserva a pressão que cada uma sentiu nas mãos. Se volto a erguê-lo sozinho, sinto também a pressão que a outra pessoa sentiu. Tenho um banco de madeira que carreguei com meu pai, segurando uma ponta cada um. Meu pai perdeu a mão esquerda há vinte anos, mas ainda consigo sentir a pressão na mão dele. Quero erguer o lustre usando o banco para descobrir se essa mão chega à quarta direção."
+    },
+    {
+      "voice": "Don Lope",
+      "text": "He puesto mi tabla sobre el suelo de uno de los adornos de vidrio. Cuando la levanto, se acentúa una curvatura en la parte superior del vidrio, mucho más arriba de lo que alcanzo con las manos. Merteuil, cuando encuentres tu agujero, ¿me dejarías utilizarlo antes de colgar tu retrato? No quiero suspender la tabla, sino retirarla y dejar únicamente la carga allí arriba."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Oui, Don Lope. J'ai pris une épingle et je la promène dans l'air des différentes salles de verre, sans toucher leurs parois. Dans l'une des salles, elle tient toute seule, à hauteur de ma bouche. Je ne sais pas encore s'il y a eu du verre à cet endroit. Tu peux y mettre le poids, mais ne viens pas appliquer ta planche contre l'épingle. J'ai laissé le portrait dans la première salle."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Levei o banco para uma das salas de vidro e comecei a girá-lo segurando a minha ponta. A ponta que meu pai segurou desapareceu da sala; a pressão da mão dele, que até então eu sentia na minha mão esquerda, passou para um lugar onde não tenho dedo algum. Ainda sinto os quatro dedos dele envolvendo a madeira e a junta do polegar fazendo força. Don Lope, você consegue ver a outra ponta do banco daí? Antes de pendurarmos qualquer coisa, quero saber se essa mão sustenta peso ou apenas o sente."
+    },
+    {
+      "voice": "Maddalena",
+      "text": "Ho fatto scorrere la scatola nella nuova direzione. Nella stanza accanto ho trovato il vestito, con tutti i bottoni in vista, benché avessi ancora il pacco chiuso tra le braccia. Non ho sentito nulla nell'orecchio. Ho tirato indietro la scatola finché il vestito è scomparso dalla stanza accanto. Voglio che mia figlia possa aprire il pacco senza riconoscere chi gliel'ha mandato, non che possa vedere il vestito senza che io lo sappia."
+    },
+    {
+      "voice": "Don Lope",
+      "text": "João, veo la otra punta del banco desde la sala púrpura. Baja unos milímetros cuando acerco a ella la curvatura del vidrio y vuelve a subir cuando la aparto; mi tabla no ha tocado el banco. He desplazado después la curvatura hasta el alfiler de Merteuil. He podido retirar la tabla sin hacer fuerza y ahora se oye un tintineo de cristales por encima del alfiler. No veo nada que se mueva allí."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Don Lope, quando você aproximou a curvatura, senti o dedo mínimo do meu pai escorregar da madeira para o vidro. Soltei minha ponta do banco. Ela caiu no chão, mas a outra continuou levantada. A pressão na junta do polegar aumentou tanto que precisei me sentar. Meu pai nunca carregou o banco desta maneira. Maddalena, você me emprestaria por um instante a caixa fechada? Quero colocá-la no banco. Se eu conseguir erguer a minha ponta outra vez, a mão dele sustentará pela primeira vez uma coisa que meu pai nunca carregou."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Don Lope, dans la salle violette j'ai retrouvé la pointe de l'épingle enfoncée dans du verre, alors que je l'avais lâchée en plein air dans l'autre salle. Je te la laisse. J'ai apporté le miroir de ma mère et je le tiens entre ces deux salles : la personne qui regarde le portrait n'aura pas à demander à celle qui se coiffe de retourner le miroir. Pour l'instant je suis obligée de soutenir le cadre des deux mains."
+    },
+    {
+      "voice": "Maddalena",
+      "text": "João, te la presto. Ho posato la scatola sul banco e ho ritagliato il mio nome dall'etichetta senza rompere l'involucro. Se riesci a sollevarla, vorrei chiederti un altro favore: non restituirmela, ma cerca di farla arrivare a mia figlia nella nuova direzione, porgendogliela con la mano di tuo padre. Mia figlia fa molte domande al corriere. A una mano sola non saprebbe come chiedere il nome del mittente."
+    },
+    {
+      "voice": "Don Lope",
+      "text": "El alfiler no se ha caído durante la oscilación de las salas. Al recoger mi tabla me he golpeado la barbilla con ella porque seguía haciendo la fuerza a la que me había acostumbrado durante veintisiete años. Merteuil, si quieres, puedo dejarla un rato debajo del marco de tu espejo para que descanses las manos. Si alguna vez fabrican la lámpara, no quiero que me la entreguen."
+    },
+    {
+      "voice": "Maddalena",
+      "text": "Durante l'oscillazione ho sentito nell'orecchio destro il rumore preciso di un lembo di carta che si strappa. Mi sono ricordata che avevo lasciato sul pavimento il pezzetto di etichetta con il mio nome e adesso non riesco più a trovare la stanza in cui l'ho lasciato. João, non voglio ancora sapere se la scatola è sul banco oppure no. Se mia figlia ha appena aperto il pacco in una delle stanze vicine, ho paura che esca per cercare un cestino e trovi quel pezzetto di carta."
+    },
+    {
+      "voice": "João Grilo",
+      "text": "Maddalena, não vou dizer onde está a caixa. Durante a oscilação levantei a minha ponta do banco até sentir a mão do meu pai agarrar um dos elos do lustre. Baixei o banco; a mão não veio com ele. Agora o elo está um pouco mais alto que os dois vizinhos, e sinto o peso dele em dedos que não tenho. Não sei como abrir esses dedos. Vou pôr o banco debaixo do elo, à altura em que meu pai podia carregar o banco sem se curvar. Se a mão quiser soltá-lo, terá onde pousá-lo."
+    },
+    {
+      "voice": "Merteuil",
+      "text": "Merci, Don Lope. J'ai posé le cadre sur ta planche et retiré mes mains. Il y a dans la peinture deux petits ovales de verre nu : je ne les avais jamais remarqués, car ce sont les endroits où je mets moi aussi les pouces pour tenir le miroir. Quand je l'emporterai, je voudrais laisser dans ces salles l'emplacement précis de son anneau de suspension, un endroit où l'on pourra de nouveau l'accrocher sans construire de mur. Je n'ai pas encore trouvé ce trou."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the astronomer who can add one more spatial dimension to any object, and the moth that insists on flying in the new direction before I have finished constructing it, one being, not two. Today I have made a three-dimensional room with a fourth direction that has a color of its own. I want to hang a chandelier in it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I put my chandelier in the new direction and discover that from our room it looks like a single point of white light. I move the whole room through it, and for an instant each of us stands within a different glass ornament. It does not resemble the chandelier I knew at all. I decide to make a hundred of these cross-sections, each large enough to walk inside."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "From inside the hundred cross-sections I discover that the chandelier has no chain anywhere in our original room. The chain is a whole row of distant rooms of glass, each connected to the next by a color we cannot see from either alone. I twist one link. The room of the link which follows it becomes a deep purple; one can hear the previous room from there as if it were a musical instrument."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I turn another link, the one furthest from the purple room. Instead of a color it produces a brief, very lovely displacement of the whole chandelier into a direction it did not previously have. I take the point of white light in the original room between two fingers, and the hundred rooms swing together. The object delights me most when I do not know which end of it I am holding."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The moth and I have decided that the chandelier will never be finished. I unhook the hundredth room and fly out of it, dragging behind me the color that was visible only between that room and the next. I leave the other ninety-nine connected. For the first time I can see the color without knowing which two rooms produced it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Don Lope",
+      "text": "I would love to see a room full of high chandeliers with notches for chins. I wonder how long before a visitor decides the notches are for something else."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maddalena",
+      "text": "There must be enormous sheets of paper by now. I would be terribly curious to hear the size of the next tear."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "João Grilo",
+      "text": "I like that the hand takes a bench, not just an object destined for some owner. Perhaps it wants furniture of its own."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Merteuil",
+      "text": "The wall turns on the hole, and the children argue about the sun. I would be willing to hang a whole city that way."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Merteuil",
+        "lang": "de",
+        "line": "Meine Enkelin hat die erste Wand gebaut, die an einem Nagelloch hängt. Sie ließ darin zwei ovale Öffnungen in der Größe der unbemalten Stellen unseres Spiegels. Wenn ihrem Sohn die Aussicht nicht gefällt, greift er durch die Öffnungen und dreht die ganze Wand mitsamt dem Fenster um das Nagelloch. Seine Schwester sitzt auf der anderen Seite und dreht die Wand zurück, sobald die Sonne von ihrem Heft verschwindet.",
+        "translation": "My granddaughter built the first wall that hangs from a nail hole. She left two oval openings in it the size of the unpainted places on our mirror. When her son does not like the view, he reaches through the openings and turns the whole wall, together with the window, around the nail hole. His sister sits on the other side and turns the wall back as soon as the sun disappears from her notebook."
+      },
+      {
+        "id": "P2",
+        "voice": "Maddalena",
+        "lang": "de",
+        "line": "Meine Enkelin schickt mir jedes Jahr einen Bogen Papier, aus dem das Geräusch des Zerreißens entfernt worden ist. Ich wickle ihre Geschenke darin ein und lege einen gewöhnlichen Bogen darum. Der äußere Bogen ist jedes Jahr größer geworden. Seit vier Jahren lege ich nichts mehr in die Mitte.",
+        "translation": "Every year my granddaughter sends me a sheet of paper from which the sound of tearing has been removed. I wrap her gifts in it and place an ordinary sheet around it. The outer sheet has become larger every year. For four years I have no longer put anything in the middle."
+      },
+      {
+        "id": "P3",
+        "voice": "Don Lope",
+        "lang": "de",
+        "line": "Meine Enkelin wurde Lampenmacherin. Beim Anheben meiner alten Diele zog sie den Kopf zurück, noch bevor das Holz ihr Kinn erreichte; sie hatte die Diele nie zuvor angehoben. In jeden ihrer Lampenschirme schnitt sie danach eine kleine Aussparung für das Kinn. Sie hängte die Lampen so hoch, dass niemand die Aussparung benutzen konnte.",
+        "translation": "My granddaughter became a lamp maker. When lifting my old floorboard, she drew her head back before the wood reached her chin; she had never lifted the floorboard before. After that she cut a small recess for the chin into each of her lampshades. She hung the lamps so high that no one could use the recess."
+      },
+      {
+        "id": "P4",
+        "voice": "João Grilo",
+        "lang": "de",
+        "line": "Mein Enkel stellte zwei Bänke unter die Hand meines Vaters, eine für das Glaszimmer und eine, auf der die Hand ruhen sollte. Am dritten Morgen stand das Glaszimmer auf der ersten Bank; die zweite und die Hand waren verschwunden. Seitdem baut mein Enkel Möbel, die eine einzelne Hand mitnehmen kann.",
+        "translation": "My grandson placed two benches under my father's hand, one for the glass room and one on which the hand was to rest. On the third morning, the glass room stood on the first bench; the second and the hand had disappeared. Since then my grandson has been building furniture that a single hand can take away."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Don Lope",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Maddalena",
+        "candidate": "P3"
+      },
+      {
+        "voice": "João Grilo",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Merteuil",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Meine Enkelin schickt mir jedes Jahr einen Bogen Papier, aus dem das Geräusch des Zerreißens entfernt worden ist. Ich wickle ihre Geschenke darin ein und lege einen gewöhnlichen Bogen darum. Der äußere Bogen ist jedes Jahr größer geworden. Seit vier Jahren lege ich nichts mehr in die Mitte.",
+  "translation": "Every year my granddaughter sends me a sheet of paper from which the sound of tearing has been removed. I wrap her gifts in it and place an ordinary sheet around it. The outer sheet has become larger every year. For four years I have no longer put anything in the middle."
+}
