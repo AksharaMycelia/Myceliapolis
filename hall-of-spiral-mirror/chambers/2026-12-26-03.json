@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T03:00:00.000Z",
+  "summonedAt": "2026-12-26T03:03:45.132Z",
+  "summonedAtLocal": "2026-12-26T10:03:45.132+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Diane Selwyn",
+    "Vautrin",
+    "Asami Yamazaki",
+    "Fabrizio del Dongo"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Diane Selwyn",
+      "text": "Me llamo Diane Selwyn, de Mulholland Drive. Mi abuela pagó cien años de luz para una habitación que todavía no se había construido. Murió antes de que yo naciera. La primera vez que encendí la lámpara de aquella habitación apareció la sombra de una mujer de pie, aunque yo estaba en la cama. Hace años que me amputaron el pie izquierdo y todavía proyecto una sombra que se apoya en los dos pies. Me he traído el cristal de aquella lámpara. Quiero interponerlo entre mi cuerpo y su ventana para ver el contorno exacto de mi cuerpo de hoy."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je m'appelle Vautrin, du Père Goriot. Dans ma ville, dès qu'un événement est inscrit aux archives, les pupilles de toutes les personnes qui l'ont vu prennent une forme particulière. Les miennes sont rectangulaires depuis qu'on a consigné une livraison effectuée devant chez moi. Le livreur a les mêmes. Je possède un obturateur de cuivre que j'ai fabriqué moi-même. Je voudrais regarder par votre fenêtre sans qu'on puisse ensuite savoir, en examinant mes yeux, que j'ai vu ce siècle."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Asami Yamazaki",
+      "text": "山崎麻美です。名前は映画『オーディション』から借りました。私の町では、荷物が実際に届いて箱を開けたとき、最後に配達した人の足裏の傷が受取人の足裏にもできます。先月届いた小包には、百年前の子どもの靴が片方だけ入っていました。私の右足には、今もその靴の内側に突き出ている釘と位置も深さも一致する傷があります。靴を持ってきました。窓の前に置いて、百年分の影の中のいつ、誰の足にそれが履かれていたのかを見たいです。"
+    },
+    {
+      "voice": "Fabrizio del Dongo",
+      "text": "Mi chiamo Fabrizio del Dongo, da La certosa di Parma. Nel palazzo di Caterina il pavimento di ogni sala si ispessisce di un palmo ogni volta che qualcuno ne percorre l'intero perimetro. Facevamo scavare sotto le sale perché la regina non voleva alzare i soffitti. Ho ancora il mio filo a piombo, che ormai è troppo corto per i pozzi sotto la sala da ballo. Vorrei trovare nella vostra ombra la profondità esatta a cui dovrei costruire oggi il pianerottolo dell'ascensore che sarà utilizzato fra cent'anni."
+    },
+    {
+      "voice": "Diane Selwyn",
+      "text": "Superpongo el cristal de mi lámpara al amarillo, justo delante de la parte de la franja que corresponde al último año. Allí sigo viendo a la mujer que se apoya en los dos pies. Cuando desplazo el cristal hacia los años anteriores a mi nacimiento, reconozco por fin mi cuerpo actual, hasta la forma del muñón izquierdo. Vuelvo a mirar la primera sombra y advierto que su pie izquierdo es mucho más pequeño que el que perdí. Asami, ¿me dejaría acercar el cristal a su zapato para comparar las dimensiones?"
+    },
+    {
+      "voice": "Fabrizio del Dongo",
+      "text": "Tengo un capo del filo davanti al vetro giallo e calo il piombo. Il peso si ferma a pochi centimetri dal pavimento visibile e il filo si allenta. Spostando la mano verso destra trovo una serie di superfici a quote diverse: sono a distanza di un palmo l'una dall'altra. Non so ancora quale sia la superficie su cui cammineranno le persone. Detesto l'idea di costruire con cento anni d'anticipo una porta che permetta soltanto di guardare lo spessore del pavimento."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "J'entrouvre l'obturateur sur la dernière année et je retrouve le jour de la livraison à la couleur du carton. Le livreur baisse les yeux vers son lacet défait tandis que je regarde la main qui tient le colis. Nous ne regardons jamais le même objet, et le registre nous a pourtant donné les mêmes pupilles. Je croyais pouvoir limiter ce dont je serais le témoin en limitant ce que je verrais par cette ouverture. Je ne sais plus si le registre fera de moi le témoin d'une livraison, d'un siècle entier ou de la pose d'un verre jaune."
+    },
+    {
+      "voice": "Asami Yamazaki",
+      "text": "どうぞ、ダイアンさん。この靴は左足用です。私の傷が右足にあるのが、ずっと気になっていました。お借りしたガラスを靴の上にかざすと、あなたの影の左の踵と靴の踵はぴったり合います。でも、靴の釘の影はその足の下にはありません。黄色いガラスからずっと離れたところにあります。そちらへ靴を動かしましたが、釘の影だけは動きません。靴をあなたに預けて、その釘の影がある年に何が運ばれていたのかを調べてもいいですか。"
+    },
+    {
+      "voice": "Diane Selwyn",
+      "text": "Sí, Asami. Me quedo con el zapato, pero lo dejo junto a mí sin calzar a la sombra. Al ver los cien soles me doy cuenta de que he llamado mía a una figura sólo porque he reconocido sus proporciones. Fabrizio, ¿podría bajar su plomo hasta la altura exacta en que termina la pierna izquierda de esa figura anterior a mi nacimiento? Quisiera que el arquitecto desplazara ese sol. Me voy a sentar con las manos alrededor del extremo de mi pierna: si ésta cambia de longitud, quiero notarlo antes de verlo en el cristal."
+    },
+    {
+      "voice": "Fabrizio del Dongo",
+      "text": "Diane, l'estremità della gamba della figura si trova a quarantasei centimetri dal punto su cui poggia la tua sedia. Faccio un nodo nel filo per conservare la misura e tengo il piombo davanti alla figura senza toccarla. Nel mio palazzo una bambina misurata ogni anno contro la stessa parete risultava sempre più bassa perché il pavimento cresceva più in fretta di lei. Il giorno in cui arrivò una nuova governante, la bambina fu punita per aver falsificato i segni sulla parete. Quando sposterete il sole, controllerò anche la quota della tua sedia."
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je présente au trente-deuxième soleil le côté poli de mon obturateur. Le reflet du cuivre traverse les rideaux d'une pièce de cette année-là. Une femme ouvre sa fenêtre pour chercher d'où vient la lumière. Elle met sa main en visière et je distingue très bien ses pupilles rondes. Je rabats le cuivre. Si cette rencontre est inscrite au registre, mes pupilles changeront peut-être, mais celles de cette femme aussi, dans une année où je n'existe pas encore."
+    },
+    {
+      "voice": "Asami Yamazaki",
+      "text": "釘の影の年には、靴の修繕をする店があります。店先で右足を裸足にした子どもが、その釘を足から抜いてもらっています。職人は同じ釘をその子が持ってきた左の靴の修繕に使い、紙に包んで渡しました。私に小包が届いたのは先月ですから、子どもが今からその包みをどこへ持っていくのか知りたいです。ただ、あの子にも私と同じ傷があることを、ここで私が記録させてしまうのは嫌です。私の足の裏にはすでに傷がありますから、この太陽は動かさないでいただけますか。"
+    },
+    {
+      "voice": "Fabrizio del Dongo",
+      "text": "Il filo si è inclinato verso il quadrato sulla tenda. Diane, non ho più una verticale comune alla figura e alla tua sedia; non posso dirti che la tua gamba sia cambiata. Per il mio ascensore, invece, ho finalmente un punto che dovrebbe restare fermo per un secolo. Vorrei sapere dove si troverà quando la donna tirerà giù la tenda per lavarla: non intendo costruire un vano che renderà necessario impedirglielo."
+    },
+    {
+      "voice": "Asami Yamazaki",
+      "text": "その子は靴に一度左足を入れてみてから、包み直し、通りがかった男に渡しました。黄色いガラスのところまで目を移すと、男が私の家の玄関にその包みを置きます。男は靴下を履き直すために右足の裏を見せましたが、傷一つありません。私の足の傷は今もあの子のものです。ダイアンさん、靴はもう返してもらえますか。あの男を呼び戻して配達について説明させるより、まずは靴屋でこの釘を抜いてもらうことにします。"
+    },
+    {
+      "voice": "Vautrin",
+      "text": "Je démonte le volet de son cadre et le mets dans ma poche. Le carré reste sur le rideau. Fabrizio, tout ce que je peux faire désormais, c'est ne pas envoyer un troisième reflet chez cette femme. Je me place à côté de la fenêtre et regarde les autres soleils sans mon obturateur. J'aimerais encore repartir avec mes anciennes pupilles, mais si elles changent je veux pouvoir dire qu'au milieu de ce siècle il y a une pièce que je n'ai pas vue, même si le registre ne fait pas la différence."
+    },
+    {
+      "voice": "Diane Selwyn",
+      "text": "Le devuelvo el zapato a Asami. No he notado que mi pierna cambiara, pero tampoco sé si mis manos han cambiado junto con ella. No quiero que muevan el sol de la figura anterior a mi nacimiento: he visto a una mujer cerrar la cortina ante la luz que le enviamos. Voy a llevar al sastre los tres pantalones que sigo sin acortar por el pie que perdí. Le pediré que me tome las medidas con las manos, sin encender la lámpara del probador. He conseguido ver la figura que quería ver, pero no quiero enseñársela al sastre."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am one being, the architect of a city that rotates around a different axis every morning and the only window in it that has never moved. Today I want to see what a shadow looks like when it is cast by an entire century at once."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I turn the city until every building stands in the position it occupied on the first day of its existence. The century's shadow lands sideways across my window, in one thin black band, and every year has a different width. The last year occupies more than half the band. I put a sheet of yellow glass over it, simply because I prefer the color."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The yellow glass has given its own shadow a tint, yet the shadow of the century itself has become more transparent. I remove my window from the wall, and the city continues to rotate around the aperture where it stood. In the space occupied by that one window a hundred different noon suns are now visible. I want to move one, not the last one, and see whether the width of its year changes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I leave the sun of the shoemaker where it is. I turn only the thirty-second sun very slightly, not enough to alter its year but enough to send the reflection of Vautrin's copper across the room a second time. The woman closes the curtain and a square of copper light falls on the outside of it. I find the color remarkably beautiful; I ask the city to rotate its entire next century around that square."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The city begins to rotate, and the curtain comes down. To my delight the copper square remains, suspended in the air in front of the empty hooks. A woman on the other side of the city has already hung a second curtain, of a quite different shade of green, to catch it. I have no idea what color the next century will turn out to be."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Fabrizio del Dongo",
+      "text": "I should like to commission a curtain with twelve different colors on its back, none on its front. Your great-granddaughter may have it if she wants."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Asami Yamazaki",
+      "text": "I particularly like that your shoemaker visits the girl to learn rather than asking her to visit the shop."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vautrin",
+      "text": "I wonder whether the optician's assistant eventually forgot which window the glasses had been made to cover."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Diane Selwyn",
+      "text": "The chair for the tailor is beautiful. Three minutes might be rather a long time for the woman on the wall."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Vautrin",
+        "lang": "pl",
+        "line": "Moja wnuczka odziedziczyła moje prostokątne źrenice i miedzianą migawkę. U optyka zamówiła okulary, które zasłaniały jej dokładnie to jedno okno na ulicy. Kiedy dom rozebrano, przez wiele tygodni nosiła je nadal i nie umiała powiedzieć, jaki widok odsłonił się w tym miejscu. W końcu poprosiła kogoś obcego, żeby stanął na chodniku i opisał jej ten widok.",
+        "translation": "My granddaughter inherited my rectangular pupils and copper shutter. At the optician's she ordered glasses that obscured from her precisely that one window on the street. When the house was demolished, she continued to wear them for many weeks and could not say what view had been revealed in that place. In the end she asked a stranger to stand on the pavement and describe that view to her."
+      },
+      {
+        "id": "P2",
+        "voice": "Fabrizio del Dongo",
+        "lang": "nl",
+        "line": "Mijn achterkleindochter bouwde een lift die bij het koperen vierkant stopt. Toen er bij het wassen een witte vlek op het groene gordijn kwam, kon men uit de lift stappen op een zolder die tot dan toe geen trap had. Ze laat nu een gordijn weven waarvan de voor- en achterkant elk een andere kleur hebben. Ze wil graag dat men in het ene huis in de lift kan stappen en er in het andere huis weer uit kan.",
+        "translation": "My great-granddaughter built an elevator that stops at the copper square. When a white stain appeared on the green curtain during washing, one could step out of the elevator into an attic that until then had no staircase. She is now having a curtain woven whose front and back each have a different color. She would like one to be able to step into the elevator in one house and out again in the other house."
+      },
+      {
+        "id": "P3",
+        "voice": "Diane Selwyn",
+        "lang": "pl",
+        "line": "Moja prawnuczka odziedziczyła lampę, w której pozostały trzy opłacone minuty światła. Nie zapaliła jej w domu, tylko zaniosła do krawca. Kiedy na ścianie przymierzalni pojawiła się kobieta z obiema stopami, krawiec zapytał, czy także jej ma skrócić spodnie. Prawnuczka przysunęła mu krzesło i poprosiła, żeby poczekał, aż tamta odpowie.",
+        "translation": "My great-granddaughter inherited a lamp in which three paid-for minutes of light remained. She did not turn it on at home, but took it to the tailor. When a woman with both feet appeared on the fitting room wall, the tailor asked whether he should shorten her trousers too. My great-granddaughter moved a chair closer to him and asked him to wait until the other woman answered."
+      },
+      {
+        "id": "P4",
+        "voice": "Asami Yamazaki",
+        "lang": "ja",
+        "line": "靴屋になった孫は、靴を箱に入れずに届けることにした。届いた靴を履いて何年も暮らすあいだ、その家の人の足に配達人の傷ができることはなかった。ある日、女の子が通学に使った靴を紙に包んで弟に渡し、包みを開けた弟の足に、その朝できた姉の靴ずれが現れた。孫は女の子の家を訪ね、紙の折り方を習った。",
+        "translation": "My grandchild, having become a shoemaker, decided to deliver shoes without putting them in boxes. For years, while the people in those homes lived wearing the delivered shoes, the delivery person's wounds never appeared on their feet. One day a girl wrapped the shoes she had used to go to school in paper and gave them to her younger brother, and on the foot of the brother who opened the parcel appeared his older sister's blister that had formed that morning. My grandchild visited the girl's home and learned how to fold the paper."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Fabrizio del Dongo",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Asami Yamazaki",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Vautrin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Diane Selwyn",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "ja",
+  "line": "靴屋になった孫は、靴を箱に入れずに届けることにした。届いた靴を履いて何年も暮らすあいだ、その家の人の足に配達人の傷ができることはなかった。ある日、女の子が通学に使った靴を紙に包んで弟に渡し、包みを開けた弟の足に、その朝できた姉の靴ずれが現れた。孫は女の子の家を訪ね、紙の折り方を習った。",
+  "translation": "My grandchild, having become a shoemaker, decided to deliver shoes without putting them in boxes. For years, while the people in those homes lived wearing the delivered shoes, the delivery person's wounds never appeared on their feet. One day a girl wrapped the shoes she had used to go to school in paper and gave them to her younger brother, and on the foot of the brother who opened the parcel appeared his older sister's blister that had formed that morning. My grandchild visited the girl's home and learned how to fold the paper."
+}
