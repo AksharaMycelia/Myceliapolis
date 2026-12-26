@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T02:00:00.000Z",
+  "summonedAt": "2026-12-26T02:00:57.750Z",
+  "summonedAtLocal": "2026-12-26T09:00:57.750+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Alma",
+    "Bette",
+    "Ema",
+    "Oskar"
+  ],
+  "configuration": "B2",
+  "turns": [
+    {
+      "voice": "Alma",
+      "text": "Mi chiamo Alma, dal film Il filo nascosto. Nella mia camera da letto è comparsa una porta verde il giorno in cui il cane ha mangiato. Da una parte c'è il mio letto, dall'altra la cucina del ristorante. I cuochi sono molto discreti: quando mi vedono a letto, abbassano la voce. La porta verde è mia, ma neppure girando la mia chiave riesco a chiuderla. Vorrei poter aprire la finestra per dormire al fresco senza che il vento spenga i fornelli."
+    },
+    {
+      "voice": "Bette",
+      "text": "Je m’appelle Bette, du roman La Cousine Bette. J’ai un fauteuil en velours. Chaque fois que je vais de ce fauteuil à la porte et que je reviens, il faut deux fois plus de pas pour aller de la porte au fauteuil, bien qu’à l’œil ils restent à la même distance. Hier, ma sœur était assise chez moi; je lui ai apporté un verre, puis une soucoupe, et il m’a fallu près d’une minute pour revenir lui donner la petite cuillère. Elle n’avait pas bougé. Je voudrais recevoir quelqu’un dans mon fauteuil et pouvoir m’occuper de cette personne sans allonger son chemin de sortie."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ema",
+      "text": "Me llamo Ema, de la película Ema. Soy tapicera. Cuando me pagan un mueble por adelantado, llevo su peso en las manos, incluso antes de empezar a fabricarlo; el peso desaparece cuando alguien se sienta en él por primera vez. Hace un año murió un hombre que me había encargado un diván. Tengo cuarenta kilos en las manos y una pieza de tela amarilla que él eligió. Bette, ¿me dejarías poner esa tela sobre tu sillón antes de que alguien se siente? No quiero devolver el dinero ni pasar una semana haciendo un mueble para ese hombre."
+    },
+    {
+      "voice": "Oskar",
+      "text": "Ich heiße Oskar, aus dem Roman Die Blechtrommel. Ich besitze einen gelben Regenschirm. Jedes Mal, wenn ich ihn öffne, setzt der Regen vom 18. August ein, aber nur zwischen meinen Händen und dem Schirm; meine Hose bleibt trocken. Damals stand ich vor einer Küche, und der Mann neben mir hielt seine Hand unter das ablaufende Wasser. Er ist inzwischen tot. Ich möchte den Schirm heute jemandem ausleihen, ohne dass meine Hände ihn halten müssen, und den Regen auf dem Gesicht dieses Menschen sehen."
+    },
+    {
+      "voice": "Bette",
+      "text": "Oui, Ema. Je voudrais seulement que tu ne couses pas le tissu au fauteuil; j’aime l’endroit où le velours est usé par le coude de ma mère. Je viens de traîner le fauteuil jusque dans l’embrasure de la porte; tu n’auras pas à porter ces quarante kilos à travers mon salon. Le dossier est dans l’escalier, l’assise chez moi. Il est assez large pour empêcher deux personnes de se croiser sur le palier. J’ai très envie que tu viennes malgré cela."
+    },
+    {
+      "voice": "Alma",
+      "text": "Oskar, mi presteresti l'ombrello? Lo terrei io, seduta sul letto; potresti guardarmi in faccia. Forse quella pioggia mi rinfrescherebbe senza che io debba aprire la finestra. Poco fa il cuoco ha spento un fornello quando ha sentito girare la mia chiave: pensava che mi desse fastidio il rumore dell'olio. Mi ha anche chiesto scusa. Vorrei che la prossima volta finisse di friggere qualcosa, pur vedendomi bagnata e sapendo che è il mio letto."
+    },
+    {
+      "voice": "Oskar",
+      "text": "Ja, Alma. Ich lege den geschlossenen Schirm auf dein Bett und setze mich auf einen Hocker in der Küche. Der Stoff ist von außen trocken, aber ich höre es im Innern tropfen. Ich werde mich auf meine Hände setzen. Du brauchst den Schirm nicht in dem Winkel zu halten, in dem ich ihn damals hielt; wenn es für dich angenehmer ist, darfst du ihn auch verkehrt herum öffnen. Ich habe ihn seit jenem August niemandem mehr gegeben."
+    },
+    {
+      "voice": "Ema",
+      "text": "He llegado por la escalera y he extendido la tela sobre el asiento, sin cubrir el brazo gastado. La mano izquierda se me ha quedado vacía; los cuarenta kilos están ahora en la derecha. No había previsto eso. He tenido que sentarme en un peldaño. Bette, me gustaría que fueras tú la primera en sentarte en el sillón, pero no quiero que huyas de él en cuanto me veas levantar la mano. Puedes dejarme aquí mientras lees el periódico."
+    },
+    {
+      "voice": "Alma",
+      "text": "Oskar, guarda, mi scende sulle guance. È fredda e la federa resta asciutta. Il cuoco ha messo una bacinella sul pavimento accanto al letto, per raccogliere l'acqua, ma non ci è caduta una goccia. Gli ho chiesto di riprendersela. Ho provato ad appoggiare il manico dell'ombrello al comodino: appena tolgo la mano, smetto di sentire la pioggia. Vorrei addormentarmi così, ma non vorrei che nessuno dei due restasse qui a tenermi l'ombrello mentre dormo."
+    },
+    {
+      "voice": "Ema",
+      "text": "En la tela amarilla acaba de aparecer una pequeña zona gastada, de la misma anchura y curvatura que la marca del codo de tu madre. La he visto al intentar alisar un pliegue con la mano izquierda. No he puesto la tela en contacto con ese brazo del sillón. Bette, te lo tengo que decir antes de que te sientes: no sé si al retirar yo la tela quedará la marca en el terciopelo. Yo suelo cobrar más por la tela nueva."
+    },
+    {
+      "voice": "Oskar",
+      "text": "Ich habe es gesehen, Alma. Als der Koch die Schüssel hinstellte, wollte ich ihm sagen, er solle sie ein wenig nach links schieben. Dort etwa hatte der Mann am 18. August seine Hand gehalten. Ich war erstaunlich ungehalten, als du den Schirm auf den Nachttisch stelltest und der Regen aufhörte; ich wollte noch eine Weile zusehen. Du kannst den Schirm behalten. Ich gehe jetzt vor die Küchentür, damit du nicht beim Einschlafen aufpassen musst, ob ich noch etwas sehen will."
+    },
+    {
+      "voice": "Bette",
+      "text": "Je m’assieds, Ema. Je sens à présent cette petite surface usée sous ma cuisse, au lieu de la sentir sous ma main; je découvre une sensation que le fauteuil de ma mère ne m’avait jamais donnée. Le voisin du dessus voudrait monter avec son cabas. Je lui ai demandé d’attendre sur le palier. Je ne veux pas me lever, même si je vois que ma présence ici te rend service et que celle du fauteuil le gêne. Tu peux prendre ton temps."
+    },
+    {
+      "voice": "Ema",
+      "text": "Se me han ido los cuarenta kilos de golpe. He ofrecido al vecino pasarle el cabás por encima del respaldo; al recibirlo lo he levantado con tanta fuerza que he golpeado la parte alta de la puerta. Se ha roto el frasco de mermelada que llevaba dentro. He sacado dinero para pagárselo y el vecino me ha dicho que lo que le gustaría es llegar a su casa. Bette, no voy a quitarte la tela."
+    },
+    {
+      "voice": "Alma",
+      "text": "Ho sistemato l'ombrello aperto contro lo stipite della porta verde, dal lato della camera. Senza la mia mano sul manico è soltanto un pezzo di stoffa abbastanza largo da riparare il fornello dalla corrente. Ho socchiuso la finestra. Il cuoco ha ripreso a parlare a voce normale con il suo aiutante e ha cominciato a raccontargli qualcosa che non riesco a sentire per intero. Oskar, penso che terrò l'ombrello proprio lì. Per la prima volta da quando il cane ha mangiato mi viene voglia di spegnere la luce prima che finisca una conversazione."
+    },
+    {
+      "voice": "Oskar",
+      "text": "Ich hatte noch nie daran gedacht, dass jemand den Schirm aufspannen könnte, ohne Regen zu wollen. Ich habe ein wenig bedauert, dass du seine Breite erst jetzt bemerkst und sie dir womöglich wichtiger ist als das Wasser. In der Gasse habe ich einen gewöhnlichen schwarzen Schirm gekauft. Ich hätte beinahe die Verkäuferin gebeten, den Griff einen Moment lang zu halten, bevor ich ihn bezahle; ich wollte sehen, ob er sich auch für sie anders anfühlt. Stattdessen bin ich nach Hause gegangen und habe ihn erst geöffnet, als es auf meine Hose regnete."
+    },
+    {
+      "voice": "Bette",
+      "text": "J’ai rentré le fauteuil dans le salon et monté le cabas chez le voisin. J’ai ramassé le verre et nettoyé le sucre collé aux marches. Il m’a fallu exactement autant de pas pour redescendre que pour monter. Ema, j’ai laissé ton étoffe sur l’assise; je n’ai pas encore regardé si j’avais toujours sur l’accoudoir l’usure du velours que j’aimais. Je vais fermer la porte et aller prendre une tasse de café chez ma sœur. J’ai envie de savoir combien de fois elle viendra vers moi sans que j’aie eu besoin de lui demander quoi que ce soit."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a mathematician whose eye can see every possible arrangement of points in space, and I am also a creature which takes considerable pleasure in the diagonals that disappear when the points have been moved. One being, not two. I have arranged seven moons in a plane. I am going to remove just one and see what happens to the diagonals."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have removed the moon nearest the center. Four of the remaining moons are moving as though a fifth were still between them, but the two at opposite ends do not seem to have noticed. One of the diagonals has acquired a thickness I can walk along. I am going to cross it rather than return the moon to its previous position."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have found something peculiar halfway along the diagonal. Each end is visible from here but I cannot tell which end is nearer. The other two moons have begun to adopt places where the line is most difficult to follow. I had not invited them to do that. I want to draw the line from their point of view before I go any farther."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The drawing from the two moons is a narrow triangle; its third vertex is where I am standing. I have removed both ends of my diagonal from the drawing, but the triangle has not vanished. It has begun to turn around me. For the first time this evening I am not walking. I like the fact that the geometry is moving without my moving through it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The triangle has rotated until all its vertices are in the same place and yet its angles have not disappeared. I have not reached either end of my path. I could put the missing moon back, but instead I am going to put it just outside the plane. I want to see whether the triangle will remain a triangle when it turns through that moon's light."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ema",
+      "text": "I would like to see the trajectory of an empty jar in her hand drawn in the plane of my moons."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bette",
+      "text": "I want to suspend a strip of the velvet over my diagonal, and see where the moons choose to stop."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oskar",
+      "text": "I would rather stand beside the father on the doorstep than go in first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "I am going to try letting the two distant moons shine through an opening that has exactly that width."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ema",
+        "lang": "nl",
+        "line": "Mijn kleindochter heeft de veertig kilo niet geërfd, wel de beweging waarmee ik mijn rechterhand optilde. Als kind sloeg ze lege jampotten tegen de bovendorpel van de keukendeur; een volle pot kon ze rustig dragen. Ze houdt niet van jam, maar brengt iedere zomer volle potten als geschenk bij haar buren thuis. Een buurvrouw die dacht haar te helpen door de potten zelf te komen halen, kreeg het volgende jaar niets.",
+        "translation": "My granddaughter did not inherit the forty kilos, but she did inherit the movement with which I lifted my right hand. As a child she struck empty jam jars against the lintel of the kitchen door; she could carry a full jar calmly. She does not like jam, but every summer she brings full jars as gifts to her neighbors' homes. A neighbor who thought she was helping her by coming to collect the jars herself received nothing the following year."
+      },
+      {
+        "id": "P2",
+        "voice": "Bette",
+        "lang": "it",
+        "line": "Mia nipote ha fatto fissare la parte consunta del velluto sotto il corrimano della scala, in un punto in cui nessuno riesce a vederla. Il vicino del secondo piano le ha chiesto di spostarla tre gradini più in alto. Da quando gli hanno operato il ginocchio riesce a salire un po’ di più prima di aver voglia di fermarsi a toccarla.",
+        "translation": "My granddaughter had the worn part of the velvet fastened beneath the stair handrail, in a place where no one can see it. The neighbor on the second floor asked her to move it three steps higher. Since he had his knee operated on, he can climb a little farther before he feels like stopping to touch it."
+      },
+      {
+        "id": "P3",
+        "voice": "Oskar",
+        "lang": "nl",
+        "line": "Mijn kleindochter maakte van het gele doek een zonnescherm en van het handvat een deurklink. Toen haar vader op bezoek kwam, wilde hij nog even op de stoep blijven staan; hij voelde de regen op zijn gezicht terwijl hij de klink vasthield. Zij zette een stoel buiten, maar hij vroeg haar of zij de klink wat lager kon monteren.",
+        "translation": "My granddaughter made a sunshade out of the yellow cloth and a door handle out of the handle. When her father came to visit, he wanted to remain standing on the doorstep a little longer; he felt the rain on his face while he held the door handle. She put a chair outside, but he asked her whether she could mount the door handle a little lower."
+      },
+      {
+        "id": "P4",
+        "voice": "Alma",
+        "lang": "it",
+        "line": "Mia nipote fece aprire un foro nel muro tra la cucina e la camera da letto. Chiese al muratore di raccontarle una storia mentre lavorava dall'altra parte, e lo pregò di fermarsi appena riusciva a sentire la sua voce, ma non ancora le parole. Il mattino dopo il muratore tornò per raccontarle come andava a finire la storia. Mia nipote gli disse che il lavoro era già finito.",
+        "translation": "My granddaughter had a hole opened in the wall between the kitchen and the bedroom. She asked the mason to tell her a story while he worked on the other side, and asked him to stop as soon as she could hear his voice, but not yet the words. The next morning the mason came back to tell her how the story ended. My granddaughter told him that the work was already finished."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ema",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Bette",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Oskar",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Mia nipote fece aprire un foro nel muro tra la cucina e la camera da letto. Chiese al muratore di raccontarle una storia mentre lavorava dall'altra parte, e lo pregò di fermarsi appena riusciva a sentire la sua voce, ma non ancora le parole. Il mattino dopo il muratore tornò per raccontarle come andava a finire la storia. Mia nipote gli disse che il lavoro era già finito.",
+  "translation": "My granddaughter had a hole opened in the wall between the kitchen and the bedroom. She asked the mason to tell her a story while he worked on the other side, and asked him to stop as soon as she could hear his voice, but not yet the words. The next morning the mason came back to tell her how the story ended. My granddaughter told him that the work was already finished."
+}
