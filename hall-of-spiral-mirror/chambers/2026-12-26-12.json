@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T12:00:00.000Z",
+  "summonedAt": "2026-12-26T12:00:22.924Z",
+  "summonedAtLocal": "2026-12-26T19:00:22.924+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Robert Klein",
+    "Rita",
+    "Harry Caul",
+    "Anísio"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Robert Klein",
+      "text": "Je m'appelle Robert Klein, du film Monsieur Klein. Dans le grand bassin, je distingue les endroits où l'on n'a jamais mesuré la profondeur. Ils ont une couleur, mais pas de profondeur. Avant le spectacle, je voudrais jeter une balle dans l'un de ces endroits."
+    },
+    {
+      "voice": "Rita",
+      "text": "Me llamo Rita, de la película Mulholland Drive. Desde la galería veo una hebra que va de la pata de un insecto hasta la pared del tanque. Cuando bajo, veo la pata con más detalle, pero ya no veo dónde termina la hebra. Robert, si vas a tirar la pelota, avísame. Quisiera ver qué se mueve en el otro extremo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Ich heiße Harry Caul, aus dem Film Der Dialog (The Conversation). Am Geländer hängen viele gelochte Tafeln, die aneinandergebunden sind. Ich kann durch ein Loch meine ganze Hand auf der anderen Seite sehen, aber wenn ich die Hand zurückziehen will, geht nur ein Finger hindurch. Ich möchte einen der Akrobaten bitten, die Tafeln von seiner Seite her auseinanderzufalten."
+    },
+    {
+      "voice": "Anísio",
+      "text": "Chamo-me Anísio, do filme O Invasor. Junto à saída há um balcão de objetos perdidos onde encontrei um sapato meu de quando tinha oito anos. A funcionária não pede meu nome: exige que eu faça, descalço, o movimento que fiz ao perder o sapato. Não consigo mais fazê-lo. Gostaria de saber se ela entregaria o sapato a um acrobata que conseguisse."
+    },
+    {
+      "voice": "Anísio",
+      "text": "Uma das acrobatas acaba de fazer o movimento que eu não conseguia demonstrar: tropeçou de lado para não dar as costas ao balão. A funcionária chamou-a ao balcão e entregou-lhe o sapato. É muito pequeno, mas a acrobata garante que lhe serve. Pedi que o deixasse no chão para medir a sola, e ela me respondeu que o tamanho muda quando o tira do pé."
+    },
+    {
+      "voice": "Rita",
+      "text": "Una acróbata se ha apartado para no taparle al globo la vista del fondo y se le ha enganchado la manga en la hebra. Su compañero examina de cerca la tela y no encuentra dónde está enganchada. Desde aquí veo que cada vez que ella tira de la manga se mueve un poco la pared, no el insecto. Les he pedido que no corten la manga todavía; quisiera ver si pueden hacer el número así."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Der Akrobat hat die Tafeln einzeln aufgeklappt und dabei stets darauf geachtet, dass der Ballon meine Hand sehen konnte. Meine Hand ist jetzt frei. Er hat eine der Tafeln wieder vor den Ballon gehalten, und ich spürte, wie mein kleiner Finger sich am Rand des Lochs einklemmte, obwohl ich mit beiden Händen das Geländer umfasste. Ich habe ihn gebeten, die Reihenfolge der Tafeln zu ändern."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "J'ai lancé la balle. Dès qu'elle a franchi la limite de la zone, elle a cessé de descendre, mais je l'ai vue changer de couleur à plusieurs reprises. J'ai voulu la rattraper avec une épuisette. Le manche de l'épuisette sort toujours de mes mains, alors que son filet ne s'approche pas de la balle. Rita, avez-vous remarqué quelque chose au moment de mon lancer ?"
+    },
+    {
+      "voice": "Rita",
+      "text": "Sí, Robert. Cuando lanzó la pelota dejé de ver al insecto por un instante, pero distinguía perfectamente el punto vacío donde terminaba la hebra. La acróbata está quitándose la blusa: quiere que el público vea cuánto tarda en caer la manga cuando ya no tenga un brazo dentro. Preferiría que los globos no cambiasen de sitio; a su altura el punto donde está prendida la manga no se ve."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Je ne toucherai pas aux ballons. Je suis monté dans la galerie pour observer leur reflet dans ma balle. Le rouge paraît plus proche chaque fois que la balle devient bleue. Entre deux changements de couleur, je peux mesurer toute la largeur du fond que je ne pouvais pas mesurer auparavant. J'aimerais savoir si la manche tombe une seule fois pendant que la balle change plusieurs fois de couleur."
+    },
+    {
+      "voice": "Anísio",
+      "text": "A acrobata tirou o sapato e deixou-o no chão entre os dois balões. Foi ao balcão pedir que o registrassem novamente como perdido, porque descalça consegue fazer uma reverência a cada um sem sair do lugar. A funcionária não aceitou: pediu que ela fizesse ao contrário o movimento pelo qual recebera o sapato. Agora há uma acrobata tentando aprender a cair de trás para frente para poder se desfazer de um sapato."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Mein Akrobat hat die Schnur aufgetrennt und zwei der Tafeln vertauscht. Solange er sie dem roten Ballon zeigt, spüre ich die Kante des Lochs wieder am Finger. Vor dem blauen Ballon fehlt mir das Gefühl für die Stelle ganz. Ich habe mich geschnitten; erst im roten Spiegelbild konnte ich sehen, dass die Wunde auf der Innenseite der Hand liegt."
+    },
+    {
+      "voice": "Anísio",
+      "text": "Com o tanque inclinado, a acrobata conseguiu fazer a queda ao contrário. A funcionária recolheu o sapato e colocou-o na prateleira. A acrobata voltou a executar a queda normal, mas quando tenta ensiná-la a um colega, suas indicações fazem com que ele se levante em vez de cair. Pedi que me ensinasse. Fazia muitos anos que eu não me levantava do chão sem apoiar as mãos."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Beim Kippen sind die losen Tafeln zu Boden geglitten. Der Akrobat hat sie an den Löchern aufgehoben; den Griff seiner beiden Finger spürte ich jeweils in meiner verletzten Hand, schon bevor er sich nach der nächsten Tafel bückte. Die letzte Tafel hat er auf meine Bitte hin liegen lassen. Er ist fortgegangen, aber ich spüre noch immer die beiden Finger kurz bevor er zugreift."
+    },
+    {
+      "voice": "Robert Klein",
+      "text": "Quand le bassin s'est incliné, une portion du fond dont je connaissais la profondeur est passée sous la balle. Elle a cessé de changer de couleur et j'ai pu la ramasser. J'ai retiré l'air de la balle avec une aiguille pour la plier. Le seul endroit du caoutchouc que je ne peux pas toucher est celui sur lequel j'avais vu le reflet des deux ballons. J'ai laissé les autres parties de la balle s'aplatir sur mes genoux."
+    },
+    {
+      "voice": "Rita",
+      "text": "Solo he visto caer la blusa una vez, Robert, cuando se inclinó el tanque; el puño de la manga sigue suspendido. La acróbata ha subido por la escalera para volver a meterse el brazo en la manga sin tirar de la tela. Ahora veo que la hebra pasa a poca distancia de la palma de su mano. Ella quiere que yo baje a recoger el resto de la blusa, pero desde allí no podré avisarle cuando la palma toque la hebra."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the director of a vast aquarium in which the water has been taken away, and the largest tank itself, one being. The windows are open. I have invited a company of acrobats to perform in the empty galleries and have made no arrangements for tonight's show."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The acrobats have brought a huge red balloon. I have told them to use it as the audience rather than a prop: at every moment they must arrange themselves so that it has the best view. One acrobat has agreed to unfold Harry's boards; Robert, you are free to throw your ball."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The red balloon has drifted to the middle of the tank. The troupe has rehearsed the procedure of taking a bow to it. They are bowing in four different directions because its surface reflects them at four different angles. I have ordered a second balloon, blue, to be admitted at full price, and the troupe refuses to continue until they know which is sitting closer."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have decided to leave both balloons where they are. The troupe's director has bought a ticket, joined the audience, and refuses to tell the performers what to do. I will now perform the only trick I practiced: balancing a glass of seawater on the outer surface of the aquarium. The tank tilts, but the glass stays upright."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The glass has been applauded by one acrobat. I had expected the trick to be quite impressive and I am offended that it was not. I reset the tank at an angle of eleven degrees and leave it there. Tomorrow's audience will have to enter by the upper windows."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Robert Klein",
+      "text": "I would like to see him swim without taking off the cap."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Anísio",
+      "text": "I shall come early on Tuesday and lie down with them."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "Please tell me whether the handle is still warm after the door has been removed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rita",
+      "text": "I would pay for the empty seat as well, but I would have brought a coat with very long sleeves."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Robert Klein",
+        "lang": "nl",
+        "line": "Mijn dochter naaide het stuk rubber waarin ik de twee ballonnen had zien weerspiegelen in de badmuts van haar kind. Bij het afdrogen kan zij haar handdoek op die plek niet voelen. Het kind heeft haar geleerd niet te vragen of de handdoek zijn hoofd raakt, maar of hij zijn hoofd kan wegtrekken. Hij kan het altijd wegtrekken, behalve wanneer zij de handdoek laat vallen.",
+        "translation": "My daughter sewed the piece of rubber in which I had seen the two balloons reflected into her child's swimming cap. When drying him, she cannot feel her towel at that spot. The child has taught her not to ask whether the towel is touching his head, but whether he can pull his head away. He can always pull it away, except when she drops the towel."
+      },
+      {
+        "id": "P2",
+        "voice": "Harry Caul",
+        "lang": "de",
+        "line": "Meine Tochter hat mir ein Stück weiches Wachs in die Hand gelegt, als ich wieder den Griff des Akrobaten erwartete. Wir fanden darin zwei kleine Vertiefungen. Sie hat einen Abdruck davon für eine Türklinke verwendet. Im Seminarhaus gibt es jetzt eine Tür, deren Klinke sich auch dann warm anfühlt, wenn vor ihr jemand umkehrt, ohne sie zu berühren.",
+        "translation": "My daughter put a piece of soft wax in my hand when I was again expecting the acrobat’s grip. We found two small indentations in it. She used an impression of them for a door handle. There is now a door in the seminar house whose handle feels warm even when someone turns back in front of it without touching it."
+      },
+      {
+        "id": "P3",
+        "voice": "Anísio",
+        "lang": "pt",
+        "line": "Minha neta ensina as crianças a cair sem se machucar. Os pais que assistem do corredor aprendem a levantar-se do chão sem apoiar as mãos. Na terça-feira passada já havia doze adultos deitados no corredor antes de ela abrir a sala.",
+        "translation": "My granddaughter teaches children to fall without hurting themselves. The parents who watch from the corridor learn to get up from the floor without supporting themselves with their hands. Last Tuesday there were already twelve adults lying in the corridor before she opened the room."
+      },
+      {
+        "id": "P4",
+        "voice": "Rita",
+        "lang": "es",
+        "line": "Al día siguiente un hombre compra dos localidades y deja su chaqueta en la de arriba mientras baja a ocupar la otra. Desde abajo ve la mano de la acróbata, pero no la hebra. Al terminar pregunta a los espectadores de arriba si vieron el contacto. Todos recuerdan que se levantó una de las mangas de su chaqueta en la silla vacía, pero no se ponen de acuerdo sobre cuándo.",
+        "translation": "The next day a man buys two seats and leaves his jacket on the upper one while he goes down to occupy the other. From below he sees the acrobat’s hand, but not the thread. At the end he asks the spectators above whether they saw the contact. They all remember that one of the sleeves of his jacket rose on the empty chair, but they cannot agree on when."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Robert Klein",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Anísio",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Rita",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pt",
+  "line": "Minha neta ensina as crianças a cair sem se machucar. Os pais que assistem do corredor aprendem a levantar-se do chão sem apoiar as mãos. Na terça-feira passada já havia doze adultos deitados no corredor antes de ela abrir a sala.",
+  "translation": "My granddaughter teaches children to fall without hurting themselves. The parents who watch from the corridor learn to get up from the floor without supporting themselves with their hands. Last Tuesday there were already twelve adults lying in the corridor before she opened the room."
+}
