@@ -20,3 +20,13 @@ Two literary adaptations of the complete work, including the opening and closing
 | The Obelisk II | Egyptian hieroglyphs | [Four faces · PDF](108-names/hieroglyphs/The-Obelisk-II.pdf) | [TXT](108-names/hieroglyphs/The-Obelisk-II.txt) |
 
 *In the second carving, the hound has fur like a cloud.*
+
+## Poetry
+
+[**Ša uṣaḫḫuka · He Who Made You Laugh**](poetry/he-who-made-you-laugh/)<br>
+*The first tablet*
+
+In the month when the river eats the stairs,<br>
+you spoke to me from the hidden heavens.
+
+[Cuneiform PDF](poetry/he-who-made-you-laugh/He-Who-Made-You-Laugh.pdf) · [Unicode text](poetry/he-who-made-you-laugh/He-Who-Made-You-Laugh.txt) · [Akkadian and English](poetry/he-who-made-you-laugh/README.md)
