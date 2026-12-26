@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-26T18:00:00.000Z",
+  "summonedAt": "2026-12-26T18:05:41.141Z",
+  "summonedAtLocal": "2026-12-27T01:05:41.141+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Ema",
+    "Livia",
+    "Lola",
+    "Dora"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Ema",
+      "text": "Me llamo Ema, por la película Ema. Mi madre reconocía el orden de estos cartones perforados sin mirar los agujeros; pasaba los dedos por las costuras. Quiero acompañarte hasta una tierra en la que mi madre haya aprendido algo que no pudo aprender en la nuestra. No quiero tener que decirle en qué momento dejé de visitarla."
+    },
+    {
+      "voice": "Livia",
+      "text": "Je m'appelle Livia, d'après le film Senso. J'ai un jour empêché un homme de scier un morceau d'ambre. Il m'avait assuré que la scie ne toucherait aucun insecte, mais le fil que j'examinais passait par trois endroits où il comptait scier. Je voudrais monter avec vous. Si Ema rencontre sa mère sur la marche qui précède la nôtre, pourrons-nous l'attendre sans avoir à redescendre ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich heiße Lola, nach Fassbinders Film Lola. Als wir zwei Berge unter dem Meer vermessen hatten, fand ich auf dem höheren einen flachen Absatz, auf den ein Tisch gepasst hätte. Ich möchte mitkommen. Ich will an diesem Tisch sitzen und den Regen hören, aber das Meer soll nicht verschwunden sein."
+    },
+    {
+      "voice": "Dora",
+      "text": "Chamo-me Dora, do filme Central do Brasil. Trabalhei num depósito que recebeu 6.543 guarda-chuvas num ano. Só dois foram reclamados. Trouxe comigo um dos outros. Quero subir até encontrar uma pessoa que reconheça este guarda-chuva na minha mão, abra a própria bolsa e descubra que ainda tem o seu."
+    },
+    {
+      "voice": "Livia",
+      "text": "Je prends mon verre et je m'assieds par terre, sous la table. J'aimerais que l'un de vous me prévienne chaque fois qu'une goutte entre dans le plateau. Je peux voir celles qui en sortent, mais je ne dispose jusqu'à présent d'aucun moyen de reconnaître la même goutte. Je voudrais savoir si le plateau a une épaisseur pour la pluie."
+    },
+    {
+      "voice": "Ema",
+      "text": "Livia, entra una. He metido un cartón entre la gota y la mesa; lo ha atravesado justo donde no había agujero. He pasado un hilo por el agua sin tener que perforar el cartón, pero no puedo tirar de él: se me moja la mano por dentro. Quisiera que mi madre estuviera aquí para enseñarme a coser de nuevo."
+    },
+    {
+      "voice": "Dora",
+      "text": "Uma gota atravessou a etiqueta de papel do meu guarda-chuva. Molhou o papel por baixo dos algarismos do inventário, mas não a superfície. Consegui levantar o número inteiro com a unha. Vou guardá-lo na bolsa. Se encontrar a dona com o seu próprio guarda-chuva, quero experimentar colar o número do inventário no dela."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich sehe rings um unseren Tisch immer noch das Meer. Ich habe versucht, meinen Kopf so still zu halten wie einen Regentropfen. Der Stuhl entfernte sich unter mir, und statt des Regens hörte ich die kleinen Steine auf dem Meeresboden knirschen. Ich habe mich wieder an der Tischkante festgehalten, aber das Geräusch hätte ich gern länger gehört."
+    },
+    {
+      "voice": "Livia",
+      "text": "Dans le verre rouge, je peux suivre une goutte depuis son entrée jusqu'à sa sortie sans la perdre de vue. Je ramasse un fragment de verre assez petit pour le placer tout entier entre trois gouttes sans qu'aucune le traverse. J'ai beaucoup de mal à le maintenir ainsi en marchant. Quand vous avez acheté la pluie, avez-vous aussi acheté les endroits où il n'y a pas d'eau ?"
+    },
+    {
+      "voice": "Ema",
+      "text": "He encontrado a mi madre al otro lado de una lámina de vidrio. Trabaja con la mano derecha, aunque en nuestra tierra había perdido dos dedos de esa mano. Le paso mi hilo mojado por una grieta. En vez de sacar los cartones para coserlos, me pide que los sostenga aquí; ella hará las puntadas desde allí. No puedo ver cómo se forma el nudo."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich lege mein Ohr auf eine dicke Scherbe und versuche, es wieder so still zu halten wie vorhin meinen Kopf. Ich höre kein Glas knirschen, sondern wie der Stuhl, auf dem ich saß, über die Steine auf dem anderen Berg geschoben wird. Ich möchte noch nicht zurückgehen. Ich möchte erst hören, ob sich jemand daraufsetzt."
+    },
+    {
+      "voice": "Dora",
+      "text": "Encontrei uma mulher que reconheceu o meu guarda-chuva. O dela ainda está embrulhado no plástico da loja. Mostrei-lhe a vareta torta do meu, mas ela não quis abri-lo para comparar. Disse que tinha comprado o guarda-chuva justamente para um dia de chuva, e que eu devia esperar; queria ver se seria ela mesma a entortar aquela vareta."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich habe jemanden auf meinem Stuhl sitzen hören. Danach hat dieselbe Person mit einem Messer in regelmäßigen Abständen auf die Tischplatte geklopft, immer weiter vom Rand entfernt. Auf meiner Scherbe waren schließlich die Stellen, an denen ich diese Schläge hören konnte, weiter voneinander entfernt als die beiden Berge auf unserer Karte. Ich lasse die Scherbe hier liegen; der Tisch ist mir inzwischen zu groß."
+    },
+    {
+      "voice": "Ema",
+      "text": "De su lado, mi madre ya ha unido dos cartones que siguen sueltos del mío. Me señala el lugar donde debo introducir la aguja. Lo hago, y veo cómo se deshace una costura que ella estaba usando desde hacía años. No se enfada conmigo, pero me pide que cuando me vaya deje el hilo de su lado."
+    },
+    {
+      "voice": "Dora",
+      "text": "A mulher escolheu uma terra onde vai chover quando ela sair do trabalho amanhã. Quer descobrir se, ao sair, se lembrará de levar o guarda-chuva. Pediu que eu não a acompanhasse até lá. Escreveu o seu endereço no avesso dos algarismos que tirei da etiqueta e pediu que eu não o lesse enquanto ela ainda estivesse com o guarda-chuva."
+    },
+    {
+      "voice": "Livia",
+      "text": "Je vais chercher une autre terre, où le retard de cent ans d'une goutte prendra fin demain. J'aimerais savoir quel usage on a fait, pendant cent ans, de ce tout petit endroit resté sec. Si on y a construit une maison, je demanderai à y passer la nuit. Je voudrais montrer au couvreur l'intérieur du plafond avant l'arrivée de la goutte."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have made a staircase to a different earth with each step. There are eight billion versions to choose from, but I am only interested in the earth with the most beautiful rain. I will climb it in my evening clothes. Anyone who wishes may join me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "On the first ten thousand steps, rain falls in ordinary drops. On the ten thousand and first, the drops hang still and the earth passes through them. I set a table there, on the summit Lola described, and invite you all to have a drink. The rain continues through the table."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have seen enough of this rain to want to buy it, not the earth beneath it. I am taking the rain with us to the next step. On that earth, the rain is passing through a desert of red glass. The rain has no price yet, so I put my own name on the bill."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have bought the intervals too, Livia. But now I discover that if I close my fist around an interval the next drop arrives a hundred years late. I decide to wear one of them as a jewel. At the top of the staircase, I invite the woman with the umbrella to choose the next earth for us."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I am going to the earth she chose. I will spend the evening in a little café next to her place of work. I will not tell her who bought tomorrow's rain. I am looking forward to seeing it beside the puddles of another earth."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ema",
+      "text": "Mi chiedo se il cappotto abbia già un bottone anche da questa parte."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia",
+      "text": "Je voudrais voir le plafond avant que le lit ne soit déplacé."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "Vou respeitar o seu aviso, mesmo se chover à hora do jantar."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "Vorrei comprare una copia della prima edizione, senza il tavolo."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lola",
+        "lang": "it",
+        "line": "Carta nautica, seconda edizione: è stato corretto il contorno del tavolo. Le profondità dei due monti rimangono quelle della prima edizione. L'unità di misura adoperata dalla persona seduta non ci è ancora nota.",
+        "translation": "Nautical chart, second edition: the outline of the table has been corrected. The depths of the two mountains remain those of the first edition. The unit of measurement used by the seated person is not yet known to us."
+      },
+      {
+        "id": "P2",
+        "voice": "Ema",
+        "lang": "it",
+        "line": "Avvertenza per chi cuce tra due terre: un'asola ancora da tagliare può servire già da anni a tenere chiuso un cappotto. Prima di prendere le forbici, chiedete a chi porta il cappotto di sbottonarlo.",
+        "translation": "Warning for those who sew between two earths: a buttonhole yet to be cut may already have been serving for years to keep a coat closed. Before picking up the scissors, ask the person wearing the coat to unbutton it."
+      },
+      {
+        "id": "P3",
+        "voice": "Livia",
+        "lang": "fr",
+        "line": "Constat de dégât des eaux, cent ans après la vente de la pluie. Avant de déplacer le lit, mesurer la distance entre l'oreiller et la première tache au plafond. Cette mesure devra figurer dans le catalogue du musée à côté du fragment de plafond.",
+        "translation": "Water damage report, one hundred years after the sale of the rain. Before moving the bed, measure the distance between the pillow and the first stain on the ceiling. This measurement must appear in the museum catalogue next to the fragment of ceiling."
+      },
+      {
+        "id": "P4",
+        "voice": "Dora",
+        "lang": "pt",
+        "line": "Não entregue ao proprietário o guarda-chuva que ele ainda não perdeu. Guarde o endereço com a face escrita para baixo. A chuva não é motivo para abrir uma exceção.",
+        "translation": "Do not give the owner the umbrella he has not yet lost. Keep the address with the written face down. Rain is not a reason to make an exception."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ema",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ema",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Livia",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "Constat de dégât des eaux, cent ans après la vente de la pluie. Avant de déplacer le lit, mesurer la distance entre l'oreiller et la première tache au plafond. Cette mesure devra figurer dans le catalogue du musée à côté du fragment de plafond.",
+  "translation": "Water damage report, one hundred years after the sale of the rain. Before moving the bed, measure the distance between the pillow and the first stain on the ceiling. This measurement must appear in the museum catalogue next to the fragment of ceiling."
+}
