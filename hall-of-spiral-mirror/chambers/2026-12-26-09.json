@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T09:00:00.000Z",
+  "summonedAt": "2026-12-26T09:03:13.095Z",
+  "summonedAtLocal": "2026-12-26T16:03:13.095+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Vera",
+    "Ginny Cook",
+    "Lina McLaidlaw",
+    "Aschenbach"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Vera",
+      "text": "Me llamo Vera; tomé el nombre de la película La piel que habito. El tejido entre el pulgar y el índice de mi mano izquierda es transparente. Dentro había un insecto. La mañana siguiente a la primera fotografía que me hicieron de la mano encontré un segundo insecto en un lugar que yo recordaba vacío. He traído aquella fotografía. Quiero que alguien la examine sin ver antes mi mano y me diga si allí había algo. No he permitido que vuelvan a fotografiarme."
+    },
+    {
+      "voice": "Ginny Cook",
+      "text": "J’emprunte le nom de Ginny Cook au roman A Thousand Acres. Je fabrique des cartes en relief du fond marin pour une gare maritime. Chaque bande de la carte, en séchant, me fait sentir ses pentes sous les pieds, même si je ne suis pas debout. J’ai apporté une épreuve encore humide. À mi-hauteur d’une montagne, il y a un rectangle parfaitement lisse : le bateau n’a rien mesuré là. J’aimerais que quelqu’un danse avec moi avant que cette bande soit sèche."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lina McLaidlaw",
+      "text": "Tomei o nome de Lina McLaidlaw do filme Suspicion. Comprei estes óculos num leilão de achados e perdidos. Eu via bem com eles até a mulher me dar o troco, e desde então não consigo ler nem o recibo. Quero que alguém aqui os compre de mim e me deixe continuar com eles no rosto. Vera, se isso acontecer, posso olhar a sua fotografia."
+    },
+    {
+      "voice": "Aschenbach",
+      "text": "Ich habe den Namen Aschenbach aus der Novelle Der Tod in Venedig. Jedes Mal, wenn ich in meinem Bündel gelochter Kartonbögen umblättere, verschwindet ein Geräusch aus meiner Wohnung. Seit gestern kann ich den Schlüssel im Schloss drehen, ohne ihn zu hören. Als ich zurückblätterte, wurde auch der Wasserhahn stumm. Kann einer von euch den obersten Bogen für mich zurückblättern? Ich möchte den Schlüssel wieder hören."
+    },
+    {
+      "voice": "Aschenbach",
+      "text": "Ginny, ich würde gerne mit dir tanzen. Ich lege das Bündel neben das Becken. Heute Morgen habe ich vor dem Ausgehen mit den Absätzen auf den Fußboden geklopft; ich war froh, dass ich das noch hören konnte. Lass uns ohne Musik tanzen."
+    },
+    {
+      "voice": "Ginny Cook",
+      "text": "Sans musique, oui. Je pose l’épreuve à côté de la vasque, je me déchausse et je te tends la main. Il va falloir me laisser faire un très grand pas avec le pied droit. Ah, me voilà dans le rectangle. Ce n’est pas une surface plane du fond marin que je sens sous le pied, c’est le joint entre deux dalles de cette salle. Je peux placer mon autre pied de l’autre côté du joint. Choisis le pas suivant : ici, je n’ai pas de pente à te faire suivre."
+    },
+    {
+      "voice": "Lina McLaidlaw",
+      "text": "Aschenbach, virei o cartão de cima para trás, como você pediu. Precisei passar a unha entre as folhas para ter certeza de que não estava virando duas. Vera, estendo o meu recibo na sua direção, sem tocar na fotografia. Você pode me dizer quanto paguei pelos óculos? Se quiser comprá-los, não precisa me dar tanto por eles."
+    },
+    {
+      "voice": "Vera",
+      "text": "Lina, el recibo dice treinta y seis. Tengo un billete de veinte; te lo doy por las gafas, puedes seguir llevándolas puestas y no quiero cambio. Guardo la mano izquierda en el bolsillo y pongo la fotografía delante de ti. La mujer que me hizo la foto dibujó un pequeño recuadro a lápiz en ella. Quisiera que me dijeras qué hay dentro del recuadro. Yo nunca entendí por qué lo dibujó."
+    },
+    {
+      "voice": "Ginny Cook",
+      "text": "N’ajuste pas le linge à la longueur de mes jambes. Je vois bien qu’il me serait impossible de danser en suivant ces traces. J’aimerais qu’un autre couple puisse les suivre demain sans avoir à nous imiter. Je pousse un peu l’épreuve pour la mettre à l’abri des éclaboussures et je reste debout. Le rectangle sèche par les bords. Je sens toujours le joint entre les dalles sous le milieu de mon pied."
+    },
+    {
+      "voice": "Vera",
+      "text": "Ginny, al ver las manchas del paño he recordado que, para hacerme la fotografía, la mujer tuvo que separar mis dedos con una cuña de madera. Yo no podía ver el ancho de la cuña desde donde estaba sentada. Puede que Lina encuentre algo en el recuadro y que yo no sea capaz de colocar otra vez mi mano en la posición que tenía. No voy a sacarla del bolsillo hasta que ella termine de mirar."
+    },
+    {
+      "voice": "Lina McLaidlaw",
+      "text": "Aceito a nota de vinte. Já consigo ler o trinta e seis no recibo. Vera, vejo um inseto dentro do retângulo. Uma das patas passa por cima do traço de lápis, junto a um dos cantos: consigo ver exatamente onde o grafite desaparece e onde reaparece do outro lado da pata. Não posso afirmar que ele já estivesse na fotografia antes que a mulher desenhasse o retângulo."
+    },
+    {
+      "voice": "Aschenbach",
+      "text": "Lina, als du umgeblättert hast, hörte ich das kurze Knacken, das mein Wasserhahn beim Schließen machte. Den Schlüssel habe ich nicht gehört. Bitte sag mir noch nicht, ob dein Fingernagel dabei geknackt hat. Ginny, ich setze den linken Fuß auf deiner Seite der Fuge neben deinen. Machen wir diesmal einen ganz kleinen Schritt."
+    },
+    {
+      "voice": "Ginny Cook",
+      "text": "Un tout petit pas, d’accord. Je déplace mon pied droit de deux doigts et je heurte le bord de ta chaussure : je croyais qu’elle était moins large. Je ris, je soulève le talon, je recommence, et cette fois je passe à côté. L’épreuve est sèche maintenant. Je ne vais pas la ramasser tout de suite : j’aimerais refaire ce pas en ne sentant plus sous les pieds que le sol de cette salle et ta chaussure."
+    },
+    {
+      "voice": "Vera",
+      "text": "Gracias, Lina. Saco la mano y la apoyo al lado de la fotografía, sin intentar que coincidan. Una pata del segundo insecto atraviesa la superficie de mi piel; tengo que plegársela con la otra mano para ponerme un guante. En la piel no hay ninguna marca de lápiz. Anoche estuve a punto de borrar el recuadro de la foto. Ahora que has visto esa pata, prefiero que me devuelvas la fotografía tal como está."
+    },
+    {
+      "voice": "Aschenbach",
+      "text": "Ich lasse den linken Fuß stehen, Ginny, damit du die Schuhkante wiederfindest. Als ich den rechten Absatz aufsetze, höre ich aus der entfernten Schale meinen Schlüssel im Schloss. Meine Tochter wartet abends hinter der Wohnungstür, sobald sie dieses Geräusch hört. Ich weiß nicht, ob sie es jetzt auch hören kann. Den nächsten Schritt mache ich auf dem Fußballen."
+    },
+    {
+      "voice": "Lina McLaidlaw",
+      "text": "Devolvo a fotografia sem ter tocado no desenho. Vera, pode ficar também com o recibo. Só agora vejo no verso o número de telefone que escrevi quando cheguei em casa depois do leilão: os quatro últimos algarismos cabem no espaço que dei ao primeiro. Eu me lembro de ter feito um esforço enorme para escrevê-los todos do mesmo tamanho."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a museum director whose collection contains every variety of weather, and I am a storm that refuses to rain on anything made before my arrival. One being, not two. I have set out an empty marble basin in the middle of the room. All its edges have been worn smooth by something that has not happened yet."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I pull a little cloud out of the basin; it remains submerged in the empty space above the marble and casts no shadow. I would like a new dance floor on which rain will fall only at the points at which a foot has just left the ground."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The empty basin has begun collecting drops of water each time Ginny lifts her heel. I bring a long dry strip of cloth from the adjoining gallery and spread it across the rim: it becomes wet at the places corresponding to her footprints, but those places are farther apart than her steps."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I set a second basin below the distant end of the cloth, where no one has danced. Drops collect there, but I hear them fall only when Aschenbach's heel strikes the floor. I leave the basins at these unequal distances and stretch a string between both, so the vibrations may travel."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I hear the silence at the farther basin this time, and find it quite unlike the silence in the room. I fold the cloth so that the two basins are very close together; I will not shorten either the string or the distance between the wet patches. I want to see what sort of dress can be made from it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ginny Cook",
+      "text": "I shall remember that the dress fitted the distance between the places, and not the distance between the dancers."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lina McLaidlaw",
+      "text": "I would like to hear the phone ring in the room where that number was originally written."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Aschenbach",
+      "text": "I wonder what the key would sound like on a day when the two dancers had changed shoes."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "I want to see the little sleeve that the glove maker had to sew for the leg."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Vera",
+        "lang": "it",
+        "line": "Mia nipote cancellò il secondo insetto da una copia della fotografia, ma lasciò incompleto il tratto di matita che una zampa aveva coperto. Portò la copia a una guantaia alla quale non mostrò mai la mia mano. Per infilarmi il guanto che mi mandò mi ci volle l’aiuto di un’altra persona; l’insetto, invece, riusciva a far uscire e rientrare la zampa da solo.",
+        "translation": "My granddaughter erased the second insect from a copy of the photograph, but left incomplete the pencil stroke that one leg had covered. She took the copy to a glove maker to whom she never showed my hand. To put on the glove she sent me I needed another person’s help; the insect, on the other hand, managed to extend and retract its leg on its own."
+      },
+      {
+        "id": "P2",
+        "voice": "Ginny Cook",
+        "lang": "it",
+        "line": "Mia nipote aveva le gambe abbastanza lunghe per raggiungere tutte le macchie del panno. Il giorno delle nozze fece cucire il panno tutt’intorno all’orlo del vestito. Durante il ballo le macchie si toccavano tra le pieghe, ma i due sposi non si pestavano mai i piedi. Lei si fermò e gli chiese di ballare più vicino.",
+        "translation": "My granddaughter had legs long enough to reach all the stains on the cloth. On her wedding day she had the cloth sewn all around the hem of the dress. During the dance the stains touched among the folds, but the two newlyweds never stepped on each other's feet. She stopped and asked him to dance closer."
+      },
+      {
+        "id": "P3",
+        "voice": "Aschenbach",
+        "lang": "it",
+        "line": "Mia nipote costruisce serrature. Nella sua prima serratura ha riprodotto il rumore del piede nudo di Ginny contro il bordo della mia scarpa. Sua madre, appena gira la chiave, fa un passetto di lato per lasciar passare qualcuno.",
+        "translation": "My granddaughter builds locks. In her first lock she reproduced the sound of Ginny’s bare foot against the edge of my shoe. Her mother, as soon as she turns the key, takes a little step to the side to let someone pass."
+      },
+      {
+        "id": "P4",
+        "voice": "Lina McLaidlaw",
+        "lang": "pt",
+        "line": "Minha neta encontrou o recibo e digitou o meu número. Ninguém atendeu. Na segunda tentativa, manteve cada tecla pressionada pelo tempo que seu dedo levava para percorrer a largura do algarismo correspondente no papel. Ouviu a mulher do leilão contar o meu troco.",
+        "translation": "My granddaughter found the receipt and keyed in my number. Nobody answered. On the second attempt, she held down each key for as long as it took her finger to travel across the width of the corresponding digit on the paper. She heard the woman at the auction counting my change."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ginny Cook",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Lina McLaidlaw",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Aschenbach",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "it",
+  "line": "Mia nipote costruisce serrature. Nella sua prima serratura ha riprodotto il rumore del piede nudo di Ginny contro il bordo della mia scarpa. Sua madre, appena gira la chiave, fa un passetto di lato per lasciar passare qualcuno.",
+  "translation": "My granddaughter builds locks. In her first lock she reproduced the sound of Ginny’s bare foot against the edge of my shoe. Her mother, as soon as she turns the key, takes a little step to the side to let someone pass."
+}
