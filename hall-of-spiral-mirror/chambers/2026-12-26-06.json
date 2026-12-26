@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-26T06:00:00.000Z",
+  "summonedAt": "2026-12-26T06:06:43.715Z",
+  "summonedAtLocal": "2026-12-26T13:06:43.715+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mona",
+    "Giuliana",
+    "Jacinto",
+    "Raskólnikov"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Mona",
+      "text": "Je m’appelle Mona, comme dans Sans toit ni loi. Mon billet est fait de cartons cousus. Je ne peux descendre qu’aux arrêts dont je sens le trou sous mon pouce. Quelqu’un a bouché le premier trou avec un morceau de carton plus épais que le mien. Je veux descendre à cet arrêt-là sans enlever le morceau."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Mi chiamo Giuliana, da Il deserto rosso. Il pollice della mia mano sinistra si è attaccato a una goccia di resina sul corrimano della prima stazione. Lo vedo e lo muovo anche qui in carrozza; non sento che venga tirato. Ho un anello d’argento in tasca. Vorrei infilarmelo e sapere se, da qualche altra stazione, qualcuno riesce a togliermelo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Jacinto",
+      "text": "Me llamo Jacinto, de El espinazo del diablo. Desde la ventanilla distingo las piedras del fondo a cinco mil metros de profundidad. El fondo deja de verse de golpe, en una línea dentada, pero los raíles siguen. Llevo una plomada con sebo en la base. Quiero bajarla del otro lado de esa línea y sacarla con algo pegado."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Chamo-me Raskólnikov, de Crime e Castigo. Na primeira estação trabalhei no depósito de achados e perdidos. Quando deitamos fora um objeto que ninguém veio buscar, fica impossível voltar a pôr qualquer coisa no lugar que ele ocupava; no chão e nas prateleiras há cada vez menos espaço, embora se veja que estão vazios. Trago o meu próprio guarda-chuva. Quero que alguém que nunca o tenha visto o reclame naquela estação em seu nome."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Ho infilato l’anello. Non scenderò alla prima stazione; lascio questo posto libero per qualcuno del treno di sotto. Raskólnikov, mi fa paura la storia del tuo deposito: se chi trova il mio anello lo getta via, forse la pelle del mio pollice non avrà più spazio nemmeno per gonfiarsi. Vorrei che la persona che me lo sfilerà lo mettesse al proprio dito."
+    },
+    {
+      "voice": "Jacinto",
+      "text": "Acabo de izar la plomada. Ha rozado el techo del tren de abajo; en el sebo hay una escama de pintura blanca. No sentí el golpe. Giuliana, yo tampoco quiero bajarme en la próxima estación. Si el tren de abajo se detiene y nosotros seguimos, podré echar la plomada por delante de su locomotora."
+    },
+    {
+      "voice": "Mona",
+      "text": "Je ne voudrais pas que l’on déclare mon quai libre simplement parce que je ne peux pas y descendre. J’ai retourné le premier carton. Au dos, je sens encore le bord du trou, et je viens d’y sentir aussi un ongle qui n’est pas le mien. Je garde mon pouce contre cet ongle. Je ne veux surtout pas que la personne de l’autre côté enlève le morceau de carton."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Jacinto, escrevi num papel como se reconhece o meu guarda-chuva: tem sete varetas, uma ponta de latão e duas linhas de costura na pega. Podes baixar este papel até alguém do outro comboio? Não lhe mostres o guarda-chuva. No depósito basta acertar na descrição para receber um objeto, e nunca exigimos que se diga onde foi comprado. Quando eu o entregar, quero que essa pessoa minta apenas acerca de quem o perdeu."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Uma vez recusei a reclamação de uma mulher que acertou em todos os pormenores de um guarda-chuva porque a estação onde dizia tê-lo perdido não constava da nossa rede. Valdouro. Acabei de dar esse nome ao revisor e acrescentei-o no verso do papel destinado ao outro comboio. Se o passageiro disser no meu balcão que perdeu o guarda-chuva em Valdouro, terei de lhe pedir o mesmo comprovativo que pedi àquela mulher. O dela era um bilhete sem carimbo."
+    },
+    {
+      "voice": "Mona",
+      "text": "Raskólnikov, je pourrais vous donner un billet qui ne porte aucun cachet, mais je ne vous donnerai pas le mien pour Valdouro. J’ai posé le premier carton contre la vitre de la voiture centrale pour voir le doigt que je touche. Il n’y a pas de doigt visible. J’ai demandé au contrôleur de m’aider à tenir le billet dans cette position pendant que je parle à la personne de l’autre côté. Je lui demande le nom de sa gare."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Ho appoggiato la mano alla parete di vetro. Dall’interno della carrozza centrale si vedono quattro dita e, dove dovrebbe esserci il pollice, soltanto l’anello. Io sento il pollice appoggiato al vetro. Mona, non so se l’unghia che tocchi sia la mia. Se chi ti risponde dall’altra parte vede un anello, digli che può sfilarmelo ma che non cerchi di staccarmi il dito dalla resina."
+    },
+    {
+      "voice": "Jacinto",
+      "text": "Raskólnikov, até tu papel a la cuerda un metro por encima del plomo. Desde dentro de la carroza de cristal alguien lo desató; no vi la mano. He soltado treinta metros más de cuerda. Cuando tiro de ella veo algunas piedras más allá de la línea dentada, y cuando aflojo dejo de verlas. Ahora me da miedo izar la plomada arrastrándola sobre esas piedras."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Em Valdouro, a mulher não podia obter o carimbo de chegada que lhe pedi. Meti o meu guarda-chuva num saco fechado e entreguei-o ao revisor para o levar ao depósito da primeira estação. Aceitarei um bilhete sem carimbo de quem vier com o papel que Jacinto baixou. Depois de lhe devolver o guarda-chuva, pedirei que me acompanhe até à prateleira onde tinha ficado o da mulher: quero que seja essa pessoa a tentar lá pousá-lo. Eu ainda não consigo sequer pôr lá a mão."
+    },
+    {
+      "voice": "Mona",
+      "text": "Giuliana, je n’ai aperçu aucune bague et je n’ai reçu aucun nom de gare. L’ongle s’est retiré un instant. J’ai enfin senti au dos du carton le creux que le morceau fermait de l’autre côté, et j’ai pu descendre. Je suis sur le quai avec mon billet intact. Je ne sais pas s’il a fallu que la personne qui me touchait reste dans l’autre train pour que je puisse poser les pieds ici."
+    },
+    {
+      "voice": "Jacinto",
+      "text": "Esperé a la hora en que dejaría de verse la última piedra y recogí la cuerda. En el sebo había un grano duro. Lo saqué con la uña y vi el pequeño agujero que había dejado, pero sigo sin ver el grano. Lo he envuelto en un papel en blanco; no quiero guardar con él el horario de la piedra."
+    },
+    {
+      "voice": "Giuliana",
+      "text": "Quando mi sono allontanata dal vetro l’anello è rimasto dall’altra parte. Ora il mio pollice è nudo ed è ancora attaccato alla resina. Nel punto dove portavo l’anello sento una pulsazione che non coincide con il battito del polso destro. Credo che qualcuno lo abbia indossato. Se la pulsazione cessa non saprò se quella persona si è semplicemente tolta l’anello."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a cartographer of everything that moves, and an island that cannot be found twice from the same direction. One being, not two. I have invited you to take a railway journey across me. I would like to find out whether any train can return to its first station."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have laid a second track beneath the first one, exactly five thousand metres below us. The passengers on that train may get off only where the passengers above have not. I am drawing both journeys at once. The space occupied by an unclaimed umbrella appears on my chart as a station without any rails."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The two trains are now passing each other in opposite directions; on the roof of the lower train is a little patch of missing white paint. I have placed a glass carriage between them, with its floor at the depth of Jacinto's plumb line. As it descends, the tracks turn vertically to pass through the carriage. The conductor has stopped asking for tickets, but is still collecting the names of stations he has never visited."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "On my chart I have drawn a country on the far side of Jacinto's line. Its area changes whenever the cord is tightened. I have no interest in enlarging it by pulling harder. I have persuaded the conductor to print a timetable for the country's stones, indicating the times at which each is visible and each is absent. At the station called Valdouro the timetable lists no arrivals at all, but every seat has been reserved."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have taken down every clock at the first station except one, which I have attached to Giuliana's ring. The station will be announced each time its wearer has a heartbeat that is not Giuliana's. I have never drawn a real railway on this chart: only the intervals between its passengers. Mona's footprints are the first indication of a station's location. I am leaving that part unlabelled."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raskólnikov",
+      "text": "Now I wonder which station your handwriting has visited."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giuliana",
+      "text": "I would commission a clock that never makes the same mistake again."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mona",
+      "text": "Please ask her to leave the slab unwashed for one day; I would like to know if the fingernail notices."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jacinto",
+      "text": "I want to put a second worktable at the depth of that stone, and see where the screws roll."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Giuliana",
+        "lang": "es",
+        "line": "Mi nieta aprendió a dormirse contando los anuncios de la primera estación. Cuando cesaron, pidió a un relojero que le hiciera un reloj que se atrasara algunos segundos y recuperara después el tiempo perdido. A la semana lo devolvió: el reloj se equivocaba siempre de la misma manera.",
+        "translation": "My granddaughter learned to fall asleep counting the announcements of the first station. When they ceased, she asked a watchmaker to make her a clock that would fall a few seconds behind and then recover the lost time. A week later she returned it: the clock always made mistakes in the same way."
+      },
+      {
+        "id": "P2",
+        "voice": "Raskólnikov",
+        "lang": "ru",
+        "line": "Моя внучка научилась класть на ту пустую полку только расписки о получении вещей. Однажды она достала оттуда расписку с именем женщины, которой я много лет назад отказался выдать зонт. В графе «Особые приметы вещи» стояло описание моего зонта. В графе «Подпись получателя» был мой почерк.",
+        "translation": "My granddaughter learned to put only receipts acknowledging the collection of things on that empty shelf. One day she took from there a receipt bearing the name of the woman to whom, many years ago, I refused to hand over an umbrella. In the field “Distinguishing features of the item” was a description of my umbrella. In the field “Recipient’s signature” was my handwriting."
+      },
+      {
+        "id": "P3",
+        "voice": "Mona",
+        "lang": "fr",
+        "line": "J’ai glissé mon billet sous la dalle où j’avais laissé mes traces de pas. En lavant le quai, ma petite-fille a senti un ongle contre son pouce. Chaque matin, elle garde cette dalle pour la fin ; c’est maintenant le seul endroit où elle ne porte pas de gants.",
+        "translation": "I slipped my ticket under the slab where I had left my footprints. While washing the platform, my granddaughter felt a fingernail against her thumb. Every morning, she leaves this slab until last; it is now the only place where she does not wear gloves."
+      },
+      {
+        "id": "P4",
+        "voice": "Jacinto",
+        "lang": "es",
+        "line": "Mi nieta calzó con el grano la pata más corta de su mesa de trabajo. Cuando la piedra vuelve a verse a cinco mil metros de profundidad, la mesa se inclina un poco. Deja los tornillos sueltos sobre la mesa cuando se va a dormir; por la mañana los encuentra reunidos en una esquina.",
+        "translation": "My granddaughter shimmed the shortest leg of her worktable with the grain. When the stone becomes visible again at a depth of five thousand metres, the table tilts a little. She leaves the loose screws on the table when she goes to sleep; in the morning she finds them gathered in one corner."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Raskólnikov",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Giuliana",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mona",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jacinto",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raskólnikov",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Giuliana",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Mona",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jacinto",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Mi nieta calzó con el grano la pata más corta de su mesa de trabajo. Cuando la piedra vuelve a verse a cinco mil metros de profundidad, la mesa se inclina un poco. Deja los tornillos sueltos sobre la mesa cuando se va a dormir; por la mañana los encuentra reunidos en una esquina.",
+  "translation": "My granddaughter shimmed the shortest leg of her worktable with the grain. When the stone becomes visible again at a depth of five thousand metres, the table tilts a little. She leaves the loose screws on the table when she goes to sleep; in the morning she finds them gathered in one corner."
+}
