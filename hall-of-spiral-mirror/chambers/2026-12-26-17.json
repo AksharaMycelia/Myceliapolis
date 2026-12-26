@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-26T17:00:00.000Z",
+  "summonedAt": "2026-12-26T17:03:00.647Z",
+  "summonedAtLocal": "2026-12-27T00:03:00.647+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Harry Caul",
+    "Lucia",
+    "溝口",
+    "Piero"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Harry Caul",
+      "text": "Me llamo Harry Caul, de la película La conversación (The Conversation). Reparaba cadenas de cartones perforados. Una vez alguien me trajo una tarjeta rota y me pidió que repusiera sólo los agujeros que había leído la máquina, no todos los que yo podía ver. No supe cuáles eran. Cuando te des la vuelta, ¿podremos señalarte una parte de tu cuerpo cuya existencia tú mismo ignorabas?"
+    },
+    {
+      "voice": "Lucia",
+      "text": "Je m'appelle Lucia, du film Portier de nuit. J'ai examiné des insectes pris dans de l'ambre et les fils qui passaient entre eux. Je pouvais mesurer leurs distances, mais rien ne me permettait de savoir si c'était la résine qui les avait rapprochés. Je compte rester exactement où je suis pendant ton retournement. Si je suis entraînée avec toi, j'aimerais savoir à quel moment je suis devenue solidaire de ton corps."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "溝口",
+      "text": "溝口です。三島由紀夫の小説『金閣寺』から名前を借りました。海底を測量していたとき、同じ海底から音が二度戻ってきたことがあります。翌年も最初の音は同じ時刻に戻ってきましたが、二番目の音だけは遅くなっていました。床に向けて一度だけ音を出してもいいですか。あなたが裏返り終えたあとも、私は二番目の音を待ちたいのです。"
+    },
+    {
+      "voice": "Piero",
+      "text": "Mi chiamo Piero, dal film L’eclisse. In un anno abbiamo ricevuto 2.095 libri smarriti e ne abbiamo restituiti tre. Una donna non ricordava il titolo del suo libro, ma ricordava esattamente quanto doveva aprire la mano per tenerlo fermo quando il treno frenava. Ne riconobbe due. Se durante il rovesciamento ti cade qualcosa, aspetterò che tu mi dica come lo tenevi."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Acabo de apoyar la mano en la mesa para levantarme. Cuando reparaba los cartones tenía que sentir a través de la mesa el instante en que la aguja salía del último cartón; entonces dejaba de empujar. No sé si ahora estoy obstruyendo tu oído con la mano. Voy a mantenerla quieta mientras Mizoguchi espera su respuesta."
+    },
+    {
+      "voice": "溝口",
+      "text": "踵で床を一度たたきました。椅子の背が震えましたが、音はしませんでした。背中を椅子から離すと、そのとき初めて音が聞こえました。背中をつけている間、椅子に届いた音が一つだったのか二つだったのか、私には分かりません。もう一度床をたたくことはしません。"
+    },
+    {
+      "voice": "Lucia",
+      "text": "Un fil dépasse de ma manche depuis mon arrivée. Il est resté lâche pendant que ton côté gauche se retournait. C'est lorsque Mizoguchi a décollé son dos de la chaise que le fil s'est tendu. À présent il tire sur une couture au niveau de mon coude. Je n'ai pas changé de place et je ne vois pas où passe le fil au-delà de ma manche."
+    },
+    {
+      "voice": "Piero",
+      "text": "Non l’ho raccolto. Mi sono accovacciato e ho detto a bassa voce, vicinissimo all’oggetto: «L’ho trovato». Se mi hai sentito, dimmi se la mia voce ti è arrivata dall’oggetto o da altre cose nella stanza. Non ci era mai capitato di ricevere un oggetto smarrito attraverso il quale il proprietario potesse ancora ascoltare."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "He retirado por fin la mano de la mesa. Cuando reparaba los cartones contenía la respiración justo antes de sacar la aguja. Ahora me he descubierto haciendo lo mismo, sin aguja. Voy a respirar normalmente aunque cambie lo que estás viendo dentro de mí; no me indiques en qué momento se ve mejor."
+    },
+    {
+      "voice": "溝口",
+      "text": "さっきから、閉じた口の中で床をたたく音がしています。口を少しずつ開けると、音が遠のきます。私の体の内側が見えるなら、いま外につながった空間がいくつあるかだけ教えてください。どこにあるかは教えないでください。"
+    },
+    {
+      "voice": "Lucia",
+      "text": "J'ai dégagé mon bras de la manche en le rentrant dans mon vêtement. La manche vide est toujours tendue par le fil et elle forme encore un coude. Dis-moi seulement si tu vois l'espace à l'intérieur de cette manche comme tu vois les espaces à l'intérieur de mon corps. Je n'ai pas encore coupé le fil."
+    },
+    {
+      "voice": "Piero",
+      "text": "Ho fatto una cosa che al deposito non era permessa: ho lasciato l’oggetto sul pavimento e mi sono allontanato abbastanza da non vederlo più. Vorrei che anche la persona che hai sentito nel muro potesse trovarlo, senza dover passare da me. Non ti chiederò di cercare quella persona fra le cose che adesso vedi dentro di me."
+    },
+    {
+      "voice": "Lucia",
+      "text": "J'ai enlevé le vêtement sans couper le fil. Il reste suspendu à la place que j'occupais. Je me suis éloignée et j'ai essayé de reprendre de mémoire la position exacte de mon coude, sans y parvenir. J'ai voulu remettre mon bras dans la manche pour la retrouver. La manche est devenue trop étroite, mais elle occupe toujours le même volume apparent."
+    },
+    {
+      "voice": "Piero",
+      "text": "Da quando hai chiuso gli altri occhi mi è venuta voglia di tenere l’oggetto, non di guardarlo. Ho messo la mano in tasca e ho dovuto togliere le chiavi per poterla aprire come mi veniva naturale. Non so nemmeno se l’oggetto entrerebbe in quella tasca. Non torno a prenderlo."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Me he sentado de nuevo y ya no contengo la respiración. En el taller parábamos la máquina para que yo pudiera descansar; nunca quedaba ningún rastro de esas paradas en la tela. Quiero coser unos cartones sin perforar a una cadena y descansar durante su paso por la máquina. No cortaré de la tela el tramo que salga de ellos."
+    },
+    {
+      "voice": "溝口",
+      "text": "十七だったのですね。口を閉じても、音は戻ってきませんでした。帰り道は口を少し開けたまま歩きます。二番目の音を自分が聞くために待っていたのですが、もしまだ私の体の中にあるなら、私に聞こえなくても外へ出ていってほしいのです。"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a creature that migrates every thousand years, turning my entire body inside out to travel. This is my first attempt to do it in a room with guests. You needn't move out of the way. I have never seen the interior of a room from outside my own body."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I start with my left side. As it turns outward, my hearing moves to the furniture, and for a moment I hear through all the objects in the room at once. My right hand drops an object I have never seen. I do not pick it up. Mizoguchi may make his sound now."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I heard Piero from the object and I heard him a second time from the wall, in a voice that was not his. I proceed to turn over my right side. The room remains where it was, but I am now looking at it with several thousand small eyes. I can see the space within each of you from the outside, and nothing else."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "Lucia, yes. To Mizoguchi: there are seventeen. I will not tell you where. I turn the last portion of myself and discover that my thousands of eyes are now visible from inside my own body. One of them looks directly at the object Piero left. I decide to close all the other eyes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I had been preparing to travel for a thousand years. Now I discover that the place I wanted to visit is inside the object I dropped. I leave it on the floor; I would like to remain here a little longer, listening to the room with its own ears."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Piero",
+      "text": "Mi piacerebbe ritirare il gesto che facevo prima di aver le mani."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "溝口",
+      "text": "その用紙を一枚ください。音が戻ってこなくても持っていたいのです。"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucia",
+      "text": "Je laisserai le colis ouvert en mon absence aussi."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "Objednám si celý balík těch neúplných rukávů."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Harry Caul",
+        "lang": "cs",
+        "line": "Zakázka: košile z látky utkané výhradně během přestávek opraváře. Jinou látkou nedoplňovat. Vyjde-li látka jen na jeden rukáv, dodat pouze rukáv.",
+        "translation": "Order: a shirt made of cloth woven exclusively during the repairman's breaks. Do not supplement with other cloth. If there is only enough cloth for one sleeve, deliver only the sleeve."
+      },
+      {
+        "id": "P2",
+        "voice": "溝口",
+        "lang": "ja",
+        "line": "音の遺失物を引き取る方へ。お探しの音は窓口では再生いたしません。その音が戻ってきたとき、口をどのくらい開けていたかを記入してください。まだ戻ってきていない場合は、空欄のまま提出してください。",
+        "translation": "To anyone claiming a lost sound. We will not play the sound you are looking for at the counter. Please fill in how wide your mouth was open when that sound came back. If it has not come back yet, please submit the form with that field left blank."
+      },
+      {
+        "id": "P3",
+        "voice": "Piero",
+        "lang": "it",
+        "line": "SPORTELLO B\nSi restituisce il modo di prendere in mano un oggetto, anche se l’oggetto non è mai pervenuto al deposito.\nPer il ritiro presentarsi con la mano vuota.",
+        "translation": "COUNTER B\nThe way of taking an object into one’s hand is returned, even if the object has never arrived at the depot.\nFor collection, come with your hand empty."
+      },
+      {
+        "id": "P4",
+        "voice": "Lucia",
+        "lang": "fr",
+        "line": "Emballez le vêtement sans couper le fil. Partez à la recherche de son autre extrémité en le suivant. Si vous débouchez ainsi à l'intérieur du colis, laissez celui-ci ouvert.",
+        "translation": "Pack the garment without cutting the thread. Go in search of its other end by following it. If you thus emerge inside the package, leave the package open."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Piero",
+        "candidate": "P4"
+      },
+      {
+        "voice": "溝口",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lucia",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "cs",
+  "line": "Zakázka: košile z látky utkané výhradně během přestávek opraváře. Jinou látkou nedoplňovat. Vyjde-li látka jen na jeden rukáv, dodat pouze rukáv.",
+  "translation": "Order: a shirt made of cloth woven exclusively during the repairman's breaks. Do not supplement with other cloth. If there is only enough cloth for one sleeve, deliver only the sleeve."
+}
