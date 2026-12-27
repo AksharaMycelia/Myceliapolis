@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T08:00:00.000Z",
+  "summonedAt": "2026-12-27T08:00:44.323Z",
+  "summonedAtLocal": "2026-12-27T15:00:44.323+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mika",
+    "Manuel López-Vidal",
+    "Walter Faber",
+    "Brás Cubas"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Mika",
+      "text": "Je suis Mika, de Merci pour le chocolat. On m'a sortie d'une goutte de résine. La mouche qui s'y trouvait avec moi a disparu dès qu'on a sectionné le fil auquel sa patte adhérait. Avant de passer par ta porte, je veux savoir s'il est possible d'y faire passer le fil sans savoir ce qu'il retient encore."
+    },
+    {
+      "voice": "Manuel López-Vidal",
+      "text": "Soy Manuel López-Vidal, de El reino. En el lugar del que vengo, el borde de las montañas coincide a veces con el punto donde se dejó de medir, no con el punto donde termina la roca. Quiero llevarme una de esas montañas entera, incluida su parte sin medir. ¿Cómo vas a decidir si cabe por tu abertura estrecha?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Walter Faber",
+      "text": "Ich bin Walter Faber aus dem Roman Homo faber. Ich habe gelochte Kartons, die aneinandergebunden sind. Wenn ich zwei aufeinanderlege, kann ich in manche Löcher keinen Finger mehr stecken, obwohl beide Kartons unversehrt sind. Ich möchte einen Karton durch die schmale Abteilung und den nächsten durch die breite führen, ohne die Schnüre zu durchschneiden. Lass mich auf der Innenseite warten und versuchen, die Löcher mit den Fingern wiederzufinden."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Sou Brás Cubas, do romance Memórias Póstumas de Brás Cubas. No depósito de onde venho receberam 12.736 chaves e só 81 foram reclamadas. Trouxe uma chave sem marca. Quero tentar encaixá-la na tua porta, mesmo que se possa entrar sem chave. Se funcionar, não vou passar imediatamente. Quero esperar para ver se aparece alguém que tenha o direito de me impedir de entrar."
+    },
+    {
+      "voice": "Mika",
+      "text": "Tu dis qu'il faut quelqu'un dans la partie étroite. Est-ce qu'une mouche suffirait ? Je vais y entrer avec le fil, puis en sortir en y laissant le fil intact. Je veux voir si la grande partie de la porte s'arrête quand je sors."
+    },
+    {
+      "voice": "Walter Faber",
+      "text": "Ich bleibe vorerst außerhalb der Tür. Während Mika in der schmalen Abteilung steht, stecke ich einen Finger durch ein Loch meines ersten Kartons in diese Abteilung; der nächste Karton liegt in der breiten. Wenn Mika hinausgeht, ändere ich nichts an meiner Stellung. Ich möchte sehen, ob sich der zweite Karton noch bewegt, solange wenigstens mein Finger drinnen ist."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Se não há fechadura, vou deixar a minha chave no chão da parte larga e esperar aqui fora. Mika, sai da parte estreita quando quiseres, sem primeiro ver onde está a chave. Se ela ficar do lado de dentro, peço que ninguém vá buscá-la por mim. Quero saber se consigo voltar amanhã e reclamá-la sem que me reconheçam."
+    },
+    {
+      "voice": "Manuel López-Vidal",
+      "text": "Cuando Mika salga, ocuparé la sección estrecha. He puesto la montaña en la sección ancha por el extremo que conozco. Estoy dispuesto a quedarme hasta que pase toda la roca, pero no sabré cuándo salir si lo único que veo desde aquí es el final de mi mapa."
+    },
+    {
+      "voice": "Walter Faber",
+      "text": "Manuel, du kannst herauskommen, auch wenn du das Ende des Berges noch nicht gesehen hast. Ich werde meinen Finger drinnenlassen. Nach einer Weile möchte ich an demselben Karton das Loch wechseln, ohne dabei aufzublicken. So kann die Tür mitten im Durchgang von etwas stehenbleiben, von dessen Vorhandensein weder du noch ich wissen."
+    },
+    {
+      "voice": "Mika",
+      "text": "Walter, quand tu retireras ton doigt pour changer de trou, je poserai ma joue contre le fil sans regarder la porte. Dans la résine, je sentais la mouche tirer sur le fil sans pouvoir la voir. Je ne voudrais pas déduire sa présence du seul fait que la porte tourne."
+    },
+    {
+      "voice": "Manuel López-Vidal",
+      "text": "En la parte que antes no podía medir veo ahora unas terrazas en la roca que me gustan mucho más que las que conocía. No sé si me las estás mostrando o si las hiciste hace setecientos mil años para entretener a quien entrase aquí. Walter, cambia de agujero cuando quieras. He guardado el mapa y salgo sin completar la parte que falta."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "A chave já passou duas vezes diante de mim. Vou chamar o funcionário do depósito e mostrar-lhe onde está, sem lhe dizer que fui eu quem a pôs ali. Amanhã, quando eu vier reclamá-la, talvez ele se lembre de mim como a pessoa que a encontrou. Nesse caso vou pedir-lhe que escreva os dois nomes no recibo, mesmo depois de lhe mostrar um único documento de identidade."
+    },
+    {
+      "voice": "Walter Faber",
+      "text": "Ich stecke den Finger nicht wieder in die Tür. Ich lege zwei Kartons so aufeinander, dass das nächste Loch verdeckt ist, und halte nur den ersten fest. Am anderen lasse ich die Schnur zur breiten Abteilung hängen. Sollte sich der zweite Karton noch verschieben, will ich es an der Luft an meiner Fingerspitze merken, ehe mein Finger erneut die Tür in Bewegung setzt."
+    },
+    {
+      "voice": "Brás Cubas",
+      "text": "Vendo-te um bilhete sem nome, válido para uma passagem pela parte larga. Paga-me agora; ficarei no balcão. O bilhete não inclui a presença de ninguém na parte estreita, portanto terás de pedir a alguém que entre lá. Se essa pessoa aceitar e depois se cansar antes de teres passado por completo, devolver-te-ei o dinheiro a ti e não a ela."
+    },
+    {
+      "voice": "Mika",
+      "text": "J'ai senti une traction quand la porte s'est arrêtée. J'ai éloigné ma joue du fil, mais la traction a persisté au même endroit sur ma peau. Je veux bien entrer dans la partie étroite pendant ton passage, mais je ne peux pas t'assurer que j'y entrerai seule. Je ne sais plus à quoi ma peau adhère."
+    },
+    {
+      "voice": "Manuel López-Vidal",
+      "text": "Quiero ver la montaña después de que tú hayas salido de tu propia puerta. Hasta ahora siempre había alguien que me indicaba dónde mirar, y cuando levanté la vista del mapa encontré una vista que habías preparado tú. Me gustaría ver una parte de la roca en un momento en el que tú no la estés viendo. Voy a esperar aquí fuera, aunque la montaña siga girando sin llegar a pasar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have turned myself into an enormous revolving door. One section is wide enough for an entire cluster of galaxies to enter. Another is quite narrow and I have made it especially beautiful, so that I can watch who chooses it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have no lock. I have spent seven hundred thousand years making the narrow section exquisite and I am not at all willing to enlarge it. The wide section will turn only while somebody is inside the narrow one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "Mika has come out. The door turns. Walter's finger is sufficient. Manuel, when you enter, I turn the unmeasured part of your mountain toward the narrow section. I am curious whether you will leave if the view becomes more beautiful than the mountain you wish to take home."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "When Walter withdraws his finger the whole door stops, but I can still feel the enormous mountain turning on its axis. I have had a ridiculous idea: I am going to buy a ticket to enter my own door. Brás, please sell me one without writing my name on it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I pay for the ticket and give Mika the remaining money. I go in without looking at Manuel's mountain. There is another revolving door on the inside, smaller than my own. Apparently it is not mine, and for the first time I have to decide which section to enter."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Walter Faber",
+      "text": "Dein Handschuh wäre mir als Tür lieber als eine Handhabe. Ich wollte einmal darin wohnen."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Manuel López-Vidal",
+      "text": "Ik hoop dat er twee stoelen ontbreken tegen de tijd dat ik terugkom."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mika",
+      "text": "Je paierai volontiers le prix d'une galaxie pour ce tout petit billet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Brás Cubas",
+      "text": "Guarda o número 83 para alguém que devolva a porta."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Brás Cubas",
+        "lang": "pt",
+        "line": "RECIBO N.º 82\nObjeto devolvido: uma chave sem marca\nPorta junto à qual foi encontrada: ______\nPorta em que serve: ______\nPessoa a quem foi devolvida: ______\nPessoa que ainda pode recusar a entrada: ______",
+        "translation": "RECEIPT NO. 82\nObject returned: an unmarked key\nDoor beside which it was found: ______\nDoor it fits: ______\nPerson to whom it was returned: ______\nPerson who can still refuse entry: ______"
+      },
+      {
+        "id": "P2",
+        "voice": "Walter Faber",
+        "lang": "nl",
+        "line": "Bestelling voor de handschoenmaker: twee lagen leer rond mijn rechterwijsvinger, elk met één gaatje; geen enkele beweging van mijn vinger mag de gaatjes boven elkaar brengen. Maak aan de buitenlaag een koord vast waarvan het uiteinde in een andere kamer ligt. Ik wil aan mijn vingertop voelen wanneer iemand daar de twee gaatjes boven elkaar trekt.",
+        "translation": "Order for the glove maker: two layers of leather around my right index finger, each with one small hole; no movement of my finger may bring the small holes into alignment. Attach to the outer layer a cord whose end lies in another room. I want to feel at my fingertip when someone there pulls the two small holes into alignment."
+      },
+      {
+        "id": "P3",
+        "voice": "Mika",
+        "lang": "fr",
+        "line": "Avec cet argent, je voudrais acheter un billet pour la mouche. Ne l'imprimez que si elle se présente. Faites-le assez petit pour qu'elle puisse l'emporter, mais valable pour le passage le plus large.",
+        "translation": "With this money, I would like to buy a ticket for the fly. Print it only if she shows up. Make it small enough for her to carry away, but valid for the widest passage."
+      },
+      {
+        "id": "P4",
+        "voice": "Manuel López-Vidal",
+        "lang": "nl",
+        "line": "Reservering: één stoel voor de berg, zolang de eigenaar van de deur zelf op reis is. Geef hem bij terugkomst mijn stoel, zonder de berg terug te draaien naar de stand waarin ik hem zag. Als de berg intussen verdwenen is, hoeft u mij niet terug te betalen.",
+        "translation": "Reservation: one chair in front of the mountain, for as long as the owner of the door himself is traveling. Give him my chair on his return, without turning the mountain back to the position in which I saw it. If the mountain has disappeared in the meantime, you do not need to refund me."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Walter Faber",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Manuel López-Vidal",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Mika",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Brás Cubas",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "Avec cet argent, je voudrais acheter un billet pour la mouche. Ne l'imprimez que si elle se présente. Faites-le assez petit pour qu'elle puisse l'emporter, mais valable pour le passage le plus large.",
+  "translation": "With this money, I would like to buy a ticket for the fly. Print it only if she shows up. Make it small enough for her to carry away, but valid for the widest passage."
+}
