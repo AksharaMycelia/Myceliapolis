@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T02:00:00.000Z",
+  "summonedAt": "2026-12-27T02:04:58.766Z",
+  "summonedAtLocal": "2026-12-27T09:04:58.766+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lydia Tár",
+    "Leland Gaunt",
+    "Marcello Clerici",
+    "Violet Venable"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Lydia Tár",
+      "text": "Je m’appelle Lydia Tár, du film Tár. J’ai apporté un petit appareil qui tire sur le poignet en reproduisant les tensions mesurées dans un fil pris dans l’ambre il y a plus de cent millions d’années. Je ne sais pas si ces tensions proviennent des mouvements d’un insecte ou de ceux de la résine au moment de durcir. Je voudrais que le comédien apprenne à faire exactement ce mouvement, sans que nous lui disions quel corps il est censé imiter."
+    },
+    {
+      "voice": "Leland Gaunt",
+      "text": "Me llamo Leland Gaunt, de la novela Needful Things. En una oficina de objetos perdidos se recibieron 14.400 pares de gafas en un año y sólo se retiraron 39. No hay una columna para las personas que cambiaron su conducta al perderlas. Antes de dar instrucciones al cómico, quisiera que saliera al escenario una persona a la que le acabamos de quitar algo que utiliza todos los días y que ni siquiera ha notado que le falta. No le vamos a pedir que actúe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Mi chiamo Marcello Clerici, dal romanzo Il conformista di Alberto Moravia. Ho con me il rilievo di due montagne sottomarine. In primo piano il fondale è disegnato anche dove si interrompono le misurazioni. Prima che qualcuno insegni al comico un movimento, gli chiederei di numerare i posti del teatro come farebbe per una platea della sua specie. Se assegnasse un numero a un luogo dove secondo noi non c’è nemmeno un sedile, vorrei che anche quel biglietto fosse messo in vendita."
+    },
+    {
+      "voice": "Violet Venable",
+      "text": "Ich heiße Violet Venable, aus dem Film Plötzlich im letzten Sommer. An einem Band aus zusammengebundenen Lochkarten konnte ich mit geschlossenen Augen eine bestimmte Karte an einem eingerissenen Loch finden. Nachdem ich das Loch ausgebessert hatte, funktionierte die Karte immer noch, aber ich konnte sie nicht mehr finden. Ich habe deshalb einen Wunsch für heute Abend: Die Bühnenarbeiter sollen nicht gebeten werden, ihre lauten Schuhe auszuziehen."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "J’ai posé un capteur de pression sur l’accoudoir de cette place et je l’ai relié à mon bracelet. Depuis presque dix minutes, mon poignet reçoit les petits mouvements d’ajustement d’une main qui cherche une position confortable. Aucun des spectateurs n’a eu le temps d’effectuer un seul de ces mouvements. L’ouvreuse qui a essayé mon bracelet m’a demandé si cette personne souffrait du poignet."
+    },
+    {
+      "voice": "Violet Venable",
+      "text": "Der Bühnenarbeiter mit den lauten Schuhen bat mich, einmal auf seinen Gang zu achten. Wenn er an diesem Platz vorbeigeht, setzt er den rechten Fuß sehr früh auf, weil in jedem Augenblick die Beine eines anderen Zuschauers vor ihm sind. Der Komiker hat ihn inzwischen auch auf der anderen Seite der Bühne an diesem Hinken erkannt. Der Mann würde gern wissen, ob er schon vor Beginn der Vorstellung hinken kann, ohne an dem Platz vorbeigegangen zu sein."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Prima di insegnare quel passo al macchinista ho segnato con il gesso ogni punto in cui appoggiava il piede destro. Il comico mi ha fatto spostare una delle tacche sotto la poltrona di una spettatrice che aveva già lasciato il teatro. L’ho ritrovata in un’altra galassia. Cammina normalmente, ma porta sulla punta della scarpa il gesso che avevo usato sul nostro pavimento. Vorrei che il macchinista non facesse un'altra prova prima che la donna torni a casa."
+    },
+    {
+      "voice": "Leland Gaunt",
+      "text": "He puesto una mesa de objetos perdidos a la salida. Una espectadora ha traído un paraguas y otra lo ha reclamado: la primera recuerda haberlo comprado, pero es la segunda quien tiene en la mano el callo que deja su empuñadura. No voy a pedirle que se siente otra vez en esa butaca para averiguar de quién es. Quiero saber cuál de las dos tendrá que aprender a utilizar un paraguas nuevo si se lo entrego a la otra."
+    },
+    {
+      "voice": "Leland Gaunt",
+      "text": "El tramoyista se ha despertado y ha venido a dejarme los zapatos. Me ha pedido que los ponga con los objetos perdidos aunque los piensa recuperar mañana. Quiere que antes venga alguien a describir el cuarto chiste y a reclamarlos. No sabe aún si hay alguien con quien comparte talla que pueda llevarse una cosa que le pertenece sin llevarse nada que él conozca."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "La spettatrice è rientrata a casa e mi ha telefonato dopo aver pulito la scarpa. Qui non è sparito soltanto il gesso: nella tavola è rimasta una piccola cavità. Il responsabile della manutenzione vorrebbe che registrassi le scarpe di tutti gli spettatori prima della loro uscita. Non farò quel registro. Gli lascio le misure del pavimento prima dello spettacolo; domattina potremo misurare quanta parte del teatro se ne sarà andata."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "J’ai envoyé l’enregistrement de l’accoudoir à un kinésithérapeute, sans lui expliquer comment je l’avais obtenu. Il m’a prescrit quatre semaines d’exercices. Pour le premier, il faut tenir une cuillère dans la même main pendant trente secondes. L’ouvreuse et moi sommes allées demander au guichet si on pouvait acheter trente secondes consécutives sur cette place pour une seule personne. Elle a pris la cuillère du pot dans lequel le personnel mélange son café."
+    },
+    {
+      "voice": "Violet Venable",
+      "text": "Eine Frau an der Fundstelle hat nur den linken Schuh anprobiert. Sofort setzte sie den nackten rechten Fuß sehr früh auf und lachte. Auf die Frage, ob sie den Witz kenne, sagte sie: „Ich hatte gar nicht vor loszugehen.“ Sie hat den Schuh wieder ins Fach gestellt und möchte den rechten nicht mehr anprobieren."
+    },
+    {
+      "voice": "Leland Gaunt",
+      "text": "El tramoyista ha recogido sólo el zapato derecho, el que la mujer se negó a probarse. Ha encargado a un zapatero que copie la forma interior del izquierdo, pero que no reproduzca el ruido que hace el tacón al tocar el suelo. Me ha pedido que conserve el antiguo. En mi recuento de mañana figurará un objeto recuperado; él me ha dicho que mañana, por fin, habrá perdido un zapato."
+    },
+    {
+      "voice": "Lydia Tár",
+      "text": "Dès que le comédien s’est levé, mon bracelet a repris le mouvement à l’endroit précis où il s’était interrompu. Le kinésithérapeute m’a demandé de ne pas retrancher ces trente secondes du relevé : c’est le premier temps de repos de cette main qu’il ait pu observer. Il voudrait que je lui procure une nuit entière. Au guichet, on m’a demandé au coucher de quelle étoile je voulais que la nuit commence."
+    },
+    {
+      "voice": "Violet Venable",
+      "text": "Als der Schuster den alten linken Schuh einmal mit dem Absatz auf den Boden setzte, machte der Komiker Platz für den Bühnenarbeiter, der schon gegangen war. Der Schuster fragte mich, ob er wenigstens dieses eine Geräusch beibehalten solle. Zum ersten Mal wünsche ich mir, dass er es nicht tut. Ich möchte morgen dabei sein, falls der Komiker und der Mann sich erneut vorstellen müssen."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Stamattina il programma ha restituito una pianta del pavimento intatto anche nei punti in cui lo strumento non riceveva più alcun segnale. Il falegname ha lavorato sul rilievo non corretto e ha messo una tavola nuova. La spettatrice mi ha richiamato da casa: adesso la porta del suo appartamento si apre soltanto a metà. Prima di farsela accorciare vuole un disegno della parte del nostro teatro che si trova nel suo ingresso."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the owner of a theatre built inside the sum of all the shadows cast by planets. Tonight I shall put on a comedy for three galaxies. I have hired a brilliant comedian from a species for whom nothing has ever been visible, and he is rehearsing his first entrance."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The comedian has discovered that the seats do not all belong to the same space. He has numbered one seat which is occupied by a different spectator at each instant, and is delighted that he can tell a joke in its presence which will never be heard in full by anybody. I have bought the seat."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "We begin the comedy. The comedian makes an entrance by walking out of the theatre; three galaxies laugh, although they have heard three different jokes. I ask him for the fourth joke, and he tells it to the shoes of the stagehand while the stagehand is taking a nap."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The comedian has asked for his fee to be paid in thirty consecutive seconds on the seat. I give him the seconds, and he spends them in complete silence, sitting with the spoon in his hand. At the end he returns the spoon to the usher and bows to an empty stage."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have commissioned a tiny theatre to be built around the woman's door, and asked the comedian whether he would perform there instead of here. He prefers to be paid in a night rather than a theatre. I give him the night, and I take the remaining actors to dinner."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lydia Tár",
+      "text": "I want to rent the adjacent bed, not the next shift."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "I will ask my comedian to send her a ticket with that room number on it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leland Gaunt",
+      "text": "I should like to return a theatre whose absence the audience has not yet noticed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Violet Venable",
+      "text": "I have instructed the shoemaker to make one extra shoe intended only for an encore."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Leland Gaunt",
+        "lang": "de",
+        "line": "Neues Feld im Rückgabeschein: Datum des Verlusts nach der Rückgabe. Wird vom Empfänger ausgefüllt, sobald er den Gegenstand zum ersten Mal vermisst.",
+        "translation": "New field on the return receipt: Date of loss after the return. To be filled in by the recipient as soon as they miss the object for the first time."
+      },
+      {
+        "id": "P2",
+        "voice": "Lydia Tár",
+        "lang": "nl",
+        "line": "Slaaponderzoek.\nNaam van degene die in slaap valt: ______.\nNaam van degene die wakker wordt: ______.\nGebruik geen carbonpapier.",
+        "translation": "Sleep study.\nName of the person who falls asleep: ______.\nName of the person who wakes up: ______.\nDo not use carbon paper."
+      },
+      {
+        "id": "P3",
+        "voice": "Marcello Clerici",
+        "lang": "nl",
+        "line": "Geef het gedeelte van haar woning dat door de reparatie niet langer meetbaar is een eigen kamernummer. Neem de afmetingen niet over van de oude plattegrond. De bewoonster kan het nieuwe kamernummer opgeven wanneer zij een bezoeker uitnodigt.",
+        "translation": "Give the part of her dwelling that is no longer measurable because of the repair a room number of its own. Do not copy the dimensions from the old floor plan. The resident can give the new room number when she invites a visitor."
+      },
+      {
+        "id": "P4",
+        "voice": "Violet Venable",
+        "lang": "de",
+        "line": "Fundsache: linker Schuh. Bei der Anprobe muss der rechte Fuß frei bleiben. Neu erworbene Schritte müssen nicht zusammen mit dem Schuh zurückgegeben werden.",
+        "translation": "Lost property: left shoe. During the fitting, the right foot must remain bare. Newly acquired steps do not have to be returned together with the shoe."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lydia Tár",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Leland Gaunt",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Violet Venable",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "nl",
+  "line": "Slaaponderzoek.\nNaam van degene die in slaap valt: ______.\nNaam van degene die wakker wordt: ______.\nGebruik geen carbonpapier.",
+  "translation": "Sleep study.\nName of the person who falls asleep: ______.\nName of the person who wakes up: ______.\nDo not use carbon paper."
+}
