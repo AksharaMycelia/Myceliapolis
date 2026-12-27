@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T05:00:00.000Z",
+  "summonedAt": "2026-12-27T05:05:12.382Z",
+  "summonedAtLocal": "2026-12-27T12:05:12.382+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Accattone",
+    "Lheureux",
+    "Clélia",
+    "Lola"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Accattone",
+      "text": "Sono Accattone, dal film Accattone. Mi piacerebbe accompagnarti, ma non so nuotare. Conosco due montagne sul fondo del mare grazie a misure che mostrano molto bene le montagne e non mostrano affatto l'acqua. Non mi piacerebbe scoprire di saper nuotare soltanto nei luoghi in cui qualcuno ha già misurato la profondità."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "Je suis Lheureux, du roman Madame Bovary. J'avais apporté un livre à lire sur la plage, mais je l'ai oublié dans le train. Un bureau d'objets trouvés que je connais a reçu 2 095 livres et trois seulement ont été réclamés. Je connais le titre du mien et la page où j'en étais. J'aimerais que l'employé me donne plutôt l'exemplaire d'un lecteur qui s'est arrêté plus loin que moi. Je voudrais voir ce que cette personne a souligné avant de lire le reste."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Clélia",
+      "text": "Soy Clélia, de la película La Fidélité. Tengo una pieza de ámbar que conserva la posición de una pata de insecto y de un hilo que pasa junto a ella. No conserva el esfuerzo que habría hecho falta para separarlos. Quisiera coser un solo botón de tu traje de modo que, al salir del agua, alguien pudiera tocar el hilo y sentir exactamente la tensión que soportó durante el instante más difícil de tu baño."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich bin Lola, aus dem Film Lola von Rainer Werner Fassbinder. Ich habe eine Reihe aneinandergebundener Pappkarten. Wenn ich eine Nadel durch den Stapel führe, kann ich feststellen, ob irgendwo ein Loch fehlt, aber nicht, ob es auf einer einzigen Karte fehlt oder auf vielen. Ich würde gern einen Knopf an die Innenseite deines Badeanzugs nähen, wo du ihn mit keiner Hand erreichen kannst. Wird die entsprechende Tür geschlossen bleiben, wenn du dich ausziehst?"
+    },
+    {
+      "voice": "Clélia",
+      "text": "He dejado el extremo libre de mi hilo en una de las playas. Me quedaré aquí y no miraré la carrera. Cuando salgas del agua, pondré la mano encima del hilo. Si retiro la mano por reflejo, no quiero que nadie me diga qué ha sucedido. Quiero aprender a soportar esa fuerza sin saber de antemano cuánta fuerza es."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "J'ai racheté le livre. Je le laisse ouvert près d'une des portes, à la page où j'en étais. Si une personne le ramasse et se met à lire à cet endroit, je voudrais qu'elle souligne une phrase dont elle ne comprend pas le sens. Je ne lui expliquerai pas les événements qui précèdent. Je me demande si elle peut avoir besoin d'une phrase que j'ai déjà lue sans y prêter attention."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich habe meine Karten an einem der Strände in den nassen Sand gestellt. Sie sind an den Rändern unterschiedlich stark aufgequollen. Jetzt finde ich mit der Nadel einen Durchgang durch den Stapel, den ich auf den trockenen Karten nicht finden konnte. Ich möchte, dass dieser Durchgang erhalten bleibt, auch wenn die Karten trocknen. Ich werde die Schnur nicht wieder festziehen."
+    },
+    {
+      "voice": "Accattone",
+      "text": "Mi sono messo fra due porte, con un piede su ciascuna delle due spiagge. La marea si è ritirata sotto il piede sinistro mentre con il destro cercavo ancora un appoggio sott'acqua. Mi sono accorto di poter avanzare senza spostare il piede sinistro. Adesso mi duole quella gamba, ma vorrei fare ancora un po' di strada con l'altra."
+    },
+    {
+      "voice": "Lola",
+      "text": "Ich habe die Nadel im neuen Durchgang stecken lassen. Einer der Gäste hat seinen Teller auf meinen Kartenstapel gestellt, und unter dem Gewicht des Tellers kann ich die Nadel nicht mehr herausziehen. Ich habe ihn gebeten, mir Bescheid zu geben, sobald er fertig ist. Jetzt isst er schneller. Ich hätte gern auf das Ende seiner Mahlzeit gewartet, ohne ihre Dauer zu verändern."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "Un invité a ramené mon livre à table. Il avait souligné quatre fois le pronom « elle ». Comme il n'avait pas lu le début, il y voyait quatre femmes différentes. J'avais envie de lui dire que c'était la même femme, mais je viens d'essayer de lire la scène en imaginant les quatre femmes, sans y parvenir. Je lui ai demandé de me montrer à quelle distance les unes des autres il les avait imaginées."
+    },
+    {
+      "voice": "Accattone",
+      "text": "Mentre mangiavo qualcuno sull'altra spiaggia mi ha afferrato la caviglia sinistra e ha cominciato a tirare. Non riuscivo a farmi sentire, perciò ho mosso ripetutamente il mignolo del piede. Ha smesso di tirare e adesso mi tiene il tallone sollevato. Spero che non stia aspettando che riprenda conoscenza: non vorrei costringerlo a restare così per tutto il pranzo."
+    },
+    {
+      "voice": "Clélia",
+      "text": "Acabo de tocar el hilo. La fuerza me ha obligado a abrir los dedos, pero no a retirar la mano. Una comensal ha interpretado el movimiento como una petición y me ha puesto un trozo de pan en la mano. No voy a comérmelo todavía. Quiero volver a tocar el hilo teniendo entre los dedos algo que no quiero dejar caer."
+    },
+    {
+      "voice": "Clélia",
+      "text": "He vuelto a tocar el hilo y no he soltado el pan, pero para lograrlo lo he apretado hasta deshacerlo. La mujer me ha ofrecido otro trozo. Le he pedido que espere mientras me como las migas. No quisiera aprender a hacer esto con pan que nadie tiene intención de comer."
+    },
+    {
+      "voice": "Lheureux",
+      "text": "Il a disposé quatre chaises sur la plage, de part et d'autre d'un rocher. J'ai lu une des phrases sur chacune des chaises. À la quatrième, je me souvenais très bien de la première phrase, mais je ne pouvais plus montrer du doigt l'endroit où j'avais imaginé la femme en la lisant. J'ai repris la lecture au début du livre sans déplacer les chaises. Je voulais savoir si je pouvais encore retrouver cette femme en restant assis à la quatrième place."
+    },
+    {
+      "voice": "Lola",
+      "text": "Der Gast hat seinen Teller angehoben, und ich konnte die Nadel herausziehen. Dort, wo sein Teller stand, sind die Karten noch weich, während sie ringsum schon hart werden. Ich habe ihn gefragt, ob er morgen wieder an derselben Stelle essen würde. Er wollte wissen, ob ich mit ihm essen würde. Bis dahin hatte ich nur an seinen Teller gedacht."
+    },
+    {
+      "voice": "Accattone",
+      "text": "Ho finito di mangiare. Ogni volta che la mano sotto il mio tallone si allontana, muovo il mignolo e la mano torna. Non ho più bisogno che qualcuno mi sostenga il piede, ma mi piace che quella persona sia ancora là. Non so come farle capire quando le chiedo aiuto e quando invece non voglio che se ne vada."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a creature who has a body made of nine hundred million doors, and I have decided to go to the seaside. I am unable to determine whether the sea has entered me or I have entered the sea. I have ordered a splendid bathing costume with nine hundred million buttons."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have plunged into the water wearing the costume inside out. The buttons are all underwater and the sea is on the outside, but every door opens into a different beach. I shall race the tide around my own body. The winner can choose the beach on which I will eat lunch."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The tide has won. I have never before eaten lunch on a beach that was inside my elbow. I have invited the waves to join us. Each wave has brought a guest, and I am considering whether to serve one very long meal or a million simultaneous meals."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "One of the waves is taking longer than the others to finish its lunch. I have ordered the entire moon to remain where it is until this particular wave has finished. The wave is now arguing with its guest about whether it is possible to have a second helping of the same first bite."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The wave has asked for a fresh plate and I have let the moon go. I am wearing my bathing costume to lunch tomorrow, still inside out. I want to see who comes back even if there is no race."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "I should like the forks to arrive a little before the guests at my next lunch."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lheureux",
+      "text": "Please leave the chairs turned in the directions the readers were facing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Clélia",
+      "text": "I would like that loaf brought to my table without a knife."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Accattone",
+      "text": "I would like to see the person with the lunch voucher sit down."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lola",
+        "lang": "zh",
+        "line": "明天我自己带一个重盘子，压在卡片上。我还要替昨天那位客人留一个座位，可我没看清他的脸。我认得他的叉子碰到盘子的声音，却不知道怎样在他坐下之前听到那个声音。",
+        "translation": "Tomorrow I will bring a heavy plate myself and weigh down the cards with it. I also want to save a seat for yesterday’s guest, but I did not get a clear look at his face. I recognize the sound of his fork touching the plate, but I do not know how to hear that sound before he sits down."
+      },
+      {
+        "id": "P2",
+        "voice": "Lheureux",
+        "lang": "zh-Hans",
+        "line": "失物招领：书已经被领走，四把椅子仍在原处。要领回椅子的人不必记得书名，只须坐下来，指出当时想象中的那个人站在哪里。",
+        "translation": "Lost property: the book has already been claimed, and the four chairs remain in their original places. Anyone wishing to reclaim a chair need not remember the title of the book; they need only sit down and point out where the person they imagined at the time was standing."
+      },
+      {
+        "id": "P3",
+        "voice": "Accattone",
+        "lang": "it",
+        "line": "Ho lasciato una sedia e un buono per il pranzo nel punto in cui qualcuno mi ha tenuto il tallone. Sul buono ho fatto scrivere che è valido anche se la scarpa è vuota.",
+        "translation": "I left a chair and a lunch voucher at the spot where someone held my heel. I had it written on the voucher that it is valid even if the shoe is empty."
+      },
+      {
+        "id": "P4",
+        "voice": "Clélia",
+        "lang": "ja",
+        "line": "明日はパンを二切れ持っていく。一切れは、私が手を開かなくても、向かいに座った人がもう一方の端から食べられるくらい長く切る。",
+        "translation": "Tomorrow I will bring two pieces of bread. I will cut one long enough that, even if I do not open my hand, the person sitting across from me can eat it from the other end."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lheureux",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Clélia",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Accattone",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "ja",
+  "line": "明日はパンを二切れ持っていく。一切れは、私が手を開かなくても、向かいに座った人がもう一方の端から食べられるくらい長く切る。",
+  "translation": "Tomorrow I will bring two pieces of bread. I will cut one long enough that, even if I do not open my hand, the person sitting across from me can eat it from the other end."
+}
