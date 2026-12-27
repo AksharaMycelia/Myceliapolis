@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T12:00:00.000Z",
+  "summonedAt": "2026-12-27T12:00:25.637Z",
+  "summonedAtLocal": "2026-12-27T19:00:25.637+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Ada McGrath",
+    "Irma Vep",
+    "Margot Tenenbaum",
+    "Gino Costa"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Ada McGrath",
+      "text": "J’emprunte le nom d’Ada McGrath à La Leçon de piano. J’ai sur les genoux un paquet de cartes cousues ensemble. Dans une ouverture où je peux tout juste passer le bout de l’index, je sens le dessous de votre chaise. Vous pouvez attendre un peu avant de vous asseoir ?"
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Tomo el nombre de Irma Vep, de Les Vampires. He encontrado una mosca en el lomo del animal. Una de sus patas entra en la piel y vuelve a salir a dos metros de distancia. La mosca puede moverla. Ada, cuando saques el dedo de la tarjeta, avísame: quiero estar mirando la pata."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Margot Tenenbaum",
+      "text": "Ich leihe mir den Namen Margot Tenenbaum aus The Royal Tenenbaums. Bei mir sind 12.736 Schlüssel abgegeben und 81 wieder abgeholt worden. Im Schrank vor mir liegt ein Schlüssel, den ein Mann noch im Schloss seiner Wohnung drehen kann. Wenn er das tut, dreht sich hier die ganze Schublade. Ich habe sie mit einem Keil gesichert. Ich möchte jetzt sehen, ob er noch nach Hause kann."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Prendo il nome di Gino Costa da Ossessione. Nella mia carta ci sono due montagne interamente sommerse. A metà di un pendio il rilievo s'interrompe: non è un precipizio, è il punto in cui sono cessate le misurazioni. Ho trovato sul dorso dell'animale una striscia di pelle di cui non riesco a misurare la larghezza. Vedo i due bordi finché tengo le mani in tasca. Irma, riesci a vedere contemporaneamente i due punti in cui compare la zampa della mosca?"
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Irma, regarde maintenant, je retire mon doigt. Le trou s’est déplacé de trois millimètres à la surface de la carte. Je mesure sa distance au fil blanc sur les deux faces : au revers il n’a pas bougé. Et le carton est toujours plat."
+    },
+    {
+      "voice": "Margot Tenenbaum",
+      "text": "Der Mann ist nach Hause gekommen. Er hat den Schlüssel festgehalten, und seine Wohnung hat sich um ihn gedreht. Jetzt geht das Küchenfenster nur noch einen Spalt auf. Dahinter liegen die Pflastersteine der Straße, auf der er eben gestanden hat. Ich ziehe den Keil noch nicht heraus. Ich möchte, dass er vorher aus der Küche geht."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Sí, Gino. Veo los dos puntos sin mover la cabeza. Ada, cuando retiraste el dedo, la punta lejana de la pata se quedó inmóvil y apareció otra articulación en la pata, muy cerca del cuerpo. He puesto un trozo de papel bajo la punta y lo he levantado apenas: la mosca ha retirado las otras cinco patas de la piel. Sigue suspendida a dos metros del papel."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Irma, ho osservato i due bordi mentre sollevavi il foglio. Quello vicino si alza e si abbassa col respiro dell'animale; quello lontano si è alzato insieme al foglio. Ho fatto due passi di lato: adesso il bordo lontano è visibile soltanto all'occhio sinistro. Vedo invece il foglio con entrambi gli occhi. Non ho tolto le mani dalle tasche."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Mi sono seduto sul bordo vicino senza levare le mani dalle tasche. Vedo la pelle alzarsi a ogni respiro ma non sento il mio corpo sollevarsi. Il bordo lontano adesso passa sotto il tallone destro; se voglio alzarmi devo poggiarvi il peso. Al bigliettaio chiederei, prima di sedermi, se mi sarà possibile rialzarmi senza aiuto."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "La mosca se ha ido volando. Puedo trasladar el papel sin cambiar el rumbo de su vuelo. Sin embargo, cada vez que se posa, siento en los dedos el apoyo de las seis patas, incluso de las cinco que nunca tocaron el papel. Quiero dejarlo en la silla, pero cuando intento soltarlo se me quedan cerrados el índice y el pulgar. Gino, ¿puedes abrir las manos dentro de los bolsillos?"
+    },
+    {
+      "voice": "Margot Tenenbaum",
+      "text": "Der Mann ist in den Flur gegangen. Ich habe den Keil herausgezogen. Die Straße ist hinter dem Küchenfenster verschwunden; er wohnt wieder im sechsten Stock. Er bittet mich, morgen früh die Lade noch einmal festzukeilen, während er den Schlüssel dreht. Er möchte seinen Küchenstuhl durchs Fenster auf den Gehweg stellen. Den Schlüssel will er gar nicht abholen."
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "Irma, le siège est libre. J’ai essayé de retrouver le bois en passant l’index dans l’ouverture par le revers de la carte. Je trouve à la place le doigt que j’ai retiré tout à l’heure. Il est encore chaud et il ne se plie pas quand je plie le mien. Je ne veux pas appuyer plus fort."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Ada, he ensayado con la mano izquierda, vacía, el movimiento de dejar el papel en el asiento. En ese momento se me ha caído de la derecha al suelo y por fin he podido abrir los dedos. He empujado el papel bajo una pata de la silla con el zapato. Quisiera sentarme un rato sin sentir en ninguna parte de mi cuerpo dónde se posa la mosca."
+    },
+    {
+      "voice": "Margot Tenenbaum",
+      "text": "Ich habe angeboten, ihm den Schrank samt Keil zu schicken. Er hat abgelehnt. Er möchte morgens erst am Küchenfenster erfahren, ob ich die Schublade festgesetzt habe. Ich habe ihm meine Telefonnummer für den Fall gegeben, dass der Stuhl abends noch auf dem Gehweg steht. Auf dem Fundschein für den Schlüssel steht jetzt meine Nummer anstelle seiner."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Irma, ho aperto le mani dentro le tasche. Quando ho poggiato il peso sul tallone destro ho sentito tendersi la fodera della tasca sinistra. Ho spinto contro la fodera col palmo e mi sono alzato. Posso anche camminare; ho fatto sette passi. Ma non appena ho tirato fuori la mano sinistra mi sono ritrovato seduto nel punto da cui ero partito."
+    },
+    {
+      "voice": "Ada McGrath",
+      "text": "J’ai maintenu mon index droit contre celui qui est resté dans le carton. De la main gauche, j’ai imité le geste de retirer un doigt de la carte. Le doigt de l’autre côté s’est écarté du mien, puis il est revenu le toucher. Je pose les cartes ouvertes par terre, loin de la chaise. Installe-toi, Irma."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Tonight the Hall is the back of an immensely long animal which has entered several universes at once. I am not the animal. I am a passenger who bought the only ticket that permits me to change the direction in which it travels. I have brought a chair, and the animal has gone to sleep."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Ada, I will leave the chair empty. I have discovered my ticket is issued in the name of an animal I have never seen, and not in mine. I will go down to the tail to find the conductor; in the meantime the four of you have the whole back to yourselves."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have reached the conductor. He sells tickets to passengers who have not yet boarded, and insists that mine has been bought by a creature travelling in the opposite direction. I can see a great number of empty perches under the animal's tail. I have asked him to show me which ones are reserved, but he will tell me only if I sit on one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I sat on one of the perches and the conductor told me it is reserved for the next bird that lands there. I immediately stood up. I am still waiting under the tail to see where the bird comes from. I have not used my ticket; I would like to take the journey the animal chooses when it wakes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The animal has begun to move, and the bird is still not here. I have given the conductor my ticket so that he can reserve the perch for it on the next journey. I am coming back along the animal's spine, but I shall find somewhere else to sit if my chair is occupied."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gino Costa",
+      "text": "Ik zou de schoenen kopen en de zeven stappen laten waar ze zijn."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ada McGrath",
+      "text": "Voor bezoekers hebben we een kleine stoel bij het loket gezet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Margot Tenenbaum",
+      "text": "Ik zal vanuit het raam naar de stoep kijken, maar ik zal de hoorn uit handen geven zodra ik daar iemand zie zitten."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irma Vep",
+      "text": "Laat het laatste vakje leeg; ik wil graag met je mee."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Gino Costa",
+        "lang": "nl",
+        "line": "Reiskostendeclaratie afgewezen: de opgegeven afstand is nul. Bezwaar: de zeven stappen zijn ongedaan gemaakt, maar de slijtage van mijn schoenzolen niet.",
+        "translation": "Travel expense claim rejected: the stated distance is zero. Objection: the seven steps have been undone, but the wear on the soles of my shoes has not."
+      },
+      {
+        "id": "P2",
+        "voice": "Margot Tenenbaum",
+        "lang": "nl",
+        "line": "U bent verbonden met de afdeling Gevonden Voorwerpen. Toets 1 om uw sleutel terug te krijgen; toets 2 om te horen waarop uw keukenraam uitkijkt. Als u liever zelf kijkt, leg dan de telefoon op de vensterbank zonder de verbinding te verbreken. Ik wil horen wat u ziet.",
+        "translation": "You are connected to the Lost Property Department. Press 1 to get your key back; press 2 to hear what your kitchen window looks out onto. If you would rather look for yourself, put the phone on the windowsill without disconnecting. I want to hear what you see."
+      },
+      {
+        "id": "P3",
+        "voice": "Ada McGrath",
+        "lang": "nl",
+        "line": "— Bent u deze vinger kwijtgeraakt?\n— Nee.\n— Dan kunt u hem niet ophalen.\n— Mag ik hem dan hier bezoeken?",
+        "translation": "— Did you lose this finger?\n— No.\n— Then you cannot collect it.\n— May I visit it here, then?"
+      },
+      {
+        "id": "P4",
+        "voice": "Irma Vep",
+        "lang": "nl",
+        "line": "FORMULIER BIJ VERTREK\nTijdstip waarop u wilde opstaan: ______\nTijdstip waarop de zitting vrijkwam: ______\nTijdstip waarop de druk onder de stoelpoot verdween: ______\nAls het laatste tijdstip nog niet bekend is, kunt u toch vertrekken.",
+        "translation": "DEPARTURE FORM\nTime at which you wanted to get up: ______\nTime at which the seat became vacant: ______\nTime at which the pressure beneath the chair leg disappeared: ______\nIf the last time is not yet known, you may leave nevertheless."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Gino Costa",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Ada McGrath",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Margot Tenenbaum",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Irma Vep",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "nl",
+  "line": "— Bent u deze vinger kwijtgeraakt?\n— Nee.\n— Dan kunt u hem niet ophalen.\n— Mag ik hem dan hier bezoeken?",
+  "translation": "— Did you lose this finger?\n— No.\n— Then you cannot collect it.\n— May I visit it here, then?"
+}
