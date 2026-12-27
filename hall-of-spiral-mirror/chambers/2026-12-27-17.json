@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T17:00:00.000Z",
+  "summonedAt": "2026-12-27T17:05:40.348Z",
+  "summonedAtLocal": "2026-12-28T00:05:40.348+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Hélène",
+    "Marion",
+    "Maria Braun",
+    "Tom Ripley"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Hélène",
+      "text": "Je m’appelle Hélène, de La Femme infidèle. Au dépôt des objets trouvés, l’employé m’a demandé de lui montrer comment j’ouvrais ma porte, pour vérifier que les clés étaient bien à moi. J’ai réussi sans les clés. Une fois qu’il me les a remises, je n’ai plus su faire le mouvement. Je lui ai rendu les clés et le mouvement est revenu."
+    },
+    {
+      "voice": "Marion",
+      "text": "Me llamo Marion, de Psicosis. En el ámbar hay un hilo con dos gotas que se ven en la ampliación. Las busqué en la pieza y vi las dos, pero no conseguí ver el hilo entre ellas. Puse la uña sobre un extremo para seguirlo al girar la pieza. Al llegar al primer sitio desde el que se veía el hilo entero, mi uña ya no tocaba el ámbar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich heiße Maria Braun, aus Die Ehe der Maria Braun. Ich habe die Schnur zwischen zwei gelochten Kartons aufgetrennt und einen Karton herausgenommen. Seitdem kann ich die übrigen nur in einer Richtung umblättern. Wenn ich zurückblättere, halte ich jedes Mal denselben Karton zwischen den Fingern, obwohl ich sehe, wie der Stapel auf der rechten Seite kleiner wird."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Mi chiamo Tom Ripley, da Il talento di Mr. Ripley. Ho alzato il punto di vista fino alla quota zero. Le due montagne sono scomparse sotto la superficie del mare. Quando ho cancellato dal rilievo la montagna più alta, nel punto corrispondente sulla superficie si è aperta una zona attraverso cui potevo vedere il fondo. Naturalmente non vi ho più trovato la montagna."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai demandé à l’employé de reproduire mon geste. Lui peut le faire avec les clés à la main. Il s’est proposé de venir chez moi vérifier lesquelles ouvrent la porte. J’ai refusé de lui donner mon adresse. Je n’avais pas prévu que le mouvement dont il me demandait la preuve serait une chose qu’il pourrait garder."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Hélène, ich habe den Versuch mit einem Buchbinder wiederholt. Ich ließ ihn zurückblättern und stand neben ihm. Er sagte mir, er hätte auch nur einen Karton angefasst. Als wir die Kartons unter schrägem Licht ansahen, fanden wir seine Fingerabdrücke auf allen, meine dagegen nur auf dem ersten. Mich beunruhigt, dass er mir jetzt zeigen kann, an welchen Kartons ich vorbeigeblättert habe, obwohl er selber nicht weiß, wie sie sich anfühlen."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Ho dato le coordinate dell’apertura al capitano di una nave. Per lui la superficie del mare era intatta, ma da quel punto ha potuto fotografare il fondo attraverso l’acqua. Quando mi ha mandato la fotografia, nel mio rilievo è ricomparsa una parte della montagna che avevo cancellato. È esattamente la parte che entrava nell’inquadratura."
+    },
+    {
+      "voice": "Marion",
+      "text": "Introduje una tira de papel entre la uña y el ámbar en ese punto del giro. Salió con dos pequeñas manchas húmedas. Cuando se secó la primera, desapareció una de las gotas del ámbar. La otra mancha lleva una semana húmeda. No he querido ponerla al sol."
+    },
+    {
+      "voice": "Marion",
+      "text": "Quise humedecer la primera mancha para ver si reaparecía la gota. Sumergí el extremo seco de la tira en un vaso. Todo ese papel se mojó excepto el círculo que había ocupado la mancha. Metí el dedo en el agua para tocarlo y se me secó la yema mientras la tenía contra el papel."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai démonté le cylindre de ma serrure et je l’ai apporté au dépôt pour faire l’essai sans donner mon adresse. L’employé l’a tenu entre ses doigts et a tourné la clé. L’endroit où j’avais retiré le cylindre de ma porte s’est mis à lui faire mal au poignet. Je lui ai demandé de lâcher la clé. Il a voulu savoir à quelle hauteur j’avais installé ma serrure."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Il capitano ha fatto una seconda fotografia dopo aver spostato la nave di pochi metri. Sul mio rilievo non è comparsa un’altra porzione: quella già presente ha cambiato posizione. Gli ho chiesto di riportare la nave dove aveva fatto la prima fotografia. Da lì vede ancora il fondo, ma non ciò che vedo io nella sua prima fotografia."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Der Buchbinder wollte mir den Stapel wieder zusammennähen. Ich brachte ihm den herausgetrennten Karton, damit er die Lücke bestimmen konnte. Er fand mehrere Stellen, an denen die beiden Enden der zerschnittenen Schnur genau zusammenpassten. Ich hatte vorher immer geglaubt, ich wüsste zumindest, welchen Verlust ich verursacht hatte. Ich ließ ihn den Karton ungebunden in ein Fach legen und bezahlte für die Aufbewahrung, nicht für die Reparatur."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Der Lehrling des Buchbinders wollte heute von mir lernen, wie ich die Kartons beim Zurückblättern so sauber aufeinanderlege. Ich wusste gar nicht, dass ich das tue. Er brachte einen Stapel frisch gewaschener Handtücher mit und wollte wissen, ob das mit denen auch geht. Ich kann ihm zeigen, wie ich ein Handtuch falte, solange er die Kartons neben mir in der Hand behält. Er hat mich gefragt, ob ich nächste Woche wiederkomme."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je suis rentrée avec le cylindre. Au moment de le remettre dans la porte, j’ai éprouvé la même résistance que si je voulais plier le poignet de l’employé. J’ai sorti le cylindre. Il a accepté de venir demain avec un serrurier pour que nous trouvions ensemble une hauteur qui lui convient. Je lui ai donné mon adresse."
+    },
+    {
+      "voice": "Tom Ripley",
+      "text": "Il capitano è rientrato in porto. Ha puntato la macchina fotografica verso sua moglie e ha ottenuto una vista del fondale. Ora mi chiede di richiudere la superficie del mare. Non so farlo senza cancellare anche la porzione di montagna che sono riuscito a recuperare. Gli ho chiesto se potevo comprargli una macchina fotografica nuova."
+    },
+    {
+      "voice": "Marion",
+      "text": "Llevé el ámbar a una conservadora. Cerca de donde estaba la primera gota encontró unas fibras de papel pegadas a la boca de un insecto. Me pidió una muestra del papel que había usado. Le mostré la tira; al ver la segunda mancha quiso recortar esa parte. Le he dado permiso para que siga mirando el ámbar, pero me he llevado el papel a casa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a single immense dancer whose movements are visible from every point of a spiral galaxy. Each star sees me perform a different part of the dance at the same moment. I have learned the steps so well that I can no longer remember the movement I made first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have stopped dancing in three thousand solar systems and am watching the remaining spectators. There is a star where no one has seen me stop yet, and there I am still learning the dance."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "An observatory on the far side of the galaxy has sent me a picture of my feet from a time before I knew how to dance. I find the pose beautiful and try it, but that arrangement of my feet is not physically possible for me anymore."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "There is a child on a planet at the edge of the galaxy who has watched only the beginning of my performance. She does not know I am a dancer. She has been moving in a way I have never seen, because she sees a tremendous woman trying to keep her balance."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I stop trying to reproduce the photograph. Instead I turn toward the child and let her see me fall. In the many stars where I am still dancing, that movement has not yet arrived."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "I would like to be there when he first opens the door without a pain in his wrist."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tom Ripley",
+      "text": "I hope she asks him to take another photograph, and he does."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "I would like the apprentice to teach me the part that he cannot show you with the cards."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marion",
+      "text": "I want to see what happens years from now if the insect has eaten all the paper but the wet spot."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marion",
+        "lang": "pt",
+        "line": "Depósito temporário: uma tira de papel, a ser devolvida com as perdas que o inseto tiver causado. Não autorizo a reprodução dessas perdas com tesoura, mesmo que a fotografia mostre exatamente onde cortar.",
+        "translation": "Temporary deposit: a strip of paper, to be returned with the losses the insect has caused. I do not authorize the reproduction of those losses with scissors, even if the photograph shows exactly where to cut."
+      },
+      {
+        "id": "P2",
+        "voice": "Maria Braun",
+        "lang": "de",
+        "line": "Dienstag, 16 Uhr\nUnterricht im Falten von Handtüchern: 8 Euro an Maria Braun\nHalten der Lochkarten während des Unterrichts: 8 Euro an den Lehrling\nDie beiden Beträge bitte auszahlen, nicht miteinander verrechnen.",
+        "translation": "Tuesday, 4 p.m.\nInstruction in folding towels: 8 euros to Maria Braun\nHolding the punched cards during the lesson: 8 euros to the apprentice\nPlease pay out both amounts; do not offset them against each other."
+      },
+      {
+        "id": "P3",
+        "voice": "Tom Ripley",
+        "lang": "tr",
+        "line": "Yeni fotoğraf makinesinin faturasını bana kesin. Kaptan eşinin fotoğrafını çektiğinde deniz tabanı haritamda tek bir derinlik değeri bile değişmiyorsa teslimat tamamlanmış sayılacaktır. Fotoğrafı bana göndermeyin.",
+        "translation": "Make the invoice for the new camera out to me. If not even a single depth value on my map of the seabed changes when the captain takes a photograph of his wife, delivery will be deemed complete. Do not send me the photograph."
+      },
+      {
+        "id": "P4",
+        "voice": "Hélène",
+        "lang": "fr",
+        "line": "Devis : serrure réglable en hauteur.\nLa vis de réglage doit être accessible depuis l’intérieur, porte fermée.\nAucun dispositif ne doit être installé sur le corps de l’employé.\nLui remettre le numéro du serrurier, et non un double des clés.",
+        "translation": "Estimate: height-adjustable lock.\nThe adjustment screw must be accessible from the inside, with the door closed.\nNo device must be installed on the employee’s body.\nGive him the locksmith’s number, not a duplicate of the keys."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Tom Ripley",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Marion",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Dienstag, 16 Uhr\nUnterricht im Falten von Handtüchern: 8 Euro an Maria Braun\nHalten der Lochkarten während des Unterrichts: 8 Euro an den Lehrling\nDie beiden Beträge bitte auszahlen, nicht miteinander verrechnen.",
+  "translation": "Tuesday, 4 p.m.\nInstruction in folding towels: 8 euros to Maria Braun\nHolding the punched cards during the lesson: 8 euros to the apprentice\nPlease pay out both amounts; do not offset them against each other."
+}
