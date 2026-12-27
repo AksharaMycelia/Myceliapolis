@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T14:00:00.000Z",
+  "summonedAt": "2026-12-27T14:06:37.966Z",
+  "summonedAtLocal": "2026-12-27T21:06:37.966+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Marion Crane",
+    "Elena",
+    "Ana",
+    "Raskolnikow"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Marion Crane",
+      "text": "Je prends le nom de Marion Crane, du film Psychose. J'ai mesuré la profondeur du fond marin, sauf dans une bande juste devant moi, où je n'obtiens aucune mesure. J'y ai descendu une corde et je continue pourtant de sentir son poids. Si vous introduisez votre bouton dans cette machine, j'aimerais vérifier si ma corde s'alourdit."
+    },
+    {
+      "voice": "Elena",
+      "text": "Tomo el nombre de Elena, de la película Elena, de Andréi Zviáguintsev. A mi oficina llegaron 2.095 libros y sólo se reclamaron tres. Una mujer se llevó un ejemplar distinto del que había perdido; lo abrió por la página donde había interrumpido la lectura y se puso a leer sin notar la diferencia. Todavía tengo aquí su libro. Si usted pierde ese botón, ¿querrá que le devuelva el mismo o uno que le permita cerrar de nuevo el vestido?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ana",
+      "text": "Prendo il nome di Ana, dal film Cría cuervos. Ho un pezzo d’ambra in cui un insetto è appeso a un filo. Ho sfilato il filo e l’insetto non si è mosso. Marion, vorrei sapere se senti ancora il peso che senti ora quando hai ritirato interamente la corda dalla zona in cui non riesci a misurare la profondità."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Ich nehme den Namen Raskolnikow aus dem Roman Schuld und Sühne. Ich habe gelochte Pappkarten, die mit Fäden aneinander befestigt sind. Bei einer Öffnung sehe ich die Nadelspitze bereits auf der Rückseite der Karte, noch bevor ich die Nadel hineinstecke. Ich möchte wissen, ob sie dort sichtbar bleibt, wenn ich mich entscheide, die Nadel gar nicht hineinzustecken."
+    },
+    {
+      "voice": "Elena",
+      "text": "En el libro que conservo hay una esquina doblada que cada mañana encuentro en una página distinta. La mujer sigue leyendo el otro ejemplar en su casa. Yo también quiero irme de vacaciones y llevarme este libro. Quiero leerlo desde el principio, sin volver a llevarla a ella a la primera página."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Ich habe die Nadel in meine linke und die einzelne Karte in meine rechte Jackentasche gesteckt. Wenn ich in die rechte Tasche greife, kann ich mich an der Nadel stechen. Elena, ich würde gern mit in den Urlaub fahren. Ich möchte die Karte hier lassen und später feststellen, ob die Stelle an meinem Finger verheilt ist, ohne die Karte noch einmal anzusehen."
+    },
+    {
+      "voice": "Ana",
+      "text": "Anch’io partirò, ma lascerò l’ambra a casa. Stamattina l’ho girata di novanta gradi: il foro lasciato dal filo ha girato con l’ambra, mentre l’insetto al suo interno è rimasto verticale. La donna che viene a spolverare rimette sempre ogni oggetto nella posizione in cui l’ha trovato. Questa volta vorrei chiederle di metterlo nella posizione che le sembra più comoda per l’insetto."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "J'ai remonté toute la corde, Ana. Sur le bateau je la soulève facilement. Quand je l'étends pour la faire sécher, l'eau goutte du plafond de la cabine où dort le matelot. Il m'a demandé d'emporter la corde et de l'étendre dans ma chambre de vacances. Je lui ai demandé de ne pas déplacer son lit."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "J'ai tendu la corde dans ma chambre. Le matelot dit qu'il ne pleut plus, mais qu'à la place du plafond de sa cabine il voit maintenant le dessous de mon lit. Il m'a demandé de le prévenir avant de déplacer les meubles. Je ne lui avais pas promis de lui donner accès à ma chambre."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Die Haut an meinem Finger ist wieder zugewachsen. Aber wenn ich das Handtuch am Strand glattstreiche, kann ich mit dieser Fingerkuppe die Ränder der Löcher in meiner Pappkarte ertasten. Mit den anderen Fingern fühle ich nur das Handtuch. Ich möchte morgen jemanden am Arm berühren können, ohne festzustellen, wo die Löcher meiner Karte sind."
+    },
+    {
+      "voice": "Elena",
+      "text": "He empezado a leer en la playa y la esquina doblada no se ha movido. En el primer capítulo aparece un hombre sin nombre y ya sé cómo se llama. La mujer ha llegado mucho más lejos en su lectura. He entrado en una librería de segunda mano; quiero comprar un libro que alguien haya leído entero y que no haya pasado nunca por una oficina de objetos perdidos."
+    },
+    {
+      "voice": "Ana",
+      "text": "La donna ha appoggiato l’ambra contro la tazza da cui beve di solito quando lavora a casa mia. Mi ha mandato una fotografia: le zampe dell’insetto sporgono dall’ambra e poggiano sul bordo della tazza. Le ho detto che poteva sfilare la tazza da sotto le zampe. Mi ha risposto che domani si porterà da casa una seconda tazza."
+    },
+    {
+      "voice": "Elena",
+      "text": "La librera no puede garantizarme que ninguno de sus libros se haya perdido alguna vez. Le he comprado el que tiene abierto junto a la caja. Ella me lo entregará cuando termine de leerlo, aunque para entonces se me hayan acabado las vacaciones. No quiero que me envíe otro ejemplar mientras tanto."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Ein Mann hat mich gebeten, ihm den Rücken mit Sonnencreme einzureiben. Als er sich zu mir umdrehte, war meine Hand voller Creme; auf seinem Rücken waren kleine runde Stellen frei geblieben, und zwar genau die Löcher meiner Karte. Ich habe ihm einen kleinen Spiegel und die Flasche gegeben. Ich möchte nicht dabeisein, wenn er diese Stellen einreibt."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "J'ai loué une deuxième chambre pour y dormir et j'ai laissé la corde dans la première. Le matelot voit toujours le dessous du lit de la première chambre. La patronne m'a proposé de me rembourser si je lui rends la clé. J'hésite à la lui rendre, car elle y ferait dormir quelqu'un qui ne sait rien du matelot."
+    },
+    {
+      "voice": "Ana",
+      "text": "Ho chiesto alla donna un’altra fotografia per vedere se l’insetto avesse cambiato posizione. Mi ha risposto con la fotografia della seconda tazza, ancora piena, e ha scritto: «Aspetta che finisca il caffè». Mi sono accorta che guardavo l’orologio. Nessuno dei due oggetti ha bisogno che lei finisca il caffè in cinque minuti."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am one immense woman wearing the entire sky as a dress. I have unfastened one button; the constellations may slip out. I am trying to put the button into a slot machine."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The machine rejected the button. I have bought a cup of tea instead. The attendant says she can stitch the sky shut but she is going on holiday. I ask her whether I may come too."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The attendant takes me to a beach where she has rented a room. She hangs her work uniform up and puts on a swimsuit. I did not recognize her without the uniform. She is annoyed because I have brought the sky along. I leave my dress on a nail in the bathroom."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The attendant photographs a starfish lying in the shallow water. I have never seen this one. I begin to ask her to move it so I can see its underside, but she has already waded back onto the beach and handed me the camera."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "We have spent the entire afternoon sitting on the beach. The stars, which were shut in the bathroom, have begun to dry. I can hear the attendant singing as she puts on her ordinary clothes. I do not remember the song and I decide not to ask her its name."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ana",
+      "text": "I shall buy two of those chairs and try them with my own cup first."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elena",
+      "text": "I wonder if the bookseller will turn back several pages before deciding to continue."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marion Crane",
+      "text": "I will send the hotelier the money for a second week; I shall not ask you to show me the room."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raskolnikow",
+      "text": "I have had my back painted by an artist and am going to wear the dress before I look at the picture."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marion Crane",
+        "lang": "fr",
+        "line": "Note de frais : chambre 8, sept nuits, aucun occupant. Motif : éviter qu'un matelot ait besoin de connaître les heures de sommeil d'une cliente de l'hôtel. Dépense à renouveler jusqu'à la réparation du plafond de la cabine.",
+        "translation": "Expense report: room 8, seven nights, no occupant. Reason: to prevent a sailor from needing to know the sleeping hours of a female guest at the hotel. Expense to be renewed until the cabin ceiling has been repaired."
+      },
+      {
+        "id": "P2",
+        "voice": "Elena",
+        "lang": "ja",
+        "line": "領収書\n古本一冊（現物指定）　代金受領済み\n店主が自分の意思でこの本を手放す日までは、買い主への引き渡しは不要です。\n代金には、残りのページを読ませる権利は含まれません。",
+        "translation": "Receipt\nOne used book (the specific physical copy) — payment received\nThere is no obligation to hand the book over to the buyer until the day the shopkeeper parts with it of her own volition.\nThe payment does not include the right to make her read the remaining pages."
+      },
+      {
+        "id": "P3",
+        "voice": "Raskolnikow",
+        "lang": "ja",
+        "line": "貸出品：手鏡一枚、日焼け止め一本。\n返却場所：ホテルの受付。\n背中の塗り残しは、鏡でご確認ください。\n備考欄に塗り残した場所を記入する必要はありません。",
+        "translation": "Loan items: one hand mirror, one bottle of sunscreen.\nReturn location: hotel reception.\nPlease use the mirror to check the places on your back left uncoated.\nThere is no need to enter the locations left uncoated in the remarks field."
+      },
+      {
+        "id": "P4",
+        "voice": "Ana",
+        "lang": "it",
+        "line": "Sedia su misura per la cucina: chi vi si siede può raggiungere qualunque oggetto sul tavolo, ma dal tavolo non si può raggiungere la sedia. Collaudare con una goccia di caffè, non con un insetto.",
+        "translation": "Custom-made chair for the kitchen: whoever sits in it can reach any object on the table, but from the table one cannot reach the chair. Test with a drop of coffee, not with an insect."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Ana",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Elena",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marion Crane",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raskolnikow",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Sedia su misura per la cucina: chi vi si siede può raggiungere qualunque oggetto sul tavolo, ma dal tavolo non si può raggiungere la sedia. Collaudare con una goccia di caffè, non con un insetto.",
+  "translation": "Custom-made chair for the kitchen: whoever sits in it can reach any object on the table, but from the table one cannot reach the chair. Test with a drop of coffee, not with an insect."
+}
