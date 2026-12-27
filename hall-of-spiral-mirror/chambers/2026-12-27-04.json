@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-27T04:00:00.000Z",
+  "summonedAt": "2026-12-27T04:04:37.121Z",
+  "summonedAtLocal": "2026-12-27T11:04:37.121+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Livia Serpieri",
+    "Piero",
+    "Monsieur Hire",
+    "Hanna Schmitz"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Livia Serpieri",
+      "text": "Sono Livia Serpieri, da Senso. Lavoravo con cartoni perforati, cuciti in una catena. Mia madre chiudeva col dito un foro che non avrebbe dovuto esserci. Dopo la sua morte feci chiudere quel foro con un pezzo di carta: la stoffa veniva uguale, ma non riuscivo più a venderla. Avete mai fatto fabbricare un anello per il dito di una persona che non sarà alla festa?"
+    },
+    {
+      "voice": "Piero",
+      "text": "Soy Piero, de L'eclisse. Encargué dos anillos con el relieve de dos montañas sumergidas que había medido. Cerca de sus bases había zonas de las que no teníamos datos y el joyero terminó esas superficies por su cuenta. En la siguiente expedición encontré en el fondo del mar los pequeños salientes que él había añadido para sujetar los anillos mientras trabajaba."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Je suis Monsieur Hire, du film Monsieur Hire. En un an, notre bureau a reçu 5 555 bijoux et n'en a rendu que quinze. Un homme revenait régulièrement demander à essayer les anneaux à son auriculaire. Le jour où nous en avons trouvé un qui lui allait, il l'a remis dans le tiroir. Il voulait savoir si la prochaine personne qui viendrait réclamer cet anneau aurait le même doigt que lui."
+    },
+    {
+      "voice": "Hanna Schmitz",
+      "text": "Ich bin Hanna Schmitz aus Der Vorleser. Ich besitze einen Ring mit einem Stück Bernstein, in dem mehrere Insekten und einige Fäden zu sehen sind. Ich ließ den Ring enger machen. Auf der nächsten vergrößerten Aufnahme war zu erkennen, dass eines der Beine sich aus einem Faden gelöst hatte. Der Juwelier bot an, den Ring wieder zu weiten. Ich möchte vorher wissen, ob das Tier damals auch Zeit hatte, das Bein auszustrecken."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Nous ne mesurons pas les doigts des gens qui viennent retirer leurs bijoux. J'ai demandé à cet homme de revenir avec quelqu'un à qui il aurait prêté l'anneau. Il est revenu seul avec une radiographie de sa propre main à l'âge de neuf ans. Il a posé l'anneau sur le dessin de l'os et m'a demandé si la taille de la bague qu'il portera à soixante-dix ans suffisait pour établir qu'elle lui était destinée. Je n'ai pas le droit de lui donner un objet qu'il n'a pas encore perdu."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "La carta chiudeva il foro anche a macchina ferma. Mia madre invece ritirava il dito fra un passaggio e l'altro. Una vecchia cliente mi ha fatto vedere che con la stoffa nuova non si riesce più a fare una piega e lasciarla a metà mentre si va ad aprire la porta. Io non ho le ore di lavoro di mia madre da restituirle. Non sono sicura che l'anello debba entrare nel suo dito per appartenerle."
+    },
+    {
+      "voice": "Hanna Schmitz",
+      "text": "Ich habe die Negative der ersten Aufnahmen hervorgeholt. Auch auf ihnen ist das Bein jetzt frei. Der Mann, der sie damals vergrößerte, hatte mehrere Stunden gebraucht, um zu erkennen, wo der Faden unter dem Gelenk verlief. Er konnte mir mit zwei Fingern noch genau zeigen, wie sich das Bein um den Faden legte. Ich wollte ihm den Ring zeigen, aber er hatte die Finger noch nicht auseinanderbewegt."
+    },
+    {
+      "voice": "Piero",
+      "text": "Envié al joyero una copia de las nuevas mediciones. Reconoció el trabajo de otra persona en un valle que no habíamos reproducido en ninguno de mis anillos. Desde entonces me llama cuando un cliente le trae una sortija para ensancharla. Ya no sé si me está pidiendo que levante un mapa antes de aceptar un encargo o si quiere que encuentre una sortija que otro joyero ha perdido."
+    },
+    {
+      "voice": "Hanna Schmitz",
+      "text": "Als er die Finger öffnete, hatte er eine schmale Vertiefung in der Kuppe des Zeigefingers. Sie war so breit wie der Faden auf der ersten Vergrößerung, nicht wie der Faden im Bernstein. Ich weiß noch, welches Objektiv er damals benutzte. Er weiß es nicht mehr und möchte, dass ich ihm eine neue Aufnahme in der passenden Größe anfertige."
+    },
+    {
+      "voice": "Piero",
+      "text": "Hemos hecho algo parecido en un lugar donde teníamos una cámara que fotografiaba el fondo del mar cada minuto. En las fotografías no hay un solo minuto en que se vea aparecer la montaña. Pero en la filmación del descenso de la cámara ahora se ve cómo golpea dos veces la ladera. La mujer que sostenía el cable durante el descenso ha venido a verme. Antes de mostrarle la filmación me ha preguntado cuándo le vamos a pagar los dos días que pasó reparando la cámara."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Ho recuperato il libro delle presenze del laboratorio. A mia madre pagavano i minuti in cui teneva il dito sul foro. Le stoffe che sono ancora in circolazione consentono alle clienti di interrompere il lavoro per un totale di quattordici anni, secondo i miei calcoli. Non erano minuti di nessuno, nel libro. Una cliente vorrebbe utilizzare tutta la pausa della sua tovaglia per andare a trovare il figlio in Australia. Mi ha chiesto se può lasciare la stoffa a metà sul tavolo di una stanza d'albergo."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "Une femme est venue réclamer l'anneau. Elle connaissait une petite entaille sur sa face intérieure. Lorsque je le lui ai donné, elle l'a enfilé au doigt de l'enfant qui l'accompagnait, puis le lui a retiré. Elle m'a demandé de dater le reçu de la naissance de l'enfant. Elle avait oublié quand elle lui avait retiré l'anneau pour la première fois et voulait que l'enfant grandisse sans en connaître la date exacte."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "La cameriera dell'albergo ha trovato il modo di spostare la tovaglia senza finire la piega, usando due grucce. È venuta a chiedermi un tessuto da usare nelle stanze al posto di quello. Mi ha spiegato che una collega si era infortunata mentre cercava di portare due pieghe incompiute nella stessa stanza. Ho ricevuto il primo ordine per la stoffa tessuta con il pezzo di carta."
+    },
+    {
+      "voice": "Piero",
+      "text": "La mujer ha elegido el lugar en que dejó la cámara al terminar el descenso. Me ha pedido que le consiga una imagen para el joyero, pero la cámara ocultaba precisamente esa parte del fondo. Le ofrecí retirarla un momento para medir el terreno. Prefiere que el joyero la deje elegir con el pulgar cuánto espacio ha de quedar sin medir en el anillo. Durante la fiesta quiere apoyar ahí el borde de su copa."
+    },
+    {
+      "voice": "Hanna Schmitz",
+      "text": "Ich fertigte für ihn einen Abzug in der passenden Größe an. Die Vertiefung auf seiner Fingerkuppe verschwand, als der Faden auf dem Papier sichtbar wurde. Er bat mich, den Abzug nicht zu fixieren. Das Papier ist inzwischen fast ganz schwarz, aber er hat ihm eine kleine Schachtel aus Pappe gebaut, damit der Deckel an der Stelle des Fadens nicht aufliegt."
+    },
+    {
+      "voice": "Monsieur Hire",
+      "text": "J'ai laissé la date en blanc. Le premier homme est revenu. Il ne voulait plus connaître la taille du doigt de la personne qui avait repris l'anneau ; il voulait savoir si elle avait dû tirer dessus pour l'enlever. J'avais regardé la femme signer le formulaire et non sa main. Il m'a demandé s'il pouvait rester au bureau et assister à la remise des autres bijoux. Il ne veut surtout pas y travailler."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have been collecting mountains, and I have discovered that I can wear every mountain in the universe as a separate ring on one finger. I intend to wear them all to a party, but I have not yet decided which finger shall remain bare. A jeweller is waiting for me to move my hand."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Livia, no, but I have now asked the jeweller to make one. I shall wear it around the finger which I do not possess. Already he has measured it seven times, and each time it has become longer. I want it to be long enough to stir a whole galaxy into my glass of wine."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "My jeweller has added a tiny mountain to one of the rings so that it will stand upright on the table. I have examined it from every inhabited world in that galaxy. It is the only mountain with snow quite the colour I desire. I have ordered a million more, and I have asked him to choose their positions while I am not looking."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The million mountains have arrived. They are not all the same colour, but the jeweller insists that they were when he dispatched them. Apparently I have been absent much longer than I thought. I shall invite the woman who repaired the camera to the party and ask the jeweller to wait outside until she chooses what to wear."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have discovered that the wine in her glass tastes of snow that has never been measured. Mine does not. I have exchanged our glasses, not our rings, and have invited the jeweller to come in and dance."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Monsieur Hire",
+      "text": "I may come to your office without a claim to make."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Piero",
+      "text": "I particularly want to see a red border from beneath the ocean."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hanna Schmitz",
+      "text": "I would like to buy such a box before selecting its contents."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "Keep a register for the hotel housekeepers too."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Piero",
+        "lang": "it",
+        "line": "Da aggiungere alla legenda della carta nautica: in bianco, i fondali che non abbiamo ancora misurato; in bianco con un bordo rosso, quelli sui quali qualcuno ha appoggiato qualcosa e non ha ancora finito di usarla.",
+        "translation": "To be added to the legend of the nautical chart: in white, the seabeds we have not yet measured; in white with a red border, those on which someone has placed something and has not yet finished using it."
+      },
+      {
+        "id": "P2",
+        "voice": "Livia Serpieri",
+        "lang": "it",
+        "line": "Registro della lavanderia\nOra in cui la persona ha ritirato le mani: ______\nOra in cui un'altra persona ha potuto toccare la stoffa: ______\nIn entrambe le caselle indicare anche l'anno.",
+        "translation": "Laundry register\nTime when the person withdrew their hands: ______\nTime when another person was able to touch the cloth: ______\nIn both boxes also indicate the year."
+      },
+      {
+        "id": "P3",
+        "voice": "Hanna Schmitz",
+        "lang": "de",
+        "line": "Schachtel für unbelichtetes Fotopapier: Der Deckel muss an jeder Stelle aufliegen, außer dort, wo sich morgen ein Bein bewegen wird.",
+        "translation": "Box for unexposed photographic paper: The lid must rest on it at every point except where a leg will move tomorrow."
+      },
+      {
+        "id": "P4",
+        "voice": "Monsieur Hire",
+        "lang": "ru",
+        "line": "Бюро находок. Просьба к наблюдателям: если вы узнаете свою вещь в руках другого посетителя, пожалуйста, оставайтесь на своих местах.",
+        "translation": "Lost property office. A request to observers: if you recognize your own item in the hands of another visitor, please remain in your seats."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Monsieur Hire",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Piero",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Hanna Schmitz",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Monsieur Hire",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Piero",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Hanna Schmitz",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Schachtel für unbelichtetes Fotopapier: Der Deckel muss an jeder Stelle aufliegen, außer dort, wo sich morgen ein Bein bewegen wird.",
+  "translation": "Box for unexposed photographic paper: The lid must rest on it at every point except where a leg will move tomorrow."
+}
