@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T00:00:00.000Z",
+  "summonedAt": "2026-12-27T00:01:44.678Z",
+  "summonedAtLocal": "2026-12-27T07:01:44.678+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mona",
+    "Jeanne",
+    "Gwendolen",
+    "Mecha"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Mona",
+      "text": "Chamo-me Mona, do filme Sans toit ni loi. Dos 6.543 guarda-chuvas que chegaram ao meu depósito em um ano, apenas dois foram reclamados. Ontem deixei um guarda-chuva a pingar sobre uma folha de papel num corredor vazio. Queria ver as marcas pela manhã, sem saber a hora da última gota. Ninguém entraria ali durante a noite. Não quero que o monarca disponha daquelas horas."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Je m’appelle Jeanne, du film La Cérémonie. Dans un morceau d’ambre, je vois un insecte dont une patte touche un fil. J’aimerais savoir si le monarque possède aussi les secondes pendant lesquelles cet insecte était encore vivant sans pouvoir bouger. Je voudrais passer l’une de ces secondes sur un cheval du manège, à remuer les jambes. En redescendant, j’examinerais la patte de nouveau."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Gwendolen",
+      "text": "Mi chiamo Gwendolen, dal romanzo Daniel Deronda. Ho una serie di cartoncini perforati cuciti l'uno all'altro. Ne ho sfilato uno senza accorciare la cucitura. A ogni giro il telaio si ferma nello stesso punto, poi riprende; la tessitrice, invece, non si ferma e tende la mano per prendere il filo successivo. Vorrei sapere se il monarca può cedere quella battuta del telaio senza doverla sottrarre alla donna."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Me llamo Mecha, de la película La ciénaga. En mi espejo veo dos montañas a miles de metros bajo el agua. Me gustaría montar en el carrusel durante la hora en que se desprendió una piedra de una de las cumbres, si en aquella hora no había ningún animal allí. Al bajarme iría a comprobar si la piedra sigue al pie de la montaña. No quiero que vuelva a caer."
+    },
+    {
+      "voice": "Gwendolen",
+      "text": "Ho fatto un piccolo foro in un nastro e l'ho dato alla tessitrice. Le ho chiesto di farci passare il dito soltanto quando il telaio è fermo. Al secondo giro aveva già imparato a trovare il foro senza guardare. Se una delle sorelle trova quel nastro, le chiedo di provare a infilare il dito nel foro senza guardare. Mi interessa sapere se la tessitrice dovrà imparare di nuovo il movimento."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Gwendolen, yo tendría que mirar para encontrar el agujero. He atado un extremo de la cinta alrededor de la piedra que ya estaba al pie de mi montaña. Si una de las hermanas del monarca recibe el otro extremo mientras la piedra todavía está arriba, le pido que no tire de él. Prefiero que corte la cinta."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "J’ai dessiné le fil avant de monter. En redescendant, je retrouve la patte exactement au même endroit, mais je vois deux gouttes de colle sur le fil là où je n’en avais dessiné qu’une. Je voudrais qu’une des sœurs du monarque s’approche de l’insecte pour voir si sa patte tire encore sur le fil. Je ne lui montrerai ni l’ambre ni mon dessin avant son retour."
+    },
+    {
+      "voice": "Mona",
+      "text": "Voltei ao corredor de manhã. Só havia uma mancha grande no papel, e já não posso distinguir as gotas. Mais tarde apareceu uma mulher no balcão que reconheceu um guarda-chuva recebido no ano passado. Não sabia em que dia o tinha perdido, nem que dia era hoje. Entreguei-lho sem lhe pedir uma data. Não lhe perguntei se era irmã do monarca."
+    },
+    {
+      "voice": "Mona",
+      "text": "Encontrei a mulher na rua, a bater com a ponta do guarda-chuva no passeio. Ela parou ao ver-me, mas ouvi ainda uma pancada enquanto a ponta estava suspensa no ar. Tive vontade de a obrigar a repetir o movimento. Não o fiz, porque ela tinha parado para me dizer alguma coisa."
+    },
+    {
+      "voice": "Gwendolen",
+      "text": "La tessitrice sa ancora trovare il foro, ma ora tende il dito ogni volta che sente una certa nota della seconda giostra, anche quando il nastro non è nella stanza. Le ho regalato il nastro. Stamattina ha cucito il foro e ha aspettato quella nota con la mano aperta sul tavolo. Mi ha chiesto di uscire: vuole vedere se riesce a non muovere il dito quando non la guarda nessuno."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "La sœur est revenue avec quelque chose de collant sur l’ongle. Elle m’a demandé de lui laver la main avant de me raconter ce qu’elle avait vu. Elle n’avait pas pu observer l’insecte : elle s’était retenue à un fil pour ne pas tomber et n’avait pas osé ouvrir les doigts. J’ai tendu la main vers une loupe, puis je l’ai laissée sur la table et j’ai lavé la main de la sœur."
+    },
+    {
+      "voice": "Mecha",
+      "text": "La piedra sigue al pie de la montaña. En las pausas de la música oigo el ruido de una piedra que cae por la ladera. No me atrevo a pasar por debajo de la cinta para deshacer mi nudo, aunque desde aquí puedo tocar la piedra con la mano. He empezado a fabricar unas tijeras con un mango de cuatro kilómetros."
+    },
+    {
+      "voice": "Mona",
+      "text": "A mulher começou a dizer «Perdi-o quando a senhora...» e interrompeu-se. À medida que as músicas aceleravam, dei por mim a tentar completar-lhe a frase. Calei-me e segurei o guarda-chuva aberto sobre as nossas cabeças. Se ela demorar uma hora a encontrar a palavra seguinte, espero uma hora."
+    },
+    {
+      "voice": "Gwendolen",
+      "text": "Quando sono tornata, la tessitrice aveva messo un foglio di carta carbone sotto la mano. In tutta la musica accelerata aveva lasciato una sola impronta; la punta dell'indice era appena più chiara del resto. Non mi ha voluto dire come aveva fatto. Ha tolto la scarpa, ha preso un altro foglio e mi ha chiesto di tornare domani: nessuno le ha mai insegnato a tenere fermo l'alluce."
+    },
+    {
+      "voice": "Mecha",
+      "text": "Ya no oigo caer la piedra. He terminado las tijeras y descubierto que desde el mango puedo sentir cada golpe que reciben las hojas, a cuatro kilómetros de mí. He cortado la cinta y luego he abierto las hojas contra el suelo. Me quedo con las tijeras en esa posición, para poder retirar la mano del mango cuando me canse y volverla a poner cuando quiera saber si está cayendo algo."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "La sœur a gardé les doigts fermés après le lavage. Elle m’a demandé un objet assez lourd pour qu’elle sente le moment où il lui échappe. J’ai suspendu un petit poids à une ficelle qu’elle tient serrée dans sa main. Elle m’a pris les ciseaux et a coupé la ficelle juste au-dessus du poids. Elle a éclaté de rire sans desserrer les doigts."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the monarch who was awarded every interval of time that has never been used by any creature. I am making a carousel from them. There is one horse large enough to carry the solar system and one whose saddle is the exact size of a grain of pollen. I have not yet chosen which to ride."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The carousel turns; I have chosen the little horse. It has galloped into an hour nobody owned, and suddenly I have countless sisters of different sizes riding horses in different seconds. I intend to see whether I can pass them a single ribbon without getting off."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "One sister has got the ribbon. She does not pull it. Instead she makes an entire new carousel out of the seconds in which it has been held, and we can hear the music of her carousel in the intervals between notes of ours."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have met one sister who is younger than the instant the ribbon was woven. She has no interest in merry-go-rounds but has a marvellous appetite for their music. She has begun eating only the pauses, and the two orchestras are suddenly performing together at tremendous speed."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have stopped the carousel for a moment. The great horse is empty, but the small horse is now racing around its saddle. I shall build no fences around this fair, and I am giving its orchestras a holiday."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mona",
+      "text": "I am leaving an hour under that umbrella. Do not give it back to me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gwendolen",
+      "text": "I would like to purchase the loom on that condition. I shall commission a second loom for weaving only while its operator is elsewhere."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I have ordered another scale which weighs the scissors instead of the weight."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mecha",
+      "text": "I would enjoy lowering a glove onto the submerged blade from a passing boat."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Mona",
+        "lang": "ja",
+        "line": "遺失物受付票：傘一本（返却済み）。その傘の下で持ち主が言いかけた言葉も預かっている。持ち主はその続きを言わずに引き取ってよい。",
+        "translation": "Lost-property intake slip: one umbrella (returned). We are also keeping the words the owner began to say under that umbrella. The owner may reclaim them without saying the rest."
+      },
+      {
+        "id": "P2",
+        "voice": "Jeanne",
+        "lang": "fr",
+        "line": "Notice de pesée : quand l’aiguille revient à zéro, ne pas en conclure que les doigts se sont ouverts. Le fabricant fournit une paire de ciseaux en option.",
+        "translation": "Weighing instructions: when the needle returns to zero, do not conclude from this that the fingers have opened. The manufacturer supplies a pair of scissors as an optional extra."
+      },
+      {
+        "id": "P3",
+        "voice": "Mecha",
+        "lang": "de",
+        "line": "Ich hinterlasse eine Schere, deren Griff vier Kilometer lang ist. Die Schneiden liegen geöffnet auf dem Meeresboden. Wer am Griff etwas spürt, soll ihn nicht gleich zusammendrücken. Unten könnte jemand eine Hand auf eine der Schneiden gelegt haben.",
+        "translation": "I leave behind a pair of scissors whose handle is four kilometers long. The blades lie open on the seabed. Whoever feels something at the handle should not immediately squeeze it shut. Down below, someone might have placed a hand on one of the blades."
+      },
+      {
+        "id": "P4",
+        "voice": "Gwendolen",
+        "lang": "de",
+        "line": "Abnahmebedingung für den Webstuhl: Die Weberin muss mitten in der Arbeit aufstehen und nach Hause gehen können. Wenn sich dabei auch nur ein Faden des bereits gewebten Stoffes verschiebt, wird der Webstuhl nicht ausgeliefert.",
+        "translation": "Acceptance condition for the loom: The weaver must be able to get up in the middle of the work and go home. If, in doing so, even a single thread of the already woven fabric shifts, the loom will not be delivered."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Mona",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gwendolen",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mecha",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "fr",
+  "line": "Notice de pesée : quand l’aiguille revient à zéro, ne pas en conclure que les doigts se sont ouverts. Le fabricant fournit une paire de ciseaux en option.",
+  "translation": "Weighing instructions: when the needle returns to zero, do not conclude from this that the fingers have opened. The manufacturer supplies a pair of scissors as an optional extra."
+}
