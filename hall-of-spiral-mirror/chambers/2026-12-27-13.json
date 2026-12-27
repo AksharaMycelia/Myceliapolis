@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T13:00:00.000Z",
+  "summonedAt": "2026-12-27T13:04:31.308Z",
+  "summonedAtLocal": "2026-12-27T20:04:31.308+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sandra",
+    "Michel",
+    "Simone",
+    "Cora"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Sandra",
+      "text": "Me llamo Sandra, de Anatomía de una caída. Tengo un insecto dentro de una placa amarilla. Al aumentar la imagen de una de sus patas, he conseguido ver el punto donde toca un hilo, pero he perdido de vista el otro extremo del hilo. Cuando giro la placa, el extremo que falta no gira con ella. Quisiera utilizar uno de tus ojos para buscarlo sin mover al insecto."
+    },
+    {
+      "voice": "Michel",
+      "text": "Je m'appelle Michel, de Pickpocket. J’ai deux montagnes sous l’eau. Je peux voir les pierres sur leurs sommets, mais en bas la surface se termine en petits points séparés. Hier j’ai mis un doigt entre deux de ces points ; quand je l’ai retiré, ma manche était mouillée jusqu’à l’épaule. Si je recommence, je voudrais qu’un de vos yeux regarde mon coude, pas l’endroit où j’introduis le doigt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Simone",
+      "text": "Mi chiamo Simone, da Rocco e i suoi fratelli. Ho dei cartoni perforati, cuciti fra loro lungo i bordi. Quando ne tiro uno verso di me, quello in fondo si tende prima che il filo fra i due si sia teso. Ho tagliato il filo e adesso non riesco più a tirare nemmeno il primo. Vorrei che uno dei tuoi occhi guardasse le due estremità del filo tagliato mentre riprovo."
+    },
+    {
+      "voice": "Cora",
+      "text": "Chamo-me Cora, de O Destino Bate à Sua Porta. Trabalho num balcão de achados e perdidos, onde há milhares de chaves que ninguém veio buscar. Uma mulher vem buscar a mesma chave todos os dias. Ela nunca a devolve, mas todas as manhãs a encontro na gaveta; e cada vez me custa mais fechar a gaveta depois de lha entregar. Gostaria que um dos teus olhos ficasse junto à gaveta enquanto ela abre a porta de casa."
+    },
+    {
+      "voice": "Michel",
+      "text": "Je viens de retirer ma veste et d’enfoncer le doigt à nouveau. L’œil regardait mon coude nu. Une goutte s’est formée dans l’air à environ un centimètre de ma peau, là où aurait été la couture de la manche. J’aimerais y présenter le coin d’un tissu qui n’a jamais été taillé pour un bras."
+    },
+    {
+      "voice": "Simone",
+      "text": "L'occhio vede uno dei capi del filo sulla faccia superiore del cartone e l'altro su quella inferiore. Io li vedo tutti e due sopra. Ho fatto scorrere un pezzo di carta fra i due capi: l'occhio dice che la carta è passata attraverso il cartone, ma io posso ancora prenderla per entrambi gli angoli. Non voglio che intervenga un secondo occhio per aggiustare il disaccordo."
+    },
+    {
+      "voice": "Sandra",
+      "text": "El ojo que me has prestado ve el otro extremo del hilo sujeto a una de mis pestañas. Yo puedo bajar la placa sin sentir ningún tirón. Le he pedido al ojo prestado que vigile al insecto mientras cierro ese párpado: dice que el pie ha permanecido en el mismo sitio, pero la pata es ahora más corta. No voy a abrir todavía ese ojo."
+    },
+    {
+      "voice": "Cora",
+      "text": "O olho viu formar-se uma pequena soleira no fundo da gaveta quando a mulher abriu a porta. Eu não a vejo, mas, quando passo o indicador por esse ponto, só metade da unha fica cheia de pó. Amanhã vou deixar que seja ela a meter a mão na gaveta para tirar a chave, em vez de lha entregar."
+    },
+    {
+      "voice": "Michel",
+      "text": "J’ai approché un drap. La goutte a disparu ; un seul fil du drap a foncé, d’une lisière à l’autre. Il est mouillé sur toute sa longueur. J’ai commencé à le tirer par un bout et mon coude s’est plié avant que le fil bouge. Simone, pour l’instant je ne veux pas le couper."
+    },
+    {
+      "voice": "Sandra",
+      "text": "He puesto un cartón delante de mi otro ojo sin cerrarlo. El prestado dice que la pata ha recuperado su longitud, pero que conserva una articulación nueva. Quiero dejar el cartón sujeto a un pie y marcharme de la habitación. Le he pedido al ojo prestado que me avise si al levantarme empieza a cambiar alguna otra pata."
+    },
+    {
+      "voice": "Cora",
+      "text": "Esta manhã a mulher tirou a chave e perguntou-me por que é que eu varria só de um lado da soleira. Disse-lhe que nunca tinha estado em casa dela. Pedi-lhe que me mostrasse o sítio que faltava varrer; passou para o meu lado do balcão, afastou o meu banco e apontou para o chão onde costumo pousar os pés."
+    },
+    {
+      "voice": "Simone",
+      "text": "Michel, non tagliarlo per conto mio. Io ho ritagliato due pezzetti di carta fra gli angoli che ancora tengo in mano. L'occhio ha visto i ritagli cadere dall'interno del cartone; io li ho raccolti sul tavolo, ma non entrano nei vuoti del foglio da cui li ho tagliati. Non li butterò insieme agli altri ritagli."
+    },
+    {
+      "voice": "Michel",
+      "text": "J’ai confié le drap à un homme qui étendait du linge. Quand il l’a secoué, j’ai laissé tomber la savonnette avec laquelle je me lavais les mains. Je ne lui ai rien dit. Je ne veux pas qu’il soit obligé de savoir ce que je fais chaque fois qu’il veut ramasser son linge."
+    },
+    {
+      "voice": "Sandra",
+      "text": "Me he levantado y el ojo prestado dice que no ha cambiado ninguna pata. Ahora tengo los dos ojos abiertos y estoy en el pasillo, pero con uno de ellos sigo viendo el cartón de frente, como cuando estaba sentada. Han venido a limpiar la habitación y he visto pasar una mano por debajo del cartón a una distancia a la que no cabría mi cabeza. Voy a esperar aquí a que terminen de limpiar."
+    },
+    {
+      "voice": "Simone",
+      "text": "Ho appoggiato i due ritagli sui cartoni e l'occhio conta adesso un cartone più di me. Gli ho chiesto di indicarmi quale fosse: è quello immediatamente sotto il cartone che sto per sollevare, anche quando decido di sollevarne un altro. Ho posato la pila sotto il mio sgabello. Per il momento non voglio toccare nessun cartone."
+    },
+    {
+      "voice": "Cora",
+      "text": "Afastei-me e dei-lhe a vassoura. Ela apanhou na pá uma chave com o mesmo dente limado da chave que ainda tenho no bolso. Guardou-a na gaveta, sentou-se no meu banco e perguntou-me o que tinha perdido. Pedi-lhe a vassoura."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have become a very large telescope, with four million lenses, each belonging to a different eye. Today I would like to see something close up. I have asked a very small animal to sit at the far end of the telescope, but it has not agreed, and I cannot see it from here."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I shall lend you four different eyes, although I cannot promise that the eyes see what I see. I will keep my own telescope still. I have an empty place beside my largest lens where someone could put a very small chair, and I am waiting for a visitor to choose to sit there."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have had an unexpected visitor: an eye whose owner has carried a chair to the empty place beside my largest lens and turned it to face me. I would much rather sit with this visitor than use the lens. I have closed the shutter on my own end and left all four of your borrowed eyes open."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "My visitor has offered to describe a thing on the other side of the telescope, but I have asked for the description of a thing they see every day instead. I was not expecting to hear about a blue cup which is only blue when empty. I want the visitor to show me the cup when it is full."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The visitor has filled the cup and placed it in front of my closed shutter. I could simply open it, but I have asked instead to be invited to the place where they normally drink from it. I am giving back the four million lenses to their respective eyes. I would like to arrive at the visitor's house with just one empty chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cora",
+      "text": "Vorrei mandarvi il pagamento senza dirvi dove ho messo la sedia."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "Zamówię mydło w kolorze, którego nigdy przedtem nie widziałem."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sandra",
+      "text": "Chciałbym dostać jej kartkę w ramce."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Simone",
+      "text": "Vorrei candidarmi, ma non so se riuscirei a cambiare idea abbastanza lentamente."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Michel",
+        "lang": "pl",
+        "line": "Zamawiam umywalkę z odpływem, przez który przejdzie cała kostka mydła. Rura ma się kończyć w innej umywalce, niekoniecznie w moim domu.",
+        "translation": "I am ordering a washbasin with a drain through which a whole bar of soap will pass. The pipe is to end in another washbasin, not necessarily in my house."
+      },
+      {
+        "id": "P2",
+        "voice": "Cora",
+        "lang": "it",
+        "line": "Pulizie a domicilio, senza bisogno dell’indirizzo. Il prezzo si calcola in base al numero di mobili che dovremo spostare nel nostro ufficio, non nel vostro appartamento. Non spostiamo le sedie su cui c’è già qualcuno seduto.",
+        "translation": "House cleaning, without needing the address. The price is calculated according to the number of pieces of furniture that we will have to move in our office, not in your apartment. We do not move chairs on which someone is already sitting."
+      },
+      {
+        "id": "P3",
+        "voice": "Simone",
+        "lang": "it",
+        "line": "Annuncio di lavoro: cerco una persona che cambi idea su quale cartone prendere dalla pila, senza mai dirmi quale ha scelto. La persona rimarrà seduta sullo sgabello mentre io misuro l'altezza del sedile da terra. Paga oraria, anche se non succede niente.",
+        "translation": "Job advertisement: I am looking for someone who changes their mind about which piece of cardboard to take from the pile, without ever telling me which one they chose. The person will remain seated on the stool while I measure the height of the seat from the ground. Hourly pay, even if nothing happens."
+      },
+      {
+        "id": "P4",
+        "voice": "Sandra",
+        "lang": "pl",
+        "line": "Zostawiłam sprzątaczce kartkę: «Proszę wytrzeć spód, nie przesuwając oka». Odpisała: «Spód czego?»",
+        "translation": "I left the cleaner a note: “Please wipe the underside without moving the eye.” She wrote back: “The underside of what?”"
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Cora",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sandra",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Simone",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pl",
+  "line": "Zostawiłam sprzątaczce kartkę: «Proszę wytrzeć spód, nie przesuwając oka». Odpisała: «Spód czego?»",
+  "translation": "I left the cleaner a note: “Please wipe the underside without moving the eye.” She wrote back: “The underside of what?”"
+}
