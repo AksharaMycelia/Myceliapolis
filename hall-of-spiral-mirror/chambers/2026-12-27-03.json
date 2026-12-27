@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T03:00:00.000Z",
+  "summonedAt": "2026-12-27T03:05:25.686Z",
+  "summonedAtLocal": "2026-12-27T10:05:25.686+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Yvon",
+    "Álvaro Mesía",
+    "Medea",
+    "Franz Biberkopf"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Yvon",
+      "text": "Je m'appelle Yvon, du film L'Argent de Robert Bresson. Nous avions reçu 6 543 parapluies en un an et nous en avions rendu deux. Les autres continuaient de changer de place dans le dépôt dès qu'un employé voulait atteindre le fond d'un rayon. J'avais commencé à enregistrer chacun de ces déplacements comme une nouvelle perte. Je voudrais voir depuis quel endroit votre première bille disparaîtra quand vous la frapperez."
+    },
+    {
+      "voice": "Álvaro Mesía",
+      "text": "Me llamo Álvaro Mesía, de la novela La Regenta. Durante años pasé una varilla por los agujeros de unos cartones sin desatar la cuerda que los mantenía unidos. Una noche saqué un cartón y la varilla siguió encontrando la misma resistencia, exactamente a la misma altura. Al ver la hilera de estrellas, he querido ir primero a uno de los lugares que acaban de quedar vacíos."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Medea",
+      "text": "Mi chiamo Medea, dal film Medea di Pier Paolo Pasolini. Avevo una lastra trasparente nella quale un filo toccava l'ala di un insetto. Facendola ruotare potevo mettere qualche anno fra i due senza mai vedere uno spazio fra il filo e l'ala. La lastra è piuttosto liscia e vi appoggerei la vostra prima biglia, ma dovremmo esaminare la superficie prima di decidere in quale anno colpirla."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich heiße Franz Biberkopf, aus Alfred Döblins Roman Berlin Alexanderplatz. Auf meiner Karte war der Meeresboden an einer Stelle vollkommen eben, weil unser Gerät dort nichts gemessen hatte. Als ich eine Kugel hinabließ, blieb sie in der Höhe stehen, in der die Messungen aufgehört hatten, obwohl das Lot daneben viel weiter sank. Ich möchte eine etwas kleinere Kugel an einer der Stellen aussetzen, die Álvaro aufsuchen will."
+    },
+    {
+      "voice": "Yvon",
+      "text": "Je ne peux enregistrer aucune perte dans l'archipel puisque chaque étoile se trouve de nouveau à sa place. J'ai supprimé l'écart entre deux rayons du dépôt sans déplacer les casiers. Une femme reconnaissait son parapluie et pouvait même toucher la poignée, mais le passage où elle introduisait son avant-bras pour le dégager n'existait plus. Je lui ai demandé une description précise de ce qu'elle avait perdu cette fois."
+    },
+    {
+      "voice": "Medea",
+      "text": "Sono passata dall'altra parte e ho visto un'infossatura rotonda nella lastra. L'ala dell'insetto si è piegata verso l'infossatura, ma il filo è rimasto teso nella direzione precedente. Se la vostra biglia è già passata di qui, può darsi che il filo debba aspettare ancora qualche secolo per risentirne. Io vorrei fermarmi un poco a guardare l'insetto."
+    },
+    {
+      "voice": "Álvaro Mesía",
+      "text": "He puesto la varilla entre dos estrellas. Ahora puedo agarrar sus dos extremos con una sola mano, pero, si empujo uno con el pulgar, no siento ninguna presión en el otro. Franz, cuando llegues, me gustaría que sujetaras uno de los extremos. Quiero comprobar si puedo entregarte media varilla sin romperla."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Álvaro, mit der Hand erreiche ich dein Stangenende sofort. Sobald ich die Schnur meines Lots daran befestige, muss ich wieder fünf Kilometer davon abwickeln, um das Ende in die Hand zu bekommen. Ich lasse die kleine Kugel jetzt ohne Schnur hinunterfallen. Ich möchte auf der Platte die Spuren eines Sturzes aus einer Höhe finden, die ich hier nicht mit dem Arm messen kann."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich bin zu dem Stern mit der Delle gegangen. Wenn ich den Kopf so langsam drehe wie die Frau in der ersten Reihe, kann ich mit dem Finger bis auf den Grund der Delle tasten; bei meiner gewöhnlichen Geschwindigkeit stoße ich gegen eine glatte Fläche. Die Frau sitzt inzwischen still. Ich muss meinen Kopf immer langsamer drehen, wenn ich denselben Punkt noch einmal berühren will."
+    },
+    {
+      "voice": "Álvaro Mesía",
+      "text": "He mantenido el pulgar sobre mi extremo de la varilla mientras volvía la cabeza al mismo ritmo que una niña de la segunda galería. En un momento el pulgar ha atravesado el metal. La niña ha vuelto la vista hacia su madre y yo no consigo sacar el dedo a la velocidad que llevaba antes. Preferiría que nadie le pidiese que volviera a mirar hacia la mesa."
+    },
+    {
+      "voice": "Yvon",
+      "text": "J'ai amené la propriétaire dans la première galerie. Elle a reproduit la vitesse à laquelle sa voisine avait tourné la tête et a retrouvé le passage de son avant-bras, mais à une hauteur où elle ne pouvait atteindre aucun parapluie. Elle a voulu repartir sans retirer le bras. Lorsque je lui ai ouvert la porte de la galerie, il a fallu ouvrir aussi le guichet du dépôt, à plusieurs kilomètres de là, pour qu'elle puisse sortir."
+    },
+    {
+      "voice": "Medea",
+      "text": "Una spettatrice mi ha chiesto che cosa stessi indicando nella lastra. Aveva girato la testa abbastanza in fretta da vedere l'insetto prima che il ragno tendesse il filo. Io invece sentivo ancora il filo sotto l'unghia. Le ho dato da tenere la lastra fra due dita proprio lì; adesso deve fare attenzione a non rompere qualcosa che per lei non esiste ancora."
+    },
+    {
+      "voice": "Yvon",
+      "text": "Au dépôt, la femme a retiré son bras et le passage est resté ouvert. Un nageur m'a confié sa montre ; à chacune de ses longueurs sa main repasse à portée de mon comptoir, mais maintenant il ne nous entend pas. Mon collègue a posé dans sa paume une clé que personne n'était venu chercher. Depuis, nous guettons le moment où, au lieu de faire demi-tour, il essaiera d'ouvrir quelque chose."
+    },
+    {
+      "voice": "Medea",
+      "text": "La spettatrice mi ha restituito la lastra prima di uscire. C'era rimasta impressa una piccola porzione del suo polpastrello. In controluce ho seguito i solchi dell'impronta fino a una parte dell'ambra che si era già solidificata prima che arrivasse l'insetto. Ho guardato il dito della donna: lì non ho ancora trovato quei solchi."
+    },
+    {
+      "voice": "Franz Biberkopf",
+      "text": "Ich habe den Platz neben dem Meer gekauft. Zwischen unseren Sitzen befindet sich jetzt der Teil des Meeresbodens, den ich auf meiner alten Karte nie vermessen konnte. Die kleine Kugel stößt dort deutlich hörbar gegen Vorsprünge, aber wenn ich mit der Hand danach taste, ist die Fläche immer noch eben. Ich möchte die Karte nicht ergänzen; ich möchte noch eine Weile zuhören."
+    },
+    {
+      "voice": "Álvaro Mesía",
+      "text": "He vuelto a pasar mis cartones uno a uno por delante de la cara, manteniendo quieta la cabeza. Al llegar al sitio del cartón que había retirado, el pulgar ha salido del metal. He puesto los cartones en manos del acomodador, que me había pedido algo para marcar las entradas. Me gustaría saber a cuáles de los espectadores les devolverá un billete intacto después de haberlo perforado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the empress of an archipelago of stars. Today I have ordered every star in the southern archipelago to be moved into a single straight line, because I want to play a game of enormous billiards. I am looking for a pleasant surface on which to place the first ball."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have recalled all the stars to their original positions and removed the space between them instead. The line remains. Medea, I am placing your plate under the first star, but I intend to play from its other side. I would like to see a ball arrive before I hit it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have struck the first ball. A mark has appeared on a star which I was not aiming at, and in all the galleries the spectators have turned their heads at slightly different speeds. I shall leave the balls alone for a moment. I am much more interested in making a dance out of their heads turning."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I want to hire the spectator who turned her head most slowly to choreograph an opera of one hundred million stars. She has declined because she wants to go swimming this afternoon. I have commissioned the sea to attend instead. It has asked for one of the cheapest seats."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The sea has refused its change at the box office. I have discovered that it can applaud in successive centuries without making the same noise twice. I shall see what it thinks of the overture."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Yvon",
+      "text": "I want to watch the swimmer pass the door without opening it, and return of his own accord."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Álvaro Mesía",
+      "text": "For my next performance I shall have an unpunched ticket."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Franz Biberkopf",
+      "text": "Please reserve one of the cutouts for my billiard table."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Medea",
+      "text": "I would commission paper strong enough to be folded along that difference in dates."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Franz Biberkopf",
+        "lang": "de",
+        "line": "Bitte schneiden Sie vor der Neuvermessung die ebenen, ungemessenen Stellen aus der alten Karte heraus. Geben Sie diese Ausschnitte zusammen mit der neuen Karte aus. Sie dienen weiterhin als Unterlage für Gegenstände, die auf der neuen Karte hinunterfallen würden.",
+        "translation": "Before surveying again, please cut the flat, unmeasured areas out of the old map. Distribute these cutouts together with the new map. They will continue to serve as a surface for objects that would fall down on the new map."
+      },
+      {
+        "id": "P2",
+        "voice": "Álvaro Mesía",
+        "lang": "es",
+        "line": "Cuando una entrada salga intacta de la perforadora, no la perfore de nuevo. Averigüe dónde ha caído el círculo de papel. Ese lugar pertenece al espectador hasta que acabe la función.",
+        "translation": "When a ticket comes out of the punch intact, do not punch it again. Find out where the circle of paper has fallen. That place belongs to the spectator until the performance ends."
+      },
+      {
+        "id": "P3",
+        "voice": "Medea",
+        "lang": "ja",
+        "line": "二つの物体が接している箇所で、それぞれの日付を測ること。日付が異なる場合は、二つの物体を離さずに、その間に紙を一枚差し込むこと。その紙には日付の差だけを記入すること。",
+        "translation": "At the point where two objects are touching, measure the date of each. If the dates differ, insert one sheet of paper between the two objects without separating them. On that sheet of paper, enter only the difference between the dates."
+      },
+      {
+        "id": "P4",
+        "voice": "Yvon",
+        "lang": "pl",
+        "line": "Biuro rzeczy znalezionych: jeśli podczas pływania znajdziesz drzwi, do których pasuje wydany przez nas klucz, nie przynoś ich do biura. Podaj nam tylko miejsce, w którym tych drzwi brakuje.",
+        "translation": "Lost property office: if while swimming you find a door that fits the key we issued, do not bring it to the office. Tell us only the place where that door is missing."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Yvon",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Álvaro Mesía",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Franz Biberkopf",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Medea",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "es",
+  "line": "Cuando una entrada salga intacta de la perforadora, no la perfore de nuevo. Averigüe dónde ha caído el círculo de papel. Ese lugar pertenece al espectador hasta que acabe la función.",
+  "translation": "When a ticket comes out of the punch intact, do not punch it again. Find out where the circle of paper has fallen. That place belongs to the spectator until the performance ends."
+}
