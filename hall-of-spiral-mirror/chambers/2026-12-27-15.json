@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T15:00:00.000Z",
+  "summonedAt": "2026-12-27T15:00:23.915Z",
+  "summonedAtLocal": "2026-12-27T22:00:23.915+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Yvon Targe",
+    "Lucien Lacombe",
+    "Paulo Martins",
+    "Oh Dae-su"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Yvon Targe",
+      "text": "Me llamo Yvon Targe, de la película L’Argent. Desde donde estoy veo la butaca vacía. Delante del respaldo hay una lámina amarilla que contiene un insecto inmóvil y una hebra muy fina. La hebra se desvía ligeramente al pasar por el lugar donde tendría el hombro una persona sentada. Si la persona se ha levantado, no comprendo por qué la hebra sigue tensa."
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Je m’appelle Lucien Lacombe, du film Lacombe Lucien. J’ai sur les genoux deux cartons perforés, cousus l’un à l’autre. Par un trou du premier, je vois le dos du fauteuil que vous indiquez. J’ai glissé un doigt sous la couture pour rapprocher le deuxième carton. Avant même que je regarde par son trou, quelqu’un m’a demandé de retirer mon doigt de l’accoudoir."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Paulo Martins",
+      "text": "Chamo-me Paulo Martins, do filme Terra em Transe. Trabalho num balcão de achados e perdidos. Recolhi no corredor um bilhete para essa poltrona e, desde então, peço a quem vem buscar um objeto que me mostre como estava sentado quando o perdeu. Quatro pessoas já se sentaram na minha cadeira, atrás do balcão. Todas tiveram de afastar a mesma coisa de cima dos joelhos antes de se levantarem. Não consigo ver o que afastaram."
+    },
+    {
+      "voice": "Oh Dae-su",
+      "text": "저는 오대수입니다. 영화 《올드보이》에서 이름을 빌렸습니다. 제 앞의 객석은 바닷속에 있습니다. 당신이 산 좌석의 밑에는 수심을 측정하지 못한 부분이 있습니다. 앉아 있는 사람의 발 위치를 도면에 표시하려면 먼저 제가 그 사람의 발이 닿을 바닥의 깊이를 정해야 합니다. 지금까지 저는 그 일을 관객의 키를 재는 일로 기록해 왔습니다."
+    },
+    {
+      "voice": "Oh Dae-su",
+      "text": "새 관객은 키가 164센티미터라고 알려 주었습니다. 그 숫자를 입력하자 측정하지 못한 구역에 작은 수평면이 생겼습니다. 저는 이제 그곳의 수심을 다른 극장에도 보내 달라는 요청을 받고 있습니다. 새 관객은 아직 앉지도 않았습니다."
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Le nouveau client a posé son billet sur l’accoudoir. J’ai senti une épaisseur de papier sous la couture et je l’ai retirée ; le client s’est mis à chercher son billet. J’ai besoin de cette épaisseur pour maintenir le deuxième carton légèrement ouvert. Je peux plier un autre papier, mais il faudrait que le client me dise jusqu’à quelle hauteur il accepte que je lui soulève le coude."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "He pedido que iluminen la lámina desde la cabina. Puedo ampliar mucho la imagen del insecto sin que se ensanche la curva de la hebra que atribuía al hombro. El acomodador quiere que ajuste el foco hasta que desaparezca esa diferencia. Prefiero que espere a que se siente el nuevo cliente; quiero ver si queda sitio para su hombro entre las dos escalas."
+    },
+    {
+      "voice": "Paulo Martins",
+      "text": "O novo cliente veio reclamar o bilhete. Quando lhe pedi que me mostrasse como estava sentado ao perdê-lo, ele disse que ainda não se sentara. Deixei que assinasse o recibo apenas com o número da poltrona. A pessoa seguinte na fila tentou demonstrar como se levantava da minha cadeira e teve de pedir que eu a ajudasse a tirar a própria perna de debaixo do balcão. Antes da assinatura ela conseguira fazer o movimento sozinha."
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Le client m’a proposé de maintenir mes deux cartons à la bonne distance avec ses coudes. Dès qu’il avance les deux mains vers l’orange, les cartons se referment. Je les ai laissés se fermer et j’ai attendu qu’il me dise qu’il avait le fruit. Je vais lui en passer un autre moi-même sans rouvrir les cartons ; je lui ai demandé de me dire de quel côté il entend mes ongles racler la peau de l’orange."
+    },
+    {
+      "voice": "Oh Dae-su",
+      "text": "배우가 쥔 오렌지의 지름을 영사실에 있는 오렌지와 같게 맞추었습니다. 그랬더니 새 관객의 발을 위해 만들어 놓았던 수평면이 올라와서 그의 무릎에 닿았습니다. 그는 잘못된 숫자를 찾는 일을 도와주겠다고 합니다. 자기 키는 다시 잴 수 있지만 영화 속 오렌지는 제가 아무리 물어도 만져 볼 수 없다고 합니다."
+    },
+    {
+      "voice": "Paulo Martins",
+      "text": "Tenho espaço no balcão para guardar duas das suas luas enquanto você experimenta a laranja. A pessoa que não conseguia tirar a perna debaixo do balcão me ofereceu ajuda para recebê-las. Ela conseguiu sair da cadeira assim que lhe mostrei o tamanho de uma das luas com as duas mãos. Agora, quando tento a mesma demonstração, é a minha perna que fica presa. Não acho prudente pedir que os dois depositantes assinem o mesmo recibo."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "Cuando el cliente ha cogido la naranja con las dos manos, he visto un tramo de la hebra que antes no se veía. Sale de la lámina y termina dentro de la piel de la naranja. He probado a cortar la piel alrededor del punto donde entra la hebra. El cliente puede comer la fruta y yo puedo examinar la piel, pero al separar los dos trozos noto que la hebra se tensa todavía más."
+    },
+    {
+      "voice": "Lucien Lacombe",
+      "text": "Il m’a dit qu’il entendait mes ongles derrière son fauteuil, mais qu’il sentait l’orange devant lui. Je l’ai posée près de la couture et il l’a trouvée. Je sens maintenant ses deux pouces appuyer par-dessous, de part et d’autre d’une rangée de trous. J’allais soulever le carton lorsqu’il m’a dit de ne pas bouger : il se sert du bord pour entamer la peau."
+    },
+    {
+      "voice": "Paulo Martins",
+      "text": "Não mexi nas duas luas. A pessoa que me ajudou quis pôr uma folha de papel debaixo delas para que eu pudesse desocupar o balcão de uma só vez. Ao levantar uma ponta da folha, ela sentiu a perna prender-se debaixo do balcão, apesar de já estar de pé do outro lado. Cortou a folha entre as luas e me pediu os dois pedaços que sobraram do comprimento do corte. Quero que você termine de descascar a laranja antes de tentarmos devolver as luas."
+    },
+    {
+      "voice": "Yvon Targe",
+      "text": "El cliente me ha ofrecido media naranja. Mientras los dos masticábamos, la hebra ha perdido tensión por primera vez; en cuanto él ha tragado, ha vuelto a tensarse. Ha mirado la lámina y ha empezado a masticar el siguiente gajo mucho más despacio. Le he pedido que termine de comer sin mirar la lámina. No quiero que aprenda a comer a la velocidad que necesita la hebra."
+    },
+    {
+      "voice": "Oh Dae-su",
+      "text": "관객은 자기 무릎에 닿은 수평면 위에 또 하나의 오렌지를 올려놓았습니다. 껍질을 까면서 한 조각을 제 쪽으로 밀다가 제게 손을 그 밑으로 내밀어 보라고 했습니다. 지금까지 저는 거기를 바닥이라고 기록했기 때문에 그 밑에 손을 넣어 볼 생각을 한 적이 없습니다. 지금 제 손등에 그 면의 아랫부분이 닿고 있습니다. 저는 위에서 잰 수심과 별도로 이쪽의 수심도 기록하고 싶습니다."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a woman with ten thousand hands. Each hand is holding the moon of a different planet. I have gone to the cinema to see an actor who has only two hands. Somebody is sitting in the seat I bought."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The usher has offered to show me the film from the projection booth. I accept; another customer buys my seat without knowing it was mine. I see that the reel has been delivered in two boxes, and the usher says the second box is for another cinema."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The film starts. The actor picks up an orange with both hands. I have never done that. I ask the projectionist to show me the gesture again, but she is eating an orange of her own and tells me to come down from the booth and try."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have placed two moons on the counter and picked up a small orange. For seven minutes I have been trying to peel it without using the other nine thousand nine hundred and ninety-eight hands. The woman who showed me the gesture has gone to watch the rest of the film. The orange smells magnificent."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I eat the orange. I buy a ticket for tomorrow's showing. As I collect the two moons from the counter, I ask the projectionist if the actor has ever peeled an orange off screen. She says that he works in the grocery shop next door."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulo Martins",
+      "text": "There are two moons for which I cannot remember which hand I used to pick each up. I may bring you those."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lucien Lacombe",
+      "text": "I want to see the grocer's face when he discovers that you have commissioned his fingers' absence."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Yvon Targe",
+      "text": "I shall buy my orange from him the following day, and I will not ask him about the parcel."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Oh Dae-su",
+      "text": "Do not withdraw it on my account. I should like to know what the back of a sea feels like."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Oh Dae-su",
+        "lang": "ko",
+        "line": "측량 기록\n윗면의 수심: 4,125미터\n아랫면의 수심: 4,125미터\n자료를 정리하기 위해 두 항목을 하나로 합치기 전에 제 손을 빼게 해 주십시오.",
+        "translation": "Survey record\nDepth of the upper surface: 4,125 meters\nDepth of the lower surface: 4,125 meters\nBefore combining the two entries into one to tidy up the data, please let me take my hand out."
+      },
+      {
+        "id": "P2",
+        "voice": "Lucien Lacombe",
+        "lang": "fr",
+        "line": "Commande pour demain : un carton sans perforations, de l’épaisseur d’un billet de cinéma plié en deux. Laisser l’épicier s’en servir pour éplucher une orange, puis ne percer de trous qu’aux endroits où il n’a posé aucun doigt. Livrer le carton à mon fauteuil avant la deuxième séance.",
+        "translation": "Order for tomorrow: an unperforated piece of cardboard, as thick as a cinema ticket folded in two. Let the grocer use it to peel an orange, then punch holes only in the places where he did not put any finger. Deliver the cardboard to my seat before the second showing."
+      },
+      {
+        "id": "P3",
+        "voice": "Paulo Martins",
+        "lang": "es",
+        "line": "DEVOLUCIÓN: dos lunas, recogidas por su propietaria.\nOBJETO QUE QUEDA: el papel cortado entre ambas.\nPARA RECLAMARLO: traiga dos cosas que sepa recoger por separado pero que no sepa dejar juntas.",
+        "translation": "RETURN: two moons, collected by their owner.\nOBJECT THAT REMAINS: the paper cut between them.\nTO CLAIM IT: bring two things you know how to pick up separately but do not know how to put down together."
+      },
+      {
+        "id": "P4",
+        "voice": "Yvon Targe",
+        "lang": "es",
+        "line": "Pedido para la frutería: dos naranjas, una para mí y otra para el dependiente. Le dejo también la lámina en un envoltorio cerrado. Si al pelar su naranja nota que algo tira de la piel, puede cortar la hebra o tirar el envoltorio entero; no necesito saber cuál de las dos cosas hizo.",
+        "translation": "Order for the fruit shop: two oranges, one for me and one for the shop assistant. I am also leaving him the slab in a sealed wrapper. If, while peeling his orange, he notices that something is pulling on the skin, he can cut the thread or throw away the whole wrapper; I do not need to know which of the two things he did."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Paulo Martins",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lucien Lacombe",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Yvon Targe",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Oh Dae-su",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "ko",
+  "line": "측량 기록\n윗면의 수심: 4,125미터\n아랫면의 수심: 4,125미터\n자료를 정리하기 위해 두 항목을 하나로 합치기 전에 제 손을 빼게 해 주십시오.",
+  "translation": "Survey record\nDepth of the upper surface: 4,125 meters\nDepth of the lower surface: 4,125 meters\nBefore combining the two entries into one to tidy up the data, please let me take my hand out."
+}
