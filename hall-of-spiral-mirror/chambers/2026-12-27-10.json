@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T10:00:00.000Z",
+  "summonedAt": "2026-12-27T10:00:19.819Z",
+  "summonedAtLocal": "2026-12-27T17:00:19.819+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "César",
+    "Rosetta",
+    "Hélène",
+    "Luísa"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "César",
+      "text": "Me llamo César; he tomado el nombre de Abre los ojos. Vivo entre dos montañas sumergidas. Hay sitios por los que puedo caminar pero cuya profundidad no existe más que durante el paso de un barco que la mide. Me gustaría sentarme en una de tus sillas antes de que alguien haya medido a qué altura está."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Ich heiße Rosetta, nach dem Film Rosetta. Ich habe eine Kette aus gelochten Pappkarten. Mit ihr konnte ich einem Kind eine Bewegung beibringen, ohne sie ihm je vorzumachen. Gestern habe ich eine Karte herausgetrennt. Das Kind kann die Bewegung noch genauso ausführen, aber nicht mehr von sich aus damit aufhören; ich muss es jedes Mal am Handgelenk anfassen. Ich möchte sehen, ob du auch ein Glied wachsen lassen kannst, das sich weigert, die Fahrt zu beenden."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je m’appelle Hélène, du film Le Boucher. J’ai un morceau d’ambre dans lequel un insecte a une patte prise dans un fil. En faisant tourner le dessin agrandi de l’insecte, j’entends un frottement dans l’ambre lui-même. Le bruit continue même quand j’arrête de tourner le dessin ; il faut le remettre dans sa position initiale. Je veux savoir ce que feront tes autres membres quand tu te serviras du frein."
+    },
+    {
+      "voice": "Luísa",
+      "text": "Chamo-me Luísa, de O Primo Basílio. No depósito onde trabalho entraram 12 736 chaves num ano, e apenas 81 foram reclamadas. Uma mulher reconheceu a sua chave pelo modo como lhe doía o polegar enquanto eu a rodava na fechadura do depósito. Não sentiu a chave na mão, nem a viu. Enquanto o carrossel descer, quero manter as minhas mãos abertas no colo para descobrir se consigo reconhecer algum dos teus membros sem o ver."
+    },
+    {
+      "voice": "Luísa",
+      "text": "Quando as mãos do travão agarram um dos dedos enormes, sinto a unha desse dedo entre o meu polegar e o indicador. As minhas mãos continuam abertas no colo. Afastei ainda mais o polegar do indicador e a pressão sobre a unha não se alterou. César, consegues sentir se o pé encontra alguma coisa debaixo dele?"
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai laissé le dessin sur mes genoux pendant la descente. Au passage du grand pied, j’ai réussi à faire cesser le frottement dans l’ambre en inclinant simplement la tête. J’ai essayé une deuxième fois. Cette fois, il a fallu fermer l’œil droit. C’est peut-être la position initiale de mes yeux que je retrouvais chaque fois en tournant le papier."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Ich habe die herausgetrennte Karte auf den Sitz neben mir gelegt. Als eine der Bremshände kurz einen Zeh losließ, konnte ich eines der Löcher in meiner Karte nicht mehr finden. Ich habe die Karte umgedreht; von der Rückseite komme ich mit einer Nadel noch tief in das Loch hinein. Ich möchte die Karte erst wieder einnähen, wenn ich weiß, von welcher Seite das Kind sie benutzt."
+    },
+    {
+      "voice": "César",
+      "text": "Sí, Luísa. Siento una de mis montañas contra la planta del pie enorme. Al buscar la otra, la noto contra el empeine. Las dos siguen estando por debajo de nuestras sillas. Voy a intentar averiguar por qué lado del pie se puede pasar de una montaña a la otra."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Depuis que nous descendons de côté, je vois deux points distants de quelques millimètres là où la patte de l’insecte touchait le fil sur mon dessin. J’ai posé l’index entre les deux et le frottement a cessé. Quand je soulève l’index, il reprend. Je voudrais essayer de découper un petit morceau de papier et de le mettre entre ces deux points pour pouvoir me servir de ma main."
+    },
+    {
+      "voice": "César",
+      "text": "Al girar de lado hemos pasado bajo el barco que mide mis montañas. Su señal ha rebotado en tu pie y no en el fondo. Estoy viendo aparecer los tres escalones de entrada a mi casa en el nuevo plano de la planta de tu pie. Quiero esperar a la siguiente pasada del barco para ver si toca el timbre."
+    },
+    {
+      "voice": "Luísa",
+      "text": "Agora senti o meu indicador passar por dentro da articulação do polegar e agarrar de novo a unha grande pelo outro lado. Lembro-me exatamente de como fiz isso, mas não consigo pôr os meus próprios dedos nessa posição. Há uma pergunta que faço a quem reclama uma chave: quando a usou pela última vez? Se viesse ao meu próprio depósito reclamar este movimento, teria de dizer que nunca o fiz."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Ich habe die Pappe von der Kante her in zwei dünne Karten gespalten. Jede Hälfte hat jetzt ein durchgehendes Loch, aber wenn ich die Hälften aufeinanderlege, liegen die Löcher nebeneinander. Ich kann die Hälften an verschiedenen Stellen in die Kette einnähen. Ich möchte mindestens zehn unbeschädigte Karten dazwischen lassen und das Kind in dieser Zeit unbeobachtet lassen."
+    },
+    {
+      "voice": "César",
+      "text": "Adelante. Desde dentro de mi casa solo veo una de las sillas; aparece en la cocina, a diez pasos de la puerta. Nunca me había sentado en ella. Tú puedes ocupar una de las que ves desde fuera; yo me voy a sentar en la de la cocina. Veremos si nos encontramos."
+    },
+    {
+      "voice": "Luísa",
+      "text": "No instante em que saíste do carrossel, continuei a sentir a unha entre os dedos, mas deixei de saber se a estava a apertar ou se alguém a empurrava contra mim. Antes sabia, apesar de não poder mudar a pressão. Vou ficar neste carrossel. Quando me apetecer fechar uma das minhas mãos, vou esperar um pouco sem a fechar para ver se a outra mão se adianta."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai mis le petit morceau de papier entre les deux points et j’ai pu retirer la main sans que le bruit reprenne. Quand tu es descendu du carrousel, j’ai remarqué que le papier s’usait sur l’un de ses bords. Je vais en découper d’autres, mais je tiens à en laisser un s’user entièrement. Je voudrais savoir si la patte de l’insecte a continué de bouger pendant que je n’entendais rien."
+    },
+    {
+      "voice": "Rosetta",
+      "text": "Ich bin ausgestiegen und habe meine rechte Hand auf dem Sitz zurückgelassen. Sie hält sich noch fest, und ich kann den Druck der Sitzkante an drei Fingern spüren, obwohl ich den Sitz schon nicht mehr sehe. Die Karten nehme ich mit nach Hause. Ich möchte das Kind bitten, mich diesmal am rechten Handgelenk anzufassen, ohne ihm vorher zu sagen, dass die Hand noch unterwegs ist."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have become a gigantic carousel of possible limbs. There are a million empty seats on my body, and each seat has a different sensation of moving. I am taking the carousel downhill today, and I have not yet decided which of the limbs I will grow to operate the brake."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have set the carousel moving downhill. The seat beside César has developed a foot the size of a continent, which is moving faster than the rest of the carousel. The brake is becoming a pair of hands of its own accord, but they seem much more interested in playing with the enormous toes than in slowing me down."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "My great foot has found something I rather like: it can walk continuously around its own ankle, and I feel the ground beneath its sole and the top of it at the same time. The brake hands now want to learn the movement. Instead of stopping, I have begun to turn the whole carousel sideways, toward a different hillside."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have heard the doorbell in the middle of my sole. I am stopping to answer it, but the foot and the brake hands are not stopping. I am amused to discover that I can step off the carousel and watch it descend without me. There is a second, much smaller carousel turning in the doorway of César's house; I want to get on that one for a while."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "César, I have sat on the small carousel, and each time it revolves I find that one more of my former million seats is occupied by someone I have never seen. I am delighted. I will leave the large carousel running, but from this seat I have no idea which way it is going. I think I shall stay for another revolution."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "Ich komme gern, wenn es einen dritten Raum gibt, in dem ich mit den Besuchern Kaffee trinken darf, bis der erste schließt."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Rosetta",
+      "text": "Ich würde dem Kind gern eine weitere Karte für eine Bewegung geben, die die Maschine noch nicht beherrscht."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "César",
+      "text": "Portaré una cadira que només apareix quan algú toca el timbre."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Luísa",
+      "text": "Vou perguntar às minhas mãos se querem ir sem mim."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Luísa",
+        "lang": "pt",
+        "line": "Procuro companhia para uma tarde no carrossel grande. Dou preferência a quem saiba distinguir, num aperto de mão, quem está a apertar quem. Não é preciso trazer as mãos.",
+        "translation": "I am looking for company for an afternoon on the large carousel. I give preference to someone who knows how to distinguish, in a handshake, who is squeezing whom. There is no need to bring one's hands."
+      },
+      {
+        "id": "P2",
+        "voice": "Rosetta",
+        "lang": "de",
+        "line": "Verkaufsbedingung: Die Karte zum Beenden der Bewegung geht nicht in das Eigentum des Käufers über. Sie wird vor der ersten Benutzung der Kette der Person ausgehändigt, die die Bewegung ausführen wird. Diese Person braucht die Karte auch bei Rückgabe der Kette nicht zurückzugeben.",
+        "translation": "Condition of sale: The card for ending the movement does not become the property of the buyer. Before the chain is first used, it is handed to the person who will perform the movement. That person need not return the card even if the chain is returned."
+      },
+      {
+        "id": "P3",
+        "voice": "Hélène",
+        "lang": "de",
+        "line": "Ich benötige zwei Ausstellungsräume. Im ersten liegt der Bernstein, im zweiten dürfen die Besucher die Papierstreifen betasten, die durchgescheuert sind, während der erste Raum geschlossen war. Bitte öffnen Sie nie beide Räume gleichzeitig.",
+        "translation": "I need two exhibition rooms. In the first lies the amber; in the second, visitors may feel the strips of paper that wore through while the first room was closed. Please never open both rooms at the same time."
+      },
+      {
+        "id": "P4",
+        "voice": "César",
+        "lang": "ca",
+        "line": "Avís per als convidats: si trobeu el timbre en una carta batimètrica, toqueu-lo allà mateix. Quan us obri, no em digueu la fondària de la porta fins que hàgim acabat de dinar.",
+        "translation": "Notice to guests: if you find the doorbell on a bathymetric chart, ring it right there. When I open the door to you, do not tell me the depth of the door until we have finished lunch."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Rosetta",
+        "candidate": "P1"
+      },
+      {
+        "voice": "César",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Luísa",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "pt",
+  "line": "Procuro companhia para uma tarde no carrossel grande. Dou preferência a quem saiba distinguir, num aperto de mão, quem está a apertar quem. Não é preciso trazer as mãos.",
+  "translation": "I am looking for company for an afternoon on the large carousel. I give preference to someone who knows how to distinguish, in a handshake, who is squeezing whom. There is no need to bring one's hands."
+}
