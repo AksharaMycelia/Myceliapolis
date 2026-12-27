@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T11:00:00.000Z",
+  "summonedAt": "2026-12-27T11:00:13.411Z",
+  "summonedAtLocal": "2026-12-27T18:00:13.411+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Jeanne Dielman",
+    "Leticia",
+    "Sandro",
+    "Dora"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je m'appelle Jeanne Dielman, du film Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles. J'ai acheté autrefois des cartons perforés. Le vendeur ne comptait qu'un trou quand je pouvais regarder à travers deux cartons en même temps. J'ai donc acheté un nombre de trous qui change selon la façon dont je tiens les cartons. Aurons-nous le droit de changer de siège pendant cette vente ?"
+    },
+    {
+      "voice": "Leticia",
+      "text": "Me llamo Leticia, de El ángel exterminador. Tengo un trozo de resina en el que se ven varios insectos y unos hilos. Un hilo pasa muy cerca de la pata de uno de los insectos; no consigo determinar si la pata acaba de soltarlo o no ha llegado a tocarlo. Me gustaría comprar ese pequeño espacio, con permiso para que el insecto pueda ocuparlo después."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Sandro",
+      "text": "Mi chiamo Sandro, dal film L’avventura. Ho visto la carta di due montagne sommerse. A un uomo feci seguire con l’unghia il bordo frastagliato di un pendio; credeva di mostrarmi il confine di una proprietà. In realtà seguiva esattamente il punto in cui era cessata la misurazione. Signora, come posso sapere che non sta vendendo semplicemente i luoghi dove qualcuno ha smesso di misurare?"
+    },
+    {
+      "voice": "Dora",
+      "text": "Chamo-me Dora, do filme Central do Brasil. No depósito onde eu trabalhava, recebemos 12.736 chaves num ano e devolvemos 81. Bastava encostar uma fechadura ao lugar exato onde estivera a sua chave na gaveta para fazê-la abrir. Os donos começaram a pedir que esvaziássemos essas gavetas, mas já estavam vazias. A senhora vai permitir que a gente traga alguma coisa de casa para experimentar antes de dar um lance?"
+    },
+    {
+      "voice": "Sandro",
+      "text": "Ho portato una piccola sonda. Vorrei mandare un impulso nel primo lotto subito prima che venga aggiudicato. Il registratore resterà acceso vicino a me. Se l’eco arriva dopo l’aggiudicazione e il lotto è stato comprato da uno di voi, dovrò chiedervi il permesso di ascoltarla?"
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Sandro, si j'achète le premier lot, vous pourrez écouter. J'ai apporté deux de mes cartons séparés. J'ai mis des semaines à retrouver la position dans laquelle j'avais pu voir un arbre entier à travers eux. Je voudrais cette fois acheter la place sans qu'on m'en donne l'adresse, et que vous conserviez l'écho jusqu'au jour où je viendrai vous dire que je l'ai trouvée."
+    },
+    {
+      "voice": "Dora",
+      "text": "Trouxe uma fechadura que tirei da minha porta e estou com ela trancada sobre os joelhos. Jeanne, se a senhora arrematar o lote, gostaria de ficar com esta fechadura até o dia em que encontrar a árvore. Não me diga onde encontrou o lote. Mas, se o ferrolho se mover, vou precisar avisar a pessoa que estiver morando na minha casa nesse dia."
+    },
+    {
+      "voice": "Leticia",
+      "text": "He traído la resina y una lupa. Acabo de darme cuenta de que el espacio que quiero comprar no está vacío; está lleno de resina. No voy a pujar por el primer lote, Jeanne. Quisiera saber si puedo comprar un lugar que todavía no está vacío, pagar ahora y retirar lo que lo ocupa cuando encuentre a alguien capaz de hacerlo sin romperme el hilo."
+    },
+    {
+      "voice": "Dora",
+      "text": "Leticia, lembro-me de um senhor que nos pediu que deixássemos aberta a gaveta da chave que lhe havíamos devolvido. Toda vez que eu a fechava, a filha dele metia a mão no bolso para procurar uma chave que nunca tinha carregado. Foi ela quem me explicou isso por telefone. Deixei a gaveta aberta, mas não fiz o senhor pagar pelo espaço; tive de pagar à faxineira para não fechá-la."
+    },
+    {
+      "voice": "Sandro",
+      "text": "D’accordo, Jeanne. Il registratore non le darà alcuna indicazione di quando sia arrivata l’eco. Lascerò che registri senza interruzione. Se viene a trovarmi fra settant’anni, le darò settant’anni di registrazioni. Non accetto di scegliere per lei il minuto in cui cominciare ad ascoltare."
+    },
+    {
+      "voice": "Leticia",
+      "text": "Dora, es posible que todo este tiempo la resina haya sostenido el hilo por un extremo que no veo. Pagaré para que lo dejen entero, pero no para que lo mantengan en su posición una vez retirada la resina. Si cae, puede caer sobre el insecto. Quiero poder llevarme el trozo antes de que alguien lo coloque de nuevo."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Dora, je veux bien garder votre serrure. Je propose dix francs pour le premier lot. Si je gagne, j'aimerais qu'on me prenne l'argent, mais qu'on ne me le dise pas. Je ne veux pas non plus savoir ce que j'ai perdu si vous prenez la serrure un jour pour la rapporter chez vous. Je vais rentrer en tenant mes deux cartons l'un contre l'autre, sans regarder à travers."
+    },
+    {
+      "voice": "Dora",
+      "text": "Jeanne, pode levar a fechadura. Deixo o endereço da casa com o leiloeiro: se a senhora a encontrar aberta, basta pedir que ele avise quem morar lá, não a mim. Vou pedir ao marceneiro que ele mesmo escolha a altura da nova fechadura. Não vou estar em casa enquanto ele trabalhar; não quero que ajuste a altura depois de me ver estender a mão."
+    },
+    {
+      "voice": "Sandro",
+      "text": "Jeanne, se mi vede tornare a casa col registratore acceso non deve poter dedurre che ha vinto. Lo lascerò in funzione chiunque si aggiudichi il lotto. Se il compratore non mi darà il permesso di ricevere l’eco, staccherò il microfono ma lascerò girare il nastro. Le consegnerò anche quelle bobine."
+    },
+    {
+      "voice": "Leticia",
+      "text": "Le he dado al subastador una segunda oferta. Vendo la resina que separa el hilo de la pata, con la condición de que el comprador venga a sacarla y se la lleve en una sola pieza. Pagaré por el hueco que quede. Quisiera poder visitar al comprador dentro de unos años y comprobar si el trozo que se llevó todavía cabe allí."
+    },
+    {
+      "voice": "Jeanne Dielman",
+      "text": "Je laisse mes cartons sur le siège à côté du mien jusqu'à la fin de la vente. Je mets aux enchères le droit de déplacer l'un des deux cartons, une seule fois. Je ne regarderai pas. Leticia, j'aimerais que la personne qui l'aura déplacé emporte chez elle le plan de ce qu'elle a fait, comme l'acheteur emportera votre morceau de résine. Je ne lui demanderai pas de me le rendre."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a woman who owns the empty space between a million stars. Today I intend to sell all of it. I have kept four seats beside me at the auction, and I have brought enough money to bid on something which I do not yet own."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Change seats whenever you please. I have asked the auctioneer to begin by selling just one space while I go to fetch something for myself. You may bring anything you like; I will not see the auction or know what the first item has sold for until I return."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I am still away from the auction. I have decided that I would very much like to buy a chair from someone who has occupied it all their life. I can afford the chair but I do not want to buy the person's habit of sitting in it. I am trying to persuade its owner to name a price."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The owner of the chair has made me a curious offer: she will lend me her chair every afternoon while she goes dancing, but I must never move it back to the place it was in before. I have accepted. I am coming back now with her permission to borrow it, and I will bid only on something that has not already been offered."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "Jeanne, I bid the entire remaining sum for that single movement, but not for the privilege of performing it myself. I would like the woman who lent me the chair to come and perform it when she gets back from dancing. I shall return the chair wherever I happen to be sitting at the end of the auction; she can tell me afterward whether she wants the plan or not."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne Dielman",
+      "text": "Ich würde gern die Griffe aus demselben Stoff wie den Rock der Tänzerin machen lassen."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "Ich biete der Reinigungskraft eine zusätzliche Vergütung für den Tag an, an dem sie die Schublade doch schließen möchte."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sandro",
+      "text": "Ich möchte am Schalter zuerst einen Stuhl kaufen, auf dem ich siebzig Jahre sitzen kann."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leticia",
+      "text": "Ich werde ein Zimmer nehmen, von dem aus ich nicht sehen kann, wann das Bein sich hebt."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sandro",
+        "lang": "de",
+        "line": "Gebühr für die Benutzung des Tonarchivs: ein Franken je Stunde. Für jede abgespielte Stunde, in der das Mikrofon nicht angeschlossen war, schulde ich Ihnen meinerseits einen Franken. Die Kasse wird erst geöffnet, wenn das letzte Band abgespielt worden ist.",
+        "translation": "Fee for use of the sound archive: one franc per hour. For every hour played back during which the microphone was not connected, I for my part owe you one franc. The cashbox will only be opened when the last tape has been played back."
+      },
+      {
+        "id": "P2",
+        "voice": "Leticia",
+        "lang": "de",
+        "line": "Die Passprobe kostet zehn Franken, auch wenn sich das Harzstück nicht wieder einsetzen lässt. Passt es nur, wenn das Insekt sein Bein hebt, warten wir, bis es dies von selbst tut. Zum Preis gehört die erste Übernachtung des Besuchers.",
+        "translation": "The fitting test costs ten francs, even if the piece of resin cannot be put back in. If it fits only when the insect raises its leg, we wait until it does so on its own. The price includes the visitor’s first overnight stay."
+      },
+      {
+        "id": "P3",
+        "voice": "Dora",
+        "lang": "de",
+        "line": "Eingänge: 12.736 Schlüssel\nRückgaben: 81 Schlüssel\nRückgaben der Stellen, an denen diese 81 Schlüssel lagen: 0\nZusätzlich vergütete Tätigkeit der Reinigungskraft: eine leere Schublade nicht schließen",
+        "translation": "Received: 12,736 keys\nReturned: 81 keys\nReturns of the places where those 81 keys lay: 0\nCleaning worker’s additionally remunerated task: not closing an empty drawer"
+      },
+      {
+        "id": "P4",
+        "voice": "Jeanne Dielman",
+        "lang": "de",
+        "line": "Auftrag an den Taschner: Nähen Sie mir eine Tasche, in die meine beiden Lochkarten nur in der Stellung passen, in der die Tänzerin sie liegen lässt. Bringen Sie die Griffe erst an, wenn ich die Tasche abgeholt und mit geschlossenen Augen gezeigt habe, wie ich sie tragen möchte. Ich bezahle meinen Anteil erst, wenn ich mit der leeren Tasche die Treppe zu meiner Wohnung hinaufgehen kann.",
+        "translation": "Order to the bag maker: Sew me a bag into which my two punched cards fit only in the position in which the dancer leaves them lying. Attach the handles only when I have picked up the bag and shown with closed eyes how I want to carry it. I will pay my share only when I can go up the stairs to my apartment with the empty bag."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Jeanne Dielman",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sandro",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Leticia",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Die Passprobe kostet zehn Franken, auch wenn sich das Harzstück nicht wieder einsetzen lässt. Passt es nur, wenn das Insekt sein Bein hebt, warten wir, bis es dies von selbst tut. Zum Preis gehört die erste Übernachtung des Besuchers.",
+  "translation": "The fitting test costs ten francs, even if the piece of resin cannot be put back in. If it fits only when the insect raises its leg, we wait until it does so on its own. The price includes the visitor’s first overnight stay."
+}
