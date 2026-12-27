@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T16:00:00.000Z",
+  "summonedAt": "2026-12-27T16:05:27.044Z",
+  "summonedAtLocal": "2026-12-27T23:05:27.044+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Irma Vep",
+    "Tertuliano",
+    "Bárbara",
+    "Joe Morelli"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Irma Vep",
+      "text": "Je m’appelle Irma Vep, nom emprunté aux Vampires de Louis Feuillade. J’ai des cartons perforés cousus les uns aux autres. Quand j’en retire un, sans déplacer les autres, à certains endroits je vois passer la lumière et à d’autres elle cesse de passer. J’aimerais être à côté de toi quand tu perdras ta première plume, pour regarder ailleurs qu’à l’endroit où elle était."
+    },
+    {
+      "voice": "Tertuliano",
+      "text": "Chamo-me Tertuliano Máximo Afonso, nome emprestado ao romance O Homem Duplicado. Tenho diante de mim um levantamento do fundo do mar em que a cor termina, de repente, no meio de uma montanha. A impressão de haver ali uma escarpa é fortíssima, apesar de eu saber que talvez seja apenas o limite do levantamento. Irma, quando a luz deixar de passar, podes marcar à mão a última posição em que a viste? Tenho medo de que amanhã eu aponte para esse lugar e diga que o próprio astro termina ali."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Bárbara",
+      "text": "Me llamo Bárbara, nombre prestado de la novela Doña Bárbara. Tengo un trozo de ámbar en el que puedo señalar al mismo insecto en dos sitios distintos porque uno está ampliado. Quisiera que, después de perder una pluma, nos indicaras tú dónde sigues sintiendo su raíz, antes de que Irma te muestre el lugar que ha marcado. No quisiera que aprendieras de nosotros dónde te falta algo."
+    },
+    {
+      "voice": "Joe Morelli",
+      "text": "Mi chiamo Joe Morelli, dal film L’uomo delle stelle. Nel mio registro sono state riconsegnate 81 chiavi su 12.736 ricevute. Non so quante di quelle 81 aprissero ancora la porta del proprietario. Vorrei tenerti da parte una piuma e aspettare a restituirtela finché al suo posto non te ne sarà cresciuta un’altra. A quel punto, come mi dimostreresti che quella vecchia era tua?"
+    },
+    {
+      "voice": "Joe Morelli",
+      "text": "Al banco dell’ufficio terrei le tue piume sotto una lampada che possa produrre, uno alla volta, i tre colori nuovi. Spegnerei la lampada appena tu avessi riconosciuto le piume. Mi interessa sapere se, al momento di ritirarle, chiederesti di portarti via anche la lampada. Non saprei come registrare un oggetto che non avevi mai posseduto e senza il quale non riconosceresti più ciò che era tuo."
+    },
+    {
+      "voice": "Tertuliano",
+      "text": "Joe, se o pássaro não te pedir a lâmpada, gostaria que ma emprestasses. No meu levantamento existe uma faixa estreita em que cada cor recebeu uma profundidade. Quero experimentar as três cores novas na faixa, sem lhes atribuir profundidades. Talvez passe a distinguir dois pontos do fundo do mar aos quais até hoje dei exatamente a mesma medida. Não quero alterar a medida antes de ter a certeza de que estou a olhar para o mesmo fundo do mar."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Tertuliano, l’un des endroits que j’ai voulu marquer se trouvait au milieu d’un trou. J’ai glissé du papier derrière celui-ci pour y inscrire un point. Je conserve le papier, mais je ne sais déjà plus à quelle distance du carton je le tenais. Je croyais n’avoir fait qu’ajouter un support au point ; il se peut que j’aie choisi sa profondeur."
+    },
+    {
+      "voice": "Bárbara",
+      "text": "El insecto de mi ámbar murió antes de que existieran esos tres colores. Voy a sostener el ámbar de modo que el borde de la sombra de tu ala le pase justo por el medio del cuerpo. Quiero ver si aparece una pata que hasta ahora no había visto y, en ese caso, si puedo seguirla con la vista fuera de tu sombra. No sé si podré contarla como una de sus patas."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "Je vais prendre trois photographies de ton aile à travers le même carton, une pour chaque arrivée de couleur. Si je découpe puis assemble les trois images, je pourrai obtenir la forme d’une plume qui n’a jamais existé sur toi. J’irais volontiers la déposer au guichet de Joe. Ce qui m’inquiète, c’est que tu puisses te souvenir de l’avoir perdue en la voyant."
+    },
+    {
+      "voice": "Tertuliano",
+      "text": "Irma, guardaria também as três fotografias inteiras, na ordem em que as tiraste. No meu levantamento eu gostaria de fazer o inverso do teu trabalho: separar os pontos que constituem cada montanha e colocá-los na ordem em que foram medidos. Se nesse arranjo os dois cumes aparecerem um a seguir ao outro, ainda não saberei se medi duas montanhas ou se medi duas vezes a mesma coisa. Até hoje julgava que, ao dizer que havia duas montanhas, estava a contar montanhas e não medições."
+    },
+    {
+      "voice": "Joe Morelli",
+      "text": "Tertuliano, nel mio registro 14.400 occhiali ricevuti non significa necessariamente 14.400 occhiali diversi. Lo stesso paio può essere stato ritirato e perso di nuovo, e non c’è nessun errore nel contarlo due volte. Irma, non incollare troppo bene i tre pezzi della tua fotografia. Se viene qualcuno che riconosce soltanto quello di mezzo, vorrei poterglielo consegnare. Ma così potrei impedire all’uccello di vedere una piuma che, intera, avrebbe riconosciuto."
+    },
+    {
+      "voice": "Bárbara",
+      "text": "Han llegado dos colores a mi ámbar. Con el primero vi un hilo pegado a la punta de una pata; con el segundo vi un espacio entre los dos. He cubierto el ámbar antes de que llegue el tercero. Joe, si alguien viene a reclamarlo, pregúntale si lo quiere a oscuras. No quiero obligarle a ver lo que sucede después."
+    },
+    {
+      "voice": "Joe Morelli",
+      "text": "Bárbara, terrò l’ambra coperta anche mentre il proprietario firma la ricevuta. Uccello, se vieni a ritirare una piuma, ti raggiungerò io in volo e non ti chiederò di firmare. Non vorrei che la prima superficie sulla quale impari a posarti fosse quella sulla quale un impiegato ti esige una firma."
+    },
+    {
+      "voice": "Bárbara",
+      "text": "Voy a meter el ámbar en el agua sin quitarle la cubierta. El pez podrá acercarse por debajo, donde no tengo los ojos. Si se queda quieto junto al ámbar, no lo sacaré para ver lo que le interesa. Ave, me gustaría quedarme contigo aquí hasta que el pez decida marcharse."
+    },
+    {
+      "voice": "Irma Vep",
+      "text": "J’ai fait flotter sur l’eau le petit papier où j’avais marqué le point. De mon côté, je vois l’encre ; de celui du poisson, le papier est blanc. Je pourrais percer le papier à l’endroit du point pour que nous ayons un repère commun. Je n’y toucherai pas : j’aimerais voir le poisson s’arrêter sous un endroit du papier que je ne saurais pas lui désigner."
+    },
+    {
+      "voice": "Tertuliano",
+      "text": "No meu levantamento a superfície do mar tem o valor zero, mas não há uma única imagem dela. Pássaro, se eu te mostrar agora o levantamento, verás as montanhas sem conseguires identificar o lugar por onde o peixe acabou de passar. Vou esperar pelo próximo salto dele e fotografar a água no instante em que a cauda perde o contacto com ela. Quero acrescentar ao levantamento uma fotografia da origem das medidas, mesmo sabendo que a altura da água terá mudado quando eu acabar de fazê-lo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a great bird flying through the middle of a star. I have never descended to a solid planet. Today I am learning to molt, and all the light of this star is passing between the shafts of my feathers."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have lost three feathers, but the star has acquired three new wavelengths I have never seen. My wings feel complete. I fly very slowly until I find the first place where my shadow is a different colour from my wing."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "There is no place in the star where I can see my shadow whole. I am flying across the outside of the star. The three colours are coming after me, but they never reach my wing at the same instant."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The third colour has arrived at a planet far beyond the star. I have followed it; the first time I look down at a sea I see nothing but the sky behind me, until a fish breaks the surface. I do not know how to land. I keep flying just above the fish."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I follow the fish without touching the water. When it jumps again I feel a drop strike my breast. I had no idea that the surface of a sea could enter the sky by itself. I have not landed, but I now know the taste of this planet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Joe Morelli",
+      "text": "If I come back thirsty tomorrow, I shall come with a friend."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irma Vep",
+      "text": "I want to see what the hundredth sheet will look like after the first ninety-nine have disappeared."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tertuliano",
+      "text": "I will take the margin and leave the mountains with you. I have not yet seen them from below."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bárbara",
+      "text": "I would like to stand on the other side of that glass and be seen by the fish."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Irma Vep",
+        "lang": "fr",
+        "line": "Bon de commande : cent feuilles de papier qui se dissolvent dans l’eau de mer, sauf aux endroits où un poisson s’est arrêté sous elles. Je paierai chaque feuille entière, même si je n’en rapporte rien.",
+        "translation": "Order form: one hundred sheets of paper that dissolve in seawater, except at the places where a fish has stopped beneath them. I will pay for each whole sheet, even if I bring nothing back from it."
+      },
+      {
+        "id": "P2",
+        "voice": "Bárbara",
+        "lang": "es",
+        "line": "Encargo para el acuario: una lupa que aumente el insecto visto desde el agua. Los visitantes deben poder ver el ojo del pez mientras éste mira por la lupa, pero no la imagen aumentada. El aparato deberá servir también si el pez tiene los dos ojos del mismo lado de la cabeza.",
+        "translation": "Order for the aquarium: a magnifying glass that magnifies the insect seen from the water. Visitors must be able to see the fish’s eye while the fish looks through the magnifying glass, but not the magnified image. The apparatus must also work if the fish has both eyes on the same side of its head."
+      },
+      {
+        "id": "P3",
+        "voice": "Tertuliano",
+        "lang": "pt",
+        "line": "Deixei secar uma gota de água do mar na margem inferior da carta de profundidades. A margem é destacável para que o pássaro a possa levar à boca sem rasgar nenhuma das montanhas. Se ele tornar a pedir o mesmo mapa, antes de lhe imprimir outro perguntar-lhe-ei se precisa apenas de uma nova margem.",
+        "translation": "I left a drop of seawater to dry in the lower margin of the depth chart. The margin is detachable so that the bird can bring it to its mouth without tearing any of the mountains. If it asks for the same map again, before printing it another I will ask whether it only needs a new margin."
+      },
+      {
+        "id": "P4",
+        "voice": "Joe Morelli",
+        "lang": "ca",
+        "line": "Justificant de lliurament\nObjecte: una gota d’aigua de mar\nProva de recepció: el destinatari l’ha tastada sense haver aterrat\nSi demà torna a tenir set, no ho comptarem com una segona pèrdua.",
+        "translation": "Proof of delivery\nItem: a drop of seawater\nProof of receipt: the recipient has tasted it without having landed\nIf tomorrow the recipient is thirsty again, we will not count it as a second loss."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Joe Morelli",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Irma Vep",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Tertuliano",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bárbara",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "es",
+  "line": "Encargo para el acuario: una lupa que aumente el insecto visto desde el agua. Los visitantes deben poder ver el ojo del pez mientras éste mira por la lupa, pero no la imagen aumentada. El aparato deberá servir también si el pez tiene los dos ojos del mismo lado de la cabeza.",
+  "translation": "Order for the aquarium: a magnifying glass that magnifies the insect seen from the water. Visitors must be able to see the fish’s eye while the fish looks through the magnifying glass, but not the magnified image. The apparatus must also work if the fish has both eyes on the same side of its head."
+}
