@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T06:00:00.000Z",
+  "summonedAt": "2026-12-27T06:01:18.504Z",
+  "summonedAtLocal": "2026-12-27T13:01:18.504+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Diederich Heßling",
+    "Florence Carala",
+    "Paulina Escobar",
+    "Livia Serpieri"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Diederich Heßling",
+      "text": "Ich heiße Diederich Heßling, aus Heinrich Manns Roman Der Untertan. Mein Vater baute einen Apparat, bei dem gelochte Karten bestimmten, wie lange man durch das linke oder das rechte Nasenloch einatmen konnte. Meine Schwester roch damit den Keller unseres alten Hauses, obwohl die Luft gereinigt war. Mit denselben Karten roch ein fremder Mann das Haar seiner verstorbenen Frau."
+    },
+    {
+      "voice": "Florence Carala",
+      "text": "Je m’appelle Florence Carala, du film Ascenseur pour l’échafaud de Louis Malle. J’ai travaillé dans un dépôt d’objets trouvés. Un des 6 543 parapluies reçus cette année-là sentait la pluie alors qu’il était parfaitement sec. Quand son propriétaire est entré dans le dépôt, l’odeur a disparu. Il en a choisi un autre. Après son départ, je savais de nouveau lequel était à lui."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Me llamo Paulina Escobar, de la película La muerte y la doncella. En el mapa de dos montañas submarinas que yo hice, cambiar el cero de profundidad bastaba para cambiar el color de ambas sin mover una sola piedra. Mi hija aprendió a describir los olores de las casas después de oler siempre el puño de la camisa de su padre. Desde que él murió sigue percibiendo el olor de cada casa, pero ya no puede reconocer que dos casas huelen distinto."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri, dal film Senso di Luchino Visconti. In un capannone avevo riprodotto, ingrandendoli mille volte, i filamenti conservati in un pezzo d’ambra. Un assistente avvertiva un odore soltanto passando fra due fili. Quando tagliai un terzo filo alle sue spalle, l’uomo continuò a riconoscere l’odore, ma non fu più capace di dire se lo aveva sentito all’andata o al ritorno."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi disturba che si siano piegati tutti. Nel capannone il mio assistente continuò a passare fra i fili anche quando l’odore gli dava la nausea. Voleva accertarsi di essere già tornato indietro. Aprii un secondo varco nel muro perché potesse uscire senza attraversare nuovamente i fili. Non volle servirsene."
+    },
+    {
+      "voice": "Diederich Heßling",
+      "text": "Der Mann mit der verstorbenen Frau wollte beim zweiten Besuch nicht die Karten kaufen. Er fragte nach den runden Pappstücken, die beim Lochen herausgefallen waren. Ich suchte mit ihm in der Mülltonne. Er behielt zwei Stück, die einen größeren Durchmesser hatten, als unsere Stanzmaschine herstellen konnte."
+    },
+    {
+      "voice": "Florence Carala",
+      "text": "J’ai emporté le parapluie au marché afin de retrouver cet homme. L’odeur a cessé au milieu de la foule. Je suis retournée à l’endroit où je l’avais encore sentie, en prenant soin de m’écarter de chaque passant. Un enfant est venu m’y rendre le parapluie : je l’avais laissé à l’autre bout de l’allée."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Hice algo parecido a lo que hizo Livia. Mandé derribar el tabique entre el dormitorio de mi hija y el cuarto de costura. Mi hija percibió inmediatamente dos olores distintos en la habitación resultante, pero no pudo decir cuál procedía de cada uno de los antiguos cuartos. Se opuso a que volviera a levantar el tabique: tendríamos otra vez dos habitaciones con olor, pero no tendríamos dos olores distintos."
+    },
+    {
+      "voice": "Florence Carala",
+      "text": "À mon retour j’ai dû remplir une seconde fiche pour le parapluie retrouvé par l’enfant. La première fiche sentait maintenant la pluie ; la seconde ne sentait rien. Ma collègue m’a demandé laquelle des deux fiches il fallait annuler. J’ai découpé dans la première le rectangle portant la signature du déposant, puis je lui ai remis tout le reste."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi tolgo un capello dalla bocca e lo lascio sul davanzale. Non ne trattengo un’estremità. Vorrei che anche questa piccola parte del mio corpo avesse il tempo di ricevere l’odore. Non mi avvicinerò al davanzale per annusarla."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Me apoyo en el marco de la ventana y saco un brazo. Si el olor me alcanza, dejaré la mano fuera el tiempo que haga falta. Me gustaría entregarle a mi hija la camisa que llevo puesta, con una parte que haya recibido ese olor dentro de la habitación y otra parte que lo haya recibido fuera, aunque el olor sea exactamente el mismo."
+    },
+    {
+      "voice": "Diederich Heßling",
+      "text": "Ich setze mich neben die Person, die der Geruch zuletzt verlassen hat. Bei meinem Vater mussten die Leute nach jedem Versuch die Nase an einen weißen Porzellanteller halten. Ich sollte den Teller wechseln, wenn jemand noch immer den Geruch aus dem Versuch wahrnahm. Einmal brauchte eine Frau sieben Teller, und ich konnte danach die benutzten Teller nicht mehr von den anderen unterscheiden."
+    },
+    {
+      "voice": "Diederich Heßling",
+      "text": "Der Mann erzählte mir später, dass er die beiden Pappscheiben auf sein Fensterbrett gelegt hatte. Eine Elster nahm die kleinere mit. Als er die größere aufhob, bemerkte er, dass sie jetzt in eines unserer Löcher gepasst hätte. Er warf sie der Elster hinterher und bat mich, ihm niemals zu sagen, zu welcher Karte sie gehört haben könnte."
+    },
+    {
+      "voice": "Florence Carala",
+      "text": "Le signataire était le conducteur de l’autobus où l’on avait trouvé le parapluie. À sa venue au dépôt, l’odeur a disparu, comme avec le premier homme. Il n’a pas voulu du parapluie, qui n’avait jamais été à lui ; il m’a réclamé ce petit bout de papier. Je lui ai fait signer le reçu avant de lui rendre sa signature."
+    },
+    {
+      "voice": "Paulina Escobar",
+      "text": "Me quito la camisa. Se la regalaré a mi hija sin indicarle qué brazo tenía fuera. Cuando murió su padre, el puño que ella utilizaba para oler las casas estaba casi deshecho, pero el resto de la tela estaba como nuevo. Quisiera que esta camisa llegara a gastarse por los codos de quien la lleve puesta."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "L’ultima volta che vidi l’assistente, avevo lasciato aperte le porte del capannone per far uscire una vespa. Lui la seguì fino al parcheggio e da lì mi fece segno di andarmene prima di lui. Non ho mai saputo se quella sera fosse tornato fra i fili. Lascio il capello sul davanzale senza segnare il punto in cui l’ho posato."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a sculptor who can carve anything out of gravity, provided it is large enough to be seen from another galaxy. Today I am trying to carve a scent. I have brought an enormous block of gravity into the room and I am wearing a very old apron."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have made the first incision and every person in a neighbouring galaxy has leaned forward, just enough to smell a scent on the back of their own neck. I prefer the smell from behind the left ear. I shall attempt a second cut, this time without removing any gravity at all."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The second cut has separated the scent from the act of breathing. It now travels around the room from body to body, at an extraordinarily slow pace, and has reached its first window. I have opened the window. I am curious whether the scent will choose to remain indoors."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "It has gone out of the window. I have watched it cross a hundred thousand galaxies, and it has stopped at the nose of an animal who has just sneezed. I have sent the entire remaining block of gravity to the animal as a present. I would like to see what it does with it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The animal has put the block beneath one leg of its bed. I have been to see it, and I believe the bed is now perfectly level. From next to it I can smell absolutely nothing. I shall not ask for the block back."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Diederich Heßling",
+      "text": "I should like to see the catalogue of machines that have already been replaced."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Paulina Escobar",
+      "text": "I want to commission such a shirt for someone who sleeps through the smell of breakfast."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Florence Carala",
+      "text": "Would the deposit of a scent make the person a depositor too?"
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I would like to buy it and let the wasp choose the door."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Livia Serpieri",
+        "lang": "it",
+        "line": "Vendesi capannone con due porte. L’acquirente può murarne una senza dichiarare se era l’entrata o l’uscita.",
+        "translation": "Warehouse for sale with two doors. The buyer may brick one of them up without declaring whether it was the entrance or the exit."
+      },
+      {
+        "id": "P2",
+        "voice": "Florence Carala",
+        "lang": "fr",
+        "line": "OBJETS TROUVÉS : le déposant a le droit de réclamer ce qui lui manque depuis le dépôt, même quand l’objet a été rendu. Si c’est sa signature, ne pas lui demander de signer.",
+        "translation": "LOST PROPERTY: the depositor has the right to claim what has been missing from them since the deposit, even when the object has been returned. If it is their signature, do not ask them to sign."
+      },
+      {
+        "id": "P3",
+        "voice": "Diederich Heßling",
+        "lang": "sv",
+        "line": "Garanti: Stansmaskinen byts ut kostnadsfritt om kanten på ett hål och kanten på den utstansade biten visar sig passa ihop. Bifoga vid reklamation antingen kortet eller biten, aldrig båda.",
+        "translation": "Warranty: The punching machine is replaced free of charge if the edge of a hole and the edge of the punched-out piece are found to fit together. When making a warranty claim, enclose either the card or the piece, never both."
+      },
+      {
+        "id": "P4",
+        "voice": "Paulina Escobar",
+        "lang": "zh-Hans",
+        "line": "请做一件供两个人穿的衬衣。两只袖子之间的布要足够长，让一个人躺在床上，另一个人还能去楼下买早饭。两边分别缝上纽扣，想脱衣的人不必叫醒另一个人。",
+        "translation": "Please make a shirt for two people to wear. The cloth between the two sleeves must be long enough that one person can lie in bed and the other can still go downstairs to buy breakfast. Sew buttons on the two sides separately, so the person who wants to take off the shirt need not wake the other person."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Diederich Heßling",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Paulina Escobar",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Florence Carala",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "zh-Hans",
+  "line": "请做一件供两个人穿的衬衣。两只袖子之间的布要足够长，让一个人躺在床上，另一个人还能去楼下买早饭。两边分别缝上纽扣，想脱衣的人不必叫醒另一个人。",
+  "translation": "Please make a shirt for two people to wear. The cloth between the two sleeves must be long enough that one person can lie in bed and the other can still go downstairs to buy breakfast. Sew buttons on the two sides separately, so the person who wants to take off the shirt need not wake the other person."
+}
