@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T19:00:00.000Z",
+  "summonedAt": "2026-12-27T19:01:26.962Z",
+  "summonedAtLocal": "2026-12-28T02:01:26.962+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Séverine",
+    "Briony",
+    "Lázaro",
+    "Raskolnikow"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Séverine",
+      "text": "Je m'appelle Séverine, nom emprunté à Belle de jour. J'avais introduit le bout du doigt dans un des trous d'une longue bande de cartons cousus. Une femme a soulevé le carton suivant et le sol sous mes pieds s'est soulevé avec lui, mais mon doigt est resté au même endroit. Avant que vous ne riiez, j'aimerais qu'une personne de votre lèvre se couche par terre et y laisse son doigt."
+    },
+    {
+      "voice": "Briony",
+      "text": "Mi chiamo Briony, nome preso da Espiazione di Ian McEwan. Ho davanti un insetto morto racchiuso nella resina. Quando tiro uno dei fili sottili che vi sono racchiusi con lui, posso ancora piegargli una zampa, ma non riesco più a distenderla. Séverine, prima che quella persona si sdrai vorrei vedere se la sua gente è in grado di portarla via senza trascinarla."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Me llamo Lázaro, nombre que tomo del Lazarillo de Tormes. Trabajo en una oficina de objetos perdidos. Cada vez que entrego un abrigo puedo ver por un segundo el asiento del tren donde lo encontramos. Esta mañana vi allí a una mujer que aún lo llevaba puesto mientras el hombre que lo reclamaba se lo ponía delante de mí. Briony, cuando se hayan llevado a esa persona, quiero que alguien compruebe si sigue allí."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Ich heiße Raskolnikow, nach Schuld und Sühne von Dostojewski. Auf einer Karte des Meeresbodens habe ich die Höhenunterschiede größer dargestellt, damit man zwei Berge besser unterscheiden kann. Beim nächsten Abstieg brauchte ein Taucher drei Tage länger; sein Tiefenmesser zeigte sämtliche Zahlen an denselben Stellen an wie zuvor. Bevor ihr die liegende Person abholt, möchte ich die Lippe von der Seite sehen, und zwar in derselben Vergrößerung, in der die Wandernden sie sehen."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Ich widerrufe meine Bitte um die Vergrößerung. Der Taucher kam damals mit drei leeren Fächern in seinem Proviantkasten zurück, die vor dem Abstieg nicht da gewesen waren. Er wusste genau, was er aus jedem gegessen hatte. Wenn ich jetzt eine vergrößerte Ansicht der Lippe herstelle, möchte ich nicht erst bei der Ankunft der Frau erfahren, für wie viele Kinder sie unterwegs Essen hatte."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Briony, on m'a éloignée des cartons sans me tirer par le bras. Plus tard, j'avais mal au bout du doigt chaque fois que la femme repliait un carton, alors que j'étais à la cuisine à éplucher une pomme avec les deux mains. Si l'enfant passe sa main par la fenêtre, je ne saurai toujours pas où il est. Mais j'aimerais qu'il puisse la retirer sans que sa mère soit obligée de fermer la fenêtre."
+    },
+    {
+      "voice": "Briony",
+      "text": "Ho afferrato il filo dall'altro capo per tentare di distendere quella zampa. Ne ho piegata una di un insetto molto più piccolo che prima non avevo notato. Séverine, vorrei che la madre chiedesse al bambino di ritirare la mano senza aiutarlo. Prima di intervenire voglio sapere se il bambino ne è capace."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Una mujer me acaba de traer un abrigo que aún le pertenece. Dice que antes podían dormir dos niños debajo y que anoche sólo cabía uno. Ha venido a reclamar el espacio para el segundo niño. No sé en qué estantería buscarlo. Briony, no quiero pedirle que meta dentro al primer niño para que me enseñe cuánto espacio falta."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Nach seiner Rückkehr konnte ich die beiden Stiefel des Tauchers immer noch zusammen in einer Hand tragen. Auf die Waagschale, auf der ich sie vor der Reise gewogen hatte, passten sie aber nicht mehr nebeneinander. Ich möchte einmal zu Besuch kommen, wenn das Kind schon ein eigenes Zimmer hat, und sehen, an welchem Haken es seinen Mantel selbst aufhängt."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Tengo un segundo abrigo de la misma talla y se lo he ofrecido a la mujer. Ha llamado por teléfono a su casa para preguntar a los niños si tenían calor. El primero le ha dicho que sí, mucho más que antes; el segundo ha contestado que no. Me ha devuelto el abrigo doblado. Raskolnikow, me gustaría saber si en la habitación que vas a visitar hay otro gancho libre."
+    },
+    {
+      "voice": "Briony",
+      "text": "Ho allargato con un ago una piccola ansa del filo per liberare la zampa più piccola. La zampa dell'altro insetto si è allungata fino al bordo della lastra, ma il resto del suo corpo non è cambiato. Non comprerei un cappotto della misura delle nuove impronte. Vorrei chiedere al bambino in quale parte del corpo sente freddo."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Lorsque j'ai mis des gants, le bout de mon doigt resté dans le carton a continué à se refroidir. La femme a cousu une petite poche de laine autour du trou, et j'ai enfin pu dormir. Lázaro, je voudrais que la mère puisse venir chez toi chercher de quoi réchauffer un endroit précis du corps de son enfant sans être obligée de te dire où se trouve cet endroit."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Lázaro, ich habe einen Haken übrig. Er sitzt bei mir in einer Höhe, die ich vom Stuhl aus bequem erreiche; wenn ich aufstehe, reicht mein Arm nicht bis dorthin. Der Taucher hatte dort nach seiner Rückkehr seinen Mantel aufgehängt. Ich möchte den Haken abschrauben, dem Kind geben und erst wieder zu Besuch kommen, wenn es mich einlädt."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Essayez de cracher ce flocon sans demander à l'enfant de rentrer sa langue. Un jour d'été, j'ai voulu tenir un glaçon entre deux doigts et j'ai dû attendre le retour de la femme pour qu'elle découse la petite poche. Je voudrais pouvoir l'ouvrir moi-même depuis la cuisine, sans défaire la couture qui tient les cartons ensemble."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Séverine, he intentado cerrar los ojos cuando devuelvo los abrigos, pero veo igualmente los asientos de los trenes. Voy a dejarle a la mujer una llave del almacén y a irme a comer. No sé si podrá recuperar una prenda de vestir cuando no haya nadie allí para entregársela. No quiero que me cuente después qué ha hecho."
+    },
+    {
+      "voice": "Briony",
+      "text": "Adesso posso raggiungere l'estremità della zampa con un dito senza entrare nella resina. Ho appoggiato l'ago sul tavolo. All'inizio volevo controllare se il bambino sapesse ritirare la mano da solo. Vorrei invece sentirgli chiedere un altro fiocco, e sapere che può riceverlo anche quando noi non siamo qui."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have a face the size of a continent and I can hear each snowflake land on it. I am going to laugh, but I have never done so in winter. On my lower lip a whole people have begun their migration."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have not laughed. A woman on my mouth has opened a little window in her coat to let her child see the snow. I can feel where her feet are, but I cannot tell whether the child is inside her coat or walking beside her."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The woman has stopped beneath the edge of my upper lip. A second set of footprints has appeared in the snow, but they are enormous compared to hers. I can hear the child asking her to put the coat on him; I cannot see which footprints belong to him."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have felt a tremendous coldness on the inside of my mouth. A tiny snowflake has landed there and failed to melt. I open my mouth slightly and hear the woman say that the child has been trying to catch snowflakes on his tongue."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "A snowflake dissolves in my mouth. The child laughs. I have not seen his face, but I hear a second voice laughing with him, which is not his mother's. I let the two voices travel across my face. The snow continues to fall."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lázaro",
+      "text": "I wonder whether the boy will leave the apron on after his mother takes the coat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Briony",
+      "text": "I want the passage to remain open when the first ant has left."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raskolnikow",
+      "text": "I should like to know how long the evening is on the day he chooses."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "I hope there will be an afternoon when they both leave their fingertips outside the pocket."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Lázaro",
+        "lang": "pt",
+        "line": "Deixei um avental atrás do balcão. Se não for possível recuperar o casaco sem que alguém o entregue, o seu filho pode vestir o avental, se quiser. Não precisam ficar em lados opostos do balcão.",
+        "translation": "I left an apron behind the counter. If it is not possible to reclaim the coat without someone handing it over, your son can put on the apron, if he wants. You do not have to stay on opposite sides of the counter."
+      },
+      {
+        "id": "P2",
+        "voice": "Briony",
+        "lang": "pt",
+        "line": "Ficha de conservação: a pata que chega à borda da resina não deve ser tocada pelo público. Construir junto dela uma passagem pela qual possa entrar uma formiga viva, mas não um dedo. Não remover as marcas que a formiga deixar na pata.",
+        "translation": "Conservation record: the leg that reaches the edge of the resin must not be touched by the public. Build beside it a passage through which a living ant can enter, but not a finger. Do not remove the marks that the ant leaves on the leg."
+      },
+      {
+        "id": "P3",
+        "voice": "Séverine",
+        "lang": "fr",
+        "line": "Bon de commande : une seule poche de laine pour deux bouts de doigt qui ne se trouvent pas au même endroit. Chacun doit pouvoir sortir le sien de la poche sans que l'autre ait froid. Je voudrais aussi que ni l'un ni l'autre n'entende l'ouverture de la poche.",
+        "translation": "Purchase order: a single wool pocket for two fingertips that are not in the same place. Each person must be able to take their own out of the pocket without the other getting cold. I would also like neither of them to hear the opening of the pocket."
+      },
+      {
+        "id": "P4",
+        "voice": "Raskolnikow",
+        "lang": "ru",
+        "line": "Заказ № 18: рельеф напечатать без увеличения вертикального масштаба. Три дополнительных дня с прежней карты напечатать отдельно, без обозначения глубины: один из них водолаз хочет провести дома.",
+        "translation": "Order No. 18: print the relief without increasing the vertical scale. Print the three additional days from the previous map separately, without indicating depth: the diver wants to spend one of them at home."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Lázaro",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Briony",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raskolnikow",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "pt",
+  "line": "Ficha de conservação: a pata que chega à borda da resina não deve ser tocada pelo público. Construir junto dela uma passagem pela qual possa entrar uma formiga viva, mas não um dedo. Não remover as marcas que a formiga deixar na pata.",
+  "translation": "Conservation record: the leg that reaches the edge of the resin must not be touched by the public. Build beside it a passage through which a living ant can enter, but not a finger. Do not remove the marks that the ant leaves on the leg."
+}
