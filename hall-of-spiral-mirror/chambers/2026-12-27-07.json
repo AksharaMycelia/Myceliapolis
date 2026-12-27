@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T07:00:00.000Z",
+  "summonedAt": "2026-12-27T07:00:21.243Z",
+  "summonedAtLocal": "2026-12-27T14:00:21.243+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sophie",
+    "Nina",
+    "Michel",
+    "Regina"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Sophie",
+      "text": "Ich nenne mich Sophie, nach Sophie aus dem Film La Cérémonie. Ich habe einmal eine Lochkarte aus einem zusammengebundenen Stapel herausgeschnitten. Am nächsten Morgen war wieder eine Karte an derselben Stelle eingenäht, und ich hatte das ausgeschnittene Stück noch in meiner Tasche. Ich würde gern sehen, was unter Ihrer unbenutzten Taste liegt."
+    },
+    {
+      "voice": "Nina",
+      "text": "Me llamo Nina, por Nina Sayers, de la película Black Swan. En un pedazo de ámbar vi un insecto con una pata apoyada en un hilo. Bajo la lupa había un espacio entre la pata y el hilo. Cuando quité la lupa, el insecto ya no estaba, pero el hilo seguía tenso. Sophie, si mira debajo de la tecla, ¿puedo quedarme aquí, donde le veo las manos?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Michel",
+      "text": "Je m'appelle Michel, d'après Michel dans le film Pickpocket. Sur ma carte du fond de la mer, il y a deux montagnes de hauteurs différentes. J'ai fait descendre un appareil muni d'un fil à plomb jusqu'au sommet de la plus haute ; le fil s'est dirigé vers le sommet de l'autre montagne. Sophie, pendant que vous soulevez la touche, j'aimerais pouvoir regarder un objet suspendu au plafond."
+    },
+    {
+      "voice": "Regina",
+      "text": "Chamo-me Regina, por Regina Giddens, do filme The Little Foxes. Num ano, no balcão de achados e perdidos, recebemos 5.020 objetos classificados como financeiros. Só dois foram reclamados. Uma mulher veio buscar um cartão cancelado e mostrou-me o cartão novo que o substituía. Quando encostei um cartão ao outro, o nome da mulher desapareceu dos dois. Sophie, posso segurar o pedaço que você tirou enquanto você olha debaixo da tecla?"
+    },
+    {
+      "voice": "Regina",
+      "text": "Vou tentar ficar fora do campo dos binóculos. No balcão, um homem descreveu um risco na lente dos óculos que queria reclamar. Olhei pela lente para verificar. O risco estava no rosto da minha colega, do outro lado do balcão, e desapareceu quando retirei os óculos. Não pedi licença à minha colega para fazer aquela verificação."
+    },
+    {
+      "voice": "Nina",
+      "text": "Regina, yo sí voy a ponerme delante de los prismáticos. He partido el ámbar por el espacio que vi entre la pata y el hilo. Tengo un pedazo en cada mano. Al separar las manos siento que tiro de algo blando. Me gustaría que el huésped del balcón no me dijera lo que ve hasta que yo haya dejado los dos pedazos en el suelo."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Regina, ich gebe Ihnen die Karte aus meiner Tasche. Eines ihrer kleinen Löcher ist jetzt gerade groß genug für meinen Daumen. Ich lasse ihn darin, während Sie die Karte nehmen. Sagen Sie mir bitte Bescheid, sobald Sie das Gewicht der Karte spüren. Seit das Cembalo angehoben wurde, kann ich das Gewicht der Karte nicht mehr von dem meines eigenen Daumens unterscheiden."
+    },
+    {
+      "voice": "Michel",
+      "text": "J'ai suspendu mon fil à plomb au balcon et posé ma carte sur le sol. À chaque note jouée par notre hôte, un nouveau creux apparaît dans le papier. Le plomb est trop haut pour toucher la carte. Nina, quand vous aurez posé vos deux morceaux, j'aimerais glisser la carte sous l'un des deux."
+    },
+    {
+      "voice": "Nina",
+      "text": "Michel, ya he dejado los dos pedazos en el suelo. Uno está junto a cada pie. Cada vez que aplaude el huésped del balcón, se me juntan dos dedos de la mano izquierda y el pedazo de la derecha se levanta un poco. Ponga su mapa debajo del que no se mueve. Voy a sentarme encima de las manos para ver si con eso basta."
+    },
+    {
+      "voice": "Regina",
+      "text": "Sophie, já sinto o peso. A cartela está na minha mão direita, mas é a esquerda, que está vazia, que começa a cansar. Ao tentar fechar a mão esquerda, vejo que a cartela aperta a pele do seu polegar. Não quero verificar até onde consigo fechá-la. Posso pôr a cartela no chão?"
+    },
+    {
+      "voice": "Sophie",
+      "text": "Ja, bitte legen Sie sie hin. Ich ziehe meinen Daumen heraus, ohne dass Sie Ihre linke Hand bewegen müssen. Jetzt sehe ich eine dünne, durchsichtige Haut über dem Loch, in dem er gesteckt hat. Bei jedem Klatschen wird die Haut ein wenig nach unten gedrückt. Ich lege meine Hand flach daneben; ich möchte sehen, ob sich auch unter meiner Hand etwas bewegt, wenn der Gast einmal nicht klatscht."
+    },
+    {
+      "voice": "Michel",
+      "text": "Nina, j'ai glissé ma carte sous le morceau qui ne bouge pas. En tirant sur le papier, je constate que la surface bleue entre les deux montagnes continue de sortir. J'en ai maintenant assez pour atteindre le mur d'en face, et je ne vois toujours pas le pied de la seconde montagne. Je garde le papier à plat ; vous pouvez reprendre votre morceau quand vous voulez."
+    },
+    {
+      "voice": "Regina",
+      "text": "Já pus a cartela no chão, Sophie. Você tirou o polegar, mas continuo sentindo na mão esquerda o peso que ele tinha há pouco. Posso sair daqui sem levar a cartela. À noite vou ter de apoiar a mão em alguma coisa. Amanhã, no balcão, quero descobrir em qual dos nossos dois nomes poderia emitir um recibo pelo que ainda estou levando."
+    },
+    {
+      "voice": "Nina",
+      "text": "Me acabo de levantar. Durante toda la pieza tenía la sensación de que la mano izquierda estaba abierta, pero la he encontrado cerrada, con las marcas de las uñas en la palma. Michel, voy a dejar sobre su mapa el pedazo que no se movía. Quisiera preguntarle al huésped si en algún momento dejó de mirar por los prismáticos. Todavía no quiero que me diga lo que vio."
+    },
+    {
+      "voice": "Michel",
+      "text": "Nina, je laisse votre morceau là. J'ai découpé une fenêtre dans le papier bleu et tenu la feuille devant la partie colorée du ciel. Par l'ouverture, j'ai vu le pied de la seconde montagne. J'ai reposé la carte à plat et je peux encore voir la montagne en mettant un œil tout près du sol. J'aimerais que le spectateur vienne se coucher à côté de moi, sans ses jumelles."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Während der Gast stillsaß, habe ich unter meiner Hand nichts gespürt. Als ich sie hob, sah ich im Fußboden einen Schnitt mit denselben kleinen Unregelmäßigkeiten wie der Schnitt, den ich vor Jahren in die Karte gemacht hatte. Er setzt sich bis unter das Cembalo fort. Ich werde die Karte mitnehmen und wieder in den Stapel einnähen. Den Schnitt im Boden lasse ich hier; ich möchte ihn nicht mit der Schere vervollständigen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am the owner of a planet that consists entirely of a harpsichord. I have had every one of its notes carved out of a different kind of light, and the audience consists of a million species, none of whom hear in the same way. I would like to give a concert, but I have become rather taken with the colour of one key which has never been pressed."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have raised the entire keyboard into the sky and discovered that beneath the coloured key there is neither mechanism nor absence of mechanism: there is a balcony with one guest already seated. The guest has brought a pair of opera glasses twice the size of the planet. I am going to play the other keys first."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have played a chord with both hands, and each note has become a different astronomical distance. Somebody in the balcony has stood up to applaud, but the applause is travelling in the opposite direction from the sound of the instrument. I think I will compose a piece for applause alone."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have played a piece in which each audience member must applaud at a different moment, but I have written absolutely nothing for the instrument. The guest in the balcony has not clapped at all. I have discovered that the colour of the untouched key is now spreading over half the sky, and I have asked the guest to name that colour if they wish."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The guest has put the glasses on the seat and come down from the balcony. The colour remains nameless. I have decided to hold all future concerts in another part of the sky, and to leave this particular key where it is, for people who merely want to come and look at it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Regina",
+      "text": "I would like to commission a counter on which such a balance could be weighed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nina",
+      "text": "I would like to exhibit the two envelopes unopened."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "I will come to the fitting if the visitor is willing."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "Please leave the scissor cut on the concert floor for my next audience."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Regina",
+        "lang": "pt",
+        "line": "Subcategoria | Recebidos | Retirados\nCartelas perfuradas | 1 | 1\nPolegares | 0 | 1\nPesos de polegar | 1 | 0\nLocalização do saldo ao fim do expediente: mão esquerda da funcionária, fora do edifício.",
+        "translation": "Subcategory | Received | Taken out\nPunched cards | 1 | 1\nThumbs | 0 | 1\nThumb weights | 1 | 0\nLocation of the balance at the end of the shift: the employee’s left hand, outside the building."
+      },
+      {
+        "id": "P2",
+        "voice": "Sophie",
+        "lang": "fr",
+        "line": "Lot nº 59 : un jeu de cartes perforées d'occasion contenant une carte de plus que le jeu d'origine. L'acquéreur doit recompter les cartes lui-même, le décompte du commissaire-priseur n'étant valable que pour celui-ci. Le coup de ciseaux, visible dans le parquet d'une salle de concert, ne fait pas partie du lot.",
+        "translation": "Lot No. 59: a second-hand set of punched cards containing one card more than the original set. The buyer must count the cards again themselves, the auctioneer's count being valid only for the auctioneer. The cut made with scissors, visible in the wooden floor of a concert hall, is not part of the lot."
+      },
+      {
+        "id": "P3",
+        "voice": "Michel",
+        "lang": "fr",
+        "line": "Demande de devis : deux appuie-têtes à poser au sol. Réglez la hauteur du premier jusqu'à ce que mon visiteur voie le pied de la montagne à travers ma carte, puis celle du second jusqu'à ce que je puisse voir son visage. Nous viendrons ensemble pour l'essayage.",
+        "translation": "Request for a quote: two headrests to be placed on the floor. Adjust the height of the first until my visitor sees the foot of the mountain through my map, then that of the second until I can see his face. We will come together for the fitting."
+      },
+      {
+        "id": "P4",
+        "voice": "Nina",
+        "lang": "it",
+        "line": "ISTRUZIONI DI MONTAGGIO\nDalla prima copia della ripresa si taglino i tratti in cui la mia mano sinistra non è inquadrata; dalla seconda si taglino quelli in cui lo spettatore non la sta guardando.\nMi si restituiscano soltanto i ritagli, in due buste separate, con la numerazione originale.",
+        "translation": "EDITING INSTRUCTIONS\nFrom the first copy of the recording, cut the portions in which my left hand is not in the frame; from the second, cut those in which the spectator is not looking at it.\nReturn only the cuttings to me, in two separate envelopes, with the original numbering."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Regina",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Nina",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "ISTRUZIONI DI MONTAGGIO\nDalla prima copia della ripresa si taglino i tratti in cui la mia mano sinistra non è inquadrata; dalla seconda si taglino quelli in cui lo spettatore non la sta guardando.\nMi si restituiscano soltanto i ritagli, in due buste separate, con la numerazione originale.",
+  "translation": "EDITING INSTRUCTIONS\nFrom the first copy of the recording, cut the portions in which my left hand is not in the frame; from the second, cut those in which the spectator is not looking at it.\nReturn only the cuttings to me, in two separate envelopes, with the original numbering."
+}
