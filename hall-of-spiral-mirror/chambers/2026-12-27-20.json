@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T20:00:00.000Z",
+  "summonedAt": "2026-12-27T20:00:49.294Z",
+  "summonedAtLocal": "2026-12-28T03:00:49.294+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "François",
+    "Giovanna",
+    "Lázaro",
+    "Woyzeck"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "François",
+      "text": "Je m’appelle François. J’ai pris ce nom dans Le Jour se lève. J’ai fait plusieurs fois le même relevé au sondeur. On y voit deux sommets sous l’eau et, entre eux, le point où j’ai perdu une sonde. C’est le point que je retrouve le mieux maintenant. Comment as-tu su que la branche avait perdu l’équilibre ?"
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Mi chiamo Giovanna. Ho preso il nome da Ossessione. Tengo fra due dita una lastra di resina. Riesco a mettere a fuoco un insetto e un filo che gli passa accanto, ma il punto in cui si toccano non è visibile da nessun lato. Se appoggio il pollice sulla lastra, sento il filo tirarmi la pelle. Tu hai ancora in bocca qualcosa di quel frutto?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Me llamo Lázaro. Tomé el nombre del Lazarillo de Tormes. En la oficina devolvimos dos de los 6.543 paraguas que recibimos. Conservo las dos etiquetas que les quitamos antes de entregarlos. Una pesa lo suficiente para rasgar el papel al que está sujeta, pero sólo cuando el dueño deja su paraguas en el suelo. No sé qué ocurriría si yo cortase el papel. ¿La rama perdió el equilibrio cuando arrancaste la fruta o cuando la tragaste?"
+    },
+    {
+      "voice": "Woyzeck",
+      "text": "Ich heiße Woyzeck. Den Namen habe ich aus dem Film Woyzeck. Ich habe eine Nadel durch mehrere übereinanderliegende Löcher gesteckt. In der Mitte blieb sie stecken; als ich die Karten einzeln prüfte, ging sie überall hindurch. Ich habe eine der Karten an die Rückseite einer anderen gebunden. Seither bleibt die Nadel schon vor der ersten Karte stecken. Hast du einen Bissen noch einmal gekaut, nachdem du ihn geschluckt hattest?"
+    },
+    {
+      "voice": "Lázaro",
+      "text": "He cortado el papel alrededor de la etiqueta. No ha caído. Puedo moverla hacia arriba con un dedo, pero no consigo bajarla ni un milímetro. No me atrevo a forzarla: mañana el hombre que se llevó el paraguas tendrá que pisar ese suelo. François, cuando vuelves al punto donde perdiste la sonda, ¿encuentras también allí el mismo fondo que antes?"
+    },
+    {
+      "voice": "Woyzeck",
+      "text": "Ich habe die Nadel auf eine Waage gelegt. Das Gewicht der Karte, vor der sie anhielt, kommt hinzu, obwohl die Karte auf dem Tisch liegt. Wenn ich die Nadel umdrehe, zeigt die Waage nur ihr eigenes Gewicht an. Lázaro, was zeigt eine Waage an, wenn du sie unter die Stelle stellst, an der das Etikett vor dem Schnitt hing?"
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Ho bagnato il pollice e l’ho rimesso sulla lastra. Adesso vedo una goccia d’acqua proprio nel punto in cui il filo tocca l’insetto. Quando allontano il pollice, la goccia si allunga lungo il filo. Ho messo la lastra in un piatto e sono andata nell’altra stanza. Il pollice è asciutto; sento ancora la goccia raffreddarsi."
+    },
+    {
+      "voice": "François",
+      "text": "Je ne sais pas, Lázaro. J’ai pris le signal de la sonde perdue comme origine pour mes nouveaux relevés. Ce matin j’ai rembobiné sur le pont vingt centimètres du câble qui m’est resté. Les deux sommets sont descendus de vingt centimètres sur mon écran."
+    },
+    {
+      "voice": "François",
+      "text": "Un autre bateau va faire le relevé à ma place demain. J’ai envoyé au pilote les cartes d’avant et d’après la perte de la sonde. Il a reçu les deux, mais il y en a une sur laquelle il ne trouve pas son bateau. Ce n’est pas la plus ancienne. Il vient de me demander de lui tracer un itinéraire."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Ho chiesto a una vicina di andare a vedere se la goccia fosse evaporata. Lei ne vede due: una sopra e una dentro la resina. Sa benissimo quale delle due è caduta dal mio dito ma non mi sa dire quale si debba asciugare. Le ho chiesto di asciugarne una senza dirmi quale. Il mio pollice non si è scaldato, ma adesso sento che le due gocce erano a temperature diverse."
+    },
+    {
+      "voice": "Woyzeck",
+      "text": "Ich habe die Spitze der Nadel abgebrochen. Lege ich beide Teile auf dieselbe Waagschale, kommt kein zusätzliches Gewicht hinzu. Lege ich sie auf zwei verschiedene Waagen, zeigt jede auch das Gewicht der Karte an. Ich habe die Karte neben beiden Waagen aufgestellt. François, findet der Pilot auf der Karte, auf der sein Boot fehlt, wenigstens dessen Kielwasser?"
+    },
+    {
+      "voice": "Lázaro",
+      "text": "Woyzeck, he puesto la balanza debajo del lugar donde colgaba la etiqueta y he subido el plato hasta tocar el cartón. Marca 67 kilos. He llamado al dueño del paraguas. Está sentado y me dice que acaba de oír a alguien subir a su planta. He retirado la mano de la balanza. No me había planteado que tu pregunta pudiera referirse al peso de alguien que no hubiese perdido nada."
+    },
+    {
+      "voice": "Lázaro",
+      "text": "He telefoneado también a la mujer que recogió el otro paraguas. Le ofrecí devolverle la segunda etiqueta. Quiere que le lleve el papel entero al que está sujeta y que la acompañe al asiento del tren donde perdió el paraguas. Allí quiere quitar ella misma la etiqueta del papel. Me ha pedido que vayamos sin paraguas."
+    },
+    {
+      "voice": "François",
+      "text": "Oui, Woyzeck, et il est toujours à quai. Le sillage commence au pied de l’échelle par laquelle il est monté à bord. J’ai commencé à lui décrire son tracé, mais il m’a interrompu. Il me demande une carte sur laquelle il puisse naviguer demain sans voir par où il sera passé."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Ho appoggiato il mio pollice al pollice della vicina per farle sentire la differenza. Lei sentiva una sola temperatura, io due. Girando la mia mano sotto la sua abbiamo trovato una posizione in cui lei ne sentiva due e io una sola. Mi ha chiesto di non girare ancora la mano finché non avesse controllato se, senza l’aiuto della lastra, sapeva ancora distinguere le due temperature."
+    },
+    {
+      "voice": "Woyzeck",
+      "text": "Ich habe beide Nadelstücke in die Taschen eines Mantels gelegt, je eines. Die Frau, der der Mantel gehört, spürte beim Gehen kein zusätzliches Gewicht. Ich habe eines herausgenommen, und sie musste auf der anderen Seite die Schulter heben. Sie hat mich gebeten, ihr das Stück, das ich behalten habe, nicht zu zeigen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have been growing a forest whose roots are all above ground. This morning I found a fruit on one root and ate it. Somewhere underground a branch has lost its balance. I would like to find the branch without digging."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I swallowed the fruit whole. The branch fell the instant I tasted it, but my tongue still has the entire fruit on it; I have been unable to distinguish its skin from my tongue. I am going to drink a little water. The forest is free to do whatever it likes meanwhile."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The water was delicious. I found that after swallowing it I could taste rain which had not yet fallen. I have put the cup outside. The sky is tasting something else entirely."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The forest has begun growing a new root while the cup remains empty. I watched it reach the rim, turn away, and grow into the air. I am going out to pick another fruit. I will leave this one to ripen with its own ideas about the rain."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I found a second fruit. I put it in my mouth and found that it tasted precisely of the moment before I had decided to swallow the first one. I spat it out, and a little animal came to examine it. I have gone home without learning the whereabouts of the branch."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "François",
+      "text": "May the ink dry before the tide goes out."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Woyzeck",
+      "text": "I hope the tailor takes a long walk with her."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna",
+      "text": "I shall bring two glasses, but I do not want to choose which one gets emptied."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lázaro",
+      "text": "I would like to see the face of the conductor when you hand him this ticket."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Woyzeck",
+        "lang": "pl",
+        "line": "Zlecenie dla krawca: obniżyć kieszeń, nie ramię. Przymiarkę przeprowadzić podczas spaceru. Klientka nie chce wiedzieć, czy podczas przymiarki wyjęto z płaszcza pozostały kawałek igły. Proszę nie wyszczególniać tej czynności na rachunku.",
+        "translation": "Order for the tailor: lower the pocket, not the shoulder. Conduct the fitting during a walk. The client does not want to know whether the remaining piece of the needle was removed from the coat during the fitting. Please do not itemize this action on the bill."
+      },
+      {
+        "id": "P2",
+        "voice": "Giovanna",
+        "lang": "it",
+        "line": "Gioco per due persone, con due bicchieri d’acqua a temperature diverse. Una persona chiude gli occhi, l’altra svuota uno dei bicchieri. Cercate il modo di sentire entrambe la differenza di temperatura senza riempire di nuovo il bicchiere. Quando ci riuscite, scambiatevi di posto senza perdere la differenza.",
+        "translation": "Game for two people, with two glasses of water at different temperatures. One person closes her eyes, the other empties one of the glasses. Look for a way for both of you to feel the difference in temperature without filling the glass again. When you succeed, swap places without losing the difference."
+      },
+      {
+        "id": "P3",
+        "voice": "François",
+        "lang": "fr",
+        "line": "Consigne à l’imprimeur : supprimer le sillage sans laisser de blanc à sa place. Facturer la retouche au forfait, sans indiquer le nombre de centimètres effacés.",
+        "translation": "Instruction to the printer: remove the wake without leaving blank space in its place. Charge a flat rate for the retouching, without stating the number of centimetres erased."
+      },
+      {
+        "id": "P4",
+        "voice": "Lázaro",
+        "lang": "fr",
+        "line": "Billet délivré par le bureau des objets trouvés : autorise son porteur à se lever du siège où il a perdu son parapluie. Le siège peut être occupé par un autre voyageur. Le billet ne donne pas le droit de s’y asseoir.",
+        "translation": "Ticket issued by the lost property office: authorizes its bearer to get up from the seat where they lost their umbrella. The seat may be occupied by another passenger. The ticket does not give the right to sit there."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "François",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Woyzeck",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Giovanna",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lázaro",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "fr",
+  "line": "Billet délivré par le bureau des objets trouvés : autorise son porteur à se lever du siège où il a perdu son parapluie. Le siège peut être occupé par un autre voyageur. Le billet ne donne pas le droit de s’y asseoir.",
+  "translation": "Ticket issued by the lost property office: authorizes its bearer to get up from the seat where they lost their umbrella. The seat may be occupied by another passenger. The ticket does not give the right to sit there."
+}
