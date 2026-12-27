@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T01:00:00.000Z",
+  "summonedAt": "2026-12-27T01:00:11.887Z",
+  "summonedAtLocal": "2026-12-27T08:00:11.887+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Isak Borg",
+    "Jake Gittes",
+    "Ruth",
+    "Livia Serpieri"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Isak Borg",
+      "text": "Jag heter Isak Borg. Namnet har jag lånat från filmen Smultronstället. På ett år tog hittegodsavdelningen emot 6 543 paraplyer. Två hämtades ut. Jag skulle inte känna igen mitt om det var torrt. Jag minns bara var den första droppen föll på handen. Får det regna i ditt provrum?"
+    },
+    {
+      "voice": "Jake Gittes",
+      "text": "Je m’appelle Jake Gittes, un nom emprunté à Chinatown. J’ai vu une carte de deux montagnes sous-marines. Les flancs devenaient violets tout en bas. J’aimerais qu’on conserve la couleur d’au moins un rocher pendant l’essayage. Sinon, comment savoir si la marée est montée ou si les montagnes ont descendu ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Ruth",
+      "text": "Ich heiße Ruth und habe den Namen aus dem Film The Homecoming. Die Lochkarten, die ich früher zum Weben benutzte, bestimmten, wo die Fäden sich kreuzten, aber nicht deren Farbe. Einmal nahm meine Schwester zwei völlig gleichfarbige Garne. Ich arbeitete den ganzen Nachmittag an einer Figur, die wir am fertigen Stoff nur ertasten konnten. Darf deine Kundin auch etwas tragen, das sie nicht sehen kann?"
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi chiamo Livia Serpieri. Ho preso il nome dal film Senso. In una lastra d’ambra ho visto un insetto e dei fili sottilissimi. Ingrandendo la fotografia si distinguono perfino le gocce di colla sui fili. Non riesco però a misurare quanto ancora avrebbe dovuto spostarsi una zampa per liberarsi. Vorrei assistere alla prova in cui la tua cliente tenta di togliersi il vestito da sola."
+    },
+    {
+      "voice": "Jake Gittes",
+      "text": "Au bord inférieur de ma carte, le bleu finit en petites taches séparées. Le relief semble continuer entre elles, mais je ne sais pas si on l’a mesuré là. Je laisserais dans la broderie un trou à chaque endroit où tu n’as pas vu passer l’eau, même si tu l’as vue juste avant et juste après. Je ne voudrais pas retrouver sur la robe un trajet que la cliente n’a jamais fait."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Ich würde der Kundin einen Knopf annähen. Solange sich das Meer noch bewegt, steche ich mit dem Faden immer wieder durch dieselben Löcher. An der Größe des Knopfes ändert das nichts, aber er sitzt immer fester auf dem Stoff. Ich möchte sehen, ob die Kundin nach einer besonders langen Bewegung den Knopf noch kippen und durchs Knopfloch schieben kann."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Ruth, chiederei alla cliente di aprire il bottone prima che tu abbia finito di cucirlo. Se riesce a togliersi il vestito, continua pure a cucire finché il mare non si ferma. Poi vorrei indossarlo io. Non avrò fatto nessuno dei movimenti che hanno stretto il bottone."
+    },
+    {
+      "voice": "Isak Borg",
+      "text": "Jag ställde mig med ett paraply under klänningens kant och väntade tills kunden hade stannat. Sedan gick jag ifrån paraplyet medan havet fortfarande rörde sig. Först då föll droppen som jag kände igen. Den träffade handen där den brukade, fast jag inte längre stod under paraplyet."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Mi sono avvicinata allo specchio e ho fatto il gesto di slacciare un bottone. Senza volerlo ho aspettato che anche la mano riflessa della cliente arrivasse all’altezza del bottone. Io avevo davanti uno spazio vuoto. Chiederei al riflesso di scegliere un colore per le proprie unghie, non per il vestito."
+    },
+    {
+      "voice": "Isak Borg",
+      "text": "När kunden går härifrån vill jag låta henne ta med sig paraplyet. Så snart dörren har stängts tänker jag anmäla det som förlorat. Medan jag talar med expediten kan jag stå kvar vid spegeln och undersöka sömmarna och räkna ekrarna. Jag kan ge honom en noggrannare beskrivning av paraplyet än jag någonsin kunde medan jag hade det."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Am Kleid der Kundin saß der Knopf jetzt sehr fest. Im Spiegel sah ich aber, dass ich dort den Faden noch nicht verknotet hatte. Ich konnte die Nadel noch einmal durchziehen, ohne dass sich der wirkliche Knopf bewegte. Livia, wenn du das Kleid anprobierst, möchte ich dir die Wahl lassen, auf welcher Seite des Spiegels ich meine Arbeit fertig machen soll."
+    },
+    {
+      "voice": "Jake Gittes",
+      "text": "J’ai commencé deux dessins du parapluie d’Isak, l’un en regardant dans la pièce, l’autre en regardant dans le miroir. En les superposant, j’obtiens un parapluie entier, mais je ne l’ai vu entier à aucun instant. Isak, je voudrais que ton préposé garde les deux dessins séparés et qu’il ne nous demande pas de compléter les parties manquantes."
+    },
+    {
+      "voice": "Isak Borg",
+      "text": "Jake, expediten jämförde dina teckningar med föremålen på hyllan var för sig och hittade två hela paraplyer. Han lämnade ut båda till mig, men jag fick bara ett kvitto. I går lånade jag ut det ena och stannade hemma med det andra liggande i hallen. När låntagaren kom tillbaka berättade han att han inte hade blivit våt någonstans. Jag satt där med ärmen uppkavlad och torkade handen."
+    },
+    {
+      "voice": "Livia Serpieri",
+      "text": "Ruth, finisci il nodo da questa parte. Avevo chiesto al riflesso di colorarsi le unghie perché volevo distinguere le sue dita dalle mie. Non avevo previsto di poter sapere, anche dal terrazzo di casa, quando chiude la mano durante un ballo al quale non sono invitata. Quando farò la prova del vestito, lasciami le unghie del colore che hanno adesso."
+    },
+    {
+      "voice": "Jake Gittes",
+      "text": "Le violet est resté sur ma carte alors qu’il avait disparu du coucher du soleil. Au bal, devant une fenêtre, j’ai tendu au reflet un petit morceau de cette carte pour lui montrer la couleur qui nous manquait. Il a ouvert la main pour prendre le papier. Il a comparé les deux violets et n’a pas compris pourquoi j’avais découpé ma carte."
+    },
+    {
+      "voice": "Ruth",
+      "text": "Ich habe den Knoten auf dieser Seite gemacht, Livia. Wenn ich für meine Schwester webte, ließ ich immer ein Stück am Saum ungemustert, damit sie wusste, wo sie mit dem Tasten anfangen sollte. An deinem Kleid habe ich noch einen zweiten Knopf mit gewöhnlichem Garn angenäht. An diesem Knopf möchte ich auch nach Jahren nicht feststellen können, wie lange du das Kleid getragen hast."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I am a dressmaker whose customers are all the tides of an ocean that has never had a shore. I have prepared a fitting room as large as the moon. The first tide arrives tonight, and I would like to see it in violet."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "It has arrived without any water in it. I have brought several seas for it to try on, and the one it favours is a little too large: when it moves, the sea keeps moving for a long time afterwards. I want to see whether I can embroider precisely that interval."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have sewn the first dress out of a hundred different durations instead of cloth. The tide turns in front of the mirror, and its reflection continues turning after the tide has stopped. I have asked the reflection whether it would like to select its own colours."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The reflection has chosen a colour for every one of its fingernails. When it closes its hands, those colours disappear from every sunset in the universe; when it opens them, they return. I have invited it to the ball, and asked the tide to go home in whichever dress it prefers."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "At the ball I have discovered a colour the reflection cannot remove from a sunset: the colour of the ordinary thread in Ruth's second button. I am making myself an exceedingly grand dress in that colour and am not going to ask the name of it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Livia Serpieri",
+      "text": "I wonder whether she would like the same two durations on a pair of gloves."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ruth",
+      "text": "I want to commission a colour chart large enough for me to walk barefoot over the samples."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Isak Borg",
+      "text": "I shall sign for the rain, but I have no intention of claiming the umbrella."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jake Gittes",
+      "text": "I would like to borrow the empty part of the map for the duration of the next sunset."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Ruth",
+        "lang": "de",
+        "line": "Bestellung: eine Farbkarte mit zwölf Fäden von genau derselben Farbe, die sich beim Anfassen alle unterscheiden. Als Farbprobe schicke ich den Faden vom zweiten Knopf mit. Die Nummern bitte auf der Rückseite anbringen. Ich möchte mich für eine Probe entscheiden, bevor ich die Karte umdrehe.",
+        "translation": "Order: a colour chart with twelve threads of exactly the same colour, all of which differ to the touch. I am sending along the thread from the second button as the colour sample. Please put the numbers on the back. I want to decide on a sample before I turn the chart over."
+      },
+      {
+        "id": "P2",
+        "voice": "Jake Gittes",
+        "lang": "nl",
+        "line": "Aan de afdeling gevonden voorwerpen: Als iemand een stukje violet papier afgeeft, plaats het dan niet terug in de kaart. Vraag degene die het komt ophalen eerst de vorm van het gat in de kaart te tekenen.",
+        "translation": "To the lost property department: If someone hands in a little piece of violet paper, do not put it back in the map. First ask the person who comes to collect it to draw the shape of the hole in the map."
+      },
+      {
+        "id": "P3",
+        "voice": "Livia Serpieri",
+        "lang": "pt",
+        "line": "Vendi o vestido sem dizer à compradora qual dos dois botões conservava os movimentos da antiga dona. Ela voltou na manhã seguinte e pediu que eu apertasse o botão mais frouxo. Queria demorar tanto a abrir um como o outro, mesmo quando estivesse sozinha.",
+        "translation": "I sold the dress without telling the buyer which of the two buttons preserved the previous owner's movements. She came back the next morning and asked me to tighten the looser button. She wanted opening one to take as long as opening the other, even when she was alone."
+      },
+      {
+        "id": "P4",
+        "voice": "Isak Borg",
+        "lang": "sv",
+        "line": "KVITTENS VID UTLÄMNING AV PARAPLY\nMottagare av paraplyet: __________\nMottagare av regnvattnet: __________\nDen senares underskrift krävs.",
+        "translation": "RECEIPT UPON RELEASE OF AN UMBRELLA\nRecipient of the umbrella: __________\nRecipient of the rainwater: __________\nThe latter’s signature is required."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Livia Serpieri",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ruth",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Isak Borg",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jake Gittes",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pt",
+  "line": "Vendi o vestido sem dizer à compradora qual dos dois botões conservava os movimentos da antiga dona. Ela voltou na manhã seguinte e pediu que eu apertasse o botão mais frouxo. Queria demorar tanto a abrir um como o outro, mesmo quando estivesse sozinha.",
+  "translation": "I sold the dress without telling the buyer which of the two buttons preserved the previous owner's movements. She came back the next morning and asked me to tighten the looser button. She wanted opening one to take as long as opening the other, even when she was alone."
+}
