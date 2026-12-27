@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T18:00:00.000Z",
+  "summonedAt": "2026-12-27T18:00:21.066Z",
+  "summonedAtLocal": "2026-12-28T01:00:21.066+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Bruno",
+    "Raskólnikov",
+    "Stavroguine",
+    "Marcello"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Bruno",
+      "text": "Soy Bruno, de la película Extraños en un tren. Tengo delante un trozo de ámbar con un insecto y varios hilos. Al oír esa nota, he visto doblarse una de sus patas; el hilo que pasa por delante no se ha movido. El insecto no dispone del espacio necesario para hacer ese movimiento."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Sou Raskólnikov, do romance Crime e Castigo. Dos 6.543 guarda-chuvas entregues ao nosso depósito, apenas dois foram reclamados. Uma das pessoas voltou hoje; quando a nota soou, ela tentou abrir o guarda-chuva que recuperara. A haste subiu na mão dela, mas o tecido se abriu dentro do depósito, numa prateleira a que ela nunca teve acesso."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Stavroguine",
+      "text": "Je suis Stavroguine, du roman Les Démons. J’ai tiré sur un des cordons qui relient mes cartons perforés au moment où la note a retenti. J’en ai sorti six mètres sans déplacer les deux nœuds qui retiennent ses extrémités. Quand je tends le cordon, j’entends la note plus distinctement dans ma main droite que dans la gauche."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Sono Marcello, dal film Il conformista. Ho una carta di due montagne sommerse. Mentre suonava la nota ho fatto scendere uno strumento fino alla vetta più bassa. L'intera discesa è durata undici minuti; quando ho recuperato lo strumento, la sua registrazione cominciava con undici minuti passati sul fondo, prima che lo calassi in acqua."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Ho esaminato gli undici minuti di registrazione sul fondo. C'è un animale che nuota lontano dall'apparecchio; in ogni fotogramma corrispondente a una nota, però, lo vedo ancora nel punto da cui era partito. Fra le note continua ad allontanarsi. Vorrei recuperare il secondo apparecchio, quello che non ho ancora calato sulla montagna più alta, e controllare da dove si vede l'animale."
+    },
+    {
+      "voice": "Stavroguine",
+      "text": "J’ai passé le cordon autour du dossier d’une chaise et placé la chaise à deux mètres des cartons. Entre deux notes, j’ai le temps de quitter la table et de toucher la chaise avec la main gauche, mais pas avec la droite. J’ai changé de sens : la différence subsiste entre mes deux mains. Raskólnikov, la personne qui a levé la tige de son parapluie a-t-elle senti la résistance de la toile qui s’ouvrait dans le dépôt ?"
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Não, Stavroguine. Ela abriu a haste com dois dedos. Comecei a preencher um segundo recibo, porque o tecido ainda estava no depósito; no momento em que escrevi o nome dela, seus dedos se fecharam sobre a haste e ela me pediu que parasse de escrever. Agora consegue soltá-la durante as notas, mas não entre elas. Ainda não assinei o recibo."
+    },
+    {
+      "voice": "Bruno",
+      "text": "He girado el ámbar entre dos notas. El resto del insecto se ha girado con él, pero la pata se ha quedado en el mismo punto de la habitación. En cuanto ha vuelto a sonar una nota, la pata estaba unida al cuerpo otra vez. Ahora tengo miedo de llevarme el ámbar de aquí antes de que suene la última nota."
+    },
+    {
+      "voice": "Stavroguine",
+      "text": "Pendant le silence, j’ai enfin pu atteindre le dossier avec la main droite, et j’ai ramené la chaise près des cartons. Ma main gauche trouve encore le dossier à deux mètres de la table. J’ai passé le pouce sur le bois à cet endroit et j’ai pris une écharde. Je vois l’écharde sous l’ongle, mais je ne parviens pas à la toucher avec les doigts de l’autre main."
+    },
+    {
+      "voice": "Bruno",
+      "text": "Durante el silencio he dejado el ámbar en el otro extremo de la mesa. He colocado una cerilla debajo del lugar donde ha quedado la pata. Al levantar la cerilla veo que el insecto entero sube un poco dentro del ámbar. Voy a buscar algo donde pueda dejar apoyada la cerilla, porque ahora no puedo soltarla sin que el insecto vuelva a caer."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Ho aperto il secondo apparecchio durante il silenzio. Contiene una ripresa dell'animale che si avvicina alla vetta più alta. Nella prima ripresa, mentre l'animale si allontanava, una piccola roccia scompariva dietro il suo corpo; nella seconda la vedo ancora attraverso il corpo. Le immagini sono entrambe nitide. Non voglio decidere quale delle due usare per calcolare le dimensioni dell'animale."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Durante o silêncio, ela soltou a haste e saiu. Quando a porta se fechou atrás dela, a haste caiu no chão e o tecido se dobrou na prateleira. Ela voltou porque tinha ouvido o tecido se dobrar junto ao ouvido esquerdo. Pediu que eu não tentasse juntar as duas partes enquanto ela ainda pudesse ouvir o que acontecia com o tecido."
+    },
+    {
+      "voice": "Stavroguine",
+      "text": "Depuis que la planète a tourné, le dossier que ma main gauche touchait à deux mètres de la table se trouve au-dessus de ma tête. Je dois monter sur la chaise que j’ai ramenée pour le toucher. L’écharde sous mon ongle pointe toujours vers ce dossier, même quand je retourne la main. Je ne veux plus l’enlever : je pourrai déterminer la position du dossier quand il sera hors de ma portée."
+    },
+    {
+      "voice": "Marcello",
+      "text": "Da quando è buio, in entrambe le registrazioni compaiono le stelle. Nella ripresa in cui il corpo dell'animale nascondeva la roccia, ora vedo le stelle attraverso il corpo; nell'altra non le vedo. Ho dato i due apparecchi al capitano e gli ho chiesto di fermare la nave. Vorrei che ci fosse almeno un uomo a bordo che abbia guardato giù senza sapere che cosa cercare."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Desde que escureceu, o tecido deixou de fazer barulho. Agora ouço, junto à prateleira, a respiração de uma mulher. A cliente telefonou para dizer que finalmente não ouve nada do depósito e que já posso juntar as duas partes. Não lhe contei o que passei a ouvir."
+    },
+    {
+      "voice": "Bruno",
+      "text": "He apoyado la cerilla en el borde de un vaso y he retirado la mano. Desde que ha oscurecido, la cerilla gira de vez en cuando sobre el vidrio sin que el insecto suba ni baje dentro del ámbar. Había pensado fijarla con una gota de pegamento para evitar que se cayera. Ahora voy a dejarla suelta: quizás el insecto pueda desplazarla."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "Today the Hall is a planet whose equator is the edge of a single very long musical instrument. I am playing it from beneath the crust. I have just heard a note from a region where my hands cannot reach."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have stopped playing. A melody continues to sound in the planet's mantle. I can hear the distance between notes change in different directions. I am curious about the one creature in the deep whose movement never coincides with a note."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have discovered that the instrument is not the entire circumference. A small part of it is the orbit of a satellite. I watch the satellite disappear behind the planet and, for the first time, I cannot hear the melody, but I can hear somebody breathing."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I hear the breathing become irregular, but I cannot tell if the creature is sleeping or laughing. I rotate the planet so that the satellite stays hidden. The planet's inhabitants can now see a night sky where it has always been day."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The inhabitants have begun to sing in the new darkness. Some have noticed the absence of the old instrument; others have never heard it. I let the satellite return, but I do not resume playing. I want to hear how the two voices meet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Stavroguine",
+      "text": "I shall buy a ticket to one of the cities, without asking which one is closer to the chair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bruno",
+      "text": "I would like the night worker to choose a new place for the door, if that happens."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raskólnikov",
+      "text": "Perhaps she will telephone tomorrow to tell you what she hears now."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello",
+      "text": "I would apply if I could forget what you told me about the animal."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Raskólnikov",
+        "lang": "pt",
+        "line": "Ao funcionário do turno da manhã: o guarda-chuva está pronto para entrega. Se a respiração continuar junto à prateleira vazia, não telefone para verificar se coincide com a da cliente. O recibo permite localizar o guarda-chuva, não a mulher.",
+        "translation": "To the employee on the morning shift: the umbrella is ready for collection. If the breathing continues beside the empty shelf, do not telephone to check whether it coincides with the customer's. The receipt allows you to locate the umbrella, not the woman."
+      },
+      {
+        "id": "P2",
+        "voice": "Bruno",
+        "lang": "nl",
+        "line": "Voor de nachtdienst: als het luciferhoutje op de vloer ligt, laat het daar liggen. Ligt het voor de deur, bel mij dan; ik laat de deur verplaatsen.",
+        "translation": "For the night shift: if the matchstick is lying on the floor, leave it lying there. If it is lying in front of the door, call me; I will have the door moved."
+      },
+      {
+        "id": "P3",
+        "voice": "Marcello",
+        "lang": "nl",
+        "line": "Gezocht: iemand die elf minuten over de reling naar beneden wil kijken. Het loon wordt vooraf uitbetaald en hoeft niet te worden terugbetaald als u niets ziet. De kapitein mag u niet vertellen waarom het schip stilligt. U kunt dit werk maar één keer doen.",
+        "translation": "Wanted: someone who wants to look down over the railing for eleven minutes. The wages are paid in advance and need not be paid back if you see nothing. The captain may not tell you why the ship is stationary. You can do this work only once."
+      },
+      {
+        "id": "P4",
+        "voice": "Stavroguine",
+        "lang": "fr",
+        "line": "Devis demandé pour un siège à installer sous un dossier de chaise qui s’éloigne actuellement de la planète. Pour les deux relevés nécessaires, je me rendrai dans deux villes différentes où l’on photographiera mon pouce en gros plan. Prière de chiffrer séparément la fabrication du siège et le rendez-vous avec le dossier.",
+        "translation": "Estimate requested for a seat to be installed beneath a chair back that is currently moving away from the planet. For the two necessary measurements, I will go to two different cities where my thumb will be photographed in close-up. Please quote separately for the manufacture of the seat and the rendezvous with the chair back."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Stavroguine",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bruno",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Raskólnikov",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marcello",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "nl",
+  "line": "Voor de nachtdienst: als het luciferhoutje op de vloer ligt, laat het daar liggen. Ligt het voor de deur, bel mij dan; ik laat de deur verplaatsen.",
+  "translation": "For the night shift: if the matchstick is lying on the floor, leave it lying there. If it is lying in front of the door, call me; I will have the door moved."
+}
