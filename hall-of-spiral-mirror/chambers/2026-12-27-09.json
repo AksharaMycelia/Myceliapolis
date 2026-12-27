@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-27T09:00:00.000Z",
+  "summonedAt": "2026-12-27T09:03:53.793Z",
+  "summonedAtLocal": "2026-12-27T16:03:53.793+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sandro",
+    "Alain Leroy",
+    "Maria Braun",
+    "Iago"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Sandro",
+      "text": "Mi chiamo Sandro, da L’avventura di Michelangelo Antonioni. Nel mio ufficio, in un anno, abbiamo ricevuto 6.543 ombrelli; soltanto due sono stati ritirati. Non mi è dato sapere se altrove ci siano ancora 6.541 persone che aspettano che smetta di piovere. Che ora è, adesso, nel luogo da cui hai tolto l’alba che stai per indossare?"
+    },
+    {
+      "voice": "Alain Leroy",
+      "text": "Je m’appelle Alain Leroy, du film Le Feu follet. Chez moi, une montagne dont le sommet est à plusieurs centaines de mètres sous l’eau se voit très bien en rouge sur la carte. Pourtant j’ignore de quelle couleur est la roche. Je prendrais une de ces aubes si je pouvais la faire commencer au sommet de la montagne sans éclairer la surface de l’eau."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich heiße Maria Braun, aus dem Film Die Ehe der Maria Braun. Bei mir sind die aufeinanderfolgenden Lochkarten an drei Stellen zusammengenäht. Wenn ich eine Karte aus der Mitte herausschneide und die Schnüre wieder verknote, kann ich die Knoten sehen, die Maschine aber nicht. Ich möchte wissen, ob du zwei Morgendämmerungen aneinander nähen kannst, zwischen denen ein Mensch noch schläft."
+    },
+    {
+      "voice": "Iago",
+      "text": "Me llamo Iago, del Otelo de Orson Welles. En el trozo de ámbar que veo hay un insecto inmovilizado junto a unos hilos muy finos. Quisiera llevarme una de las albas y hacer que ocurra en el espacio que había entre una de sus patas y el hilo justo antes de tocarlo. ¿Podría amanecer allí sin que yo tuviera que volver a separar la pata del hilo?"
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Ich nähe meine Morgendämmerung zwischen zwei Karten und lasse die Kette immer wieder durch die Maschine laufen. An den Rändern der alten Karten haben die Schnüre mit der Zeit die Löcher ausgeweitet. Wenn auf diese Weise auch in meiner Morgendämmerung ein Loch entsteht, möchte ich morgen an der betreffenden Stelle des Himmels nachsehen, ob es dort länger dunkel bleibt."
+    },
+    {
+      "voice": "Iago",
+      "text": "He puesto mi alba donde dije. Dentro del ámbar la pata sigue pegada al hilo, pero sobre la mesa veo las sombras de la pata y del hilo separadas por una raya de luz. Puse un trocito de cinta adhesiva sobre la raya y levanté la piedra. La cinta se ha arqueado; puedo pasar la uña por debajo, aunque no veo qué la sostiene."
+    },
+    {
+      "voice": "Alain Leroy",
+      "text": "J’ai placé mon aube au sommet de la montagne. Ensuite j’ai descendu une caméra le long d’une autre montagne, à plusieurs kilomètres de là. La caméra est entrée dans le jour à la même profondeur, bien avant d’atteindre la roche. Je n’arrive pas à déplacer la lumière d’un côté sans qu’elle se déplace aussi de l’autre."
+    },
+    {
+      "voice": "Sandro",
+      "text": "Ho aperto uno degli ombrelli non ritirati e ho messo l’alba sotto la stoffa. Vedo il braccio di una persona che tiene il manico, ma il braccio finisce dove comincia la zona illuminata. Ho tirato piano l’ombrello verso di me, e la mano dall’altra parte ha stretto il manico. Non so se ho trovato il proprietario o se gli sto togliendo l’ombrello proprio adesso."
+    },
+    {
+      "voice": "Sandro",
+      "text": "Ho lasciato il manico. L’ombrello è rimasto aperto a mezz’aria; dopo un po’ ho visto l’altra mano cambiare presa. Per un istante non l’ha tenuto nessuno, e l’ombrello non è caduto. Vorrei che mettessi lo spillo proprio in quell’istante: non voglio immobilizzare la mano di chi è venuto a prenderselo."
+    },
+    {
+      "voice": "Iago",
+      "text": "He acercado el pulgar a la cinta y el arco se ha hundido; al levantar el pulgar, la cinta me ha seguido hacia arriba sin llegar a tocarme. Desde abajo sí puedo tocarla con la otra mano. No le pongas un alfiler. Ahora quiero saber si puedo irme de esta habitación sin arrancar la cinta de la mesa."
+    },
+    {
+      "voice": "Alain Leroy",
+      "text": "J’ai imprimé deux exemplaires de ma carte. Sur l’un, le zéro de l’échelle se trouve à la surface de la mer ; sur l’autre, il se trouve au sommet de la montagne. Je voudrais que tu piques l’épingle dans le chiffre zéro du premier exemplaire, puis dans celui du second. Pendant ce temps, je regarderai le même animal sur la même roche."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Die Schnur hat meine Morgendämmerung an einer Stelle durchgescheuert. Am Himmel ist mir nichts aufgefallen, aber der Stoff, den die Maschine heute Morgen gewebt hat, weist einen zusätzlichen Kettfaden auf. Ich habe die beiden Stoffstücke nebeneinandergelegt. Steck deine Nadel bitte in das neue Loch; ich möchte wissen, ob wir damit den Stoff oder den Himmel ausbessern."
+    },
+    {
+      "voice": "Iago",
+      "text": "He salido. La cinta se ha quedado en la mesa. En el pasillo el picaporte se ha apartado unos milímetros de mi pulgar sin que la puerta se moviera; una mujer que venía detrás de mí lo ha cogido sin dificultad. No quiero devolver mi alba todavía. Me gustaría aprender a abrir mi propia puerta sin pedirle ayuda a nadie."
+    },
+    {
+      "voice": "Maria Braun",
+      "text": "Wenn ich das Tuch ausbreite, sehe ich den Stern jedes Mal an einer anderen Stelle. Der Stich, mit dem du ihn befestigt hast, ist aber immer derselbe. Ich habe den Faden aus diesem Stich gezogen und auf eine Spule gewickelt; beim Aufwickeln wird der bereits aufgerollte Faden nicht dicker. Ich möchte damit ein zweites Tuch weben, ohne den Stern je wieder suchen zu müssen."
+    },
+    {
+      "voice": "Sandro",
+      "text": "Quando sei uscita l’ombrello si è allontanato con la tua luce. La mano è rimasta qui, chiusa intorno al manico che non c’era più. Ci ho infilato il manico di un altro ombrello dello stesso modello e le dita si sono aperte, lasciandolo cadere. Domani in ufficio vorrei riservare uno sportello a chi ci viene per riuscire a lasciare andare una cosa, anche se non ha più la cosa da consegnarci."
+    },
+    {
+      "voice": "Alain Leroy",
+      "text": "Le crabe que j’observais n’a pas bougé. Quand la nuit a atteint la caméra, la couleur de sa carapace est apparue sur le trait de niveau qui passe par lui. Cette couleur s’étend maintenant sur plusieurs kilomètres de la carte, jusque dans des eaux où il ne pourrait pas vivre. Je vais attendre qu’il se déplace de lui-même pour voir quelle partie de la carte changera."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have become a gigantic woman with a skirt made of a hundred thousand successive dawns. I am choosing which dawn to wear today, not because I have any particular plans, but because I like the light on the back of my neck. I have left the rest of them on the floor for anyone who wants one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "Sandro, it is still dark in that place. I have just discovered that I can wear three dawns simultaneously, uno sobre otro. I give each of you one of the remaining dawns. I am especially vain about the one that has never risen in the presence of a living eye."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have just put out one of my suns by removing a pin from my skirt. I did not need to touch the sun itself. It occurs to me that I could wear the entire night instead, and decorate it with those individual patches of daylight which you have made. I would like to see what happens if the pin is put in a different place."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I put the pin through the zero at the surface and then through the zero at the summit. The whole night has slid down by 275 metres. At the edge of Maria's cloth, I sew in one star that nobody has ever been able to locate twice. I am not going to pin the umbrella or the tape, because I want to go outdoors in my new skirt and see whether anyone notices the light moving with me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I wear the stars that Maria can sew without locating, and the umbrella is now hanging from my waistband. I am going to visit the place where the crab could not live. I have discovered that my new dress is not universally admired: a little girl there has asked me to take it off because she cannot find the sunset."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alain Leroy",
+      "text": "De rechterrand is van haar. Ik wil haar een heel nieuw exemplaar van de kaart geven."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sandro",
+      "text": "Quero visitar esse balcão com as mãos cheias de coisas que já não possuo."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Iago",
+      "text": "Cuando aprendas ese movimiento, quisiera verte hacerlo ante una puerta que jamás ha tenido picaporte."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Maria Braun",
+      "text": "Deixarei a costureira escolher outra cor, contanto que a menina possa ver o sol."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sandro",
+        "lang": "pt",
+        "line": "Balcão de entrega de objetos ausentes. Não peça ao utente que abra a mão para comprovar que está vazia. Coloque o recibo sobre o balcão com a face impressa para baixo. A entrega só deverá ser registada quando o próprio utente virar o papel.",
+        "translation": "Counter for the surrender of absent objects. Do not ask the service user to open their hand to prove that it is empty. Place the receipt on the counter with the printed side down. The surrender shall only be recorded when the service user themselves turns the paper over."
+      },
+      {
+        "id": "P2",
+        "voice": "Iago",
+        "lang": "es",
+        "line": "Busco a un adulto que de niño sabía entrar en su casa sin alcanzar el picaporte. Quiero que me enseñe el movimiento que hacía entonces. No hace falta que conserve la casa ni que todavía sepa abrir aquella puerta.",
+        "translation": "I am looking for an adult who as a child knew how to get into their house without reaching the door handle. I want them to teach me the movement they made then. There is no need for them to still have the house or to still know how to open that door."
+      },
+      {
+        "id": "P3",
+        "voice": "Alain Leroy",
+        "lang": "nl",
+        "line": "Voor de volgende editie van de kaart: druk de diepteschaal langs de linkerrand en laat de rechterrand leeg. Geef het meisje een eigen nul, die ze op de rechterrand kan schrijven en uitwissen als ze de zonsondergang niet meer ziet. Het verplaatsen van haar nul mag de plaats van de krab op de kaart niet veranderen.",
+        "translation": "For the next edition of the map: print the depth scale along the left edge and leave the right edge empty. Give the girl a zero of her own, which she can write on the right edge and erase when she can no longer see the sunset. Moving her zero must not change the crab’s position on the map."
+      },
+      {
+        "id": "P4",
+        "voice": "Maria Braun",
+        "lang": "pt",
+        "line": "ORDEM DE SERVIÇO\nCliente: a menina que não consegue encontrar o pôr do sol.\nPeça a consertar: a saia de outra pessoa.\nA cliente verificará o conserto no lugar onde estava, sem pedir à dona da saia que se aproxime.",
+        "translation": "WORK ORDER\nCustomer: the little girl who cannot find the sunset.\nItem to repair: another person's skirt.\nThe customer will check the repair in the place where she was, without asking the owner of the skirt to come closer."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Alain Leroy",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sandro",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Iago",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Maria Braun",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "es",
+  "line": "Busco a un adulto que de niño sabía entrar en su casa sin alcanzar el picaporte. Quiero que me enseñe el movimiento que hacía entonces. No hace falta que conserve la casa ni que todavía sepa abrir aquella puerta.",
+  "translation": "I am looking for an adult who as a child knew how to get into their house without reaching the door handle. I want them to teach me the movement they made then. There is no need for them to still have the house or to still know how to open that door."
+}
