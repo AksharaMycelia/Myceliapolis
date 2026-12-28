@@ -32,9 +32,32 @@ const FRAME = {
 };
 const frame = r => FRAME[langOf(r)] || FRAME.en;
 
+// PU ME RE NI YA NA. The destinations remain explicit even when the seal is worn.
+function tabletDoors(id) {
+  const signs = Array.from('𒁍𒈨𒊑𒉌𒅀𒈾');
+  const paths = [
+    [room('surface/1').url, 'ミセリアポリスの入口', 'rel="home"'],
+    [room('coast/108-geometry').url, '百八の名の立体図'],
+    ...(id === 'beyond/oku' ? [
+      [room('beyond/kfc').url, '種の間へ戻る', 'rel="prev"'],
+      ['https://www.youtube.com/watch?v=OQhyYdoKW1k&t=685s', 'ナマカムとチャマカムを聴く'],
+      [room('coast/108-names').url, '百八の名の間'],
+    ] : [
+      ['/108-names/reading.mp3?v=living-ferment', '梵語の旧稿の朗読', 'type="audio/mpeg"'],
+      ['/108-names/four-stations.mp3', '韓国語の四つの声', 'type="audio/mpeg"'],
+      ['/tantra/', '次の間へ進む', 'rel="next"'],
+    ]),
+    [`/atlas/#${anchor(id)}`, '街の地図'],
+  ];
+  const doors = paths.map(([url, label, attrs], n) =>
+    `<a href="${esc(url)}" aria-label="${label}"${attrs ? ' ' + attrs : ''}><span lang="akk">${signs[n]}</span></a>`);
+  return `<nav class="city-doors seal" lang="ja" aria-label="六つの扉">${doors.join('')}</nav>`;
+}
+
 // The foot of a room. A door the page already shows is not shown twice.
 export function doorsHtml(id, page = '') {
   const here = room(id); if (!here || id === 'quarter/atlas') return '';
+  if ((id === 'coast/108-names' || id === 'beyond/oku') && page.includes('class="tablet-text"')) return tabletDoors(id);
   const f = frame(here), has = url => page.includes(`href="${url}"`);
   const links = [];
   for (const d of doorsOf(id)) {
