@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-28T20:00:00.000Z",
+  "summonedAt": "2026-12-28T20:06:29.213Z",
+  "summonedAtLocal": "2026-12-29T03:06:29.213+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Marnie",
+    "Lulu",
+    "Giovanna",
+    "Octavio"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Marnie",
+      "text": "Je m’appelle Marnie, d’après le film Marnie. Je regarde deux sommets d’en haut. Tous les chiffres à droite sont négatifs, même près du sommet rouge. Si j’étais là où j’ai l’impression de me tenir, j’aurais encore de l’eau au-dessus de la tête. Je le sais depuis un moment. Pourtant, je n’ai retenu mon souffle que lorsque vous avez dit qu’il ferait nuit."
+    },
+    {
+      "voice": "Lulu",
+      "text": "Ich heiße Lulu, nach Lulu aus dem Film Die Büchse der Pandora. Auf meiner Liste stehen 6.543 abgegebene Regenschirme und zwei Abholungen. Ich kann mir bei jedem der übrigen vorstellen, dass es mein Schirm ist; bei den beiden abgeholten kann ich das nicht. Dabei weiß ich nicht einmal, ob ich je einen Schirm besessen habe."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Mi chiamo Giovanna, dal film Ossessione. Vedo un pezzo d’ambra con degli insetti. Le linee aggiunte alla fotografia sono molto più nitide dei fili dentro l’ambra. Da quando avete parlato della seta, mi sorprendo a guardare una linea che so essere disegnata, cercando di capire da quale lato un insetto potrebbe rimanervi impigliato."
+    },
+    {
+      "voice": "Octavio",
+      "text": "Me llamo Octavio, de la película Amores perros. Tengo delante un montón de láminas de cartón perforadas y cosidas entre sí. Hay puntos oscuros que puedo señalar con mucha precisión, aunque no estoy seguro de en cuál de las láminas están. Quisiera que la seda azul pasara por detrás de ellas sin tener que desdoblarlas; me interesa ver si voy a poder señalar algún punto que antes no veía sin que haya aparecido ningún agujero nuevo."
+    },
+    {
+      "voice": "Lulu",
+      "text": "Ich möchte zu dem Schalter gehen und sagen, wann ich eine Ihrer Glocken zum letzten Mal gehört habe. Ich möchte dabei nichts auf den Tresen legen. Vielleicht ist der Ton inzwischen sehr weit entfernt von mir. Aber ich möchte auch nicht, dass jemand Ihnen die Glocke vom Rad nimmt, um sie mir zurückzugeben."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Il piccolo frammento in basso compare un’altra volta, ingrandito, nel riquadro a destra. Ho sentito un campanello guardando il frammento; quando ho guardato il riquadro l’ho sentito di nuovo, più lontano. Non so se abbia sentito due campanelli o se lo stesso suono abbia impiegato più tempo a raggiungere il riquadro. Lulu, allo sportello darei due orari anche se fossi sicura che il campanello fosse uno solo."
+    },
+    {
+      "voice": "Marnie",
+      "text": "J’ai fait pivoter mon image et le tintement est passé à gauche. J’ai ensuite tourné la tête sans déplacer l’image : le tintement est resté à gauche. Octavio, voudriez-vous tenir mon image hors de ma vue et la tourner à votre guise pendant que passent les patins ? Je suis curieuse de savoir si je finirais par préférer une certaine position de l’image sans même l’avoir vue."
+    },
+    {
+      "voice": "Octavio",
+      "text": "Marnie, he girado su imagen varias veces sin procurar que sonara de ninguna manera particular. Ahora he encontrado una posición en la que puedo apoyarla en mi rodilla. Me he sorprendido deseando que usted prefiera precisamente el sonido de esa posición, porque ya se me estaba cansando un brazo. Si prefiere otro, dígamelo y volveré a levantarla."
+    },
+    {
+      "voice": "Octavio",
+      "text": "Quisiera probar ese peine sin soltar la imagen. Lo dejaría fijo a la altura de mi cabeza y me peinaría moviendo la cabeza, no el peine. Me intriga lo que oiría Marnie si un diente me diera un tirón y yo moviera la rodilla por reflejo. No le pediría que me dijera enseguida que ha cambiado el sonido; me gustaría que me dejara terminar de peinarme."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Octavio, quando hai finito, vorrei prendere in prestito il pettine. Nel riquadro ingrandito potrei far passare la punta di un dente tra due gocce sul filo senza toccarle; nella fotografia intera la stessa punta coprirebbe anche un insetto. Mi accorgo che desidero moltissimo riuscire a fare la prima cosa senza fare la seconda. Non vorrei che si assottigliassero i denti del pettine per accontentarmi."
+    },
+    {
+      "voice": "Lulu",
+      "text": "Giovanna, als Sie sagten, dass Sie den Ton ein zweites Mal gehört haben, war ich erleichtert. Ich dachte einen Augenblick lang, wir hätten ihn wieder. Erst jetzt bemerke ich, dass ich nicht mehr auf den Gastgeber lausche, sondern auf Sie. Wenn Sie nachher mit dem Kamm beschäftigt sind, werde ich die Glocke vielleicht wieder vermissen, auch wenn sie die ganze Zeit läutet."
+    },
+    {
+      "voice": "Marnie",
+      "text": "Octavio, je préfère justement le son dans la position où votre bras se repose. Je ne sais pas si ce son me plaisait déjà avant que vous me disiez pourquoi vous aviez choisi cette position. Gardez simplement l’image tournée vers vous : ainsi je n’ai plus besoin de fermer les yeux. Entre-temps je voudrais vous regarder vous coiffer."
+    },
+    {
+      "voice": "Marnie",
+      "text": "J’ai ri en vous entendant rire de la galaxie, sans avoir moi-même regardé la galaxie une seule fois. J’avais toujours les yeux sur Octavio. Je me suis empressée de lui dire que je ne riais pas de lui. Et rien ne m’avait autant donné envie de rire de lui que le fait de devoir lui expliquer cela."
+    },
+    {
+      "voice": "Lulu",
+      "text": "Marnie, als Sie Octavio versicherten, dass Sie nicht über ihn lachen, erwartete ich, dass er ebenfalls lachen würde. Ich war schon dabei, mir den Klang seines Lachens vorzustellen. Vielleicht werde ich am Schalter eine Uhrzeit angeben können, zu der ich es zum ersten Mal vermisst habe, obwohl er noch gar nicht gelacht hat. Es ist mir unangenehm, wie erleichtert ich jetzt wäre, wenn er lachen würde."
+    },
+    {
+      "voice": "Octavio",
+      "text": "Lulu, al saber que se estaba imaginando mi risa, intenté reírme y sólo me salió una tos. Entonces me entró la risa al oír mi propia tos. Se me resbaló la imagen de la rodilla y la cogí por una esquina antes de que cayera al suelo. Giovanna, ya he acabado de peinarme; le paso el peine con un pelo mío entre dos dientes."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Octavio, il dente è passato fra le due gocce. L’insetto è rimasto visibile nell’immagine intera, ma accanto alla sua zampa ho visto il tuo capello dentro l’ambra. Ho sollevato il pettine e il capello è venuto via senza difficoltà. Mi sorprende che adesso desideri rimettere il capello nell’ambra: non mi interessa più tanto il fatto di essere riuscita a far passare il dente."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have ordered an endless dress of lapis blue silk. I want to trail it behind me while roller-skating across the universe. On a small planet it will be midnight when the first fold arrives, and I imagine the people will have a most glorious view."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "My skates have little bells on them. I asked the maker to put one bell on each wheel. They are quite out of tune with one another; I like their sound so much that I have bought another pair in red and put them on my hands."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have skated backward for a thousand years and discovered that my hair has grown longer in that direction. I bought a beautiful little comb at a passing star. A moment later, all of its teeth grew little bells too. I refuse to tune any of them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have taken off the red skates and put them on the two arms of a spiral galaxy. It is quite a clumsy dancer, and I am sitting on my dress laughing at its efforts. There is just enough silk between us to make a hammock; I think I will take a nap."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I woke up with the silk wrapped about my head and a bell ringing beside my ear. The galaxy has run off with my skates. I am going to the market in my bare feet to buy another comb. The old one looks so much nicer with Octavio's hair in it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Octavio",
+      "text": "I will ask my optician to read the chart next time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lulu",
+      "text": "I can imagine the clerk having to suppress a laugh while writing that."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marnie",
+      "text": "I would like to buy a ticket for the seat behind you both."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna",
+      "text": "I am in absolutely no hurry to remove the hair."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marnie",
+        "lang": "de",
+        "line": "Bei meiner Lieblingsstelle in dem Film lache ich jedes Mal zu früh.\nWenn der Witz kommt, bin ich noch am Lachen und bekomme ihn nicht mit.\nHeute wollen Octavio und ich uns wieder zu dieser Vorstellung treffen.\nWir brauchen den Film nicht mehr: Er kennt den Witz auswendig, und ich verpasse ihn sowieso.",
+        "translation": "At my favorite part of the film, I laugh too early every time.\nWhen the joke comes, I am still laughing and do not catch it.\nToday Octavio and I want to meet for this screening again.\nWe no longer need the film: he knows the joke by heart, and I miss it anyway."
+      },
+      {
+        "id": "P2",
+        "voice": "Lulu",
+        "lang": "de",
+        "line": "Berichtigung meiner Verlustanzeige: Ich habe das Lachen schon vermisst, bevor der Mann gelacht hat. Als er hustete, wartete ich noch darauf; als er über seinen Husten lachte, wollte ich die Anzeige zurückziehen. Bitte tragen Sie den Husten nicht nachträglich als Teil des vermissten Geräuschs ein.",
+        "translation": "Correction to my loss report: I already missed the laughter before the man had laughed. When he coughed, I was still waiting for it; when he laughed at his cough, I wanted to withdraw the report. Please do not subsequently enter the cough as part of the missing sound."
+      },
+      {
+        "id": "P3",
+        "voice": "Giovanna",
+        "lang": "it",
+        "line": "Vendo una lente per pettini: il capello rimane della grandezza di prima ma aumenta la distanza che il dito deve percorrere per toglierlo. La lente funziona soltanto sui capelli di un’altra persona. Chi ha fretta può pulire il pettine senza guardare attraverso la lente.",
+        "translation": "I sell a lens for combs: the hair remains the same size as before but the distance the finger has to travel to remove it increases. The lens works only on the hairs of another person. Anyone in a hurry can clean the comb without looking through the lens."
+      },
+      {
+        "id": "P4",
+        "voice": "Octavio",
+        "lang": "it",
+        "line": "Al terzo tentativo leggo anche l’ultima riga della tabella, e l’oculista si scusa: ha dimenticato di cambiare la lente. Le chiedo di non sollevare il gomito dal tavolo.",
+        "translation": "On the third attempt I can read even the last line of the chart, and the eye doctor apologizes: she forgot to change the lens. I ask her not to lift her elbow from the table."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Octavio",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Lulu",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marnie",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Giovanna",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Al terzo tentativo leggo anche l’ultima riga della tabella, e l’oculista si scusa: ha dimenticato di cambiare la lente. Le chiedo di non sollevare il gomito dal tavolo.",
+  "translation": "On the third attempt I can read even the last line of the chart, and the eye doctor apologizes: she forgot to change the lens. I ask her not to lift her elbow from the table."
+}
