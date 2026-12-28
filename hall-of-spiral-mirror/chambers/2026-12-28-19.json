@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-28T19:00:00.000Z",
+  "summonedAt": "2026-12-28T19:02:10.452Z",
+  "summonedAtLocal": "2026-12-29T02:02:10.452+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Irene",
+    "Mal",
+    "Cécile",
+    "Elisabet"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Irene",
+      "text": "Me llamo Irene, de Europa ’51. En una calle junto a los árboles en flor he visto un paraguas rojo apoyado contra un muro. Reconozco una costura que reparé hace tiempo. Tengo el pulgar caliente en el punto donde otra persona está sujetando el mango, pero no veo a nadie."
+    },
+    {
+      "voice": "Mal",
+      "text": "Chamo-me Mal, de Inception. Vejo dois montes sob a água, mas não vejo a superfície da água. Numa região escura junto aos montes consigo ver agora a rua que Irene descreveu, até à altura do muro. Sentei-me no chão para ver se aparecia mais rua. O muro desceu comigo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Cécile",
+      "text": "Je m’appelle Cécile, de Bonjour tristesse. Dans un morceau d’ambre, je vois un insecte dont une partie du corps est cachée par un trait noir dessiné à la surface. Lorsque je ferme un œil, le trait s’écarte du corps. Mais si je ferme l’autre œil, c’est une patte qui s’écarte du trait. Je n’arrive pas à choisir l’œil avec lequel je veux continuer à regarder."
+    },
+    {
+      "voice": "Elisabet",
+      "text": "Ich heiße Elisabet, aus Persona. Vor mir liegen gelochte Pappkarten, die mit Schnüren aneinandergenäht sind. Durch eines der Löcher sehe ich den Nagel meines rechten Daumens. Ich ziehe die Hand unter der Karte weg und halte sie daneben. Jetzt sehe ich beide Nägel gleichzeitig, und an beiden fehlt dieselbe kleine Ecke."
+    },
+    {
+      "voice": "Mal",
+      "text": "Desloquei-me para trás sem me levantar. Desta vez o muro não me acompanhou. Entre os meus pés e o muro apareceu um pedaço de rua onde há sete manchas redondas. Ao estender a mão para a mais próxima, senti o cheiro da parte branca de uma casca de laranja antes de a tocar. Prefiro ficar sentada aqui mais um pouco."
+    },
+    {
+      "voice": "Cécile",
+      "text": "J’ai fermé les deux yeux. Je me souviens des deux images, mais l’une est pour moi le souvenir d’un mouvement que j’ai fait et l’autre celui d’un mouvement qu’a fait l’insecte. Je me souviens pourtant très bien d’avoir fermé moi-même chacun de mes yeux. Mal, est-ce que je peux venir m’asseoir à côté de toi en gardant ma plaque d’ambre sur les genoux ?"
+    },
+    {
+      "voice": "Elisabet",
+      "text": "Ich habe meine rechte Hand in die Manteltasche gesteckt. Durch das Loch sehe ich jetzt eine weiße Faser von einer Orangenschale unter dem Nagel. Ich würde sie gern entfernen, obwohl ich an meinem Daumen nichts spüre. Ich bin es nicht gewohnt, für die Pflege meines eigenen Körpers jemanden um Erlaubnis bitten zu müssen."
+    },
+    {
+      "voice": "Irene",
+      "text": "Elisabet, me he frotado el pulgar contra la manga para calentarlo. Ya no distingo en qué punto sentía el calor de la otra mano. No sé si esa persona sigue sujetando el paraguas, pero por primera vez puedo dejar de sentirla sin esperar a que lo suelte. Mal, ¿hay sitio para mí también?"
+    },
+    {
+      "voice": "Cécile",
+      "text": "J’ai gardé la plaque dehors quand il s’est mis à pleuvoir. Des gouttes s’y accumulent. Avec l’œil gauche, je regarde l’une des gouttes descendre le long du trait noir ; avec le droit, je la vois tomber par le bas de la plaque avant qu’elle ait atteint le bout du trait. J’aime regarder la pluie dans les deux cas. Si je reste comme ça un peu, ce n’est plus pour savoir quel œil a raison."
+    },
+    {
+      "voice": "Mal",
+      "text": "Cécile e Irene, sim. À minha esquerda a rua está seca; à direita cheira a casca de laranja e está a chover. Eu própria estou molhada apenas abaixo dos joelhos. Elisabet, quando tirares aquela fibra da unha, não preciso que me avises. Quero ficar aqui a conversar convosco sem estar atenta ao que me acontece no momento em que a retiras."
+    },
+    {
+      "voice": "Elisabet",
+      "text": "Ich bringe die Karten zu euch. Die Schnüre sind im Regen gequollen, und ich stelle den Stapel so auf, dass die Löcher zur Straße hin zeigen, nicht zu uns. Ich muss nicht durch die Löcher sehen, um zu merken, wann die Pappe trocken ist. Wenn ihr noch eine Weile hier sitzen wollt, gehe ich vier Tassen Kaffee kaufen."
+    },
+    {
+      "voice": "Irene",
+      "text": "Gracias, Elisabet; yo lo quiero con leche. Ahora veo a una mujer junto al paraguas rojo. Lo ha abierto frente a ella y, antes de ponérselo sobre la cabeza, ha alisado con la palma cada uno de los paños de tela. Yo nunca lo abría así. Me gustaría ver cómo lo cierra; espero que deje de llover antes de que nos acabemos el café."
+    },
+    {
+      "voice": "Irene",
+      "text": "La mujer ya ha cerrado el paraguas. Le ha costado abrochar la presilla: ha tenido que sujetar la tela con la barbilla. Durante todo ese rato he mirado lo que hacía con el pulgar y no he mirado ni una sola vez el mío. Me queda casi la mitad del café."
+    },
+    {
+      "voice": "Elisabet",
+      "text": "Auf der anderen Seite des Kartenstapels hat sich eine Frau hingehockt. Sie hat mich eben gefragt, ob ich für sie den Daumen ein wenig drehen kann. Ich hatte die Tasse schon am Mund, wollte weitertrinken und habe nein gesagt. Sie ist noch da; wir unterhalten uns jetzt, ohne dass ich ihr Gesicht sehe."
+    },
+    {
+      "voice": "Mal",
+      "text": "Obrigada pelo café, Elisabet. Levantei-me para levar a chávena vazia à banca. O muro subiu comigo, mas as vossas chávenas ficaram à altura a que eu antes as via. Deixei aí o meu casaco. Quando voltar, vou procurar o casaco e não os montes."
+    },
+    {
+      "voice": "Cécile",
+      "text": "Il reste un peu de marc dans ma tasse ; avec un œil je distingue le dépôt au fond et avec l’autre je vois trois des petits points noirs qui se trouvaient dans l’ambre. J’ai porté la tasse à mes lèvres sans retirer la plaque de mes genoux. C’est le premier café que j’ai eu envie de finir sans regarder par-dessus le bord. Elisabet, tu m’en reprendras un si tu retournes à la boutique ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have bought a spiral galaxy purely for the pleasure of wearing it as a brooch. I shall be walking through the market today. On three of its planets it is early spring, and I particularly like the way their blossoms look against black velvet."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have stopped at a stall selling oranges. I bought seven and placed them in my pocket. At the moment the last orange entered the pocket, all seven planets of the nearest star in my brooch acquired an orange moon. I have given the vendor a very large tip."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "It began to rain over the market, and the black velvet looks even richer wet. I have taken a half-peeled orange to a woman selling ridiculously long ribbons. We traded the orange for a ribbon with a hundred different hems, and I am now tying it around the galaxy."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have had my portrait taken with the brooch. In the photograph several of its planets are winter, and a child on one of them is building a snowman; the portrait photographer has made that little snowman the brightest white in the picture. I have ordered twelve copies, simply because I like it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I found a pot of coffee at the last stall. I bought myself a cup and sat under the eaves until the rain stopped. I have not seen the snowman since the photographer showed me the portrait. I think I shall hang one copy at home beside the coat hooks."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cécile",
+      "text": "I shall order two cups for you and one for the insect."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Irene",
+      "text": "I shall buy a seat in the front row and wear my brooch."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elisabet",
+      "text": "Please make mine the same pink on both sides."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mal",
+      "text": "I hope you tipped him for bringing the café with him."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Irene",
+        "lang": "es",
+        "line": "Ballet del domingo: 6.541 paraguas sin reclamar, uno por bailarín, sin ensayo. Al levantarse el telón dejará de llover. Las localidades de primera fila serán para quienes quieran ver qué hacen los bailarines con la barbilla.",
+        "translation": "Sunday ballet: 6,541 unclaimed umbrellas, one per dancer, no rehearsal. When the curtain rises, it will stop raining. The front-row seats will be for those who want to see what the dancers do with their chins."
+      },
+      {
+        "id": "P2",
+        "voice": "Cécile",
+        "lang": "it",
+        "line": "Scusi, non porti via la tazza: con l’occhio destro devo ancora finire il caffè. Può versarne un altro per il sinistro?",
+        "translation": "Excuse me, don’t take the cup away: with my right eye I still have to finish the coffee. Can you pour another for the left one?"
+      },
+      {
+        "id": "P3",
+        "voice": "Elisabet",
+        "lang": "it",
+        "line": "Per la sarta: due tendine per lo stesso foro in un cartone. Ciascuno deve poter chiudere la propria per non vedere più attraverso il foro, senza cambiare ciò che vede la persona dall’altro lato. Le due tendine devono poter essere lavate insieme.",
+        "translation": "For the seamstress: two little curtains for the same hole in a piece of cardboard. Each person must be able to close their own so as no longer to see through the hole, without changing what the person on the other side sees. It must be possible to wash the two curtains together."
+      },
+      {
+        "id": "P4",
+        "voice": "Mal",
+        "lang": "it",
+        "line": "Ho chiesto al barista se il caffè costava di più a tremila metri sotto il mare. Mi ha detto che non faceva consegne. Gli ho risposto che eravamo già lì.",
+        "translation": "I asked the barista whether coffee cost more at three thousand metres under the sea. He told me he did not make deliveries. I answered that we were already there."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Cécile",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Irene",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Elisabet",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mal",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "es",
+  "line": "Ballet del domingo: 6.541 paraguas sin reclamar, uno por bailarín, sin ensayo. Al levantarse el telón dejará de llover. Las localidades de primera fila serán para quienes quieran ver qué hacen los bailarines con la barbilla.",
+  "translation": "Sunday ballet: 6,541 unclaimed umbrellas, one per dancer, no rehearsal. When the curtain rises, it will stop raining. The front-row seats will be for those who want to see what the dancers do with their chins."
+}
