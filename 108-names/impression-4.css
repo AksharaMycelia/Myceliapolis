@@ -1,0 +1,99 @@
+/* One text layer. The other impressions are shadows in the wallpaper. */
+.impression{
+  isolation:isolate;position:relative;box-sizing:border-box;margin:0 auto;
+  text-align:center;color:#231f12;background-color:#afa259;color-scheme:light;
+  background-image:linear-gradient(90deg,#130f07aa,transparent 12%,transparent 84%,#151304c9),
+   radial-gradient(ellipse at 41% 14%,#fffad5c4,transparent 51%),
+   linear-gradient(176deg,#5a5322 0%,#c7bc71 12%,#c1b566 55%,#675929 87%,#433819);
+  background-size:100% 100%,100% 82rem,100% 82rem;
+  box-shadow:inset 0 0 5vw #1c170e88;
+}
+body>main+.impression{margin-top:3rem}
+.impression::before,.impression::after{content:"";pointer-events:none;position:absolute;inset:0}
+.impression::before{background:url(wall-4.svg) center top/23rem auto repeat;mix-blend-mode:multiply;opacity:.77;z-index:-1}
+.impression::after{
+  background:repeating-linear-gradient(0deg,transparent 0 3px,#2018071c 3px 4px),
+  linear-gradient(90deg,transparent 0 29%,#31260819 29.15%,transparent 29.4% 71%,#26180529 71.3%,#fbfbc725 71.5%,transparent 71.7%);
+  z-index:1;
+}
+.impression .lintel{
+  overflow:hidden;position:relative;height:clamp(5.6rem,12vw,10.5rem);
+  background:linear-gradient(#17170fe6,#574e2bd1 96%,#27200f 100%);
+  box-shadow:0 .4rem .8rem #28211277;
+}
+.lintel::before{
+  content:"";position:absolute;inset:-100% -60% -5%;
+  background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 3px),#191708 10%),
+   repeating-linear-gradient(0deg,transparent 0 31.9%,#1f1c0c 32.7%,#817953 33.33%);
+  transform-origin:50% 0;transform:perspective(50vh) rotateX(-52deg);
+}
+.lintel i{
+  position:absolute;top:41%;left:44%;height:17%;width:min(36%,24rem);
+  transform:translateX(-50%) perspective(7rem) rotateX(-25deg);
+  background:linear-gradient(#fffed7 38%,#b9b076 50%,#fffdee 62%);
+  box-shadow:0 0 0 .32rem #3c3c21,0 0 1rem .45rem #fcffad98,0 0 5rem 2.4rem #e8ed9d78;
+}
+.impression .switch108{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.impression .rail{
+  position:sticky;top:.65rem;margin:1.35rem auto 0;display:flex;width:max-content;max-width:95%;
+  align-items:center;z-index:3;gap:0;font: .81rem/1.3 "Courier New",monospace;letter-spacing:.035em;
+  background:#17170ff0;color:#f3edc7;box-shadow:0 2px 6px #241c0e52;
+}
+.rail label,.rail a{color:inherit;padding:.78rem .9rem;cursor:pointer;text-underline-offset:.22em}
+.rail label::before{content:"";display:inline-block;width:.68em;height:.68em;border:1px solid;vertical-align:middle;margin-right:.64em}
+.rail label{border-right:1px solid #ffffff42}
+.switch108:focus-visible+.rail label,.rail a:focus-visible{outline:3px solid #fff9b5;outline-offset:3px}
+.switch108:checked+.rail label::before{background:currentColor;box-shadow:inset 0 0 0 2px #191910}
+.impression .tablet-text{
+  max-width:none;overflow:clip;text-align:center;margin:0 auto;padding:4rem 0;
+  font-size:clamp(1.13rem,2.08vw,1.83rem);line-height:1.66;
+  overflow-wrap:anywhere;
+}
+.impression .leaf{display:block;max-width:41em;margin:auto;padding:1em 5%;position:relative}
+.impression .leaf+.leaf{margin-top:4em}
+.impression .pause{display:block;height:1.2em}
+.impression .bird{font-weight:normal;-webkit-text-stroke:.022em}
+.impression .imprint{
+  display:block;position:relative;width:fit-content;max-width:100%;margin:.12em auto;
+  color:#241b0cce;letter-spacing:-.045em;line-height:1.48;
+  transform:translateX(-2%) rotate(-.65deg) skewX(4deg);
+  text-shadow:.08em .035em .02em #51260983,-.11em .015em .06em #0b272670,.2em .1em .13em #36200570;
+}
+.imprint:nth-child(3n+2){
+  transform:translateX(4%) rotate(.6deg) scaleY(1.22);
+  text-shadow:.42em .04em .025em #2811048a,-.06em -.05em .04em #17311d69,0 .18em .13em #312405cc;
+}
+.imprint:nth-child(5n){letter-spacing:.12em;transform:translateX(-4%) skewX(-9deg) scaleY(.85);filter:blur(.035em)}
+.imprint:nth-child(7n+4){opacity:.62;transform:translateY(.32em) rotate(1.3deg) scale(1.08,1.45);letter-spacing:-.1em}
+.imprint:nth-child(8n){text-shadow:-1.16em .19em .035em #2b1b0a8c,.055em 0 #381705aa,.33em -.06em .1em #2f221489}
+.imprint:nth-child(13n+3){transform:rotate(-1.6deg) scaleX(.85);letter-spacing:.18em}
+.leaf:nth-child(even) .imprint:nth-child(4n+2){transform:translateX(-5%) skewX(6deg) rotate(-1deg);filter:blur(.055em)}
+.impression .leaf:nth-child(3n) .imprint{color:#17130fbe}
+.impression .leaf:nth-child(3n+1){transform:rotate(.35deg)}
+.impression .leaf:nth-child(4n+2){transform:rotate(-.55deg)}
+.impression .leaf:nth-child(10) .imprint:nth-child(n+11):nth-child(-n+13){letter-spacing:0;color:#141308;text-shadow:none;transform:none;opacity:1;filter:none}
+.impression .threshold{height:10rem;position:relative;background:linear-gradient(transparent 78%,#251e10 78% 84%,#494120 84%,#201a0d)}
+.threshold::before{content:"";position:absolute;bottom:16%;left:61%;width:4.8rem;height:9.4rem;background:linear-gradient(100deg,#100f08 65%,#040504 66%);box-shadow:0 0 0 .26rem #3c361e,0 0 0 .45rem #847745}
+.threshold::after{content:"";position:absolute;bottom:16%;left:61%;width:4.8rem;height:1px;background:#fff19d;box-shadow:0 0 .55rem .06rem #eade80}
+@media (hover:hover){
+ .impression .leaf .imprint:hover{opacity:1;filter:none;text-shadow:none;transform:none;letter-spacing:normal;color:#090804}
+}
+.tablet-text ::selection{background:#fff9db;color:#12120a;text-shadow:none}
+.impression .switch108:checked~.tablet-text{background:#100f0d;color:#f4edd8;margin-top:2rem}
+.impression .switch108:checked~.tablet-text .leaf,
+.impression .switch108:checked~.tablet-text .leaf .imprint{
+ transform:none;opacity:1;filter:none;letter-spacing:normal;text-shadow:none;color:inherit;line-height:1.95;
+}
+.impression:has(.switch108:checked)::after{display:none}
+@media(max-width:42rem){
+ .impression .leaf{padding-inline:9%;transform:none}
+ .impression .imprint{line-height:1.67}
+ .impression .switch108:checked~.tablet-text .leaf{padding-inline:4%}
+}
+@media print,(forced-colors:active),(prefers-contrast:more){
+ .impression,.impression .tablet-text,.impression .leaf,.impression .imprint{
+ background:Canvas!important;color:CanvasText!important;transform:none!important;filter:none!important;
+ text-shadow:none!important;letter-spacing:normal!important;opacity:1!important;box-shadow:none!important;
+ }
+ .impression::before,.impression::after,.impression .lintel,.impression .threshold,.impression .rail,.impression .switch108{display:none}
+}

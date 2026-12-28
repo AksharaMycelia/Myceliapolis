@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="768" viewBox="0 0 432 768">
+ <defs>
+  <pattern id="v" width="36" height="48" patternUnits="userSpaceOnUse">
+   <path d="M0 -6 18 6 36 -6 M0 6 18 18 36 6 M0 18 18 30 36 18 M0 30 18 42 36 30 M0 42 18 54 36 42" stroke="#574717" fill="none" stroke-width="2.7" opacity=".33"/>
+   <path d="M0 0V48M18 0V48" stroke="#e0c792" opacity=".44"/>
+  </pattern>
+  <filter id="dust" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+   <feTurbulence baseFrequency=".49 .36" seed="108" numOctaves="3" stitchTiles="stitch" type="fractalNoise"/>
+   <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <filter id="leak" x="0" y="0" width="100%" height="100%">
+   <feTurbulence baseFrequency=".013 .006" seed="12" numOctaves="6" stitchTiles="stitch" type="fractalNoise"/>
+   <feColorMatrix values="0 0 0 0 .08 0 0 0 0 .048 0 0 0 0 .01 3.5 0 0 0 -2"/>
+  </filter>
+ </defs>
+ <path fill="url(#v)" d="M0 0H432V768H0z"/>
+ <path d="M2 0V768M430 0V768" stroke="#292417" opacity=".35"/>
+ <path d="M5 0V768" stroke="#fbebc5" opacity=".45"/>
+ <path fill="#ddd" filter="url(#dust)" opacity=".38" d="M0 0H432V768H0z"/>
+ <path filter="url(#leak)" opacity=".65" d="M0 0H432V768H0z"/>
+</svg>

@@ -975,7 +975,15 @@
       "markdown": "/md/kfc-oku.md",
       "title": "奥の間",
       "languages": [
-        "ja"
+        "ja",
+        "akk",
+        "sa",
+        "egy",
+        "zh",
+        "grc",
+        "it",
+        "fr",
+        "cs"
       ],
       "requires": "A saved rumor exchange; cookie or bearer token, valid for seven days",
       "exits": [
@@ -2462,7 +2470,15 @@
       "markdown": "/md/108-names.md",
       "title": "108 Names Room",
       "languages": [
+        "akk",
         "sa",
+        "egy",
+        "ja",
+        "zh",
+        "grc",
+        "it",
+        "fr",
+        "cs",
         "en"
       ],
       "exits": [

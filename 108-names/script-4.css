@@ -1,0 +1,10 @@
+@font-face{font-family:TabletBird;src:url(/108-names/script/bird-4.woff) format("woff");font-display:swap}
+@font-face{font-family:TabletVerse;src:url(/108-names/script/verse-4.woff) format("woff");font-display:swap}
+@font-face{font-family:TabletWedge;src:url(/108-names/script/wedge-4.woff) format("woff");font-display:swap}
+@font-face{font-family:TabletSyllable;src:url(/108-names/script/syllable-4.woff) format("woff");font-display:swap}
+@font-face{font-family:TabletSymbol;src:url(/108-names/script/symbol-4.woff) format("woff");font-display:swap}
+@font-face{font-family:TabletInk;src:url(/108-names/script/ink-4.woff) format("woff");font-display:swap}
+.tablet-text,.source[lang="mul"]{
+  font-family:TabletVerse,TabletWedge,TabletBird,TabletSyllable,TabletSymbol,TabletInk,serif;
+  font-weight:400; font-synthesis:none;
+}

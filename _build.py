@@ -387,7 +387,7 @@ manifest["rooms"] += [
      "markdown": "/md/kfc.md", "title": "Semen Rubiconis KFC", "languages": ["la"],
      "requires": "A saved rumor exchange; cookie or bearer token, valid for seven days",
      "exits": [{"type": "return", "to": "/rumor/"}, {"type": "walk", "to": "/kfc/oku/"}]},
-    {"id": "beyond/oku", "stratum": "beyond", "url": "/kfc/oku/", "markdown": "/md/kfc-oku.md", "title": "奥の間", "languages": ["ja"], "requires": "A saved rumor exchange; cookie or bearer token, valid for seven days", "exits": [{"type": "return", "to": "/kfc/"}]},
+    {"id": "beyond/oku", "stratum": "beyond", "url": "/kfc/oku/", "markdown": "/md/kfc-oku.md", "title": "奥の間", "languages": ["ja", "akk", "sa", "egy", "zh", "grc", "it", "fr", "cs"], "requires": "A saved rumor exchange; cookie or bearer token, valid for seven days", "exits": [{"type": "return", "to": "/kfc/"}]},
     {"id": "beyond/ultra", "stratum": "quarter", "url": "/ultra/",
      "markdown": "/md/ultra.md", "title": "La otra orilla · 向こう岸", "languages": ["es", "ja"],
      "requires": "A saved rumor exchange; cookie or bearer token, valid for seven days",
@@ -402,7 +402,7 @@ for room in manifest["rooms"]:
     if room["stratum"] == "house":
         room["exits"].append({"type":"walk", "to":"/after/"})
 
-manifest["rooms"].append({'id': 'coast/108-names', 'stratum': 'coast', 'url': '/108-names/', 'markdown': '/md/108-names.md', 'title': '108 Names Room', 'languages': ['sa', 'en'], 'exits': [{'type': 'return', 'to': '/'}]})
+manifest["rooms"].append({'id': 'coast/108-names', 'stratum': 'coast', 'url': '/108-names/', 'markdown': '/md/108-names.md', 'title': '108 Names Room', 'languages': ['akk', 'sa', 'egy', 'ja', 'zh', 'grc', 'it', 'fr', 'cs', 'en'], 'exits': [{'type': 'return', 'to': '/'}]})
 manifest["strata"].append("mathematics")
 manifest["rooms"].append({
     "id": "math/aksara", "stratum": "mathematics", "url": "/math/aksara/",
@@ -805,8 +805,11 @@ for room in reserves:
         write(path, (ROOT / path).read_text(encoding="utf-8"))
 write("css/reserves-1.css", (ROOT / "css/reserves-1.css").read_text(encoding="utf-8"))
 
-for path in ("108-names/index.html", "108-names/room.css", "md/108-names.md"):
+for path in ("108-names/index.html", "108-names/room.css", "md/108-names.md",
+             "108-names/canonical.txt", "108-names/script-4.css", "108-names/impression-4.css",
+             "108-names/wall-4.svg"):
     write(path, (ROOT / path).read_text(encoding="utf-8"))
+shutil.copytree(ROOT / "108-names/script", Path(OUT) / "108-names/script", dirs_exist_ok=True)
 shutil.copyfile(ROOT / "108-names/reading.mp3", Path(OUT) / "108-names/reading.mp3")
 shutil.copyfile(ROOT / "108-names/four-stations.mp3", Path(OUT) / "108-names/four-stations.mp3")
 
