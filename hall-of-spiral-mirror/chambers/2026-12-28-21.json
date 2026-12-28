@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-28T21:00:00.000Z",
+  "summonedAt": "2026-12-28T21:00:26.441Z",
+  "summonedAtLocal": "2026-12-29T04:00:26.441+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Marcello Clerici",
+    "Iris Chase",
+    "Judy Barton",
+    "Gerd Wiesler"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Marcello Clerici",
+      "text": "Mi chiamo Marcello Clerici, dal film Il conformista. Vorrei una fetta di luna abbastanza spessa da poterla guardare di taglio. Vorrei vederla mentre qualcun altro la addenta, dal punto in cui è ancora intatta. Ho paura di mettere la lingua in quel punto e non poter più vedere quello che accade."
+    },
+    {
+      "voice": "Iris Chase",
+      "text": "Me llamo Iris Chase, de la novela El asesino ciego. Debajo de la mesa he encontrado un bolso que perdí hace años. Reconozco la quemadura del forro. Hay azúcar dentro, y debajo del azúcar hay un sobre con dientes de leche y el nombre de una niña que no conozco. Pensaba vaciar el bolso para volver a usarlo, pero ahora no quiero que se caiga ni un diente."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Judy Barton",
+      "text": "Je m'appelle Judy Barton, du film Sueurs froides. Je reconnais sous le sucre le sommet d'une montagne que je voyais autrefois entièrement sous l'eau. L'hôte a passé le rouleau dessus ; elle ne dépasse plus, mais j'ai toujours quatre mille mètres à descendre pour atteindre son pied. Je viens de poser mes deux index sur le plat, côte à côte, et l'un d'eux a commencé à perdre toute sensibilité à cause du froid."
+    },
+    {
+      "voice": "Gerd Wiesler",
+      "text": "Ich heiße Gerd Wiesler, aus dem Film Das Leben der Anderen. Vor mir liegen meine gelochten Kartons, noch mit ihren drei Schnürungen. Ich habe ein wenig Puderzucker aus einem Loch geblasen und darin meinen Fingernagel gesehen. Meine Hand lag auf derselben Seite des Kartons wie mein Mund. An der Unterseite war nichts zu fühlen."
+    },
+    {
+      "voice": "Gerd Wiesler",
+      "text": "Marcello, wenn Sie möchten, können Sie mir beim Essen zusehen. Ich habe eine Sichel mit Marmelade genommen. Bei jeder Bewegung meines Kiefers wird einer meiner Kartons umgeblättert, auch wenn ich nur auf die Marmelade beiße. Ich bin noch nicht satt, aber im jetzigen Karton sehe ich nur noch die Hälfte meines Fingernagels."
+    },
+    {
+      "voice": "Judy Barton",
+      "text": "J'ai pris un des croissants sans confiture et l'ai appuyé contre ma joue. Je sens un peu de sucre sur la joue, mais de l'autre côté de ma tête j'ai la sensation très nette de l'eau qui entre dans mon oreille. Marcello, il y a encore de l'eau contre la tranche de ce croissant, pour moi du moins. J'entends Gerd mâcher beaucoup mieux en tournant cette oreille vers lui."
+    },
+    {
+      "voice": "Iris Chase",
+      "text": "Mientras Gerd masticaba he oído a una mujer decir «no te lo tragues». El sonido venía del bolsillo del bolso donde antes guardaba las monedas. He reconocido mi propia voz, pero no recuerdo haberle dicho eso a nadie. Me resulta más desagradable oírme decirlo por segunda vez que la primera."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Gerd, nella parte della fetta che è ancora fuori dalla tua bocca vedo una fila di bollicine. A ogni morso si spostano tutte tranne due, che rimangono vicinissime senza toccarsi. Mi sono accorto che aspettavo che tu schiacciassi proprio quelle due. Mi dispiace aver cominciato a desiderare il tuo prossimo morso così tanto. Non ti dirò dove sono."
+    },
+    {
+      "voice": "Gerd Wiesler",
+      "text": "Marcello, ich hatte vor, Ihnen sofort zu antworten, und habe deshalb den Bissen ausgespuckt. Dabei wurde kein Karton umgeblättert. Als ich Ihnen dann zuhörte, wurde einer umgeblättert, obwohl mein Mund leer war. Ich habe den angebissenen Rest der Sichel eingepackt. Vom Kuchen möchte ich trotzdem ein Stück."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Gerd, ho voltato la testa nel momento in cui hai sputato. Quel boccone, che prima desideravo tanto poter osservare da vicino, è adesso a pochi centimetri da me e provo disgusto all'idea di cercarvi le due bollicine. Ho mangiato con molto piacere delle fragole senza chiedermi che cosa contenessero. Se vuoi farmi posto, vengo a mangiare la torta accanto a te invece che di fronte."
+    },
+    {
+      "voice": "Iris Chase",
+      "text": "Marcello, cuando fui a preguntar por mi bolso no dije nada de la quemadura. Esperaba que alguien me hablara de ella primero. He vuelto a cerrar el sobre sin contar los dientes. Quiero que, si viene la niña, pueda hablarme de ellos y decirme algo que yo no sepa."
+    },
+    {
+      "voice": "Judy Barton",
+      "text": "Pendant que Gerd parlait à Marcello, j'entendais encore dans l'eau le bruit de ses dents sur le croissant. J'ai même entendu sa voix et les dents en même temps, alors que je voyais que sa bouche était vide. Je n'ai plus envie de rapprocher mon oreille de lui. Je voudrais manger une part de gâteau et entendre, quelques secondes après avoir avalé, le bruit que j'ai fait."
+    },
+    {
+      "voice": "Gerd Wiesler",
+      "text": "Marcello, setzen Sie sich. Ich habe die Kartons vom Stuhl genommen und unter den Tisch gestellt. An einer Stelle habe ich mit dem Daumen zwei übereinanderliegende Löcher zugehalten. Als ich die Hand zurückzog, hatte ich Sahne am Daumen, obwohl ich noch keinen Kuchen auf meinem Teller habe. Ich habe sie abgeleckt; sie hat mir geschmeckt."
+    },
+    {
+      "voice": "Iris Chase",
+      "text": "Al comer la tarta he sentido que alguien me limpiaba una comisura de la boca con el pulgar. He dicho «gracias» y esta vez no he reconocido mi propia voz. No veo a la persona que me ha limpiado. Me he dejado un poco de nata en la otra comisura."
+    },
+    {
+      "voice": "Marcello Clerici",
+      "text": "Mi sono seduto accanto a Gerd e alzando la forchetta ho sentito la stoffa della sua manica contro il gomito. Ho abbassato la forchetta e ho continuato a sentirla, anche dopo che lui ha allontanato il braccio. A un certo punto il contatto è cessato e mi è venuto spontaneo alzare gli occhi per vedere se Gerd si fosse alzato. Era ancora lì, stava mangiando. Ho preso un'altra fetta."
+    },
+    {
+      "voice": "Judy Barton",
+      "text": "J'ai mangé avec les doigts, comme l'hôte. Quelques secondes après avoir avalé, j'ai entendu très distinctement, dans l'oreille mouillée, une cuillère heurter mes dents. Je n'avais pas de cuillère et je ne sentais pas de métal dans ma bouche, mais j'ai légèrement reculé la tête pour que la personne qui me donnait à manger puisse retirer la cuillère. J'ai encore faim."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have put powdered sugar on the dark side of the moon. I have been rolling out the moon with an immense rolling pin, and I plan to eat it with strawberries. I have invited a few small clouds to decorate the plate."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have sliced the moon into seven hundred crescents and dipped half of them in strawberry jam. The other half has gone into little envelopes of silver paper for anyone who wants to take some home. I am delighted by how the jam looks against the white sugar."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "One of the silver envelopes has begun to flutter. I have put it on a little yellow plate and watched it fly off with a cloud, without attempting to catch it. I have asked the baker to make me the largest possible strawberry sponge cake, and I shall eat the corner before anyone has had time to admire it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The baker has brought a cake that is as tall as a winter afternoon. I have put a large strawberry on my head and am eating the slice with my fingers. The cake is excellent, especially the small piece with no cream on it. I have asked for another of exactly that size."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have put the remaining strawberries into a pink paper bag. The moon has come back around the planet with a little smear of jam on its edge. I will leave it there; I like its appearance. There are still several slices of cake on the table."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gerd Wiesler",
+      "text": "I will play with you and buy the strawberries."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Judy Barton",
+      "text": "I want the distance between those places to smell of cake."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcello Clerici",
+      "text": "I hope the surcharge buys an excellent view of the other person."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Iris Chase",
+      "text": "I would like to be nearby when the child smiles."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Gerd Wiesler",
+        "lang": "de",
+        "line": "Spiel für zwei: Einer bekommt eine Erdbeere auf den Teller, der andere dieselbe Erdbeere zwischen zwei gelochte Kartons. Wer zuerst um eine zweite Erdbeere bittet, hat gewonnen. Die zweite Erdbeere wird dem anderen auf den Teller gelegt.",
+        "translation": "Game for two: One gets a strawberry on their plate, the other the very same strawberry between two perforated pieces of cardboard. Whoever first asks for a second strawberry has won. The second strawberry is put on the other person's plate."
+      },
+      {
+        "id": "P2",
+        "voice": "Iris Chase",
+        "lang": "nl",
+        "line": "‘Mag ik je melktanden eens zien?’\n‘Die heb je toch al.’\n‘Ik bedoel toen ze nog in je mond zaten.’\n‘Dan moet je dichterbij komen.’",
+        "translation": "‘May I have a look at your milk teeth?’\n‘But you already have those.’\n‘I mean when they were still in your mouth.’\n‘Then you have to come closer.’"
+      },
+      {
+        "id": "P3",
+        "voice": "Marcello Clerici",
+        "lang": "de",
+        "line": "Zwei Stücke Erdbeertorte: 6 Euro.\nFür Plätze einander gegenüber: 14 Euro Aufpreis.\nSie können jederzeit nebeneinander weiteressen; der Aufpreis wird nicht erstattet.",
+        "translation": "Two pieces of strawberry cake: 6 euros.\nFor seats facing each other: 14 euros surcharge.\nYou can continue eating next to each other at any time; the surcharge will not be refunded."
+      },
+      {
+        "id": "P4",
+        "voice": "Judy Barton",
+        "lang": "ja",
+        "line": "食卓の注文：四キロメートル離れた椅子を一脚、私の向かいではなく隣に置いてください。ケーキはどちらの椅子からでも手が届くところに置いてください。私が二人分食べてしまったら、もう一切れ運んでください。",
+        "translation": "Dining table order: Please place one chair four kilometers away, not opposite me but beside me. Please put the cake somewhere it is within reach of either chair. If I end up eating two people's portions, please bring another slice."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gerd Wiesler",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Judy Barton",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marcello Clerici",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Iris Chase",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "nl",
+  "line": "‘Mag ik je melktanden eens zien?’\n‘Die heb je toch al.’\n‘Ik bedoel toen ze nog in je mond zaten.’\n‘Dan moet je dichterbij komen.’",
+  "translation": "‘May I have a look at your milk teeth?’\n‘But you already have those.’\n‘I mean when they were still in your mouth.’\n‘Then you have to come closer.’"
+}
