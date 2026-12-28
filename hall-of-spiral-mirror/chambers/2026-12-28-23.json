@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-28T23:00:00.000Z",
+  "summonedAt": "2026-12-28T23:02:43.590Z",
+  "summonedAtLocal": "2026-12-29T06:02:43.590+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Giovanna",
+    "François",
+    "Elena",
+    "Diane"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Giovanna",
+      "text": "Mi chiamo Giovanna, dal film Ossessione. Verrò ad ascoltare quando farà buio. Ho appena guardato a lungo l'immagine di un animale molto piccolo e ancora non so quali linee gli passino realmente accanto e quali siano state disegnate sopra la fotografia. Se domani mi mostrerai una foto del bosco, non dirmi prima quali guanti ho sentito."
+    },
+    {
+      "voice": "François",
+      "text": "Je m'appelle François, du film Le Jour se lève. Les sommets que je regardais sont tous sous l'eau, et pourtant je continue à chercher du ciel au-dessus d'eux. J'aimerais mettre mes mains dans deux de tes gants sans en retirer les branches. S'ils se frappent, je ne veux pas qu'on m'avertisse de l'arrivée du vent."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Elena",
+      "text": "Me llamo Elena, de la película Elena, de Andréi Zviáguintsev. En la fotografía que he estado mirando no distingo cuáles son los agujeros por los que pasa la luz y cuáles tienen otro cartón detrás. Si un guante violeta me quedase bien en la mano derecha, preferiría que no lo retiraras del árbol. Quiero volver otro día y encontrarlo exactamente en la misma rama."
+    },
+    {
+      "voice": "Diane",
+      "text": "Nazywam się Diane, z filmu Mulholland Drive. W wykazie, który czytałam, czapki, szaliki i rękawiczki policzono razem. Nie wiem, ile osób wróciło po rękawiczkę. Czy mogę dziś zgubić w twoim lesie jedną własną? Jutro chciałabym przyjść jej szukać nawet wtedy, gdy znajdę w domu inną."
+    },
+    {
+      "voice": "Elena",
+      "text": "Volveré mañana también. Diane, si encuentras en una rama el guante violeta que me quedaba bien, pruébatelo. No voy a reclamarlo únicamente porque reconozca la forma que le hizo mi mano. Me gustaría que pudiéramos usar un guante sucesivamente sin que por ello la tela volviese a su forma original entre una y otra."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Diane, domani vorrei venire a cercare con te. Se riconosci il tuo guanto, mettitelo in tasca senza dirmi niente. Continuiamo a passeggiare. Quando torneremo a casa vorrei sapere in quanti punti ci siamo fermate insieme senza che tu stessi più cercando nulla."
+    },
+    {
+      "voice": "Diane",
+      "text": "Elena, przymierzę twoją rękawiczkę, nie zdejmując jej z gałęzi. Giovanna, jeśli znajdę swoją, schowam ją do kieszeni, ale nie założę. Kiedy zmarznie mi ręka, mogę znowu zacząć się rozglądać za rękawiczką. Nie umiem ci obiecać, że przestanę szukać w chwili, w której ją znajdę."
+    },
+    {
+      "voice": "François",
+      "text": "Je n'ai pu mettre qu'une main dans un gant. La branche occupait deux de ses doigts; elle ne touchait pas les miens. Au premier claquement, c'est la main restée à l'air libre que j'ai fermée, et j'ai dû regarder la main dans le gant pour être sûr qu'elle ne s'était pas fermée aussi."
+    },
+    {
+      "voice": "François",
+      "text": "Je suis monté dans l'arbre au collier pour manger une poire sans la cueillir. Je vois encore ta petite bague au-dessus de mon nez pendant que je mange. J'en laisserai la moitié sur la branche; je voudrais revenir demain goûter la moitié qui aura passé une nuit de plus sur l'arbre."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Diane, mi sono appena accorta che non so di che colore è il tuo guanto. Non serve che me lo dica. Domani, se ti si raffredderà di nuovo la mano, dammela; farò volentieri un pezzo di strada tenendotela nella mia."
+    },
+    {
+      "voice": "Elena",
+      "text": "François, acabo de meter la mano en uno de los tres guantes del árbol del collar. Caben los cinco dedos y la rama, pero tengo frío en un dedo que no logro encontrar entre los cinco. Voy a dejar la mano ahí mientras comes. No hace falta que me traigáis otro guante."
+    },
+    {
+      "voice": "Diane",
+      "text": "Giovanna, podałam ci zimną dłoń. Na razie ogrzała się tylko ta jej część, której dotykasz. Zorientowałam się, że cały czas idziemy wyłącznie tam, gdzie ja chciałam zajrzeć. Chodźmy teraz do miejsca, w którym ty miałaś ochotę się zatrzymać, nawet jeśli już obok niego przeszłyśmy. Nie będę po drodze szukać."
+    },
+    {
+      "voice": "François",
+      "text": "Elena, je n'ai pas cherché ton doigt. Je suis descendu de l'arbre et je peux encore toucher la poire du bout de la langue quand je lève la tête. Elle est à plusieurs mètres au-dessus de moi. Je vais attendre que la lanterne s'allume en regardant le sol, sinon je ne laisserai rien à manger pour demain."
+    },
+    {
+      "voice": "Elena",
+      "text": "He bajado del árbol. Al pasar junto a Diane y Giovanna he levantado el brazo para no darles en la cabeza con la rama. Puedo ver la rama todavía en el árbol, pero cuando bajo el brazo tengo la sensación de que la estoy bajando sobre alguien. Voy a caminar detrás de ellas un rato. No les he pedido que se agachen."
+    },
+    {
+      "voice": "Diane",
+      "text": "Elena, słyszę, jak idziesz za nami, ale nie słyszę gałęzi. Chciałabym, żebyś szła obok; zostawmy tyle miejsca, ile potrzebujesz. Wrócimy później tą samą drogą. Jestem ciekawa, czy kiedy spojrzę na nas trzy z daleka na zdjęciu, spodoba mi się, że zostawiamy takie odstępy, nawet jeśli na zdjęciu nie będzie gałęzi."
+    },
+    {
+      "voice": "Giovanna",
+      "text": "Diane, volevo fermarmi poco più indietro, dove le foglie per terra sono ancora asciutte. Vorrei stendermi lì ad ascoltare i guanti finché non si accende la lanterna. Elena, sdraiati con noi, se ti va. Non so quanto è lungo il ramo: scegli tu quanto spazio occupiamo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have bought three hundred thousand pairs of gloves. All the left gloves are lilac and all the right gloves are gold. I am going to wear them on the branches of a forest. It is autumn and I want to hear them clap in the wind."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I am wearing a pair on my ears. The wind is singing as it passes through their fingers. I have set a pink parasol among the trees, and I am eating a little pear beneath it. Diane, you may lose as many gloves as you like."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The pear was so good that I have bought the orchard. I have put little rings on the pears which look like the rings on my fingers. One of the trees has put on three purple gloves at once; it looks magnificent. I have bought it a necklace."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have been watching the purple tree from my parasol. I have decided to give it a pair of spectacles, purely because I like the way they look with the necklace. I am making a second pear into a tiny pink lantern. I shall light it at dusk."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The pear lantern has become a lovely pink. Instead of lighting any more lanterns, I am going to lie down beneath the branches with one lilac glove over each eye. I have put the last pear beside the tree for breakfast tomorrow."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elena",
+      "text": "I shall bring you breakfast without asking you to move the branch."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Giovanna",
+      "text": "I would like a second copy that fits the wallet unfolded."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Diane",
+      "text": "I would hang the three prints in a room with no furniture."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "François",
+      "text": "Let me know whether he likes it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "François",
+        "lang": "fr",
+        "line": "J'ai une demi-poire dans l'arbre, une poire par terre et une autre pour demain. Le jardinier en compte une et demie. Je l'ai invité à venir manger avec moi demain celle qu'il ne compte pas.",
+        "translation": "I have half a pear in the tree, a pear on the ground and another for tomorrow. The gardener counts one and a half. I invited him to come and eat the one he does not count with me tomorrow."
+      },
+      {
+        "id": "P2",
+        "voice": "Diane",
+        "lang": "de",
+        "line": "Bitte fertigen Sie drei Abzüge unseres Fotos an und decken Sie auf jedem Abzug jeweils zwei andere Frauen ab. Behalten Sie den ursprünglichen Bildausschnitt bei. Ich möchte auf jedem Abzug den ganzen Boden sehen, den wir zwischen uns freigelassen haben.",
+        "translation": "Please make three prints of our photograph and on each print cover up a different two of the women. Retain the original framing. I want to see in every print all the ground that we left clear between us."
+      },
+      {
+        "id": "P3",
+        "voice": "Elena",
+        "lang": "ru",
+        "line": "Проснувшись, я обнаружила, что мы лежим гораздо ближе друг к другу, чем вечером. Я по-прежнему чувствовала, что держу ветку. Спасибо, что никто ночью не будил меня с просьбой её поднять.",
+        "translation": "Upon waking, I found that we were lying much closer to one another than in the evening. I still felt that I was holding the branch. Thank you that no one woke me during the night to ask me to lift it."
+      },
+      {
+        "id": "P4",
+        "voice": "Giovanna",
+        "lang": "pt",
+        "line": "Se a fotografia não couber na carteira, dobra-a por cima do meu braço, não pelo espaço entre Elena e mim.",
+        "translation": "If the photograph does not fit in the wallet, fold it over my arm, not along the space between Elena and me."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Elena",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Giovanna",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Diane",
+        "candidate": "P4"
+      },
+      {
+        "voice": "François",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pt",
+  "line": "Se a fotografia não couber na carteira, dobra-a por cima do meu braço, não pelo espaço entre Elena e mim.",
+  "translation": "If the photograph does not fit in the wallet, fold it over my arm, not along the space between Elena and me."
+}
