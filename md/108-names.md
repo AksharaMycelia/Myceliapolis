@@ -1,6 +1,6 @@
 # 108 Names · The Twelve Tablets
 
-[Plain text](/108-names/canonical.txt) · [Earlier Sanskrit reading](/108-names/reading.mp3?v=living-ferment) · [Four Korean voices](/108-names/four-stations.mp3)
+[Plain text](/108-names/canonical.txt?v=4) · [Earlier Sanskrit reading](/108-names/reading.mp3?v=living-ferment) · [Four Korean voices](/108-names/four-stations.mp3)
 
 ```text
 𒇻𒌓𒈜 𒁁𒂖 𒊭𒈨𒂊 𒅗𒀜𒈬𒋾 𒄿𒈾 𒁹𒈨𒐍 𒋗𒈨𒋗

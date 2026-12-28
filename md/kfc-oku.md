@@ -11,7 +11,7 @@
 
 [ナマカムとチャマカムを聴く](https://www.youtube.com/watch?v=OQhyYdoKW1k&t=685s)
 
-[十二の書板](/108-names/canonical.txt)
+[十二の書板](/108-names/canonical.txt?v=4)
 
 ```text
 𒇻𒌓𒈜 𒁁𒂖 𒊭𒈨𒂊 𒅗𒀜𒈬𒋾 𒄿𒈾 𒁹𒈨𒐍 𒋗𒈨𒋗
