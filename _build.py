@@ -727,6 +727,10 @@ write("_headers", """/*
 /llms.txt
   Content-Type: text/plain; charset=utf-8
 
+/108-names/canonical.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=0, must-revalidate
+
 /machines/*
   Cache-Control: public, max-age=0, must-revalidate
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; form-action 'none'
