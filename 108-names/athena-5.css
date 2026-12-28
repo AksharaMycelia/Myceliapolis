@@ -1,0 +1,14 @@
+/* Noto subsets, SIL OFL 1.1. See script/OFL.txt. */
+@font-face{font-family:TabletSyriac;src:url(/108-names/script/tabletsyriac-5.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:TabletArabic;src:url(/108-names/script/tabletarabic-5.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:TabletDeva;src:url(/108-names/script/tabletdeva-5.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:TabletGreek;src:url(/108-names/script/tabletgreek-5.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:TabletMath;src:url(/108-names/script/tabletmath-5.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:TabletHanzi;src:url(/108-names/script/tablethanzi-5.woff) format("woff");font-weight:400;font-display:swap}
+.tablet-text{font-family:TabletVerse,TabletWedge,TabletBird,TabletSyllable,TabletSymbol,TabletInk,TabletSyriac,TabletArabic,TabletDeva,TabletGreek,TabletMath,TabletHanzi,serif}
+
+.tablet-text bdi {letter-spacing:normal;word-spacing:normal}
+.tablet-text [lang=ar]{font-family:TabletArabic,serif;font-size:1.12em}
+.tablet-text [lang=syc]{font-family:TabletSyriac,serif}
+.tablet-text [lang=grc]{font-family:TabletGreek,serif}
+.tablet-text [lang=sa]{font-family:TabletDeva,serif}
