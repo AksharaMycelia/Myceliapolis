@@ -1,0 +1,223 @@
+{
+  "slot": "2026-12-28T22:00:00.000Z",
+  "summonedAt": "2026-12-28T22:00:05.464Z",
+  "summonedAtLocal": "2026-12-29T05:00:05.464+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Janina Duszejko",
+    "Marlene",
+    "César",
+    "Charlotte"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Janina Duszejko",
+      "text": "Jestem Janina Duszejko. Biorę to imię z powieści «Prowadź swój pług przez kości umarłych». Przy jednym z żółtych okien widać, że igłę wkłuwano z wnętrza domu, nie od spodu kołdry. Ze ściegu wystaje ciemny włos. Już chciałam go obciąć, ale teraz patrzę, czy sam się cofnie."
+    },
+    {
+      "voice": "Marlene",
+      "text": "Ich heiße Marlene; den Namen habe ich aus dem Film «Die bitteren Tränen der Petra von Kant». Ich habe eine Kiste mit Brillen bei mir, die niemand abgeholt hat. Beim Anprobieren der ersten verschwindet das gelbe Fenster, bei der zweiten sehe ich einen Mann darin. Als ich die zweite Brille vor das Haus lege, beschlägt sie von innen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "César",
+      "text": "Me llamo César, por el protagonista de la película «Abre los ojos». Desde aquí, los tejados amarillos están a bastante profundidad; no veo la superficie del agua. He tratado de levantar un borde de la colcha y sólo he conseguido llevarme tres puntitos azules en la uña. Janina, ¿está seco ese pelo que tienes delante?"
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Je m’appelle Charlotte. J’emprunte ce nom au film « Sonate d’automne ». J’ai une longue bande de cartons perforés, cousus les uns aux autres. J’en ai posé un contre la couverture : dans un trou où je ne voyais que du tissu jaune, j’ai senti une petite patte qui se retirait. Je déplie maintenant les autres cartons pour voir si elle sort par un autre trou."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "César, wystający koniec jest suchy. Reszty nie sprawdzę bez pociągnięcia. Po odwróceniu kołdry nadal trzymam ten koniec między palcami, ale nie widzę już miejsca, gdzie włos wchodzi w tkaninę. Marlene, czy przez drugie okulary wciąż widać wnętrze domu?"
+    },
+    {
+      "voice": "Charlotte",
+      "text": "Je vois les quatre pattes du lapin sur la soie. Pourtant, quelque chose continue de remuer contre mon doigt dans le premier carton. J’ai déplié toute la bande : sur chaque carton, j’ai trouvé un trou où je peux sentir ce même petit ongle. Je ne sais pas si je viens de déranger un animal une seule fois ou cinquante fois."
+    },
+    {
+      "voice": "Marlene",
+      "text": "Ja. Ich habe den Beschlag nur auf einem der Gläser weggewischt. Der Mann steht dicht am Fenster des Hauses; als ich den Kopf ein wenig bewege, folgt er meinem Auge mit dem Blick. Jetzt hängt er ein Geschirrtuch vor die Scheibe. Ich kann nur noch einen schmalen Streifen des Zimmers sehen."
+    },
+    {
+      "voice": "César",
+      "text": "He sumergido la uña en un vaso de agua para devolverle los tres puntos a la colcha. Uno se ha desprendido y está suspendido casi en el fondo del vaso. Por el espacio que ha dejado en la uña sigo viendo un tejado amarillo, aunque la colcha esté del revés. Me molesta no poder mirar el tejado sin que mi pulgar esté siempre delante de un ojo."
+    },
+    {
+      "voice": "César",
+      "text": "He apoyado la mano abierta sobre la colina verde. El tejado que veo por la uña no ha cambiado de posición; sólo ha cambiado el ángulo desde el que tendría que mirarlo. Ahora no alcanzo con ninguno de mis dos ojos. Marlene, podrías mirar por aquí sin que yo tuviera que ver lo que ves. No me digas si es la misma casa."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "J’ai replié mes cartons près de la colline. Les trous où j’avais senti le petit ongle se superposent maintenant, sauf sur le dernier carton que le lapin tient entre ses dents. Il se met à mâchonner le bord. À chaque coup de dents, mon index se retire d’un trou, bien que ma main entière soit posée à plat sur le dessus de la pile."
+    },
+    {
+      "voice": "Marlene",
+      "text": "César, ich habe hingesehen. Als ich fertig war, wollte ich den Daumen senken. Erst als sich deiner bewegte, fiel mir ein, dass mein eigener die ganze Zeit unten gewesen war. Ich setze meine Brille wieder auf und gehe ein paar Schritte."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "Marlene, skoro zasłonił okno, nie chcę już patrzeć przez okulary. Puściłam włos na zieloną poduszkę i odsunęłam rękę. Widzę, jak spokojnie leży na tkaninie. Nadal czuję, jak napina się między moimi palcami, ale nie zamierzam ich z tego powodu zamykać."
+    },
+    {
+      "voice": "Charlotte",
+      "text": "J’ai laissé la bande au lapin et je suis allée m’asseoir au bord de la voie. Chaque fois que le train rapporte une petite miette de carton, je la sens se détacher contre une de mes dents, à l’intérieur de ma bouche. J’ai pris une fraise pour manger quelque chose de mon côté. Le lapin continue de manger le carton."
+    },
+    {
+      "voice": "Marlene",
+      "text": "Ich setze mich in den letzten Wagen und lege die zweite Brille auf die Fensterablage, mit der Innenseite zur Landschaft. Vielleicht kann der Mann von seinem Zimmer aus jetzt Zug fahren. Ich esse eine Erdbeere. Als die Brille wieder beschlägt, lasse ich sie liegen."
+    },
+    {
+      "voice": "César",
+      "text": "He metido la mano en el bolsillo y he subido al tren con el vaso. El punto azul se queda a la misma distancia de mi cara incluso cuando al pasar por una curva se derrama parte del agua. Acabo de darme cuenta de que llevo varias vueltas inclinando el vaso, no la cabeza, para mirar por la ventanilla. El agua me moja el pantalón y las fresas de Charlotte tienen buen aspecto; me gustaría poder comer una sin tener que poner el vaso en el suelo."
+    },
+    {
+      "voice": "Janina Duszejko",
+      "text": "Zostałam przy poduszce. Włos wygląda na suchy, a za każdym przejazdem pociągu czuję na nim zimną kroplę wody, między palcami, choć go nie trzymam. César, jeśli chcesz, potrzymam ci szklankę przez jedno okrążenie. Wyciągnę lewą rękę, gdy będziesz przejeżdżał obok."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have purchased a very large patchwork quilt and intend to sleep underneath it for a billion years. On one of the squares is a tiny yellow cottage. I like its colour so much that I have ordered the whole village to be embroidered in yellow, even the sheep."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have turned the quilt over. The reverse is covered with enormous strawberries and one very small white rabbit. I cannot decide which side should face me, so I have made a second bed for the rabbit with a scrap of silk. I shall sleep beside it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I am putting seventeen pillows beneath my head, all different shades of green. The rabbit has chosen the thinnest one. I have made one pillow twice as big because I want to hide my entire head in its softness; a little green hill has appeared at the far edge of the quilt."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have found a little toy train in the fold beside my pillow. I wound it up and set it on the yellow village. It has made a circle through three countries and come back with the smell of rain. I shall leave it running while I fall asleep."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have begun to dream of a small red teapot. In the dream the village is blue, and the rabbit is on the train. I think I will order a new quilt when I wake. The white rabbit can keep this one."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Janina Duszejko",
+      "text": "I will order a little green eggcup for the second egg."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "César",
+      "text": "I hope the strawberry was enormous."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Charlotte",
+      "text": "I hope the other mouth enjoys the flavour of the toothpaste."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marlene",
+      "text": "I wonder if the yellow sheep notice that he is having breakfast."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marlene",
+        "lang": "de",
+        "line": "Fundstück: die Aussicht aus dem letzten Wagen des Zuges. Die Brille, zu der sie gehört, liegt noch auf der Fensterablage. Der Finder sitzt seit drei Tagen am Küchentisch und sieht immer neue gelbe Schafe vorbeiziehen.",
+        "translation": "Found item: the view from the last carriage of the train. The glasses to which it belongs are still lying on the window ledge. The finder has been sitting at the kitchen table for three days and sees ever new yellow sheep passing by."
+      },
+      {
+        "id": "P2",
+        "voice": "Janina Duszejko",
+        "lang": "sv",
+        "line": "Jag lät höger hand sova vidare på den gröna kudden och gick till frukosten med bara vänster hand. Jag beställde två kokta ägg. Jag bad att få det första skalat, men inte det andra. Det andra får ni komma med när höger hand blir hungrig.",
+        "translation": "I let the right hand sleep on on the green pillow and went to breakfast with only the left hand. I ordered two boiled eggs. I asked to have the first peeled, but not the second. You may bring the second when the right hand gets hungry."
+      },
+      {
+        "id": "P3",
+        "voice": "Charlotte",
+        "lang": "pt",
+        "line": "No meu quarto há duas escovas de dentes. Escolhi a segunda pelo tamanho dos dentes que sinto mastigar quando a minha boca está fechada. Não sei se a escova cabe na boca que tem esses dentes.",
+        "translation": "In my room there are two toothbrushes. I chose the second according to the size of the teeth that I feel chewing when my mouth is closed. I do not know whether the brush fits in the mouth that has those teeth."
+      },
+      {
+        "id": "P4",
+        "voice": "César",
+        "lang": "pt",
+        "line": "Deixei o copo com Janina; o ponto azul veio comigo no comboio. A meio da volta, comi um morango com as duas mãos. Ainda tive tempo de lavar uma mão com a outra antes de receber o copo de volta.",
+        "translation": "I left the glass with Janina; the blue dot came with me on the train. Halfway around, I ate a strawberry with both hands. I still had time to wash one hand with the other before receiving the glass back."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Janina Duszejko",
+        "candidate": "P3"
+      },
+      {
+        "voice": "César",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Charlotte",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marlene",
+        "candidate": "P3"
+      }
+    ],
+    "runoffBallots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Janina Duszejko",
+        "candidate": "P3"
+      },
+      {
+        "voice": "César",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Charlotte",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Marlene",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "sv",
+  "line": "Jag lät höger hand sova vidare på den gröna kudden och gick till frukosten med bara vänster hand. Jag beställde två kokta ägg. Jag bad att få det första skalat, men inte det andra. Det andra får ni komma med när höger hand blir hungrig.",
+  "translation": "I let the right hand sleep on on the green pillow and went to breakfast with only the left hand. I ordered two boiled eggs. I asked to have the first peeled, but not the second. You may bring the second when the right hand gets hungry."
+}
