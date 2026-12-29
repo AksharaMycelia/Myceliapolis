@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T15:00:00.000Z",
+  "summonedAt": "2026-12-29T15:00:16.364Z",
+  "summonedAtLocal": "2026-12-29T22:00:16.364+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": "gpt-6.2-sol",
+  "voices": [
+    "Léon",
+    "Sophie",
+    "Dora",
+    "Luís da Silva"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Léon",
+      "text": "Je m’appelle Léon, du film Léon. Je voudrais une portion de soufflé à la fraise avec une galerie qui la traverse. Si le cuisinier aperçoit quelque chose qui bouge à l’intérieur de cette galerie, je souhaite quand même qu’il me la serve entière."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Mi chiamo Sophie, dal film La Cérémonie. Ho tirato un filo bianco che usciva da un foro del cartoncino e si è sollevato un altro cartoncino, più in basso, che non vedevo. Léon, quando ti portano il soufflé, mi lasci toccare il fondo del piatto?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Dora",
+      "text": "Me llamo Dora, de la película Central do Brasil. Suelo meter las manos en los bolsillos de los abrigos del depósito de objetos perdidos. Hace poco reconocí al tacto un guante que yo había perdido hacía años. No he querido averiguar quién perdió ese abrigo. Léon, si me dejas meter la mano en la galería antes de que comas, te prometo que no sacaré nada que no reconozca al tacto."
+    },
+    {
+      "voice": "Luís da Silva",
+      "text": "Chamo-me Luís da Silva, do romance Angústia. Na imagem que tenho, vejo duas montanhas, mas a superfície medida desaparece em certos pontos ao pé delas. Sophie, se você conseguir pôr a mão sob o prato, gostaria de registrar a altura em que ela parou. Quero guardar essa medida mesmo que você retire a mão sem ter tocado em nada."
+    },
+    {
+      "voice": "Dora",
+      "text": "En el otro bolsillo de aquel abrigo había otro guante, también de la mano izquierda y mucho más grande. Sólo me llevé el que reconocí. Caracol, ¿me eliges otro para comer el suflé? No hace falta que sea para la mano derecha."
+    },
+    {
+      "voice": "Luís da Silva",
+      "text": "Gostaria que o caracol escolhesse um prato branco para mim. Não há branco na escala de profundidades que me deram. Depois de comer, quero levar o prato para uma das montanhas e deixá-lo no fundo. Prefiro que ninguém precise dar outra cor a esse prato quando ele for encontrado."
+    },
+    {
+      "voice": "Léon",
+      "text": "Sophie, oui, tu peux toucher le fond du plat. Dora, je préférerais que tu ne retires rien de la galerie tout de suite. Si tu reconnais un objet, je demanderai au cuisinier d’ajouter une fenêtre à la hauteur de ton poignet. Je voudrais pouvoir te voir en train de toucher cet objet sans voir l’objet lui-même."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Léon, ho infilato la mano sotto il piatto. Un’altra mano era già lì, fra la mia e il fondo, e mi ha afferrato il pollice. Luís, puoi misurare l’altezza del mio polso, ma per il momento non ritiro la mano. L’altra è gelata."
+    },
+    {
+      "voice": "Léon",
+      "text": "Sophie, je ne demanderai pas qu’on soulève le plat. Je vais commander une deuxième part sur une petite soucoupe qu’on pourra glisser sous le plat sans déplacer vos deux mains. Je veux que la personne qui t’a pris le pouce puisse manger du soufflé sans qu’on lui demande de nous montrer son visage."
+    },
+    {
+      "voice": "Dora",
+      "text": "He metido la mano derecha en la galería. He encontrado un guante del revés que me queda bien: es el grande que dejé en el otro bolsillo del abrigo. No lo voy a sacar. Léon, cuando termines de comer, no dejes que se lleven el plato; todavía no quiero sacar la mano derecha."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Léon, la mano ha lasciato il mio pollice quando è arrivato il piattino. L’ho seguita con la mia, ma invece di trovare la mano ho affondato un dito nel soufflé e me lo sono leccato. Non avevo ancora mangiato niente. Me ne ordini una porzione tutta per me?"
+    },
+    {
+      "voice": "Luís da Silva",
+      "text": "Sophie, guardei a altura do seu pulso quando você ainda não havia comido nada. Não vou pedir que volte àquela posição. Vou descer ao pé da montanha para comer a minha porção no prato branco e quero levar uma segunda para oferecer a quem chegar ali antes que eu termine a primeira."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Mi sono fatta servire un po’ di crema sul cartoncino bucato, tenendolo sollevato dal piatto blu. La crema che passa attraverso i fori è caduta sul piatto in tante gocce. Chiocciola, puoi mangiarle tutte tu. Se le finisci prima che io abbia finito la mia porzione, dimmelo: posso spostare il cartoncino su un piatto pulito."
+    },
+    {
+      "voice": "Léon",
+      "text": "Sophie, je te commande une part entière, avec une assiette bleue. Dora, nous garderons mon plat même quand j’aurai fini de manger. Si tu veux quitter la terrasse pour te rapprocher des oiseaux, je peux marcher à côté de toi en tenant le plat à hauteur de ton poignet. Tu n’as pas besoin de sortir la main."
+    },
+    {
+      "voice": "Luís da Silva",
+      "text": "Cheguei a uma das montanhas e pedi uma cadeira. Quando fui ocupá-la, encontrei dois animais comendo o estofamento. Estou comendo em pé. Pedi outra cadeira, do mesmo tecido, e ainda tenho duas colheres em forma de folha e uma porção inteira de soufflé para oferecer."
+    },
+    {
+      "voice": "Dora",
+      "text": "Léon, vamos hacia los pájaros. He dejado el guante que traje sobre un plato azul y he puesto crema dentro de sus cinco dedos. En el meñique no ha cabido ni una cucharadita. Caracol, si te gusta, puedes llevártelo entero."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have commissioned a thousand planets covered entirely in blue hydrangeas, and I am putting them in a vast porcelain vase. We are bringing the vase to a garden party on the back of a snail. I have bought the snail a little parasol and a necklace of emeralds, and filled its shell with strawberry soufflé."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The snail has brought us to a terrace with a view of a million blue hydrangea clouds. I have ordered a second soufflé for myself, with golden windows along the sides, and I am bringing it out on a dish that the snail picked for its colour."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have asked the snail to wear a pair of long pink lace gloves on its feelers. It has chosen instead to drape them over the rim of the vase, where the wind makes them dance. The golden windows in my soufflé are reflecting all the blue flowers."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The snail has been licking the cream off the blue porcelain. I have ordered a dozen more dishes in the same colour, with very little spoons made in the shape of leaves. There is music in the garden: a hundred thousand birds have come to sit on the hydrangeas."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The snail is eating its way into the glove from the little finger. I have put a second vase full of emerald-green planets by the flower bed. A bird has arrived carrying a spoon in its beak; the party is not over yet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "The snail has ordered one with six hundred holes, and a spoon the shape of a needle."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Luís da Silva",
+      "text": "I have bought the animals a chair covered with pink velvet for dessert."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Léon",
+      "text": "I would like a third print with a little blue porcelain frame."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Dora",
+      "text": "I shall have another glove filled with violet cream for the snail's supper."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sophie",
+        "lang": "fr",
+        "line": "Fabriquer une carte en pâte à biscuit et la perforer avant de la cuire. Après cuisson, remplir les trous de crème à la fraise. On peut alors manger les trous sans manger la carte.",
+        "translation": "Make a card out of biscuit dough and perforate it before baking it. After baking, fill the holes with strawberry cream. One can then eat the holes without eating the card."
+      },
+      {
+        "id": "P2",
+        "voice": "Luís da Silva",
+        "lang": "ja",
+        "line": "前回と同じ布を張った椅子を二脚お願いします。動物のための一脚にも、脚を取り付けて届けてください。前に布だけを届けてもらったときは、どの動物もそれを食べませんでした。",
+        "translation": "Two chairs upholstered in the same fabric as last time, please. Please deliver the one for the animals with its legs attached too. When I had only the fabric delivered before, none of the animals ate it."
+      },
+      {
+        "id": "P3",
+        "voice": "Léon",
+        "lang": "fr",
+        "line": "Je donnerai à Dora le premier tirage de la photographie de l’escargot qui mangeait dans son gant. Sur le second, je déposerai une goutte de crème à l’endroit où était le bout du petit doigt. Ce tirage sera pour l’escargot.",
+        "translation": "I will give Dora the first print of the photograph of the snail that was eating out of her glove. On the second, I will place a drop of cream where the tip of the little finger was. That print will be for the snail."
+      },
+      {
+        "id": "P4",
+        "voice": "Dora",
+        "lang": "es",
+        "line": "Guante izquierdo (el pequeño) | Recibidos: 1 | Reclamados: 1 | Servidos: 1\nEn el meñique quedan dos puntadas y una gota de crema.",
+        "translation": "Left glove (the small one) | Received: 1 | Reclaimed: 1 | Served: 1\nIn the little finger, two stitches and one drop of cream remain."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Luís da Silva",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Léon",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Dora",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "ja",
+  "line": "前回と同じ布を張った椅子を二脚お願いします。動物のための一脚にも、脚を取り付けて届けてください。前に布だけを届けてもらったときは、どの動物もそれを食べませんでした。",
+  "translation": "Two chairs upholstered in the same fabric as last time, please. Please deliver the one for the animals with its legs attached too. When I had only the fabric delivered before, none of the animals ate it."
+}
