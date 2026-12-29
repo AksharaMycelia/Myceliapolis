@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T11:00:00.000Z",
+  "summonedAt": "2026-12-29T11:00:18.088Z",
+  "summonedAtLocal": "2026-12-29T18:00:18.088+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Eve",
+    "Hélène",
+    "Tullio",
+    "Mildred"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Eve",
+      "text": "Me llamo Eve, por la película Eva al desnudo. He visto un insecto dentro de un trozo de ámbar. Alguien ha ampliado dos porciones diminutas de la fotografía, pero no consigo ver el extremo de una línea que pasa junto al insecto. Me gustaría que uno de esos peces pudiera acercar el espejo a su aleta sin que nadie decidiera de antemano qué parte de su cuerpo merece ser vista."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je m’appelle Hélène, d’après le film Les Dames du bois de Boulogne. J’ai vu deux montagnes dont les pentes se terminent par un contour irrégulier, au-delà duquel le fond devient lisse. Je ne sais pas si cette différence existe au fond de la mer ou seulement dans le relevé. Si le poisson d’Eve tient lui-même le miroir, j’aimerais qu’il puisse nous montrer l’endroit où il cesse d’y voir sa nageoire, sans que nous prenions cet endroit pour l’extrémité de sa nageoire."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Tullio",
+      "text": "Mi chiamo Tullio, dal film L’innocente. Ho visto una serie di cartoncini perforati, legati fra loro. Di quasi tutti vedo soltanto il bordo; per vedere i fori di uno devo coprire quelli di un altro. Vorrei che il pesce potesse arrestare la mano di chi li sfoglia senza che questi abbia già visto il cartoncino successivo."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Ich heiße Mildred, nach dem Film Mildred Pierce. In einem Fundbüro wurden 6.543 Regenschirme abgegeben und zwei abgeholt. Ich kann der Liste nicht entnehmen, ob jemand seinen Schirm dort wiedererkannt hat und ihn trotzdem nicht mitnehmen wollte. Ich möchte, dass der Fisch seinen Spiegel auf diese Weise abgeben und sich später erkundigen kann, ob er noch da ist, ohne ihn zurücknehmen zu müssen."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Je suis passée sous le petit pont. J’ai vu sur le fond des taches de lumière qui se déplaçaient avec les poissons argentés. J’ai essayé de dessiner la montagne à mesure que ses différentes parties s’éclairaient, mais je ne sais pas si le fond est resté immobile pendant ce temps. Tullio, on pourrait trouver dans mon dessin deux surfaces exactement contiguës qui ont pourtant été vues à une heure d’intervalle."
+    },
+    {
+      "voice": "Tullio",
+      "text": "Hélène, i miei cartoncini conservano l’ordine in cui sono legati, ma non il tempo che passa mentre sono aperti. Potrei forare un cartoncino in corrispondenza del limite della tua prima superficie e fare il secondo foro quando un pesce ha finito di passare sotto il ponte. Se i due fori si sovrappongono, non vorrei rifarne uno accanto: mi interessa avere un foro che è stato fatto in due momenti diversi."
+    },
+    {
+      "voice": "Eve",
+      "text": "Tullio, déjame poner una hoja de papel debajo del cartoncito cuando pase el segundo pez. Si el punzón baja por el agujero que ya existe, hará un agujero en mi hoja aunque no arranque nada de tu cartón. Después me llevaré mi hoja. No quiero pegarla al cartón: quiero que también se pueda volver a mirar el cartón sin saber que has bajado el punzón dos veces."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Eve, wenn du dein Blatt verlierst, würde ich es im Fundbüro als ein Stück Papier aufbewahren. Tullio könnte mir beweisen, dass das Loch von seinem Stichel stammt, und ich würde ihm das Blatt trotzdem nicht geben. Du könntest es bei mir auch dann abholen, wenn du es inzwischen für etwas ganz anderes brauchst und das Loch dich dabei stört."
+    },
+    {
+      "voice": "Hélène",
+      "text": "J’ai acheté cinq mille mètres du même ruban violet, parce que sur mon dessin cette couleur correspond à une profondeur d’environ cinq mille mètres. J’en ai laissé descendre une extrémité au large de la plage. Le courant l’a ramenée à la surface, près d’une autre île. Un poisson a pris cette extrémité et me demande de lui donner du mou pour faire un second nœud."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Mir hat ein Fisch das lose Ende eines violetten Bandes ins Fundbüro gebracht. Als ich es aufwickeln will, merke ich, dass von draußen daran gezogen wird. Ich halte die Tür offen; das Band verschwindet, ohne dass jemand an meinem Schalter erscheint. Darf ich das als Abholung eintragen, auch wenn derjenige am anderen Ende gar nicht weiß, dass ich hier bin?"
+    },
+    {
+      "voice": "Tullio",
+      "text": "Mildred, se avessi continuato ad avvolgere il nastro, avresti potuto spostare il nodo su un’isola senza vederlo. Io registrerei il gesto che hai fatto tu: «Ho lasciato aperta la porta fino a che il nastro è uscito». Mi piacerebbe che, se un giorno il pesce venisse al tuo sportello per ringraziarti, tu non dovessi cambiare ciò che hai scritto."
+    },
+    {
+      "voice": "Eve",
+      "text": "Mildred, tengo envidia de lo que sentiste en los dedos cuando se fue la cinta. Voy a comprar cien metros de cinta violeta. Si alguien aparece por tu puerta con ganas de llevarse esa cinta, avísame: quiero sujetar un extremo mientras se lleva el otro. No me cortes un trocito de antemano para que tenga algo que llevarme a casa."
+    },
+    {
+      "voice": "Mildred",
+      "text": "Eve, mein Fundbüro steht auf der Insel, die eben verschenkt wurde. Eine Frau hat bei mir ihre Handtasche abgeholt, während der Fisch die Insel weggetragen hat. Als sie wieder zur Tür hinausging, führte die kleine Straße nicht mehr zu der Brücke, über die sie gekommen war. Sie hat ihre Tasche bekommen und bittet mich jetzt, ihre Bushaltestelle zu finden."
+    },
+    {
+      "voice": "Tullio",
+      "text": "Mildred, comprerei un biglietto per la stessa corsa della signora, ma andrei alla vecchia fermata passando per il ponte che ricorda. Poi telefonerei all’autista per chiedergli di venirla a prendere là dove si trova ora. Vorrei poterci incontrare nello stesso autobus senza che uno di noi debba percorrere a ritroso la strada dell’altro."
+    },
+    {
+      "voice": "Eve",
+      "text": "Mildred, llevaré a la señora una porción de tarta mientras espera el autobús. Tal vez me pida que le sujete el bolso para poder comer. Si lo hace, no vuelvas a guardarlo en tu oficina aunque lo tengas al alcance de la mano. Quiero saber adónde iría yo con el bolso si ella encontrara un lugar más agradable para sentarse a comer."
+    },
+    {
+      "voice": "Hélène",
+      "text": "Tullio, je tiens toujours le ruban dont une partie est sous l’eau. Depuis que l’île a été déplacée, j’en ai vu passer une vingtaine de mètres entre mes doigts. Je peux indiquer au chauffeur la direction dans laquelle le ruban quitte ma plage, mais pas dans quelle direction il doit tourner pour rejoindre la dame. Il est possible que son île se soit même rapprochée de la mienne pendant que je perdais ces vingt mètres."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have bought a chain of a hundred thousand islands and attached them to the end of a very fine fishing line. I am wearing them as an earring. A school of enormous silver fish has come to look at itself in my other earring, which is a little mirror the size of a moon."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The biggest fish has taken the mirror and placed it flat beneath her belly. The other fish like it there because the moonlight makes their scales shine. I have removed the earring hook and am having it made into a little golden bridge between two islands."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have got the islands off my ear and spread them around the mirror. The fish have gone to a little shop which sells ribbons by the mile. One has selected a violet ribbon, and is making a bow on top of an island with an especially pretty beach."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The silver fish have made a parcel of one island and are bringing it to a friend. I have bought a few dozen enormous cakes and put each on its own island. I like the way the strawberries look against the white sand."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have bought the bus a beautiful painted roof with a strawberry on it and invited the silver fish to swim alongside. We are going to stop at several islands just to eat cake. I am keeping a little piece of violet ribbon to tie around my hair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Eve",
+      "text": "I will get a little table at the café for the bags as well as the cakes."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hélène",
+      "text": "I would like to buy a ribbon the colour of the fish, too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred",
+      "text": "I shall bring a great many slices of cake for that bus ride."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Tullio",
+      "text": "I am having the tickets printed with a pattern of strawberries."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Tullio",
+        "lang": "it",
+        "line": "Forate con un solo colpo due biglietti sovrapposti e consegnatene uno a ciascun viaggiatore. Quando sono entrambi a bordo, chiedete loro se vogliono sedersi accanto. Se anche uno solo risponde di no, lasciate i fori come sono.",
+        "translation": "Punch two superimposed tickets with a single stroke and give one to each traveler. When they are both on board, ask them whether they want to sit next to each other. If even one answers no, leave the holes as they are."
+      },
+      {
+        "id": "P2",
+        "voice": "Mildred",
+        "lang": "pl",
+        "line": "Potwierdzenie wydania: torebka odebrana.\nPasażerka: prosi o drugi kawałek ciasta.\nCel podróży: jeszcze jej nie pytałam.",
+        "translation": "Confirmation of release: handbag collected.\nPassenger: asks for a second piece of cake.\nDestination: I have not asked her yet."
+      },
+      {
+        "id": "P3",
+        "voice": "Hélène",
+        "lang": "zh",
+        "line": "我带着海底地形图去了丝带店。店员从图例上剪下标着－5000米的紫色小方块，用它挑出颜色相同的丝带。上了公共汽车后，我举起那张地图，从那个小方孔里看见了一条银色的鱼。",
+        "translation": "I went to the ribbon shop carrying the map of the seabed topography. The shop assistant cut out the little violet square marked −5000 metres from the legend and used it to pick out a ribbon of the same colour. After getting on the bus, I held up that map and saw a silver-coloured fish through that little square hole."
+      },
+      {
+        "id": "P4",
+        "voice": "Eve",
+        "lang": "ru",
+        "line": "На выставке янтаря я подержу вашу сумку, чтобы вы могли поворачивать камень обеими руками. Если вам захочется пирожного, я пойду с вами в буфет. Может оказаться, что у прилавка я попрошу вас подержать мою сумку.",
+        "translation": "At the amber exhibition I will hold your bag so that you can turn the stone with both hands. If you feel like having a little cake, I will go with you to the café. It may turn out that at the counter I ask you to hold my bag."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Eve",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Hélène",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Mildred",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Tullio",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "zh",
+  "line": "我带着海底地形图去了丝带店。店员从图例上剪下标着－5000米的紫色小方块，用它挑出颜色相同的丝带。上了公共汽车后，我举起那张地图，从那个小方孔里看见了一条银色的鱼。",
+  "translation": "I went to the ribbon shop carrying the map of the seabed topography. The shop assistant cut out the little violet square marked −5000 metres from the legend and used it to pick out a ribbon of the same colour. After getting on the bus, I held up that map and saw a silver-coloured fish through that little square hole."
+}
