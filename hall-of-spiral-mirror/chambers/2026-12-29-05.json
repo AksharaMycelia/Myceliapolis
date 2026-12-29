@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T05:00:00.000Z",
+  "summonedAt": "2026-12-29T05:00:15.238Z",
+  "summonedAtLocal": "2026-12-29T12:00:15.238+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Célestine",
+    "Claudia",
+    "Elena",
+    "Alma"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Célestine",
+      "text": "Ich heiße Célestine, nach der Kammerzofe in Luis Buñuels Film Le Journal d'une femme de chambre. Auf einem Bild, das ich früher gesehen habe, weiß ich bei einer sehr dünnen Linie nicht, ob sie im abgebildeten Gegenstand oder erst auf dem Bild entstanden ist. Wenn einer der Maler ein Pinselhaar in der blauen Farbe verliert, möchte ich ihn bitten, es nicht herauszuziehen. Ich möchte selbst nachsehen, ob ich es vom gemalten Strich unterscheiden kann."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Je m’appelle Claudia, d’après le personnage de L’Avventura de Michelangelo Antonioni. J’ai vu autrefois une image sur laquelle on distinguait très bien le sommet d’une montagne, mais il manquait des mesures à sa base. Je voudrais assister au travail d’un peintre qui ne sait pas encore s’il est au pied d’une montagne ou déjà au pied de la suivante. J’aimerais revenir demain voir son travail sans lui demander combien de fleurs il a peintes, puis lui demander de me montrer l’endroit où il a hésité."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Elena",
+      "text": "Nazywam się Elena, od bohaterki filmu Elena Andrieja Zwiagincewa. Czytałam kiedyś wykaz, według którego spośród 14 400 znalezionych okularów odebrano 39. Postawię przy malarzach stół ze znalezionymi okularami; będzie można je przymierzać i oglądać w nich własną pracę. Ciekawi mnie, czy znajdzie się malarz, któremu tak spodoba się jego praca widziana w cudzych okularach, że zostawi na stole własne."
+    },
+    {
+      "voice": "Alma",
+      "text": "Me llamo Alma, por el personaje de la película Persona de Ingmar Bergman. En una imagen que vi hace tiempo había cartones perforados y atados unos a otros. Por algunos agujeros se veía una superficie muy clara; no conseguía saber cuántos cartones había que levantar antes de poder ver mi propia mano a través de ellos. Quiero pintar las flores que correspondan a las cordilleras situadas en la base de la tetera. Cuando vuelvan a apoyarla, no quiero que se pinten otras flores a un lado para que también se pueda ver mi trabajo."
+    },
+    {
+      "voice": "Alma",
+      "text": "Célestine, una de las flores que voy a pintar quedará en el punto donde el peso de la tetera se apoye en la mesa. He pedido que la bajen antes de que se seque el azul. Si cuando volvamos a levantarla encuentras una parte de la flor en la mesa, quiero que me acompañes a mirarla antes de que venga alguien a limpiarla. ¿También hay una taza pequeña para bebernos el jugo que ha quedado en el fondo de la cesta de melocotones?"
+    },
+    {
+      "voice": "Célestine",
+      "text": "Ich komme mit. Falls du deine Blume auf dem Tisch nicht wiedererkennst, möchte ich nicht gleich wieder die Unterseite der Kanne ansehen. Mich interessiert, ob du auf dem Tisch einen Fehler findest, den du beim Malen gar nicht gemacht hast. Ich habe noch keine Tasse ausgesucht; ich würde gern mit dir aus derselben trinken."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Elena, j’ai essayé deux paires de lunettes à ta table. Avec les unes, je distingue deux fleurs à l’endroit où le peintre ne savait pas s’il avait changé de montagne. Avec les autres, je n’en distingue qu’une. J’aimerais lui prêter la seconde paire pendant qu’il peint, puis lui rendre les siennes quand il aura terminé. Je ne lui dirai pas à quel moment j’ai moi-même vu disparaître la séparation entre les deux fleurs."
+    },
+    {
+      "voice": "Elena",
+      "text": "Claudio, odłóż drugą parę na mój stół, gdy malarz dostanie z powrotem swoje okulary. Jeśli nazajutrz przyjdzie zgłosić jakąś zgubę, nie poproszę go od razu o opis przedmiotu, tylko pójdę z nim obejrzeć czajnik. Chcę zobaczyć, czy wskaże mi na porcelanie dokładne miejsce, w którym czegoś mu ubyło."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Elena, falls ich ein Pinselhaar in der blauen Farbe finde, möchte ich es dir melden, ohne es herauszuziehen. Ich möchte die Stelle auch nicht markieren; vielleicht kann ich sie dir vom Rand der silbernen Schale aus im Wasser zeigen. Eine Pfirsichscheibe hat mir gerade die Sicht auf einen Teil einer Blume verdeckt. Ich habe sie aufgegessen."
+    },
+    {
+      "voice": "Elena",
+      "text": "Célestine, pójdę z tobą nad wodę, ale jeśli musiałabym zająć twoje miejsce, żeby zobaczyć włosie, wystarczy mi twój opis. Chcę, żeby malarz, który zgłosi utratę włosia, przyszedł tam z tym samym pędzlem. Jeżeli nie będzie chciał wyciągnąć go z farby, zaczekam, aż podejmie się namalowania następnego kwiatu, i dopiero wtedy zapytam go, czy odebrał zgubę."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Le peintre a posé les lunettes empruntées sur le bord de la soucoupe. Je pensais qu’il voulait comparer ce qu’il avait peint à ce qu’il voyait sans elles. Il voulait en fait manger une pêche; ses lèvres étaient déjà pleines de jus quand je lui ai tendu ses propres lunettes. Je les ai gardées à la main plutôt que de lui indiquer l’endroit où il avait arrêté de peindre."
+    },
+    {
+      "voice": "Alma",
+      "text": "Célestine, al bajar la tetera no ha quedado una flor en el plato de plata. El agua se ha puesto un poco azul justo por debajo de una de las flores que veo reflejadas. Quise indicarte de dónde venía el color y, al tocar el agua, me manché un dedo. Ahora hay una huella mía en el asa de nuestra taza. Bebe tú primero; tengo las dos manos mojadas y estoy buscando dónde secármelas."
+    },
+    {
+      "voice": "Elena",
+      "text": "Claudio, potrzymam okulary malarza, jeśli też chcesz zjeść brzoskwinię. Zamówię bardzo mocną, gorącą herbatę bez cukru i zdejmę własne, gdy zaczną parować; połóż je wtedy przy swojej filiżance, a nie na moim stole. Chciałabym później móc prosić cię o nie, mówiąc po prostu: «Podaj mi»."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Alma, hier ist mein Taschentuch. Beim Trinken ist ein Teil deines blauen Abdrucks an meinem Daumen hängen geblieben. Ich brauche das Tuch nach dir; bei der nächsten Pfirsichscheibe möchte ich nicht erst feststellen müssen, ob das Blau auf der Frucht aus dem Wasser oder von meinem Daumen stammt."
+    },
+    {
+      "voice": "Claudia",
+      "text": "Merci, Elena. Je vais prendre la même sorte de thé que toi. Je pose tes lunettes à droite de ma tasse. Il y a de la buée sur les deux verres et je voudrais que tu me les demandes avant qu’elle disparaisse : j’ai envie de savoir si tu veux les mettre bien qu’elles t’empêchent encore de voir, ou si tu me demandes simplement de les tenir plus près de toi."
+    },
+    {
+      "voice": "Alma",
+      "text": "Gracias, Célestine. He extendido el pañuelo después de secarme las manos y he visto que el azul ocupa mucha más tela que la que había tocado con el dedo. Iba a mantenerlo extendido para enseñártelo, pero ya veo que estás cogiendo otra rodaja: toma el pañuelo. Yo quiero té con hielo. Me gusta masticar los trozos de hielo que quedan en el fondo de la taza."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I bought an enormous planet entirely covered in ivory-colored porcelain. I am having it painted with blue flowers, one flower for every mountain range. I am very pleased with the appearance of it as a teapot. I have brought a large basket of peaches to eat while we watch the painters work."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The teapot has been fitted with a handle made of a lovely green comet. I bought cups of every size from a little shop on a moon. The smallest cup is for a beetle who has arrived wearing a rather smart jacket."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I bought a large silver saucer for the teapot, and I have had it filled with rainwater. The blue paint will look lovely reflected in it. There are peaches sliced into thin crescents at the water's edge."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have given the beetle a silk napkin embroidered with the blue flower he likes best. The painters have finished a little crescent of the planet, and I am asking them what sort of tea they prefer before I fill it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have poured a cup of tea over a glacier to make enough iced tea for everyone who likes it. I will paint a flower on each ice cube, and take the teapot out again when the paint has dried."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Claudia",
+      "text": "I shall buy more peaches for the two of you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Célestine",
+      "text": "I think I would enjoy the blue handkerchief unfolded."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Elena",
+      "text": "There is a particularly lovely flower on the next ice cube."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Alma",
+      "text": "I have a very long teaspoon, made of silver."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Alma",
+        "lang": "it",
+        "line": "Quando nella nostra tazza sarà rimasto un solo cubetto di ghiaccio, tienilo fermo con il cucchiaino mentre bevo. Ho sete, ma vorrei sentirlo scricchiolare fra i tuoi denti.",
+        "translation": "When only one ice cube remains in our cup, hold it still with the teaspoon while I drink. I am thirsty, but I would like to hear it crunch between your teeth."
+      },
+      {
+        "id": "P2",
+        "voice": "Claudia",
+        "lang": "it",
+        "line": "Mentre tagliavo una pesca a spicchi, Elena ha teso la mano e ha detto: «Passameli». Le ho dato gli occhiali e uno spicchio. Mi ha ringraziato una volta sola.",
+        "translation": "While I was cutting a peach into wedges, Elena held out her hand and said, ‘Pass them to me.’ I gave her the glasses and one wedge. She thanked me only once."
+      },
+      {
+        "id": "P3",
+        "voice": "Elena",
+        "lang": "ru",
+        "line": "Подай мне очки, пока они ещё запотевшие. Когда я их надену, придвинь ко мне чай, а если мы услышим, как Альма разгрызает лёд, не говори мне, какой цветок ей попался.",
+        "translation": "Pass me the glasses while they are still fogged up. When I put them on, move the tea closer to me, and if we hear Alma crunching the ice, don't tell me which flower she got."
+      },
+      {
+        "id": "P4",
+        "voice": "Célestine",
+        "lang": "it",
+        "line": "Registro dei prestiti: un fazzoletto prestato ad Alma, una volta. Se dopo che l’avrà ripiegato troverete quattro angoli macchiati d’azzurro, potete annotarlo, ma in un’altra colonna.",
+        "translation": "Loan register: one handkerchief lent to Alma, once. If after she has folded it again you find four corners stained blue, you may note it, but in a different column."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Claudia",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Célestine",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Elena",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Alma",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "it",
+  "line": "Mentre tagliavo una pesca a spicchi, Elena ha teso la mano e ha detto: «Passameli». Le ho dato gli occhiali e uno spicchio. Mi ha ringraziato una volta sola.",
+  "translation": "While I was cutting a peach into wedges, Elena held out her hand and said, ‘Pass them to me.’ I gave her the glasses and one wedge. She thanked me only once."
+}
