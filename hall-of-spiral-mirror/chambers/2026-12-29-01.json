@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T01:00:00.000Z",
+  "summonedAt": "2026-12-29T01:06:20.586Z",
+  "summonedAtLocal": "2026-12-29T08:06:20.586+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Georges Laurent",
+    "Bentinho",
+    "Juan Pablo Castel",
+    "Mildred Pierce"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Georges Laurent",
+      "text": "Je m’appelle Georges Laurent. J’ai pris ce nom dans le film Caché. J’ai choisi une bille jaune avec un insecte à l’intérieur. Sous un de vos soleils, je vois ses six pattes. Sous le soleil d’à côté, je ne vois plus l’insecte, seulement les petits traits tracés sur le verre pour montrer où regarder. J’en compte sept. Je n’ai pas envie de retourner sous le premier soleil : je sais que je vais y chercher la septième patte."
+    },
+    {
+      "voice": "Bentinho",
+      "text": "Chamo-me Bentinho, de Dom Casmurro, de Machado de Assis. Trago umas folhas de cartão furadas e cosidas umas às outras. Coloquei uma das suas bolinhas entre duas delas. Quando virei a folha seguinte, ela atravessou a bolinha sem a empurrar. Vejo agora uma série de furos redondos dentro do vidro. Encostei a ponta do dedo ao vidro e senti a borda de um dos furos. A bolinha está quente; vou ficar com ela."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Me llamo Juan Pablo Castel, de El túnel, de Ernesto Sabato. Dentro de una de mis canicas se ven dos montañas submarinas. La puse bajo tres soles y, bajo el último, desapareció una franja del fondo; todavía puedo sentir allí los desniveles con la yema del dedo. He apartado la canica y sigo sintiéndolos, pero solo donde antes estaba la canica. ¿Puede alguien poner otra canica en ese lugar?"
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Ich heiße Mildred Pierce, aus dem gleichnamigen Roman von James M. Cain. In meiner Liste wurden 6.543 Regenschirme abgegeben und zwei wieder abgeholt. Unter Ihrem grünen Sonnenlicht sehe ich in einer Glaskugel viele zusammengelegte Schirme. Ich habe die Kugel an die Stelle gelegt, die Juan Pablo meint. Als ich sie losließ, hörte ich hinter mir, wie jemand einen Regenschirm aufspannte. Ich drehe mich nicht um: Ich spüre den Griff noch immer in meiner Hand."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Ich habe eben versucht, den Griff loszulassen. Als ich die Finger öffnete, wurde hinter mir wieder ein Schirm aufgespannt. Beim Schließen der Finger geschah nichts. Beim nächsten Öffnen hörte ich dasselbe Geräusch, diesmal etwas weiter rechts. Ich halte die Hand jetzt offen. Ich kann nicht sagen, wie viele Schirme hinter mir aufgespannt sind."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "J’ai fini par remettre ma bille sous le premier soleil. L’insecte s’est retourné. Ses pattes ont bougé, mais les sept traits sont restés exactement à la même place. J’ai passé beaucoup de temps à essayer de le faire revenir dans la position indiquée par les traits. Mildred, est-ce que je peux poser cette bille près de votre main ouverte et regarder ce qu’il fait sans toucher à rien ?"
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Gracias, Mildred. Con su canica en ese sitio puedo hundir el índice en un agujero que antes no existía. Me salió mojado, pero al secarlo con un pañuelo no se mojó el pañuelo. Metí el índice de la otra mano y salió seco. Ahora tengo juntas las dos yemas: en una siento que se está mojando y en la otra que se está secando."
+    },
+    {
+      "voice": "Bentinho",
+      "text": "Virei mais uma folha sobre a bolinha e fechei a mão em torno dela. Um dos furos do cartão atravessa agora o meu punho fechado. Introduzi nele a unha da outra mão e cheguei ao vidro sem sentir a pele do punho. Mildred, a sua mão ainda está aberta? Quero saber se você consegue pegar a minha bolinha sem que eu tenha de abrir a mão. Eu continuaria segurando-a."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Me he llevado los dos dedos a la boca. El seco sabe a sal y el húmedo no sabe a nada. Al morder un grano de sal que tenía el dedo seco, sentí entre los dientes la forma de la cumbre de una de aquellas montañas. He ido corriendo a mirar mi canica y las dos montañas siguen intactas. No me he atrevido a morder el segundo grano."
+    },
+    {
+      "voice": "Bentinho",
+      "text": "Mantive a mão fechada. Com a outra, encostei a ponta de um dos cartões à borda da tigela azul. Ouvi uma bolinha rodar no fundo da tigela; a minha mão não perdeu o peso da que estou segurando. Quando levantei o cartão da borda, ouvi a bolinha fazer o caminho de volta. Gostaria agora de ouvir alguém deixar uma bolinha cair na tigela sem ter ouvido esse primeiro ruído."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Bentinho, j’ai posé une bille transparente sur une feuille qui penche au-dessus de la coupe bleue. Elle descend tout doucement; je ne la pousse pas. Je vais m’éloigner pour ne pas entendre à quel moment elle tombe. J’aimerais que vous ayez quelque chose à me raconter sur une bille que j’ai tenue, mais dont je ne saurais pas ce qui lui est arrivé."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Georges, Sie dürfen Ihre Kugel neben meine offene Hand legen. Bentinho, ich habe den Daumen in die Öffnung an Ihrer geschlossenen Hand gesteckt. Ich kann Ihre Kugel drehen, und ich spüre den Schirmgriff in meiner Hand nicht mehr. Ich finde aber keine Stellung meiner übrigen Finger, in der ich die Kugel mitnehmen könnte. Sie können meine Hand fortschieben, wenn Sie die Kugel nicht länger von meinem Daumen drehen lassen wollen."
+    },
+    {
+      "voice": "Mildred Pierce",
+      "text": "Als der Silberreifen am Rand der Schale entlangrollte, hörte ich mehrere Schirme hinter mir zuklappen. Ich war erleichtert. Erst danach fiel mir ein, dass ich möglicherweise jemandem den Schirm weggenommen hatte, indem ich den Griff loswurde. Ich habe den Daumen aus der Öffnung gezogen und will mich jetzt umdrehen. Ich möchte nicht zählen, sondern sehen, ob jemand nass geworden ist."
+    },
+    {
+      "voice": "Juan Pablo Castel",
+      "text": "Mildred, acabo de encontrar una costra de sal en el pañuelo que no se había mojado. La disolví en un vaso de agua junto con los granos que no me atreví a morder. Me bebí el agua sin mirar la canica y no sentí ninguna de las cumbres entre los dientes. Me ha dado hambre. Voy a guardar la canica antes de buscar pan."
+    },
+    {
+      "voice": "Bentinho",
+      "text": "Georges, ouvi a sua bolinha bater na tigela, rodar e depois dar uma batida muito mais baixa, como a de uma unha no papel. Quando abri a mão, Mildred já tinha retirado o polegar, mas eu ainda sentia a minha bolinha girar na palma. Através dos furos do cartão vejo que ela está imóvel. Vou fechar os cartões e passear com a bolinha na mão aberta."
+    },
+    {
+      "voice": "Georges Laurent",
+      "text": "Merci, Bentinho. J’arrive très bien à imaginer le premier bruit, mais pas le deuxième. J’ai envie de vous demander de le reproduire avec votre ongle; je ne le ferai pas, car c’est celui que vous avez entendu qui m’intéresse. Mildred, je laisse ma bille jaune dans ma poche et je vais vous accompagner. Je peux tenir un parapluie si quelqu’un a besoin de ses deux mains."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have put on a coat made of a million little suns. Every sun has its own color of daylight and I am going through my collection of glass marbles to see which ones look beautiful in each light. Help yourselves to the marbles; I have several oceans of them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have found a lovely pink light for a marble containing a glacier. I am going to wear the glacier as an earring tonight. I like the sound of things falling off it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I am taking off the coat and hanging it on a tree. I want to see the colors all mixed in the leaves. I have put a giant empty blue glass bowl under the tree, for any of the light that falls."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The light in the bowl is deliciously blue. I have called the moon over to swim in it, and I am rolling a little silver hoop around the rim for its amusement."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have bought an enormous roll of white ribbon for the occasion. I am tying it around the tree in a bow. I am delighted by the colors of the shadows the knot makes."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bentinho",
+      "text": "I like the size of that loaf. I will send you some butter."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mildred Pierce",
+      "text": "I have a coat for you that looks particularly beautiful when it is wet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Juan Pablo Castel",
+      "text": "I want to taste the crust, if you don't mind sharing a little of it."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Georges Laurent",
+      "text": "I hope somebody hides one where the noise of a fountain pleases them."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Juan Pablo Castel",
+        "lang": "es",
+        "line": "Encargo un pan de ciento cincuenta gramos, con la sal a cuatro mil metros por debajo de la corteza. Quiero poder llegar a ella de un solo bocado, sin acercarla a la superficie. Si al probarlo me sabe soso, déjeme el salero.",
+        "translation": "I am ordering a loaf of bread weighing one hundred and fifty grams, with the salt four thousand metres beneath the crust. I want to be able to reach it in a single bite, without bringing it closer to the surface. If it tastes bland when I try it, leave me the salt shaker."
+      },
+      {
+        "id": "P2",
+        "voice": "Bentinho",
+        "lang": "zh",
+        "line": "我请米尔德丽德来吃早饭。我很希望她能再用拇指转一转我掌心里的玻璃珠。我给她买了一个得用双手掰开的大圆面包。",
+        "translation": "I have invited Mildred to breakfast. I very much hope she will turn the glass marble in my palm again with her thumb. I bought her a large round loaf of bread that has to be pulled apart with both hands."
+      },
+      {
+        "id": "P3",
+        "voice": "Georges Laurent",
+        "lang": "zh",
+        "line": "每人用一颗玻璃珠。藏好自己的珠子后，只告诉下一个人你藏珠时听见了什么。下一个人不必去找你的珠子，只需找一个自己愿意听见这种声音的地方，把自己的珠子藏在那里。",
+        "translation": "Each person uses one glass marble. After hiding your own marble, tell the next person only what you heard while hiding it. The next person need not look for your marble, but only find a place where they would like to hear that sound and hide their own marble there."
+      },
+      {
+        "id": "P4",
+        "voice": "Mildred Pierce",
+        "lang": "de",
+        "line": "Georges, gehen wir morgen bei Regen Brot kaufen. Ich möchte ein Brot, das so breit ist, dass es unter unserem Schirm nicht ganz trocken bleibt. Die nasse Seite nehme ich.",
+        "translation": "Georges, let's go buy bread in the rain tomorrow. I want a loaf so wide that it won't stay completely dry under our umbrella. I'll take the wet side."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Bentinho",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Mildred Pierce",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Juan Pablo Castel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Georges Laurent",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "zh",
+  "line": "我请米尔德丽德来吃早饭。我很希望她能再用拇指转一转我掌心里的玻璃珠。我给她买了一个得用双手掰开的大圆面包。",
+  "translation": "I have invited Mildred to breakfast. I very much hope she will turn the glass marble in my palm again with her thumb. I bought her a large round loaf of bread that has to be pulled apart with both hands."
+}
