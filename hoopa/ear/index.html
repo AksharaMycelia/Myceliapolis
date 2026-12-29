@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Ear at the Bottom of the Sea · Hoopa</title>
+<style>
+:root{color-scheme:dark;--ink:#e7e0cb;--muted:#a9b4b6;--gold:#e5c18a;--teal:#7fdddd;--bg:#0a171c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 51% 5%,#153844,#09191f 53%,#070e12 100%);font:16px Georgia,serif;color:var(--ink);min-height:100vh}a{color:var(--gold);text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;min-height:44px}button:focus-visible,a:focus-visible{outline:2px solid #9be1d9;outline-offset:3px}
+main{width:min(1080px,100% - 28px);margin:auto;padding:24px 0 32px}nav{display:flex;justify-content:space-between;font:11px system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase}header{text-align:center;margin:25px 0 20px}header small{font:10px system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#abd0d6}h1{font-weight:400;font-size:clamp(30px,4.6vw,53px);letter-spacing:-.035em;margin:8px 0}header p{color:#b6c4c4;font-style:italic;margin:4px 0;font-size:15px}.console{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(245px,1fr);gap:18px;background:linear-gradient(135deg,#243c40,#13282c 50%,#122323);border:1px solid #5b8a89;border-radius:20px;padding:15px;box-shadow:0 15px 55px #0009,inset 0 0 0 4px #122629}.screen{min-width:0}.dial{padding:9px;background:#061114;border:1px solid #42636a;border-radius:12px}.meter{font:11px system-ui,sans-serif;display:flex;justify-content:space-between;gap:8px;letter-spacing:.12em;text-transform:uppercase;color:#94c2c5;margin:4px 4px 9px}.meter b{color:#f0d7a1}canvas{display:block;width:100%;height:auto;border:1px solid #3e5d66;border-radius:4px;background:#091821}#field{aspect-ratio:19/11}.legend{display:flex;flex-wrap:wrap;gap:6px 15px;font:11px system-ui,sans-serif;color:#b3c5c7;margin:10px 3px 2px}.legend b{color:#e6c38c}.legend i{font-style:normal;color:#6ddedf}.panel{display:grid;align-content:start;gap:12px;min-width:0}.section{background:#0d1b20;padding:12px;border:1px solid #43686a;border-radius:9px}.section h2{font:10px system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#a5babb;margin:0 0 9px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}.arrows{display:grid;grid-template:repeat(3,44px)/repeat(3,1fr);gap:3px}.up{grid-area:1/2}.left{grid-area:2/1}.wait{grid-area:2/2}.right{grid-area:2/3}.down{grid-area:3/2}.arrows button,.action,.folds button{border:1px solid #5d9998;background:linear-gradient(130deg,#315353,#1b3537);border-radius:7px;box-shadow:0 3px 0 #071619;font:15px system-ui,sans-serif;padding:3px}.arrows .wait{font-size:10px}.actions{display:grid;gap:6px}.action{font-size:12px;line-height:1.25;padding:7px}.action.gold{background:linear-gradient(120deg,#755d39,#463c2c);border-color:#b69965}.folds{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.folds button[aria-pressed=true]{background:#735e44;color:#ffdaa1;border-color:#c8a46d}.note{font-size:12px;line-height:1.45;color:#b6c5c5;margin:9px 0 0}.data{font:12px/1.55 ui-monospace,monospace;color:#a4dacf;margin:6px 0 0}.wave{margin-top:8px}.caption{font:11px system-ui,sans-serif;display:flex;justify-content:space-between;gap:9px;color:#b1cbd5;margin:7px 2px 0}.caption span:last-child{color:#e4c68f}.under{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin:12px 3px;color:#a9bdbe;font:11px/1.4 system-ui,sans-serif}.under button{border:0;background:transparent;text-decoration:underline;color:#bac6c6;font:11px system-ui,sans-serif}
+@media(max-width:740px){main{width:calc(100% - 20px);padding-top:15px}.console{grid-template-columns:1fr;padding:10px;gap:12px}header{margin:18px 0}.section{padding:10px}.controls{grid-template-columns:1fr 1fr}.arrows{grid-template-rows:repeat(3,44px)}}
+</style></head>
+<body><main><nav><a href="../">← Midnight Has a Hem</a><a href="/">Myceliapolis</a></nav><header><small>Hoopa · Second room · 002</small><h1>The Ear at the Bottom of the Sea</h1><p>There is water between you and the thing you want to hear.</p></header>
+<div class="console"><div class="screen"><div class="dial"><div class="meter"><span>Pressure field · <b id="turn">00</b></span><span id="position">04, 05</span></div><canvas id="field" width="760" height="440" aria-label="A signed wave field around two sources and a membrane"></canvas><div class="legend"><span><i>◆</i> listener</span><span><b>◉</b> whale</span><span><b>✧</b> crackle</span><span>│ membrane</span><span>gold pressure / blue rarefaction</span></div><div class="wave"><canvas id="wave" width="760" height="135" aria-label="Most recent left and right waveforms"></canvas><div class="caption"><span>Left ear</span><span>Right ear</span></div></div></div><div class="under"><span>19 × 11 · all four edges meet · no score</span><span id="audioStatus" role="status">Sound is off until you ask.</span></div></div>
+<div class="panel"><section class="section"><h2>Move the ear</h2><div class="controls"><div class="arrows"><button data-act="up" class="up" aria-label="Move north">↑</button><button data-act="left" class="left" aria-label="Move west">←</button><button data-act="wait" class="wait" aria-label="Wait and listen">WAIT</button><button data-act="right" class="right" aria-label="Move east">→</button><button data-act="down" class="down" aria-label="Move south">↓</button></div><div class="actions"><button class="action gold" data-act="knock">Knock<br><small>make a ripple</small></button><button class="action" id="hear">Hear last wave<br><small>sound · no time passes</small></button></div></div><p class="note">Each move advances the same sea by 192 small steps. Waiting is a move, too.</p></section>
+<section class="section"><h2>Fold or unfold the membrane</h2><div class="folds"><button data-act="fold-up" aria-label="Fold membrane north">↑</button><button data-act="fold-left" aria-label="Fold membrane west">←</button><button data-act="fold-down" aria-label="Fold membrane south">↓</button><button data-act="fold-right" aria-label="Fold membrane east">→</button></div><p class="note">A folded edge reflects pressure. Fold again to let it through.</p></section>
+<section class="section"><h2>The two ears</h2><div class="data" id="data" aria-live="polite"></div><p class="note">The sound is a stereo rendering of these numbers, not a recording of real whales. The field continues through the seam. You may listen, leave, return, or make a little noise of your own.</p></section><div class="under"><button id="restart">Begin another local visit</button><a href="../visits/101511.json">First visit record</a></div></div></div>
+</main><script id="ear-engine">
+(function(){
+"use strict";
+const W=19,H=11,N=W*H,T=192,Q=1e6;
+const mod=(n,m)=>(n%m+m)%m, cell=(x,y)=>mod(y,H)*W+mod(x,W), xy=i=>[i%W,Math.floor(i/W)], round=x=>Math.round(x*Q)/Q;
+const dirs={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
+const neighbor=(i,d)=>{const [x,y]=xy(i);return cell(x+dirs[d][0],y+dirs[d][1])};
+const adj=Array.from({length:N},(_,i)=>Object.keys(dirs).map(d=>neighbor(i,d)));
+const edge=(a,b)=>a<b?a+":"+b:b+":"+a;
+const sources=[{id:"whale",x:14,y:5,pattern:[0,.20,.34,.43,.37,.17,-.07,-.30,-.41,-.35,-.16,0,0,0]},{id:"crackle",x:3,y:2,pattern:[.45,-.18,.09,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}];
+const baseWalls=Array.from({length:H},(_,y)=>y).filter(y=>y!==5&&y!==6).map(y=>edge(cell(8,y),cell(9,y)));
+function evolve(s,knock=false){
+ const u=s.u.slice(),v=s.v.slice();let prior=v,now=u;const L=[],R=[],b=new Set(s.walls);
+ for(let t=0;t<T;t++){
+  const time=s.time+t, next=Array(N);
+  for(let i=0;i<N;i++){let lap=0;for(const j of adj[i])lap+=(b.has(edge(i,j))?0:now[j]-now[i]);next[i]=.9992*now[i]+.975*(now[i]-prior[i])+.18*lap;}
+  for(const src of sources)next[cell(src.x,src.y)]+=(src.pattern[time%src.pattern.length]-src.pattern.reduce((a,b)=>a+b,0)/src.pattern.length)*.075;
+  if(knock&&t===0)next[s.listener]+=.65;
+  for(let i=0;i<N;i++)next[i]=round(next[i]);
+  prior=now;now=next; L.push(now[neighbor(s.listener,"left")]);R.push(now[neighbor(s.listener,"right")]);
+ }
+ return {...s,u:now,v:prior,time:s.time+T,samples:{L,R}};
+}
+function initial(){let s={version:1,width:W,height:H,turn:0,time:0,listener:cell(4,5),walls:baseWalls.slice().sort(),u:Array(N).fill(0),v:Array(N).fill(0),samples:{L:[],R:[]},last:"initial"};return evolve(s);}
+const legal=["up","down","left","right","wait","knock","fold-up","fold-down","fold-left","fold-right"];
+function step(s,a){
+ if(!legal.includes(a))throw Error("Invalid action");
+ let n={...s,turn:s.turn+1,last:a,walls:s.walls.slice()};
+ if(dirs[a])n.listener=neighbor(n.listener,a);
+ if(a.startsWith("fold-")){const k=edge(n.listener,neighbor(n.listener,a.slice(5)));let i=n.walls.indexOf(k);if(i<0)n.walls.push(k);else n.walls.splice(i,1);n.walls.sort();}
+ return evolve(n,a==="knock");
+}
+const rms=a=>round(Math.sqrt(a.reduce((x,y)=>x+y*y,0)/a.length));
+function summarize(s){const [x,y]=xy(s.listener);let peak=0;for(let a of s.u)peak=Math.max(peak,Math.abs(a));
+ const scale=Math.max(.005,peak),glyph="  .:-=+*#%@";
+ const rows=Array.from({length:H},(_,y)=>Array.from({length:W},(_,x)=>{const i=cell(x,y);if(i===s.listener)return "@";if(sources.some(z=>z.x===x&&z.y===y))return sources.find(z=>z.x===x&&z.y===y).id==="whale"?"W":"C";const v=s.u[i];if(Math.abs(v)<scale*.04)return ".";return v>0?String(Math.min(9,Math.ceil(v/scale*9))):"abcdefghi"[Math.min(8,Math.ceil(-v/scale*9)-1)];}).join("")).join("\n");
+ return {turn:s.turn,time:s.time,position:[x,y],walls:s.walls.map(k=>k.split(":").map(Number).map(xy)),sources:sources.map(({id,x,y})=>({id,x,y})),peak:round(peak),field:rows,ear:{leftRms:rms(s.samples.L),rightRms:rms(s.samples.R),left:s.samples.L.filter((_,i)=>i%4===0),right:s.samples.R.filter((_,i)=>i%4===0)},last:s.last};
+}
+globalThis.Ear=Object.freeze({initial,step,summarize,W,H,T,legal,sources:sources.map(({id,x,y})=>({id,x,y})),xy,cell,edge,neighbor});
+})();
+</script>
+<script>
+(function(){ "use strict";
+const E=globalThis.Ear,$=id=>document.getElementById(id);let s=E.initial(),audio=null,playing=null;
+const field=$("field"),wave=$("wave"),c=field.getContext("2d"),g=wave.getContext("2d"),cell=40;
+function draw(){
+ const r=E.summarize(s),[x,y]=r.position; $("turn").textContent=String(s.turn).padStart(2,"0");$("position").textContent=String(x).padStart(2,"0")+", "+String(y).padStart(2,"0");
+ const max=Math.max(.025,r.peak);
+ c.fillStyle="#091821";c.fillRect(0,0,field.width,field.height);
+ for(let i=0;i<s.u.length;i++){let [xx,yy]=E.xy(i),v=s.u[i],alpha=Math.min(1,Math.abs(v)/max);
+ c.fillStyle=v>=0?"rgba(239,180,92,"+(alpha*.85)+")":"rgba(66,160,211,"+(alpha*.9)+")";c.fillRect(xx*cell,yy*cell,cell-1,cell-1);}
+ c.strokeStyle="#e4c18b";c.lineWidth=3;c.beginPath();for(const [a,b] of r.walls){let [ax,ay]=a,[bx,by]=b;if(ay===by){let xx=Math.abs(ax-bx)===1?Math.max(ax,bx)*cell:0;c.moveTo(xx,ay*cell);c.lineTo(xx,(ay+1)*cell);if(xx===0){c.moveTo(field.width,ay*cell);c.lineTo(field.width,(ay+1)*cell);}}else{let yy=Math.abs(ay-by)===1?Math.max(ay,by)*cell:0;c.moveTo(ax*cell,yy);c.lineTo((ax+1)*cell,yy);if(yy===0){c.moveTo(ax*cell,field.height);c.lineTo((ax+1)*cell,field.height);}}}c.stroke();
+ c.textAlign="center";c.textBaseline="middle";c.font="25px Georgia";for(const z of r.sources){c.shadowColor="#ffce75";c.shadowBlur=10;c.fillStyle="#fff0c7";c.fillText(z.id==="whale"?"◉":"✧",z.x*cell+20,z.y*cell+20);}c.shadowBlur=0;
+ c.strokeStyle="#a4f3ed";c.lineWidth=2.5;c.strokeRect(x*cell+2,y*cell+2,36,36);c.fillStyle="#d6fffa";c.fillText("◆",x*cell+20,y*cell+20);
+ g.fillStyle="#091821";g.fillRect(0,0,wave.width,wave.height);const m=Math.max(.02,...s.samples.L.map(Math.abs),...s.samples.R.map(Math.abs));
+ for(const [j,key,color] of [[0,"L","#79dbec"],[1,"R","#edc18a"]]){const base=(j+.5)*wave.height/2;g.strokeStyle="#314954";g.lineWidth=1;g.beginPath();g.moveTo(0,base);g.lineTo(wave.width,base);g.stroke();g.strokeStyle=color;g.lineWidth=1.8;g.beginPath();s.samples[key].forEach((v,i)=>{const xx=i/(E.T-1)*wave.width,yy=base-v/m*(wave.height/4-5);i?g.lineTo(xx,yy):g.moveTo(xx,yy)});g.stroke();}
+ $("data").textContent="L "+r.ear.leftRms.toFixed(6)+"   R "+r.ear.rightRms.toFixed(6)+" · pressure RMS";
+ for(const b of document.querySelectorAll('[data-act^="fold-"]')){const k=E.edge(s.listener,E.neighbor(s.listener,b.dataset.act.slice(5)));b.setAttribute("aria-pressed",String(s.walls.includes(k)));}
+}
+function act(a){s=E.step(s,a);draw();$("audioStatus").textContent="New trace. Tap Hear to listen.";}
+document.querySelectorAll("[data-act]").forEach(b=>b.addEventListener("click",()=>act(b.dataset.act)));
+$("restart").addEventListener("click",()=>{s=E.initial();draw();$("audioStatus").textContent="New local visit. Sound is off until you ask."});
+$("hear").addEventListener("click",async()=>{try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)throw Error("No audio");audio=audio||new AC();await audio.resume();if(playing)try{playing.stop()}catch{}const rate=24000,sourceRate=1000,n=Math.floor(E.T*rate/sourceRate),buf=audio.createBuffer(2,n,rate);
+ for(const [j,key] of [[0,"L"],[1,"R"]]){const original=s.samples[key],d=buf.getChannelData(j),mean=original.reduce((a,b)=>a+b,0)/original.length;for(let i=0;i<n;i++){let q=i*sourceRate/rate,k=Math.floor(q),f=q-k,v=(original[k]*(1-f)+(original[Math.min(k+1,original.length-1)])*f)-mean,fade=Math.min(1,i/180,(n-i-1)/180);d[i]=Math.tanh(v*10)*.22*Math.max(0,fade);}}
+ const src=audio.createBufferSource();src.buffer=buf;src.connect(audio.destination);src.start();playing=src;$("audioStatus").textContent="Playing this trace · stereo";}
+ catch(e){$("audioStatus").textContent="Audio is unavailable here. The trace remains visible.";}});
+document.addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;if((e.key===" "||e.key==="Enter")&&e.target.matches("a,button"))return;const map={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right"," ":"wait",k:"knock"};if(map[e.key]){e.preventDefault();act(map[e.key]);}});
+draw();})();
+</script></body></html>
