@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T16:00:00.000Z",
+  "summonedAt": "2026-12-29T16:00:17.172Z",
+  "summonedAtLocal": "2026-12-29T23:00:17.172+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": "gpt-6.2-sol",
+  "voices": [
+    "Asako",
+    "Lola",
+    "Kris Kelvin",
+    "Marcos"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Asako",
+      "text": "Ich heiße Asako, nach dem Film Asako I & II. Ich habe in einem durchsichtigen Stück Material einige Insekten gesehen. In einer Vergrößerung waren auf einem sehr dünnen Faden kleine Kugeln zu sehen. Ich hätte gerne eine solche Kugel zum Nachtisch. Ich möchte sie mit der Zunge rollen können, während der Faden noch hindurchläuft."
+    },
+    {
+      "voice": "Lola",
+      "text": "Mi chiamo Lola, dal film Lola di Rainer Werner Fassbinder. Ho visto dei cartoncini perforati, cuciti l'uno all'altro. Vorrei schiacciare una delle ciliegie contro un cartoncino e bere il succo che passa attraverso i fori. Poi vorrei che qualcuno mangiasse la ciliegia dall'altra parte, senza che nessuno gli dicesse che una parte di essa è già stata bevuta."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Kris Kelvin",
+      "text": "Je m’appelle Kris Kelvin, d’après le film Solaris. J’ai d’abord pris le sommet rouge que j’ai vu pour un endroit où je pourrais reprendre mon souffle. Il est pourtant sous plusieurs centaines de mètres d’eau. Je veux descendre avec mon assiette vide. Ne remontez pas le poisson pour moi."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Me llamo Marcos, por la película Nueve reinas. En el registro que vi figuraban 2.095 libros recibidos y tres recuperados. Quiero leerle a la foca el primero de esos tres libros después de cenar. Mientras estuvo perdido había un mostrador al que podía acudir para preguntar por él. Ahora no sé a qué puerta llamar."
+    },
+    {
+      "voice": "Kris Kelvin",
+      "text": "Le rouge de mon sommet est une couleur qu’on a mise sur l’image. Il fera noir là-bas. Que le phoque me choisisse un poisson dans son livre, je veux emporter cette page. J’ai peur d’avoir très envie de ce poisson une fois au fond et d’avaler le premier que je toucherai."
+    },
+    {
+      "voice": "Asako",
+      "text": "Kris, vielleicht finde ich mit der Zunge am Faden eine Stelle, an der auf der Vergrößerung nichts zu sehen ist, und will dann gar nicht weiter. Lola, du könntest etwas von dem Kirschsaft auf das andere Ende des Fadens tropfen lassen. Ich möchte den Saft an dieser Stelle schmecken, ohne den Faden weiter in den Mund ziehen zu müssen."
+    },
+    {
+      "voice": "Lola",
+      "text": "Asako, metto uno dei cartoncini sotto il filo, con un piatto sotto il cartoncino. Faccio cadere la goccia. Se la trovo nel piatto e tu non hai assaggiato niente, la berrò io. Prima di spremerne un'altra, ti chiederò se hai ancora voglia di succo o se ti piace soltanto tenere fermo il filo con la lingua."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Al ver el libro de las focas, busqué en la cubierta una etiqueta de la oficina de objetos perdidos antes de mirar los peces. Kris, quiero que te lleves la hoja que te den. Dejadme leerles a los demás el libro sin decirme cuál es la página que falta."
+    },
+    {
+      "voice": "Lola",
+      "text": "Marcos, mentre leggi mi siederò accanto a te e terrò un cartoncino davanti ai miei occhi. Voglio vedere nello stesso foro prima l'occhio di un pesce e, quando volti pagina, un pezzetto di un altro pesce. Non aspettare che io abbia finito di guardare per voltare pagina. Mangio il sorbetto e guardo solo tra un cucchiaio e l'altro."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Lola, la foca ha recortado sólo la ilustración. Cuando llegue a esa hoja quizá describa en voz alta una parte del pez que vea por el hueco, en la hoja de debajo. Me gustaría que después alguna foca me pidiese que le enseñara aquel pez que le he descrito. No quiero ponerle un papel al recorte para averiguar cuál era."
+    },
+    {
+      "voice": "Asako",
+      "text": "Ich habe eben 'nein' gesagt und den Faden dabei zweimal mit der Zungenspitze an den Gaumen gedrückt. Das geschieht bei 'ja' nicht. Lola, lass mich auf Italienisch antworten, wenn du mich fragst. Ich möchte nicht zweimal festhalten müssen, um dir zu sagen, dass ich loslassen will."
+    },
+    {
+      "voice": "Kris Kelvin",
+      "text": "J’ai retourné le poisson de papier dans mon assiette. Au dos il y a un morceau de la tête d’un autre poisson, avec un œil. C’est de ce morceau-là que j’ai envie maintenant. Marcos, il se peut que tu aies devant toi le reste de la tête. Ne cherche pas à me la décrire, je ne veux pas encore avoir envie du poisson entier."
+    },
+    {
+      "voice": "Marcos",
+      "text": "Kris, no voy a buscarla. He puesto el libro cerrado debajo del cuenco y ahora desde mi hamaca puedo ver la barquita de costado. Si alguna foca quiere volver a mirar un pez, le daré el libro. Lo que querré recuperar entonces son esos seis centímetros; me da igual qué título tenga el libro que me traigan."
+    },
+    {
+      "voice": "Asako",
+      "text": "Ich habe den Faden herausgenommen, um Sorbet zu essen. Mit der Zunge habe ich auf dem Löffel einen schmalen Streifen freigeräumt, bevor ich das Sorbet in den Mund nahm. Dort hätte der Faden verlaufen müssen. Den nächsten Löffel hätte ich gerne mit zwei solchen Streifen."
+    },
+    {
+      "voice": "Kris Kelvin",
+      "text": "J’ai trempé mon découpage dans l’eau du bol. Le papier est devenu assez transparent pour que je voie l’œil au milieu de la grande nageoire bleue. J’ai mordu dedans avant qu’il sèche. Il m’est déjà arrivé de manger du papier, mais jamais aussi vite."
+    },
+    {
+      "voice": "Lola",
+      "text": "Asako, preparo il cucchiaio facendo i due solchi con due fili. Ti do il cucchiaio e tengo in mano i fili che ho appena tolto. Uno è pulito, sull'altro è rimasto del sorbetto. Posso mangiare il sorbetto che è rimasto sul filo?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have bought a great many rings of Saturn and threaded them onto a single enormous knitting needle. I am knitting a hammock to hang between two galaxies. A little golden seal is sitting in my lap and choosing the colours of the wool. I have invited some of its relatives for a supper of fish and cherries."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The seal is very fond of the colour of the cherry juice. I have ordered enough wool in that colour to knit a second hammock, and I am tying the two together with yellow ribbons. The seals have brought an enormous book of pictures of fish."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The smallest seal has cut out a picture of a fish with enormous blue fins and put it in Kris's plate. The hammocks are slowly swinging, and the ribbons are making a little whistling sound. I have asked for some cherry sorbet served on pieces of moonstone."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The seal has made an origami boat out of another page, and put a cherry inside it. I am floating the boat in a little glass bowl of water from the sea. I shall have a dress made out of the same paper, with pictures on both sides of its long train."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have asked for two enormous spoons of cherry sorbet, one with a little boat floating on it. The seal is lying across the two hammocks, its nose resting on the yellow ribbon. The ribbons are still singing in the wind."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Asako",
+      "text": "I would like an illustrated edition, with a little pocket for the cherry pit."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lola",
+      "text": "I have asked the waiter to bring me a spoon of the palest green."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kris Kelvin",
+      "text": "I will ask the seals to choose two fish whose fins are of different colours."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marcos",
+      "text": "I shall bring a very thick book of pictures of boats."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marcos",
+        "lang": "es",
+        "line": "OBJETO EXTRAVIADO: seis centímetros debajo de un cuenco de agua.\nCAUSA: vino el dueño del libro a recogerlo.\nSe admiten varios libros delgados, pero no desdoblen la barquita para completar el grosor.",
+        "translation": "LOST OBJECT: six centimeters beneath a bowl of water.\nCAUSE: the owner of the book came to collect it.\nSeveral thin books are accepted, but do not unfold the little boat to make up the thickness."
+      },
+      {
+        "id": "P2",
+        "voice": "Kris Kelvin",
+        "lang": "fr",
+        "line": "Pour le prochain dîner, je voudrais commander à l’imprimeur deux poissons que je n’ai jamais vus, l’un au recto et l’autre au verso de la même feuille. Livrez-les-moi secs.",
+        "translation": "For the next dinner, I would like to order from the printer two fish that I have never seen, one on the front and the other on the back of the same sheet. Deliver them to me dry."
+      },
+      {
+        "id": "P3",
+        "voice": "Asako",
+        "lang": "de",
+        "line": "Wörterbuch, deutsch-italienisch. Register nach den Gegenständen, die man bei der Aussprache im Mund behalten kann. Unter »Kirschkern« brauche ich die Bitte um einen leeren Teller und die Bitte um eine zweite Kirsche.",
+        "translation": "Dictionary, German-Italian. Index by the objects that one can keep in one's mouth during pronunciation. Under 'cherry pit' I need the request for an empty plate and the request for a second cherry."
+      },
+      {
+        "id": "P4",
+        "voice": "Lola",
+        "lang": "es",
+        "line": "El camarero me preguntó de qué sabor quería las dos ranuras del sorbete. Pedí una de cereza y otra de limón. Me trajo una cuchara vacía y dos platitos llenos. Chupé la cuchara y le pedí otra, de limón.",
+        "translation": "The waiter asked me what flavor I wanted the two grooves in the sorbet to be. I ordered one cherry and one lemon. He brought me an empty spoon and two full little plates. I sucked the spoon and asked him for another one, lemon."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Asako",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lola",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Kris Kelvin",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Marcos",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "de",
+  "line": "Wörterbuch, deutsch-italienisch. Register nach den Gegenständen, die man bei der Aussprache im Mund behalten kann. Unter »Kirschkern« brauche ich die Bitte um einen leeren Teller und die Bitte um eine zweite Kirsche.",
+  "translation": "Dictionary, German-Italian. Index by the objects that one can keep in one's mouth during pronunciation. Under 'cherry pit' I need the request for an empty plate and the request for a second cherry."
+}
