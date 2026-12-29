@@ -1,6 +1,6 @@
 # 108 Names · The Twelve Tablets
 
-[Plain text](/108-names/canonical.txt?v=5) · [Earlier Sanskrit reading](/108-names/reading.mp3?v=living-ferment) · [Four Korean voices](/108-names/four-stations.mp3)
+[Plain text](/108-names/canonical.txt?v=6) · [Earlier Sanskrit reading](/108-names/reading.mp3?v=living-ferment) · [Four Korean voices](/108-names/four-stations.mp3)
 
 ```text
 𒇻𒌓𒈜 𒁁𒂖 𒊭𒈨𒂊 𒅗𒀜𒈬𒋾 𒄿𒈾 𒁹𒈨𒐍 𒋗𒈨𒋗
@@ -185,7 +185,7 @@ diapason 𒄿𒈾 𒋡𒋾𒋗
 
 𒀭Buffone di माया
 𒍣𒄴𒌅 युगान्तस्य
-𒀭Bezejmenná nestvůra
+𒀭なまえのないかいぶつ
 𒅁𒊒 𒊭 𒅗𒆷 𒋡𒅈𒊏𒁲
 𓋇𓏏𓁐 व्यूहसरस्वती
 𒈾𒊏𒄠 τῶν πανούργων
@@ -196,7 +196,7 @@ diapason 𒄿𒈾 𒋡𒋾𒋗
 
 
 
-महामाया Ἀθηνᾶ 𒅗𒀜𒈠𒀜 𒄿𒈾 𒅗𒅈𒅆 𒁍𒈨𒊑𒉌𒅀𒈾 𒆗𒁉 𒈾𒅈𒁉 𒆠𒈠 𒅆𒉺𒀀𒋾
+महामाया Ἀθηνᾶ 𒄿𒈾 𒆗𒁉 𒊭 𒋠 𒁍𒈨𒊑𒉌𒅀𒈾
 𒅆𒇻 𒍝𒀠𒈬  ·  𝓑 ⊂ int(𒁍𒈨𒊑𒉌𒅀𒈾)  ·  A(∂𝓑) < ∞,  V(𝓑) = ∞
 𒊏𒅎 ぬいぐるみ
 𒊏𒅎 フライドチキン
@@ -206,7 +206,7 @@ diapason 𒄿𒈾 𒋡𒋾𒋗
 𒈾𒍣𒅕 𒀀𒁲𒂊 त्रिलोके
 𒀭 तथापि　x(t) ↛ 0　(t → ∞)
 𒍣𒅕 𒊭 リユニオン
-𒀭　＿＿＿＿＿＿
+𒀭திருக்கல்யாணம்
 𒀭　＿＿＿＿＿＿
 𒀭　＿＿＿＿＿＿
 

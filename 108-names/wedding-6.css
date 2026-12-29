@@ -1,0 +1,7 @@
+/* Noto subsets, SIL OFL 1.1. See script/OFL.txt. */
+@font-face{font-family:TabletTamil;src:url(/108-names/script/tablettamil-6.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:TabletKana;src:url(/108-names/script/tabletkana-6.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:TabletFleece;src:url(/108-names/script/tabletfleece-6.woff) format("woff");font-weight:400;font-display:swap}
+.tablet-text [lang="ta"]{font-family:TabletTamil,serif;letter-spacing:normal}
+.tablet-text [lang="ja"]{font-family:TabletKana,serif}
+.tablet-text [data-name="096"]{font-family:TabletFleece,TabletVerse,TabletWedge,TabletBird,TabletSyllable,TabletSymbol,TabletInk,serif}
