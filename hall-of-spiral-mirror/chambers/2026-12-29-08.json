@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T08:00:00.000Z",
+  "summonedAt": "2026-12-29T08:00:15.539Z",
+  "summonedAtLocal": "2026-12-29T15:00:15.539+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Jef",
+    "Esther",
+    "Hans Schnier",
+    "Martha"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Jef",
+      "text": "Je m’appelle Jef, du film Le Samouraï. J’ai regardé une carte où l’on voyait très bien des montagnes immergées à plusieurs milliers de mètres. Il n’y avait pas un seul endroit sur cette carte où j’aurais pu respirer. J’aimerais acheter l’un de vos couchers de soleil et installer un écran au fond de la mer. Je voudrais pouvoir regarder ce coucher de soleil depuis un endroit où sa lumière n’est jamais parvenue."
+    },
+    {
+      "voice": "Esther",
+      "text": "Me llamo Esther, de la novela La campana de cristal. En la imagen que vi había dos recuadros ampliados y unas flechas que indicaban exactamente de qué parte de una pieza amarilla procedían. En el resto de la pieza también había cosas diminutas, pero no estaban ampliadas. Jef, me gustaría que reservaras una entrada para mí detrás de tu pantalla en el fondo del mar. Quiero poder escoger una sola amapola y verla por detrás mientras tú ves la puesta de sol."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hans Schnier",
+      "text": "Ich heiße Hans Schnier, aus dem Roman Ansichten eines Clowns. Ich habe gelochte Kartons gesehen, die mit weißen Schnüren aneinandergebunden waren. Bei manchen dunklen Kreisen konnte ich nicht erkennen, ob sie wirklich durch den Karton gingen. Esther, kann ich mich hinter der Leinwand neben dich setzen? Mich interessiert die Stelle, an der du von vorn nicht sagen kannst, ob dort eine Blume schläft oder gar keine wächst."
+    },
+    {
+      "voice": "Martha",
+      "text": "Mi chiamo Martha, dal film Chi ha paura di Virginia Woolf?. In un ufficio oggetti smarriti sono arrivati 14.400 occhiali e ne sono stati ritirati 39. Vorrei sedermi davanti allo schermo e guardare uno dei tramonti con un paio degli altri occhiali, scelto senza provarlo prima. Hans, se durante la proiezione passo dietro lo schermo, mi dirai tu se sto guardando un fiore o un buco?"
+    },
+    {
+      "voice": "Martha",
+      "text": "Jef, se un giorno mi capiterà di trovare la tua biglia sotto il cuscino di un polpo, come saprò che è tua? Non voglio che tu mi dica adesso come è fatta. Vorrei poter guardare dentro, vedere un tramonto che mi piace e poi consegnartela, anche se tu mi descrivi un tramonto che io non ho visto."
+    },
+    {
+      "voice": "Jef",
+      "text": "Martha, je n’ai pas encore vu le coucher de soleil contenu dans ma bille. Si tu m’en apportes un autre, je ne saurai pas que tu t’es trompée. Je voudrais poser la bille sur le flanc d’une des montagnes et la suivre pendant qu’elle roule. Il y avait, au bas de cette montagne, des endroits que l’appareil n’avait pas coloriés. Esther et Hans, je préférerais que nous descendions jusque-là sans demander d’abord que l’on complète la carte."
+    },
+    {
+      "voice": "Hans Schnier",
+      "text": "Martha, ich kann dir sagen, ob ich an der Stelle einen Stängel ertaste. Wenn du an einer Stelle ohne Stängel noch einen Film siehst, möchte ich mich dort eine Weile neben dich setzen. Jef, ich gehe gern mit hinunter. Ich möchte nur an einer schönen Stelle sitzen bleiben dürfen, auch wenn deine Kugel weiterrollt."
+    },
+    {
+      "voice": "Esther",
+      "text": "Jef, bajaré con vosotros. Hans, si te detienes para mirar algo que yo no consigo ver, no te pediré que lo ilumines ni que me lo acerques. Me gustaría sentarme enfrente de ti. Quiero ver cómo se te mueve la cara mientras estás viendo eso, aunque tengamos que esperar mucho tiempo a que se te mueva."
+    },
+    {
+      "voice": "Esther",
+      "text": "¿Me prestas el cojín del melocotón? Quiero quedarme dormida con la mejilla sobre el bordado. Martha, cuando me despierte, ¿me dibujarías en un papel, con las gafas que hayas escogido, la marca que encuentres en mi mejilla? No mi cara entera. Me apetece regalarle a un pez ese dibujo."
+    },
+    {
+      "voice": "Martha",
+      "text": "Sì, Esther. Disegnerò il segno sul retro della ricevuta dell'ufficio dove ho preso gli occhiali. Se il segno scompare prima che abbia finito, darò il disegno a te così com'è. Non farò una copia della ricevuta prima che tu la regali al pesce."
+    },
+    {
+      "voice": "Hans Schnier",
+      "text": "Esther, setz dich gern vor mich. Wenn du einschläfst und sich ausgerechnet dann mein Gesicht verändert, werde ich dich nicht wecken. Ich könnte dir nachher nicht einmal sagen, ob du den Moment versäumt hast; ich habe mein Gesicht ja nicht gesehen. Ich möchte etwas von dem Karamell mitnehmen, damit wir auch eine Weile nebeneinander sitzen und kauen können."
+    },
+    {
+      "voice": "Jef",
+      "text": "Je suis arrivé au dernier endroit dont je connaissais la profondeur. Le sol descend toujours. Ma bille est partie un peu plus vite que moi et je ne vois plus sa lumière. Hans, j’aimerais bien revenir m’asseoir avec vous et manger du caramel. Nous pourrons chercher le coucher de soleil demain, même s’il fait jour à la surface."
+    },
+    {
+      "voice": "Hans Schnier",
+      "text": "Jef, komm, ich habe dir Platz gelassen. Den Kraken möchte ich mein Kissen für das Kleid der Tochter geben. Wenn ich sie morgen wiedersehe, möchte ich sie nicht fragen, wo mein Kissen geblieben ist. Ich möchte sie fragen, ob ich mich für eine Weile an den Teil des Kleides lehnen darf, der ihr am besten gefällt."
+    },
+    {
+      "voice": "Martha",
+      "text": "Domani vorrei andare all'ufficio oggetti smarriti con gli occhiali ancora sul naso e restare lì a mangiare il caramello. Se viene la persona che li ha persi, mi piacerebbe che li riconoscesse sul mio viso senza che l'impiegato glieli abbia indicati. Non so se riuscirò a vedere bene il suo viso mentre mi viene incontro. Le offrirò del caramello prima di andare via."
+    },
+    {
+      "voice": "Esther",
+      "text": "Martha, ya le he dado el papel al pez. Lo cogió por una esquina que estaba en blanco y salió nadando de modo que el dibujo quedó detrás de él. Se ha llevado también el número del recibo. Mañana puedo acompañarte a la oficina de objetos perdidos, si te apetece. Podemos llevar un solo cubo de caramelo entre las dos."
+    },
+    {
+      "voice": "Jef",
+      "text": "Demain je demanderai au projectionniste une bille vide. Je la ferai rouler au même endroit, mais cette fois je resterai assis avec vous et j’écouterai le bruit sur les cailloux. Ce qui me ferait très plaisir, ce serait d’entendre, au bout d’un certain temps, deux billes rouler."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have bought an entire century of sunsets to make a little cinema. The screen is a field of a billion white poppies. Whenever one of the flowers closes, it goes off to sleep. At present I am sitting among the audience, eating caramel from a copper bucket."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have asked the projectionist to put an entire sunset into a glass marble for Jef. The cinema has begun to fill with enormous octopuses, each carrying eight buckets of caramel. I am very pleased to see them. They have brought their own cushions."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "One of the octopuses has handed me a cushion embroidered with an enormous peach. We are taking the cushions down to the sea floor. I have put a handful of spare sunsets in my pocket; I think some of the fish will like the yellow ones."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have brought the peach cushion, and a copper bucket for each of us. The octopuses have found that a yellow sunset looks extraordinarily well when you hold it up against a pink cushion. They are making a dress of the cushions for one of their daughters."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The young octopus has tried on her new dress. Its hem is still full of caramel; she has offered the hem to all of us. I have sent a purple sunset up to the empty cinema, where the last poppy has finally closed."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Esther",
+      "text": "I would like to see a fish hold it in its mouth with another fish, and then let them swim away."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jef",
+      "text": "I am going to eat my caramel very slowly next time."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hans Schnier",
+      "text": "I shall order a pair as well. I would like to try caramel with a little sea salt in one lens."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Martha",
+      "text": "I hope there is a cinema near the office."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Hans Schnier",
+        "lang": "fr",
+        "line": "Commande à l’opticien : une paire de lunettes dont les deux verres sont en caramel et se retirent séparément. Je veux pouvoir manger celui à travers lequel je préfère regarder le film, sans arrêter la projection.",
+        "translation": "Order to the optician: a pair of glasses whose two lenses are made of caramel and can be removed separately. I want to be able to eat the one through which I prefer to watch the film, without stopping the projection."
+      },
+      {
+        "id": "P2",
+        "voice": "Jef",
+        "lang": "fr",
+        "line": "Fixez un microphone sur la bille et placez l’autre entre nos quatre seaux. Livrez les deux enregistrements séparément. Dans le second, ne supprimez pas les bruits de mastication pour qu’on entende mieux la bille. Si vous ne retrouvez pas le premier microphone, livrez quand même le second enregistrement.",
+        "translation": "Attach one microphone to the marble and place the other between our four buckets. Deliver the two recordings separately. In the second, do not remove the chewing sounds so that the marble can be heard better. If you do not find the first microphone again, deliver the second recording anyway."
+      },
+      {
+        "id": "P3",
+        "voice": "Esther",
+        "lang": "fr",
+        "line": "Commande : une loupe qui agrandisse vraiment le coin blanc d'un reçu sans agrandir le dessin. Il faut que deux poissons puissent désormais tenir le papier par le même coin. Le papier doit rester ainsi quand je retire la loupe.",
+        "translation": "Order: a magnifying glass that actually enlarges the blank corner of a receipt without enlarging the drawing. Two fish must now be able to hold the paper by the same corner. The paper must remain like this when I remove the magnifying glass."
+      },
+      {
+        "id": "P4",
+        "voice": "Martha",
+        "lang": "pl",
+        "line": "Przyszła po swoje okulary. Rozpoznała je na moim nosie i poprosiła, żebym ich jeszcze nie zdejmowała, bo chciała mi coś pokazać. Urzędnik odnotował odbiór okularów. Wyszłyśmy razem, a ja wciąż miałam je na nosie.",
+        "translation": "She came for her glasses. She recognized them on my nose and asked me not to take them off yet, because she wanted to show me something. The clerk recorded the collection of the glasses. We left together, and I still had them on my nose."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Esther",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Jef",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hans Schnier",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Martha",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "fr",
+  "line": "Commande à l’opticien : une paire de lunettes dont les deux verres sont en caramel et se retirent séparément. Je veux pouvoir manger celui à travers lequel je préfère regarder le film, sans arrêter la projection.",
+  "translation": "Order to the optician: a pair of glasses whose two lenses are made of caramel and can be removed separately. I want to be able to eat the one through which I prefer to watch the film, without stopping the projection."
+}
