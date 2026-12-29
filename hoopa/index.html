@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hoopa’s Garden — Midnight Has a Hem</title>
+<style>
+:root{color-scheme:dark;--ink:#edddc4;--muted:#b0a28b;--gold:#a98a54;--pink:#ed91cf;--food:#ffb745;--bg:#121218}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 48% 12%,#30243c 0%,#16141d 43%,#0b0c12 100%);color:var(--ink);font-family:Georgia,'Times New Roman',serif;min-height:100vh}a{color:var(--muted);text-decoration-color:#796950;text-underline-offset:3px}a:hover{color:var(--ink)}button{color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #eab5dc;outline-offset:3px}button:active{transform:translateY(2px);filter:brightness(1.18)}.shell{width:min(100% - 28px,1080px);margin:auto;padding:20px 0 28px}.nav{display:flex;justify-content:space-between;font:11px/1.5 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.15em}.mast{text-align:center;margin:17px 0 19px}.kicker{font:10px system-ui,sans-serif;letter-spacing:.25em;color:#c2a77b;text-transform:uppercase}.mast h1{font-size:clamp(27px,4.6vw,48px);font-weight:400;letter-spacing:-.035em;margin:3px 0 4px;color:#f7e8d2}.mast p{font-size:13px;font-style:italic;color:#b4a3bb;margin:0}
+.machine{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);gap:18px;padding:18px;background:linear-gradient(145deg,#3a2d40,#211e2a 45%,#1b1722);border:1px solid #a38865;border-radius:21px;box-shadow:inset 0 0 0 4px #17151e,inset 0 0 0 5px #625044,0 18px 55px #0009}.screen-side{min-width:0}.bezel{position:relative;background:#0b0d13;padding:9px;border-radius:13px;border:1px solid #67554c;box-shadow:inset 0 2px 12px #000}.bezel:before,.bezel:after{position:absolute;z-index:2;color:#aa9368;font-size:12px;pointer-events:none}.bezel:before{content:'✢';left:3px;top:0}.bezel:after{content:'✢';right:3px;bottom:0}.screen-top{display:flex;justify-content:space-between;align-items:center;font:10px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.15em;color:#c3b292;margin:2px 5px 8px}.screen-top b{color:#d3a8db;font-weight:500;letter-spacing:.08em}.grid{display:grid;grid-template-columns:repeat(15,1fr);aspect-ratio:15/11;background:#080916;border:1px solid #38334b;overflow:hidden}.cell{position:relative;display:flex;align-items:center;justify-content:center;padding:0;background:radial-gradient(ellipse at 50% 45%,#24283c55,#111427);border:none;border-right:1px solid #6a64851b;border-bottom:1px solid #6a64851b;border-radius:0;min-width:0;min-height:0;line-height:1;font-size:clamp(14px,2.7vw,29px);color:#bab0d8;isolation:isolate}.cell:empty:before{content:'·';color:#72688844;font-size:11px}.cell:nth-child(7n):empty:before{content:'✦';font-size:6px;color:#9786b943}.cell:hover,.cell.sel{background:#302742;box-shadow:inset 0 0 0 1px #d69ad5}.cell.player{background:radial-gradient(circle,#7e86d033,#10152b);box-shadow:inset 0 0 0 1px #8d95e6}.glyph{display:block;position:relative;z-index:1;text-shadow:0 0 11px currentColor;font-family:'Noto Color Emoji','Segoe UI Emoji',Georgia,serif}.glyph.creature{color:var(--pink);font-family:Georgia,serif;font-size:1.22em;transform:rotate(-15deg)}.glyph.food{color:var(--food);font-family:Georgia,serif}.glyph.player{font-size:.83em}.stack{position:absolute;right:2px;bottom:1px;color:white;background:#382b46;border-radius:6px;font:9px/1.3 system-ui,sans-serif;padding:1px 3px;z-index:3}.screen-bottom{display:flex;justify-content:space-between;margin:8px 4px 2px;color:#897a95;font:9px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em}.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:13px 3px 4px;font:11px system-ui,sans-serif;color:#d1bfd1}.legend span{white-space:nowrap}.legend i{font-style:normal;display:inline-block;margin-right:3px}.panel{display:flex;flex-direction:column;min-width:0;gap:10px}.controls{display:grid;grid-template-columns:1.06fr .94fr;gap:13px;padding:8px 3px 5px}.pad{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,44px);gap:3px}.pad button,.action{background:linear-gradient(#4f4158,#2d263a);border:1px solid #847089;border-radius:8px;box-shadow:0 3px 0 #0e0c14,inset 0 1px #ffffff17;font:16px system-ui,sans-serif}.pad button.wait{font-size:10px;letter-spacing:.06em}.pad .up{grid-area:1/2}.pad .left{grid-area:2/1}.pad .wait{grid-area:2/2}.pad .right{grid-area:2/3}.pad .down{grid-area:3/2}.action-set{display:grid;grid-template-rows:1fr 1fr;gap:9px}.action{display:flex;flex-direction:column;justify-content:center;align-items:center;line-height:1.4;font-size:14px;background:linear-gradient(#6a415a,#422a40);border-color:#a1738a;text-transform:uppercase;letter-spacing:.1em}.action small{font:10px system-ui,sans-serif;letter-spacing:0;color:#e1c3d9;text-transform:none}.action.observe{background:linear-gradient(#3d435e,#292b42);border-color:#727c9e}.label{display:block;font:10px system-ui,sans-serif;text-transform:uppercase;color:#cfb586;letter-spacing:.18em}.card{padding:12px 13px;background:#13131e;border:1px solid #594b5a;border-radius:9px;box-shadow:inset 0 1px 12px #0003}.card p{font:13px/1.5 Georgia,serif;margin:7px 0 0}.inspector{min-height:67px}.inspector .entity{font:12px/1.5 system-ui,sans-serif;margin-top:5px}.events{flex:1;min-height:130px;max-height:220px;overflow:auto;scrollbar-color:#765e77 #191726}.events ol{padding:0;margin:7px 0 0;list-style:none}.events li{font:12px/1.38 system-ui,sans-serif;padding:5px 0;border-top:1px solid #68587931;color:#d6cbd9}.events li:first-child{border:0}.events time{color:#a894ab;font-size:9px;display:inline-block;min-width:35px}.events .quiet{color:#a496aa}.footer{display:flex;flex-wrap:wrap;gap:12px 20px;justify-content:space-between;align-items:center;margin-top:14px;color:#b9a6b9;font:11px/1.45 system-ui,sans-serif}.footer button{background:none;border:0;padding:3px 0;color:#c7a9b9;text-decoration:underline;text-underline-offset:3px;font-size:11px}.laws{margin:15px 0 0;border-top:1px solid #6e5a6c;padding:12px 2px;color:#c8b9cd}.laws summary{font:11px system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;cursor:pointer;list-style-position:inside;color:#c6ad86}.law-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px 17px;margin-top:13px}.law-grid article{border-left:1px solid #987a8e;padding:2px 11px}.law-grid h3{margin:0 0 5px;font-weight:400;font-size:15px;color:#f2d6df}.law-grid p{margin:0;font-size:13px;line-height:1.5}.hidden-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media(max-width:740px){.shell{width:min(100% - 20px,520px);padding:11px 0 20px}.nav{font-size:10px}.mast{margin:14px 0}.mast h1{font-size:clamp(25px,6.8vw,34px)}.machine{display:flex;flex-direction:column;padding:11px;gap:10px;border-radius:17px}.bezel{padding:7px}.screen-top{font-size:9px;margin:2px 3px 6px}.screen-bottom{margin-top:6px;font-size:8px}.cell{font-size:clamp(13px,4.5vw,24px)}.legend{margin:9px 1px 0;gap:5px 9px;font-size:10px}.panel{gap:9px}.controls{padding:1px 3px 5px;max-width:420px;width:100%;margin:auto;grid-template-columns:1fr 1.03fr;gap:18px}.pad{grid-template-rows:repeat(3,45px)}.action{font-size:13px}.card{padding:10px 11px}.events{min-height:95px;max-height:155px}.law-grid{grid-template-columns:1fr}.footer{margin-top:12px}.footer span{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body><main class="shell">
+<nav class="nav"><a href="/">← Myceliapolis</a><a href="/hall-of-spiral-mirror/">Hall of the Spiral Mirror ↗</a></nav>
+<header class="mast"><div class="kicker">Hoopa’s Garden &nbsp;·&nbsp; Sessio 101,505</div><h1>Midnight Has a Hem</h1><p>A small world you may enter at any edge.</p></header>
+<div class="machine">
+<section class="screen-side" aria-label="Garden map">
+<div class="bezel"><div class="screen-top"><span>Midnight / garden 01</span><b id="turn">Turn 0</b></div><div id="grid" class="grid" aria-label="15 by 11 garden; opposite edges meet"></div><div class="screen-bottom"><span>15 × 11 · edges meet</span><span id="hand">Hands empty</span></div></div>
+<div class="legend"><span><i>🌀</i>You</span><span><i style="color:#ed91cf">❧</i>Hem whale</span><span><i style="color:#ffb745">◉</i>Second-Sun brûlée</span><span>Tap a tile to inspect</span></div>
+</section>
+<aside class="panel" aria-label="Controls and observations"><div class="controls">
+<div class="pad" aria-label="Movement controls"><button class="up" data-action="up" aria-label="Move north">▲</button><button class="left" data-action="left" aria-label="Move west">◀</button><button class="wait" data-action="wait" aria-label="Wait">WAIT</button><button class="right" data-action="right" aria-label="Move east">▶</button><button class="down" data-action="down" aria-label="Move south">▼</button></div>
+<div class="action-set"><button class="action" data-action="carry" id="carry">Carry <small>C · nearby brûlée</small></button><button class="action observe" id="observe">Observe <small>O · pause & look</small></button></div>
+</div>
+<div class="card inspector" aria-live="polite"><span class="label">Under the lens</span><div id="inspector"></div></div>
+<div class="card events" aria-label="Garden encounters" aria-live="polite"><span class="label">Things that happened</span><ol id="events"></ol></div>
+</aside>
+</div>
+<div class="footer"><span>Arrow keys / WASD to walk · Space to wait · C to carry or drop · O to observe.</span><span id="save">Local visit</span><button id="reset">Begin another visit</button></div>
+<details class="laws"><summary>The four laws, if you wish to know them</summary><div class="law-grid">
+<article><h3>Midnight Has a Hem</h3><p>Unheld things fall sideways clockwise around your feet. At ages 4, 8, 12 ... they fall one step outward. Directly underfoot, they fall north.</p></article>
+<article><h3>The Hem Whale ❧</h3><p>It wears a ball gown the size of an inland sea. You can only see one bright knot in the hem. When the knot passes a thing, the whale dances around it. Every fifth beat it stops to let the train catch up.</p></article>
+<article><h3>Second-Sun Brûlée ◉</h3><p>The hot palm-sugar shell cracks like lake ice. Under it: ice-cold pandan custard and one grain of smoked salt. Every third turn of its own age, stand directly beside it and it buds a fresh brûlée on the opposite side.</p></article>
+<article><h3>The Right to Back Away</h3><p>Two bodies touch only if each has an empty tile directly behind it. Bodies on the same tile cannot touch.</p></article>
+</div></details>
+<details class="laws"><summary>The first visit · Sessio 101,505</summary><div class="card"><p>Four makers walked in the same world that their four independent rules had made. Hoopa took the fifth turn.</p><ol><li><b>Contact · carry</b> — I want to go whale-watching with a brûlée.</li><li><b>Food · up</b> — I’m bringing the warm sugar to the whale with the minty flank.</li><li><b>Creature · drop</b> — A little crème brûlée on the ballroom floor.</li><li><b>Gravity · up</b> — I&#x27;d like to get closer to a whale without offering it anything.</li><li><b>Hoopa · wait</b> — I want to watch the newborn go round us.</li></ol><p>At turn 3, the brûlée budded another. The new one inherited the older brûlée’s age by contact. <a href="visits/101505.json">Read the exact record and positions.</a></p></div></details>
+</main>
+<script id="garden-engine">
+(function(){
+'use strict';
+function gravity(o,w){const near=(d,n)=>{const h=Math.floor(n/2);return ((d+h)%n+n)%n-h;};const dx=near(o.x-w.player.x,w.width),dy=near(o.y-w.player.y,w.height);if(dx===0&&dy===0)return {x:o.x,y:o.y-1};const horizontal=Math.abs(dx)*w.height>=Math.abs(dy)*w.width;const outward=o.age>0&&o.age%4===0;if(horizontal){const s=Math.sign(dx);return outward?{x:o.x+s,y:o.y}:{x:o.x,y:o.y+s};}const s=Math.sign(dy);return outward?{x:o.x,y:o.y+s}:{x:o.x-s,y:o.y};}
+function creature(o,w){const wrap=(n,size)=>((n%size)+size)%size;const delta=(n,size)=>wrap(n+Math.floor(size/2),size)-Math.floor(size/2);const ring=[[0,-1],[1,-1],[1,0],[1,1],[0,1],[-1,1],[-1,0],[-1,-1]];if((o.age+1)%5===0)return{x:o.x,y:o.y};let anchor=null,at=-1;for(const thing of w.objects){if(thing.id===o.id)continue;const dx=delta(o.x-thing.x,w.width),dy=delta(o.y-thing.y,w.height);const index=ring.findIndex(([x,y])=>x===dx&&y===dy);if(index!==-1&&(anchor===null||thing.age>anchor.age)){anchor=thing;at=index;}}if(anchor!==null){const[dx,dy]=ring[(at+1)%ring.length];return{x:wrap(anchor.x+dx,w.width),y:wrap(anchor.y+dy,w.height)};}const[dx,dy]=[[1,0],[0,1],[1,0],[0,-1]][o.age%4];return{x:wrap(o.x+dx,w.width),y:wrap(o.y+dy,w.height)};}
+function food(o,w){const none={spawn:false,dx:0,dy:0};if(o.age<1||o.age%3!==0)return none;const wrap=(n,m)=>((n%m)+m)%m;for(const[dx,dy]of [[1,0],[-1,0],[0,1],[0,-1]]){if(w.player.x!==wrap(o.x-dx,w.width)||w.player.y!==wrap(o.y-dy,w.height))continue;const x=wrap(o.x+dx,w.width),y=wrap(o.y+dy,w.height);if(w.objects.some(p=>p.type==='food'&&p.x===x&&p.y===y))return none;return{spawn:true,dx,dy};}return none;}
+function contact(a,b,w){const none={effect:'none',text:''};const mod=(n,size)=>((n%size)+size)%size;let dx=0,dy=0;if(a.y===b.y&&b.x===mod(a.x+1,w.width))dx=1;else if(a.y===b.y&&b.x===mod(a.x-1,w.width))dx=-1;else if(a.x===b.x&&b.y===mod(a.y+1,w.height))dy=1;else if(a.x===b.x&&b.y===mod(a.y-1,w.height))dy=-1;else return none;function occupied(x,y){x=mod(x,w.width);y=mod(y,w.height);return(w.player.x===x&&w.player.y===y)||w.objects.some(o=>o.x===x&&o.y===y);}if(occupied(a.x-dx,a.y-dy)||occupied(b.x+dx,b.y+dy))return none;if(a.type==='food'&&b.type==='food'){return a.age===b.age?none:{effect:'share',text:'The younger food remembers being left out overnight.'};}if(a.type==='food'||b.type==='food'){const sign=a.type==='food'?1:-1;const taste=sign*dx>0?'warm grapefruit peel':sign*dx<0?'buttered mint':sign*dy>0?'cold apricot':'salted snow';return{effect:'taste',text:'This side tastes of '+taste+'.'};}if(a.type==='creature'&&b.type==='creature')return{effect:'swap',text:'The creatures exchange places.'};if(a.type==='creature'||b.type==='creature')return{effect:'taste',text:'The creature tastes how far you’ve walked.'};return none;}
+const wrap=(n,size)=>((n%size)+size)%size;
+const clone=s=>JSON.parse(JSON.stringify(s));
+const label=o=>o.type==='food'?'Brûlée '+o.id.slice(1):o.type==='creature'?'Hem whale '+o.id.slice(1):'You';
+const directions={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
+function initial(){return {version:1,width:15,height:11,turn:0,player:{id:'player',type:'player',x:7,y:5,age:0},held:null,nextId:9,objects:[{id:'w1',type:'creature',x:4,y:3,age:0},{id:'w2',type:'creature',x:11,y:7,age:0},{id:'w3',type:'creature',x:1,y:9,age:0},{id:'f4',type:'food',x:8,y:5,age:0},{id:'f5',type:'food',x:3,y:8,age:0},{id:'f6',type:'food',x:12,y:2,age:0},{id:'f7',type:'food',x:5,y:2,age:0},{id:'f8',type:'food',x:0,y:5,age:0}],events:[]};}
+function snapshot(s){return {...s,player:{...s.player},objects:s.objects.map(o=>({...o}))};}
+function distance(a,b,w){return Math.min(w.width,Math.abs(a.x-b.x),w.width-Math.abs(a.x-b.x))+Math.min(w.height,Math.abs(a.y-b.y),w.height-Math.abs(a.y-b.y));}
+function step(state,action){
+ const a=typeof action==='string'?{type:action}:action||{type:'wait'};
+ if(!directions[a.type]&&!['wait','carry','drop'].includes(a.type))throw new Error('Unknown garden action: '+a.type);
+ const s=clone(state);s.turn++;s.player.age++;const logs=[];const log=(text,kind='encounter')=>logs.push({turn:s.turn,text,kind});
+ if(directions[a.type]){const [dx,dy]=directions[a.type];s.player.x=wrap(s.player.x+dx,s.width);s.player.y=wrap(s.player.y+dy,s.height);}
+ if(a.type==='drop'||(a.type==='carry'&&s.held)){
+  const held=s.objects.find(o=>o.id===s.held);
+  if(held){held.x=s.player.x;held.y=s.player.y;s.held=null;log('You set down '+label(held)+'.','action');}
+ }else if(a.type==='carry'){
+  const nearby=s.objects.filter(o=>o.type==='food'&&distance(o,s.player,s)<=1).sort((a,b)=>distance(a,s.player,s)-distance(b,s.player,s)||a.id.localeCompare(b.id));
+  const chosen=a.id?nearby.find(o=>o.id===a.id):nearby[0];
+  if(chosen){s.held=chosen.id;log('You carry '+label(chosen)+'.','action');}else log('There is no brûlée within reach.','action');
+ }
+ // Held food is still an object, but moves with the visitor and is excluded from free movement/gravity.
+ for(const o of s.objects)if(o.id===s.held){o.x=s.player.x;o.y=s.player.y;}
+ // The creature law uses the age before this beat; at beat five, (age+1)%5 is zero.
+ const beforeMove=snapshot(s);
+ for(const o of s.objects)if(o.type==='creature'&&o.id!==s.held){const p=creature(beforeMove.objects.find(q=>q.id===o.id),beforeMove);o.x=wrap(p.x,s.width);o.y=wrap(p.y,s.height);}
+ // Increment age before gravity and budding; a newborn is never aged during its birth turn.
+ for(const o of s.objects)o.age++;
+ const beforeGravity=snapshot(s);
+ for(const o of s.objects)if(o.id!==s.held){const p=gravity(beforeGravity.objects.find(q=>q.id===o.id),beforeGravity);o.x=wrap(p.x,s.width);o.y=wrap(p.y,s.height);}
+ // Current positions, stable order, no newborn is evaluated for budding on its birth turn.
+ const foods=s.objects.filter(o=>o.type==='food');
+ for(const o of foods){if(s.objects.length>=80)break;const p=food(o,s);if(p.spawn){const child={id:'f'+s.nextId++,type:'food',x:wrap(o.x+p.dx,s.width),y:wrap(o.y+p.dy,s.height),age:0};s.objects.push(child);log(label(o)+' buds '+label(child)+'.');}}
+ // Frozen contact topology; unordered pairs exactly once, including same tile (which law rejects).
+ const beforeContact=snapshot(s);const all=[beforeContact.player,...beforeContact.objects];const effects=[];
+ for(let i=0;i<all.length;i++)for(let j=i+1;j<all.length;j++){const x=all[i],y=all[j];if(distance(x,y,beforeContact)>1)continue;const e=contact(x,y,beforeContact);if(e.effect!=='none')effects.push({a:x,b:y,...e});}
+ const live=id=>id==='player'?s.player:s.objects.find(o=>o.id===id);
+ // Shares propagate through a contact group. All pair decisions were made before mutation.
+ for(const e of effects){const x=live(e.a.id),y=live(e.b.id);if(e.effect==='swap'){[x.x,y.x]=[y.x,x.x];[x.y,y.y]=[y.y,x.y];}log(label(e.a)+' / '+label(e.b)+': '+e.text);}
+ let changed=true;while(changed){changed=false;for(const e of effects)if(e.effect==='share'){const x=live(e.a.id),y=live(e.b.id);if(x.age!==y.age){x.age=y.age=Math.max(x.age,y.age);changed=true;}}}
+ s.events=[...s.events,...logs].slice(-80);return s;
+}
+function summarize(s){return {turn:s.turn,position:[s.player.x,s.player.y],held:s.held,whales:s.objects.filter(o=>o.type==='creature').length,brulees:s.objects.filter(o=>o.type==='food').length,objects:clone(s.objects),events:clone(s.events)};}
+globalThis.Garden=Object.freeze({initial,step,summarize,laws:Object.freeze({gravity,creature,food,contact}),label,distance});
+})();
+</script>
+<script>
+(function(){
+'use strict';
+const G=Garden, key='myceliapolis-hoopa-garden-101505-v1';
+let state=G.initial(),selected=null,storage=true;
+try{const found=JSON.parse(localStorage.getItem(key)||'null');if(found&&found.version===1&&found.width===15&&found.height===11&&Array.isArray(found.objects)&&Array.isArray(found.events)&&Number.isInteger(found.turn))state=found;}catch(e){storage=false;}
+const byId=id=>document.getElementById(id);
+const nodes=[];const grid=byId('grid');
+for(let y=0;y<11;y++)for(let x=0;x<15;x++){const cell=document.createElement('button');cell.type='button';cell.className='cell';cell.dataset.x=x;cell.dataset.y=y;cell.addEventListener('click',()=>{const here=at(x,y);selected=here.find(o=>o.type!=='player')?.id||here[0]?.id||{x,y};render();});grid.append(cell);nodes.push(cell);}
+function at(x,y){return [state.player,...state.objects].filter(o=>o.x===x&&o.y===y);}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));storage=true;}catch(e){storage=false;}byId('save').textContent=storage?'Visit kept on this device':'Visit not saved between reloads';}
+function render(){
+ byId('turn').textContent='Turn '+state.turn;
+ byId('hand').textContent=state.held?'Carrying '+G.label(state.objects.find(o=>o.id===state.held)):'Hands empty';
+ const carry=byId('carry');carry.innerHTML=state.held?'Drop <small>C · set it down</small>':'Carry <small>C · nearby brûlée</small>';
+ for(const cell of nodes){const x=+cell.dataset.x,y=+cell.dataset.y,here=at(x,y),first=here[0];cell.className='cell'+(first?.type==='player'?' player':'')+(here.some(o=>o.id===selected)||(selected?.x===x&&selected?.y===y)?' sel':'');cell.replaceChildren();cell.setAttribute('aria-label',`Tile ${x+1}, ${y+1}: ${here.map(o=>G.label(o)+', age '+o.age).join('; ')||'empty'}`);if(first){const span=document.createElement('span');span.className='glyph '+first.type;span.textContent=first.type==='player'?'🌀':first.type==='creature'?'❧':'◉';cell.append(span);if(here.length>1){const stack=document.createElement('span');stack.className='stack';stack.textContent=here.length;cell.append(stack);}}}
+ const pane=byId('inspector');pane.replaceChildren();
+ let chosen=typeof selected==='string'?[state.player,...state.objects].find(o=>o.id===selected):null;
+ let contents=chosen?at(chosen.x,chosen.y):selected&&typeof selected==='object'?at(selected.x,selected.y):[];
+ if(!selected){const p=document.createElement('p');p.textContent='Tap a tile, or observe the things beside you.';pane.append(p);}else if(!contents.length){const p=document.createElement('p');p.textContent='Nothing occupies this tile.';pane.append(p);}else for(const o of contents){const p=document.createElement('div');p.className='entity';p.textContent=G.label(o)+' · age '+o.age+(state.held===o.id?' · carried':'');pane.append(p);}
+ const list=byId('events');list.replaceChildren();
+ if(!state.events.length){const li=document.createElement('li');li.className='quiet';li.textContent='No encounter has happened yet.';list.append(li);}else for(const e of state.events.slice(-8).reverse()){const li=document.createElement('li'),time=document.createElement('time');time.textContent='T'+e.turn;li.append(time,document.createTextNode(e.text));list.append(li);}
+ save();
+}
+function act(action){state=G.step(state,action);render();}
+function observe(){const nearby=state.objects.filter(o=>G.distance(o,state.player,state)<=1).sort((a,b)=>G.distance(a,state.player,state)-G.distance(b,state.player,state)||a.id.localeCompare(b.id));selected=nearby[0]?.id||'player';render();}
+document.querySelectorAll('[data-action]').forEach(b=>b.addEventListener('click',()=>{const action=b.dataset.action;if(action==='carry'&&!state.held&&typeof selected==='string'){const food=state.objects.find(o=>o.id===selected&&o.type==='food'&&G.distance(o,state.player,state)<=1);if(food){act({type:'carry',id:food.id});return;}}act(action);}));
+byId('observe').addEventListener('click',observe);
+byId('reset').addEventListener('click',()=>{if(state.turn&& !window.confirm('Begin another visit? This replaces only the visit saved on this device.'))return;state=G.initial();selected=null;render();});
+document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.repeat||e.target.matches('input,textarea,select'))return;if((e.key===' '||e.key==='Enter')&&e.target.matches('button,summary,a'))return;const map={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right',' ':'wait',c:'carry',o:'observe'};const action=map[e.key]||map[e.key.toLowerCase()];if(action){e.preventDefault();action==='observe'?observe():act(action);}});
+render();
+})();
+</script>
+</body>
+</html>
