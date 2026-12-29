@@ -1,0 +1,2424 @@
+{
+  "session": 101510,
+  "slot": "2026-12-29T22:00:00.000Z",
+  "openedAt": "2026-12-29T22:00:08.399Z",
+  "world": "Midnight Has a Hem",
+  "requestedModel": "gpt-6.2-sol",
+  "engineCommit": "7fe0408519c9e3aabf955e2d605af5c59a73bcf2",
+  "engineBlob": "db145cafe12c4f60d739cb55d47bcdc4dcada7ef",
+  "initial": {
+    "version": 1,
+    "width": 15,
+    "height": 11,
+    "turn": 27,
+    "player": {
+      "id": "player",
+      "type": "player",
+      "x": 11,
+      "y": 2,
+      "age": 27
+    },
+    "held": null,
+    "nextId": 10,
+    "objects": [
+      {
+        "id": "w1",
+        "type": "creature",
+        "x": 14,
+        "y": 0,
+        "age": 27
+      },
+      {
+        "id": "w2",
+        "type": "creature",
+        "x": 2,
+        "y": 0,
+        "age": 27
+      },
+      {
+        "id": "w3",
+        "type": "creature",
+        "x": 4,
+        "y": 8,
+        "age": 27
+      },
+      {
+        "id": "f4",
+        "type": "food",
+        "x": 2,
+        "y": 3,
+        "age": 27
+      },
+      {
+        "id": "f5",
+        "type": "food",
+        "x": 2,
+        "y": 7,
+        "age": 27
+      },
+      {
+        "id": "f6",
+        "type": "food",
+        "x": 2,
+        "y": 6,
+        "age": 27
+      },
+      {
+        "id": "f7",
+        "type": "food",
+        "x": 3,
+        "y": 9,
+        "age": 27
+      },
+      {
+        "id": "f8",
+        "type": "food",
+        "x": 2,
+        "y": 8,
+        "age": 27
+      },
+      {
+        "id": "f9",
+        "type": "food",
+        "x": 2,
+        "y": 0,
+        "age": 27
+      }
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "text": "You carry Brûlée 4.",
+        "kind": "action"
+      },
+      {
+        "turn": 1,
+        "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 2,
+        "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 3,
+        "text": "You set down Brûlée 4.",
+        "kind": "action"
+      },
+      {
+        "turn": 3,
+        "text": "Brûlée 4 buds Brûlée 9.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 3,
+        "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 3,
+        "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 7,
+        "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 8,
+        "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 8,
+        "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 11,
+        "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 12,
+        "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 13,
+        "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 17,
+        "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 19,
+        "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 19,
+        "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 20,
+        "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 20,
+        "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 21,
+        "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 23,
+        "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 23,
+        "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 24,
+        "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 24,
+        "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 25,
+        "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 26,
+        "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "visitor": 1,
+      "moveInVisit": 1,
+      "action": "up",
+      "line": "I'd like to hear a whale chew snow.",
+      "turn": 28,
+      "result": {
+        "turn": 28,
+        "position": [
+          11,
+          1
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 0,
+            "y": 10,
+            "age": 28
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 3,
+            "y": 10,
+            "age": 28
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 3,
+            "y": 9,
+            "age": 28
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 3,
+            "y": 3,
+            "age": 28
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 2,
+            "y": 6,
+            "age": 28
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 2,
+            "y": 7,
+            "age": 28
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 4,
+            "y": 9,
+            "age": 28
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 3,
+            "y": 8,
+            "age": 28
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 3,
+            "y": 0,
+            "age": 28
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 7,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 11,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 12,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 13,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 17,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 21,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 25,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 26,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 28,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "visitor": 1,
+      "moveInVisit": 2,
+      "action": "up",
+      "line": "I can't hear the mint from here.",
+      "turn": 29,
+      "result": {
+        "turn": 29,
+        "position": [
+          11,
+          0
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 2,
+            "y": 0,
+            "age": 29
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 1,
+            "y": 0,
+            "age": 29
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 4,
+            "y": 8,
+            "age": 29
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 3,
+            "y": 4,
+            "age": 29
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 3,
+            "y": 6,
+            "age": 29
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 2,
+            "y": 8,
+            "age": 29
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 4,
+            "y": 8,
+            "age": 29
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 3,
+            "y": 9,
+            "age": 29
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 3,
+            "y": 1,
+            "age": 29
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 7,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 11,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 12,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 13,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 17,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 21,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 25,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 26,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 28,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 29,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "visitor": 2,
+      "moveInVisit": 1,
+      "action": "up",
+      "line": "I want to see if the top edge has a wrong side.",
+      "turn": 30,
+      "result": {
+        "turn": 30,
+        "position": [
+          11,
+          10
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 1,
+            "y": 1,
+            "age": 30
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 2,
+            "y": 1,
+            "age": 30
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 4,
+            "y": 7,
+            "age": 30
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 3,
+            "y": 5,
+            "age": 30
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 3,
+            "y": 7,
+            "age": 30
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 2,
+            "y": 9,
+            "age": 30
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 4,
+            "y": 7,
+            "age": 30
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 3,
+            "y": 10,
+            "age": 30
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 3,
+            "y": 2,
+            "age": 30
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 7,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 11,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 12,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 13,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 17,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 21,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 25,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 26,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 28,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 29,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "visitor": 2,
+      "moveInVisit": 2,
+      "action": "down",
+      "line": "Back where I was, not before the grapefruit.",
+      "turn": 31,
+      "result": {
+        "turn": 31,
+        "position": [
+          11,
+          0
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 1,
+            "y": 1,
+            "age": 31
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 2,
+            "y": 3,
+            "age": 31
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 4,
+            "y": 7,
+            "age": 31
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 3,
+            "y": 6,
+            "age": 31
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 3,
+            "y": 8,
+            "age": 31
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 2,
+            "y": 10,
+            "age": 31
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 4,
+            "y": 6,
+            "age": 31
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 3,
+            "y": 0,
+            "age": 31
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 3,
+            "y": 3,
+            "age": 31
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 7,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 11,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 12,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 13,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 17,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 21,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 25,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 26,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 28,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 29,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "visitor": 3,
+      "moveInVisit": 1,
+      "action": "up",
+      "line": "I go north to see what’s under the bottom edge.",
+      "turn": 32,
+      "result": {
+        "turn": 32,
+        "position": [
+          11,
+          10
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 2,
+            "y": 0,
+            "age": 32
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 3,
+            "y": 2,
+            "age": 32
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 4,
+            "y": 7,
+            "age": 32
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 4,
+            "y": 6,
+            "age": 32
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 4,
+            "y": 8,
+            "age": 32
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 3,
+            "y": 10,
+            "age": 32
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 3,
+            "y": 6,
+            "age": 32
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 4,
+            "y": 0,
+            "age": 32
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 4,
+            "y": 3,
+            "age": 32
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 7,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 11,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 12,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 13,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 17,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 21,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 25,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 26,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 28,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 29,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "visitor": 3,
+      "moveInVisit": 2,
+      "action": "right",
+      "line": "I walk east along the bottom. The top keeps pace.",
+      "turn": 33,
+      "result": {
+        "turn": 33,
+        "position": [
+          12,
+          10
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 2,
+            "y": 0,
+            "age": 33
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 4,
+            "y": 3,
+            "age": 33
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 3,
+            "y": 8,
+            "age": 33
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 4,
+            "y": 7,
+            "age": 33
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 4,
+            "y": 9,
+            "age": 33
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 3,
+            "y": 0,
+            "age": 33
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 3,
+            "y": 7,
+            "age": 33
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 4,
+            "y": 1,
+            "age": 33
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 4,
+            "y": 4,
+            "age": 33
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 7,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 11,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 12,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 13,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 17,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 21,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 25,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 26,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 28,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 29,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 33,
+            "text": "Hem whale 1 / Brûlée 6: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 33,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 33,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "visitor": 4,
+      "moveInVisit": 1,
+      "action": "down",
+      "line": "I lift my heel so the hem won't catch.",
+      "turn": 34,
+      "result": {
+        "turn": 34,
+        "position": [
+          12,
+          0
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 2,
+            "y": 0,
+            "age": 34
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 5,
+            "y": 2,
+            "age": 34
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 3,
+            "y": 8,
+            "age": 34
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 4,
+            "y": 8,
+            "age": 34
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 4,
+            "y": 10,
+            "age": 34
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 3,
+            "y": 1,
+            "age": 34
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 3,
+            "y": 8,
+            "age": 34
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 4,
+            "y": 2,
+            "age": 34
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 4,
+            "y": 5,
+            "age": 34
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 7,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 11,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 12,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 13,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 17,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 21,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 25,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 26,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 28,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 29,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 33,
+            "text": "Hem whale 1 / Brûlée 6: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 33,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 33,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 34,
+            "text": "Hem whale 2 / Brûlée 8: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 34,
+            "text": "Hem whale 3 / Brûlée 4: This side tastes of buttered mint.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "visitor": 4,
+      "moveInVisit": 2,
+      "action": "right",
+      "line": "I'll walk along the hem for a little while.",
+      "turn": 35,
+      "result": {
+        "turn": 35,
+        "position": [
+          13,
+          0
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 2,
+            "y": 1,
+            "age": 35
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 5,
+            "y": 3,
+            "age": 35
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 3,
+            "y": 9,
+            "age": 35
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 4,
+            "y": 9,
+            "age": 35
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 4,
+            "y": 0,
+            "age": 35
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 3,
+            "y": 2,
+            "age": 35
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 3,
+            "y": 9,
+            "age": 35
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 4,
+            "y": 3,
+            "age": 35
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 3,
+            "y": 5,
+            "age": 35
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 7,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 8,
+            "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 11,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 12,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 13,
+            "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 17,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 19,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 20,
+            "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 21,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 23,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 24,
+            "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 25,
+            "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 26,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 28,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 29,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 30,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 31,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 33,
+            "text": "Hem whale 1 / Brûlée 6: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 33,
+            "text": "Hem whale 2 / Brûlée 9: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 33,
+            "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 34,
+            "text": "Hem whale 2 / Brûlée 8: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 34,
+            "text": "Hem whale 3 / Brûlée 4: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 35,
+            "text": "Hem whale 2 / Brûlée 8: This side tastes of warm grapefruit peel.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 35,
+            "text": "Hem whale 3 / Brûlée 4: This side tastes of buttered mint.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    }
+  ],
+  "state": {
+    "version": 1,
+    "width": 15,
+    "height": 11,
+    "turn": 35,
+    "player": {
+      "id": "player",
+      "type": "player",
+      "x": 13,
+      "y": 0,
+      "age": 35
+    },
+    "held": null,
+    "nextId": 10,
+    "objects": [
+      {
+        "id": "w1",
+        "type": "creature",
+        "x": 2,
+        "y": 1,
+        "age": 35
+      },
+      {
+        "id": "w2",
+        "type": "creature",
+        "x": 5,
+        "y": 3,
+        "age": 35
+      },
+      {
+        "id": "w3",
+        "type": "creature",
+        "x": 3,
+        "y": 9,
+        "age": 35
+      },
+      {
+        "id": "f4",
+        "type": "food",
+        "x": 4,
+        "y": 9,
+        "age": 35
+      },
+      {
+        "id": "f5",
+        "type": "food",
+        "x": 4,
+        "y": 0,
+        "age": 35
+      },
+      {
+        "id": "f6",
+        "type": "food",
+        "x": 3,
+        "y": 2,
+        "age": 35
+      },
+      {
+        "id": "f7",
+        "type": "food",
+        "x": 3,
+        "y": 9,
+        "age": 35
+      },
+      {
+        "id": "f8",
+        "type": "food",
+        "x": 4,
+        "y": 3,
+        "age": 35
+      },
+      {
+        "id": "f9",
+        "type": "food",
+        "x": 3,
+        "y": 5,
+        "age": 35
+      }
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "text": "You carry Brûlée 4.",
+        "kind": "action"
+      },
+      {
+        "turn": 1,
+        "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 2,
+        "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 3,
+        "text": "You set down Brûlée 4.",
+        "kind": "action"
+      },
+      {
+        "turn": 3,
+        "text": "Brûlée 4 buds Brûlée 9.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 3,
+        "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 3,
+        "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 7,
+        "text": "Hem whale 3 / Brûlée 5: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 8,
+        "text": "Hem whale 2 / Hem whale 3: The creatures exchange places.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 8,
+        "text": "Hem whale 2 / Brûlée 5: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 11,
+        "text": "Hem whale 3 / Brûlée 6: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 12,
+        "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 13,
+        "text": "Hem whale 3 / Brûlée 6: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 17,
+        "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 19,
+        "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 19,
+        "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 20,
+        "text": "Hem whale 2 / Brûlée 6: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 20,
+        "text": "Hem whale 3 / Brûlée 9: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 21,
+        "text": "Hem whale 3 / Brûlée 7: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 23,
+        "text": "You / Hem whale 1: The creature tastes how far you’ve walked.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 23,
+        "text": "Hem whale 3 / Brûlée 7: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 24,
+        "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 24,
+        "text": "Hem whale 2 / Brûlée 7: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 25,
+        "text": "Hem whale 2 / Brûlée 4: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 26,
+        "text": "Hem whale 2 / Brûlée 9: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 28,
+        "text": "Hem whale 3 / Brûlée 7: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 29,
+        "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 30,
+        "text": "Hem whale 1 / Hem whale 2: The creatures exchange places.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 30,
+        "text": "Hem whale 3 / Brûlée 5: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 31,
+        "text": "Hem whale 2 / Brûlée 9: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 31,
+        "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 33,
+        "text": "Hem whale 1 / Brûlée 6: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 33,
+        "text": "Hem whale 2 / Brûlée 9: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 33,
+        "text": "Hem whale 3 / Brûlée 7: This side tastes of cold apricot.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 34,
+        "text": "Hem whale 2 / Brûlée 8: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 34,
+        "text": "Hem whale 3 / Brûlée 4: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 35,
+        "text": "Hem whale 2 / Brûlée 8: This side tastes of warm grapefruit peel.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 35,
+        "text": "Hem whale 3 / Brûlée 4: This side tastes of buttered mint.",
+        "kind": "encounter"
+      }
+    ]
+  },
+  "status": "complete",
+  "completedAt": "2026-12-29T22:02:43.606Z"
+}
