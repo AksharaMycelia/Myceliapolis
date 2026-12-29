@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T09:00:00.000Z",
+  "summonedAt": "2026-12-29T09:04:10.812Z",
+  "summonedAtLocal": "2026-12-29T16:04:10.812+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Bento Santiago",
+    "Gino Costa",
+    "Raskólnikov",
+    "Marion Crane"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Bento Santiago",
+      "text": "Sou Bento Santiago, de Dom Casmurro. Tenho cartões perfurados e costurados uns aos outros. Quando viro o primeiro, o último se mexe um pouco. Vendi o último cartão a uma mulher sem desfazer a costura. Gosto de virar o primeiro para ouvir o barulho do papel, mas não faço isso quando ela está segurando o que comprou."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Je suis Gino Costa, d’Ossessione. J’ai un relevé du fond de la mer. Il s’arrête au pied de deux montagnes. J’ai glissé une feuille noire dessous pour qu’on ne voie pas le bois de la table. Maintenant on me demande à quelle profondeur commence le noir. Bento, est-ce qu’elle t’a déjà demandé de tourner ton carton pendant qu’elle tient le sien ?"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Soy Raskólnikov, de Crimen y castigo. Tengo la fotografía de una lámina de ámbar con insectos y unas ampliaciones de los detalles. Recorté una ampliación de otra copia y se la di a una niña. Ahora distingue tres gotas sobre un hilo. Le puse el ámbar en la otra mano y me pidió que apartara la luz del recorte, porque no le dejaba ver bien las gotas."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Sono Marion Crane, di Psycho. Nel mio registro ci sono 14.400 paia di occhiali ricevuti e 39 restituiti. Da qualche giorno uso un paio degli altri per leggere i moduli. Stamattina ho ricevuto una richiesta e ho capito che poteva riguardare quelli che portavo. Per leggerla fino in fondo ho dovuto tenerli addosso. Ho desiderato che la descrizione non fosse esatta."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Sim, Gino. Uma vez ela segurava o cartão dentro de uma fronha e me pediu que virasse o meu várias vezes. Gostava do ruído do tecido. Na noite seguinte repeti o ritmo sem que ela pedisse. Ela veio bater à minha porta, ainda com a fronha na mão: daquela vez estava tentando dormir."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Bento, è venuta la proprietaria. Aveva già altri occhiali. Le ho consegnato i suoi e ho avvicinato molto il viso al modulo della ricevuta per riuscire a leggere. Mi ha offerto di rimetterli finché avessi finito. Ho letto il modulo molto più lentamente del solito, senza dirglielo."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "J’ai retiré la feuille noire. La personne qui m’avait posé la question s’est penchée pour examiner les nervures du bois. Je lui ai dit que ce n’était pas le fond de la mer. Elle a continué et j’ai cru qu’elle ne m’avait pas entendu. Elle a levé la tête pour me demander de déplacer la carte de quelques centimètres. Elle voulait voir un nœud du bois à moitié recouvert. J’ai déplacé ma carte, mais je suis resté debout devant la table pour attendre une autre question sur les montagnes."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Marion, la niña volvió con su abuela y me pidió otra copia sin flechas. Le enseñé a la abuela dónde estaban las gotas y la niña se disgustó. Llevaba toda la tarde mirando el recorte y quería que su abuela le enseñara algo que ella no hubiera visto. La abuela encontró una zona mate donde la niña había apoyado muchas veces el pulgar."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Raskólnikov, quando mi sono fermata davanti all'ultima riga del modulo, la donna ha cominciato a leggerla ad alta voce al posto mio. Mi sono tolta gli occhiali prima che finisse. Mi ha proposto di lasciarmeli in regalo; ho rifiutato."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Marion, hoje ela me propôs que cortássemos a costura. Enquanto eu buscava a tesoura, ela pôs o cartão dela na janela, ainda dentro da fronha. Começou a soprar vento e o meu primeiro cartão se mexeu na mesa. Quando ela foi tirar a fronha da janela, pedi que a deixasse secar mais um pouco. Eu nem sabia se estava molhada."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Après son départ j’ai placé une chaise de l’autre côté de la table, devant le nœud du bois. J’ai voulu l’essayer. De cette place je lis les chiffres de la carte à l’envers, mais je vois le sommet rouge à côté de la fenêtre ouverte. Je trouve cette couleur plus belle d’ici. J’ai envie de faire confectionner une carte avec les chiffres écrits dans les deux sens, mais j’ai peur de recommencer à regarder les chiffres."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Gino, fotografié el recorte con la luz casi a la altura del papel para que saliera la zona mate. En la nueva copia se ve desde cualquier ángulo. Se la ofrecí a la abuela y me pidió la anterior. En la anterior, al inclinar el papel para ver la zona mate, desaparecían las gotas."
+    },
+    {
+      "voice": "Raskólnikov",
+      "text": "Pedido de la abuela: una ampliación nueva, sin la marca que dejó la niña. El papel tiene que poder perder el brillo al tocarlo, pero no solamente en ese lugar. La abuela aún no sabe cómo lo va a sostener."
+    },
+    {
+      "voice": "Gino Costa",
+      "text": "Commande à l’imprimeur : une nappe avec le relevé des deux montagnes, sans les chiffres. Laissez une bande blanche du côté de la montagne jaune pour que je puisse voir les petites arêtes de poisson que je retire de ma bouche. Je voudrais poser mon assiette sans rien couvrir de la montagne rouge."
+    },
+    {
+      "voice": "Bento Santiago",
+      "text": "Pendurei meu primeiro cartão na janela, dentro de uma fronha que comprei hoje. Dei a tesoura à mulher e fui me deitar. Se ouvir o papel se mexer durante a noite, não vou me levantar para ver se ela já cortou a costura."
+    },
+    {
+      "voice": "Marion Crane",
+      "text": "Ordine all'ottico: due montature identiche. Con una devo poter leggere il modulo, con l'altra devo vedere bene il viso della persona dall'altra parte del banco. Non metta segni che permettano a quella persona di distinguere le due montature."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have just purchased two million hollow moons, each with a different bell inside. I am pouring them into a gigantic wooden bowl and rolling them around to hear the sound. A little fox has come to visit, and I am offering him a moon filled with grapes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The fox has chosen to sleep in the moon instead. I have had a lovely blue blanket embroidered with bells brought up from the bottom of the bowl. The other moons are rolling around his moon and making the most delightful noise."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have asked the moon makers for one with a bell so large that its note lasts an entire winter. I will wear it on a silver chain. The fox has come out from under the blanket and is watching the chain move."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The fox jumped at the chain and caught it. The two of us are now ringing the very long note together. I bought him a small velvet collar with no bell at all, because the blue blanket is to be his when he wants to sleep again."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I am leaving the bowl of moons where it is. The fox and I are looking at the moon with the long note through a telescope made of pale green glass. He has decided to climb into my lap; I have not yet put the telescope down."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Bento Santiago",
+      "text": "I shall buy pillowcases of several different fabrics for the fox's moon."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marion Crane",
+      "text": "I will bring a little mirror to the counter and leave it there."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raskólnikov",
+      "text": "I am curious how your purchase looked from the girl's eye."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Gino Costa",
+      "text": "I would like to dine next to the yellow mountain while you watch the red one."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Marion Crane",
+        "lang": "ja",
+        "line": "遺失物係へのお願い：私の眼鏡が二本とも見つかっても、同時に窓口の台に出さないでください。二本目を見る前に、一本目をかけてみたいのです。",
+        "translation": "A request to the lost-property clerk: Even if both my pairs of glasses are found, please do not put them out on the counter at the same time. I want to try on the first pair before I see the second."
+      },
+      {
+        "id": "P2",
+        "voice": "Bento Santiago",
+        "lang": "es",
+        "line": "Encontré un sobre de la mujer sobre mi mesa. Lo metí sin abrir en la funda de mi almohada porque me gustaba el ruido que hacía al girar la cabeza. Cuando el papel se ablande y ya no haga ruido, iré a preguntarle si todavía quiere que lea la carta.",
+        "translation": "I found an envelope from the woman on my table. I put it unopened into my pillowcase because I liked the sound it made when I turned my head. When the paper softens and no longer makes noise, I will go ask her if she still wants me to read the letter."
+      },
+      {
+        "id": "P3",
+        "voice": "Gino Costa",
+        "lang": "ru",
+        "line": "Скатерть уже высохла, а я так и не снял её с верёвки. Я вынес к ней стул и тарелку рыбы: когда дует ветер, красная вершина мне нравится ещё больше. Для косточек я принёс отдельное блюдце. Стол пока свободен.",
+        "translation": "The tablecloth has already dried, but I still haven't taken it off the line. I took a chair and a plate of fish out to it: when the wind blows, I like the red summit even more. For the little bones I brought a separate saucer. The table is free for now."
+      },
+      {
+        "id": "P4",
+        "voice": "Raskólnikov",
+        "lang": "es",
+        "line": "Le compré a la niña la del medio de las tres gotas. En vez de recortar la fotografía, me dio un trocito de papel blanco y me enseñó a sostenerlo delante de un ojo. Si cierro el otro, puedo quitar de la vista la gota que compré incluso en las ampliaciones que ya había vendido.",
+        "translation": "I bought the middle one of the three drops from the girl. Instead of cutting the photograph, she gave me a little piece of white paper and taught me to hold it in front of one eye. If I close the other, I can remove from sight the drop I bought even in the enlargements I had already sold."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Bento Santiago",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marion Crane",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Raskólnikov",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Gino Costa",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Le compré a la niña la del medio de las tres gotas. En vez de recortar la fotografía, me dio un trocito de papel blanco y me enseñó a sostenerlo delante de un ojo. Si cierro el otro, puedo quitar de la vista la gota que compré incluso en las ampliaciones que ya había vendido.",
+  "translation": "I bought the middle one of the three drops from the girl. Instead of cutting the photograph, she gave me a little piece of white paper and taught me to hold it in front of one eye. If I close the other, I can remove from sight the drop I bought even in the enlargements I had already sold."
+}
