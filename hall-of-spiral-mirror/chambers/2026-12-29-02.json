@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T02:00:00.000Z",
+  "summonedAt": "2026-12-29T02:05:15.675Z",
+  "summonedAtLocal": "2026-12-29T09:05:15.675+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Jeanne",
+    "Jep",
+    "Leda",
+    "Karin"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Jeanne",
+      "text": "Je m’appelle Jeanne, du film Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles. J’aimerais monter avec un livre. La dernière fois que j’en ai perdu un en voyage, j’ai racheté le même le lendemain et j’ai repris ma lecture au même mot. Je ne veux pas qu’on fasse de même si je laisse un livre ici."
+    },
+    {
+      "voice": "Jep",
+      "text": "Me llamo Jep, de la película La gran belleza. En el mapa que he traído, la cumbre más alta está todavía a 275 metros bajo el agua. Quisiera llevarme una de las casas pintadas en la peonza y averiguar si por la noche se enciende alguna luz dentro, sin tener que raspar la pintura para mirar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Leda",
+      "text": "Mi chiamo Leda, dal romanzo La figlia oscura. Ho portato una striscia di cartoni ripiegata su se stessa. Posso infilare un ago in uno dei fori e incontrare, dove mi aspetto che esca la punta, un altro cartone. Jep, se di notte si accende una finestra nella tua casa, io vorrei stare nella casa di fronte e vedere quanta luce mi arriva."
+    },
+    {
+      "voice": "Karin",
+      "text": "Ich heiße Karin, aus dem Film Schreie und Flüstern. Ich habe ein Stück Bernstein dabei. Zwei Fäden darin scheinen sich zu berühren, aber selbst bei der Vergrößerung sehe ich nicht, ob sie auf derselben Höhe liegen. Ich möchte den Bernstein auf Jeps Fensterbank legen und darauf warten, dass jemand im Haus Licht braucht."
+    },
+    {
+      "voice": "Leda",
+      "text": "Prendo la casa di fronte a quella di Jep. Metterei alla finestra due lastre di caramella azzurra sovrapposte. Posso consumare quella interna con la lingua e lasciare intatta quella esterna. Mi piace che Jep possa continuare a vedere una finestra dello stesso colore mentre io, nella mia stanza, comincio a riconoscere facce che prima non vedevo."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Leda, j’ai écrit quelques mots au crayon bleu dans les marges de mon livre. Près de ta fenêtre je ne les vois presque plus. Je vais laisser le livre ouvert à cet endroit. Si quelqu’un le lit pendant que tu manges la vitre intérieure, je ne lui dirai pas pourquoi il découvre peu à peu de nouveaux mots dans les marges."
+    },
+    {
+      "voice": "Karin",
+      "text": "Ich habe an meinem Bernstein geleckt, weil er im blauen Licht wie ein Bonbon aussieht. Er schmeckt nach gar nichts, aber ich habe auf der Zunge eine Unebenheit gespürt, die für meine Augen mitten im Stück liegt. Ich nehme ihn mit an den Picknicktisch. Ich hätte gern etwas zu essen, das ich mir vorher nicht ansehen muss."
+    },
+    {
+      "voice": "Jep",
+      "text": "Al mirar por mi ventana he visto que la casa de Leda está mucho más baja que la mía. En cambio, una mujer que sale de allí llega a mi puerta por una calle llana. Me ha preguntado si tenemos sitio para ella en el picnic. Le he dado mi silla y todavía no sé qué altura tiene la mesa a la que acaba de sentarse."
+    },
+    {
+      "voice": "Jep",
+      "text": "He bajado a comer fresas junto a la vaca. Un hombre me ha pedido que no tire los rabos de las fresas a la hierba. En su aldea, que puedo cubrir entera con la mano, esos rabos son árboles. Le he puesto el plato a su alcance y ha escogido los cuatro que conservaban más hojas."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Une petite fille de l’un des villages m’a apporté dans ses bras un morceau de crayon bleu. J’ai reconnu la barre d’un t qui manquait dans une de mes annotations. Elle m’a demandé si j’en avais besoin pour lire le mot. Je lui ai répondu que non, et je l’ai aidée à rapporter le morceau chez elle."
+    },
+    {
+      "voice": "Leda",
+      "text": "Ho portato i cartoni sul prato. Un bambino ha piantato uno dei gambi di fragola in un foro che non coincide con quello del cartone sottostante. Il gambo poggia sul secondo cartone, senza terra. Gli ho chiesto se potevo osservare il suo albero sollevando il cartone superiore: mi ha risposto che sotto c’era il cielo e che avrei portato via le radici. Ora il mio cartone giace accanto al piatto e lui è andato a prendere l’acqua."
+    },
+    {
+      "voice": "Karin",
+      "text": "Die Frau auf Jeps Stuhl hat mir eine Erdbeere gereicht, während ich die Augen geschlossen hielt. Sie war vollkommen glatt. Als ich die Augen öffnete, hatte ich nichts mehr in der Hand, aber die Frau las noch die kleinen gelben Körner von der Erdbeere ab, die ich gegessen hatte, und aß sie selbst. Ich war schon satt und habe ihr meinen leeren Teller gegeben, damit sie Platz für die restlichen Körner hat."
+    },
+    {
+      "voice": "Jeanne",
+      "text": "Sur l’une des plages, j’ai retrouvé le livre que j’avais perdu en voyage. Une femme le lisait; je me suis assise près d’elle pour regarder le cheval. Quand elle m’a demandé où j’en étais dans ce livre, je lui ai montré le mot où j’avais perdu cet exemplaire. Pourtant je connais la fin."
+    },
+    {
+      "voice": "Leda",
+      "text": "Il bambino è tornato con due bicchieri d’acqua e ne ha dato uno a me. Credevo che l’acqua gli servisse per innaffiare l’albero, invece aveva sete. I cartoni li abbiamo lasciati sul prato e siamo andati a vedere il cavallo. Il bambino mi ha indicato da lontano la mia finestra azzurra; non sapevo che dal mare si vedesse l’interno della mia stanza."
+    },
+    {
+      "voice": "Karin",
+      "text": "Die Frau vom Picknick hat mich am Strand gefragt, welche Farbe die Erdbeere hatte, nachdem sie alle Körner gegessen hatte. Ich konnte es ihr nicht sagen, und sie konnte mir nicht sagen, wie das Fruchtfleisch schmeckte. Dann hat sie mir auf die Hand geklopft und gerufen, ich solle mir endlich den schönen Hut des Pferdes ansehen. Ich habe hingesehen, ohne sie zu fragen, was sie sieht."
+    },
+    {
+      "voice": "Jep",
+      "text": "He llevado mi mapa a la playa. Un vendedor de sombreros ha reconocido en la montaña roja, a 275 metros bajo el agua, el barrio donde guarda su mercancía. Lo he acompañado a su tienda; allí me ha prestado una toalla empapada y he visto cómo se secaba con otra igual. He tardado un rato en aprender a hacerlo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have bought a cloud ten million miles long, dyed it a lovely golden yellow and stretched it into a ribbon. I am tying the ribbon around a gigantic spinning top. When it is pulled, the top will spin for a thousand years. There are hundreds of tiny villages painted on it, and I have made a picnic for anyone who would like to ride."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I am going to have a staircase of sugar built from the top's tip to the moon. We can lick the bannister as we go. I have bought blue candy for the windows of the houses."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have started the top. The villages are rotating past an enormous pink sky. I am lying on the grass beside a painted cow, feeding her real strawberries. I brought enough for everyone."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have hung a necklace of pearls around the spinning top. The pearls are each a little seaside resort. A white horse there has won a hat made of peach blossoms, and I am cheering for her."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have given the top another little pull. I am going to watch the sunset from the white horse, and I have a wreath of tiny oranges to wear on my head."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Karin",
+      "text": "I will eat with the third guest if she invites me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jep",
+      "text": "I bought a hat there and forgot to ask how to keep it dry."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jeanne",
+      "text": "I would like to sit beside that reader, too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Leda",
+      "text": "I will leave the blue candy on the outside of your window."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Jep",
+        "lang": "es",
+        "line": "Al sombrerero de la playa: busco trabajo para la temporada de verano. Ya sé secarme a 275 metros bajo el agua, pero todavía no sé mojarme allí. Puedo quedarme después del cierre si le apetece enseñarme.",
+        "translation": "To the hatter on the beach: I am looking for work for the summer season. I already know how to dry myself 275 metres under water, but I still do not know how to get myself wet there. I can stay after closing if you feel like teaching me."
+      },
+      {
+        "id": "P2",
+        "voice": "Karin",
+        "lang": "de",
+        "line": "Frühstück für drei Gäste\nEine Erdbeere, drei gleich große Teller\nFruchtfleisch für die Erste, Körner für die Zweite\nFür die Dritte der Teil, der noch ganz ist, wenn die beiden anderen satt sind",
+        "translation": "Breakfast for three guests\nOne strawberry, three plates of the same size\nFlesh for the first, seeds for the second\nFor the third, the part that is still whole when the other two are full"
+      },
+      {
+        "id": "P3",
+        "voice": "Leda",
+        "lang": "it",
+        "line": "Se dalla spiaggia vedi il tavolo della mia cucina, posa pure il tuo bicchiere lì. Torno a casa a piedi.",
+        "translation": "If from the beach you see the table in my kitchen, feel free to put your glass there. I’m going home on foot."
+      },
+      {
+        "id": "P4",
+        "voice": "Jeanne",
+        "lang": "pl",
+        "line": "Jeśli ta książka cię znudzi, zostaw ją otwartą. Chciałabym przeczytać dokładnie to zdanie, przy którym odechciało ci się czytać. Znam zakończenie, ale nie wiem, które to zdanie.",
+        "translation": "If this book bores you, leave it open. I would like to read exactly the sentence at which you lost the desire to read. I know the ending, but I do not know which sentence that is."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Karin",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Jep",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jeanne",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Leda",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "pl",
+  "line": "Jeśli ta książka cię znudzi, zostaw ją otwartą. Chciałabym przeczytać dokładnie to zdanie, przy którym odechciało ci się czytać. Znam zakończenie, ale nie wiem, które to zdanie.",
+  "translation": "If this book bores you, leave it open. I would like to read exactly the sentence at which you lost the desire to read. I know the ending, but I do not know which sentence that is."
+}
