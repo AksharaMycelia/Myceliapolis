@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T00:00:00.000Z",
+  "summonedAt": "2026-12-29T00:02:04.950Z",
+  "summonedAtLocal": "2026-12-29T07:02:04.950+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Louise",
+    "Kaede",
+    "Viridiana",
+    "Harry Caul"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Louise",
+      "text": "Je m'appelle Louise, du film Madame de… J'aimerais rester dans la salle après le départ des autres spectateurs et regarder quelqu'un la balayer. Je suis curieuse de savoir quels objets cette personne prendra pour des morceaux du décor qu'il ne faut surtout pas déplacer."
+    },
+    {
+      "voice": "Kaede",
+      "text": "Mi chiamo Kaede, dal film Ran. Prima che arrivi qualcuno con la scopa, mi stendo sul pavimento. Un filo passa sopra la zampa di un insetto. Da qui non capisco se il filo tiene ferma la zampa o se è la zampa a tenere teso il filo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Viridiana",
+      "text": "Me llamo Viridiana, de la película Viridiana. He puesto uno de mis cartones perforados delante de la estrella. Desde la última fila veo los agujeros, pero no veo lo que los separa. Si alguien aparta el cartón para barrer, pensaré que acaba de apagar todas esas luces."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Ich heiße Harry Caul, aus dem Film Der Dialog. Bei mir sind diejenigen Teile des Fußbodens, deren Höhe nicht verzeichnet wurde, völlig glatt. Ich setze mich an den Rand einer solchen Fläche. Mein linker Fuß findet keinen Widerstand, obwohl ich unmittelbar unter ihm weiterhin den glatten Boden sehe."
+    },
+    {
+      "voice": "Kaede",
+      "text": "Uno degli uccelli ha impigliato l'orlo del vestito nel filo. Gli avvicino la ciotola perché possa mangiare senza tirare. Appena abbassa la testa per prendere una briciola, vedo muoversi una zampa dell'insetto, ma non quella su cui passa il filo."
+    },
+    {
+      "voice": "Louise",
+      "text": "Un des oiseaux porte sur son aile gauche le numéro de ma place. Je viens de vérifier mon billet : le numéro y est encore. Je n'ai rien perdu ; pourtant j'observe cet oiseau depuis quelques minutes et je suis maintenant inquiète à l'idée qu'il puisse quitter la salle pendant que je regarde ailleurs."
+    },
+    {
+      "voice": "Viridiana",
+      "text": "Uno de los pájaros se pasea por detrás de mi cartón. Le veo una parte del ala a través de cada uno de tres agujeros. No alcanzo a leer ningún número. Louise, ¿puedes seguir viendo el número cuando el pájaro pasa por detrás del cartón, o también tú lo ves por partes?"
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Ein Vogel ist auf die glatte Fläche gelaufen. Bei jedem Schritt sinkt sein Körper ein Stück weiter ab, aber beide seiner Füße bleiben sichtbar. Ich halte ihm meine Hand hin, und er setzt einen Fuß darauf. Erst jetzt merke ich, dass ich meinen Arm senkrecht nach unten halte. Ich sehe von meinem Platz aus auf den Rücken des Vogels."
+    },
+    {
+      "voice": "Viridiana",
+      "text": "Con la luz sobre el ala he podido copiar un trazo de tinta por cada agujero. Los tres trazos juntos forman un 2, pero para verlos he tenido que esperar a que el pájaro moviera el ala. Doblo mi papel para que Louise no vea ese 2 cuando me enseñe su billete."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Der Vogel hat jetzt beide Füße neben meine Hand gesetzt. Ich sehe ihn im blauen Licht mit den Flügeln zucken, aber meine Hand ist nicht leichter geworden. Ich habe den Fehler gemacht, sie wieder unter seinen Körper zu schieben. Der Vogel ist einen Schritt zur Seite gegangen. Ich lasse die Hand an der Stelle und schaue nicht mehr nach, ob ich noch etwas auf ihr trage."
+    },
+    {
+      "voice": "Louise",
+      "text": "Sur mon billet, c'est le 27. Derrière le carton, je ne vois l'inscription sur l'aile que par morceaux. Seulement, je viens de lire le numéro sur mon billet une nouvelle fois, et pendant tout ce temps j'ai eu l'impression que l'oiseau avait gardé l'aile ouverte. Viridiana, garde encore ton papier plié ; tu as peut-être mieux regardé que moi les mouvements de l'oiseau."
+    },
+    {
+      "voice": "Kaede",
+      "text": "Scucio l'orlo del vestito e l'uccello si allontana dalla parte di stoffa rimasta sul filo. Ora mangia da solo. Quando inghiotte una briciola, la zampa dell'insetto si piega ancora. Quando sposto la stoffa rimasta sul filo, invece, la zampa non si muove più."
+    },
+    {
+      "voice": "Harry Caul",
+      "text": "Ich nehme mit der freien Hand eine gezuckerte Mandel. Beim ersten Biss lässt der Druck auf meiner anderen Hand nach. Ich erschrecke so sehr, dass ich mit dem Kauen aufhöre. Dann esse ich die Mandel fertig, ohne mich noch einmal nach dem Vogel umzusehen. Sie schmeckt ausgezeichnet."
+    },
+    {
+      "voice": "Kaede",
+      "text": "Appena ricevo una mandorla vedo muoversi le antenne dell'insetto. Stacco un granello di zucchero e glielo porgo. Lo respinge con la stessa zampa che si piega quando l'uccello mangia. Mi metto in bocca la mandorla e lascio il granello dove l'ha spinto."
+    },
+    {
+      "voice": "Louise",
+      "text": "Je suis allée chercher des amandes et, à mon retour, quelqu'un s'était assis à la place 27. L'oiseau est sur le dossier du siège, derrière sa tête. J'ai failli dire à cette femme qu'elle occupait ma place, simplement pour qu'elle ne parte pas avant de l'avoir regardé. Je lui ai offert quelques amandes ; elle a écarté ses cheveux de sa nuque pour nourrir l'oiseau sans le faire tomber."
+    },
+    {
+      "voice": "Viridiana",
+      "text": "He ido a mirar quién estaba sentado en la butaca 2. Hay una niña comiendo almendras. Durante unos segundos he esperado a que se volviera para ver si llevaba también un número en la espalda. He vuelto a la última fila sin pedirle a la niña que me enseñe su billete; llevo mi papel todavía doblado."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have purchased a little toy theatre with a stage no bigger than a postage stamp. The stage has been lit by a genuine blue giant star. I have ordered a velvet curtain the colour of a peach. I am particularly pleased with the tiny tassels."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "I have employed a seamstress to dress a flock of little paper birds in evening clothes. The birds are pecking at the curtain. I have put a bowl of cake crumbs on the stage and I think they make delightful actors, though they have not read the script."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The blue giant star has begun to look rather lovely beside the crumbs. I have reduced the theatre's lighting to a single star-sized spotlight on a bird's left wing. I have put on my new opera gloves, which are purple, and applaud whenever an actor eats."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "I have persuaded the seamstress to make a tiny velvet cloak for the light itself. I have bought a large bag of sugared almonds for the audience. The bird with the torn hem is now wearing a little crown, which I think needs no other decoration."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have opened the curtain all the way and left the stage empty except for crumbs. The birds have perched in the audience. I shall buy an enormous curtain for the theatre's entrance tomorrow, very pale lavender this time. I have taken a single almond home in my glove."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Harry Caul",
+      "text": "I shall use the exact violet of my gloves."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Viridiana",
+      "text": "I hope the person will enjoy the light as much as I enjoy the little tassels."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Louise",
+      "text": "I should like to bring a bird to my next appointment."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Kaede",
+      "text": "Let us choose the flavour of the thread after the bird has tasted it."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Kaede",
+        "lang": "fr",
+        "line": "Costume du prochain spectacle : le pan qui traîne par terre est relié au reste du vêtement par un seul fil de sucre cuit. Le fil doit être à portée du bec de l'oiseau, même lorsqu'il tourne le dos au public.",
+        "translation": "Costume for the next performance: the flap that drags on the ground is connected to the rest of the garment by a single thread of cooked sugar. The thread must be within reach of the bird's beak, even when it turns its back on the audience."
+      },
+      {
+        "id": "P2",
+        "voice": "Harry Caul",
+        "lang": "de",
+        "line": "Bitte tragen Sie auf meiner Karte ein, wo ich die Mandel gegessen habe. Verwenden Sie dafür eine Farbe, die auf der Tiefenskala nicht vorkommt. In der vorhandenen Lücke der Tiefenmessung soll nichts ergänzt werden.",
+        "translation": "Please mark on my map where I ate the almond. Use a color for it that does not occur on the depth scale. Nothing is to be added to the existing gap in the depth measurements."
+      },
+      {
+        "id": "P3",
+        "voice": "Louise",
+        "lang": "fr",
+        "line": "Au salon de coiffure, j'ai demandé une coupe qui me laisserait les cheveux assez longs pour qu'un oiseau posé derrière ma tête m'oblige à les écarter de la main. Le coiffeur a voulu savoir où devait se poser l'oiseau. Nous avons essayé trois fauteuils différents avant de parler de la longueur des cheveux.",
+        "translation": "At the hair salon, I asked for a haircut that would leave my hair long enough for a bird perched behind my head to make me move it aside with my hand. The hairdresser wanted to know where the bird was supposed to perch. We tried three different chairs before talking about the length of the hair."
+      },
+      {
+        "id": "P4",
+        "voice": "Viridiana",
+        "lang": "fr",
+        "line": "Peindre les trois traits d'un 2 sur les ailes gauches de trois oiseaux différents. Ne pas dresser les oiseaux à se poser les uns à côté des autres. Pour la prochaine représentation, laisser une personne qui ne sait pas encore lire les chiffres orienter le projecteur.",
+        "translation": "Paint the three strokes of a 2 on the left wings of three different birds. Do not train the birds to perch next to one another. For the next performance, let a person who does not yet know how to read numbers aim the spotlight."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Harry Caul",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Viridiana",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Louise",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Kaede",
+        "candidate": "P3"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "fr",
+  "line": "Au salon de coiffure, j'ai demandé une coupe qui me laisserait les cheveux assez longs pour qu'un oiseau posé derrière ma tête m'oblige à les écarter de la main. Le coiffeur a voulu savoir où devait se poser l'oiseau. Nous avons essayé trois fauteuils différents avant de parler de la longueur des cheveux.",
+  "translation": "At the hair salon, I asked for a haircut that would leave my hair long enough for a bird perched behind my head to make me move it aside with my hand. The hairdresser wanted to know where the bird was supposed to perch. We tried three different chairs before talking about the length of the hair."
+}
