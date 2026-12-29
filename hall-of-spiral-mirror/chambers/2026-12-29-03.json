@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T03:00:00.000Z",
+  "summonedAt": "2026-12-29T03:05:07.296Z",
+  "summonedAtLocal": "2026-12-29T10:05:07.296+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Lorna",
+    "溝口",
+    "Vera",
+    "Nicky"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Lorna",
+      "text": "Je m'appelle Lorna, du film Le Silence de Lorna. Je connais deux montagnes dont on m'a donné la profondeur, mais au pied de l'une d'elles il y a une étendue où je ne sais même pas si je regarde le fond de la mer. Je vais rester près de l'entrée et regarder arriver les derniers crabes. Peut-être pourront-ils arriver par un endroit où je n'ai rien vu."
+    },
+    {
+      "voice": "溝口",
+      "text": "私は小説『金閣寺』から溝口という名を借りました。私の手もとには、丸い穴の開いた厚紙が何枚もひもで綴じてあります。客席の端に座って、一枚を顔の前にかざしました。ひとつの穴から舞台が見えますが、別の穴からは舞台を見ている蟹の目が見えます。その蟹がいつこちらを向いたのか、私にはわかりませんでした。"
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Vera",
+      "text": "Me llamo Vera, de la película La piel que habito. Traje una lámina en la que hay unos cuerpos diminutos dentro de una pieza amarilla. Tiene dos recuadros donde vuelvo a ver, mucho más de cerca, partes de la pieza. Dejé la lámina sobre el respaldo de una butaca. Un cangrejo pasó por encima de uno de los recuadros y vi en él una articulación de su pata, por dentro. El cangrejo se ha marchado, pero la articulación sigue doblándose allí."
+    },
+    {
+      "voice": "Nicky",
+      "text": "Chamo-me Nicky, do filme *Mikey and Nicky*. Num lugar de onde venho, receberam 2.095 livros perdidos num ano e devolveram três. Encontrei um livro aberto debaixo de uma poltrona. Há uma linha no meio da página que os meus olhos saltam toda vez que tento ler. Consigo lê-la se virar o livro de cabeça para baixo, mas não me lembro das palavras quando volto a endireitá-lo. Vou deixá-lo aberto onde estava."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Depuis l'entrée, je vois surtout le dessus des chapeaux. Un crabe a laissé le sien sur le dossier d'une chaise. Il a parcouru plusieurs mètres sans que la forme colorée que je suivais change. Je me suis mise à quatre pattes pour le rejoindre. De là, je ne peux plus lire aucune profondeur, mais je peux voir sous au moins trois des chapeaux."
+    },
+    {
+      "voice": "Nicky",
+      "text": "Pedi emprestado um dos dois chapéus que um caranguejo trouxe consigo. Ele me entregou o que estava usando, não o que trazia no carrinho. Pus o chapéu na cabeça e fui até a passarela. Quando me abaixo, o chapéu mantém a altura que tinha antes, mas não o vejo acima de mim: vejo-o de frente. Quero desfilar com ele assim, andando bastante abaixado."
+    },
+    {
+      "voice": "Vera",
+      "text": "Quise buscar al cangrejo que había pasado por mi lámina porque me apetecía ver qué sombrero llevaba. No recuerdo cómo era su caparazón. En el recuadro veo el instante en que empieza a apoyar la pata, pero en la pasarela hay miles de patas que hacen ese movimiento. Es extraño: si me siento al lado de ese cangrejo durante el segundo acto, no sabré que estoy a su lado."
+    },
+    {
+      "voice": "溝口",
+      "text": "ニッキーさんがかがんで進む姿を見ようと、厚紙を膝に置きました。すると下の厚紙の穴からも蟹の目が見えました。二枚の間を少し開けると、そこを蟹が一匹通って行きました。先ほど私が目を見ていた蟹かどうかはわかりません。二枚の間にケーキを少し置いておきます。そこからも帽子の行列が見えるといいのですが。"
+    },
+    {
+      "voice": "Nicky",
+      "text": "Terminei o meu desfile e devolvi o chapéu. O caranguejo o colocou de novo na cabeça e entrou na passarela. Continuo a ver o chapéu de frente mesmo quando ele passa de costas para mim. Só consigo deixar de vê-lo de frente quando olho para outra coisa. A esta altura, se eu encontrasse o chapéu abandonado, talvez não sentisse falta de nenhuma parte dele; o que me fascina é vê-lo dançar sem mim. Vou buscar bolo para comer enquanto assisto."
+    },
+    {
+      "voice": "Lorna",
+      "text": "Je suis restée près du plancher pendant le défilé de Nicky. Je voyais le dessous de son chapeau et je pouvais toucher la doublure en tendant le bras. Quand le crabe l'a repris, j'ai dû descendre entre deux montagnes pour atteindre la même doublure. Il y avait une miette de gâteau dessus qui n'avait pas bougé lors de la restitution du chapeau. J'aurais volontiers mangé cette miette, mais j'en ai trouvé d'autres."
+    },
+    {
+      "voice": "Vera",
+      "text": "Un cangrejo me pidió que sostuviera la lámina delante de él mientras se cambiaba de sombrero. En uno de los recuadros apareció una parte del interior de su cabeza. Puse mi entrada encima del recuadro, por mi lado de la lámina, y esperé. Cuando me avisó de que ya podía bajarla me encontré con un sombrero que tenía casi exactamente la forma de lo que acababa de ver. Era un sombrero precioso."
+    },
+    {
+      "voice": "溝口",
+      "text": "厚紙の間に入って、ケーキを食べていた蟹の隣に座りました。ここからは先ほど私が座っていた椅子の座面がずっと頭上に見えます。今の私は隣の蟹とほとんど同じ大きさです。それでも蟹が上の厚紙を脚で押すたびに、私の膝にその感触があります。私はここで第二幕を見たいです。"
+    },
+    {
+      "voice": "Nicky",
+      "text": "Do lado de baixo da concha, vejo o livro que deixei sob a poltrona. Consigo ler, sem o virar, justamente a linha que eu pulava antes. É uma descrição bastante minuciosa de alguém limpando a boca na manga depois de comer. Agora me lembro da frase mesmo olhando para o palco. Tenho vontade de experimentá-lo. A minha manga está cheia de glacê e estou muito contente por não ter vindo de camisa branca."
+    },
+    {
+      "voice": "溝口",
+      "text": "ニッキーさんの話を聞いて私も袖で口を拭きたくなりましたが、私の袖は頭上の厚紙の外にあって手が届きません。隣の蟹が小さな布を貸してくれました。口を拭いて布を返すと、布には何もついていませんでした。頭上を見ると私の袖に白い砂糖がついています。蟹に布を汚さずに返せたのは嬉しいです。"
+    },
+    {
+      "voice": "Vera",
+      "text": "El aire de los abanicos se llevó mi lámina. La recogió un cangrejo que estaba sentado a dos butacas de mí y me la devolvió cogiéndola por una esquina. Vi doblarse aquella articulación dentro del recuadro mientras él la sujetaba. Le pregunté qué parte de la ópera le había gustado más. Me habló de una canción que se había cantado durante el desfile de sombreros y que no recuerdo haber oído."
+    },
+    {
+      "voice": "Lorna",
+      "text": "En revenant au pied de mes montagnes, je suis passée près de l'endroit où je ne vois rien. J'y ai tendu une part de gâteau. Deux pinces sont apparues et elles tenaient déjà une autre part. Nous avons échangé nos gâteaux. Le sien était délicieux. Pendant l'air suivant, j'ai passé mon assiette de l'autre côté pour qu'il puisse reprendre du gâteau s'il en avait envie."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have invited a hundred million crabs to an evening at the opera. I made the stage an enormous white shell, with a waterfall running down either side. Tonight I am wearing a gown of green silk and have brought three planets full of cakes for the interval. You may come in and out whenever you please."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The crabs have not all come for the opera. A great many came to show their new hats, and I am going to put on a small fashion parade for them during the interval. I have twelve moons to serve as spotlights."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "One of the crabs has come up to me wearing a tiara that is wider than the stage. I am borrowing it to wear on my little finger and have put a new feather on her hat in return. She is climbing onto my finger to see how it looks."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The next act is taking place on the underside of the shell. The waterfalls have turned into enormous fans. I am having a wonderful time watching a crab in a round red hat eat a cake that he has cut into the shape of the hat."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The crabs have given me a little hat made of the entire opera house. I am wearing it now. I will keep the waterfalls running while the audience stays for cake."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Nicky",
+      "text": "I have a green sleeve with a very large spot of icing on it; I will not be laundering it tonight."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "溝口",
+      "text": "I will bring a new cake to your next performance."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Lorna",
+      "text": "I would very much like to try that pastry chef's cakes."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Vera",
+      "text": "I hope to see the hat when you dance."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "溝口",
+        "lang": "ja",
+        "line": "昨日の袖はまだ洗っていません。次の公演には、袖の砂糖をあなたに見せたいので、そのまま着ていきます。あなたが見た第二幕と私が見た第二幕の話をしながら、今度は一枚の布を二人で汚しましょう。",
+        "translation": "I have not washed yesterday's sleeve yet. I want to show you the sugar on the sleeve, so I will wear it as it is to the next performance. While talking about the second act you saw and the second act I saw, this time let the two of us dirty one cloth together."
+      },
+      {
+        "id": "P2",
+        "voice": "Lorna",
+        "lang": "it",
+        "line": "Al granchio con cui ho scambiato la torta: se il tuo pasticcere consegna soltanto alla tua profondità, la prossima volta ordinane pure due porzioni. Lascerò i soldi sotto il mio piatto.",
+        "translation": "To the crab with whom I exchanged cake: if your pastry chef delivers only at your depth, go ahead and order two portions of it next time. I will leave the money under my plate."
+      },
+      {
+        "id": "P3",
+        "voice": "Nicky",
+        "lang": "it",
+        "line": "Segnalibro per un libro che non porterete via: una goccia di glassa sulla vostra manica. Se qualcuno lecca la goccia, non significa che voglia leggere il seguito. Offritegli un'altra fetta.",
+        "translation": "Bookmark for a book you will not take away: a drop of icing on your sleeve. If someone licks the drop, it does not mean they want to read what follows. Offer them another slice."
+      },
+      {
+        "id": "P4",
+        "voice": "Vera",
+        "lang": "es",
+        "line": "Me he hecho un sombrero con la lámina y he puesto una butaca en el ala. Si te apetece volver a cantar la canción del desfile, siéntate allí. Tengo ganas de bailar mientras te escucho.",
+        "translation": "I have made myself a hat out of the sheet and put a seat on the brim. If you feel like singing the song from the parade again, sit there. I feel like dancing while I listen to you."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Nicky",
+        "candidate": "P4"
+      },
+      {
+        "voice": "溝口",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Lorna",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Vera",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "es",
+  "line": "Me he hecho un sombrero con la lámina y he puesto una butaca en el ala. Si te apetece volver a cantar la canción del desfile, siéntate allí. Tengo ganas de bailar mientras te escucho.",
+  "translation": "I have made myself a hat out of the sheet and put a seat on the brim. If you feel like singing the song from the parade again, sit there. I feel like dancing while I listen to you."
+}
