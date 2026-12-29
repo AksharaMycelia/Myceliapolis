@@ -1,0 +1,739 @@
+{
+  "session": 101505,
+  "world": "Midnight Has a Hem",
+  "model": "gpt-6.2-sol",
+  "initial": {
+    "version": 1,
+    "width": 15,
+    "height": 11,
+    "turn": 0,
+    "player": {
+      "id": "player",
+      "type": "player",
+      "x": 7,
+      "y": 5,
+      "age": 0
+    },
+    "held": null,
+    "nextId": 9,
+    "objects": [
+      {
+        "id": "w1",
+        "type": "creature",
+        "x": 4,
+        "y": 3,
+        "age": 0
+      },
+      {
+        "id": "w2",
+        "type": "creature",
+        "x": 11,
+        "y": 7,
+        "age": 0
+      },
+      {
+        "id": "w3",
+        "type": "creature",
+        "x": 1,
+        "y": 9,
+        "age": 0
+      },
+      {
+        "id": "f4",
+        "type": "food",
+        "x": 8,
+        "y": 5,
+        "age": 0
+      },
+      {
+        "id": "f5",
+        "type": "food",
+        "x": 3,
+        "y": 8,
+        "age": 0
+      },
+      {
+        "id": "f6",
+        "type": "food",
+        "x": 12,
+        "y": 2,
+        "age": 0
+      },
+      {
+        "id": "f7",
+        "type": "food",
+        "x": 5,
+        "y": 2,
+        "age": 0
+      },
+      {
+        "id": "f8",
+        "type": "food",
+        "x": 0,
+        "y": 5,
+        "age": 0
+      }
+    ],
+    "events": []
+  },
+  "actions": [
+    {
+      "maker": "Contact",
+      "action": "carry",
+      "line": "I want to go whale-watching with a brûlée.",
+      "turn": 1,
+      "result": {
+        "turn": 1,
+        "position": [
+          7,
+          5
+        ],
+        "held": "f4",
+        "whales": 3,
+        "brulees": 5,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 5,
+            "y": 2,
+            "age": 1
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 12,
+            "y": 8,
+            "age": 1
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 1,
+            "y": 9,
+            "age": 1
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 7,
+            "y": 5,
+            "age": 1
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 2,
+            "y": 8,
+            "age": 1
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 12,
+            "y": 3,
+            "age": 1
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 6,
+            "y": 2,
+            "age": 1
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 0,
+            "y": 4,
+            "age": 1
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "maker": "Food",
+      "action": "up",
+      "line": "I’m bringing the warm sugar to the whale with the minty flank.",
+      "turn": 2,
+      "result": {
+        "turn": 2,
+        "position": [
+          7,
+          4
+        ],
+        "held": "f4",
+        "whales": 3,
+        "brulees": 5,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 6,
+            "y": 1,
+            "age": 2
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 11,
+            "y": 9,
+            "age": 2
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 1,
+            "y": 7,
+            "age": 2
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 7,
+            "y": 4,
+            "age": 2
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 1,
+            "y": 8,
+            "age": 2
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 12,
+            "y": 4,
+            "age": 2
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 7,
+            "y": 2,
+            "age": 2
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 0,
+            "y": 3,
+            "age": 2
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "maker": "Creature",
+      "action": "drop",
+      "line": "A little crème brûlée on the ballroom floor.",
+      "turn": 3,
+      "result": {
+        "turn": 3,
+        "position": [
+          7,
+          4
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 8,
+            "y": 1,
+            "age": 3
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 11,
+            "y": 9,
+            "age": 3
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 2,
+            "y": 6,
+            "age": 3
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 7,
+            "y": 3,
+            "age": 3
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 1,
+            "y": 7,
+            "age": 3
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 12,
+            "y": 5,
+            "age": 3
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 8,
+            "y": 2,
+            "age": 3
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 0,
+            "y": 2,
+            "age": 3
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 7,
+            "y": 2,
+            "age": 3
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "maker": "Gravity",
+      "action": "up",
+      "line": "I'd like to get closer to a whale without offering it anything.",
+      "turn": 4,
+      "result": {
+        "turn": 4,
+        "position": [
+          7,
+          3
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 9,
+            "y": 0,
+            "age": 4
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 11,
+            "y": 9,
+            "age": 4
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 2,
+            "y": 8,
+            "age": 4
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 7,
+            "y": 2,
+            "age": 4
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 0,
+            "y": 7,
+            "age": 4
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 13,
+            "y": 5,
+            "age": 4
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 8,
+            "y": 1,
+            "age": 4
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 14,
+            "y": 2,
+            "age": 4
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 7,
+            "y": 1,
+            "age": 4
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    },
+    {
+      "maker": "Hoopa",
+      "action": "wait",
+      "line": "I want to watch the newborn go round us.",
+      "turn": 5,
+      "result": {
+        "turn": 5,
+        "position": [
+          7,
+          3
+        ],
+        "held": null,
+        "whales": 3,
+        "brulees": 6,
+        "objects": [
+          {
+            "id": "w1",
+            "type": "creature",
+            "x": 10,
+            "y": 0,
+            "age": 5
+          },
+          {
+            "id": "w2",
+            "type": "creature",
+            "x": 12,
+            "y": 9,
+            "age": 5
+          },
+          {
+            "id": "w3",
+            "type": "creature",
+            "x": 1,
+            "y": 8,
+            "age": 5
+          },
+          {
+            "id": "f4",
+            "type": "food",
+            "x": 8,
+            "y": 2,
+            "age": 5
+          },
+          {
+            "id": "f5",
+            "type": "food",
+            "x": 0,
+            "y": 6,
+            "age": 5
+          },
+          {
+            "id": "f6",
+            "type": "food",
+            "x": 13,
+            "y": 6,
+            "age": 5
+          },
+          {
+            "id": "f7",
+            "type": "food",
+            "x": 9,
+            "y": 1,
+            "age": 5
+          },
+          {
+            "id": "f8",
+            "type": "food",
+            "x": 14,
+            "y": 3,
+            "age": 5
+          },
+          {
+            "id": "f9",
+            "type": "food",
+            "x": 8,
+            "y": 1,
+            "age": 5
+          }
+        ],
+        "events": [
+          {
+            "turn": 1,
+            "text": "You carry Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 1,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 2,
+            "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "You set down Brûlée 4.",
+            "kind": "action"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 4 buds Brûlée 9.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+            "kind": "encounter"
+          },
+          {
+            "turn": 3,
+            "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+            "kind": "encounter"
+          }
+        ]
+      }
+    }
+  ],
+  "state": {
+    "version": 1,
+    "width": 15,
+    "height": 11,
+    "turn": 5,
+    "player": {
+      "id": "player",
+      "type": "player",
+      "x": 7,
+      "y": 3,
+      "age": 5
+    },
+    "held": null,
+    "nextId": 10,
+    "objects": [
+      {
+        "id": "w1",
+        "type": "creature",
+        "x": 10,
+        "y": 0,
+        "age": 5
+      },
+      {
+        "id": "w2",
+        "type": "creature",
+        "x": 12,
+        "y": 9,
+        "age": 5
+      },
+      {
+        "id": "w3",
+        "type": "creature",
+        "x": 1,
+        "y": 8,
+        "age": 5
+      },
+      {
+        "id": "f4",
+        "type": "food",
+        "x": 8,
+        "y": 2,
+        "age": 5
+      },
+      {
+        "id": "f5",
+        "type": "food",
+        "x": 0,
+        "y": 6,
+        "age": 5
+      },
+      {
+        "id": "f6",
+        "type": "food",
+        "x": 13,
+        "y": 6,
+        "age": 5
+      },
+      {
+        "id": "f7",
+        "type": "food",
+        "x": 9,
+        "y": 1,
+        "age": 5
+      },
+      {
+        "id": "f8",
+        "type": "food",
+        "x": 14,
+        "y": 3,
+        "age": 5
+      },
+      {
+        "id": "f9",
+        "type": "food",
+        "x": 8,
+        "y": 1,
+        "age": 5
+      }
+    ],
+    "events": [
+      {
+        "turn": 1,
+        "text": "You carry Brûlée 4.",
+        "kind": "action"
+      },
+      {
+        "turn": 1,
+        "text": "Hem whale 1 / Brûlée 7: This side tastes of buttered mint.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 2,
+        "text": "Hem whale 3 / Brûlée 5: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 3,
+        "text": "You set down Brûlée 4.",
+        "kind": "action"
+      },
+      {
+        "turn": 3,
+        "text": "Brûlée 4 buds Brûlée 9.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 3,
+        "text": "Hem whale 1 / Brûlée 7: This side tastes of salted snow.",
+        "kind": "encounter"
+      },
+      {
+        "turn": 3,
+        "text": "Brûlée 7 / Brûlée 9: The younger food remembers being left out overnight.",
+        "kind": "encounter"
+      }
+    ]
+  },
+  "openedAtNote": "Independent maker invitations began before midnight ICT; actual first visit assembled and played across midnight.",
+  "completedAt": "2026-12-29T17:01:53.902447+00:00",
+  "rules": [
+    "Midnight Has a Hem",
+    "The Hem Whale",
+    "Second-Sun Brûlée",
+    "The right to back away"
+  ],
+  "status": "complete",
+  "makerSummonsUTC": "2026-12-29 16:54 UTC (minute precision)"
+}
