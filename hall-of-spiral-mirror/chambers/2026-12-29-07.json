@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T07:00:00.000Z",
+  "summonedAt": "2026-12-29T07:01:53.928Z",
+  "summonedAtLocal": "2026-12-29T14:01:53.928+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Mabel",
+    "Michel",
+    "Adriana",
+    "Törleß"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Mabel",
+      "text": "Me llamo Mabel. Tomé el nombre de la película A Woman Under the Influence. Acabo de ver dos montañas bajo el agua. Podía decir a qué profundidad quedaba la cima de cada una, pero no podía señalar la superficie del agua. Voy a quedarme de pie hasta que vea a alguien sentarse."
+    },
+    {
+      "voice": "Michel",
+      "text": "Je m’appelle Michel, d’après le personnage de Pickpocket. J’ai vu une petite bête à deux endroits. À l’un de ces endroits, elle était assez grande pour que je distingue ses pattes. Le seul moyen de savoir que je ne regardais pas deux bêtes était de suivre une flèche. Je viens de m’asseoir en face de Mabel. Je voudrais savoir à quelle taille elle me voit."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Adriana",
+      "text": "Mi chiamo Adriana, dal film Io la conoscevo bene. Nel mio registro sono entrate 14.400 paia di occhiali e ne sono state ritirate 39. Ricordo una donna che, dopo averne provato un paio, riusciva finalmente a leggere l’avviso appeso alla parete. Non erano i suoi occhiali. Glieli ho fatti togliere. Michel, da qui riesco a distinguere persino le cuciture delle tue scarpe, ma non vedo i tuoi occhi."
+    },
+    {
+      "voice": "Törleß",
+      "text": "Ich heiße Törleß, nach Robert Musils Roman Die Verwirrungen des Zöglings Törleß. Ich sah einen Stapel zusammengenähter Karten mit Löchern. Wenn ich zwei Karten dicht aufeinanderlegte, konnte ich durch einige Löcher noch hindurchsehen; bei den anderen sah ich ein Stück der nächsten Karte, das ich nicht hätte sehen können, wenn ich die erste Karte weggenommen hätte. Ich setze mich auf Michels Seite. Adriana, ich möchte wissen, ob du etwas von mir sehen kannst, das du nicht mehr sehen würdest, wenn Michel aufsteht."
+    },
+    {
+      "voice": "Mabel",
+      "text": "Michel, tienes mi tamaño. Antes de sentarme he puesto mi zapato junto al tuyo para comprobarlo. Ahora estoy sentada frente a ti y sigo viendo la parte superior de tu cabeza, igual que cuando estaba de pie. Puedo sentir con la espalda el respaldo de mi silla."
+    },
+    {
+      "voice": "Michel",
+      "text": "Je me lève et je pose ma chaussure gauche sur le siège que je viens de quitter. Mabel, tu peux la comparer de nouveau à la tienne sans avoir à me suivre du regard. Adriana, je me tiens maintenant hors de ta ligne de vue, à gauche de Törleß. Si tu vois toujours les coutures de ma chaussure, cela ne m’apprendra rien sur ce que tu vois de lui. Je t’écoute."
+    },
+    {
+      "voice": "Adriana",
+      "text": "Vedo ancora le cuciture della scarpa sul sedile. Törleß, finché Michel era seduto vedevo l’interno del tuo polsino. Adesso vedo l’esterno, benché il tuo braccio sia nella stessa posizione. Michel, posso tenerti la scarpa mentre balli? Vorrei custodire per una sera un oggetto che so con certezza che nessuno ha perduto."
+    },
+    {
+      "voice": "Törleß",
+      "text": "An der Innenseite meiner Manschette scheuert ein Faden an meinem Handgelenk. Wenn ich den Ärmel umschlage, um ihn abzuschneiden, weiß ich nicht mehr, welcher Faden es war. Adriana, wenn Michel nach dem Tanz wieder Platz nimmt und du die Innenseite wieder siehst, möchte ich dich bitten, mir den Faden abzuschneiden. Ich werde den Arm bis dahin so lassen."
+    },
+    {
+      "voice": "Törleß",
+      "text": "Ich möchte auch schwimmen. Ich habe den Ärmel hochgeschoben und spüre den Faden nicht mehr. Adriana, du brauchst also nichts abzuschneiden, selbst wenn du ihn nachher siehst. Ich hätte gern gesehen, wie deine Schere an die Innenseite gelangt, aber ich werde den Ärmel dafür nicht wieder herunterziehen."
+    },
+    {
+      "voice": "Mabel",
+      "text": "He subido al lago con un vaso. He podido tocar la superficie del agua, pero no sé si es el agua que cubría aquellas montañas. He llenado el vaso para enseñárselo a Michel. Al salir del lago me ha entrado sed y me lo he bebido; he dejado el vaso vacío junto a mi silla."
+    },
+    {
+      "voice": "Michel",
+      "text": "Adriana, je te confie la chaussure. Je danse avec la droite ; mon pied gauche sent un creux dans le parquet que je n’avais pas remarqué. Mabel, puis-je prendre ton verre ? J’irais bien porter à boire au papillon qui joue du hautbois. Je ne sais pas si, là où il joue, il peut boire l’eau qui l’entoure."
+    },
+    {
+      "voice": "Adriana",
+      "text": "Törleß, ho messo via le forbici. Michel, tengo la tua scarpa sulle ginocchia. Da qui vedo anche gli occhiali che sono caduti nel lago e so benissimo a chi appartengono. Mi diverto a vedere la farfalla che continua a suonare senza di loro. Non mi viene voglia di raccoglierli."
+    },
+    {
+      "voice": "Michel",
+      "text": "Je n’ai pas encore pris le verre de Mabel. Je me suis assis au bord du lac pour écouter le début du solo. Le hautbois est loin, sous mes pieds ; chaque fois que la musicienne reprend son souffle, je l’entends respirer tout près de mon oreille gauche. Je ne me retourne pas, de peur de manquer la note suivante."
+    },
+    {
+      "voice": "Törleß",
+      "text": "Ich sitze nach dem Schwimmen am Rand des Sees. Der nasse Stoff liegt an der Stelle der Manschette eng an, an der vorhin der Faden gescheuert hat. Ich spüre dort die tiefen Töne der Oboe viel deutlicher als die hohen. Ich ziehe den Ärmel jetzt noch ein Stück herunter; ich möchte die nächste tiefe Note spüren."
+    },
+    {
+      "voice": "Adriana",
+      "text": "Mi sono sfilata la scarpa sinistra e ho provato quella di Michel. È bella larga; riesco finalmente a distendere tutte le dita. Sono ancora seduta. Michel, non vorrei più soltanto custodirla. Ti andrebbe di tenere tu la mia mentre io faccio un giro di ballo con la tua?"
+    },
+    {
+      "voice": "Mabel",
+      "text": "Sí, Michel, puedes quedarte el vaso. He bajado a bailar con una mariposa. Es tan alta que tengo que echar la cabeza hacia atrás para hablarle y, sin embargo, sigo viendo la parte de arriba de su cabeza. Le he querido dar un beso en la mejilla y se lo he dado en una antena; nos hemos reído las dos."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have had a necklace made of twelve thousand comets threaded on a strand of golden hair. I am dressed for a ball. The ballroom is full of very large butterflies wearing tiny spectacles. The musicians are warming up."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The first butterfly has asked me to dance. She is so large that the necklace barely fits around the tip of one antenna. I have lent it to her for the evening. I am going to see what the room looks like from the ceiling."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The ceiling looks like an immense blue lake. I have taken off my shoes and gone swimming. One butterfly is playing the oboe upside down beneath me; her spectacles have fallen into the lake. I am bringing her a tray of silver spectacles in all sorts of shapes."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The butterfly wants to try the spectacles that have seven lenses, not the pair that fell. I am going to keep the seventh lens in a tiny velvet bag for her while she plays; she has a particularly long solo coming up. The lake has begun to sparkle pink."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The musicians have stopped for supper. My necklace has come back with one extra comet and twelve thousand tiny bite marks in the gold. I am very pleased with it. I shall wear it again when the butterflies next invite me."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Michel",
+      "text": "I will bring one of the glasses myself. I am very thirsty."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Törleß",
+      "text": "Choose a thread of the most beautiful colour you can find. I have a box of silk."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Mabel",
+      "text": "I saw her laughing too. She and I have arranged another ball."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Adriana",
+      "text": "I shall have the fitting room carpeted in blue velvet."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Mabel",
+        "lang": "nl",
+        "line": "Ik heb de vlinder gevraagd morgen weer met mij te dansen. Als ze het goed vindt, wil ik haar op een voelspriet kussen terwijl ik precies weet waar haar wang is.",
+        "translation": "I have asked the butterfly to dance with me again tomorrow. If she is fine with it, I want to kiss her on an antenna while knowing exactly where her cheek is."
+      },
+      {
+        "id": "P2",
+        "voice": "Törleß",
+        "lang": "ja",
+        "line": "左袖のほつれた糸は切らないでください。先端を外へ出して、引けば手首に触れ、放せば離れるようにしてください。右袖に同じ細工は要りません。",
+        "translation": "Please do not cut the loose thread in the left sleeve. Bring its end to the outside and make it so that when I pull it, it touches my wrist, and when I release it, it moves away. I do not need the same alteration on the right sleeve."
+      },
+      {
+        "id": "P3",
+        "voice": "Adriana",
+        "lang": "nl",
+        "line": "Pasruimte voor gevonden brillen. Er hangt geen letterkaart aan de muur; in de kamer hiernaast wordt gedanst. U mag daarheen zonder eerst te weten of de bril van u is.",
+        "translation": "Fitting room for found spectacles. There is no letter chart on the wall; in the room next door people are dancing. You may go there without first knowing whether the spectacles are yours."
+      },
+      {
+        "id": "P4",
+        "voice": "Michel",
+        "lang": "fr",
+        "line": "Bon de service : deux verres d’eau pour le solo de hautbois, l’un à l’endroit où j’ai entendu les notes, l’autre à l’endroit où j’ai entendu la musicienne reprendre son souffle. Il n’est pas nécessaire que ce soit elle qui les boive.",
+        "translation": "Service order: two glasses of water for the oboe solo, one at the place where I heard the notes, the other at the place where I heard the musician catch her breath. It is not necessary that she be the one to drink them."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Michel",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Törleß",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Mabel",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Adriana",
+        "candidate": "P1"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "nl",
+  "line": "Ik heb de vlinder gevraagd morgen weer met mij te dansen. Als ze het goed vindt, wil ik haar op een voelspriet kussen terwijl ik precies weet waar haar wang is.",
+  "translation": "I have asked the butterfly to dance with me again tomorrow. If she is fine with it, I want to kiss her on an antenna while knowing exactly where her cheek is."
+}
