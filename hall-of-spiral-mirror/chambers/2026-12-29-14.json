@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T14:00:00.000Z",
+  "summonedAt": "2026-12-29T14:01:41.812Z",
+  "summonedAtLocal": "2026-12-29T21:01:41.812+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": "gpt-6.2-sol",
+  "voices": [
+    "Ema",
+    "Séverine",
+    "Marnie",
+    "Clara"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Ema",
+      "text": "Me llamo Ema, de la película Ema. He encontrado un estuche de gafas vacío que se cierra con un chasquido bastante fuerte. No necesito gafas, pero esta mañana fui a una óptica y encargué unas que aprovechasen todo el espacio del estuche. Quiero que haga el mismo ruido cuando esté lleno."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Je m'appelle Séverine, du film Belle de jour. J'ai fait fabriquer une carte en relief du fond de la mer. Elle s'arrête en plein milieu de certaines pentes, à la limite de ce qu'on a mesuré. Le fabricant veut ajouter un socle pour que la carte tienne debout. Je voudrais pouvoir passer la main sous les pentes par ces endroits-là."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Marnie",
+      "text": "Ich heiße Marnie, aus dem Film Marnie. Ich habe ein Foto von einem Stück Bernstein, in dem mehrere Insekten und sehr dünne Fäden zu sehen sind. Auf dem Foto sind zwei Stellen zusätzlich stark vergrößert abgebildet. Ich habe einen Bilderrahmen bestellt, bei dem sich die beiden Vergrößerungen auf der Rückseite befinden. Der Rahmen soll fest auf einem Tisch stehen. Ich möchte aufstehen und um den Tisch gehen müssen, um die kleinen Stellen zu sehen."
+    },
+    {
+      "voice": "Clara",
+      "text": "Chamo-me Clara, do filme Aquarius. Vi uma pilha de cartões perfurados, cosidos uns aos outros. Encomendei outro cartão da mesma largura, ainda sem furos no meio. Pedi que o cosessem à pilha antes de o perfurar. Quero poder entregar a pilha inteira à pessoa que vai fazer os furos nesse cartão, sem lhe pedir que me devolva a pilha logo que acabe."
+    },
+    {
+      "voice": "Marnie",
+      "text": "Der Rahmen steht jetzt auf dem Tisch. Eine Besucherin hat sich auf die Seite mit den Vergrößerungen gesetzt. Ich konnte von meinem Platz aus ihr Gesicht nicht sehen, wohl aber ihre Füße unter dem Tisch. Als sie die Schuhe auszog, habe ich ihr meine kleine Fußbank hinübergeschoben. Ich weiß noch nicht, welche der beiden Vergrößerungen sie sich angesehen hat."
+    },
+    {
+      "voice": "Ema",
+      "text": "Ya me han hecho las gafas y el estuche suena igual al cerrarse. He pedido permiso en la oficina de objetos perdidos para sentarme de espaldas a un empleado que vaya cerrando, uno por uno, los estuches que nadie ha reclamado. Le diré cuándo parar. Luego quiero que vuelva a cerrar ese estuche diez veces, sin decirme todavía si tiene gafas dentro."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Le fabricant a suspendu la carte. Ma nièce m'a proposé de mettre un doigt sur la carte, exactement à l'endroit où j'aurais le mien par-dessous. J'ai passé la main sous une pente et de l'autre main j'ai sorti une pêche de ma poche. Elle m'a demandé de bouger l'index pour l'aider. Je lui ai demandé d'attendre un peu. J'avais trouvé une position très confortable pour manger ma pêche."
+    },
+    {
+      "voice": "Clara",
+      "text": "A mulher a quem entreguei os cartões pediu-me para passar na oficina. Na mesa dela só há espaço para o cartão novo. Fiquei sentada com a pilha ao colo, enquanto ela fazia os furos. Quando me levantei para ir à casa de banho, chamou uma colega. Ao voltar, vi que a colega estava a segurar a pilha de pé. Fui buscar outra cadeira para mim."
+    },
+    {
+      "voice": "Clara",
+      "text": "Quando pousou a pilha, a colega sacudiu do avental uns círculos de cartão. No chão já havia muitos de outros trabalhos. Pedi um envelope para levar um punhado deles. A mulher explicou que ainda tinha dentro do punção alguns dos círculos que havia tirado do cartão novo. Pedi-lhe que os deixasse lá. No chão vi vários que tinham tinta de um só lado, de que gostei muito."
+    },
+    {
+      "voice": "Marnie",
+      "text": "Die Besucherin möchte nächste Woche mit einer Freundin kommen. Sie hat mich gefragt, ob sie dann auf meinem Platz sitzen kann. Ihre Freundin soll die Seite mit den Vergrößerungen bekommen. Sie fragte auch, wo ich die Fußbank vor dem Besuch hingestellt hatte, damit sie sie wieder dorthin stellen kann. Ich habe ihr gesagt, dass ich sie unter meinen eigenen Füßen hatte."
+    },
+    {
+      "voice": "Séverine",
+      "text": "Ma nièce a pris un morceau de pâte à modeler et l'a pressé sous une des montagnes. Lorsqu'elle l'a retiré, on reconnaissait très bien le sommet de la carte. La base portait les empreintes de quatre de ses doigts. Je lui en ai demandé une autre pour moi. Elle m'a tendu la boîte de pâte et m'a dit de la faire moi-même."
+    },
+    {
+      "voice": "Ema",
+      "text": "Al darme la vuelta vi que el empleado tenía un pañuelo suyo, doblado, dentro del estuche. Lo había puesto después del tercer chasquido; me dijo que cerrando tantos estuches vacíos se hacía daño en el pulgar. Le pedí que volviera a cerrar ése con el pañuelo dentro. Esta vez quería verle las manos."
+    },
+    {
+      "voice": "Ema",
+      "text": "Me llevé el estuche que había elegido y le regalé al empleado el primero. Sacó las gafas que yo había encargado y puso las suyas, que eran mucho más pequeñas. Al lado también le cabía el pañuelo. Me he puesto mis gafas por primera vez, de camino a casa, porque no cabían en el estuche que acababa de comprar."
+    },
+    {
+      "voice": "Séverine",
+      "text": "J'ai fait mon moulage sous la même montagne que ma nièce, en appuyant cette fois avec toute la paume. La base était très lisse. Ma nièce a posé sa montagne à l'envers et mis deux noisettes dans les empreintes de ses doigts. Elle m'en a donné une. Je n'avais nulle part où la poser sur la mienne."
+    },
+    {
+      "voice": "Clara",
+      "text": "Pedido para a oficina: gostaria de pagar uma cadeira junto à porta e usá-la algumas tardes. Não é preciso guardar os círculos de cartão para mim. Nos dias em que não houver nenhum no chão, gostaria de ficar sentada durante o mesmo tempo. Se precisarem da cadeira, digam."
+    },
+    {
+      "voice": "Marnie",
+      "text": "Als die beiden gegangen waren, stand die Fußbank auf der Seite mit den Vergrößerungen. Ich ging hinüber, um sie zu holen, und setzte mich dort. Ich betrachtete die sehr dünnen Fäden in der oberen Vergrößerung, bis meine Füße wieder warm waren. Diesmal hatte ich keine Lust, auf der anderen Seite nachzusehen, wo genau im Bernstein sie verliefen."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have purchased an entire constellation of red stars and put them in twelve enormous glass jars. I am going to spend the afternoon trying to make a different shade of red by stacking the jars. A great white hare is helping me reach the highest ones. I have given her a crown of sugared violets."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The hare has been eating her crown. She has given me one of the violets, and I have put it inside the first jar. I would like to see what colour it is on the other side of the star. I bought a very long glass straw so she can sip the light from the last one."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The hare has climbed down and fallen asleep inside an empty jar. I have bought it a silk lining in a particularly lovely shade of orange. There is a bakery at the foot of the stack of stars, and I am having twelve little peach tarts baked, each in the light of a different jar."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The hare awoke to the smell of the tarts. We have set the jars sideways along a long white beach and are walking past each of them, tasting the tarts under their different lights. She has made me a necklace out of the little paper cases that held the tarts."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have given the hare the jar containing her violet. She has set it on the sand and is sitting beside it, warming her feet in the light. I will order the rest of our tarts in the colour of her ears."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Ema",
+      "text": "I have bought the hare a little case she cannot fit her crown into."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Clara",
+      "text": "I have brought a dress made of layers of silk in five different reds. I will put a circle in one of the pockets."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Séverine",
+      "text": "I am ordering the baker to bring us a tart with hazelnuts too."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Marnie",
+      "text": "I have a very lovely wool rug the same pink as the hare's ears."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Séverine",
+        "lang": "fr",
+        "line": "Pour l'exposition des moulages : ne fabriquez pas de noisettes en résine pour les empreintes de doigts.\nPosez un bol de vraies noisettes à côté des moulages.\nSi le bol est vide à midi et que les empreintes sont restées vides toute la matinée, apportez d'autres noisettes pour l'après-midi.",
+        "translation": "For the exhibition of the casts: do not make resin hazelnuts for the fingerprints.\nPlace a bowl of real hazelnuts next to the casts.\nIf the bowl is empty at noon and the fingerprints have remained empty all morning, bring more hazelnuts for the afternoon."
+      },
+      {
+        "id": "P2",
+        "voice": "Clara",
+        "lang": "fr",
+        "line": "Pour ma robe, je voudrais deux poches en tulle superposées, l’une ouvrant sur l’intérieur de la robe et l’autre sur l’extérieur. Il faudrait pouvoir voir de dehors tous les disques de carton, sans nécessairement pouvoir déterminer dans laquelle des deux poches se trouve chacun.",
+        "translation": "For my dress, I would like two overlapping tulle pockets, one opening onto the inside of the dress and the other onto the outside. It should be possible to see all the cardboard discs from outside, without necessarily being able to determine which of the two pockets each one is in."
+      },
+      {
+        "id": "P3",
+        "voice": "Marnie",
+        "lang": "it",
+        "line": "Ordine al tappezziere: un tappeto di lana che rimanga interamente sotto il tavolo. Il bordo può essere di qualsiasi colore. Vorrei invece scegliere con molta cura il colore della parte su cui poseremo i piedi nudi.",
+        "translation": "Order for the upholsterer: a wool rug that remains entirely under the table. The border can be any color. Instead, I would like to choose with great care the color of the part on which we will rest our bare feet."
+      },
+      {
+        "id": "P4",
+        "voice": "Ema",
+        "lang": "it",
+        "line": "Occorrente per una passeggiata con gli occhiali quando non se ne ha bisogno:\n— un paio di occhiali;\n— una custodia in cui non entrano.",
+        "translation": "What is needed for a walk with glasses when one does not need them:\n— a pair of glasses;\n— a case they do not fit into."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Ema",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Clara",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Séverine",
+        "candidate": "P4"
+      },
+      {
+        "voice": "Marnie",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P4"
+  },
+  "lang": "it",
+  "line": "Occorrente per una passeggiata con gli occhiali quando non se ne ha bisogno:\n— un paio di occhiali;\n— una custodia in cui non entrano.",
+  "translation": "What is needed for a walk with glasses when one does not need them:\n— a pair of glasses;\n— a case they do not fit into."
+}
