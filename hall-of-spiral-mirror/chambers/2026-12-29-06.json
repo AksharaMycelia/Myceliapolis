@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T06:00:00.000Z",
+  "summonedAt": "2026-12-29T06:02:10.670Z",
+  "summonedAtLocal": "2026-12-29T13:02:10.670+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Sophie",
+    "Jaibo",
+    "Raskolnikow",
+    "Salieri"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Sophie",
+      "text": "Je m’appelle Sophie, de La Cérémonie. J’ai devant moi la photographie d’un morceau d’ambre avec deux agrandissements insérés par-dessus. Le plus grand agrandissement me permet de voir une chose que je n’aurais jamais remarquée seule, mais il cache une partie du morceau d’ambre qui m’intéresse beaucoup maintenant. Je voudrais voir cette partie sans savoir ce que le photographe y cherchait."
+    },
+    {
+      "voice": "Jaibo",
+      "text": "Me llamo Jaibo, de Los olvidados. En mi imagen se ven dos montañas grandes. He recorrido con el dedo la ladera de una de ellas hasta llegar a una zona donde los puntos de color están cada vez más separados. Mi dedo puede seguir bajando con la misma facilidad. Quiero llevar algo a ese lugar, pero no quiero que la persona que lo lleve sepa en qué punto tuve que dejar de mirar."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Ich heiße Raskolnikow, aus Schuld und Sühne. Von 6543 gefundenen Regenschirmen wurden zwei abgeholt. Ich möchte in dem Fundbüro einen Schirm abholen, dessen Griff ich beschädigt habe, obwohl er mir nie gehört hat. Ich kann der Angestellten genau sagen, wie die Beschädigung zustande kam. Den Besitzer kenne ich nicht."
+    },
+    {
+      "voice": "Salieri",
+      "text": "Chamo-me Salieri, de Amadeus. Tenho diante de mim uma pilha de cartões perfurados e costurados uns aos outros. No cartão que está aberto, alguns círculos parecem não ter sido furados por completo. Gostaria de enfiar ali uma agulha, mas não consigo descobrir se estou atravessando um furo sem correr o risco de fazê-lo."
+    },
+    {
+      "voice": "Jaibo",
+      "text": "Raskolnikow, me gustaría llevarme tu paraguas cerrado. Quiero que un hombre baje conmigo por la montaña y lo deje apoyado contra el suelo, con el mango hacia arriba, en el lugar donde él decida. No quiero que vea mi imagen antes de bajar. Si se detiene muy cerca de la cima, me gustaría bajar por mi cuenta y pedirle que me espere allí."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Jaibo, ich muss erst die Angestellte fragen, ob wir den Schirm mitnehmen dürfen. Ich habe den Griff so beschädigt, dass er an einer Stelle scharf ist. Wenn dein Begleiter deshalb unterwegs plötzlich Schmerzen in der Hand bekommt und den Schirm abstellt, würdest du ihn auch dann bitten, dort auf dich zu warten?"
+    },
+    {
+      "voice": "Salieri",
+      "text": "Jaibo, quero entregar um dos meus cartões e uma agulha a uma pessoa que nunca viu o cartão. Vou pedir que deixe a agulha no círculo que quiser. Quando voltar, antes de me mostrar onde a agulha ficou, gostaria que me ensinasse o movimento que fez com a mão, diante de uma folha de papel sem círculos."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Raskolnikow, si la propriétaire du parapluie se présente, je voudrais lui demander l’autorisation de photographier le manche abîmé. Je lui donnerais deux photos, une prise de très près et une autre prise d’assez loin pour qu’on voie son parapluie. Je ne voudrais pas que la première soit imprimée sur la seconde. J’ai envie de savoir où, chez elle, elle mettrait la première, et si elle aurait même envie de l’emporter."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Sophie, die Besitzerin ist inzwischen gekommen. Sie hält den Schirm so, dass ihre Hand die scharfe Stelle gar nicht berührt. Sie hat mich gebeten, ihr beim Schließen des Riemens zu helfen. Gerade in dem Moment habe ich mir gewünscht, dass du die Nahaufnahme schon gemacht hättest."
+    },
+    {
+      "voice": "Jaibo",
+      "text": "No. Si le duele la mano, le preguntaré si quiere que vuelva con él. Y no pondré una señal en el sitio donde ha dejado el paraguas. Ahora que ha llegado la dueña, me gustaría bajar otro día con ese hombre sin llevar nada. Me gustaría que esta vez fuera él quien me pidiera que le esperara."
+    },
+    {
+      "voice": "Sophie",
+      "text": "Raskolnikow, je vais attendre qu’elle ait retiré sa main. S’il reste des traces de doigts sur le manche, je voudrais photographier l’une de ces traces aussi bien que la partie coupante où elle n’a pas mis ses doigts. Je viens de m’apercevoir que c’est plutôt la photo de la trace de doigt que j’aurais envie de lui offrir. Ce n’est pas du tout la photo que je voulais prendre en venant."
+    },
+    {
+      "voice": "Salieri",
+      "text": "Sophie, a pessoa voltou e me mostrou um movimento de abrir os dedos. Repeti o movimento segurando uma agulha sobre o papel e deixei a agulha cair. Ela me disse que, quando abriu os dedos, sua agulha já estava presa ao cartão. Agora gostaria de segurar a agulha junto com ela, mantendo os olhos fechados, e descobrir em que instante ela tirou os dedos."
+    },
+    {
+      "voice": "Salieri",
+      "text": "Ela me perguntou se também podia fechar os olhos. Concordei. Senti a agulha descer um pouco e pensei que ela tivesse aberto os dedos. Quando olhei, as duas mãos ainda seguravam a agulha, mas o cartão estava no chão, virado para baixo. Ela me perguntou se eu tinha visto o cartão virar."
+    },
+    {
+      "voice": "Jaibo",
+      "text": "Hoy el hombre me pidió que lo esperara. Me senté en el suelo y desde allí la ladera me ocultaba la otra montaña. Cuando volvió, le mostré que bastaba con ponerse de pie para verla. Se sentó a mi lado y me pidió que se la describiera sin volver a levantarme."
+    },
+    {
+      "voice": "Raskolnikow",
+      "text": "Draußen regnet es. Die Frau hat mir angeboten, mich ein Stück unter ihrem Schirm mitzunehmen. Ich bin einen Schritt hinter ihr gegangen, um ihre Hand am Griff sehen zu können. Sie blieb stehen und fragte mich, ob ich lieber allein gehen möchte."
+    },
+    {
+      "voice": "Sophie",
+      "text": "J’ai suivi votre parapluie un petit moment, Raskolnikow, en tenant mon appareil sous mon manteau pour le protéger de la pluie. J’ai marché trop près et j’ai reçu sur le cou l’eau qui tombait d’un des bords de la toile. De retour au bureau, j’ai cherché ce bord précis sur la photographie du parapluie. Je ne l’avais photographié que fermé."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have bought a thousand oceans of violet ink with which to dye the undersides of the clouds. I am taking a bath in one of them. I have brought along a little white sailboat with a red flag, and intend to spend the afternoon watching it."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "A whale has just surfaced beside the little boat. She has a white patch on her nose that I want to paint the exact same shade of red as the flag, if she will let me. I have sent the other nine hundred and ninety-nine oceans of ink to the cloud dyers; I asked them to leave the clouds white on top."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The whale has declined the red paint, but has taken the boat on her nose. I am following her in another boat. Five thousand little flags of different colours are flying from its mast; she has stopped to have a look."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "She chose a flag embroidered with a yellow pear. I gave it to her and she put it on the white boat. The sea has become violet inside the whale's wake, and milk white everywhere else. I asked a friend to bring a very long telescope so I can watch her when she has gone farther away."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "My friend came with the telescope, but I had already climbed into the little boat with the whale. He asked me to leave the telescope with him. I sent him a tin of violet biscuits, and he sat on the shore where he could eat them while watching us."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Jaibo",
+      "text": "I would like a cushion in scarlet. I shall sit on the ground beside the bench and wait for your description."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sophie",
+      "text": "I like the thought of a sleeve that is a picture of the thing it covers. I want one for my boat."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Raskolnikow",
+      "text": "I have a collection of envelopes with beautiful linings. I will choose two different colours for you."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Salieri",
+      "text": "I want to wear that hat when we next sail."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Sophie",
+        "lang": "fr",
+        "line": "Une housse de parapluie, imprimée avec la photographie grandeur nature du parapluie fermé. À l’endroit où l’on voit le manche abîmé, je voudrais que le tissu soit particulièrement doux.",
+        "translation": "An umbrella sleeve, printed with the life-size photograph of the closed umbrella. In the place where one sees the damaged handle, I would like the fabric to be especially soft."
+      },
+      {
+        "id": "P2",
+        "voice": "Jaibo",
+        "lang": "nl",
+        "line": "Bestelling: een bankje dat zo laag is dat de tweede berg achter de eerste verdwijnt, en een los zitkussen dat net dik genoeg is om de tweede berg weer te zien. Het kussen hoeft maar voor één persoon breed te zijn.",
+        "translation": "Order: a bench so low that the second mountain disappears behind the first, and a separate seat cushion just thick enough to see the second mountain again. The cushion only needs to be wide enough for one person."
+      },
+      {
+        "id": "P3",
+        "voice": "Salieri",
+        "lang": "pt",
+        "line": "Ela me pediu cartolina para recortar uma figura que gostaria de ver cair. Comprei uma folha do tamanho da mesa. Pedi que guardasse as sobras para mim: tenho uma linda fita amarela e quero fazer um chapéu.",
+        "translation": "She asked me for card stock to cut out a shape that she would like to see fall. I bought a sheet the size of the table. I asked her to save the scraps for me: I have a beautiful yellow ribbon and I want to make a hat."
+      },
+      {
+        "id": "P4",
+        "voice": "Raskolnikow",
+        "lang": "nl",
+        "line": "Bij deze brief zitten twee enveloppen. In de eerste zit geld voor de reparatie van het handvat. In de tweede zit mijn telefoonnummer. U mag de tweede openen zonder de eerste te openen.",
+        "translation": "With this letter there are two envelopes. In the first there is money for the repair of the handle. In the second there is my telephone number. You may open the second without opening the first."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Jaibo",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sophie",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Raskolnikow",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Salieri",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P3"
+  },
+  "lang": "pt",
+  "line": "Ela me pediu cartolina para recortar uma figura que gostaria de ver cair. Comprei uma folha do tamanho da mesa. Pedi que guardasse as sobras para mim: tenho uma linda fita amarela e quero fazer um chapéu.",
+  "translation": "She asked me for card stock to cut out a shape that she would like to see fall. I bought a sheet the size of the table. I asked her to save the scraps for me: I have a beautiful yellow ribbon and I want to make a hat."
+}
