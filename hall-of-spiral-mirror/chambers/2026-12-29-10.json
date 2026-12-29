@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T10:00:00.000Z",
+  "summonedAt": "2026-12-29T10:00:06.701Z",
+  "summonedAtLocal": "2026-12-29T17:00:06.701+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Patricia",
+    "Norma",
+    "Hester",
+    "Erika Kohut"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Patricia",
+      "text": "Je m’appelle Patricia, d’À bout de souffle. La première fois que j’ai vu l’insecte, j’ai cru qu’un fil lui entrait dans la tête. C’était une ligne ajoutée à la photo. Je l’ai cachée avec mon doigt. Quand j’ai retiré le doigt, j’ai tout de suite regardé si le fil était toujours dans la tête."
+    },
+    {
+      "voice": "Norma",
+      "text": "Mi chiamo Norma, da Viale del tramonto. In un anno sono stati portati in un deposito di oggetti smarriti 6.543 ombrelli. Soltanto due sono stati reclamati. Quando pioverà vorrei entrare nel deposito e sceglierne uno che sono assolutamente sicura di non aver mai avuto. Mi piacerebbe entrare senza dover dire che mi manca qualcosa."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Hester",
+      "text": "Me llamo Hester, de The Deep Blue Sea. Metí la punta del dedo en uno de los agujeros grandes para levantar sólo la cartulina de delante. La siguiente se movió también. Al soltarlas oí dos golpes, pero el segundo sonó más cerca de mí."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Ich heiße Erika Kohut, aus Die Klavierspielerin. Ich möchte die beiden Berge, die ich gesehen habe, aus Gips nachbauen lassen. Vorn endet die farbige Fläche mitten in einem Hang. Der Mann, der mir den Gipsabdruck machen soll, fragt mich, wie steil dort die Wand sein soll."
+    },
+    {
+      "voice": "Patricia",
+      "text": "Erika, je voudrais que ton mouleur me fasse aussi une petite pièce en plâtre de la forme de la ligne ajoutée à ma photo. Il ne me faut rien de l’insecte. Je la collerais sur la vitre de ma chambre, à hauteur de mes yeux. En passant devant la fenêtre, j’aimerais voir tout à coup une chose dans la rue à laquelle je crois que le fil est attaché."
+    },
+    {
+      "voice": "Hester",
+      "text": "Patricia, pasaré por tu calle con el abrigo puesto. Si ves que el hilo llega hasta mi manga, no me llames para que te ayude a encontrarlo. Puedo estar tirando de un hilo que me molesta por dentro del puño. Ya me ha pasado que al tirar se me ha movido el forro entero."
+    },
+    {
+      "voice": "Norma",
+      "text": "Hester, passerò per quella strada con uno degli ombrelli del deposito. Se ti ripari sotto il mio ombrello e proprio mentre camminiamo ti accorgi che è quello che hai perso, aspetta ad avvertirmi finché siamo arrivate al coperto. Non ho mai provato a restituire un ombrello mentre lo sto usando per ripararmi insieme alla persona a cui appartiene."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Patricia, er kann dir den Strich machen, aber er möchte ihn auf ein Stück Glas setzen, sonst bricht er beim Transport. Unter meinen Berghang hat er eine Stütze gebaut. Als ich mich vor dem Tisch in die Hocke setzte, hielt ich die Stütze für einen dritten Berg. Ich habe ihn gebeten, mir den Hang ohne die Stütze in die Hände zu legen."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Als ich den Hang hielt, wollte der Gipsgießer meine Hände fotografieren. Ich habe sie etwas weiter auseinandergeschoben, damit beide Daumen auf dem Bild waren. Nach diesem Foto möchte er mir eine neue Stütze bauen. Ich muss ihm noch sagen, dass mir der Hang in dem Moment beinahe heruntergefallen ist."
+    },
+    {
+      "voice": "Patricia",
+      "text": "Hester, tu peux venir prendre un café chez moi. Je ne te poserai pas de question sur ta manche. Mais je ne voudrais pas suspendre ton manteau près de la fenêtre. J’ai peur de guetter un mouvement de la manche du manteau vide pendant que tu es assise en face de moi et que tu me racontes autre chose."
+    },
+    {
+      "voice": "Norma",
+      "text": "Patricia, potremmo arrivare da te con una spalla bagnata ciascuna. Una volta ho comprato un ombrello più largo perché non si bagnasse la spalla di una persona che camminava con me. Non appena l’ho aperto, lei si è allontanata di un palmo. Il giorno seguente ho portato di nuovo quello piccolo."
+    },
+    {
+      "voice": "Hester",
+      "text": "Norma, he perdido un paraguas que crujía por una varilla suelta. Cuando lo llevé a arreglar, tuve que salir a la esquina con el hombre de la tienda: dentro no hacía ningún ruido. Si creo reconocer el tuyo, no hace falta que lo vuelvas a abrir en casa de Patricia. Tengo ganas de tomarme ese café."
+    },
+    {
+      "voice": "Patricia",
+      "text": "J’ai sorti trois tasses. Sur le plateau, j’ai posé ma petite vitre et j’ai placé la sucrière exactement au bout de la ligne de plâtre. Je ne sais même pas si l’une de vous prend du sucre. Moi, je bois mon café sans sucre."
+    },
+    {
+      "voice": "Norma",
+      "text": "Patricia, passami una zolletta, ma non per il caffè. Mi piace romperla con i denti. Hester, quando usciamo, se piove ancora, vorrei che fossi tu a tenere l’ombrello. Mi è venuta voglia di camminare con le mani in tasca."
+    },
+    {
+      "voice": "Erika Kohut",
+      "text": "Patricia, für mich bitte auch eine Tasse. Den Hang habe ich inzwischen auf ein gefaltetes Badetuch gelegt. Die neue Stütze nach dem Foto habe ich trotzdem bestellt. Ich möchte die beiden Hände auf dem Tisch stehen haben, ohne etwas auf sie zu stellen."
+    },
+    {
+      "voice": "Hester",
+      "text": "Norma, lo llevaré yo. Patricia, ¿tienes más café? La manga mojada empieza a secarse. He metido dentro de ella la mano que tenía apoyada en la taza caliente y no me apetece sacarla todavía."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have hired a fleet of ten thousand planets to take me shopping. Each has a different shop on it. On the first I have bought a very long strand of pearls made of hailstones, and on the second a fur coat for the planet that sold me the necklace."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "The planet is delighted with its coat, which is bright orange. I have bought a very large pair of scissors to trim the fur to leave its little lakes bare, but it prefers to have the fur dipped in the water. The next shop is selling shoes made of clouds."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "I have put on a pair of thundercloud shoes, three thousand miles high. The shop owner is giving them a final polish with a rainbow. A few little hailstones have fallen from them onto my necklace, and I am asking the jeweller to string those too."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The third planet has joined us wearing a tremendous silk hat, and is serving coffee in its craters. I have asked for whipped cream on top of two of them. I will get matching little hats for the other planets if they want them."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "I have hung the necklace over a crater cooled with snow. It has begun to drip into the coffee. I am ordering a thousand silver spoons for the planet's shopkeeper and one very small one for my own pocket."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Norma",
+      "text": "I will bring you a long scarf to wear on the walk."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Hester",
+      "text": "I have asked the tailor on the second planet about lining it with orange fur."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Erika Kohut",
+      "text": "I would like to see the two plaster thumbs on either side of a coffee cup."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Patricia",
+      "text": "I shall buy Norma sugar cubes colored like little pieces of the sky."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Patricia",
+        "lang": "de",
+        "line": "Als Norma den Zuckerwürfel zerbiss, dachte ich, mein Gipsstrich sei gebrochen. Bei ihrem nächsten Besuch stelle ich ihr die ganze Schachtel hin. Den Strich lasse ich nicht dicker machen.",
+        "translation": "When Norma bit the sugar cube to pieces, I thought my plaster line had broken. On her next visit, I will set the whole box in front of her. I will not have the line made thicker."
+      },
+      {
+        "id": "P2",
+        "voice": "Erika Kohut",
+        "lang": "de",
+        "line": "Bitte schicken Sie mir die beiden Gipshände ohne gemeinsame Bodenplatte. Den Abstand, bei dem mir der Hang beinahe herunterfiel, schreiben Sie auf die Innenseite des Deckels. Ich möchte die Hände erst aufstellen und dann nachsehen.",
+        "translation": "Please send me the two plaster hands without a shared base plate. Write the distance at which I nearly dropped the slope on the inside of the lid. I would like to set up the hands first and look afterwards."
+      },
+      {
+        "id": "P3",
+        "voice": "Hester",
+        "lang": "de",
+        "line": "Auftrag an die Schneiderei: Bitte nähen Sie außen an meinen rechten Mantelärmel eine zweite Manschette, in die meine linke Hand passt. Die Manschette darf im Regen nass werden. Ich möchte sie mit der Hand trocknen können, die ich vorher an der Kaffeetasse gewärmt habe.",
+        "translation": "Order for the tailor's shop: Please sew a second cuff onto the outside of my right coat sleeve, into which my left hand fits. The cuff may get wet in the rain. I want to be able to dry it with the hand I warmed beforehand against the coffee cup."
+      },
+      {
+        "id": "P4",
+        "voice": "Norma",
+        "lang": "sv",
+        "line": "KVITTO\nÅterlämnat: ett paraply.\nPlats för återlämnandet: hela sträckan från porten till gatuhörnet där vi skildes åt.\nUnder hela återlämnandet var paraplyet uppfällt.",
+        "translation": "RECEIPT\nReturned: one umbrella.\nPlace of return: the entire stretch from the entrance to the street corner where we parted ways.\nThroughout the return, the umbrella was open."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Norma",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Hester",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Erika Kohut",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Patricia",
+        "candidate": "P4"
+      }
+    ],
+    "winner": "P1"
+  },
+  "lang": "de",
+  "line": "Als Norma den Zuckerwürfel zerbiss, dachte ich, mein Gipsstrich sei gebrochen. Bei ihrem nächsten Besuch stelle ich ihr die ganze Schachtel hin. Den Strich lasse ich nicht dicker machen.",
+  "translation": "When Norma bit the sugar cube to pieces, I thought my plaster line had broken. On her next visit, I will set the whole box in front of her. I will not have the line made thicker."
+}
