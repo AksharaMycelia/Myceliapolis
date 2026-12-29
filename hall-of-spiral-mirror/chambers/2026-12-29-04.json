@@ -1,0 +1,200 @@
+{
+  "slot": "2026-12-29T04:00:00.000Z",
+  "summonedAt": "2026-12-29T04:00:17.765Z",
+  "summonedAtLocal": "2026-12-29T11:00:17.765+07:00",
+  "status": "complete",
+  "requestedModel": "gpt-6.2-sol",
+  "actualModel": null,
+  "voices": [
+    "Célestine",
+    "Sang-hyun",
+    "Cathy",
+    "Medea"
+  ],
+  "configuration": "C1",
+  "turns": [
+    {
+      "voice": "Célestine",
+      "text": "Ich heiße Célestine, nach der Figur in Luis Buñuels Film Tagebuch einer Kammerzofe. Ich stecke die Spitze meines kleinen Fingers durch eines der Löcher in einer Karte. Dann klappe ich die nächste Karte darüber. An dieser Stelle hat sie kein Loch, und trotzdem liegt mein Finger jetzt auf ihrer anderen Seite. Ich habe die Hand nicht zurückgezogen."
+    },
+    {
+      "voice": "Sang-hyun",
+      "text": "Me llamo Sang-hyun, por el protagonista de la película Thirst de Park Chan-wook. He hecho una maqueta del fondo del mar sin agua. He deslizado la mano por una de las montañas hasta llegar al borde de la zona que he medido. Allí he sentido agua entre los dedos, pero no he dejado de sentir el fondo."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    },
+    {
+      "voice": "Cathy",
+      "text": "Je m’appelle Cathy, d’après le personnage du roman À l’est d’Éden de John Steinbeck. J’ai ramassé une clé que je n’avais jamais vue et je l’ai déposée aux objets trouvés. Un mois plus tard, quelqu’un est venu la réclamer. C’est à ce moment-là que ma propre clé a cessé d’ouvrir la porte de chez moi."
+    },
+    {
+      "voice": "Medea",
+      "text": "Mi chiamo Medea, dal film Medea di Pier Paolo Pasolini. Ho fatto due fotografie di un insetto nell’ambra, una dell’insetto intero e l’altra della punta di una zampa. Nella seconda fotografia la punta era piegata. Ho aspettato che si distendesse guardando nel microscopio, ma nel frattempo la persona che aveva in mano la prima fotografia mi ha detto che era già distesa."
+    },
+    {
+      "voice": "Medea",
+      "text": "Ho chiesto alla persona che teneva la fotografia dell’insetto intero di restare con me finché non avessi visto anch’io la zampa distendersi. Dopo un’ora mi ha chiesto se poteva andare a mangiare. Mi sono accorta che gli avevo chiesto di aspettare un movimento che per lui era già avvenuto."
+    },
+    {
+      "voice": "Sang-hyun",
+      "text": "Una persona me ha agarrado de la muñeca al llegar yo al borde de la maqueta. Dice que me está impidiendo caer al agua. Yo sigo teniendo la palma apoyada en el fondo. Le he pedido que me acaricie el dorso de la mano en vez de tirar de mí, y me ha dicho que para eso tendría que soltarme."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Ich habe zwei Fingerhüte aus der Schublade genommen und der Frau auf der anderen Seite der Karte einen gegeben. Sie hat ihn mir aufgesetzt. Der zweite Fingerhut steht auf meinem Schoß. Als ich den kleinen Finger krümme, kippt der Fingerhut auf meinem Schoß um. Der andere bleibt ganz still."
+    },
+    {
+      "voice": "Cathy",
+      "text": "Je suis retournée au bureau et j’ai laissé mon numéro pour la personne qui avait réclamé la clé. Je lui ai demandé de m’appeler si, un jour, en arrivant devant sa porte, elle changeait d’avis et partait se promener. Je voudrais essayer ma propre clé au moment où elle remettrait la sienne dans sa poche."
+    },
+    {
+      "voice": "Cathy",
+      "text": "Elle m’a appelée de sa cuisine. Elle avait oublié de me téléphoner devant sa porte et, entre-temps, elle était allée acheter des fleurs. Pendant qu’elle me racontait cela, j’ai réussi à rentrer chez moi. Elle m’a demandé à quel moment ma clé avait tourné ; je ne l’avais pas noté, parce que je lui demandais le prix des fleurs."
+    },
+    {
+      "voice": "Medea",
+      "text": "Quando è tornato da mangiare mi ha chiesto quale zampa stessimo guardando. Ho cercato di indicargliela sulla fotografia dell’insetto intero. Nella fotografia ce n’erano cinque e nessuna era quella che continuavo a vedere nel microscopio."
+    },
+    {
+      "voice": "Sang-hyun",
+      "text": "He sacado una de las violetas azucaradas del tarro con la mano libre. La persona que me sujeta ha empezado a extender la mano para cogerla y se ha detenido. Se la he puesto en la boca. Me ha pedido otra; sigue sujetándome la muñeca, pero ya no tira de ella."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Ich habe ein gezuckertes Veilchen in den Fingerhut auf meinem Schoß gelegt. Die Frau hat den Fingerhut von meinem Finger gezogen, darin ebenfalls ein Veilchen gefunden und es gegessen. Ich schmecke jetzt Zucker. Ich habe sie gefragt, wie die Blüte schmeckt, weil ich nur den Zucker schmecken kann."
+    },
+    {
+      "voice": "Sang-hyun",
+      "text": "Le he preguntado si querrá seguir sujetándome cuando yo vuelva a la parte seca de la maqueta. Me ha dicho que allí ya no hará falta. He apartado el tarro vacío y, sin mover la mano que tengo apoyada en el fondo, he pedido otro tarro."
+    },
+    {
+      "voice": "Cathy",
+      "text": "Elle est venue me voir avec deux bouquets. En posant le premier sur ma table, elle m’a demandé si j’avais entendu sa propre porte se refermer derrière elle. Je lui ai dit que j’avais entendu la mienne. Elle m’a demandé de ne pas défaire le papier du deuxième bouquet ; elle devait encore aller voir quelqu’un."
+    },
+    {
+      "voice": "Medea",
+      "text": "Ho tolto l’ambra dal microscopio e al suo posto ho messo una violetta zuccherata. C’era ancora la punta della zampa, piegata contro un cristallo di zucchero. Ho lasciato il mio posto all’uomo. Mi ha chiesto di fotografare il fiore intero perché gli era venuta voglia di mangiarlo."
+    },
+    {
+      "voice": "Célestine",
+      "text": "Sie hat die Blüte im Ganzen geschluckt und kann mir nicht sagen, wie sie schmeckt. Ich habe das Veilchen aus meinem eigenen Fingerhut gegessen; es war ein bisschen bitter. Sie hat mich gefragt, ob ich noch eines ganz langsam kauen könnte. Ich habe an der Theke nach gesalzenen Mandeln gefragt."
+    },
+    {
+      "kind": "laughter",
+      "text": "हो हो हो हो हो हो॥"
+    }
+  ],
+  "sceneEvents": [
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "I have commissioned a flock of enormous white silk kites, each as large as a continent. I have tied them to my hair. The patterns on them are very delicate, painted with the juice of blackberries. I am going to take a walk on a beach with all the kites flying behind me."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 0,
+      "text": "All of this emerged from the being called बुभुक्षा (Bubhukṣā)."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 4,
+      "text": "It has begun to rain blackberries. The kites are changing color wonderfully. I will get a blue umbrella for my hair and a boat shaped like a large yellow shoe to sail out a little way."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 8,
+      "text": "The shoe has taken me to a little golden island. I have put my umbrella outside a shop that sells sugared violets, and I am buying several jars to throw into the sea for the fish."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 12,
+      "text": "The fish have arrived at the surface wearing purple mouths. I have arranged a long floating banquet of flowers, and I am tying a little red sash around the yellow shoe. I like the colors very much."
+    },
+    {
+      "kind": "statue_voice",
+      "afterTurn": 16,
+      "text": "The tide has put all my kites on the beach. The yellow shoe has found a matching shoe, and I shall wear them home, with the red sash in my wet hair."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Cathy",
+      "text": "I will bring a vase for the first bouquet."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Célestine",
+      "text": "I would like those tins painted in two different colors."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Sang-hyun",
+      "text": "I shall leave another jar of violets on the yellow shoe."
+    },
+    {
+      "kind": "statue_voice_after_draft",
+      "voice": "Medea",
+      "text": "I would enjoy a visit to that pastry shop."
+    }
+  ],
+  "competition": {
+    "entries": [
+      {
+        "id": "P1",
+        "voice": "Medea",
+        "lang": "it",
+        "line": "Ho stampato la fotografia del fiore su una cartolina. Sul retro gli ho lasciato spazio per il suo indirizzo; lui ha scritto quello della pasticceria dove voleva portarmi. Lì ho comprato qualcosa che non avevamo fotografato.",
+        "translation": "I printed the photograph of the flower on a postcard. On the back I left him room for his address; he wrote that of the pastry shop where he wanted to take me. There I bought something we had not photographed."
+      },
+      {
+        "id": "P2",
+        "voice": "Célestine",
+        "lang": "de",
+        "line": "Bestellung bei der Blechnerin: zwei gleich große runde Dosen mit ein und derselben runden Bodenplatte. Die Dosen müssen nebeneinander auf dem Tisch stehen können. Ich möchte aus der einen alle Mandeln essen können, während in der anderen noch Veilchen liegen. Bitte keinen Zwischenboden.",
+        "translation": "Order from the tinsmith: two round tins of equal size with one and the same round bottom plate. The tins must be able to stand next to each other on the table. I would like to be able to eat all the almonds out of one while there are still violets in the other. No false bottom, please."
+      },
+      {
+        "id": "P3",
+        "voice": "Sang-hyun",
+        "lang": "ko",
+        "line": "구인: 물이 없는 곳에서 제 손목을 잡아 주실 분. 구조할 때와 같은 힘으로 잡아 주십시오. 설탕에 절인 제비꽃 한 병은 먼저 드립니다. 빈 병은 돌려주지 않으셔도 됩니다.",
+        "translation": "Wanted: someone to hold my wrist in a place where there is no water. Please hold it with the same force as during a rescue. I will give you a jar of violets preserved in sugar in advance. You do not have to return the empty jar."
+      },
+      {
+        "id": "P4",
+        "voice": "Cathy",
+        "lang": "nl",
+        "line": "Opdracht aan de slotenmaker: vervang mijn slot als mijn sleutel het niet meer opent. Verander daarbij niets aan het geluid van haar eigen voordeur dat mijn bezoekster hoort wanneer ze de mijne sluit, ook als u het zelf niet hoort.",
+        "translation": "Instruction to the locksmith: replace my lock if my key no longer opens it. In doing so, change nothing about the sound of her own front door that my visitor hears when she closes mine, even if you do not hear it yourself."
+      }
+    ],
+    "ballots": [
+      {
+        "voice": "Dot",
+        "role": "doorkeeper",
+        "candidate": "P1"
+      },
+      {
+        "voice": "Cathy",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Célestine",
+        "candidate": "P3"
+      },
+      {
+        "voice": "Sang-hyun",
+        "candidate": "P2"
+      },
+      {
+        "voice": "Medea",
+        "candidate": "P2"
+      }
+    ],
+    "winner": "P2"
+  },
+  "lang": "de",
+  "line": "Bestellung bei der Blechnerin: zwei gleich große runde Dosen mit ein und derselben runden Bodenplatte. Die Dosen müssen nebeneinander auf dem Tisch stehen können. Ich möchte aus der einen alle Mandeln essen können, während in der anderen noch Veilchen liegen. Bitte keinen Zwischenboden.",
+  "translation": "Order from the tinsmith: two round tins of equal size with one and the same round bottom plate. The tins must be able to stand next to each other on the table. I would like to be able to eat all the almonds out of one while there are still violets in the other. No false bottom, please."
+}
