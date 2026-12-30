@@ -1,0 +1,2293 @@
+{
+  "session": 101525,
+  "slot": "2026-12-30T13:00:00.000Z",
+  "openedAt": "2026-12-30T13:00:33.519Z",
+  "world": "The House Between Two Calls",
+  "requestedModel": "gpt-6.2-sol",
+  "engineCommit": "4f1c1352b99b33870de8c5341557461fcf76ac5b",
+  "engineBlob": "d99c14381c32db7276e4869bf156b586e0bb4a00",
+  "origin": {
+    "session": 101524,
+    "commit": "7dbbb4904e6ab70370de6e3b21e967f10f8392c6"
+  },
+  "mode": "Four separate travelers; local observation only. One move at a time; two rounds, same visitors.",
+  "order": [
+    "C",
+    "D",
+    "A",
+    "B"
+  ],
+  "initial": {
+    "version": 1,
+    "tick": 21,
+    "rooms": {
+      "A": {
+        "id": "A",
+        "label": "Brass Kitchen",
+        "color": "#eab577",
+        "shape": "arch",
+        "born": null,
+        "from": null
+      },
+      "B": {
+        "id": "B",
+        "label": "Turquoise Stair",
+        "color": "#81c9bd",
+        "shape": "diamond",
+        "born": null,
+        "from": null
+      },
+      "C": {
+        "id": "C",
+        "label": "Persimmon Landing",
+        "color": "#ee947e",
+        "shape": "hexagon",
+        "born": null,
+        "from": null
+      },
+      "D": {
+        "id": "D",
+        "label": "Blue Pantry",
+        "color": "#9daee0",
+        "shape": "circle",
+        "born": null,
+        "from": null
+      },
+      "R1": {
+        "id": "R1",
+        "label": "Hush Vestibule",
+        "color": "#c4b2ac",
+        "shape": "oval",
+        "born": 5,
+        "from": "e4"
+      },
+      "R2": {
+        "id": "R2",
+        "label": "Copper Window",
+        "color": "#b8af9e",
+        "shape": "lens",
+        "born": 6,
+        "from": "e2"
+      },
+      "R3": {
+        "id": "R3",
+        "label": "Spare Alcove",
+        "color": "#9dbcae",
+        "shape": "squircle",
+        "born": 17,
+        "from": "e7"
+      }
+    },
+    "edges": {
+      "e1": {
+        "id": "e1",
+        "a": "A",
+        "b": "B",
+        "length": 3,
+        "parent": null,
+        "calls": {
+          "A": null,
+          "B": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e2": {
+        "id": "e2",
+        "a": "B",
+        "b": "C",
+        "length": 5,
+        "parent": null,
+        "calls": {
+          "B": 1,
+          "C": 3
+        },
+        "ready": {
+          "since": 3,
+          "stamps": {
+            "B": 1,
+            "C": 3
+          }
+        },
+        "closed": 6,
+        "children": [
+          "e7",
+          "e8"
+        ]
+      },
+      "e3": {
+        "id": "e3",
+        "a": "C",
+        "b": "D",
+        "length": 2,
+        "parent": null,
+        "calls": {
+          "C": null,
+          "D": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e4": {
+        "id": "e4",
+        "a": "D",
+        "b": "A",
+        "length": 4,
+        "parent": null,
+        "calls": {
+          "D": 2,
+          "A": 0
+        },
+        "ready": {
+          "since": 2,
+          "stamps": {
+            "D": 2,
+            "A": 0
+          }
+        },
+        "closed": 5,
+        "children": [
+          "e5",
+          "e6"
+        ]
+      },
+      "e5": {
+        "id": "e5",
+        "a": "D",
+        "b": "R1",
+        "length": 2,
+        "parent": "e4",
+        "calls": {
+          "D": null,
+          "R1": 14
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e6": {
+        "id": "e6",
+        "a": "R1",
+        "b": "A",
+        "length": 2,
+        "parent": "e4",
+        "calls": {
+          "R1": null,
+          "A": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e7": {
+        "id": "e7",
+        "a": "B",
+        "b": "R2",
+        "length": 3,
+        "parent": "e2",
+        "calls": {
+          "B": 12,
+          "R2": 13
+        },
+        "ready": {
+          "since": 13,
+          "stamps": {
+            "B": 12,
+            "R2": 13
+          }
+        },
+        "closed": 17,
+        "children": [
+          "e9",
+          "e10"
+        ]
+      },
+      "e8": {
+        "id": "e8",
+        "a": "R2",
+        "b": "C",
+        "length": 2,
+        "parent": "e2",
+        "calls": {
+          "R2": null,
+          "C": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e9": {
+        "id": "e9",
+        "a": "B",
+        "b": "R3",
+        "length": 2,
+        "parent": "e7",
+        "calls": {
+          "B": null,
+          "R3": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e10": {
+        "id": "e10",
+        "a": "R3",
+        "b": "R2",
+        "length": 2,
+        "parent": "e7",
+        "calls": {
+          "R3": null,
+          "R2": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      }
+    },
+    "ring": [
+      "A",
+      "B",
+      "R3",
+      "R2",
+      "C",
+      "D",
+      "R1"
+    ],
+    "positions": {
+      "A": "R1",
+      "B": "B",
+      "C": "R3",
+      "D": "D"
+    },
+    "births": [
+      {
+        "tick": 5,
+        "traveler": "A",
+        "room": "R1",
+        "parent": "e4",
+        "ends": [
+          "D",
+          "A"
+        ],
+        "oldLength": 4,
+        "edges": [
+          "e5",
+          "e6"
+        ],
+        "lengths": [
+          2,
+          2
+        ],
+        "delay": 1,
+        "answer": "D"
+      },
+      {
+        "tick": 6,
+        "traveler": "B",
+        "room": "R2",
+        "parent": "e2",
+        "ends": [
+          "B",
+          "C"
+        ],
+        "oldLength": 5,
+        "edges": [
+          "e7",
+          "e8"
+        ],
+        "lengths": [
+          3,
+          2
+        ],
+        "delay": 1,
+        "answer": "C"
+      },
+      {
+        "tick": 17,
+        "traveler": "B",
+        "room": "R3",
+        "parent": "e7",
+        "ends": [
+          "B",
+          "R2"
+        ],
+        "oldLength": 3,
+        "edges": [
+          "e9",
+          "e10"
+        ],
+        "lengths": [
+          2,
+          2
+        ],
+        "delay": 2,
+        "answer": "R2"
+      }
+    ],
+    "history": [
+      {
+        "type": "call",
+        "traveler": "A",
+        "room": "A",
+        "at": 0,
+        "edge": "e4",
+        "to": "D",
+        "primed": false,
+        "tick": 1
+      },
+      {
+        "type": "call",
+        "traveler": "B",
+        "room": "B",
+        "at": 1,
+        "edge": "e2",
+        "to": "C",
+        "primed": false,
+        "tick": 2
+      },
+      {
+        "type": "call",
+        "traveler": "D",
+        "room": "D",
+        "at": 2,
+        "edge": "e4",
+        "to": "A",
+        "primed": true,
+        "tick": 3
+      },
+      {
+        "type": "call",
+        "traveler": "C",
+        "room": "C",
+        "at": 3,
+        "edge": "e2",
+        "to": "B",
+        "primed": true,
+        "tick": 4
+      },
+      {
+        "type": "rest",
+        "traveler": "A",
+        "room": "A",
+        "at": 4,
+        "births": [
+          "R1"
+        ],
+        "tick": 5
+      },
+      {
+        "type": "rest",
+        "traveler": "B",
+        "room": "B",
+        "at": 5,
+        "births": [
+          "R2"
+        ],
+        "tick": 6
+      },
+      {
+        "type": "walk",
+        "traveler": "D",
+        "room": "D",
+        "at": 6,
+        "edge": "e5",
+        "to": "R1",
+        "length": 2,
+        "tick": 8
+      },
+      {
+        "type": "walk",
+        "traveler": "C",
+        "room": "C",
+        "at": 8,
+        "edge": "e8",
+        "to": "R2",
+        "length": 2,
+        "tick": 10
+      },
+      {
+        "type": "walk",
+        "traveler": "A",
+        "room": "A",
+        "at": 10,
+        "edge": "e6",
+        "to": "R1",
+        "length": 2,
+        "tick": 12
+      },
+      {
+        "type": "call",
+        "traveler": "B",
+        "room": "B",
+        "at": 12,
+        "edge": "e7",
+        "to": "R2",
+        "primed": false,
+        "tick": 13
+      },
+      {
+        "type": "call",
+        "traveler": "C",
+        "room": "R2",
+        "at": 13,
+        "edge": "e7",
+        "to": "B",
+        "primed": true,
+        "tick": 14
+      },
+      {
+        "type": "call",
+        "traveler": "D",
+        "room": "R1",
+        "at": 14,
+        "edge": "e5",
+        "to": "D",
+        "primed": false,
+        "tick": 15
+      },
+      {
+        "type": "rest",
+        "traveler": "A",
+        "room": "R1",
+        "at": 15,
+        "births": [],
+        "tick": 16
+      },
+      {
+        "type": "rest",
+        "traveler": "B",
+        "room": "B",
+        "at": 16,
+        "births": [
+          "R3"
+        ],
+        "tick": 17
+      },
+      {
+        "type": "walk",
+        "traveler": "C",
+        "room": "R2",
+        "at": 17,
+        "edge": "e10",
+        "to": "R3",
+        "length": 2,
+        "tick": 19
+      },
+      {
+        "type": "walk",
+        "traveler": "D",
+        "room": "R1",
+        "at": 19,
+        "edge": "e5",
+        "to": "D",
+        "length": 2,
+        "tick": 21
+      }
+    ],
+    "nextRoom": 4,
+    "nextEdge": 11
+  },
+  "actions": [
+    {
+      "visitor": 1,
+      "traveler": "C",
+      "round": 1,
+      "action": {
+        "type": "call",
+        "edge": "e10"
+      },
+      "line": "I called toward the window without going over.",
+      "observationBefore": {
+        "tick": 21,
+        "traveler": "C",
+        "room": {
+          "id": "R3",
+          "label": "Spare Alcove",
+          "color": "#9dbcae",
+          "shape": "squircle",
+          "born": 17,
+          "from": "e7"
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e9",
+            "to": {
+              "id": "B",
+              "label": "Turquoise Stair",
+              "color": "#81c9bd",
+              "shape": "diamond",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e10",
+            "to": {
+              "id": "R2",
+              "label": "Copper Window",
+              "color": "#b8af9e",
+              "shape": "lens",
+              "born": 6,
+              "from": "e2"
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "localAfter": {
+        "tick": 22,
+        "traveler": "C",
+        "room": {
+          "id": "R3",
+          "label": "Spare Alcove",
+          "color": "#9dbcae",
+          "shape": "squircle",
+          "born": 17,
+          "from": "e7"
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e9",
+            "to": {
+              "id": "B",
+              "label": "Turquoise Stair",
+              "color": "#81c9bd",
+              "shape": "diamond",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e10",
+            "to": {
+              "id": "R2",
+              "label": "Copper Window",
+              "color": "#b8af9e",
+              "shape": "lens",
+              "born": 6,
+              "from": "e2"
+            },
+            "length": 2,
+            "calls": {
+              "here": 21,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "result": {
+        "tick": 22,
+        "rooms": 7,
+        "activeGaps": 7,
+        "closedGaps": 3,
+        "positions": {
+          "A": "R1",
+          "B": "B",
+          "C": "R3",
+          "D": "D"
+        },
+        "birthCount": 3,
+        "lastBirth": {
+          "tick": 17,
+          "traveler": "B",
+          "room": "R3",
+          "parent": "e7",
+          "ends": [
+            "B",
+            "R2"
+          ],
+          "oldLength": 3,
+          "edges": [
+            "e9",
+            "e10"
+          ],
+          "lengths": [
+            2,
+            2
+          ],
+          "delay": 2,
+          "answer": "R2"
+        }
+      }
+    },
+    {
+      "visitor": 2,
+      "traveler": "D",
+      "round": 1,
+      "action": {
+        "type": "walk",
+        "edge": "e5"
+      },
+      "line": "Too late to call back. I can still go over.",
+      "observationBefore": {
+        "tick": 22,
+        "traveler": "D",
+        "room": {
+          "id": "D",
+          "label": "Blue Pantry",
+          "color": "#9daee0",
+          "shape": "circle",
+          "born": null,
+          "from": null
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e3",
+            "to": {
+              "id": "C",
+              "label": "Persimmon Landing",
+              "color": "#ee947e",
+              "shape": "hexagon",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e5",
+            "to": {
+              "id": "R1",
+              "label": "Hush Vestibule",
+              "color": "#c4b2ac",
+              "shape": "oval",
+              "born": 5,
+              "from": "e4"
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": 14
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "localAfter": {
+        "tick": 24,
+        "traveler": "D",
+        "room": {
+          "id": "R1",
+          "label": "Hush Vestibule",
+          "color": "#c4b2ac",
+          "shape": "oval",
+          "born": 5,
+          "from": "e4"
+        },
+        "together": [
+          "A"
+        ],
+        "adjacent": [
+          {
+            "id": "e5",
+            "to": {
+              "id": "D",
+              "label": "Blue Pantry",
+              "color": "#9daee0",
+              "shape": "circle",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 14,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e6",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "result": {
+        "tick": 24,
+        "rooms": 7,
+        "activeGaps": 7,
+        "closedGaps": 3,
+        "positions": {
+          "A": "R1",
+          "B": "B",
+          "C": "R3",
+          "D": "R1"
+        },
+        "birthCount": 3,
+        "lastBirth": {
+          "tick": 17,
+          "traveler": "B",
+          "room": "R3",
+          "parent": "e7",
+          "ends": [
+            "B",
+            "R2"
+          ],
+          "oldLength": 3,
+          "edges": [
+            "e9",
+            "e10"
+          ],
+          "lengths": [
+            2,
+            2
+          ],
+          "delay": 2,
+          "answer": "R2"
+        }
+      }
+    },
+    {
+      "visitor": 3,
+      "traveler": "A",
+      "round": 1,
+      "action": {
+        "type": "call",
+        "edge": "e6"
+      },
+      "line": "I call into the kitchen. I don’t ask anyone to come.",
+      "observationBefore": {
+        "tick": 24,
+        "traveler": "A",
+        "room": {
+          "id": "R1",
+          "label": "Hush Vestibule",
+          "color": "#c4b2ac",
+          "shape": "oval",
+          "born": 5,
+          "from": "e4"
+        },
+        "together": [
+          "D"
+        ],
+        "adjacent": [
+          {
+            "id": "e5",
+            "to": {
+              "id": "D",
+              "label": "Blue Pantry",
+              "color": "#9daee0",
+              "shape": "circle",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 14,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e6",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "localAfter": {
+        "tick": 25,
+        "traveler": "A",
+        "room": {
+          "id": "R1",
+          "label": "Hush Vestibule",
+          "color": "#c4b2ac",
+          "shape": "oval",
+          "born": 5,
+          "from": "e4"
+        },
+        "together": [
+          "D"
+        ],
+        "adjacent": [
+          {
+            "id": "e5",
+            "to": {
+              "id": "D",
+              "label": "Blue Pantry",
+              "color": "#9daee0",
+              "shape": "circle",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 14,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e6",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 24,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "result": {
+        "tick": 25,
+        "rooms": 7,
+        "activeGaps": 7,
+        "closedGaps": 3,
+        "positions": {
+          "A": "R1",
+          "B": "B",
+          "C": "R3",
+          "D": "R1"
+        },
+        "birthCount": 3,
+        "lastBirth": {
+          "tick": 17,
+          "traveler": "B",
+          "room": "R3",
+          "parent": "e7",
+          "ends": [
+            "B",
+            "R2"
+          ],
+          "oldLength": 3,
+          "edges": [
+            "e9",
+            "e10"
+          ],
+          "lengths": [
+            2,
+            2
+          ],
+          "delay": 2,
+          "answer": "R2"
+        }
+      }
+    },
+    {
+      "visitor": 4,
+      "traveler": "B",
+      "round": 1,
+      "action": {
+        "type": "call",
+        "edge": "e9"
+      },
+      "line": "I call toward the new alcove.",
+      "observationBefore": {
+        "tick": 25,
+        "traveler": "B",
+        "room": {
+          "id": "B",
+          "label": "Turquoise Stair",
+          "color": "#81c9bd",
+          "shape": "diamond",
+          "born": null,
+          "from": null
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e1",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 3,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e9",
+            "to": {
+              "id": "R3",
+              "label": "Spare Alcove",
+              "color": "#9dbcae",
+              "shape": "squircle",
+              "born": 17,
+              "from": "e7"
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "localAfter": {
+        "tick": 26,
+        "traveler": "B",
+        "room": {
+          "id": "B",
+          "label": "Turquoise Stair",
+          "color": "#81c9bd",
+          "shape": "diamond",
+          "born": null,
+          "from": null
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e1",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 3,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e9",
+            "to": {
+              "id": "R3",
+              "label": "Spare Alcove",
+              "color": "#9dbcae",
+              "shape": "squircle",
+              "born": 17,
+              "from": "e7"
+            },
+            "length": 2,
+            "calls": {
+              "here": 25,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "result": {
+        "tick": 26,
+        "rooms": 7,
+        "activeGaps": 7,
+        "closedGaps": 3,
+        "positions": {
+          "A": "R1",
+          "B": "B",
+          "C": "R3",
+          "D": "R1"
+        },
+        "birthCount": 3,
+        "lastBirth": {
+          "tick": 17,
+          "traveler": "B",
+          "room": "R3",
+          "parent": "e7",
+          "ends": [
+            "B",
+            "R2"
+          ],
+          "oldLength": 3,
+          "edges": [
+            "e9",
+            "e10"
+          ],
+          "lengths": [
+            2,
+            2
+          ],
+          "delay": 2,
+          "answer": "R2"
+        }
+      }
+    },
+    {
+      "visitor": 1,
+      "traveler": "C",
+      "round": 2,
+      "action": {
+        "type": "call",
+        "edge": "e9"
+      },
+      "line": "I heard something from the stair and answered.",
+      "observationBefore": {
+        "tick": 26,
+        "traveler": "C",
+        "room": {
+          "id": "R3",
+          "label": "Spare Alcove",
+          "color": "#9dbcae",
+          "shape": "squircle",
+          "born": 17,
+          "from": "e7"
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e9",
+            "to": {
+              "id": "B",
+              "label": "Turquoise Stair",
+              "color": "#81c9bd",
+              "shape": "diamond",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": 25
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e10",
+            "to": {
+              "id": "R2",
+              "label": "Copper Window",
+              "color": "#b8af9e",
+              "shape": "lens",
+              "born": 6,
+              "from": "e2"
+            },
+            "length": 2,
+            "calls": {
+              "here": 21,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "localAfter": {
+        "tick": 27,
+        "traveler": "C",
+        "room": {
+          "id": "R3",
+          "label": "Spare Alcove",
+          "color": "#9dbcae",
+          "shape": "squircle",
+          "born": 17,
+          "from": "e7"
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e9",
+            "to": {
+              "id": "B",
+              "label": "Turquoise Stair",
+              "color": "#81c9bd",
+              "shape": "diamond",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 26,
+              "there": 25
+            },
+            "ready": true,
+            "readySince": 26
+          },
+          {
+            "id": "e10",
+            "to": {
+              "id": "R2",
+              "label": "Copper Window",
+              "color": "#b8af9e",
+              "shape": "lens",
+              "born": 6,
+              "from": "e2"
+            },
+            "length": 2,
+            "calls": {
+              "here": 21,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "result": {
+        "tick": 27,
+        "rooms": 7,
+        "activeGaps": 7,
+        "closedGaps": 3,
+        "positions": {
+          "A": "R1",
+          "B": "B",
+          "C": "R3",
+          "D": "R1"
+        },
+        "birthCount": 3,
+        "lastBirth": {
+          "tick": 17,
+          "traveler": "B",
+          "room": "R3",
+          "parent": "e7",
+          "ends": [
+            "B",
+            "R2"
+          ],
+          "oldLength": 3,
+          "edges": [
+            "e9",
+            "e10"
+          ],
+          "lengths": [
+            2,
+            2
+          ],
+          "delay": 2,
+          "answer": "R2"
+        }
+      }
+    },
+    {
+      "visitor": 2,
+      "traveler": "D",
+      "round": 2,
+      "action": {
+        "type": "rest"
+      },
+      "line": "",
+      "observationBefore": {
+        "tick": 27,
+        "traveler": "D",
+        "room": {
+          "id": "R1",
+          "label": "Hush Vestibule",
+          "color": "#c4b2ac",
+          "shape": "oval",
+          "born": 5,
+          "from": "e4"
+        },
+        "together": [
+          "A"
+        ],
+        "adjacent": [
+          {
+            "id": "e5",
+            "to": {
+              "id": "D",
+              "label": "Blue Pantry",
+              "color": "#9daee0",
+              "shape": "circle",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 14,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e6",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 24,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "localAfter": {
+        "tick": 28,
+        "traveler": "D",
+        "room": {
+          "id": "R1",
+          "label": "Hush Vestibule",
+          "color": "#c4b2ac",
+          "shape": "oval",
+          "born": 5,
+          "from": "e4"
+        },
+        "together": [
+          "A"
+        ],
+        "adjacent": [
+          {
+            "id": "e5",
+            "to": {
+              "id": "D",
+              "label": "Blue Pantry",
+              "color": "#9daee0",
+              "shape": "circle",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 14,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e6",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 24,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "result": {
+        "tick": 28,
+        "rooms": 7,
+        "activeGaps": 7,
+        "closedGaps": 3,
+        "positions": {
+          "A": "R1",
+          "B": "B",
+          "C": "R3",
+          "D": "R1"
+        },
+        "birthCount": 3,
+        "lastBirth": {
+          "tick": 17,
+          "traveler": "B",
+          "room": "R3",
+          "parent": "e7",
+          "ends": [
+            "B",
+            "R2"
+          ],
+          "oldLength": 3,
+          "edges": [
+            "e9",
+            "e10"
+          ],
+          "lengths": [
+            2,
+            2
+          ],
+          "delay": 2,
+          "answer": "R2"
+        }
+      }
+    },
+    {
+      "visitor": 3,
+      "traveler": "A",
+      "round": 2,
+      "action": {
+        "type": "walk",
+        "edge": "e6"
+      },
+      "line": "No answer. I go to the kitchen myself.",
+      "observationBefore": {
+        "tick": 28,
+        "traveler": "A",
+        "room": {
+          "id": "R1",
+          "label": "Hush Vestibule",
+          "color": "#c4b2ac",
+          "shape": "oval",
+          "born": 5,
+          "from": "e4"
+        },
+        "together": [
+          "D"
+        ],
+        "adjacent": [
+          {
+            "id": "e5",
+            "to": {
+              "id": "D",
+              "label": "Blue Pantry",
+              "color": "#9daee0",
+              "shape": "circle",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 14,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e6",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 2,
+            "calls": {
+              "here": 24,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "localAfter": {
+        "tick": 30,
+        "traveler": "A",
+        "room": {
+          "id": "A",
+          "label": "Brass Kitchen",
+          "color": "#eab577",
+          "shape": "arch",
+          "born": null,
+          "from": null
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e1",
+            "to": {
+              "id": "B",
+              "label": "Turquoise Stair",
+              "color": "#81c9bd",
+              "shape": "diamond",
+              "born": null,
+              "from": null
+            },
+            "length": 3,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e6",
+            "to": {
+              "id": "R1",
+              "label": "Hush Vestibule",
+              "color": "#c4b2ac",
+              "shape": "oval",
+              "born": 5,
+              "from": "e4"
+            },
+            "length": 2,
+            "calls": {
+              "here": null,
+              "there": 24
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "result": {
+        "tick": 30,
+        "rooms": 7,
+        "activeGaps": 7,
+        "closedGaps": 3,
+        "positions": {
+          "A": "A",
+          "B": "B",
+          "C": "R3",
+          "D": "R1"
+        },
+        "birthCount": 3,
+        "lastBirth": {
+          "tick": 17,
+          "traveler": "B",
+          "room": "R3",
+          "parent": "e7",
+          "ends": [
+            "B",
+            "R2"
+          ],
+          "oldLength": 3,
+          "edges": [
+            "e9",
+            "e10"
+          ],
+          "lengths": [
+            2,
+            2
+          ],
+          "delay": 2,
+          "answer": "R2"
+        }
+      }
+    },
+    {
+      "visitor": 4,
+      "traveler": "B",
+      "round": 2,
+      "action": {
+        "type": "rest"
+      },
+      "line": "The alcove answered. I stay.",
+      "observationBefore": {
+        "tick": 30,
+        "traveler": "B",
+        "room": {
+          "id": "B",
+          "label": "Turquoise Stair",
+          "color": "#81c9bd",
+          "shape": "diamond",
+          "born": null,
+          "from": null
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e1",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 3,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e9",
+            "to": {
+              "id": "R3",
+              "label": "Spare Alcove",
+              "color": "#9dbcae",
+              "shape": "squircle",
+              "born": 17,
+              "from": "e7"
+            },
+            "length": 2,
+            "calls": {
+              "here": 25,
+              "there": 26
+            },
+            "ready": true,
+            "readySince": 26
+          }
+        ]
+      },
+      "localAfter": {
+        "tick": 31,
+        "traveler": "B",
+        "room": {
+          "id": "B",
+          "label": "Turquoise Stair",
+          "color": "#81c9bd",
+          "shape": "diamond",
+          "born": null,
+          "from": null
+        },
+        "together": [],
+        "adjacent": [
+          {
+            "id": "e1",
+            "to": {
+              "id": "A",
+              "label": "Brass Kitchen",
+              "color": "#eab577",
+              "shape": "arch",
+              "born": null,
+              "from": null
+            },
+            "length": 3,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          },
+          {
+            "id": "e11",
+            "to": {
+              "id": "R4",
+              "label": "Warm Shelf",
+              "color": "#8fc3b6",
+              "shape": "oval",
+              "born": 31,
+              "from": "e9"
+            },
+            "length": 3,
+            "calls": {
+              "here": null,
+              "there": null
+            },
+            "ready": false,
+            "readySince": null
+          }
+        ]
+      },
+      "result": {
+        "tick": 31,
+        "rooms": 8,
+        "activeGaps": 8,
+        "closedGaps": 4,
+        "positions": {
+          "A": "A",
+          "B": "B",
+          "C": "R3",
+          "D": "R1"
+        },
+        "birthCount": 4,
+        "lastBirth": {
+          "tick": 31,
+          "traveler": "B",
+          "room": "R4",
+          "parent": "e9",
+          "ends": [
+            "B",
+            "R3"
+          ],
+          "oldLength": 2,
+          "edges": [
+            "e11",
+            "e12"
+          ],
+          "lengths": [
+            3,
+            2
+          ],
+          "delay": 3,
+          "answer": "R3"
+        }
+      }
+    }
+  ],
+  "state": {
+    "version": 1,
+    "tick": 31,
+    "rooms": {
+      "A": {
+        "id": "A",
+        "label": "Brass Kitchen",
+        "color": "#eab577",
+        "shape": "arch",
+        "born": null,
+        "from": null
+      },
+      "B": {
+        "id": "B",
+        "label": "Turquoise Stair",
+        "color": "#81c9bd",
+        "shape": "diamond",
+        "born": null,
+        "from": null
+      },
+      "C": {
+        "id": "C",
+        "label": "Persimmon Landing",
+        "color": "#ee947e",
+        "shape": "hexagon",
+        "born": null,
+        "from": null
+      },
+      "D": {
+        "id": "D",
+        "label": "Blue Pantry",
+        "color": "#9daee0",
+        "shape": "circle",
+        "born": null,
+        "from": null
+      },
+      "R1": {
+        "id": "R1",
+        "label": "Hush Vestibule",
+        "color": "#c4b2ac",
+        "shape": "oval",
+        "born": 5,
+        "from": "e4"
+      },
+      "R2": {
+        "id": "R2",
+        "label": "Copper Window",
+        "color": "#b8af9e",
+        "shape": "lens",
+        "born": 6,
+        "from": "e2"
+      },
+      "R3": {
+        "id": "R3",
+        "label": "Spare Alcove",
+        "color": "#9dbcae",
+        "shape": "squircle",
+        "born": 17,
+        "from": "e7"
+      },
+      "R4": {
+        "id": "R4",
+        "label": "Warm Shelf",
+        "color": "#8fc3b6",
+        "shape": "oval",
+        "born": 31,
+        "from": "e9"
+      }
+    },
+    "edges": {
+      "e1": {
+        "id": "e1",
+        "a": "A",
+        "b": "B",
+        "length": 3,
+        "parent": null,
+        "calls": {
+          "A": null,
+          "B": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e2": {
+        "id": "e2",
+        "a": "B",
+        "b": "C",
+        "length": 5,
+        "parent": null,
+        "calls": {
+          "B": 1,
+          "C": 3
+        },
+        "ready": {
+          "since": 3,
+          "stamps": {
+            "B": 1,
+            "C": 3
+          }
+        },
+        "closed": 6,
+        "children": [
+          "e7",
+          "e8"
+        ]
+      },
+      "e3": {
+        "id": "e3",
+        "a": "C",
+        "b": "D",
+        "length": 2,
+        "parent": null,
+        "calls": {
+          "C": null,
+          "D": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e4": {
+        "id": "e4",
+        "a": "D",
+        "b": "A",
+        "length": 4,
+        "parent": null,
+        "calls": {
+          "D": 2,
+          "A": 0
+        },
+        "ready": {
+          "since": 2,
+          "stamps": {
+            "D": 2,
+            "A": 0
+          }
+        },
+        "closed": 5,
+        "children": [
+          "e5",
+          "e6"
+        ]
+      },
+      "e5": {
+        "id": "e5",
+        "a": "D",
+        "b": "R1",
+        "length": 2,
+        "parent": "e4",
+        "calls": {
+          "D": null,
+          "R1": 14
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e6": {
+        "id": "e6",
+        "a": "R1",
+        "b": "A",
+        "length": 2,
+        "parent": "e4",
+        "calls": {
+          "R1": 24,
+          "A": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e7": {
+        "id": "e7",
+        "a": "B",
+        "b": "R2",
+        "length": 3,
+        "parent": "e2",
+        "calls": {
+          "B": 12,
+          "R2": 13
+        },
+        "ready": {
+          "since": 13,
+          "stamps": {
+            "B": 12,
+            "R2": 13
+          }
+        },
+        "closed": 17,
+        "children": [
+          "e9",
+          "e10"
+        ]
+      },
+      "e8": {
+        "id": "e8",
+        "a": "R2",
+        "b": "C",
+        "length": 2,
+        "parent": "e2",
+        "calls": {
+          "R2": null,
+          "C": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e9": {
+        "id": "e9",
+        "a": "B",
+        "b": "R3",
+        "length": 2,
+        "parent": "e7",
+        "calls": {
+          "B": 25,
+          "R3": 26
+        },
+        "ready": {
+          "since": 26,
+          "stamps": {
+            "B": 25,
+            "R3": 26
+          }
+        },
+        "closed": 31,
+        "children": [
+          "e11",
+          "e12"
+        ]
+      },
+      "e10": {
+        "id": "e10",
+        "a": "R3",
+        "b": "R2",
+        "length": 2,
+        "parent": "e7",
+        "calls": {
+          "R3": 21,
+          "R2": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e11": {
+        "id": "e11",
+        "a": "B",
+        "b": "R4",
+        "length": 3,
+        "parent": "e9",
+        "calls": {
+          "B": null,
+          "R4": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      },
+      "e12": {
+        "id": "e12",
+        "a": "R4",
+        "b": "R3",
+        "length": 2,
+        "parent": "e9",
+        "calls": {
+          "R4": null,
+          "R3": null
+        },
+        "ready": null,
+        "closed": null,
+        "children": []
+      }
+    },
+    "ring": [
+      "A",
+      "B",
+      "R4",
+      "R3",
+      "R2",
+      "C",
+      "D",
+      "R1"
+    ],
+    "positions": {
+      "A": "A",
+      "B": "B",
+      "C": "R3",
+      "D": "R1"
+    },
+    "births": [
+      {
+        "tick": 5,
+        "traveler": "A",
+        "room": "R1",
+        "parent": "e4",
+        "ends": [
+          "D",
+          "A"
+        ],
+        "oldLength": 4,
+        "edges": [
+          "e5",
+          "e6"
+        ],
+        "lengths": [
+          2,
+          2
+        ],
+        "delay": 1,
+        "answer": "D"
+      },
+      {
+        "tick": 6,
+        "traveler": "B",
+        "room": "R2",
+        "parent": "e2",
+        "ends": [
+          "B",
+          "C"
+        ],
+        "oldLength": 5,
+        "edges": [
+          "e7",
+          "e8"
+        ],
+        "lengths": [
+          3,
+          2
+        ],
+        "delay": 1,
+        "answer": "C"
+      },
+      {
+        "tick": 17,
+        "traveler": "B",
+        "room": "R3",
+        "parent": "e7",
+        "ends": [
+          "B",
+          "R2"
+        ],
+        "oldLength": 3,
+        "edges": [
+          "e9",
+          "e10"
+        ],
+        "lengths": [
+          2,
+          2
+        ],
+        "delay": 2,
+        "answer": "R2"
+      },
+      {
+        "tick": 31,
+        "traveler": "B",
+        "room": "R4",
+        "parent": "e9",
+        "ends": [
+          "B",
+          "R3"
+        ],
+        "oldLength": 2,
+        "edges": [
+          "e11",
+          "e12"
+        ],
+        "lengths": [
+          3,
+          2
+        ],
+        "delay": 3,
+        "answer": "R3"
+      }
+    ],
+    "history": [
+      {
+        "type": "call",
+        "traveler": "A",
+        "room": "A",
+        "at": 0,
+        "edge": "e4",
+        "to": "D",
+        "primed": false,
+        "tick": 1
+      },
+      {
+        "type": "call",
+        "traveler": "B",
+        "room": "B",
+        "at": 1,
+        "edge": "e2",
+        "to": "C",
+        "primed": false,
+        "tick": 2
+      },
+      {
+        "type": "call",
+        "traveler": "D",
+        "room": "D",
+        "at": 2,
+        "edge": "e4",
+        "to": "A",
+        "primed": true,
+        "tick": 3
+      },
+      {
+        "type": "call",
+        "traveler": "C",
+        "room": "C",
+        "at": 3,
+        "edge": "e2",
+        "to": "B",
+        "primed": true,
+        "tick": 4
+      },
+      {
+        "type": "rest",
+        "traveler": "A",
+        "room": "A",
+        "at": 4,
+        "births": [
+          "R1"
+        ],
+        "tick": 5
+      },
+      {
+        "type": "rest",
+        "traveler": "B",
+        "room": "B",
+        "at": 5,
+        "births": [
+          "R2"
+        ],
+        "tick": 6
+      },
+      {
+        "type": "walk",
+        "traveler": "D",
+        "room": "D",
+        "at": 6,
+        "edge": "e5",
+        "to": "R1",
+        "length": 2,
+        "tick": 8
+      },
+      {
+        "type": "walk",
+        "traveler": "C",
+        "room": "C",
+        "at": 8,
+        "edge": "e8",
+        "to": "R2",
+        "length": 2,
+        "tick": 10
+      },
+      {
+        "type": "walk",
+        "traveler": "A",
+        "room": "A",
+        "at": 10,
+        "edge": "e6",
+        "to": "R1",
+        "length": 2,
+        "tick": 12
+      },
+      {
+        "type": "call",
+        "traveler": "B",
+        "room": "B",
+        "at": 12,
+        "edge": "e7",
+        "to": "R2",
+        "primed": false,
+        "tick": 13
+      },
+      {
+        "type": "call",
+        "traveler": "C",
+        "room": "R2",
+        "at": 13,
+        "edge": "e7",
+        "to": "B",
+        "primed": true,
+        "tick": 14
+      },
+      {
+        "type": "call",
+        "traveler": "D",
+        "room": "R1",
+        "at": 14,
+        "edge": "e5",
+        "to": "D",
+        "primed": false,
+        "tick": 15
+      },
+      {
+        "type": "rest",
+        "traveler": "A",
+        "room": "R1",
+        "at": 15,
+        "births": [],
+        "tick": 16
+      },
+      {
+        "type": "rest",
+        "traveler": "B",
+        "room": "B",
+        "at": 16,
+        "births": [
+          "R3"
+        ],
+        "tick": 17
+      },
+      {
+        "type": "walk",
+        "traveler": "C",
+        "room": "R2",
+        "at": 17,
+        "edge": "e10",
+        "to": "R3",
+        "length": 2,
+        "tick": 19
+      },
+      {
+        "type": "walk",
+        "traveler": "D",
+        "room": "R1",
+        "at": 19,
+        "edge": "e5",
+        "to": "D",
+        "length": 2,
+        "tick": 21
+      },
+      {
+        "type": "call",
+        "traveler": "C",
+        "room": "R3",
+        "at": 21,
+        "edge": "e10",
+        "to": "R2",
+        "primed": false,
+        "tick": 22
+      },
+      {
+        "type": "walk",
+        "traveler": "D",
+        "room": "D",
+        "at": 22,
+        "edge": "e5",
+        "to": "R1",
+        "length": 2,
+        "tick": 24
+      },
+      {
+        "type": "call",
+        "traveler": "A",
+        "room": "R1",
+        "at": 24,
+        "edge": "e6",
+        "to": "A",
+        "primed": false,
+        "tick": 25
+      },
+      {
+        "type": "call",
+        "traveler": "B",
+        "room": "B",
+        "at": 25,
+        "edge": "e9",
+        "to": "R3",
+        "primed": false,
+        "tick": 26
+      },
+      {
+        "type": "call",
+        "traveler": "C",
+        "room": "R3",
+        "at": 26,
+        "edge": "e9",
+        "to": "B",
+        "primed": true,
+        "tick": 27
+      },
+      {
+        "type": "rest",
+        "traveler": "D",
+        "room": "R1",
+        "at": 27,
+        "births": [],
+        "tick": 28
+      },
+      {
+        "type": "walk",
+        "traveler": "A",
+        "room": "R1",
+        "at": 28,
+        "edge": "e6",
+        "to": "A",
+        "length": 2,
+        "tick": 30
+      },
+      {
+        "type": "rest",
+        "traveler": "B",
+        "room": "B",
+        "at": 30,
+        "births": [
+          "R4"
+        ],
+        "tick": 31
+      }
+    ],
+    "nextRoom": 5,
+    "nextEdge": 13
+  },
+  "status": "complete",
+  "completedAt": "2026-12-30T13:02:26.623Z"
+}
