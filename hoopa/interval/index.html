@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>The House Between Two Calls</title>
+<style>
+:root {
+  color-scheme:dark; --ground:#101e20; --panel:#16292b; --ink:#f1e4c8; --muted:#b7c6bd;
+  --copper:#d49a6e; --gold:#ffd2a0; --line:#3d5654; --cyan:#8dcabd;
+  --serif:Georgia,"Times New Roman",serif; --sans:system-ui,-apple-system,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(95% 36rem at 46% 0,#233a3a 0%,transparent 82%),var(--ground);color:var(--ink);font:15px/1.55 var(--sans);min-height:100vh}
+button,summary{touch-action:manipulation}
+button{color:inherit;font:inherit;min-height:44px;cursor:pointer}
+button:focus-visible,summary:focus-visible,[tabindex="0"]:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button:disabled{cursor:default;opacity:.4}
+.wrap{width:min(100% - 56px,1180px);margin:0 auto;padding:33px 0 60px}
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--gold);border-bottom:1px solid var(--line);padding:0 0 15px}
+.brand,.cap,.time,.stamp,.spec{font-family:var(--mono);font-size:11px;line-height:1.45;letter-spacing:.12em;text-transform:uppercase}
+.brand{display:flex;gap:10px;align-items:center}
+.brand svg{height:21px;width:37px;flex:none}
+.masthead .spec{text-align:right;color:var(--muted)}
+h1,h2,h3,p{margin:0}
+.intro{padding:clamp(22px,5vw,48px) 0 clamp(22px,4vw,38px)}
+.intro h1{font:400 clamp(39px,6.6vw,89px)/.99 var(--serif);letter-spacing:-.048em;max-width:1000px}
+.intro h1 em{color:var(--gold);font-weight:inherit}
+.intro p{color:var(--muted);max-width:57ch;margin-top:17px}
+.board{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:18px;align-items:start}
+.panel{border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#192e30,#122426 70%);min-width:0;box-shadow:0 16px 45px #0912124d}
+.panel-head{padding:15px 17px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.panel-head h2{color:var(--gold);font-weight:500}
+.map-panel{overflow:hidden}
+.mapscroll{overflow:auto;scrollbar-color:#657b75 #142728;scroll-padding:10px;background:#112325}
+#map{display:block;width:100%;min-width:0;height:auto;background:radial-gradient(55% 72% at 50% 48%,#203d3d,#132729 86%);overflow:hidden}
+.map-footer{padding:13px 17px 16px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:8px 12px;flex-wrap:wrap}
+.legend{display:flex;gap:7px 14px;flex-wrap:wrap;font-size:12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.swatch{display:inline-block;width:19px;height:4px;border-top:2px dashed #8eaaa3}
+.swatch.called{border-top:2px solid #83c7b7}
+.swatch.ready{border-top:2px solid var(--gold)}
+.swatch.archive{border-top:2px dashed #b18168}
+.archive-switch{font-size:12px;display:flex;gap:7px;align-items:center;min-height:34px;color:var(--ink);cursor:pointer}
+.archive-switch input{accent-color:var(--gold);width:16px;height:16px;margin:0}
+.local{padding:0 17px 17px}
+.local .panel-head{padding-inline:0}
+.travelers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:15px}
+.traveler{border:1px solid var(--line);background:#102123;color:var(--ink);border-radius:9px;padding:6px 1px;display:flex;gap:3px;align-items:center;justify-content:center;font-family:var(--mono);font-size:14px}
+.traveler[aria-pressed="true"]{border-color:var(--gold);background:#344445;box-shadow:inset 0 -2px var(--gold)}
+.traveler i{display:block;background:var(--pawn);width:9px;height:9px;border-radius:50%;margin-right:2px;border:1px solid #f1e4c88c;flex:none}
+button:not([disabled]):hover{border-color:var(--gold);filter:brightness(1.15)}
+.here{min-height:89px;border-top:1px solid var(--line);padding:12px 0 13px}
+.here .cap{color:var(--cyan)}
+.here h3{font:400 clamp(26px,3vw,36px)/1.13 var(--serif);margin-top:3px}
+.here p:last-child,.none{color:var(--muted);font-size:13px;margin-top:5px}
+.gaps{display:grid;gap:9px}
+.gap{border:1px solid var(--line);background:#0f2225;border-radius:10px;padding:10px 11px 11px}
+.gap[data-ready="true"]{border-color:#a97958;background:#322d25}
+.gap-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 8px}
+.gap h3{font:400 21px/1.15 var(--serif)}
+.gap .cap,.stamp{color:var(--muted)}
+.stamps{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+.stamp{color:var(--muted);letter-spacing:.04em;overflow-wrap:anywhere;font-size:10px}
+.stamp.fresh{color:var(--cyan)}
+.matched{color:var(--gold);font-size:12px;margin-top:5px}
+.gap[data-ready="true"] .stamp{color:var(--gold)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:8px}
+.actions button,.rest{border:1px solid #5b7672;border-radius:7px;background:#1a383a;font-weight:600;font-size:14px;padding:7px 5px}
+.actions button:first-child{background:#293e3d}
+.rest{width:100%;margin-top:13px;border-color:#c6996d;color:#171d1b;background:#e5b383}
+.rest-note{font-size:12px;color:var(--muted);margin-top:6px;text-align:center}
+.ledger{margin-top:18px;display:grid;grid-template-columns:1.65fr 1fr;gap:18px;align-items:start}
+.ledger .panel{padding:0 17px 14px}
+.ledger .panel-head{padding-inline:0}
+.log{list-style:none;margin:0;padding:0;display:grid}
+.log li{display:grid;grid-template-columns:minmax(64px,auto) 1fr;gap:9px;border-top:1px solid #405a566b;padding:8px 0;color:var(--muted);font-size:13px}
+.log li.born{color:var(--gold)}
+.log .cap{padding-top:2px}
+details{border-top:1px solid #405a566b;margin-top:5px;padding-top:4px}
+summary{cursor:pointer;width:fit-content;min-height:37px;display:list-item;padding-top:8px;color:var(--gold);font-size:13px}
+details p,details li{color:var(--muted);font-size:13px}
+details p+p{margin-top:9px}
+.details-body{padding-bottom:8px}
+.details-body ul{padding-left:19px}
+.reference{margin-top:12px}
+.reference p{color:var(--muted);font-size:13px}
+.reference strong{color:var(--ink)}
+.visual-note{background:#0d1e20;border-bottom:1px solid var(--line);padding:9px 17px;min-height:42px;color:var(--muted);font-size:12px}
+.visual-note.born{color:var(--gold);background:#36291e}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.svgms{font-family:var(--mono);letter-spacing:.12em}
+.svg-label,.svg-time{paint-order:stroke;stroke:#172b2d;stroke-width:5px;stroke-linecap:round;stroke-linejoin:round}
+.edge-seam{stroke:#769696;stroke-width:2;stroke-dasharray:3 8}
+.edge-seam.lit{stroke:#8dd1bf;stroke-dasharray:none}
+.edge-seam.ready{stroke:#ffd2a0;stroke-width:3;stroke-dasharray:none;filter:url(#glow)}
+.birth-wave{animation:openRoom 1.25s ease-out both;transform-box:fill-box;transform-origin:center}
+@keyframes openRoom{0%{opacity:1;transform:scale(.56)}100%{opacity:0;transform:scale(2.3)}}
+@media(max-width:760px){
+ .wrap{width:min(100% - 36px,540px);padding-top:20px}
+ .board,.ledger{grid-template-columns:minmax(0,1fr);gap:13px}
+ .ledger{margin-top:13px}
+ .panel-head{padding-block:12px}
+ .intro p{font-size:14px;margin-top:12px}
+}
+@media(max-width:370px){
+ .wrap{width:calc(100% - 24px)}
+ .panel-head,.map-footer{padding-inline:11px}
+ .local,.ledger .panel{padding-inline:11px}
+ .brand,.spec{font-size:10px}
+ .brand{gap:6px}
+}
+@media(prefers-reduced-motion:reduce){.birth-wave{animation:none;opacity:.46}}
+</style>
+</head>
+<body>
+<main class="wrap">
+ <header class="masthead">
+  <a class="brand" href="../" style="color:inherit;text-decoration:none"><svg viewBox="0 0 42 23" aria-hidden="true"><path d="M1 11.5h10m20 0h10M11 11.5l10-9 10 9-10 9Z" fill="none" stroke="currentColor"/><circle cx="21" cy="11.5" r="2" fill="currentColor"/></svg>Hoopa’s Garden</a>
+  <p class="spec">A room that makes rooms</p>
+ </header>
+ <section class="intro" aria-labelledby="title">
+  <h1 id="title">The House <em>Between Two Calls</em></h1>
+  <p>Four travelers, four rooms. Call across the same gap from both ends, no more than six beats apart. Then rest at either end. The house will have somewhere new for you to go.</p>
+ </section>
+ <div class="board">
+  <section class="panel map-panel" aria-labelledby="floor">
+   <div class="panel-head"><h2 id="floor" class="cap">01 &#183; The floor plan</h2><p id="beat" class="time">Beat 00</p></div>
+   <p id="last" class="visual-note">The house is quiet.</p>
+   <div class="mapscroll" tabindex="0" aria-label="Floor plan; scroll sideways as the house grows">
+    <svg id="map" viewBox="0 0 640 470" role="img" aria-label="Floor plan of the house"></svg>
+   </div>
+   <div class="map-footer">
+    <div class="legend"><span><i class="swatch"></i>Quiet</span><span><i class="swatch called"></i>Called</span><span><i class="swatch ready"></i>Ready</span></div>
+    <label class="archive-switch"><input type="checkbox" id="show-archive">Show old gaps</label>
+   </div>
+  </section>
+  <section class="panel local" aria-labelledby="local">
+   <div class="panel-head"><h2 id="local" class="cap">02 &#183; At your feet</h2><p class="spec">Pick a traveler</p></div>
+   <div class="travelers" id="travelers" role="group" aria-label="Choose a traveler"></div>
+   <div class="here" id="here" tabindex="-1"></div>
+   <div class="gaps" id="gaps" aria-label="Adjacent gaps"></div>
+   <button class="rest" type="button" id="rest">Rest here · 1 beat</button>
+   <p class="rest-note" id="rest-note">Only a ready gap opens when you rest.</p>
+  </section>
+ </div>
+ <div class="ledger">
+  <section class="panel" aria-labelledby="log-title">
+   <div class="panel-head"><h2 class="cap" id="log-title">03 &#183; The house remembers</h2></div>
+   <ol class="log" id="log"></ol>
+   <details id="older" hidden><summary>Earlier entries</summary><ol class="log" id="old-log"></ol></details>
+   <details><summary>Room lineage</summary><div class="details-body" id="lineage"></div></details>
+  </section>
+  <section class="panel" aria-labelledby="use">
+   <div class="panel-head"><h2 id="use" class="cap">Notes on calling</h2></div>
+   <div class="reference">
+    <p><strong>Try this:</strong> Have A call toward the Turquoise Stair, then have B call back toward the Brass Kitchen. Switch back to A and rest.</p>
+   </div>
+   <details><summary>What each action does</summary><div class="details-body">
+    <p><strong>Call.</strong> Leaves a timestamp at this end and takes one beat. Two timestamps up to six beats apart make a gap ready. A matched pair waits for as long as you like.</p>
+    <p><strong>Walk.</strong> Takes the stated number of beats and ends in the next room. Walking does not answer a call.</p>
+    <p><strong>Rest.</strong> Takes one beat. Each ready gap at your feet becomes two gaps with a new room between them. Rest promptly and the route usually shortens by a beat; waiting can stretch it.</p>
+    <p>Switching travelers takes no time. The floor plan reveals the whole house; each traveler’s panel shows only what is at their feet.</p>
+   </div></details>
+  </section>
+ </div>
+ <p id="announcer" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
+ <noscript><p>This house needs JavaScript to open its doors.</p></noscript>
+</main>
+
+<script id="interval-engine">
+(() => {
+  "use strict";
+  const travelers = Object.freeze(["A","B","C","D"]);
+  const windowTicks = 6;
+  const seedRooms = [
+    ["A","Brass Kitchen","#eab577","arch"],
+    ["B","Turquoise Stair","#81c9bd","diamond"],
+    ["C","Persimmon Landing","#ee947e","hexagon"],
+    ["D","Blue Pantry","#9daee0","circle"]
+  ];
+  const by = (state, room) => Object.values(state.edges).filter(gap => gap.closed === null && (gap.a === room || gap.b === room));
+  const edge = (id,a,b,length,parent=null) => ({id,a,b,length,parent,calls:{[a]:null,[b]:null},ready:null,closed:null,children:[]});
+  const cp = value => JSON.parse(JSON.stringify(value));
+  function initial() {
+    const rooms = Object.fromEntries(seedRooms.map(([id,label,color,shape]) => [id,{id,label,color,shape,born:null,from:null}]));
+    const edges = Object.fromEntries([edge("e1","A","B",3),edge("e2","B","C",5),edge("e3","C","D",2),edge("e4","D","A",4)].map(g => [g.id,g]));
+    return {version:1,tick:0,rooms,edges,ring:[...travelers],positions:{A:"A",B:"B",C:"C",D:"D"},births:[],history:[],nextRoom:1,nextEdge:5};
+  }
+  function roomOf(s, traveler) {
+    if (!s || s.version !== 1) throw new TypeError("Expected an IntervalWorld state.");
+    if (!travelers.includes(traveler)) throw new RangeError("Unknown traveler.");
+    return s.positions[traveler];
+  }
+  const other = (g,room) => g.a === room ? g.b : g.a;
+  function blend(left,right) {
+    return "#" + [1,3,5].map(i => Math.round((parseInt(left.slice(i,i+2),16) + parseInt(right.slice(i,i+2),16))/2).toString(16).padStart(2,"0")).join("");
+  }
+  // The answering end gets the shorter span. An immediate rest draws the
+  // rooms closer (except at the one-beat minimum); delay can stretch the hall.
+  function openRoom(s,g,delay,traveler) {
+    const roomId = "R" + s.nextRoom++;
+    const answer = g.ready.stamps[g.a] > g.ready.stamps[g.b] ? g.a : g.b;
+    const whole = Math.max(2,g.length-1) + Math.min(3,delay);
+    const short = Math.floor(whole/2);
+    const lengths = answer === g.a ? [short,whole-short] : [whole-short,short];
+    const left = edge("e" + s.nextEdge++,g.a,roomId,lengths[0],g.id);
+    const right = edge("e" + s.nextEdge++,roomId,g.b,lengths[1],g.id);
+    const first = ["Hush","Copper","Spare","Warm","Nacre","Lantern","Late","Pocket"];
+    const second = ["Vestibule","Window","Alcove","Shelf","Landing","Porch","Niche","Gallery"];
+    const n = s.nextRoom-2;
+    const label = first[n%first.length] + " " + second[(n + Math.floor(n/first.length))%second.length];
+    s.rooms[roomId] = {id:roomId,label,color:blend(s.rooms[g.a].color,s.rooms[g.b].color),
+      shape:["oval","lens","squircle"][n%3],born:s.tick,from:g.id};
+    g.closed = s.tick;
+    g.children = [left.id,right.id];
+    s.edges[left.id] = left;
+    s.edges[right.id] = right;
+    s.ring.splice(s.ring.indexOf(g.a)+1,0,roomId);
+    const birth = {tick:s.tick,traveler,room:roomId,parent:g.id,ends:[g.a,g.b],oldLength:g.length,
+      edges:[left.id,right.id],lengths,delay,answer};
+    s.births.push(birth);
+    return birth;
+  }
+  function step(state,traveler,action) {
+    const room = roomOf(state,traveler);
+    if (!action || typeof action !== "object" || !["call","walk","rest","skip"].includes(action.type)) throw new TypeError("Unknown action.");
+    let gap;
+    if (action.type === "call" || action.type === "walk") {
+      gap = typeof action.edge === "string" && /^e\d+$/.test(action.edge) &&
+        by(state,room).find(g => g.id === action.edge);
+      if (!gap) throw new RangeError("Choose an active gap at your room.");
+    }
+    const s = cp(state);
+    const ev = {type:action.type,traveler,room,at:s.tick};
+    if (gap) {
+      const g = s.edges[gap.id];
+      ev.edge = g.id;
+      ev.to = other(g,room);
+      if (action.type === "call") {
+        g.calls[room] = s.tick;
+        if (g.ready === null && g.calls[ev.to] !== null && s.tick - g.calls[ev.to] <= windowTicks) {
+          g.ready = {since:s.tick,stamps:{...g.calls}};
+          ev.primed = true;
+        } else {
+          ev.primed = false;
+        }
+        s.tick++;
+      } else {
+        s.tick += g.length;
+        s.positions[traveler] = ev.to;
+        ev.length = g.length;
+      }
+    } else if (action.type === "rest") {
+      s.tick++;
+      ev.births = by(s,room).filter(g => g.ready !== null).map(g =>
+        openRoom(s,g,Math.max(0,ev.at-g.ready.since-1),traveler).room);
+    }
+    ev.tick = s.tick;
+    s.history.push(ev);
+    return s;
+  }
+  function observe(state,traveler) {
+    const here = roomOf(state,traveler);
+    return {tick:state.tick,traveler,room:{...state.rooms[here]},
+      together:travelers.filter(w => w !== traveler && state.positions[w] === here),
+      adjacent:by(state,here).map(g => {
+        const there = other(g,here);
+        return {id:g.id,to:{...state.rooms[there]},length:g.length,
+          calls:{here:g.calls[here],there:g.calls[there]},ready:g.ready !== null,
+          readySince:g.ready === null ? null : g.ready.since};
+      })};
+  }
+  function summarize(state) {
+    const archive = Object.values(state.edges).filter(g => g.closed !== null).length;
+    return {tick:state.tick,rooms:state.ring.length,activeGaps:Object.keys(state.edges).length-archive,
+      closedGaps:archive,positions:{...state.positions},birthCount:state.births.length,
+      lastBirth:state.births.length ? cp(state.births[state.births.length-1]) : null};
+  }
+  globalThis.IntervalWorld = Object.freeze({initial,step,observe,summarize,travelers,windowTicks});
+})();
+</script>
+<script>
+(() => {
+  "use strict";
+  const W = globalThis.IntervalWorld;
+  let s = W.initial();
+  let traveler = W.travelers[0];
+  const pawnColors = {A:"#ffc178",B:"#83ebd6",C:"#ffaaa8",D:"#c3bcff"};
+  const at = id => document.getElementById(id);
+  const roomName = id => s.rooms[id].label;
+  const time = t => String(t).padStart(2,"0");
+  const esc = v => String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const noun = (count,word) => count + " " + word + (count===1 ? "" : "s");
+  const pair = (a,b) => a + " / " + b;
+  function wording(ev) {
+    if (!ev) return "The house is quiet.";
+    const who = "Traveler " + ev.traveler;
+    if (ev.type === "call") {
+      return who + " called from " + roomName(ev.room) + " toward " + roomName(ev.to) +
+        "." + (ev.primed ? " The gap is ready. Rest at either end to open it." : "");
+    }
+    if (ev.type === "walk") return who + " walked to " + roomName(ev.to) + " in " + noun(ev.length,"beat") + ".";
+    if (ev.type === "skip") return who + " left the beat untouched.";
+    if (!ev.births.length) return who + " rested in " + roomName(ev.room) + ". No gap opened.";
+    return ev.births.map(roomName).join(" and ") + (ev.births.length===1 ? " opened." : " opened together.") +
+      " " + who + " stayed in " + roomName(ev.room) + ".";
+  }
+  function glyph(shape) {
+    switch (shape) {
+      case "arch": return '<path d="M-20 18v-18a20 20 0 0 1 40 0v18Z"/>';
+      case "diamond": return '<path d="M0-24 24 0 0 24-24 0Z"/>';
+      case "hexagon": return '<path d="m-12-20 24 0 12 20-12 20h-24l-12-20Z"/>';
+      case "circle": return '<circle r="21"/>';
+      case "oval": return '<ellipse rx="24" ry="18"/>';
+      case "lens": return '<path d="M-25 0Q0-35 25 0Q0 35-25 0Z"/>';
+      default: return '<rect x="-22" y="-21" width="44" height="42" rx="12"/>';
+    }
+  }
+  const round = n => Math.round(n*100)/100;
+  function line(x1,y1,x2,y2,extra="") {
+    return '<line x1="'+round(x1)+'" y1="'+round(y1)+'" x2="'+round(x2)+'" y2="'+round(y2)+'" '+extra+'/>';
+  }
+  function renderMap(born=[]) {
+    const n = s.ring.length, width = Math.max(640,n*30), height = Math.max(470,n*19);
+    const cx = width/2, cy = height/2, rx = cx-100, ry = cy-93;
+    const xy = Object.fromEntries(s.ring.map((id,i) => {
+      const angle = -3*Math.PI/4 + i*2*Math.PI/n, u = Math.cos(angle), v = Math.sin(angle);
+      return [id,{x:cx+rx*u,y:cy+ry*v,u,v}];
+    }));
+    const svg = at("map");
+    svg.setAttribute("viewBox","0 0 "+width+" "+height);
+    svg.style.minWidth = n > 14 ? Math.min(3200,n*39)+"px" : "0";
+    svg.setAttribute("aria-label","Floor plan, "+noun(n,"room")+". Traveler "+traveler+" is in "+roomName(s.positions[traveler])+".");
+    let out = '<defs>'+
+      '<pattern id="ruled" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#a3b9ad" stroke-opacity=".12" stroke-width=".6"/><circle x="0" y="0" r=".9" fill="#c3cbb0" opacity=".26"/></pattern>'+
+      '<radialGradient id="halo"><stop offset="0" stop-color="#9dd4bc" stop-opacity=".14"/><stop offset="1" stop-color="#9dd4bc" stop-opacity="0"/></radialGradient>'+
+      '<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2" result="soft"/><feMerge><feMergeNode in="soft"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>';
+    out += '<rect width="'+width+'" height="'+height+'" fill="url(#ruled)"/>'+
+      '<rect x="12" y="12" width="'+(width-24)+'" height="'+(height-24)+'" rx="8" fill="none" stroke="#9ac0b4" opacity=".32"/>'+
+      '<g transform="translate('+cx+','+cy+')" pointer-events="none">'+
+      '<ellipse rx="105" ry="93" fill="url(#halo)"/><circle r="53" fill="none" stroke="#739d96" opacity=".33"/><circle r="45" fill="none" stroke="#739d96" stroke-dasharray="1 4" opacity=".65"/>'+
+      '<path d="M0-63v20m0 86v20m-65-63h20m90 0h20M0-28 19 0 0 28-19 0Z" fill="none" stroke="#b79e7d" opacity=".66"/><circle r="5" fill="#ffd2a0"/>'+
+      '<text y="80" class="svgms" text-anchor="middle" fill="#9ab9af" font-size="10">THE QUIET CENTER</text></g>';
+    const showOld = at("show-archive").checked;
+    for (const g of Object.values(s.edges)) {
+      const a=xy[g.a],b=xy[g.b];
+      if (g.closed !== null) {
+        if (showOld) out += line(a.x,a.y,b.x,b.y,'stroke="#d49a6e" stroke-width="1.3" stroke-dasharray="3 7" opacity=".48"');
+        continue;
+      }
+      const dx=b.x-a.x,dy=b.y-a.y,l=Math.hypot(dx,dy), pad=Math.min(l*.26,29), ux=dx/l,uy=dy/l;
+      const x1=a.x+ux*pad,y1=a.y+uy*pad,x2=b.x-ux*pad,y2=b.y-uy*pad;
+      const ready=g.ready!==null;
+      const liveA=g.calls[g.a]!==null && s.tick-g.calls[g.a]<=W.windowTicks;
+      const liveB=g.calls[g.b]!==null && s.tick-g.calls[g.b]<=W.windowTicks;
+      const kind=ready ? "ready" : liveA||liveB ? "lit" : "";
+      const dim=kind ? "#8dd1bf" : "#769696";
+      const alive=ready ? "#ffd2a0" : dim;
+      const tagX=(a.x+b.x)/2,tagY=(a.y+b.y)/2;
+      out += '<g><title>'+esc(g.a+" to "+g.b+"; "+noun(g.length,"beat")+(ready?"; ready":""))+'</title>'+
+        line(x1,y1,x2,y2,'class="edge-seam '+kind+'"')+
+        '<circle cx="'+round(x1)+'" cy="'+round(y1)+'" r="'+(liveA||ready?4:2)+'" fill="'+(liveA||ready?alive:"#5d7877")+'"/>'+
+        '<circle cx="'+round(x2)+'" cy="'+round(y2)+'" r="'+(liveB||ready?4:2)+'" fill="'+(liveB||ready?alive:"#5d7877")+'"/>'+
+        '<text x="'+round(tagX)+'" y="'+round(tagY)+'" dy=".35em" text-anchor="middle" class="svg-time svgms" fill="'+(ready?"#ffd2a0":"#c9dbd2")+'" font-size="16">'+g.length+'</text></g>';
+    }
+    for (const id of s.ring) {
+      const r = s.rooms[id], {x,y,u,v} = xy[id];
+      const pawns = W.travelers.filter(t=>s.positions[t]===id);
+      const active = pawns.includes(traveler), fresh = born.includes(id);
+      const title = r.id + ", " + r.label + (pawns.length ? "; travelers " + pawns.join(", ") : "");
+      const outwardY = v > 0 ? 1 : -1;
+      const side = Math.abs(u)>.85;
+      const nameX = side ? Math.sign(u)*35 : 0, nameY = side ? 5 : outwardY*49+5;
+      const anchor = side ? (u>0?"start":"end") : "middle";
+      out += '<g transform="translate('+round(x)+','+round(y)+')"><title>'+esc(title)+'</title>'+
+        (fresh ? '<circle class="birth-wave" r="31" fill="none" stroke="'+r.color+'" stroke-width="2.5"/>' : '')+
+        (active ? '<circle r="29" fill="none" stroke="#ffe7bb" stroke-width="1.2" stroke-dasharray="2 3"/>' : '')+
+        '<g fill="'+r.color+'" stroke="#fcdfb8" stroke-width="1">'+glyph(r.shape)+'</g>'+
+        '<text dy=".34em" text-anchor="middle" fill="#172725" font-size="16" class="svgms" font-weight="700">'+id+'</text>';
+      pawns.forEach((t,i) => {
+        const px=(i-(pawns.length-1)/2)*11, py=side?28:-outwardY*29;
+        out += '<circle cx="'+px+'" cy="'+py+'" r="'+(t===traveler?5.1:4.2)+'" fill="'+pawnColors[t]+'" stroke="'+(t===traveler?"#fff0d3":"#203235")+'" stroke-width="1.4"><title>Traveler '+t+'</title></circle>';
+      });
+      if (n<=9 && !side) out += '<text x="'+nameX+'" y="'+nameY+'" text-anchor="'+anchor+'" fill="#f3e7cb" font-family="Georgia,serif" font-size="18" class="svg-label">'+esc(r.label)+'</text>';
+      out += '</g>';
+    }
+    svg.innerHTML = out;
+  }
+  function stamp(label,value,isReady) {
+    if (value === null) return '<span class="stamp">'+label+' · none</span>';
+    const fresh = isReady || s.tick-value <= W.windowTicks;
+    return '<span class="stamp '+(fresh?"fresh":"")+'">'+label+' · '+time(value)+(fresh?"":" faded")+'</span>';
+  }
+  function renderLocal() {
+    const here = W.observe(s,traveler);
+    at("travelers").innerHTML = W.travelers.map(t => '<button type="button" class="traveler" id="pick-'+t+'" data-traveler="'+t+'" aria-pressed="'+(t===traveler)+'" aria-label="Traveler '+t+'" style="--pawn:'+pawnColors[t]+'"><i aria-hidden="true"></i>'+t+'</button>').join("");
+    const sharing = here.together.length ? "Here with "+here.together.map(t=>"Traveler "+t).join(", ")+".":"No other traveler is here.";
+    at("here").innerHTML = '<p class="cap">Traveler '+traveler+' · Room '+here.room.id+'</p><h3>'+esc(here.room.label)+'</h3><p>'+sharing+'</p>';
+    at("gaps").innerHTML = here.adjacent.map(g => {
+      const to = esc(g.to.label);
+      return '<section class="gap" data-ready="'+g.ready+'"><div class="gap-heading"><h3>'+to+'</h3><p class="cap">'+g.id+' · '+noun(g.length,"beat")+'</p></div>'+
+        '<div class="stamps">'+stamp("This end",g.calls.here,g.ready)+stamp("Far end",g.calls.there,g.ready)+'</div>'+(g.ready?'<p class="matched">Ready since beat '+time(g.readySince)+'</p>':'')+
+        '<div class="actions"><button type="button" id="call-'+g.id+'" data-edge="'+g.id+'" data-action="call" aria-label="Call toward '+to+'">Call</button>'+
+        '<button type="button" id="walk-'+g.id+'" data-edge="'+g.id+'" data-action="walk" aria-label="Walk to '+to+', '+noun(g.length,"beat")+'">Walk</button></div></section>';
+    }).join("");
+    const waiting = here.adjacent.filter(g=>g.ready).length;
+    at("rest-note").textContent = waiting ? noun(waiting,"gap")+" ready. Rest to open "+(waiting===1?"it.":"them.") : "Only a ready gap opens when you rest.";
+  }
+  function logItem(ev) {
+    return '<li'+(ev.births?.length?' class="born"':'')+'><span class="cap">Beat '+time(ev.tick)+'</span><span>'+esc(wording(ev))+'</span></li>';
+  }
+  function renderHistory() {
+    const events = s.history.slice().reverse();
+    at("log").innerHTML = events.length ? events.slice(0,7).map(logItem).join("") : '<li><span class="cap">Beat 00</span><span>The four travelers waited in separate rooms.</span></li>';
+    at("older").hidden = events.length <= 7;
+    at("old-log").innerHTML = events.slice(7).map(logItem).join("");
+    at("lineage").innerHTML = s.births.length ? '<ul>'+s.births.slice().reverse().map(b=>
+      '<li>Beat '+time(b.tick)+' · <strong>'+esc(roomName(b.room))+'</strong> opened inside '+b.parent+' ('+esc(pair(roomName(b.ends[0]),roomName(b.ends[1])))+'). Its new gaps are '+b.edges[0]+' ('+noun(b.lengths[0],"beat")+') and '+b.edges[1]+' ('+noun(b.lengths[1],"beat")+').</li>').join("")+'</ul>' : '<p>No new rooms yet.</p>';
+  }
+  function render(born=[]) {
+    const ev=s.history[s.history.length-1];
+    at("beat").textContent = "Beat "+time(s.tick);
+    at("last").textContent = wording(ev);
+    at("last").classList.toggle("born",Boolean(ev?.births?.length));
+    renderMap(born); renderLocal(); renderHistory();
+  }
+  function act(action,id) {
+    const hadFocus=document.activeElement?.id===id;
+    s=W.step(s,traveler,action);
+    const ev=s.history[s.history.length-1];
+    render(ev.births||[]);
+    at("announcer").textContent="Beat "+s.tick+". "+wording(ev);
+    if (hadFocus) (action.type === "walk" ? at("here") : at(id) || at("here")).focus({preventScroll:true});
+  }
+  at("travelers").addEventListener("click",e => {
+    const b=e.target.closest("button[data-traveler]");
+    if (!b) return;
+    const hadFocus = b===document.activeElement;
+    traveler=b.dataset.traveler;
+    renderMap(); renderLocal();
+    at("announcer").textContent="Traveler "+traveler+" in "+roomName(s.positions[traveler])+".";
+    if (hadFocus) at(b.id).focus({preventScroll:true});
+  });
+  at("gaps").addEventListener("click",e => {
+    const b=e.target.closest("button[data-action]");
+    if (b) act({type:b.dataset.action,edge:b.dataset.edge},b.id);
+  });
+  at("rest").addEventListener("click",() => act({type:"rest"},"rest"));
+  at("show-archive").addEventListener("change",() => renderMap());
+  render();
+})();
+</script>
+</body>
+</html>
