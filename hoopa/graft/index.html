@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A small room in Hoopa's Garden. Touch two places and graft a new sense onto the body.">
+<title>A Borrowed Sense · Hoopa’s Garden</title>
+<style>
+:root {
+  color-scheme: dark; --ink: #edf1e7; --quiet: #b7c6ba; --void: #111817;
+  --panel: #18211f; --well: #121a18; --line: #3a5149; --sea: #afe4cd;
+  --warm: #ffc387; --rim: #697e72;
+  font-family: system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; min-width: 0; color: var(--ink);
+  background: radial-gradient(ellipse at 78% 0, #303228 0, transparent 42rem),
+              radial-gradient(ellipse at 0 40%, #182821 0, transparent 44rem), var(--void);
+}
+.shell { max-width: 72rem; margin: auto; padding: 1.2rem clamp(.75rem, 3vw, 2.5rem) 2rem; }
+a { color: var(--sea); text-underline-offset: .23em; }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: .16rem solid var(--warm); outline-offset: .2rem;
+}
+.top { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .6rem 1rem; }
+.kicker { margin: 0; color: var(--sea); letter-spacing: .15em; font-size: .72rem; font-weight: 700; text-transform: uppercase; }
+.top a { padding: .5rem 0; font-size: .86rem; }
+.mast {
+  position: relative; overflow: hidden; isolation: isolate; padding: clamp(1.5rem, 5vw, 3.7rem) 0 clamp(1.3rem, 4vw, 2.6rem);
+}
+.mast svg {
+  position: absolute; z-index: -1; right: 2%; top: 50%; width: clamp(8rem, 30%, 22rem);
+  height: auto; color: var(--sea); opacity: .27; transform: translateY(-48%);
+}
+h1, h2, h3, p { margin: 0; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+h1 { font-size: clamp(2.65rem, 6.65vw, 5.65rem); line-height: .98; max-width: 12ch; letter-spacing: -.065em; }
+.mast p { margin-top: .95rem; max-width: 36ch; font-size: clamp(.94rem, 2vw, 1.11rem); color: var(--quiet); line-height: 1.45; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.panel {
+  background: linear-gradient(138deg, #1d2925, var(--panel) 66%); border: 1px solid var(--line);
+  border-radius: .9rem; padding: clamp(.8rem, 2.5vw, 1.5rem); min-width: 0;
+}
+.panel-head { display: flex; gap: .55rem 1rem; align-items: baseline; justify-content: space-between; flex-wrap: wrap; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.15rem); letter-spacing: -.035em; line-height: 1.1; }
+.label { font-size: .7rem; letter-spacing: .11em; text-transform: uppercase; color: var(--quiet); font-weight: 700; }
+.coords, .measure, .delta, .beat { font-variant-numeric: tabular-nums; }
+.beat { color: var(--quiet); font-size: .8rem; }
+.reading { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: .75rem; }
+.reading > div { min-width: 0; background: var(--well); border: 1px solid var(--line); border-radius: .5rem; padding: .55rem .6rem; }
+.reading > div:first-child { border-top-color: #ab8360; }
+.reading > div:last-child { border-top-color: #6b9d8f; }
+.measure { font-size: clamp(1.32rem, 4.4vw, 1.85rem); line-height: 1.1; margin: .13rem 0; }
+.warmth .measure { color: var(--warm); }
+.pressure .measure { color: var(--sea); }
+.delta { font-size: .76rem; color: var(--quiet); min-width: 0; overflow-wrap: anywhere; }
+.hint, .empty { color: var(--quiet); font-size: .88rem; line-height: 1.5; }
+.hint { margin-top: .6rem; }
+.controls { margin: 1rem 0 0; border: 0; border-top: 1px solid var(--line); min-width: 0; padding: .7rem 0 0; }
+.controls legend { padding: 0 .45rem 0 0; }
+.compass { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .32rem; max-width: 23rem; margin: 0 auto; }
+button {
+  font: inherit; color: var(--ink); background: #23342d; border: 1px solid #5d7668; border-radius: .38rem;
+  cursor: pointer; padding: .51rem .5rem; min-width: 0; min-height: 2.8rem; font-size: .87rem; font-weight: 600;
+  touch-action: manipulation;
+}
+button:hover:not(:disabled) { background: #304a3b; border-color: var(--sea); }
+button:active:not(:disabled) { background: #3a5e4a; }
+button:disabled { cursor: default; color: #acb8b0; background: #222a26; border-color: #46524b; }
+.compass button { padding-inline: .1rem; }
+.compass .step-north { grid-area: 1 / 2; }
+.compass .step-west { grid-area: 2 / 1; }
+.compass .step-rest { grid-area: 2 / 2; }
+.compass .step-east { grid-area: 2 / 3; }
+.compass .step-south { grid-area: 3 / 2; }
+.compass span[aria-hidden] { color: var(--sea); }
+.marks { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin-top: .6rem; }
+.chip { border-radius: 999px; background: #26352e; color: var(--ink); padding: .22rem .48rem; font-size: .8rem; }
+.chip b { margin-right: .12rem; color: var(--sea); }
+.marks .hint { margin: 0; }
+.touch-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: .65rem; }
+.primary:not(:disabled) { background: #b3e2c8; color: #16241b; border-color: #d5f4e0; }
+.primary:hover:not(:disabled) { background: #d6f3df; color: #16241b; }
+.status { min-height: 2.7em; margin-top: .7rem; color: var(--sea); font-size: .86rem; line-height: 1.35; }
+.grafts { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .65rem; }
+.grafts:empty { margin: 0; }
+.graft { border: 1px solid var(--line); border-radius: .6rem; padding: .65rem; background: #18231f; }
+.graft[data-active="false"] { background: #19201e; }
+.graft .row { display: flex; justify-content: space-between; align-items: center; gap: .35rem .6rem; flex-wrap: wrap; }
+.graft h3 { font-size: 1.03rem; }
+.graft .row button { font-size: .78rem; }
+.ends { display: flex; flex-wrap: wrap; align-items: center; gap: .22rem .42rem; font-size: .86rem; margin-top: .35rem; color: var(--quiet); }
+.ends b { color: var(--sea); }
+.ends .thread { width: 1.25rem; height: 1px; background: var(--rim); }
+.empty { margin-top: .9rem; padding: .8rem; border: 1px dashed var(--line); border-radius: .5rem; }
+.observer { margin-top: 1rem; }
+.observer summary { color: var(--sea); cursor: pointer; width: fit-content; max-width: 100%; min-height: 2.8rem; padding: .55rem 0; }
+.map-body { max-width: 30rem; margin: .4rem auto 0; }
+.channels { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .35rem; }
+.channels button[aria-pressed="true"] { border-color: var(--sea); background: #324f41; }
+.map { width: 100%; border-collapse: separate; border-spacing: .13rem; table-layout: fixed; margin: .55rem 0 0; }
+.map th { font-size: .69rem; color: var(--quiet); font-weight: 500; text-align: center; }
+.map td { height: clamp(1.05rem, 3vw, 1.75rem); padding: 0; background: var(--tone, #263a31); border-radius: .13rem; text-align: center; color: #fff; }
+.map td[data-here] { outline: 2px solid #fff; outline-offset: -2px; }
+.map td[data-here]::before { content: "•"; display: block; background: #15251a; width: .85em; margin: auto; line-height: .88; border-radius: 50%; }
+footer { margin: 1.1rem 0 0; color: var(--quiet); font-size: .78rem; line-height: 1.5; }
+.sr-only {
+  position: absolute; height: 1px; width: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+[hidden] { display: none !important; }
+@media (max-width: 44rem) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: .65rem; }
+  .mast svg { right: 0; opacity: .16; }
+  .observer { margin-top: .65rem; }
+}
+@media (forced-colors: active) {
+  .map td { border: 1px solid CanvasText; }
+  .map td[data-here] { outline-color: LinkText; }
+}
+</style>
+</head>
+<body>
+<main class="shell">
+  <div class="top">
+    <p class="kicker">Hoopa’s Garden / 05</p>
+    <a href="../">Back to the Garden</a>
+  </div>
+  <header class="mast">
+    <svg viewBox="0 0 320 166" aria-hidden="true" focusable="false" fill="none" stroke="currentColor">
+      <path opacity=".42" d="M27 75c38-55 82-64 122-21s92 62 148 16M27 89c53-28 78-45 125-5s97 36 145-3M27 103c54-19 84-10 124 15s103 4 146-25M143 52c-9 32-7 49 8 66m36-42c-7 23-5 40 3 57M84 38c-12 29-13 52-8 60m172-4c-4 9-8 18-11 24"/>
+      <circle cx="27" cy="89" r="16"/><circle cx="27" cy="89" r="8"/><circle cx="297" cy="81" r="16"/><circle cx="297" cy="81" r="8"/>
+      <circle cx="27" cy="89" r="2.6" fill="currentColor"/><circle cx="297" cy="81" r="2.6" fill="currentColor"/>
+    </svg>
+    <h1>A Borrowed Sense</h1>
+    <p>Touch two places. Leave behind a way to feel the difference.</p>
+  </header>
+
+  <div class="layout">
+    <section class="panel" aria-labelledby="body-title">
+      <div class="panel-head">
+        <h2 id="body-title">The body</h2>
+        <p class="beat"><span id="position" class="coords"></span> · Beat <span id="tick"></span></p>
+      </div>
+      <div id="local" class="reading" role="group" aria-label="Local readings"></div>
+      <fieldset class="controls">
+        <legend class="label">Move or rest</legend>
+        <div class="compass" id="compass" role="group" aria-label="Movement controls">
+          <button class="step-north" type="button" data-do="walk" data-dir="north"><span aria-hidden="true">↑</span> North</button>
+          <button class="step-west" type="button" data-do="walk" data-dir="west"><span aria-hidden="true">←</span> West</button>
+          <button class="step-rest" type="button" data-do="rest">Rest</button>
+          <button class="step-east" type="button" data-do="walk" data-dir="east">East <span aria-hidden="true">→</span></button>
+          <button class="step-south" type="button" data-do="walk" data-dir="south"><span aria-hidden="true">↓</span> South</button>
+        </div>
+        <p class="hint">Edges wrap. With a movement button focused, arrow keys also walk. Rest for one beat without moving.</p>
+      </fieldset>
+      <fieldset class="controls">
+        <legend class="label">Make a graft</legend>
+        <div id="marks" class="marks" role="group" aria-label="Current pair of touches"></div>
+        <div class="touch-actions">
+          <button type="button" id="touch" data-do="touch" aria-describedby="mark-hint">Touch this cell</button>
+          <button type="button" id="graft" class="primary" data-do="graft" aria-describedby="mark-hint">Graft the pair</button>
+        </div>
+        <p id="mark-hint" class="hint"></p>
+      </fieldset>
+      <p id="status" class="status" role="status" aria-atomic="true"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="grafts-title">
+      <div class="panel-head"><h2 id="grafts-title">Borrowed senses</h2></div>
+      <p class="hint">Each graft follows the body with two ends. It reports B minus A now, not what either end felt when you touched it. Change compares those same cells one beat ago.</p>
+      <p id="grafts-empty" class="empty">No grafts on this body yet.</p>
+      <ol id="grafts" class="grafts" role="list"></ol>
+    </section>
+  </div>
+
+  <details id="observer" class="panel observer">
+    <summary>Observer’s map</summary>
+    <div class="map-body">
+      <p class="hint">This view shows the whole field. The marked square is the body. Blue is lower and amber is higher; a shaded square’s label gives its exact reading.</p>
+      <div id="channels" class="channels" role="group" aria-label="Map channel">
+        <button type="button" data-channel="warmth" aria-pressed="true">Warmth</button>
+        <button type="button" data-channel="pressure" aria-pressed="false">Pressure</button>
+      </div>
+      <div id="map"></div>
+    </div>
+  </details>
+
+  <footer>Changes in this room stay in this browser. <span id="save-state"></span></footer>
+  <noscript><p class="empty">This room needs JavaScript to let the body move.</p></noscript>
+</main>
+<script type="application/json" id="graft-seed">null</script>
+<script id="graft-engine">
+
+(() => {
+  "use strict";
+
+  const W = 11, H = 9, SIZE = W * H, LIMIT = 160;
+  const DIR = Object.freeze({
+    north: [0, -1], west: [-1, 0], east: [1, 0], south: [0, 1]
+  });
+  const own = (object, key) => Object.prototype.hasOwnProperty.call(object, key);
+  const wrap = (n, period) => (n % period + period) % period;
+  const offset = (n, period) => wrap(n + (period >> 1), period) - (period >> 1);
+  const point = (x, y) => ({ x, y });
+  const copyPoint = p => point(p.x, p.y);
+  const index = (x, y) => wrap(x, W) + W * wrap(y, H);
+  const same = (a, b) => a.x === b.x && a.y === b.y;
+  const bounded = n => Math.max(-LIMIT, Math.min(LIMIT, Math.round(n))) || 0;
+  const radius = (x, y, cx, cy, r) => Math.max(0, r -
+    Math.abs(offset(x - cx, W)) - Math.abs(offset(y - cy, H)));
+  const level = (v, at) => ({ warmth: v.warmth[at], pressure: v.pressure[at] });
+  const copyField = f => ({ warmth: f.warmth.slice(), pressure: f.pressure.slice() });
+  const copyOrgan = o => ({
+    id: o.id, born: o.born, active: o.active,
+    a: copyPoint(o.a), b: copyPoint(o.b),
+    cut: { a: copyPoint(o.cut.a), b: copyPoint(o.cut.b) }
+  });
+
+  // An action advances both fields; neither a move nor a touch adds a source.
+  function evolve(previous, tick) {
+    const heatX = 2 + Math.floor(tick / 2), heatY = 1 + Math.floor(tick / 5);
+    const coolX = 8 - Math.floor(tick / 4), coolY = 6 + Math.floor(tick / 3);
+    const riseX = 7 + Math.floor(tick / 3), riseY = 2 - Math.floor(tick / 2);
+    const fallX = 3 - Math.floor(tick / 2), fallY = 5 + Math.floor(tick / 5);
+    const warmth = [], pressure = [];
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const i = index(x, y), n = index(x, y - 1), s = index(x, y + 1);
+      const e = index(x + 1, y), w = index(x - 1, y);
+      const h = previous.warmth, p = previous.pressure;
+      const heat = 7 * radius(x, y, heatX, heatY, 3) - 5 * radius(x, y, coolX, coolY, 4);
+      const flow = 6 * radius(x, y, riseX, riseY, 3) - 7 * radius(x, y, fallX, fallY, 3);
+      warmth.push(bounded((41 * h[i] + 17 * h[w] + 12 * h[e] + 10 * h[n] + 10 * h[s]) / 96 + heat));
+      pressure.push(bounded((30 * p[i] + 11 * p[w] + 11 * p[e] + 17 * p[n] + 17 * p[s]) / 96 +
+        flow + (h[w] - h[e]) / 24));
+    }
+    return { warmth, pressure };
+  }
+
+  function initial() {
+    let prior = { warmth: Array(SIZE).fill(0), pressure: Array(SIZE).fill(0) };
+    for (let t = -32; t < 0; t++) prior = evolve(prior, t);
+    return {
+      version: 1, tick: 0, body: point(5, 4),
+      field: evolve(prior, 0), prior, touches: [], organs: []
+    };
+  }
+  const integerBetween = (n, lo, hi) => Number.isSafeInteger(n) && n >= lo && n <= hi;
+  const object = o => o !== null && typeof o === "object" && !Array.isArray(o);
+  const position = p => object(p) && integerBetween(p.x, 0, W - 1) && integerBetween(p.y, 0, H - 1);
+  const vector = p => object(p) && integerBetween(p.x, -(W >> 1), W >> 1) &&
+    integerBetween(p.y, -(H >> 1), H >> 1);
+  const everyDense = (a, test) => {
+    for (let i = 0; i < a.length; i++) if (!own(a, i) || !test(a[i], i)) return false;
+    return true;
+  };
+  const fieldOK = f => object(f) && ["warmth", "pressure"].every(k =>
+    Array.isArray(f[k]) && f[k].length === SIZE &&
+    everyDense(f[k], n => integerBetween(n, -LIMIT, LIMIT)));
+
+  function validate(s) {
+    if (!object(s) || s.version !== 1 || !integerBetween(s.tick, 0, Number.MAX_SAFE_INTEGER) ||
+      !position(s.body) || !fieldOK(s.field) || !fieldOK(s.prior) || !Array.isArray(s.touches) ||
+      s.touches.length > 2 || !everyDense(s.touches, position) ||
+      (s.touches.length === 2 && same(...s.touches)) || !Array.isArray(s.organs) ||
+      !everyDense(s.organs, (o, i) => object(o) && o.id === i + 1 && typeof o.active === "boolean" &&
+        integerBetween(o.born, 1, s.tick) && (i === 0 || s.organs[i - 1].born < o.born) &&
+        vector(o.a) && vector(o.b) && !same(o.a, o.b) &&
+        object(o.cut) && position(o.cut.a) && position(o.cut.b) &&
+        offset(o.cut.b.x - o.cut.a.x, W) === offset(o.b.x - o.a.x, W) &&
+        offset(o.cut.b.y - o.cut.a.y, H) === offset(o.b.y - o.a.y, H))) {
+      throw new TypeError("Invalid graft checkpoint.");
+    }
+  }
+
+  function available(s) {
+    const actions = [{ type: "skip" }];
+    if (s.tick === Number.MAX_SAFE_INTEGER) return actions;
+    actions.push(...Object.keys(DIR).map(dir => ({ type: "walk", dir })), { type: "rest" });
+    if (!s.touches.length || !same(s.body, s.touches[s.touches.length - 1])) {
+      actions.push({ type: "touch" });
+    }
+    if (s.touches.length === 2) actions.push({ type: "graft" });
+    for (const o of s.organs) actions.push({ type: o.active ? "sleep" : "wake", id: o.id });
+    return actions;
+  }
+
+  function legal(s) {
+    validate(s);
+    return available(s);
+  }
+
+  function step(s, action) {
+    validate(s);
+    if (!object(action) || !own(action, "type") || typeof action.type !== "string") {
+      throw new TypeError("An action needs a type.");
+    }
+    // Match the exact action shape, including direction or organ id, against this state.
+    if (!available(s).some(a => Object.keys(a).length === Reflect.ownKeys(action).length &&
+      Object.keys(a).every(k => own(action, k) && a[k] === action[k]))) {
+      throw new RangeError("That action is not available here.");
+    }
+    const skip = action.type === "skip", tick = s.tick + Number(!skip);
+    const next = {
+      version: 1, tick, body: copyPoint(s.body),
+      field: skip ? copyField(s.field) : evolve(s.field, tick),
+      prior: copyField(skip ? s.prior : s.field),
+      touches: s.touches.map(copyPoint), organs: s.organs.map(copyOrgan)
+    };
+    if (action.type === "walk") {
+      const [dx, dy] = DIR[action.dir];
+      next.body = point(wrap(next.body.x + dx, W), wrap(next.body.y + dy, H));
+    } else if (action.type === "touch") {
+      next.touches = [...next.touches.slice(-1), copyPoint(next.body)];
+    } else if (action.type === "graft") {
+      const [a, b] = next.touches;
+      const relative = p => point(offset(p.x - next.body.x, W), offset(p.y - next.body.y, H));
+      next.organs.push({
+        id: next.organs.length + 1, born: tick, active: true,
+        a: relative(a), b: relative(b), cut: { a, b }
+      });
+      next.touches = [];
+    } else if (action.type === "sleep" || action.type === "wake") {
+      next.organs[action.id - 1].active = action.type === "wake";
+    }
+    return next;
+  }
+
+  const difference = (b, a) => ({ warmth: b.warmth - a.warmth, pressure: b.pressure - a.pressure });
+  const translated = (p, v) => point(wrap(p.x + v.x, W), wrap(p.y + v.y, H));
+
+  // Only this cell's levels and active organs' relative readings. No field leak.
+  function observe(s) {
+    validate(s);
+    const here = index(s.body.x, s.body.y), current = level(s.field, here);
+    const organs = s.organs.map(o => {
+      const a = translated(s.body, o.a), b = translated(s.body, o.b);
+      const history = copyOrgan(o);
+      if (!o.active) return { ...history, ends: { a, b }, reading: null };
+      const ia = index(a.x, a.y), ib = index(b.x, b.y);
+      const now = difference(level(s.field, ib), level(s.field, ia));
+      const before = difference(level(s.prior, ib), level(s.prior, ia));
+      return { ...history, ends: { a, b }, reading: { now, change: difference(now, before) } };
+    });
+    return {
+      width: W, height: H, tick: s.tick, body: copyPoint(s.body),
+      local: { now: current, change: difference(current, level(s.prior, here)) },
+      touches: s.touches.map(copyPoint), organs
+    };
+  }
+
+  // Archive metadata and spectator heat maps are explicitly outside local observation.
+  function summarize(s) {
+    validate(s);
+    return {
+      width: W, height: H, tick: s.tick, body: copyPoint(s.body),
+      active: s.organs.filter(o => o.active).length, total: s.organs.length,
+      touches: s.touches.map(copyPoint), organs: s.organs.map(copyOrgan),
+      field: copyField(s.field)
+    };
+  }
+
+  globalThis.Graft = Object.freeze({ initial, step, observe, summarize, legal });
+})();
+</script>
+<script id="graft-ui">
+
+(() => {
+  "use strict";
+
+  const $ = id => document.getElementById(id);
+  const G = globalThis.Graft;
+  const storageKey = "myceliapolis.a-borrowed-sense.local.v1";
+  const labels = { warmth: "Warmth", pressure: "Pressure" };
+  const cells = new Map();
+  const signs = n => n > 0 ? "+" + n : n < 0 ? "−" + Math.abs(n) : "0";
+  const coords = p => "(" + p.x + ", " + p.y + ")";
+  let state = G.initial(), channel = "warmth";
+
+  const node = (tag, className, text) => {
+    const e = document.createElement(tag);
+    if (className) e.className = className;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  };
+
+  try {
+    const seed = JSON.parse($("graft-seed").textContent);
+    if (seed !== null) {
+      G.observe(seed);
+      state = seed;
+    }
+  } catch (_) {
+    $("status").textContent = "The starting checkpoint could not be read. A fresh body is here.";
+  }
+
+  try {
+    const cached = localStorage.getItem(storageKey);
+    if (cached !== null) {
+      const candidate = JSON.parse(cached);
+      G.observe(candidate);
+      state = candidate;
+      $("save-state").textContent = "Last local position restored.";
+    }
+  } catch (_) {
+    $("save-state").textContent = "A saved position could not be opened.";
+  }
+
+  function metrics(parent, reading) {
+    if (reading === null) {
+      parent.replaceChildren();
+      parent.hidden = true;
+      return;
+    }
+    parent.hidden = false;
+    const fragment = document.createDocumentFragment();
+    for (const k of ["warmth", "pressure"]) {
+      const card = node("div", k);
+      card.append(
+        node("div", "label", labels[k]),
+        node("div", "measure", signs(reading.now[k])),
+        node("div", "delta", "Change " + signs(reading.change[k]))
+      );
+      fragment.append(card);
+    }
+    parent.replaceChildren(fragment);
+  }
+
+  function makeCard(id) {
+    const li = node("li", "graft"), row = node("div", "row");
+    const title = node("h3", "", "Graft " + id), button = node("button");
+    button.type = "button";
+    button.dataset.id = String(id);
+    row.append(title, button);
+
+    const ends = node("p", "ends"), a = node("span"), b = node("span");
+    const thread = node("span", "thread");
+    thread.setAttribute("aria-hidden", "true");
+    ends.append(node("b", "", "A"), a, thread, node("b", "", "B"), b);
+    const reading = node("div", "reading");
+    reading.setAttribute("role", "group");
+    reading.setAttribute("aria-label", "Readings for graft " + id);
+    const historic = node("p", "hint");
+    li.append(row, ends, reading, historic);
+    $("grafts").append(li);
+    const ref = { li, button, a, b, reading, historic };
+    cells.set(id, ref);
+    return ref;
+  }
+
+  function drawMap() {
+    if (!$("observer").open) return;
+    const { width, height, body, field } = G.summarize(state);
+    const v = field[channel], table = node("table", "map");
+    table.append(node("caption", "sr-only", labels[channel] + " by column and row"));
+    const header = node("thead"), heading = node("tr");
+    const corner = node("th");
+    corner.append(node("span", "sr-only", "Row"));
+    heading.append(corner);
+    for (let x = 0; x < width; x++) {
+      const th = node("th", "", String(x));
+      th.scope = "col";
+      heading.append(th);
+    }
+    header.append(heading);
+    table.append(header);
+    const bodyRows = node("tbody");
+    for (let y = 0; y < height; y++) {
+      const row = node("tr"), th = node("th", "", String(y));
+      th.scope = "row";
+      row.append(th);
+      for (let x = 0; x < width; x++) {
+        const value = v[x + y * width], square = node("td");
+        const strength = Math.min(1, Math.abs(value) / 110);
+        const hue = value < 0 ? 190 : 34;
+        square.style.setProperty("--tone", "hsl(" + hue + ", " + (10 + strength * 53) +
+          "%, " + (16 + strength * 49) + "%)");
+        const here = body.x === x && body.y === y;
+        square.title = coords({ x, y }) + ": " + signs(value) + (here ? " · body" : "");
+        square.append(node("span", "sr-only", signs(value) + (here ? ", body" : "")));
+        if (here) square.dataset.here = "";
+        row.append(square);
+      }
+      bodyRows.append(row);
+    }
+    table.append(bodyRows);
+    $("map").replaceChildren(table);
+  }
+
+  function render() {
+    const v = G.observe(state), legal = G.legal(state);
+    $("position").textContent = coords(v.body);
+    $("tick").textContent = v.tick;
+    metrics($("local"), v.local);
+    const marks = v.touches.map((p, i) => {
+      const chip = node("span", "chip");
+      chip.append(node("b", "", i ? "B" : "A"), document.createTextNode(" " + coords(p)));
+      return chip;
+    });
+    if (!marks.length) marks.push(node("span", "hint", "No cells touched."));
+    $("marks").replaceChildren(...marks);
+    $("mark-hint").textContent = [
+      "Touch here, then walk and touch a different cell.",
+      "One end fixed. Walk to another cell and touch there.",
+      "The pair is ready. Another touch keeps the newest two. Grafting fixes their offsets to the body."
+    ][v.touches.length];
+    for (const b of $("compass").querySelectorAll("button")) {
+      b.disabled = !legal.some(a => a.type === b.dataset.do && a.dir === b.dataset.dir);
+    }
+    for (const type of ["touch", "graft"]) {
+      $(type).disabled = !legal.some(a => a.type === type);
+    }
+    $("grafts-empty").hidden = v.organs.length !== 0;
+    for (const o of v.organs) {
+      const ref = cells.get(o.id) || makeCard(o.id);
+      ref.li.dataset.active = String(o.active);
+      ref.button.dataset.do = o.active ? "sleep" : "wake";
+      ref.button.disabled = !legal.some(a => a.id === o.id);
+      ref.button.textContent = o.active ? "Let sleep" : "Wake";
+      ref.button.setAttribute("aria-label", o.active ? "Let graft " + o.id + " sleep" : "Wake graft " + o.id);
+      ref.a.textContent = coords(o.ends.a);
+      ref.b.textContent = coords(o.ends.b);
+      ref.historic.textContent = (o.active ? "" : "Dormant. ") + "Grafted from " +
+        coords(o.cut.a) + " and " + coords(o.cut.b) + " at beat " + o.born + ".";
+      metrics(ref.reading, o.reading);
+    }
+    drawMap();
+  }
+
+  function act(action, button) {
+    const wasFocused = button && document.activeElement === button;
+    try {
+      state = G.step(state, action);
+      render();
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(state));
+        $("save-state").textContent = "Local position saved.";
+      } catch (_) {
+        $("save-state").textContent = "This browser could not save the position.";
+      }
+    } catch (e) {
+      $("status").textContent = e.message;
+      return;
+    }
+    const o = action.type === "graft" ? state.organs[state.organs.length - 1] : null;
+    const feedback = {
+      walk: "Moved " + (action.dir || "") + " to " + coords(state.body) + ".",
+      rest: "Still at " + coords(state.body) + ". One beat passed.",
+      touch: "Touched " + coords(state.body) + ". " + (state.touches.length === 2 ? "The pair is ready." : "One end marked."),
+      graft: o ? "Graft " + o.id + " is awake. Its ends will move with the body." : "",
+      sleep: "Graft " + action.id + " is dormant. Its shape is kept.",
+      wake: "Graft " + action.id + " is awake and reading its current cells."
+    };
+    $("status").textContent = feedback[action.type] + " Beat " + state.tick + ".";
+    if (wasFocused && button.disabled) {
+      const next = action.type === "touch" && !$("graft").disabled ? $("graft") :
+        action.type === "graft" && !$("touch").disabled ? $("touch") :
+        $("compass").querySelector("button:not(:disabled)");
+      if (next) next.focus();
+    }
+  }
+
+  document.addEventListener("click", event => {
+    const b = event.target.closest("button[data-do]");
+    if (!b || b.disabled) return;
+    const action = { type: b.dataset.do };
+    if (action.type === "walk") action.dir = b.dataset.dir;
+    if (action.type === "sleep" || action.type === "wake") action.id = Number(b.dataset.id);
+    act(action, b);
+  });
+  $("compass").addEventListener("keydown", event => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const dir = { ArrowUp: "north", ArrowLeft: "west", ArrowRight: "east", ArrowDown: "south" }[event.key];
+    if (!dir) return;
+    event.preventDefault();
+    act({ type: "walk", dir });
+  });
+  $("observer").addEventListener("toggle", drawMap);
+  $("channels").addEventListener("click", event => {
+    const b = event.target.closest("button[data-channel]");
+    if (!b) return;
+    channel = b.dataset.channel;
+    for (const option of $("channels").querySelectorAll("button")) {
+      option.setAttribute("aria-pressed", String(option === b));
+    }
+    drawMap();
+  });
+  render();
+})();
+</script>
+</body>
+</html>
